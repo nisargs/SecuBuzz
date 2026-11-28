@@ -4785,6 +4785,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+    "title": "AI System Uncovers Critical Nginx RCE Path",
+    "headline": "AI System Uncovers Critical Nginx RCE Path",
+    "summary": "Xint.io’s AI tool discovered a critical, unauthenticated RCE path in Nginx in 90 minutes. The flaw permits code execution without credentials by exploiting a logic error in request parsing, threatening any server running the affected Nginx version. Nginx released a patch; teams should upgrade immediately or apply the vendor’s temporary workaround to mitigate the risk.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "Dark Reading",
+    "publishedAt": "2026-11-24T23:30:19.000Z",
+    "ingestedAt": "2026-11-28T21:43:09.320Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+    "additionalSources": []
+  },
+  {
     "id": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
     "sourceUrl": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
     "title": "Pan-Alto Fixes OSS CVEs in PAN-OS",
@@ -8302,22 +8318,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1123/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1122/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1122/",
-    "title": "Oracle Autonomous AI Database SSO Token Bypass",
-    "headline": "Oracle Autonomous AI Database SSO Token Bypass",
-    "summary": "An authentication bypass in Oracle Autonomous AI Database’s ORDS APEX SSO token exchange allows remote attackers to authenticate without credentials. The flaw, identified as CVE-2026-114849, has a CVSS score of 8.1, indicating high severity and enabling unauthenticated remote exploitation. Oracle has issued a patch; security teams should apply it promptly and enforce strict token validation on ORDS APEX endpoints.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T03:43:16.014Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1122/",
     "additionalSources": []
   }
 ]

@@ -5520,6 +5520,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-system-uncovers-critical-nginx-rce-path-a8efc5e0",
+    "title": "AI System Uncovers Critical Nginx RCE Path",
+    "summary": "Xint.io’s AI tool discovered a critical, unauthenticated RCE path in Nginx in 90 minutes. The flaw permits code execution without credentials by exploiting a logic error in request parsing, threatening any server running the affected Nginx version. Nginx released a patch; teams should upgrade immediately or apply the vendor’s temporary workaround to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+    "publishedAt": "2026-11-24T23:30:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-system-uncovers-critical-nginx-rce-path",
+      "article-a8efc5e0",
+      "a8efc5e0",
+      "ai-system-uncovers-critical-nginx-rce-path-728969"
+    ]
+  },
+  {
     "slug": "pan-alto-fixes-oss-cves-in-pan-os-7c2292e8",
     "title": "Pan-Alto Fixes OSS CVEs in PAN-OS",
     "summary": "Palo Alto Networks issued PAN-SA-2026-0015, noting that several open-source software CVEs have been fixed in PAN-OS. The bulletin lists the resolved vulnerabilities but provides no CVE identifiers or exploit details, and it is classified as informational. Users should upgrade to the latest PAN-OS version to apply the patches, with no additional workarounds required.",
@@ -9568,26 +9586,6 @@ export const news: NewsBrief[] = [
       "d1f461da",
       "oracle-autonomous-ai-database-bypass-via-pl-sql-ga-77f3b4",
       "oracle-autonomous-ai-database-bypass-via-pl-sql-gateway"
-    ]
-  },
-  {
-    "slug": "oracle-autonomous-ai-database-sso-token-bypass-1f6bbd01",
-    "title": "Oracle Autonomous AI Database SSO Token Bypass",
-    "summary": "An authentication bypass in Oracle Autonomous AI Database’s ORDS APEX SSO token exchange allows remote attackers to authenticate without credentials. The flaw, identified as CVE-2026-114849, has a CVSS score of 8.1, indicating high severity and enabling unauthenticated remote exploitation. Oracle has issued a patch; security teams should apply it promptly and enforce strict token validation on ORDS APEX endpoints.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1122/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114849"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-autonomous-ai-database-sso-token-bypass",
-      "article-1f6bbd01",
-      "1f6bbd01",
-      "oracle-autonomous-ai-database-sso-token-bypass-77f3b4"
     ]
   }
 ];
