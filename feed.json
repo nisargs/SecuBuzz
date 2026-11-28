@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "title": "Q-Dir, DesktopOK Utilities Compromise Deploys Python RAT",
+    "headline": "Q-Dir, DesktopOK Utilities Compromise Deploys Python RAT",
+    "summary": "Distributors of Q-Dir and DesktopOK Windows utilities were compromised, enabling attackers to deliver trojanized installers embedding a Python-based remote access trojan. The supply-chain breach injects malicious code during installation, giving the RAT credential-stealing, keystroke-logging, and persistence capabilities. Users should verify installer checksums, download only from official sites, apply vendor updates, and enforce application whitelisting to mitigate.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-11-28T15:32:49.000Z",
+    "ingestedAt": "2026-11-28T15:43:18.613Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
     "sourceUrl": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
     "title": "Erlang/OTP Flaw Enables TLS Server Impersonation",
@@ -8302,22 +8318,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1119/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1130/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1130/",
-    "title": "Autodesk AutoCAD Heap Overflow Enables Remote Code Execution",
-    "headline": "Autodesk AutoCAD Heap Overflow Enables Remote Code Execution",
-    "summary": "A heap-based buffer overflow in Autodesk AutoCAD’s DXF parser lets remote attackers run arbitrary code when a user opens a malicious file. CVE-2026-16780 scores 7.8 on CVSS and requires user interaction but no authentication, posing a high-severity RCE threat. Autodesk has issued a patch in version 24.0.1; users should apply it immediately to mitigate the overflow.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T02:43:24.049Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1130/",
     "additionalSources": []
   }
 ]

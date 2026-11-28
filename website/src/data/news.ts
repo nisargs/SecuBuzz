@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "q-dir-desktopok-utilities-compromise-deploys-pytho-3b4b663a",
+    "title": "Q-Dir, DesktopOK Utilities Compromise Deploys Python RAT",
+    "summary": "Distributors of Q-Dir and DesktopOK Windows utilities were compromised, enabling attackers to deliver trojanized installers embedding a Python-based remote access trojan. The supply-chain breach injects malicious code during installation, giving the RAT credential-stealing, keystroke-logging, and persistence capabilities. Users should verify installer checksums, download only from official sites, apply vendor updates, and enforce application whitelisting to mitigate.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "publishedAt": "2026-11-28T15:32:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "q-dir-desktopok-utilities-compromise-deploys-pytho",
+      "article-3b4b663a",
+      "3b4b663a",
+      "q-dir-desktopok-utilities-compromise-deploys-pytho-1bb69b",
+      "q-dir-desktopok-utilities-compromise-deploys-python-rat"
+    ]
+  },
+  {
     "slug": "erlang-otp-flaw-enables-tls-server-impersonation-12abc48b",
     "title": "Erlang/OTP Flaw Enables TLS Server Impersonation",
     "summary": "A critical Erlang/OTP flaw (CVE-2026-124286) lets attackers impersonate TLS servers and intercept TLS-1.2 traffic. The flaw bypasses server-certificate validation during the handshake, enabling unauthenticated man-in-the-middle attacks with a CVSS 9.1 score. Erlang/OTP issued an urgent patch on November 24, 2026; update immediately or disable TLS-1.2 until the fix is applied.",
@@ -9573,27 +9592,6 @@ export const news: NewsBrief[] = [
       "afe7f654",
       "lm-studio-authentication-bypass-vulnerability-expo-77f3b1",
       "lm-studio-authentication-bypass-vulnerability-exposed"
-    ]
-  },
-  {
-    "slug": "autodesk-autocad-heap-overflow-enables-remote-code-de2e12e7",
-    "title": "Autodesk AutoCAD Heap Overflow Enables Remote Code Execution",
-    "summary": "A heap-based buffer overflow in Autodesk AutoCAD’s DXF parser lets remote attackers run arbitrary code when a user opens a malicious file. CVE-2026-16780 scores 7.8 on CVSS and requires user interaction but no authentication, posing a high-severity RCE threat. Autodesk has issued a patch in version 24.0.1; users should apply it immediately to mitigate the overflow.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1130/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-16780"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "autodesk-autocad-heap-overflow-enables-remote-code",
-      "article-de2e12e7",
-      "de2e12e7",
-      "autodesk-autocad-heap-overflow-enables-remote-code-77f3b7",
-      "autodesk-autocad-heap-overflow-enables-remote-code-execution"
     ]
   }
 ];
