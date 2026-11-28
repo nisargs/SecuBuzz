@@ -493,7 +493,7 @@ export function Advisories() {
                   setSeverityFilter('ALL');
                   setPage(1);
                 }}
-                className={`rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
+                className={`whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
                   severityFilter === 'ALL'
                     ? 'bg-raised font-medium text-accent border border-accent/40'
                     : 'text-muted hover:text-accent hover:bg-surface border border-line'
@@ -506,7 +506,7 @@ export function Advisories() {
                   setSeverityFilter('CRITICAL');
                   setPage(1);
                 }}
-                className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
+                className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
                   severityFilter === 'CRITICAL'
                     ? 'bg-critical/10 font-medium text-critical border border-critical/50'
                     : 'text-muted hover:text-critical hover:bg-surface border border-line'
@@ -520,7 +520,7 @@ export function Advisories() {
                   setSeverityFilter('HIGH');
                   setPage(1);
                 }}
-                className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
+                className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
                   severityFilter === 'HIGH'
                     ? 'bg-amber-500/10 font-medium text-amber-500 border border-amber-500/50'
                     : 'text-muted hover:text-amber-500 hover:bg-surface border border-line'
@@ -534,7 +534,7 @@ export function Advisories() {
                   setSeverityFilter('MEDIUM');
                   setPage(1);
                 }}
-                className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
+                className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
                   severityFilter === 'MEDIUM'
                     ? 'bg-[#4CC9F0]/10 font-medium text-[#4CC9F0] border border-[#4CC9F0]/50'
                     : 'text-muted hover:text-[#4CC9F0] hover:bg-surface border border-line'
@@ -548,7 +548,7 @@ export function Advisories() {
                   setSeverityFilter('LOW');
                   setPage(1);
                 }}
-                className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
+                className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
                   severityFilter === 'LOW'
                     ? 'bg-slate-400/10 font-medium text-slate-300 border border-slate-400/50'
                     : 'text-muted hover:text-ink hover:bg-surface border border-line'
@@ -562,7 +562,7 @@ export function Advisories() {
                   setSeverityFilter('RANSOMWARE');
                   setPage(1);
                 }}
-                className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
+                className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out ${
                   severityFilter === 'RANSOMWARE'
                     ? 'bg-rose-500/15 font-medium text-rose-400 border border-rose-500/60'
                     : 'text-muted hover:text-rose-400 hover:bg-surface border border-line'
@@ -581,7 +581,7 @@ export function Advisories() {
                   setStackFilterActive(false);
                   setPage(1);
                 }}
-                className={`rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
+                className={`whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
                   sourceFilter === 'ALL' && !stackFilterActive
                     ? 'bg-raised font-medium text-accent border border-accent/40'
                     : 'text-muted hover:text-accent hover:bg-surface border border-line'
@@ -589,36 +589,26 @@ export function Advisories() {
                 All Sources ({sourceCounts.all})
               </button>
 
-              <div className="inline-flex items-center rounded border border-line bg-surface/50 p-0.5 shrink-0">
-                <button
-                  type="button"
-                  onClick={() => {
-                    if (!myStack.hasConfiguredStack) {
-                      setIsMobileStackOpen(true);
-                      return;
-                    }
-                    setSourceFilter('ALL');
-                    setStackFilterActive(!stackFilterActive);
-                    setPage(1);
-                  }}
-                  className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
-                    stackFilterActive
-                      ? 'bg-accent/20 font-medium text-accent border border-accent/60'
-                      : 'text-muted hover:text-accent border border-transparent'
-                  }`}
-                  title="Filter to advisories matching your monitored enterprise stack & watched CVEs">
-                  <span>My Stack</span>
-                  <span className="font-mono text-[10px] opacity-80">({stackMatchCount})</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setIsMobileStackOpen(true)}
-                  className="px-1 py-0.5 text-muted hover:text-accent transition-colors cursor-pointer"
-                  aria-label="Edit My Stack and CVE Watchlist"
-                  title="Edit My Stack & CVE Watchlist">
-                  <SlidersHorizontal className="h-3 w-3" />
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  if (!myStack.hasConfiguredStack) {
+                    setIsMobileStackOpen(true);
+                    return;
+                  }
+                  setSourceFilter('ALL');
+                  setStackFilterActive(!stackFilterActive);
+                  setPage(1);
+                }}
+                className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
+                  stackFilterActive
+                    ? 'bg-accent/20 font-medium text-accent border border-accent/60'
+                    : 'text-muted hover:text-accent hover:bg-surface border border-line'
+                }`}
+                title="Filter to advisories matching your monitored enterprise stack & watched CVEs">
+                <span>My Stack</span>
+                <span className="font-mono text-[10px] opacity-80">({stackMatchCount})</span>
+              </button>
 
               <button
                 type="button"
@@ -627,7 +617,7 @@ export function Advisories() {
                   setStackFilterActive(false);
                   setPage(1);
                 }}
-                className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
+                className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
                   sourceFilter === 'CISA' && !stackFilterActive
                     ? 'bg-raised font-medium text-accent border border-accent/40'
                     : 'text-muted hover:text-accent hover:bg-surface border border-line'
@@ -642,7 +632,7 @@ export function Advisories() {
                   setStackFilterActive(false);
                   setPage(1);
                 }}
-                className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
+                className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
                   sourceFilter === 'GITHUB' && !stackFilterActive
                     ? 'bg-raised font-medium text-accent border border-accent/40'
                     : 'text-muted hover:text-accent hover:bg-surface border border-line'
