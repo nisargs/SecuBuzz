@@ -5,7 +5,7 @@ import { PageIntro } from '../components/PageIntro';
 import { AdvisoryTable } from '../components/AdvisoryTable';
 import { MobileMyStackModal } from '../components/MobileMyStackModal';
 import { useMyStack, POPULAR_VENDORS } from '../data/useMyStack';
-import { useLiveNews } from '../data/useLiveNews';
+import { useLiveNews, normalizeHyphens } from '../data/useLiveNews';
 import { getVendorFromSource } from '../utils/psirt';
 import { VendorSelect } from '../components/VendorSelect';
 import { useLiveAdvisories } from '../data/useLiveAdvisories';
@@ -89,11 +89,14 @@ export function Advisories() {
 
     const synthesized: Advisory[] = [];
     for (const cve of missingWatchedCves) {
-      const brief = news.find(
+      const escaped = cve.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const exactRe = new RegExp(`\\b${escaped}(?!\\d)`, 'i');
+      const matchingBriefs = news.filter(
         (b) =>
-          b.cves?.some((c) => c.toUpperCase() === cve.toUpperCase()) ||
-          (b.title + ' ' + b.summary).toUpperCase().includes(cve.toUpperCase())
+          b.cves?.some((c) => normalizeHyphens(c).toUpperCase() === cve.toUpperCase()) ||
+          exactRe.test(normalizeHyphens(`${b.title || ''} ${b.summary || ''}`))
       );
+      const brief = matchingBriefs.find((b) => (b.cves || []).length <= 1) || matchingBriefs[0];
 
       const matchedVendor = brief
         ? POPULAR_VENDORS.find(

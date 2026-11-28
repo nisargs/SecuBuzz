@@ -33,14 +33,14 @@ export function Home() {
     <>
       <Seo
         title="SecuBuzz · Quick Cybersecurity News in 60 Words & CISA KEV Radar"
-        description="Real-time cybersecurity news in 60 words, live vendor outage status, and CISA KEV zero-day radar. Track active exploits, EPSS likelihood, and vendor advisories across 80+ sources."
+        description="Real-time cybersecurity news in 60 words, live vendor outage status, and CISA KEV zero-day radar across 50 security publications & vendor PSIRTs, 33 outage radars, and FIRST EPSS."
         canonicalPath="/"
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'WebSite',
           name: 'SecuBuzz',
           url: 'https://secubuzz.com/',
-          description: 'Real-time cybersecurity news in 60 words, live vendor outage status, and CISA KEV zero-day radar. Track active exploits, EPSS likelihood, and vendor advisories across 80+ sources.',
+          description: 'Real-time cybersecurity news in 60 words, live vendor outage status, and CISA KEV zero-day radar across 50 security publications & vendor PSIRTs, 33 outage radars, and FIRST EPSS.',
           publisher: {
             '@type': 'Organization',
             name: 'MiSo Labs',
@@ -61,9 +61,9 @@ export function Home() {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
                 </span>
-                <span className="font-semibold">What's New in v1.0.4</span>
+                <span className="font-semibold">What's New in v1.1.0</span>
                 <span className="text-subtle">·</span>
-                <span className="text-ink transition-colors group-hover:text-accent">My Stack & CVE Watchlist</span>
+                <span className="text-ink transition-colors group-hover:text-accent">Expo SDK 58, My Stack & CVE Watchlist</span>
                 <ArrowRightIcon className="h-3 w-3 text-subtle transition-transform duration-150 ease-out group-hover:translate-x-0.5 group-hover:text-accent" aria-hidden="true" />
               </button>
             </div>

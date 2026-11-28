@@ -9,7 +9,9 @@ CREATE TABLE IF NOT EXISTS push_tokens (
   is_active INTEGER DEFAULT 1,
   news_briefs INTEGER DEFAULT 1,
   threat_advisories INTEGER DEFAULT 1,
-  severity_threshold TEXT DEFAULT 'HIGH_CRITICAL'
+  severity_threshold TEXT DEFAULT 'HIGH_CRITICAL',
+  selected_vendors TEXT DEFAULT '[]',
+  watched_cves TEXT DEFAULT '[]'
 );
 
 CREATE INDEX IF NOT EXISTS idx_push_tokens_active ON push_tokens(is_active);
@@ -101,3 +103,30 @@ CREATE TABLE IF NOT EXISTS articles (
 CREATE INDEX IF NOT EXISTS idx_articles_published_at ON articles(published_at);
 CREATE INDEX IF NOT EXISTS idx_articles_category ON articles(category);
 CREATE INDEX IF NOT EXISTS idx_articles_severity ON articles(severity);
+
+-- Tracking of outbound vendor status dashboard clicks
+CREATE TABLE IF NOT EXISTS vendor_status_clicks (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  vendor TEXT NOT NULL,
+  status TEXT,
+  target_url TEXT,
+  country TEXT,
+  referer TEXT,
+  user_agent TEXT,
+  clicked_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_vendor_status_clicks_date ON vendor_status_clicks(clicked_at);
+
+-- Tracking of interactive modal opens on website
+CREATE TABLE IF NOT EXISTS modal_opens (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  modal_name TEXT NOT NULL,
+  source TEXT,
+  country TEXT,
+  referer TEXT,
+  user_agent TEXT,
+  opened_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_modal_opens_date ON modal_opens(opened_at);

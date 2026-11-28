@@ -846,9 +846,14 @@ async function getCveMetrics(cve: string) {
     if (res.ok) {
       const json: any = await res.json();
       const vuln = json.vulnerabilities?.[0]?.cve;
-      const v31 = vuln?.metrics?.cvssMetricV31?.[0]?.cvssData;
-      const v40 = vuln?.metrics?.cvssMetricV40?.[0]?.cvssData;
-      const best = v31 || v40;
+      const v31List: any[] = vuln?.metrics?.cvssMetricV31 || [];
+      const v40List: any[] = vuln?.metrics?.cvssMetricV40 || [];
+      const metricEntry =
+        v31List.find((m) => m.type === 'Primary') ||
+        v31List[0] ||
+        v40List.find((m) => m.type === 'Primary') ||
+        v40List[0];
+      const best = metricEntry?.cvssData;
       if (best) {
         const result = {
           cve,
@@ -858,6 +863,10 @@ async function getCveMetrics(cve: string) {
           baseScore: best.baseScore,
           severity: best.baseSeverity,
           baseSeverity: best.baseSeverity,
+          impactScore: metricEntry.impactScore,
+          exploitabilityScore: metricEntry.exploitabilityScore,
+          metricSource: metricEntry.source,
+          metricType: metricEntry.type,
           attackVector: best.attackVector,
           attackComplexity: best.attackComplexity,
           privilegesRequired: best.privilegesRequired,

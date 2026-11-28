@@ -7,8 +7,7 @@ import { GooglePlayIcon } from './GooglePlayIcon';
 
 const DISMISS_KEY = 'secubuzz_dismiss_floating_app_v1';
 const SEVEN_DAYS_MS = 7 * 24 * 60 * 60 * 1000;
-const DIRECT_PLAY_STORE_URL =
-  'https://play.google.com/store/apps/details?id=com.secubuzz.app&referrer=utm_source%3Dfloating_toast%26utm_medium%3Dwebsite';
+const PLAY_STORE_TRACKED_URL = '/go/play?src=floating_toast';
 
 export function FloatingAppToast() {
   const [visible, setVisible] = useState(false);
@@ -127,7 +126,7 @@ export function FloatingAppToast() {
                 </button>
 
                 <a
-                  href={DIRECT_PLAY_STORE_URL}
+                  href={PLAY_STORE_TRACKED_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 flex items-center justify-center gap-2 rounded-lg bg-accent px-3 py-2 text-xs font-semibold text-accent-ink hover:bg-accent/90 transition-colors shadow-sm group"

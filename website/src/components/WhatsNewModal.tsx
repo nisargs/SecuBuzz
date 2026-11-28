@@ -19,6 +19,26 @@ interface ReleaseItem {
 
 const RELEASES: ReleaseItem[] = [
   {
+    version: 'v1.1.0',
+    date: 'November 2026',
+    badge: 'LIVE ON GOOGLE PLAY',
+    tagline: 'React Native 0.88 & Expo SDK 58 Upgrade, Android 15 Edge-to-Edge & Branded Alerts',
+    highlights: [
+      {
+        title: 'Next-Gen Runtime & Faster Startup',
+        desc: 'Upgraded to Expo SDK 58 and React Native 0.88 Bridgeless architecture for faster cold launch and lower memory usage.',
+      },
+      {
+        title: 'Android 15 Edge-to-Edge Display',
+        desc: 'Native edge-to-edge layout across modern Android devices with clean gesture navigation immersion.',
+      },
+      {
+        title: 'Enriched Notification Drawer Branding',
+        desc: 'Push alerts display full-color SecuBuzz threat emblems alongside severity-segmented Android channels.',
+      },
+    ],
+  },
+  {
     version: 'v1.0.4',
     date: 'November 2026',
     tagline: 'My Stack Triage Hub, CVE Watchlist & Targeted Push Notifications',

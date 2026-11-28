@@ -61,8 +61,15 @@ export function About() {
             , the CISA Known Exploited Vulnerabilities (KEV) catalog, and the GitHub Security Advisory Database hourly around the clock, distilling complex developments into objective, 60-word briefs with direct links to primary sources.
           </p>
           <p>
-            SecuBuzz is engineered with a strict <strong className="text-ink">privacy-first architecture</strong>: no user accounts, no trackers,
-            no advertising IDs, and anonymous crash reports only to maintain app stability. The app is available globally on Android via Google Play.
+            SecuBuzz is engineered with a strict <strong className="text-ink">privacy-first architecture</strong>: no user accounts, no first-party behavioral tracking,
+            and zero personal data harvesting. Saved bookmarks remain 100% on your local device, while optional Google AdSense cookie usage on secubuzz.com is transparently detailed in our{' '}
+            <Link
+              to="/privacy"
+              className="font-medium text-ink underline decoration-line underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+            >
+              Privacy Policy
+            </Link>
+            . The app is available globally on Android via Google Play.
           </p>
           <p className="border-t border-line/60 pt-4 text-xs text-subtle">
             SecuBuzz is an independent threat intelligence project architected and maintained by{' '}

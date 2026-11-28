@@ -134,7 +134,7 @@ export const aboutPrinciples = [
   },
   {
     title: 'Privacy by architecture',
-    body: 'No user accounts, no analytics tracking, no advertising identifiers, and zero personal data collection. Your saved bookmarks and reading preferences stay 100% on your device.',
+    body: 'No user accounts, no first-party behavioral tracking, and zero personal data collection. Your saved bookmarks stay 100% on your device; optional AdSense cookie disclosures are covered in our Privacy Policy.',
   },
 ];
 

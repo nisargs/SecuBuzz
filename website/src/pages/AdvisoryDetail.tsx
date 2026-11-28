@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeftIcon, ArrowUpRightIcon, ShieldAlertIcon, ActivityIcon, CopyIcon, CheckIcon, Share2Icon, Bookmark } from 'lucide-react';
+import { ArrowLeftIcon, ArrowUpRightIcon, ShieldAlertIcon, ActivityIcon, CopyIcon, CheckIcon, Share2Icon, Bookmark, SlidersHorizontalIcon } from 'lucide-react';
+import { CvssVectorDialog } from '../components/CvssVectorDialog';
 import { useLiveAdvisories } from '../data/useLiveAdvisories';
 import { useMyStack } from '../data/useMyStack';
 import { useLiveNews, normalizeHyphens, normalizeApiBrief } from '../data/useLiveNews';
@@ -10,7 +11,13 @@ import { NotFound } from './NotFound';
 import { shortDate, timeAgo } from '../utils/date';
 import { dueStatus, parseCvssVector, formatAdvisorySnippet, getCvssSeverity } from '../utils/advisory';
 import { Seo } from '../components/Seo';
-import { getVendorFromSource } from '../utils/psirt';
+import { getVendorFromSource, isVendorPsirt } from '../utils/psirt';
+import {
+  fetchCveMetrics,
+  fetchEpssScore,
+  type CvssMetrics,
+  type EpssData,
+} from '../utils/cveTelemetry';
 import type { Advisory } from '../types/advisory';
 import type { NewsBrief } from '../types/news';
 
@@ -21,27 +28,6 @@ function briefMentionsCve(b: NewsBrief, cve: string): boolean {
   const escaped = target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const normText = normalizeHyphens(`${b.title || ''} ${b.summary || ''}`);
   return new RegExp(`\\b${escaped}(?!\\d)`, 'i').test(normText);
-}
-
-interface EpssData {
-  epss: number;
-  percentile: number;
-  delta7d?: number | null;
-  date?: string;
-}
-
-interface CvssMetrics {
-  vectorString?: string;
-  score?: number;
-  severity?: string;
-  attackVector?: string;
-  attackComplexity?: string;
-  privilegesRequired?: string;
-  userInteraction?: string;
-  scope?: string;
-  confidentialityImpact?: string;
-  integrityImpact?: string;
-  availabilityImpact?: string;
 }
 
 export function AdvisoryDetail() {
@@ -56,26 +42,52 @@ export function AdvisoryDetail() {
   const [archivedCoverage, setArchivedCoverage] = useState<NewsBrief[]>([]);
   const [coverageLoading, setCoverageLoading] = useState(false);
 
-  const matchedAdvisory = advisories.find((a) => a.slug === slug || a.cve.toLowerCase() === (slug || '').toLowerCase());
+  const matchedAdvisory =
+    advisories.find(
+      (a) =>
+        (a.slug === slug || a.cve.toLowerCase() === (slug || '').toLowerCase()) &&
+        a.source !== 'GITHUB' &&
+        /^\d{4}-\d{2}-\d{2}$/.test(a.dueDate || '')
+    ) ||
+    advisories.find((a) => a.slug === slug || a.cve.toLowerCase() === (slug || '').toLowerCase());
 
-  const matchingBrief = isCveSlug
-    ? news.find((b) => briefMentionsCve(b, cveCode)) || archivedCoverage.find((b) => briefMentionsCve(b, cveCode))
-    : null;
+  const allCveBriefs = isCveSlug
+    ? [...news, ...archivedCoverage].filter((b) => briefMentionsCve(b, cveCode))
+    : [];
+
+  // Prioritize dedicated single-CVE briefs ahead of multi-CVE vendor patch rollups
+  const dedicatedBrief = allCveBriefs.find((b) => (b.cves || []).length <= 1);
+  const matchingBrief = dedicatedBrief || allCveBriefs[0] || null;
+  const isSingleCveBrief = Boolean(matchingBrief && (matchingBrief.cves || []).length <= 1);
+  const resolvedVendor =
+    matchingBrief && isVendorPsirt(matchingBrief.source)
+      ? getVendorFromSource(matchingBrief.source)
+      : 'See Linked Coverage';
 
   const fallbackAdvisory: Advisory | null = isCveSlug
     ? {
         cve: cveCode,
         slug: (slug || '').toLowerCase(),
-        vendor: matchingBrief?.source ? getVendorFromSource(matchingBrief.source) : 'Software Vendor',
-        product: matchingBrief?.title ? matchingBrief.title.split(' ')[0] : 'Affected Software',
-        name: matchingBrief?.title || `${cveCode} Vulnerability Intelligence`,
+        vendor: resolvedVendor !== 'Other' ? resolvedVendor : 'See Linked Coverage',
+        product: 'See NVD / Linked Coverage',
+        name: isSingleCveBrief && matchingBrief?.title ? matchingBrief.title : `${cveCode} Vulnerability Advisory`,
         dateAdded: matchingBrief?.publishedAt ? matchingBrief.publishedAt.slice(0, 10) : new Date().toISOString().slice(0, 10),
         dueDate: '—',
-        severity: (matchingBrief?.severity === 'CRITICAL' ? 'Critical' : matchingBrief?.severity === 'HIGH' ? 'High' : 'Medium'),
+        severity:
+          matchingBrief?.severity === 'CRITICAL'
+            ? 'Critical'
+            : matchingBrief?.severity === 'HIGH'
+              ? 'High'
+              : matchingBrief?.severity === 'LOW'
+                ? 'Low'
+                : 'Medium',
         cvss: undefined,
         cwe: '—',
         ransomware: false,
-        description: matchingBrief?.summary || `Security advisory details, EPSS threat probability, and CVSS vector metrics for ${cveCode}.`,
+        description:
+          isSingleCveBrief && matchingBrief?.summary
+            ? matchingBrief.summary
+            : `Security advisory details, EPSS exploit probability, and CVSS vector metrics for ${cveCode}. Review NIST NVD and linked reporting below for affected component versions.`,
         requiredAction: 'Apply latest official vendor security updates or mitigations.',
         references: [
           { label: 'NIST NVD Advisory', url: `https://nvd.nist.gov/vuln/detail/${cveCode}` },
@@ -95,66 +107,41 @@ export function AdvisoryDetail() {
   const [metricsLoading, setMetricsLoading] = useState(false);
   const [copiedSnippet, setCopiedSnippet] = useState(false);
   const [copiedLink, setCopiedLink] = useState(false);
+  const [showVectorDialog, setShowVectorDialog] = useState(false);
 
   useEffect(() => {
-    if (!advisory?.cve) return;
+    setEpss(null);
+    setCvssMetrics(null);
+    setShowVectorDialog(false);
 
-    // 1. Fetch EPSS score
+    if (!advisory?.cve) return;
+    let cancelled = false;
+
+    // 1. Fetch EPSS score (Edge API with FIRST.org fallback)
     setEpssLoading(true);
-    fetch(`/api/epss?cve=${advisory.cve}`)
-      .then((res) => {
-        if (!res.ok) throw new Error('Worker EPSS failed');
-        return res.json();
-      })
-      .then((data: any) => {
-        if (data && typeof data.epss === 'number') {
-          setEpss({
-            epss: data.epss,
-            percentile: data.percentile,
-            delta7d: typeof data.delta7d === 'number' ? data.delta7d : null,
-            date: data.date,
-          });
+    fetchEpssScore(advisory.cve)
+      .then((data) => {
+        if (!cancelled && data) {
+          setEpss(data);
         }
       })
-      .catch(() => {
-        // Fallback directly to FIRST.org public API with time-series for 7d delta
-        fetch(`https://api.first.org/data/v1/epss?cve=${advisory.cve}&scope=time-series`)
-          .then((res) => res.json())
-          .then((data: any) => {
-            const item = data?.data?.[0];
-            if (item && item.epss) {
-              const epssVal = parseFloat(item.epss);
-              const ts = item['time-series'];
-              const epss7d = ts && ts.length > 0 ? parseFloat(ts[Math.min(6, ts.length - 1)].epss) : epssVal;
-              setEpss({
-                epss: epssVal,
-                percentile: parseFloat(item.percentile),
-                delta7d: Number((epssVal - epss7d).toFixed(4)),
-                date: item.date,
-              });
-            }
-          })
-          .catch((err) => console.warn('EPSS fallback error:', err));
-      })
-      .finally(() => setEpssLoading(false));
+      .finally(() => {
+        if (!cancelled) setEpssLoading(false);
+      });
 
     // 2. Fetch CVSS Metrics & Vector string
     setMetricsLoading(true);
-    fetch(`/api/cve-metrics?cve=${advisory.cve}`)
-      .then((res) => {
-        if (!res.ok) throw new Error('CVSS metrics failed');
-        return res.json();
-      })
-      .then((data: any) => {
-        if (data && data.vectorString) {
+    fetchCveMetrics(advisory.cve)
+      .then((data) => {
+        if (!cancelled && data) {
           setCvssMetrics(data);
         }
       })
-      .catch((err) => console.warn('CVSS metrics error:', err))
-      .finally(() => setMetricsLoading(false));
+      .finally(() => {
+        if (!cancelled) setMetricsLoading(false);
+      });
 
     // 3. Query D1 archive for all SecuBuzz news briefs mentioning this CVE (including >5d old briefs)
-    let cancelled = false;
     setCoverageLoading(true);
     setArchivedCoverage([]);
     fetch(`/api/news/search?q=${encodeURIComponent(normalizeHyphens(advisory.cve))}`)
@@ -200,7 +187,11 @@ export function AdvisoryDetail() {
   };
 
   const canonicalUrl = `https://secubuzz.com/advisories/${advisory.slug}`;
-  const tweetText = `🚨 [CISA Zero-Day Alert] ${advisory.cve}: ${advisory.name}\n\nFederal remediation deadline: ${shortDate(advisory.dueDate)} · Live CISA KEV Radar 👇`;
+  const status = dueStatus(advisory.dueDate);
+  const hasCisaDeadline = status.hasDeadline;
+  const tweetText = hasCisaDeadline
+    ? `🚨 [CISA Zero-Day Alert] ${advisory.cve}: ${advisory.name}\n\nFederal remediation deadline: ${shortDate(advisory.dueDate)} · Live CISA KEV Radar 👇`
+    : `🛡️ [Security Advisory] ${advisory.cve}: ${advisory.name}\n\nCheck EPSS exploit likelihood, CVSS metrics & patch guidance on SecuBuzz 👇`;
   const tweetUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}&url=${encodeURIComponent(canonicalUrl)}`;
   const linkedInUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(canonicalUrl)}`;
 
@@ -215,7 +206,6 @@ export function AdvisoryDetail() {
     }
   };
 
-  const status = dueStatus(advisory.dueDate);
   const coverageMap = new Map<string, NewsBrief>();
   for (const b of [...news, ...archivedCoverage]) {
     if (!briefMentionsCve(b, advisory.cve)) continue;
@@ -227,7 +217,6 @@ export function AdvisoryDetail() {
   const coverage = Array.from(coverageMap.values()).sort(
     (a, b) => (Date.parse(b.publishedAt || '') || 0) - (Date.parse(a.publishedAt || '') || 0)
   );
-  const hasCisaDeadline = status.hasDeadline;
   const deadlineTone =
     status.tone === 'overdue' ? 'text-critical' : status.tone === 'urgent' ? 'text-accent' : 'text-ink';
   const deadlineText = hasCisaDeadline
@@ -302,7 +291,11 @@ export function AdvisoryDetail() {
           url: `https://secubuzz.com/advisories/${advisory.slug}`,
           author: {
             '@type': 'Organization',
-            name: hasCisaDeadline ? 'CISA / SecuBuzz' : 'GitHub Security Advisory / SecuBuzz',
+            name: hasCisaDeadline
+              ? 'CISA / SecuBuzz'
+              : advisory.source === 'GITHUB'
+                ? 'GitHub Security Advisory / SecuBuzz'
+                : 'NIST NVD / SecuBuzz',
           },
           publisher: {
             '@type': 'Organization',
@@ -326,7 +319,7 @@ export function AdvisoryDetail() {
               <SeverityBadge severity={effectiveSeverity} cvss={effectiveCvss} />
               {!hasCisaDeadline && (
                 <span className="rounded border border-line bg-surface px-2 py-0.5 font-mono text-xs text-subtle">
-                  {matchedAdvisory ? 'Ecosystem' : 'Standard Advisory (Non-KEV)'}
+                  {matchedAdvisory?.source === 'GITHUB' ? 'GitHub Ecosystem (Non-KEV)' : 'Standard Advisory (Non-KEV)'}
                 </span>
               )}
               {advisory.ransomware && (
@@ -414,7 +407,9 @@ export function AdvisoryDetail() {
                 <p className="text-xs text-subtle">Remediation status</p>
                 <p className="mt-1 font-mono text-xl font-medium text-ink">Upgrade Available</p>
                 <p className="mt-1 font-mono text-xs text-subtle">
-                  {matchedAdvisory ? 'Ecosystem Advisory · No federal deadline' : 'Vendor Advisory · Not cataloged on CISA KEV'}
+                  {matchedAdvisory?.source === 'GITHUB'
+                    ? 'GitHub Advisory · No federal deadline'
+                    : 'Vendor Advisory · Not cataloged on CISA KEV'}
                 </p>
               </>
             )}
@@ -516,60 +511,38 @@ export function AdvisoryDetail() {
                   <div className="mt-4 space-y-4">
                     <div>
                       <p className="text-xs text-subtle font-mono uppercase tracking-wider">Vector String</p>
-                      <code className="mt-1 block rounded bg-raised p-2.5 font-mono text-xs text-ink break-all border border-line">
-                        {cvssMetrics.vectorString}
-                      </code>
+                      <button
+                        type="button"
+                        onClick={() => setShowVectorDialog(true)}
+                        title="Click to inspect CVSS metrics and subscores"
+                        className="mt-1 flex w-full items-center justify-between gap-2 rounded bg-raised p-2.5 text-left font-mono text-xs text-ink break-all border border-line transition-colors hover:border-accent cursor-pointer"
+                      >
+                        <span>{cvssMetrics.vectorString}</span>
+                        <span className="inline-flex shrink-0 items-center gap-1 font-sans text-xs font-medium text-accent">
+                          <SlidersHorizontalIcon className="h-3 w-3" aria-hidden="true" />
+                          <span>Inspect metrics</span>
+                        </span>
+                      </button>
                     </div>
 
                     <div className="grid grid-cols-2 gap-2 pt-1 sm:grid-cols-4 text-xs font-mono">
-                      {av && (
-                        <div className="rounded border border-line bg-raised/40 p-2">
-                          <div className="text-[10px] uppercase text-subtle">Attack Vector</div>
-                          <div className="mt-0.5 font-semibold text-accent">{av}</div>
-                        </div>
-                      )}
-                      {ac && (
-                        <div className="rounded border border-line bg-raised/40 p-2">
-                          <div className="text-[10px] uppercase text-subtle">Complexity</div>
-                          <div className="mt-0.5 font-semibold text-ink">{ac}</div>
-                        </div>
-                      )}
-                      {pr && (
-                        <div className="rounded border border-line bg-raised/40 p-2">
-                          <div className="text-[10px] uppercase text-subtle">Privileges</div>
-                          <div className="mt-0.5 font-semibold text-ink">{pr}</div>
-                        </div>
-                      )}
-                      {ui && (
-                        <div className="rounded border border-line bg-raised/40 p-2">
-                          <div className="text-[10px] uppercase text-subtle">Interaction</div>
-                          <div className="mt-0.5 font-semibold text-ink">{ui}</div>
-                        </div>
-                      )}
-                      {sc && (
-                        <div className="rounded border border-line bg-raised/40 p-2">
-                          <div className="text-[10px] uppercase text-subtle">Scope</div>
-                          <div className="mt-0.5 font-semibold text-ink">{sc}</div>
-                        </div>
-                      )}
-                      {c && (
-                        <div className="rounded border border-line bg-raised/40 p-2">
-                          <div className="text-[10px] uppercase text-subtle">Confidentiality</div>
-                          <div className={`mt-0.5 font-semibold ${c.toUpperCase() === 'HIGH' ? 'text-critical' : 'text-ink'}`}>{c}</div>
-                        </div>
-                      )}
-                      {i && (
-                        <div className="rounded border border-line bg-raised/40 p-2">
-                          <div className="text-[10px] uppercase text-subtle">Integrity</div>
-                          <div className={`mt-0.5 font-semibold ${i.toUpperCase() === 'HIGH' ? 'text-critical' : 'text-ink'}`}>{i}</div>
-                        </div>
-                      )}
-                      {a && (
-                        <div className="rounded border border-line bg-raised/40 p-2">
-                          <div className="text-[10px] uppercase text-subtle">Availability</div>
-                          <div className={`mt-0.5 font-semibold ${a.toUpperCase() === 'HIGH' ? 'text-critical' : 'text-ink'}`}>{a}</div>
-                        </div>
-                      )}
+                      {[
+                        { label: 'Attack Vector', value: av },
+                        { label: 'Complexity', value: ac },
+                        { label: 'Privileges', value: pr },
+                        { label: 'Interaction', value: ui },
+                        { label: 'Scope', value: sc },
+                        { label: 'Confidentiality', value: c },
+                        { label: 'Integrity', value: i },
+                        { label: 'Availability', value: a },
+                      ]
+                        .filter((item) => Boolean(item.value))
+                        .map((item) => (
+                          <div key={item.label} className="rounded border border-line bg-raised/40 p-2">
+                            <div className="text-[10px] uppercase text-subtle">{item.label}</div>
+                            <div className="mt-0.5 font-semibold text-ink">{item.value}</div>
+                          </div>
+                        ))}
                     </div>
                   </div>
                 );
@@ -652,7 +625,7 @@ export function AdvisoryDetail() {
 
             <section aria-labelledby="coverage">
               <h2 id="coverage" className="text-sm font-semibold text-ink">
-                SecuBuzz coverage
+                SecuBuzz News Briefs
               </h2>
               {coverage.length > 0 ? (
                 <ul className="mt-3 divide-y divide-line border-y border-line">
@@ -674,16 +647,20 @@ export function AdvisoryDetail() {
               ) : (
                 <div className="mt-3 rounded border border-line bg-raised/40 p-3 text-xs text-subtle leading-relaxed">
                   <p className="text-muted">No news brief references {advisory.cve} yet.</p>
-                  <p className="mt-2 text-ink">
-                    Affects <strong className="font-semibold">{advisory.vendor} {advisory.product}</strong>.
-                  </p>
+                  {advisory.vendor && advisory.vendor !== 'See Linked Coverage' && (
+                    <p className="mt-2 text-ink">
+                      Affects <strong className="font-semibold">{advisory.vendor} {advisory.product !== 'See NVD / Linked Coverage' ? advisory.product : ''}</strong>.
+                    </p>
+                  )}
                   <div className="mt-2.5 flex flex-wrap items-center gap-2">
-                    <Link
-                      to={`/advisories?vendor=${encodeURIComponent(advisory.vendor)}`}
-                      className="inline-flex items-center gap-1 rounded border border-line bg-surface px-2 py-1 text-xs text-ink hover:border-accent hover:text-accent transition-colors"
-                    >
-                      Filter all {advisory.vendor} advisories
-                    </Link>
+                    {advisory.vendor && advisory.vendor !== 'See Linked Coverage' && (
+                      <Link
+                        to={`/advisories?vendor=${encodeURIComponent(advisory.vendor)}`}
+                        className="inline-flex items-center gap-1 rounded border border-line bg-surface px-2 py-1 text-xs text-ink hover:border-accent hover:text-accent transition-colors"
+                      >
+                        Filter all {advisory.vendor} advisories
+                      </Link>
+                    )}
                     <button
                       type="button"
                       onClick={() => myStack.toggleWatchCve(advisory.cve)}
@@ -714,6 +691,17 @@ export function AdvisoryDetail() {
         title="Get KEV alerts on your Android device"
         body="Receive push notifications with remediation deadlines whenever new zero-days are cataloged."
       />
+      {cvssMetrics?.vectorString && (
+        <CvssVectorDialog
+          isOpen={showVectorDialog}
+          onClose={() => setShowVectorDialog(false)}
+          cve={advisory.cve}
+          vectorString={cvssMetrics.vectorString}
+          score={effectiveCvss}
+          severity={effectiveSeverity}
+          metrics={cvssMetrics}
+        />
+      )}
     </>
   );
 }

@@ -8,6 +8,7 @@ import { SeverityBadge } from '../components/SeverityBadge';
 import { DueStatus } from '../components/DueStatus';
 import { AppCta } from '../components/AppCta';
 import { Seo } from '../components/Seo';
+import { VulnerabilityIntelPanel } from '../components/VulnerabilityIntelPanel';
 import { NotFound } from './NotFound';
 import { clockTimeUTC, isValidDate, shortDateUTC, timeAgo } from '../utils/date';
 import { wordCount } from '../utils/text';
@@ -97,7 +98,13 @@ export function NewsArticle() {
     return <NotFound />;
   }
 
-  const linked = advisories.filter((a) => brief.cves.includes(a.cve));
+  const cveSet = new Set((brief.cves || []).map((c: string) => c.toUpperCase()));
+  const linkedAdvisories = advisories.filter((a) => cveSet.has(a.cve.toUpperCase()));
+  const linkedKev = linkedAdvisories.filter((a) => a.source !== 'GITHUB' && isValidDate(a.dueDate));
+  const kevCveSet = new Set(linkedKev.map((a) => a.cve.toUpperCase()));
+  const linkedEcosystem = linkedAdvisories.filter(
+    (a) => !kevCveSet.has(a.cve.toUpperCase())
+  );
   const related = news.filter((b) => b.category === brief.category && b.slug !== brief.slug).slice(0, 3);
 
   const canonicalUrl = `https://secubuzz.com/news/${brief.slug}`;
@@ -327,6 +334,10 @@ export function NewsArticle() {
               </a>
             </div>
 
+            {brief.cves && brief.cves.length > 0 && (
+              <VulnerabilityIntelPanel cves={brief.cves} advisories={advisories} />
+            )}
+
             {/* Additional sources (Deduplicated multi-publisher coverage) */}
             {brief.additionalSources && brief.additionalSources.length > 0 && (
               <div className="mt-6 rounded-lg border border-line p-5">
@@ -359,13 +370,13 @@ export function NewsArticle() {
           </div>
 
           <aside className="space-y-10">
-            {linked.length > 0 && (
+            {linkedKev.length > 0 && (
               <section aria-labelledby="linked-kev">
                 <h2 id="linked-kev" className="text-sm font-semibold text-ink">
                   In CISA KEV
                 </h2>
                 <ul className="mt-3 divide-y divide-line border-y border-line">
-                  {linked.map((a) => (
+                  {linkedKev.map((a) => (
                     <li key={a.cve}>
                       <Link to={`/advisories/${a.slug}`} className="group block py-4">
                         <div className="flex items-center justify-between gap-3">
@@ -375,17 +386,8 @@ export function NewsArticle() {
                           <SeverityBadge severity={a.severity} cvss={a.cvss} />
                         </div>
                         <div className="mt-2 flex items-center justify-between font-mono text-xs text-subtle">
-                          {isValidDate(a.dueDate) ? (
-                            <>
-                              <span>Due {a.dueDate}</span>
-                              <DueStatus dueDate={a.dueDate} />
-                            </>
-                          ) : (
-                            <>
-                              <span>Open Source Advisory</span>
-                              <span className="text-subtle">—</span>
-                            </>
-                          )}
+                          <span>Due {a.dueDate}</span>
+                          <DueStatus dueDate={a.dueDate} />
                         </div>
                       </Link>
                     </li>
@@ -393,7 +395,32 @@ export function NewsArticle() {
                 </ul>
               </section>
             )}
-            {brief.cves.length > 0 && linked.length === 0 && (
+            {linkedEcosystem.length > 0 && (
+              <section aria-labelledby="linked-ecosystem">
+                <h2 id="linked-ecosystem" className="text-sm font-semibold text-ink">
+                  Ecosystem Advisories
+                </h2>
+                <ul className="mt-3 divide-y divide-line border-y border-line">
+                  {linkedEcosystem.map((a) => (
+                    <li key={a.cve}>
+                      <Link to={`/advisories/${a.slug}`} className="group block py-4">
+                        <div className="flex items-center justify-between gap-3">
+                          <span className="font-mono text-sm font-medium text-ink transition-colors duration-150 ease-out group-hover:text-accent">
+                            {a.cve}
+                          </span>
+                          <SeverityBadge severity={a.severity} cvss={a.cvss} />
+                        </div>
+                        <div className="mt-2 flex items-center justify-between font-mono text-xs text-subtle">
+                          <span>{a.source === 'GITHUB' ? 'GitHub Advisory (Non-KEV)' : 'Non-KEV Advisory'}</span>
+                          <span className="text-subtle">—</span>
+                        </div>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {brief.cves.length > 0 && linkedKev.length === 0 && linkedEcosystem.length === 0 && (
               <section>
                 <h2 className="text-sm font-semibold text-ink">Referenced CVEs</h2>
                 <div className="mt-2.5 flex flex-wrap gap-2">
