@@ -3444,6 +3444,22 @@
     "isFallback": true
   },
   {
+    "id": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+    "title": "AI Compresses Security Response Windows, Exposes Detection Gaps",
+    "headline": "AI Compresses Security Response Windows, Exposes Detection Gaps",
+    "summary": "Discussions at Cyber Week 2026 focused on artificial intelligence compressing the time security teams have to respond to threats. The conversations highlighted how AI is exposing longstanding gaps in organizational risk detection and remediation practices. Security teams must address these detection and fix weaknesses as AI accelerates threat response timelines.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "publishedAt": "2026-11-25T14:06:06.000Z",
+    "ingestedAt": "2026-11-28T20:43:38.867Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/hackers-exploit-critical-hex-pm-vulnerability/",
     "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-critical-hex-pm-vulnerability/",
     "title": "Hackers Exploit Critical Hex.pm Vulnerability to Execute Commands on Six Servers",
@@ -8302,22 +8318,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1122/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1121/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1121/",
-    "title": "LM Studio Schema Injection Enables Remote Code Execution",
-    "headline": "LM Studio Schema Injection Enables Remote Code Execution",
-    "summary": "A schema code injection flaw in LM Studio’s MCP Tool permits remote attackers to execute arbitrary code without authentication. The vulnerability, CVE-2026-133995, carries a CVSS score of 9.8, classifying it as critical and enabling unauthenticated remote code execution. LM Studio has released a patch; administrators should apply the update immediately and restrict schema modification privileges to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T03:43:16.014Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1121/",
     "additionalSources": []
   }
 ]

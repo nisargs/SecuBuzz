@@ -3976,6 +3976,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-compresses-security-response-windows-exposes-de-f7ba8bf8",
+    "title": "AI Compresses Security Response Windows, Exposes Detection Gaps",
+    "summary": "Discussions at Cyber Week 2026 focused on artificial intelligence compressing the time security teams have to respond to threats. The conversations highlighted how AI is exposing longstanding gaps in organizational risk detection and remediation practices. Security teams must address these detection and fix weaknesses as AI accelerates threat response timelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+    "publishedAt": "2026-11-25T14:06:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-compresses-security-response-windows-exposes-de",
+      "article-f7ba8bf8",
+      "f7ba8bf8",
+      "ai-compresses-security-response-windows-exposes-de-35d664",
+      "ai-compresses-security-response-windows-exposes-detection-ga"
+    ]
+  },
+  {
     "slug": "hackers-exploit-critical-hex-pm-vulnerability-to-e-28b80aed",
     "title": "Hackers Exploit Critical Hex.pm Vulnerability to Execute Commands on Six Servers",
     "summary": "A critical Hex.pm vulnerability was exploited on November 23, 2026, allowing attackers to execute operating system commands on six web servers. The flaw, tracked as CVE-2026-129514, carries a maximum severity score of 10.0 and required no account.",
@@ -9569,27 +9588,6 @@ export const news: NewsBrief[] = [
       "article-1f6bbd01",
       "1f6bbd01",
       "oracle-autonomous-ai-database-sso-token-bypass-77f3b4"
-    ]
-  },
-  {
-    "slug": "lm-studio-schema-injection-enables-remote-code-exe-d8568886",
-    "title": "LM Studio Schema Injection Enables Remote Code Execution",
-    "summary": "A schema code injection flaw in LM Studio’s MCP Tool permits remote attackers to execute arbitrary code without authentication. The vulnerability, CVE-2026-133995, carries a CVSS score of 9.8, classifying it as critical and enabling unauthenticated remote code execution. LM Studio has released a patch; administrators should apply the update immediately and restrict schema modification privileges to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1121/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-133995"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "lm-studio-schema-injection-enables-remote-code-exe",
-      "article-d8568886",
-      "d8568886",
-      "lm-studio-schema-injection-enables-remote-code-exe-77f3b4",
-      "lm-studio-schema-injection-enables-remote-code-execution"
     ]
   }
 ];
