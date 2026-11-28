@@ -145,7 +145,11 @@ export function CvssVectorDialog({
             <p className="mt-1 font-mono text-xs text-muted">
               {cve}
               {metrics?.metricSource
-                ? ` · ${metrics.metricType === 'Primary' ? 'NIST NVD' : `CNA (${metrics.metricSource})`}`
+                ? metrics.metricType === 'Primary'
+                  ? ' · NIST NVD'
+                  : /^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(metrics.metricSource)
+                    ? ' · CNA (CVE Program)'
+                    : ` · CNA (${metrics.metricSource})`
                 : ' · NIST NVD Telemetry'}
             </p>
           </div>

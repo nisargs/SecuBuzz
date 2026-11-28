@@ -162,6 +162,12 @@ function extractCvesFromText(text: string): string[] {
   return matches ? Array.from(new Set(matches.map(c => c.toUpperCase()))) : [];
 }
 
+function normalizeCategory(cat: string = ''): string {
+  const upper = (cat || '').toUpperCase().trim();
+  if (upper === 'NATION STATE' || upper === 'NATION_STATE') return 'NATION_STATE';
+  return cat || 'General';
+}
+
 function formatD1Article(r: any): ArticleItem {
   const cleanTitle = normalizeCveHyphens(r.title || '');
   const cleanSummary = normalizeCveHyphens(r.summary || '');
@@ -177,7 +183,7 @@ function formatD1Article(r: any): ArticleItem {
     title: cleanTitle,
     headline: cleanTitle,
     summary: cleanSummary,
-    category: r.category,
+    category: normalizeCategory(r.category),
     severity: r.severity,
     source: r.source,
     sourceName: r.source,
@@ -298,7 +304,7 @@ function deduplicateFeed(articles: any[]): ArticleItem[] {
       new Set([...existingCves, ...extractCvesFromText(allSearchText)])
     );
 
-    let category = art.category || 'General';
+    let category = normalizeCategory(art.category || 'General');
     if (cves.length > 0) {
       if (category === 'General' || !category) category = 'CVE';
       const hasCveInText = cves.some(c => cleanTitle.includes(c) || summary.includes(c));
@@ -397,6 +403,127 @@ async function getKevAdvisories(full: boolean = true): Promise<KevVulnerability[
   return full
     ? (cachedAllKev.length > 0 ? cachedAllKev : SEED_KEV_ADVISORIES)
     : (cachedRecentKev.length > 0 ? cachedRecentKev : SEED_KEV_ADVISORIES);
+}
+
+let cachedGithubAdvisories: any[] = [];
+let cachedGithubTime = 0;
+
+function formatGhEcosystem(ecosystem: string = ''): string {
+  const lower = ecosystem.toLowerCase();
+  if (!lower) return 'Open Source';
+  if (lower === 'go') return 'Go';
+  if (lower === 'npm') return 'npm';
+  if (lower === 'pypi') return 'Python (PyPI)';
+  if (lower === 'maven') return 'Java (Maven)';
+  if (lower === 'rubygems') return 'RubyGems';
+  if (lower === 'nuget') return '.NET (NuGet)';
+  if (lower === 'rust' || lower === 'cargo') return 'Rust (Cargo)';
+  if (lower === 'packagist') return 'PHP (Packagist)';
+  return ecosystem.charAt(0).toUpperCase() + ecosystem.slice(1);
+}
+
+function formatGhProduct(product: string = ''): string {
+  if (!product) return 'Software System';
+  if (product.startsWith('github.com/') || product.startsWith('gitlab.com/')) {
+    const parts = product.split('/');
+    if (parts.length >= 3) {
+      const version = parts[3] ? ` (${parts[3]})` : '';
+      return `${parts[2]}${version} · ${parts[1]}`;
+    }
+  }
+  return product;
+}
+
+function cleanGhDescription(rawDesc: string = '', fallback: string = ''): string {
+  let text = (rawDesc || fallback || '').trim();
+  if (!text) return '';
+  text = text.replace(/```[\s\S]*?```/g, '');
+  const summaryMatch = text.match(/(?:^|\n)#+\s*Summary\s*\n+([\s\S]*?)(?=\n#+|$)/i);
+  if (summaryMatch && summaryMatch[1].trim().length > 30) text = summaryMatch[1];
+  text = text
+    .replace(/^#+\s+.*$/gm, '')
+    .replace(/\[([^\]]+)\]\([^\)]+\)/g, '$1')
+    .replace(/https?:\/\/\S+/g, '')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*]+)\*/g, '$1')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (text.length < 20 && fallback) text = fallback.trim();
+  if (text.length > 400) {
+    const spaceIdx = text.slice(0, 400).lastIndexOf(' ');
+    text = spaceIdx > 80 ? `${text.slice(0, spaceIdx)}...` : `${text.slice(0, 400)}...`;
+  }
+  return text;
+}
+
+async function getGithubAdvisories(cisaList: KevVulnerability[] = []): Promise<any[]> {
+  const now = Date.now();
+  const cisaSet = new Set(
+    cisaList.map((k) => (k.cveID || (k as any).cve || '').toUpperCase()).filter(Boolean)
+  );
+  if (cachedGithubAdvisories.length > 0 && now - cachedGithubTime < 30 * 60 * 1000) {
+    return cachedGithubAdvisories.filter((g) => !cisaSet.has((g.cve || '').toUpperCase()));
+  }
+  try {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 10000);
+    const res = await fetch('https://api.github.com/advisories?per_page=50', {
+      signal: controller.signal,
+      headers: {
+        'Accept': 'application/vnd.github+json',
+        'User-Agent': 'SecuBuzz/1.0 (+https://secubuzz.com)',
+      },
+      cf: { cacheTtl: 1800, cacheEverything: true },
+    });
+    clearTimeout(timeoutId);
+    if (res.ok) {
+      const rawList: any = await res.json();
+      if (Array.isArray(rawList) && rawList.length > 0) {
+        const mapped = rawList.map((item: any) => {
+          const firstVuln = item.vulnerabilities?.[0];
+          const formattedPkg = formatGhProduct(firstVuln?.package?.name || 'Open Source Package');
+          const ecosystem = formatGhEcosystem(firstVuln?.package?.ecosystem || '');
+          const firstPatched = firstVuln?.first_patched_version;
+          const rawSev = (item.severity || '').toUpperCase();
+          const severity = rawSev === 'CRITICAL' ? 'Critical' : rawSev === 'HIGH' ? 'High' : rawSev === 'LOW' ? 'Low' : 'Medium';
+          const cve = item.cve_id || item.ghsa_id;
+          return {
+            cve,
+            cveID: cve,
+            slug: String(cve).toLowerCase(),
+            vendor: ecosystem,
+            product: formattedPkg,
+            name: item.summary || cve,
+            dateAdded: item.published_at ? item.published_at.split('T')[0] : '',
+            dueDate: '',
+            cvss: item.cvss_severities?.cvss_v4?.score || item.cvss_severities?.cvss_v3?.score,
+            severity,
+            cwe: (item.cwes?.[0]?.cwe_id || '—').replace(/^CWE:\s*/i, ''),
+            ransomware: false,
+            description: cleanGhDescription(item.description, item.summary),
+            requiredAction: firstPatched
+              ? `Upgrade ${formattedPkg} to version ${firstPatched} or later.`
+              : 'No patched release available yet. Check advisory mitigations and workarounds.',
+            references: [
+              { label: 'GitHub Advisory', url: item.html_url },
+              ...(item.cve_id ? [{ label: 'NVD CVE entry', url: `https://nvd.nist.gov/vuln/detail/${item.cve_id}` }] : []),
+            ],
+            source: 'GITHUB',
+          };
+        });
+        cachedGithubAdvisories = mapped;
+        cachedGithubTime = now;
+        return mapped.filter((g) => !cisaSet.has((g.cve || '').toUpperCase()));
+      }
+    }
+  } catch (err) {
+    console.warn('Failed to fetch live GitHub Advisories:', err);
+  }
+  cachedGithubTime = now - 25 * 60 * 1000;
+  const fallback = cachedGithubAdvisories.length > 0 ? cachedGithubAdvisories : (GITHUB_ADVISORIES as any[]);
+  return fallback.filter((g) => !cisaSet.has((g.cve || g.cveID || '').toUpperCase()));
 }
 
 export interface VendorHealthTelemetry {
@@ -855,6 +982,23 @@ async function getCveMetrics(cve: string) {
         v40List[0];
       const best = metricEntry?.cvssData;
       if (best) {
+        let resolvedSource: string | undefined = metricEntry.source;
+        if (resolvedSource && /^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(resolvedSource)) {
+          try {
+            const mitreRes = await fetch(`https://cveawg.mitre.org/api/cve/${cve}`, {
+              headers: { 'User-Agent': 'SecuBuzz/1.0 (+https://secubuzz.com)' },
+            });
+            if (mitreRes.ok) {
+              const mitreJson: any = await mitreRes.json();
+              const shortName =
+                mitreJson?.cveMetadata?.assignerShortName ||
+                mitreJson?.containers?.cna?.providerMetadata?.shortName;
+              if (shortName) resolvedSource = shortName;
+            }
+          } catch {
+            // Keep raw source if MITRE lookup fails
+          }
+        }
         const result = {
           cve,
           vectorString: best.vectorString,
@@ -865,16 +1009,16 @@ async function getCveMetrics(cve: string) {
           baseSeverity: best.baseSeverity,
           impactScore: metricEntry.impactScore,
           exploitabilityScore: metricEntry.exploitabilityScore,
-          metricSource: metricEntry.source,
+          metricSource: resolvedSource,
           metricType: metricEntry.type,
           attackVector: best.attackVector,
           attackComplexity: best.attackComplexity,
           privilegesRequired: best.privilegesRequired,
           userInteraction: best.userInteraction,
           scope: best.scope,
-          confidentialityImpact: best.confidentialityImpact,
-          integrityImpact: best.integrityImpact,
-          availabilityImpact: best.availabilityImpact,
+          confidentialityImpact: best.confidentialityImpact || best.vulnConfidentialityImpact,
+          integrityImpact: best.integrityImpact || best.vulnIntegrityImpact,
+          availabilityImpact: best.availabilityImpact || best.vulnAvailabilityImpact,
           cachedAt: now,
         };
         cveMetricsCache.set(cve, result);
@@ -1140,8 +1284,8 @@ export default {
         });
       }
 
-      // Public Support Redirect (/support) -> Records click telemetry in D1 and redirects to Stripe
-      if (url.pathname === '/support' || url.pathname === '/support/') {
+      // Public Support Redirect (/support or /go/support) -> Records click telemetry in D1 and redirects to Stripe
+      if (url.pathname === '/support' || url.pathname === '/support/' || url.pathname === '/go/support' || url.pathname === '/go/support/') {
         const source = (url.searchParams.get('src') || url.searchParams.get('source') || 'direct').slice(0, 64);
         const country = request.headers.get('cf-ipcountry') || 'XX';
         const referer = (request.headers.get('Referer') || '').slice(0, 255);
@@ -1639,11 +1783,12 @@ export default {
         });
       }
 
-      // API: Advisories JSON (Full CISA KEV catalog by default)
+      // API: Advisories JSON (Full CISA KEV catalog + live GitHub Security Advisories)
       if (url.pathname === '/api/advisories') {
         const all = url.searchParams.get('all') !== 'false';
         const cisa = await getKevAdvisories(all);
-        const advisories = [...cisa, ...GITHUB_ADVISORIES];
+        const github = await getGithubAdvisories(cisa);
+        const advisories = [...cisa, ...github];
         return jsonResponse({
           success: true,
           count: advisories.length,
@@ -1733,16 +1878,36 @@ export default {
               )
               .slice(0, 50);
           } else {
-            const term = `%${q}%`;
-            const altTerm = q.includes('-') ? `%${q.replace(/-/g, '\u2011')}%` : term;
-            const { results } = await env.DB.prepare(
-              `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
-               FROM articles
-               WHERE title LIKE ? OR summary LIKE ? OR cves_json LIKE ? OR title LIKE ? OR summary LIKE ?
-               ORDER BY published_at DESC
-               LIMIT 50;`
-            ).bind(term, term, term, altTerm, altTerm).all();
-            rows = results || [];
+            const lowerQ = q.toLowerCase();
+            const queryTerms = lowerQ === 'switzerland'
+              ? ['switzerland', 'swiss']
+              : lowerQ === 'swiss'
+                ? ['swiss', 'switzerland']
+                : [q];
+
+            if (queryTerms.length > 1) {
+              const clauses = queryTerms.map(() => '(title LIKE ? OR summary LIKE ?)').join(' OR ');
+              const binds = queryTerms.flatMap((t) => [`%${t}%`, `%${t}%`]);
+              const { results } = await env.DB.prepare(
+                `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
+                 FROM articles
+                 WHERE ${clauses}
+                 ORDER BY published_at DESC
+                 LIMIT 50;`
+              ).bind(...binds).all();
+              rows = results || [];
+            } else {
+              const term = `%${q}%`;
+              const altTerm = q.includes('-') ? `%${q.replace(/-/g, '\u2011')}%` : term;
+              const { results } = await env.DB.prepare(
+                `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
+                 FROM articles
+                 WHERE title LIKE ? OR summary LIKE ? OR cves_json LIKE ? OR title LIKE ? OR summary LIKE ?
+                 ORDER BY published_at DESC
+                 LIMIT 50;`
+              ).bind(term, term, term, altTerm, altTerm).all();
+              rows = results || [];
+            }
           }
 
           const formatted = rows.map(formatD1Article);
@@ -1757,11 +1922,12 @@ export default {
           // Graceful fallback to filtering in-memory active feed
           const articles = await getArticles();
           const cleanQ = normalizeHyphens(q).toLowerCase();
+          const terms = cleanQ === 'switzerland' ? ['switzerland', 'swiss'] : cleanQ === 'swiss' ? ['swiss', 'switzerland'] : [cleanQ];
           const fallbackMatches = articles.filter((a) => {
             const headline = normalizeHyphens(a.headline || a.title || '').toLowerCase();
             const summary = normalizeHyphens(a.summary || '').toLowerCase();
             const cves = (a.cves || []).map((c: string) => normalizeHyphens(c).toLowerCase());
-            return headline.includes(cleanQ) || summary.includes(cleanQ) || cves.some((c: string) => c.includes(cleanQ));
+            return terms.some((t) => headline.includes(t) || summary.includes(t) || cves.some((c: string) => c.includes(t)));
           });
           return jsonResponse({ count: fallbackMatches.length, results: fallbackMatches.slice(0, 50) }, 200, {
             'Cache-Control': 'public, max-age=300',
@@ -1947,7 +2113,8 @@ export default {
             : Promise.resolve([])
         ]);
         const articles = d1Articles.length > 0 ? (d1Articles as any[]) : await getArticles();
-        const advisories = [...cisa, ...(GITHUB_ADVISORIES as any)];
+        const github = await getGithubAdvisories(cisa);
+        const advisories = [...cisa, ...github];
         const sitemapXml = generateSitemapXml(articles, advisories);
         cachedSitemapXml = sitemapXml;
         cachedSitemapTime = now;
@@ -2517,7 +2684,8 @@ export default {
         if (assetRes.status === 200 && finalContentType.includes('text/html')) {
           const rawHtml = await assetRes.text();
           const [articles, cisaAdv] = await Promise.all([getArticles(), getKevAdvisories()]);
-          const advisories = [...cisaAdv, ...GITHUB_ADVISORIES];
+          const githubAdv = await getGithubAdvisories(cisaAdv);
+          const advisories = [...cisaAdv, ...githubAdv];
 
           let articleListForMeta = articles;
           let isArchivedMatch = false;

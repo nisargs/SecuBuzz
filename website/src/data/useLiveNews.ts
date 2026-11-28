@@ -16,12 +16,12 @@ export function normalizeCveText(text: string): string {
 }
 
 export function mapCategory(cat: string = ''): NewsCategory {
-  const upper = cat.toUpperCase();
+  const upper = cat.toUpperCase().trim();
   if (upper === 'CVE') return 'CVE';
   if (upper === 'VULNERABILITY') return 'Vulnerability';
   if (upper === 'BREACH') return 'Breach';
   if (upper === 'RANSOMWARE') return 'Ransomware';
-  if (upper === 'NATION_STATE') return 'Nation State';
+  if (upper === 'NATION_STATE' || upper === 'NATION STATE') return 'Nation State';
   return 'General';
 }
 
@@ -182,8 +182,13 @@ function reconcileLiveFeed(liveFeed: NewsBrief[], baseNews: NewsBrief[]): NewsBr
     };
   });
 
-  // Preserve any baseNews items that might not have reached R2 yet
+  // Only preserve baseNews items still inside the live feed's active window (prevents stale snapshot inflation)
+  const liveTimes = liveFeed.map((r) => Date.parse(r.publishedAt || '') || 0).filter((t) => t > 0);
+  const minLiveTime = liveTimes.length > 0 ? Math.min(...liveTimes) : 0;
+
   for (const b of baseNews) {
+    const bTime = Date.parse(b.publishedAt || '') || 0;
+    if (minLiveTime > 0 && bTime < minLiveTime) continue;
     const exists = reconciled.some(r =>
       r.sourceUrl && b.sourceUrl && r.sourceUrl.toLowerCase() === b.sourceUrl.toLowerCase()
     );

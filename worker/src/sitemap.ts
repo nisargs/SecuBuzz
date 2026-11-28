@@ -72,6 +72,15 @@ export function escapeHtml(s: string = ''): string {
     .replace(/'/g, '&#39;');
 }
 
+function truncateAtWord(text: string = '', maxLen: number): string {
+  const clean = (text || '').trim();
+  if (clean.length <= maxLen) return clean;
+  const slice = clean.slice(0, maxLen);
+  const lastSpace = slice.lastIndexOf(' ');
+  const cut = lastSpace >= Math.floor(maxLen * 0.5) ? slice.slice(0, lastSpace) : slice;
+  return cut.replace(/[,;:\s—-]+$/, '').trim();
+}
+
 function renderPrerenderedBody(
   pathname: string,
   article?: ArticleItem,
@@ -721,12 +730,12 @@ export function injectMetaTags(
       const artTitle = matchedArticle.headline || matchedArticle.title || 'Security Brief';
       const sevTag = matchedArticle.severity ? `[${matchedArticle.severity}] ` : '';
       const rawTitle = `${sevTag}${artTitle}`;
-      title = rawTitle.length <= 50 ? `${rawTitle} | SecuBuzz` : `${rawTitle.slice(0, 50).trim()}… | SecuBuzz`;
+      title = rawTitle.length <= 50 ? `${rawTitle} | SecuBuzz` : `${truncateAtWord(rawTitle, 50)}… | SecuBuzz`;
       const fullSummary = matchedArticle.summary || description;
       const srcLabel = matchedArticle.sourceName || matchedArticle.source || 'SecuBuzz';
       const briefPrefix = `[60-Word Brief · ${srcLabel}] `;
       description = briefPrefix.length + fullSummary.length > 158
-        ? `${briefPrefix}${fullSummary.slice(0, Math.max(60, 155 - briefPrefix.length)).replace(/[,;:\s]+$/, '')}…`
+        ? `${briefPrefix}${truncateAtWord(fullSummary, Math.max(60, 155 - briefPrefix.length))}…`
         : `${briefPrefix}${fullSummary}`;
       ogType = 'article';
       jsonLdObj = {

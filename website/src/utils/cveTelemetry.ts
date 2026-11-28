@@ -104,6 +104,21 @@ export async function fetchCveMetrics(cve: string): Promise<CvssMetrics | null> 
         v40List[0];
       const best = metricEntry?.cvssData;
       if (best) {
+        let resolvedSource: string | undefined = metricEntry.source;
+        if (resolvedSource && /^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(resolvedSource)) {
+          try {
+            const mitreRes = await fetch(`https://cveawg.mitre.org/api/cve/${cleanCve}`);
+            if (mitreRes.ok) {
+              const mitreJson: any = await mitreRes.json();
+              const shortName =
+                mitreJson?.cveMetadata?.assignerShortName ||
+                mitreJson?.containers?.cna?.providerMetadata?.shortName;
+              if (shortName) resolvedSource = shortName;
+            }
+          } catch {
+            // Keep raw source if MITRE lookup fails
+          }
+        }
         return {
           vectorString: best.vectorString,
           version: best.version,
@@ -113,16 +128,16 @@ export async function fetchCveMetrics(cve: string): Promise<CvssMetrics | null> 
           baseSeverity: best.baseSeverity,
           impactScore: metricEntry.impactScore,
           exploitabilityScore: metricEntry.exploitabilityScore,
-          metricSource: metricEntry.source,
+          metricSource: resolvedSource,
           metricType: metricEntry.type,
           attackVector: best.attackVector,
           attackComplexity: best.attackComplexity,
           privilegesRequired: best.privilegesRequired,
           userInteraction: best.userInteraction,
           scope: best.scope,
-          confidentialityImpact: best.confidentialityImpact,
-          integrityImpact: best.integrityImpact,
-          availabilityImpact: best.availabilityImpact,
+          confidentialityImpact: best.confidentialityImpact || best.vulnConfidentialityImpact,
+          integrityImpact: best.integrityImpact || best.vulnIntegrityImpact,
+          availabilityImpact: best.availabilityImpact || best.vulnAvailabilityImpact,
         };
       }
     }

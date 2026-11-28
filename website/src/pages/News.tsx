@@ -20,10 +20,14 @@ const PAGE_SIZE = 20;
 function matchesNewsQuery(b: NewsBrief, rawQuery: string): boolean {
   const q = normalizeHyphens(rawQuery).trim().toLowerCase();
   if (!q) return true;
-  return (
-    normalizeHyphens(b.title).toLowerCase().includes(q) ||
-    normalizeHyphens(b.summary).toLowerCase().includes(q) ||
-    b.cves.some((c) => normalizeHyphens(c).toLowerCase().includes(q))
+  const terms = q === 'switzerland' ? ['switzerland', 'swiss'] : q === 'swiss' ? ['swiss', 'switzerland'] : [q];
+  const title = normalizeHyphens(b.title).toLowerCase();
+  const summary = normalizeHyphens(b.summary).toLowerCase();
+  return terms.some(
+    (t) =>
+      title.includes(t) ||
+      summary.includes(t) ||
+      b.cves.some((c) => normalizeHyphens(c).toLowerCase().includes(t))
   );
 }
 
@@ -207,6 +211,7 @@ export function News() {
 
   const sourceCounts = useMemo(() => {
     const candidateNews = news.filter((b) => {
+      if (stackFilterActive && !myStack.matchesBrief(b)) return false;
       if (filter !== 'All' && b.category !== filter) return false;
       if (severityFilter !== 'ALL' && b.severity !== severityFilter) return false;
       if (vendorFilter !== 'ALL' && getVendorFromSource(b.source) !== vendorFilter) return false;
@@ -226,7 +231,7 @@ export function News() {
       }
     }
     return counts;
-  }, [news, filter, severityFilter, vendorFilter, query]);
+  }, [news, filter, severityFilter, vendorFilter, stackFilterActive, myStack, query]);
 
   const vendorCounts = useMemo(() => {
     const candidateNews = news.filter((b) => {

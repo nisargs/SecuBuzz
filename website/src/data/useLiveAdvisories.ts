@@ -95,15 +95,19 @@ export function useLiveAdvisories(): { advisories: Advisory[]; loading: boolean 
         .then((data: any) => {
           if (data && Array.isArray(data.advisories) && data.advisories.length >= 1000) {
             const transformed = transformKev(data.advisories);
-            const liveCveSet = new Set(transformed.map(a => a.cve.toUpperCase()));
-            const missingBundled = initialAdvisories.filter(a => !liveCveSet.has(a.cve.toUpperCase()));
-            const combined = [...transformed, ...missingBundled].sort((a, b) => {
+            const seen = new Set<string>();
+            const deduped = transformed.filter((a) => {
+              const key = a.cve.toUpperCase();
+              if (seen.has(key)) return false;
+              seen.add(key);
+              return true;
+            }).sort((a, b) => {
               const timeA = Date.parse(a.dateAdded) || 0;
               const timeB = Date.parse(b.dateAdded) || 0;
               return timeB - timeA;
             });
-            cachedAdvisories = combined;
-            listeners.forEach(cb => cb(combined));
+            cachedAdvisories = deduped;
+            listeners.forEach(cb => cb(deduped));
           }
         })
         .catch(err => {

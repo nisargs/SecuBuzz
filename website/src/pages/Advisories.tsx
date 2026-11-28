@@ -213,6 +213,7 @@ export function Advisories() {
   const sourceCandidates = useMemo(() => {
     const q = query.trim().toLowerCase();
     return advisories.filter((a) => {
+      if (stackFilterActive && !myStack.matchesAdvisory(a)) return false;
       if (dueThisWeekOnly) {
         if (!a.dueDate || !/^\d{4}-\d{2}-\d{2}$/.test(a.dueDate)) return false;
         const d = daysUntil(a.dueDate);
@@ -227,7 +228,7 @@ export function Advisories() {
         (v || '').toLowerCase().includes(q)
       );
     });
-  }, [advisories, vendorFilter, dueThisWeekOnly, query, severityFilter]);
+  }, [advisories, vendorFilter, dueThisWeekOnly, query, severityFilter, stackFilterActive, myStack]);
 
   const sourceCounts = useMemo(() => {
     return {

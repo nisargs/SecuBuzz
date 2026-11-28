@@ -11,8 +11,23 @@ const PLAY_STORE_TRACKED_URL = '/go/play?src=floating_toast';
 
 export function FloatingAppToast() {
   const [visible, setVisible] = useState(false);
+  const [nearBottom, setNearBottom] = useState(false);
   const [showQrModal, setShowQrModal] = useState(false);
   const location = useLocation();
+
+  useEffect(() => {
+    const checkNearBottom = () => {
+      const distFromBottom = document.documentElement.scrollHeight - (window.scrollY + window.innerHeight);
+      setNearBottom(distFromBottom < 360);
+    };
+    checkNearBottom();
+    window.addEventListener('scroll', checkNearBottom, { passive: true });
+    window.addEventListener('resize', checkNearBottom, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', checkNearBottom);
+      window.removeEventListener('resize', checkNearBottom);
+    };
+  }, [location.pathname]);
 
   useEffect(() => {
     // Suppress on dedicated download page
@@ -78,7 +93,7 @@ export function FloatingAppToast() {
         className="fixed bottom-5 right-4 sm:right-6 z-40 hidden sm:flex flex-col items-end pointer-events-none"
       >
         <AnimatePresence>
-          {visible && (
+          {visible && !nearBottom && (
             <motion.div
               initial={{ opacity: 0, scale: 0.94, y: 14 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
