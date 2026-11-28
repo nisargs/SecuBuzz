@@ -31,10 +31,13 @@ export function Advisories() {
   const [sort, setSort] = useState<SortKey>('added');
   const [page, setPage] = useState(1);
   const [stackFilterActive, setStackFilterActive] = useState<boolean>(() => {
-    if (urlStack) return true;
     try {
-      const saved = localStorage.getItem('secubuzz_advisories_stack_filter_active_v1');
-      return saved === 'true';
+      const vendors = JSON.parse(localStorage.getItem('secubuzz_my_stack_vendors_v1') || '[]');
+      const cves = JSON.parse(localStorage.getItem('secubuzz_cve_watchlist_v1') || '[]');
+      const hasStack = (Array.isArray(vendors) && vendors.length > 0) || (Array.isArray(cves) && cves.length > 0);
+      if (!hasStack) return false;
+      if (urlStack) return true;
+      return localStorage.getItem('secubuzz_advisories_stack_filter_active_v1') === 'true';
     } catch {
       return false;
     }
@@ -53,17 +56,28 @@ export function Advisories() {
   }, [stackFilterActive]);
 
   useEffect(() => {
+    if (!myStack.hasConfiguredStack && stackFilterActive) {
+      setStackFilterActive(false);
+    }
+  }, [myStack.hasConfiguredStack, stackFilterActive]);
+
+  useEffect(() => {
     const v = searchParams.get('vendor');
     if (v) {
       setVendorFilter(v);
       setPage(1);
     }
     if (searchParams.get('stack') === '1') {
-      setStackFilterActive(true);
-      setSourceFilter('ALL');
-      setPage(1);
+      if (myStack.hasConfiguredStack) {
+        setStackFilterActive(true);
+        setSourceFilter('ALL');
+        setPage(1);
+      } else {
+        setStackFilterActive(false);
+        setIsMobileStackOpen(true);
+      }
     }
-  }, [searchParams]);
+  }, [searchParams, myStack.hasConfiguredStack]);
 
   const handleToggleWatchCve = useCallback((cve: string) => {
     const isPinned = myStack.isWatchingCve(cve);
@@ -213,7 +227,6 @@ export function Advisories() {
   const sourceCandidates = useMemo(() => {
     const q = query.trim().toLowerCase();
     return advisories.filter((a) => {
-      if (stackFilterActive && !myStack.matchesAdvisory(a)) return false;
       if (dueThisWeekOnly) {
         if (!a.dueDate || !/^\d{4}-\d{2}-\d{2}$/.test(a.dueDate)) return false;
         const d = daysUntil(a.dueDate);
@@ -228,7 +241,7 @@ export function Advisories() {
         (v || '').toLowerCase().includes(q)
       );
     });
-  }, [advisories, vendorFilter, dueThisWeekOnly, query, severityFilter, stackFilterActive, myStack]);
+  }, [advisories, vendorFilter, dueThisWeekOnly, query, severityFilter]);
 
   const sourceCounts = useMemo(() => {
     return {
@@ -579,6 +592,10 @@ export function Advisories() {
               <button
                 type="button"
                 onClick={() => {
+                  if (!myStack.hasConfiguredStack) {
+                    setIsMobileStackOpen(true);
+                    return;
+                  }
                   setSourceFilter('ALL');
                   setStackFilterActive(!stackFilterActive);
                   setPage(1);

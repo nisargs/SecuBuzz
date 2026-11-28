@@ -64,7 +64,10 @@ export function News() {
   const [stackFilterActive, setStackFilterActive] = useState<boolean>(() => {
     try {
       const saved = localStorage.getItem('secubuzz_news_stack_filter_active_v1');
-      return saved === 'true';
+      if (saved !== 'true') return false;
+      const vendors = JSON.parse(localStorage.getItem('secubuzz_my_stack_vendors_v1') || '[]');
+      const cves = JSON.parse(localStorage.getItem('secubuzz_cve_watchlist_v1') || '[]');
+      return (Array.isArray(vendors) && vendors.length > 0) || (Array.isArray(cves) && cves.length > 0);
     } catch {
       return false;
     }
@@ -211,7 +214,6 @@ export function News() {
 
   const sourceCounts = useMemo(() => {
     const candidateNews = news.filter((b) => {
-      if (stackFilterActive && !myStack.matchesBrief(b)) return false;
       if (filter !== 'All' && b.category !== filter) return false;
       if (severityFilter !== 'ALL' && b.severity !== severityFilter) return false;
       if (vendorFilter !== 'ALL' && getVendorFromSource(b.source) !== vendorFilter) return false;
@@ -231,7 +233,7 @@ export function News() {
       }
     }
     return counts;
-  }, [news, filter, severityFilter, vendorFilter, stackFilterActive, myStack, query]);
+  }, [news, filter, severityFilter, vendorFilter, query]);
 
   const vendorCounts = useMemo(() => {
     const candidateNews = news.filter((b) => {
