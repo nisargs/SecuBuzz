@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "title": "College Board Breach Revealed by Unauthorized Password Changes",
+    "headline": "College Board Breach Revealed by Unauthorized Password Changes",
+    "summary": "College Board confirmed a breach after students reported unauthorized password changes during Thanksgiving, showing threat actors accessed registration and aid systems. Weak authentication controls were exploited, enabling credential manipulation and risking exposure of financial data, though no exfiltration was detected. College Board issued a password reset policy, notified users, and is conducting a forensic investigation while urging multi-factor authentication.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-11-28T17:45:59.000Z",
+    "ingestedAt": "2026-11-28T17:47:03.704Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
     "title": "Q-Dir, DesktopOK Utilities Compromise Deploys Python RAT",
@@ -8302,22 +8318,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1121/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1119/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1119/",
-    "title": "LM Studio Authentication Bypass Vulnerability Exposed",
-    "headline": "LM Studio Authentication Bypass Vulnerability Exposed",
-    "summary": "A remote authentication bypass flaw in LM Studio allows attackers to access systems without credentials, as reported in the ZDI-26-1119 advisory. The vulnerability, assigned CVE-2026-133992, carries a CVSS score of 8.1, indicating high-risk exploitation potential and no authentication requirement. Administrators should apply the vendor-issued patch or upgrade to the latest LM Studio version to mitigate the bypass.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T03:43:20.299Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1119/",
     "additionalSources": []
   }
 ]

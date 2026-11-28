@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "college-board-breach-revealed-by-unauthorized-pass-314640b3",
+    "title": "College Board Breach Revealed by Unauthorized Password Changes",
+    "summary": "College Board confirmed a breach after students reported unauthorized password changes during Thanksgiving, showing threat actors accessed registration and aid systems. Weak authentication controls were exploited, enabling credential manipulation and risking exposure of financial data, though no exfiltration was detected. College Board issued a password reset policy, notified users, and is conducting a forensic investigation while urging multi-factor authentication.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "publishedAt": "2026-11-28T17:45:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "college-board-breach-revealed-by-unauthorized-pass",
+      "article-314640b3",
+      "314640b3",
+      "college-board-breach-revealed-by-unauthorized-pass-9b8cb0",
+      "college-board-breach-revealed-by-unauthorized-password-chang"
+    ]
+  },
+  {
     "slug": "q-dir-desktopok-utilities-compromise-deploys-pytho-3b4b663a",
     "title": "Q-Dir, DesktopOK Utilities Compromise Deploys Python RAT",
     "summary": "Distributors of Q-Dir and DesktopOK Windows utilities were compromised, enabling attackers to deliver trojanized installers embedding a Python-based remote access trojan. The supply-chain breach injects malicious code during installation, giving the RAT credential-stealing, keystroke-logging, and persistence capabilities. Users should verify installer checksums, download only from official sites, apply vendor updates, and enforce application whitelisting to mitigate.",
@@ -9571,27 +9590,6 @@ export const news: NewsBrief[] = [
       "d8568886",
       "lm-studio-schema-injection-enables-remote-code-exe-77f3b4",
       "lm-studio-schema-injection-enables-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "lm-studio-authentication-bypass-vulnerability-expo-afe7f654",
-    "title": "LM Studio Authentication Bypass Vulnerability Exposed",
-    "summary": "A remote authentication bypass flaw in LM Studio allows attackers to access systems without credentials, as reported in the ZDI-26-1119 advisory. The vulnerability, assigned CVE-2026-133992, carries a CVSS score of 8.1, indicating high-risk exploitation potential and no authentication requirement. Administrators should apply the vendor-issued patch or upgrade to the latest LM Studio version to mitigate the bypass.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1119/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-133992"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "lm-studio-authentication-bypass-vulnerability-expo",
-      "article-afe7f654",
-      "afe7f654",
-      "lm-studio-authentication-bypass-vulnerability-expo-77f3b1",
-      "lm-studio-authentication-bypass-vulnerability-exposed"
     ]
   }
 ];
