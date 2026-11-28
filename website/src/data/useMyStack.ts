@@ -96,6 +96,42 @@ export function useMyStack() {
     }
   }, [watchedCves]);
 
+  // Keep My Stack & CVE Watchlist synced live across open browser tabs
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === null) {
+        setSelectedVendors([]);
+        setWatchedCves([]);
+        return;
+      }
+      if (e.key === VENDORS_STORAGE_KEY) {
+        try {
+          const next = e.newValue ? JSON.parse(e.newValue) : [];
+          if (Array.isArray(next)) {
+            setSelectedVendors((prev) =>
+              JSON.stringify(prev) === JSON.stringify(next) ? prev : next
+            );
+          }
+        } catch {
+          // Ignore malformed storage data
+        }
+      } else if (e.key === CVES_STORAGE_KEY) {
+        try {
+          const next = e.newValue ? JSON.parse(e.newValue) : [];
+          if (Array.isArray(next)) {
+            setWatchedCves((prev) =>
+              JSON.stringify(prev) === JSON.stringify(next) ? prev : next
+            );
+          }
+        } catch {
+          // Ignore malformed storage data
+        }
+      }
+    };
+    window.addEventListener('storage', onStorage);
+    return () => window.removeEventListener('storage', onStorage);
+  }, []);
+
   const toggleVendor = useCallback((vendorName: string) => {
     const trimmed = vendorName.trim();
     if (!trimmed) return;

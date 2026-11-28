@@ -589,26 +589,36 @@ export function Advisories() {
                 All Sources ({sourceCounts.all})
               </button>
 
-              <button
-                type="button"
-                onClick={() => {
-                  if (!myStack.hasConfiguredStack) {
-                    setIsMobileStackOpen(true);
-                    return;
-                  }
-                  setSourceFilter('ALL');
-                  setStackFilterActive(!stackFilterActive);
-                  setPage(1);
-                }}
-                className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
-                  stackFilterActive
-                    ? 'bg-accent/20 font-medium text-accent border border-accent/60'
-                    : 'text-muted hover:text-accent hover:bg-surface border border-line'
-                }`}
-                title="Filter to advisories matching your monitored enterprise stack & watched CVEs">
-                <span>My Stack</span>
-                <span className="font-mono text-[10px] opacity-80">({stackMatchCount})</span>
-              </button>
+              <div className="inline-flex items-center rounded border border-line bg-surface/50 p-0.5 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (!myStack.hasConfiguredStack) {
+                      setIsMobileStackOpen(true);
+                      return;
+                    }
+                    setSourceFilter('ALL');
+                    setStackFilterActive(!stackFilterActive);
+                    setPage(1);
+                  }}
+                  className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-xs transition-colors duration-150 ease-out cursor-pointer ${
+                    stackFilterActive
+                      ? 'bg-accent/20 font-medium text-accent border border-accent/60'
+                      : 'text-muted hover:text-accent border border-transparent'
+                  }`}
+                  title="Filter to advisories matching your monitored enterprise stack & watched CVEs">
+                  <span>My Stack</span>
+                  <span className="font-mono text-[10px] opacity-80">({stackMatchCount})</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setIsMobileStackOpen(true)}
+                  className="px-1 py-0.5 text-muted hover:text-accent transition-colors cursor-pointer"
+                  aria-label="Edit My Stack and CVE Watchlist"
+                  title="Edit My Stack & CVE Watchlist">
+                  <SlidersHorizontal className="h-3 w-3" />
+                </button>
+              </div>
 
               <button
                 type="button"
