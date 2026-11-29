@@ -130,3 +130,18 @@ CREATE TABLE IF NOT EXISTS modal_opens (
 );
 
 CREATE INDEX IF NOT EXISTS idx_modal_opens_date ON modal_opens(opened_at);
+
+-- Tracking of CyberTreat merchandise clicks
+CREATE TABLE IF NOT EXISTS merch_clicks (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  visitor_id TEXT,
+  source TEXT NOT NULL,
+  is_repeat INTEGER DEFAULT 0,
+  country TEXT,
+  referer TEXT,
+  user_agent TEXT,
+  clicked_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_merch_clicks_date ON merch_clicks(clicked_at);
+CREATE INDEX IF NOT EXISTS idx_merch_clicks_source ON merch_clicks(source);
