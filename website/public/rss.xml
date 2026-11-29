@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:43:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:43:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Webz.io Offers Self-Service Dark Web APIs with Free Credits</title>
+      <link>https://secubuzz.com/news/webz-io-offers-self-service-dark-web-apis-with-fre-8f88abc9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/webz-io-offers-self-service-dark-web-apis-with-fre-8f88abc9</guid>
+      <description><![CDATA[Webz.io launched five self-service dark-web APIs that let teams search for breached accounts, stolen cookies, exposed keys, and underground discussions. The platform offers $5 free monthly credits and a pay-as-you-go model, allowing testing without upfront costs. Teams should integrate the APIs into threat-intelligence workflows, monitor returned data for credential exposure, and enforce data-classification controls.]]></description>
+      <pubDate>Sun, 29 Nov 2026 14:20:29 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/">BleepingComputer</source>
+      <category>General</category>
+    </item>
     <item>
       <title>College Board SAT System Breached, Exposes Data, Triggers Resets</title>
       <link>https://secubuzz.com/news/college-board-sat-system-breached-exposes-data-tri-172c5bd6</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 27 Nov 2026 09:29:30 GMT</pubDate>
       <source url="https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Black Friday Brings AI-Driven Phishing and Fraud Traps</title>
-      <link>https://secubuzz.com/news/black-friday-brings-ai-driven-phishing-and-fraud-t-838899e4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/black-friday-brings-ai-driven-phishing-and-fraud-t-838899e4</guid>
-      <description><![CDATA[Black Friday 2026 offers massive discounts, but cybercriminals are exploiting the event with AI-driven phishing, brand impersonation, and malicious advertising. Attackers combine social engineering, sophisticated phishing techniques, and AI to craft convincing scams targeting consumers across e-commerce platforms. Security teams should educate users, verify vendor authenticity, and employ multi-factor authentication to mitigate fraud risks.]]></description>
-      <pubDate>Fri, 27 Nov 2026 09:28:51 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/black-friday-or-black-fraud-day/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

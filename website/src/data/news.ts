@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "webz-io-offers-self-service-dark-web-apis-with-fre-8f88abc9",
+    "title": "Webz.io Offers Self-Service Dark Web APIs with Free Credits",
+    "summary": "Webz.io launched five self-service dark-web APIs that let teams search for breached accounts, stolen cookies, exposed keys, and underground discussions. The platform offers $5 free monthly credits and a pay-as-you-go model, allowing testing without upfront costs. Teams should integrate the APIs into threat-intelligence workflows, monitor returned data for credential exposure, and enforce data-classification controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "publishedAt": "2026-11-29T14:20:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "webz-io-offers-self-service-dark-web-apis-with-fre",
+      "article-8f88abc9",
+      "8f88abc9",
+      "webz-io-offers-self-service-dark-web-apis-with-fre-190bd5",
+      "webz-io-offers-self-service-dark-web-apis-with-free-credits"
+    ]
+  },
+  {
     "slug": "college-board-sat-system-breached-exposes-data-tri-172c5bd6",
     "title": "College Board SAT System Breached, Exposes Data, Triggers Resets",
     "summary": "College Board’s SAT platform was breached, exposing user names and emails and enabling attackers to trigger password resets. The breach exploited unauthorized access to the account-creation subsystem, allowing unauthenticated reset requests; no exfiltration was reported. College Board temporarily suspended SAT registration and CSS Profile services over Thanksgiving weekend, applied a patch, and advised users to change passwords and monitor accounts.",
@@ -9555,27 +9574,6 @@ export const news: NewsBrief[] = [
       "ae25fadd",
       "chargepoint-home-flex-uploadsm-exploits-link-follo-77f3b0",
       "chargepoint-home-flex-uploadsm-exploits-link-follow-for-lpe"
-    ]
-  },
-  {
-    "slug": "chargepoint-home-flex-dwnldlogsm-enables-command-i-2f72c360",
-    "title": "ChargePoint Home Flex dwnldlogsm Enables Command Injection LPE",
-    "summary": "A tar command injection flaw in the dwnldlogsm component of ChargePoint Home Flex EV chargers permits local attackers to run arbitrary commands after low-privileged code execution. CVE-2026-131814, rated CVSS 7.8, enables privilege escalation to root, exposing the device to full compromise. ChargePoint has released a firmware update that patches the injection vector; security teams should apply it without delay.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1110/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131814"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chargepoint-home-flex-dwnldlogsm-enables-command-i",
-      "article-2f72c360",
-      "2f72c360",
-      "chargepoint-home-flex-dwnldlogsm-enables-command-i-77f3b0",
-      "chargepoint-home-flex-dwnldlogsm-enables-command-injection-l"
     ]
   }
 ];
