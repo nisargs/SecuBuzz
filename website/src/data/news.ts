@@ -107,9 +107,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "pcloud-pass-password-manager-breach-exposes-user-a-84b91be3",
-    "title": "pCloud Pass Password Manager Breach Exposes User Accounts via Unauthorized Device Access",
-    "summary": "pCloud Pass, a cross-platform password manager, suffered a breach that exposed user accounts and email addresses through unauthorized device access. The attack exploited a flaw in the authentication flow, allowing credential reuse or session hijacking despite two-factor authentication. pCloud responded by notifying affected users, resetting compromised credentials, and strengthening security controls to prevent future incidents.",
+    "slug": "pcloud-pass-breach-exposes-emails-bypasses-2fa-0b9ff3e2",
+    "title": "pCloud Pass Breach Exposes Emails, Bypasses 2FA",
+    "summary": "pCloud Pass, a password manager, suffered a breach that exposed user emails and allowed attackers to bypass two-factor authentication. The attack exploited a flaw in the authentication flow, enabling credential reuse or session hijacking and risking account compromise. pCloud responded by notifying affected users, resetting compromised credentials, and strengthening security controls, while urging users to review activity and change passwords.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -120,14 +120,17 @@ export const news: NewsBrief[] = [
       {
         "source": "The Hacker News",
         "sourceUrl": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      },
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/"
       }
     ],
     "aliases": [
-      "pcloud-pass-password-manager-breach-exposes-user-a",
-      "article-84b91be3",
-      "84b91be3",
-      "pcloud-pass-password-manager-breach-exposes-user-a-38434c",
-      "pcloud-pass-password-manager-breach-exposes-user-accounts-vi"
+      "pcloud-pass-breach-exposes-emails-bypasses-2fa",
+      "article-0b9ff3e2",
+      "0b9ff3e2",
+      "pcloud-pass-breach-exposes-emails-bypasses-2fa-38434c"
     ]
   },
   {

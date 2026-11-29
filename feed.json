@@ -82,9 +82,9 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-    "title": "pCloud Pass Password Manager Breach Exposes User Accounts via Unauthorized Device Access",
-    "headline": "pCloud Pass Password Manager Breach Exposes User Accounts via Unauthorized Device Access",
-    "summary": "pCloud Pass, a cross-platform password manager, suffered a breach that exposed user accounts and email addresses through unauthorized device access. The attack exploited a flaw in the authentication flow, allowing credential reuse or session hijacking despite two-factor authentication. pCloud responded by notifying affected users, resetting compromised credentials, and strengthening security controls to prevent future incidents.",
+    "title": "pCloud Pass Breach Exposes Emails, Bypasses 2FA",
+    "headline": "pCloud Pass Breach Exposes Emails, Bypasses 2FA",
+    "summary": "pCloud Pass, a password manager, suffered a breach that exposed user emails and allowed attackers to bypass two-factor authentication. The attack exploited a flaw in the authentication flow, enabling credential reuse or session hijacking and risking account compromise. pCloud responded by notifying affected users, resetting compromised credentials, and strengthening security controls, while urging users to review activity and change passwords.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -97,6 +97,10 @@
       {
         "source": "The Hacker News",
         "sourceUrl": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      },
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/"
       }
     ]
   },
