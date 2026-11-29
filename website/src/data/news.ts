@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "college-board-sat-system-breached-exposes-data-tri-172c5bd6",
+    "title": "College Board SAT System Breached, Exposes Data, Triggers Resets",
+    "summary": "College Board’s SAT platform was breached, exposing user names and emails and enabling attackers to trigger password resets. The breach exploited unauthorized access to the account-creation subsystem, allowing unauthenticated reset requests; no exfiltration was reported. College Board temporarily suspended SAT registration and CSS Profile services over Thanksgiving weekend, applied a patch, and advised users to change passwords and monitor accounts.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+    "publishedAt": "2026-11-29T11:07:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "college-board-sat-system-breached-exposes-data-tri",
+      "article-172c5bd6",
+      "172c5bd6",
+      "college-board-sat-system-breached-exposes-data-tri-674f37",
+      "college-board-sat-system-breached-exposes-data-triggers-rese"
+    ]
+  },
+  {
     "slug": "sans-2026-holiday-hack-challenge-opens-624591f6",
     "title": "SANS 2026 Holiday Hack Challenge Opens",
     "summary": "SANS has launched the 2026 Holiday Hack Challenge titled 'The Pyramid on the Ice', inviting participants to solve themed security puzzles. The competition focuses on defensive and offensive techniques, encouraging teams to apply real-world skills in a holiday-themed environment. Registrations are open via the SANS website; participants should review the rules and submit solutions before the deadline.",
@@ -9557,26 +9576,6 @@ export const news: NewsBrief[] = [
       "2f72c360",
       "chargepoint-home-flex-dwnldlogsm-enables-command-i-77f3b0",
       "chargepoint-home-flex-dwnldlogsm-enables-command-injection-l"
-    ]
-  },
-  {
-    "slug": "x-org-server-pcf-font-parsing-oob-read-leak-747f722a",
-    "title": "X.Org Server PCF Font Parsing OOB Read Leak",
-    "summary": "A local out-of-bounds read flaw in X.Org Server’s PCF font parser allows attackers with low-privileged code execution to read sensitive data. The flaw, identified as CVE-2026-109909, carries a CVSS score of 6.1 and is not currently exploited in the wild. Affected systems should apply the vendor’s latest patch or update X.Org Server to a version that includes the fix.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1159/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-109909"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "x-org-server-pcf-font-parsing-oob-read-leak",
-      "article-747f722a",
-      "747f722a",
-      "x-org-server-pcf-font-parsing-oob-read-leak-77f3c0"
     ]
   }
 ];

@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:38:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:43:54 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>College Board SAT System Breached, Exposes Data, Triggers Resets</title>
+      <link>https://secubuzz.com/news/college-board-sat-system-breached-exposes-data-tri-172c5bd6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/college-board-sat-system-breached-exposes-data-tri-172c5bd6</guid>
+      <description><![CDATA[College Board’s SAT platform was breached, exposing user names and emails and enabling attackers to trigger password resets. The breach exploited unauthorized access to the account-creation subsystem, allowing unauthenticated reset requests; no exfiltration was reported. College Board temporarily suspended SAT registration and CSS Profile services over Thanksgiving weekend, applied a patch, and advised users to change passwords and monitor accounts.]]></description>
+      <pubDate>Sun, 29 Nov 2026 11:07:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/sat-provider-college-board-hacked/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>SANS 2026 Holiday Hack Challenge Opens</title>
       <link>https://secubuzz.com/news/sans-2026-holiday-hack-challenge-opens-624591f6</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 27 Nov 2026 09:28:51 GMT</pubDate>
       <source url="https://cybersecuritynews.com/black-friday-or-black-fraud-day/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Telegram Job Ads Linked to Spy Recruitment Campaigns</title>
-      <link>https://secubuzz.com/news/telegram-job-ads-linked-to-spy-recruitment-campaig-fae8daff</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/telegram-job-ads-linked-to-spy-recruitment-campaig-fae8daff</guid>
-      <description><![CDATA[Researchers uncovered 3,089 Telegram job posts linked to suspected spy recruitment efforts. The posts repeatedly offered paid gigs, including a 1,500 shekel one-night job, and promoted a U.S. environmental consultancy, enabling attackers to identify and target potential recruits through social engineering. Security teams should monitor Telegram for similar recruitment patterns, block malicious accounts, and educate employees about deceptive job offers.]]></description>
-      <pubDate>Fri, 27 Nov 2026 09:22:53 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/telegram-job-posts/">Cyber Security News</source>
-      <category>Nation State</category>
     </item>
   </channel>
 </rss>

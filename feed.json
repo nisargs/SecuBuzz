@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+    "sourceUrl": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+    "title": "College Board SAT System Breached, Exposes Data, Triggers Resets",
+    "headline": "College Board SAT System Breached, Exposes Data, Triggers Resets",
+    "summary": "College Board’s SAT platform was breached, exposing user names and emails and enabling attackers to trigger password resets. The breach exploited unauthorized access to the account-creation subsystem, allowing unauthenticated reset requests; no exfiltration was reported. College Board temporarily suspended SAT registration and CSS Profile services over Thanksgiving weekend, applied a patch, and advised users to change passwords and monitor accounts.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-11-29T11:07:42.000Z",
+    "ingestedAt": "2026-11-29T11:43:12.410Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+    "additionalSources": []
+  },
+  {
     "id": "https://isc.sans.edu/diary/rss/33544",
     "sourceUrl": "https://isc.sans.edu/diary/rss/33544",
     "title": "SANS 2026 Holiday Hack Challenge Opens",
@@ -8306,22 +8322,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1110/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1159/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1159/",
-    "title": "X.Org Server PCF Font Parsing OOB Read Leak",
-    "headline": "X.Org Server PCF Font Parsing OOB Read Leak",
-    "summary": "A local out-of-bounds read flaw in X.Org Server’s PCF font parser allows attackers with low-privileged code execution to read sensitive data. The flaw, identified as CVE-2026-109909, carries a CVSS score of 6.1 and is not currently exploited in the wild. Affected systems should apply the vendor’s latest patch or update X.Org Server to a version that includes the fix.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T05:29:02.349Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1159/",
     "additionalSources": []
   }
 ]
