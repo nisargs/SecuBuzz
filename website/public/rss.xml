@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:14:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:23:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft Perception Counters ARTEX Attacks</title>
+      <link>https://secubuzz.com/news/microsoft-perception-counters-artex-attacks-3921886f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-perception-counters-artex-attacks-3921886f</guid>
+      <description><![CDATA[Microsoft Perception addresses ARTEX attacks that execute at machine speed. The tool converts a single threat article into automated exposure checks, detections, and prioritized fixes, enabling rapid response to the fast-moving ARTEX vector. Security teams should deploy Microsoft Perception to automate exposure assessments, detect ARTEX activity, and apply prioritized mitigations without manual intervention.]]></description>
+      <pubDate>Sun, 29 Nov 2026 18:15:41 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/">Microsoft Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>New Balance Japan Exposes 3.74M Customer Records via Third-Party Vendor Breach</title>
       <link>https://secubuzz.com/news/new-balance-japan-exposes-3-74m-customer-records-v-6ed1aeff</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[In a statement to the Australian Securities Exchange, the Brisbane-based travel company said it is investigating “unusual activity” in a third-party accommodation booking system used by the Flight Centre brand, Travel Associates, Cruiseabout and some independent agents.]]></description>
       <pubDate>Fri, 27 Nov 2026 09:31:44 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Colorado myColorado Data Breach Exposes 100,000 Users</title>
-      <link>https://secubuzz.com/news/colorado-mycolorado-data-breach-exposes-100-000-us-77dade86</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/colorado-mycolorado-data-breach-exposes-100-000-us-77dade86</guid>
-      <description><![CDATA[Hackers breached the myColorado digital identification and document storage application, accessing user-uploaded data. The breach exposed personal information of approximately 100,000 users, including documents and identification files, with no indication of credential theft. Security teams should verify account integrity, enforce multi-factor authentication, and monitor for suspicious activity following the incident.]]></description>
-      <pubDate>Fri, 27 Nov 2026 09:30:54 GMT</pubDate>
-      <source url="https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/">SecurityWeek</source>
       <category>Breach</category>
     </item>
   </channel>

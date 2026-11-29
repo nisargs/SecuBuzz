@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-perception-counters-artex-attacks-3921886f",
+    "title": "Microsoft Perception Counters ARTEX Attacks",
+    "summary": "Microsoft Perception addresses ARTEX attacks that execute at machine speed. The tool converts a single threat article into automated exposure checks, detections, and prioritized fixes, enabling rapid response to the fast-moving ARTEX vector. Security teams should deploy Microsoft Perception to automate exposure assessments, detect ARTEX activity, and apply prioritized mitigations without manual intervention.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+    "publishedAt": "2026-11-29T18:15:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-perception-counters-artex-attacks",
+      "article-3921886f",
+      "3921886f",
+      "microsoft-perception-counters-artex-attacks-5cb792"
+    ]
+  },
+  {
     "slug": "new-balance-japan-exposes-3-74m-customer-records-v-6ed1aeff",
     "title": "New Balance Japan Exposes 3.74M Customer Records via Third-Party Vendor Breach",
     "summary": "New Balance Japan exposed 3.74 million customer records, including personal identifiers and purchase histories, in a data breach. The breach resulted from compromised credentials of a third-party vendor, granting unauthorized access to KARTE’s data store without a disclosed CVE. New Balance issued a breach notice on November 26, urged customers to monitor accounts, and called for tighter third-party access controls.",
@@ -9556,27 +9574,6 @@ export const news: NewsBrief[] = [
       "0a9a7151",
       "autodesk-autocad-ntlm-response-disclosure-vulnerab-77f3b8",
       "autodesk-autocad-ntlm-response-disclosure-vulnerability"
-    ]
-  },
-  {
-    "slug": "chargepoint-home-flex-bypasses-authentication-via-5cb5c716",
-    "title": "ChargePoint Home Flex Bypasses Authentication via Hard-coded SSH",
-    "summary": "A hard-coded SSH credential flaw in ChargePoint Home Flex EV chargers lets network-adjacent attackers bypass authentication without credentials. The vulnerability, assigned CVE-2026-131816 and CVSS 6.3, permits unauthenticated remote exploitation that could lead to full device control. ChargePoint has released a firmware update that removes the hard-coded credentials; security teams should apply the patch immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1112/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131816"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chargepoint-home-flex-bypasses-authentication-via",
-      "article-5cb5c716",
-      "5cb5c716",
-      "chargepoint-home-flex-bypasses-authentication-via-77f3b0",
-      "chargepoint-home-flex-bypasses-authentication-via-hard-coded"
     ]
   }
 ];
