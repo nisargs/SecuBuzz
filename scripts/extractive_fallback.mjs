@@ -456,17 +456,29 @@ export function classifyThreat(title, text) {
     /\b(?:cisa\s+emergency\s+directive|emergency\s+(?:directive|patch|advisory))\b/i.test(combined);
 
   // Lower severity indicators (Medium / Low)
-  const hasLowSeverityIndicator = /\b(?:low[-\s]severity|minor\s+vulnerability|informational|cvss(?:\s*v\d+)?(?:\s*score)?\s*(?:of\s*|[=:]\s*)?[0-3]\.[0-9])\b/i.test(combined);
+  const hasLowSeverityIndicator = /\b(?:low[-\s]impact|low[-\s]severity|rated\s+(?:cvss\s+)?low|minor\s+vulnerability|informational|cvss(?:\s*v\d+)?(?:\s*score)?\s*(?:of\s*|[=:]\s*)?[0-3]\.[0-9])\b/i.test(combined);
   const hasMediumSeverityIndicator = /\b(?:medium[-\s]severity|cvss(?:\s*v\d+)?(?:\s*score)?\s*(?:of\s*|[=:]\s*)?[4-6]\.[0-9])\b/i.test(combined);
+
+  // Operational cyber takedowns forcing platforms or systems offline
+  const hasOperationalCyberTakedown =
+    /(?:offline|shut(?:s|ting)?\s+(?:down|services)|disconnected\s+systems|service\s+disruption).*(?:cyberattack|cyber[\s-]?incident|unauthorized\s+access|system\s+compromise)|(?:cyberattack|cyber[\s-]?incident).*(?:offline|shut(?:s|ting)?\s+(?:down|services)|disconnected\s+systems)/i.test(combined) ||
+    /\b(?:taken\s+offline\s+following\s+a\s+cyberattack|disconnected\s+systems\s+after\s+cyber\s+incident|shuts\s+services\s+after\s+incident)\b/i.test(combined);
+
+  const hasVulnContext =
+    category === 'CVE' ||
+    category === 'VULNERABILITY' ||
+    /\b(?:patch|patches|patched|flaw|flaws|vulnerability|vulnerabilities|enables|allows\s+attackers|exploit|exploited|bypass|cve-\d{4}-\d+)\b/i.test(combined);
 
   // High severity indicators:
   // CISA KEV / Known Exploited without critical indicators lands in HIGH (or MEDIUM if lower severity context applies)
   const hasHighSeverityIndicator =
+    hasOperationalCyberTakedown ||
     /\b(?:cisa\s+kev|known\s+exploited(?:\s+vulnerabilit(?:y|ies))?|cisa\s+adds?\s+to\s+kev)\b/i.test(combined) ||
     /\b(?:actively\s+exploited|exploited\s+in\s+the\s+wild|in-the-wild\s+exploitation|zero-day|0-day)\b/i.test(combined) ||
     /\bcvss(?:\s*v\d+)?(?:\s*score)?\s*(?:of\s*|[=:]\s*)?(?:7\.[0-9]|8\.[0-9])\b/i.test(combined) ||
     /\bhigh[-\s]severity\b/i.test(combined) ||
-    /\b(?:privilege\s+escalation|data\s+breach|confirmed\s+breach|active\s+ransomware|ransomware\s+attack|unauthorized\s+access|credential\s+theft)\b/i.test(combined);
+    (hasVulnContext && /\bprivilege\s+escalation\b/i.test(combined)) ||
+    /\b(?:data\s+breach|confirmed\s+breach|active\s+ransomware|ransomware\s+attack|unauthorized\s+access|credential\s+theft)\b/i.test(combined);
 
   let severity = 'MEDIUM';
   if (hasCriticalIndicator) {
@@ -477,10 +489,36 @@ export function classifyThreat(title, text) {
     severity = 'MEDIUM';
   } else if (hasHighSeverityIndicator) {
     // If lower severity context explicitly applies (e.g. CVSS 5.4 or medium severity), don't elevate to HIGH
-    if (hasMediumSeverityIndicator && !/\b(?:privilege\s+escalation|data\s+breach|confirmed\s+breach|active\s+ransomware|high[-\s]severity|cvss(?:\s*v\d+)?(?:\s*score)?\s*(?:of\s*|[=:]\s*)?[7-8]\.[0-9])\b/i.test(combined)) {
+    if (!hasOperationalCyberTakedown && hasMediumSeverityIndicator && !/\b(?:data\s+breach|confirmed\s+breach|active\s+ransomware|high[-\s]severity|cvss(?:\s*v\d+)?(?:\s*score)?\s*(?:of\s*|[=:]\s*)?[7-8]\.[0-9])\b/i.test(combined) && !(hasVulnContext && /\bprivilege\s+escalation\b/i.test(combined))) {
       severity = 'MEDIUM';
     } else {
       severity = 'HIGH';
+    }
+  }
+
+  // Non-CVE incident & category LOW-floor guard aligned with ingest.mjs
+  if (severity === 'LOW') {
+    const isExplicitLow =
+      hasLowSeverityIndicator ||
+      /\b(?:low[-\s]impact|rated\s+(?:cvss\s+)?low|minor\s+bug\s+fix|no\s+publicly\s+disclosed\s+security|no\s+security\s+(?:flaws|vulnerabilities|issues)|no\s+coordinated\s+cyberattack)\b/i.test(combined);
+    const isLegalOnly =
+      /\b(?:indicted|indictment|sentenced|pleaded guilty|guilty plea|grand jury|prosecuted|prosecution|wire-fraud|bail|extraditions)\b/i.test(combined);
+
+    if (!isExplicitLow && !isLegalOnly) {
+      if (category === 'BREACH' || category === 'RANSOMWARE') {
+        severity = /\bno\s+(?:disruption|impact\s+on\s+critical|data\s+exfiltration)\b/i.test(combined)
+          ? 'MEDIUM'
+          : 'HIGH';
+      } else if (category === 'NATION STATE') {
+        severity = 'HIGH';
+      } else if (
+        /\b(?:code\s+red\b.*\boutage|24-hour\s+outage)\b/i.test(combined) ||
+        /\b(?:multi-platform\s+intrusions|hacking\s+group|extortion\s+group|ransomware\s+gang|leak\s+site|autonomous\s+cyberattacks\s+driven\s+by\s+ai\s+agents|disclosed\s+a\s+cyber\s+incident|ai-assisted\s+cyberattacks|authentication\s+(?:failures|issues)\s+post-)\b/i.test(combined) ||
+        category === 'CVE' ||
+        category === 'VULNERABILITY'
+      ) {
+        severity = 'MEDIUM';
+      }
     }
   }
 

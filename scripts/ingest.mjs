@@ -746,7 +746,7 @@ function normaliseCategory(category) {
     : "GENERAL";
 }
 
-function normaliseSeverity(severity, contextText = "") {
+function normaliseSeverity(severity, contextText = "", category = "") {
   const allowed = new Set([
     "LOW",
     "MEDIUM",
@@ -824,6 +824,54 @@ function normaliseSeverity(severity, contextText = "") {
     (lower.includes("actively exploited") || lower.includes("in-the-wild") || lower.includes("in the wild") || lower.includes("under active exploitation"));
   if (isActivelyExploitedZeroDay) {
     return "CRITICAL";
+  }
+
+  // 4. Non-CVE incident & category LOW-floor guard: never let operational attacks, breaches, or real flaws drop to LOW
+  if (assigned === "LOW") {
+    const cat = String(category || "").trim().toUpperCase();
+    const isExplicitLow =
+      /\b(?:low[-\s]impact|low[-\s]severity|rated\s+(?:cvss\s+)?low|minor\s+bug\s+fix|no\s+publicly\s+disclosed\s+security|no\s+security\s+(?:flaws|vulnerabilities|issues)|no\s+coordinated\s+cyberattack)\b/i.test(lower) ||
+      /\bcvss(?:\s*v?\d+(?:\.\d)?)?(?:\s*score)?\s*(?:of|:)?\s*[0-3]\.\d\b/i.test(lower);
+    const isLegalOnly =
+      /\b(?:indicted|indictment|sentenced|pleaded guilty|guilty plea|grand jury|prosecuted|prosecution|wire-fraud|bail|extraditions)\b/i.test(lower);
+
+    if (!isExplicitLow && !isLegalOnly) {
+      const hasOperationalCyberTakedown =
+        /(?:offline|shut(?:s|ting)?\s+(?:down|services)|disconnected\s+systems|service\s+disruption).*(?:cyberattack|cyber[\s-]?incident|unauthorized\s+access|system\s+compromise)|(?:cyberattack|cyber[\s-]?incident).*(?:offline|shut(?:s|ting)?\s+(?:down|services)|disconnected\s+systems)/i.test(lower) ||
+        /\b(?:taken\s+offline\s+following\s+a\s+cyberattack|disconnected\s+systems\s+after\s+cyber\s+incident|shuts\s+services\s+after\s+incident)\b/i.test(lower);
+      if (hasOperationalCyberTakedown) {
+        return "HIGH";
+      }
+
+      if (cat === "BREACH" || cat === "RANSOMWARE") {
+        return /\bno\s+(?:disruption|impact\s+on\s+critical|data\s+exfiltration)\b/i.test(lower)
+          ? "MEDIUM"
+          : "HIGH";
+      }
+      if (cat === "NATION_STATE" || cat === "NATION STATE") {
+        return "HIGH";
+      }
+
+      const hasVulnContext =
+        cat === "CVE" ||
+        cat === "VULNERABILITY" ||
+        /\b(?:patch|patches|patched|flaw|flaws|vulnerability|vulnerabilities|enables|allows\s+attackers|exploit|exploited|bypass|cve-\d{4}-\d+)\b/i.test(lower);
+      if (
+        hasVulnContext &&
+        /\b(?:without\s+authentication|unauthenticated|session\s+hijacking|privilege\s+escalation|arbitrary\s+code\s+execution)\b/i.test(lower)
+      ) {
+        return "HIGH";
+      }
+
+      const isMajorNonLowEvent =
+        /\b(?:code\s+red\b.*\boutage|24-hour\s+outage)\b/i.test(lower) ||
+        /\b(?:multi-platform\s+intrusions|hacking\s+group|extortion\s+group|ransomware\s+gang|leak\s+site|autonomous\s+cyberattacks\s+driven\s+by\s+ai\s+agents|disclosed\s+a\s+cyber\s+incident|ai-assisted\s+cyberattacks|authentication\s+(?:failures|issues)\s+post-)\b/i.test(lower) ||
+        cat === "CVE" ||
+        cat === "VULNERABILITY";
+      if (isMajorNonLowEvent) {
+        return "MEDIUM";
+      }
+    }
   }
 
   return assigned;
@@ -904,25 +952,28 @@ function validateAiArticle(
     candidate.url,
   );
 
+  const resolvedCategory = (() => {
+    const cat = normaliseCategory(article.category);
+    if (cat === "CVE") {
+      const hasCveMention = /CVE[\u2010-\u2015-]\d{4}[\u2010-\u2015-]\d{4,7}/i.test(
+        `${headline} ${summary}`,
+      );
+      return hasCveMention ? "CVE" : "VULNERABILITY";
+    }
+    return cat;
+  })();
+
   return {
     id: sourceUrl,
     sourceUrl,
     title: headline,
     headline,
     summary: finalSummary,
-    category: (() => {
-      const cat = normaliseCategory(article.category);
-      if (cat === "CVE") {
-        const hasCveMention = /CVE[\u2010-\u2015-]\d{4}[\u2010-\u2015-]\d{4,7}/i.test(
-          `${headline} ${summary}`,
-        );
-        return hasCveMention ? "CVE" : "VULNERABILITY";
-      }
-      return cat;
-    })(),
+    category: resolvedCategory,
     severity: normaliseSeverity(
       article.severity,
       `${headline} ${summary} ${candidate.title || ""} ${candidate.content || candidate.description || ""}`,
+      resolvedCategory,
     ),
     source: candidate.source,
     ...(() => {
