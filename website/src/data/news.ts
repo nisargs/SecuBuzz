@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "sans-2026-holiday-hack-challenge-opens-624591f6",
+    "title": "SANS 2026 Holiday Hack Challenge Opens",
+    "summary": "SANS has launched the 2026 Holiday Hack Challenge titled 'The Pyramid on the Ice', inviting participants to solve themed security puzzles. The competition focuses on defensive and offensive techniques, encouraging teams to apply real-world skills in a holiday-themed environment. Registrations are open via the SANS website; participants should review the rules and submit solutions before the deadline.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33544",
+    "publishedAt": "2026-11-29T09:24:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sans-2026-holiday-hack-challenge-opens",
+      "article-624591f6",
+      "624591f6",
+      "sans-2026-holiday-hack-challenge-opens-57dd81"
+    ]
+  },
+  {
+    "slug": "yara-x-releases-1-24-0-and-1-25-0-updates-e6412b20",
+    "title": "YARA-X Releases 1.24.0 and 1.25.0 Updates",
+    "summary": "YARA-X has released versions 1.24.0 and 1.25.0, incorporating eight enhancements and fifteen bug fixes that improve rule parsing and performance. The updates address memory safety issues and resolve false-positive detections, but no new vulnerabilities were introduced. Users should upgrade to the latest releases via the YARA-X repository or package manager to benefit from the stability improvements.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33542",
+    "publishedAt": "2026-11-29T09:23:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "yara-x-releases-1-24-0-and-1-25-0-updates",
+      "article-e6412b20",
+      "e6412b20",
+      "yara-x-releases-1-24-0-and-1-25-0-updates-57dd81"
+    ]
+  },
+  {
+    "slug": "wireshark-4-6-10-patch-addresses-39-vulnerabilitie-dcdde5e8",
+    "title": "Wireshark 4.6.10 Patch Addresses 39 Vulnerabilities",
+    "summary": "Wireshark released version 4.6.10, fixing 39 security vulnerabilities and 14 bugs that could have enabled privilege escalation or application crashes. The patches address memory corruption and input validation flaws, none of which were publicly exploited before the release. Users should upgrade to 4.6.10 via the official Wireshark site or package manager to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33540",
+    "publishedAt": "2026-11-29T09:21:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wireshark-4-6-10-patch-addresses-39-vulnerabilitie",
+      "article-dcdde5e8",
+      "dcdde5e8",
+      "wireshark-4-6-10-patch-addresses-39-vulnerabilitie-57dd81",
+      "wireshark-4-6-10-patch-addresses-39-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "microsoft-entra-flaw-exploited-gl-inet-cloud-breac-3babe3dd",
+    "title": "Microsoft Entra Flaw Exploited, GL.iNet Cloud Breached",
+    "summary": "Attackers exploited a flaw in Microsoft Entra Connect Health, granting unauthorized access to tenant configuration data. GL.iNet’s cloud infrastructure was compromised, exposing customer credentials and internal management interfaces, though no exfiltration was reported. Microsoft urges applying the latest Connect Health patch immediately, promptly; GL.iNet recommends password changes and MFA enforcement.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+    "publishedAt": "2026-11-29T09:00:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-entra-flaw-exploited-gl-inet-cloud-breac",
+      "article-3babe3dd",
+      "3babe3dd",
+      "microsoft-entra-flaw-exploited-gl-inet-cloud-breac-7087f5",
+      "microsoft-entra-flaw-exploited-gl-inet-cloud-breached"
+    ]
+  },
+  {
     "slug": "air-force-cloud-compromised-critical-systems-safe-9474bde2",
     "title": "Air Force Cloud Compromised, Critical Systems Safe",
     "summary": "Hackers accessed the Air Force cloud environment, bypassing perimeter defenses while leaving critical mission systems untouched. The breach exploited a misconfigured access control, enabling unauthorized API calls without credential theft and risking lateral movement. Air Force teams patched IAM policies, and the incident is under joint investigation by the White House National Security Council and Homeland Security Council.",
@@ -9503,89 +9577,6 @@ export const news: NewsBrief[] = [
       "article-747f722a",
       "747f722a",
       "x-org-server-pcf-font-parsing-oob-read-leak-77f3c0"
-    ]
-  },
-  {
-    "slug": "synology-ds925-bypass-vulnerability-exposes-verify-40e5dc4f",
-    "title": "Synology DS925+ Bypass Vulnerability Exposes VerifySamlResponse",
-    "summary": "A network-adjacent authentication bypass flaw in Synology DiskStation DS925+ devices allows attackers to circumvent VerifySamlResponse checks. The root cause is a mis-handled authentication flow, identified as CVE-2025-15716, with a CVSS score of 8.0, enabling unauthenticated remote exploitation without additional credentials. Synology has released a patch; administrators should apply the update immediately to restore proper authentication enforcement.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1116/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2025-15716"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "synology-ds925-bypass-vulnerability-exposes-verify",
-      "article-40e5dc4f",
-      "40e5dc4f",
-      "synology-ds925-bypass-vulnerability-exposes-verify-77f3b1",
-      "synology-ds925-bypass-vulnerability-exposes-verifysamlrespon"
-    ]
-  },
-  {
-    "slug": "chargepoint-home-flex-debug-auth-bypass-vulnerabil-50ee7cc3",
-    "title": "ChargePoint Home Flex Debug Auth Bypass Vulnerability",
-    "summary": "A physically present authentication bypass flaw in ChargePoint Home Flex EV chargers’ debug interface allows attackers to access without credentials. Identified as CVE-2026-131819, the flaw has a CVSS score of 4.3 and requires only physical proximity, with no additional authentication needed. ChargePoint released a patch; users should update firmware promptly to enforce proper authentication on the debug interface.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1115/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131819"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chargepoint-home-flex-debug-auth-bypass-vulnerabil",
-      "article-50ee7cc3",
-      "50ee7cc3",
-      "chargepoint-home-flex-debug-auth-bypass-vulnerabil-77f3b0",
-      "chargepoint-home-flex-debug-auth-bypass-vulnerability"
-    ]
-  },
-  {
-    "slug": "chargepoint-home-flex-busybox-privilege-escalation-7ba37054",
-    "title": "ChargePoint Home Flex Busybox Privilege Escalation Vulnerability",
-    "summary": "A local privilege escalation flaw in ChargePoint Home Flex EV chargers’ busybox allows attackers with code execution to gain elevated rights. The vulnerability, CVE-2026-131818, carries a CVSS score of 7.8 and requires an attacker to first execute low-privileged code on the device. ChargePoint has issued a patch; users should apply the update to prevent privilege escalation on the busybox subsystem.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1114/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131818"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chargepoint-home-flex-busybox-privilege-escalation",
-      "article-7ba37054",
-      "7ba37054",
-      "chargepoint-home-flex-busybox-privilege-escalation-77f3b0",
-      "chargepoint-home-flex-busybox-privilege-escalation-vulnerabi"
-    ]
-  },
-  {
-    "slug": "chargepoint-home-flex-rce-via-wpa-passphrase-61d38364",
-    "title": "ChargePoint Home Flex RCE via wpa_passphrase",
-    "summary": "A command-injection flaw in ChargePoint Home Flex EV chargers’ wpa_passphrase handling permits network-adjacent attackers to execute arbitrary code without authentication. The vulnerability, assigned CVE-2026-131817 and rated CVSS 8.8, enables remote code execution that could compromise charging infrastructure and connected devices. ChargePoint has released a firmware patch; users should update to the latest version to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1113/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131817"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chargepoint-home-flex-rce-via-wpa-passphrase",
-      "article-61d38364",
-      "61d38364",
-      "chargepoint-home-flex-rce-via-wpa-passphrase-77f3b0"
     ]
   }
 ];
