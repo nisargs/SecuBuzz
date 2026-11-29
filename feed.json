@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "sourceUrl": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "title": "Air Force Cloud Compromised, Critical Systems Safe",
+    "headline": "Air Force Cloud Compromised, Critical Systems Safe",
+    "summary": "Hackers accessed the Air Force cloud environment, bypassing perimeter defenses while leaving critical mission systems untouched. The breach exploited a misconfigured access control, enabling unauthorized API calls without credential theft and risking lateral movement. Air Force teams patched IAM policies, and the incident is under joint investigation by the White House National Security Council and Homeland Security Council.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-11-29T08:30:58.000Z",
+    "ingestedAt": "2026-11-29T08:43:06.805Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     "title": "College Board Breach Revealed by Unauthorized Password Changes",
@@ -8306,22 +8322,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1113/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1123/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1123/",
-    "title": "Oracle Autonomous AI Database Bypass via PL/SQL Gateway",
-    "headline": "Oracle Autonomous AI Database Bypass via PL/SQL Gateway",
-    "summary": "A PL/SQL Gateway authentication bypass flaw in Oracle Autonomous AI Database permits remote attackers to gain access without credentials. The vulnerability, assigned CVE-2026-114849, carries a CVSS score of 5.3 and requires no authentication to exploit, enabling unauthenticated remote code execution. Oracle has released a patch; administrators should apply the update immediately and verify authentication controls on PL/SQL Gateway endpoints.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T03:43:16.014Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1123/",
     "additionalSources": []
   }
 ]
