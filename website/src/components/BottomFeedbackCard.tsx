@@ -1,36 +1,13 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { MessageSquare, X, Mail, Bug, Lightbulb, ChevronUp } from 'lucide-react';
+import { MessageSquare, ChevronDown, Mail, Bug, Lightbulb, ChevronUp } from 'lucide-react';
 
 export function BottomFeedbackCard() {
   const [isOpen, setIsOpen] = useState(false);
-  const [dismissed, setDismissed] = useState(() => {
-    try {
-      return sessionStorage.getItem('sb_feedback_dismissed') === '1';
-    } catch {
-      return false;
-    }
-  });
-
-  if (dismissed) return null;
-
-  const handleDismiss = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    setDismissed(true);
-    try {
-      sessionStorage.setItem('sb_feedback_dismissed', '1');
-    } catch {
-      // Ignore
-    }
-  };
 
   return (
-    <aside
-      aria-label="Feedback and suggestions"
-      className="fixed bottom-5 left-4 sm:left-6 z-40 flex flex-col items-start pointer-events-none"
-    >
-      <div className="pointer-events-auto">
-        <AnimatePresence mode="wait" initial={false}>
+    <div className="pointer-events-auto">
+      <AnimatePresence mode="wait" initial={false}>
           {isOpen ? (
             <motion.div
               key="feedback-expanded"
@@ -51,10 +28,11 @@ export function BottomFeedbackCard() {
                 <button
                   type="button"
                   onClick={() => setIsOpen(false)}
-                  className="rounded-md p-1 text-muted hover:bg-raised hover:text-ink transition-colors"
+                  className="rounded-md p-1 text-muted hover:bg-raised hover:text-ink transition-colors cursor-pointer"
                   aria-label="Collapse card"
+                  title="Collapse to pill"
                 >
-                  <X className="h-4 w-4" />
+                  <ChevronDown className="h-4 w-4" />
                 </button>
               </div>
 
@@ -109,17 +87,6 @@ export function BottomFeedbackCard() {
                     <Mail className="h-4 w-4 shrink-0 text-muted group-hover:text-accent transition-colors" />
                   </a>
                 </div>
-
-                <div className="mt-4 flex items-center justify-between pt-2 border-t border-line/40 text-[11px] text-subtle">
-                  <span>Zero tracking · Direct dev inbox</span>
-                  <button
-                    type="button"
-                    onClick={handleDismiss}
-                    className="hover:text-ink underline"
-                  >
-                    Don't show again
-                  </button>
-                </div>
               </div>
             </motion.div>
           ) : (
@@ -129,7 +96,7 @@ export function BottomFeedbackCard() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.94, y: 10 }}
               transition={{ duration: 0.15, ease: 'easeOut' }}
-              className="group flex items-center gap-1 rounded-full border border-line bg-surface/90 py-1.5 pl-3.5 pr-2 text-xs font-medium text-ink shadow-lg backdrop-blur-md transition-all duration-150 ease-out hover:border-accent hover:bg-raised hover:text-accent"
+              className="group flex items-center rounded-full border border-line bg-surface/90 py-1.5 px-3.5 text-xs font-medium text-ink shadow-lg backdrop-blur-md transition-all duration-150 ease-out hover:border-accent hover:bg-raised hover:text-accent"
             >
               <button
                 type="button"
@@ -140,19 +107,9 @@ export function BottomFeedbackCard() {
                 <span>Finding Secu<span className="text-accent">Buzz</span> helpful?</span>
                 <ChevronUp className="h-3 w-3 text-muted group-hover:text-accent transition-transform duration-150" />
               </button>
-              <button
-                type="button"
-                onClick={handleDismiss}
-                className="ml-1 rounded-full p-1 text-subtle hover:bg-surface hover:text-ink transition-colors"
-                title="Dismiss"
-                aria-label="Dismiss feedback prompt"
-              >
-                <X className="h-3 w-3" />
-              </button>
             </motion.div>
           )}
         </AnimatePresence>
       </div>
-    </aside>
   );
 }

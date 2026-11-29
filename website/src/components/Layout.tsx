@@ -6,6 +6,7 @@ import { ErrorBoundary } from './ErrorBoundary';
 import { SmartAppBanner } from './SmartAppBanner';
 import { BottomFeedbackCard } from './BottomFeedbackCard';
 import { FloatingAppToast } from './FloatingAppToast';
+import { MerchToast } from './MerchToast';
 
 export function Layout() {
   const { pathname } = useLocation();
@@ -30,7 +31,14 @@ export function Layout() {
         </ErrorBoundary>
       </main>
       <SiteFooter />
-      <BottomFeedbackCard />
+      {/* Bottom Left Corner Stack: CyberTreat Merch on top, Feedback Pill stacked below */}
+      <aside
+        aria-label="Bottom actions and dispatches"
+        className="fixed bottom-5 left-4 sm:left-6 z-40 flex flex-col gap-2 items-start pointer-events-none"
+      >
+        <MerchToast />
+        <BottomFeedbackCard />
+      </aside>
       <FloatingAppToast />
     </div>);
 }

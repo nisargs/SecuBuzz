@@ -1483,6 +1483,151 @@ export default {
         }
       }
 
+      // Public CyberTreat Merch Redirect (/go/merch, /merch, /store) -> Records click telemetry in D1 and redirects to Redbubble
+      if (
+        url.pathname === '/go/merch' ||
+        url.pathname === '/go/merch/' ||
+        url.pathname === '/merch' ||
+        url.pathname === '/merch/' ||
+        url.pathname === '/store' ||
+        url.pathname === '/store/'
+      ) {
+        const source = (url.searchParams.get('src') || url.searchParams.get('source') || 'merch_toast').slice(0, 64);
+        const country = request.headers.get('cf-ipcountry') || 'XX';
+        const referer = (request.headers.get('Referer') || '').slice(0, 255);
+        const userAgent = (request.headers.get('User-Agent') || '').slice(0, 255);
+        const now = new Date().toISOString();
+        const { visitorId, isRepeat, isNewCookie } = getVisitorInfo(request);
+
+        if (env.DB) {
+          try {
+            await env.DB.prepare(
+              `INSERT INTO merch_clicks (visitor_id, source, is_repeat, country, referer, user_agent, clicked_at)
+               VALUES (?, ?, ?, ?, ?, ?, ?);`
+            ).bind(visitorId, source, isRepeat, country, referer, userAgent, now).run();
+          } catch (dbErr: any) {
+            // Self-healing: auto-create merch_clicks table if missing and retry once
+            if (String(dbErr?.message || '').toLowerCase().includes('no such table')) {
+              try {
+                await env.DB.prepare(
+                  `CREATE TABLE IF NOT EXISTS merch_clicks (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    visitor_id TEXT,
+                    source TEXT NOT NULL,
+                    is_repeat INTEGER DEFAULT 0,
+                    country TEXT,
+                    referer TEXT,
+                    user_agent TEXT,
+                    clicked_at TEXT NOT NULL
+                  );`
+                ).run();
+                await env.DB.prepare(
+                  `INSERT INTO merch_clicks (visitor_id, source, is_repeat, country, referer, user_agent, clicked_at)
+                   VALUES (?, ?, ?, ?, ?, ?, ?);`
+                ).bind(visitorId, source, isRepeat, country, referer, userAgent, now).run();
+              } catch (createErr) {
+                console.warn('Failed to auto-create merch_clicks table:', createErr);
+              }
+            } else {
+              console.warn('Failed to record merch click:', dbErr);
+            }
+          }
+        }
+
+        const headers = new Headers({
+          'Location': 'https://www.redbubble.com/people/cybertreat/explore?asc=u&sortOrder=recent',
+          'Cache-Control': 'no-cache, no-store, must-revalidate',
+        });
+        if (isNewCookie) {
+          headers.append('Set-Cookie', `sb_vid=${visitorId}; Path=/; Max-Age=31536000; SameSite=Lax; Secure`);
+        }
+
+        return new Response(null, {
+          status: 302,
+          headers,
+        });
+      }
+
+      // API: Telemetry Beacon for Merch Clicks (Public write-only)
+      if ((url.pathname === '/api/telemetry/merch-click' || url.pathname === '/api/analytics/merch-click') && request.method === 'POST') {
+        let source = 'merch_toast';
+        try {
+          const body: any = await request.json().catch(() => null);
+          if (body && typeof body.source === 'string') {
+            source = body.source.slice(0, 64);
+          }
+        } catch {
+          // Ignore
+        }
+        const country = request.headers.get('cf-ipcountry') || 'XX';
+        const referer = (request.headers.get('Referer') || '').slice(0, 255);
+        const userAgent = (request.headers.get('User-Agent') || '').slice(0, 255);
+        const now = new Date().toISOString();
+        const { visitorId, isRepeat } = getVisitorInfo(request);
+
+        if (env.DB) {
+          try {
+            await env.DB.prepare(
+              `INSERT INTO merch_clicks (visitor_id, source, is_repeat, country, referer, user_agent, clicked_at)
+               VALUES (?, ?, ?, ?, ?, ?, ?);`
+            ).bind(visitorId, source, isRepeat, country, referer, userAgent, now).run();
+          } catch (e) {
+            console.warn('Failed to record merch beacon click:', e);
+          }
+        }
+        return jsonResponse({ success: true });
+      }
+
+      // API: Telemetry for CyberTreat Merch Clicks (Private - Admin Only)
+      if (url.pathname === '/api/analytics/merch-clicks') {
+        if (!isAuthorized(request, env)) {
+          return errorResponse('Unauthorized. Admin access required.', 401);
+        }
+        if (!env.DB) return jsonResponse({ totalClicks: 0, uniqueClickers: 0, repeatClicks: 0, breakdown: [], countries: [], recent: [] });
+        try {
+          const stats: any = await env.DB.prepare(
+            `SELECT COUNT(*) as total_clicks,
+                    COUNT(DISTINCT visitor_id) as unique_clickers,
+                    SUM(is_repeat) as repeat_clicks
+             FROM merch_clicks;`
+          ).first();
+
+          const { results: totals } = await env.DB.prepare(
+            `SELECT source, COUNT(*) as count, COUNT(DISTINCT visitor_id) as unique_clickers, SUM(is_repeat) as repeats
+             FROM merch_clicks
+             GROUP BY source
+             ORDER BY count DESC;`
+          ).all();
+
+          const { results: countries } = await env.DB.prepare(
+            `SELECT country, COUNT(*) as count
+             FROM merch_clicks
+             GROUP BY country
+             ORDER BY count DESC
+             LIMIT 10;`
+          ).all();
+
+          const { results: recent } = await env.DB.prepare(
+            `SELECT source, is_repeat, country, referer, clicked_at
+             FROM merch_clicks
+             ORDER BY clicked_at DESC
+             LIMIT 25;`
+          ).all();
+
+          return jsonResponse({
+            success: true,
+            totalClicks: Number(stats?.total_clicks || 0),
+            uniqueClickers: Number(stats?.unique_clickers || 0),
+            repeatClicks: Number(stats?.repeat_clicks || 0),
+            breakdown: totals ?? [],
+            countries: countries ?? [],
+            recent: recent ?? [],
+          });
+        } catch (dbErr: any) {
+          return errorResponse(`Database error: ${dbErr?.message || 'unknown'}`, 500);
+        }
+      }
+
       // API: Telemetry for App Install Clicks & Repeat Readers (Private - Admin Only)
       if (url.pathname === '/api/analytics/install-clicks') {
         if (!isAuthorized(request, env)) {
