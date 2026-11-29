@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "new-balance-japan-breach-reveals-3-7m-customer-rec-53711a15",
+    "title": "New Balance Japan Breach Reveals 3.7M Customer Records",
+    "summary": "A third-party data breach at New Balance Japan exposed 3.74 million customer records from its online store, including personal identifiers and purchase histories. The incident stemmed from a compromised third-party vendor’s access credentials, allowing unauthorized data exfiltration without a disclosed CVE or exploit.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "publishedAt": "2026-11-29T15:16:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-balance-japan-breach-reveals-3-7m-customer-rec",
+      "article-53711a15",
+      "53711a15",
+      "new-balance-japan-breach-reveals-3-7m-customer-rec-70a1f4",
+      "new-balance-japan-breach-reveals-3-7m-customer-records"
+    ]
+  },
+  {
     "slug": "webz-io-offers-self-service-dark-web-apis-with-fre-8f88abc9",
     "title": "Webz.io Offers Self-Service Dark Web APIs with Free Credits",
     "summary": "Webz.io launched five self-service dark-web APIs that let teams search for breached accounts, stolen cookies, exposed keys, and underground discussions. The platform offers $5 free monthly credits and a pay-as-you-go model, allowing testing without upfront costs. Teams should integrate the APIs into threat-intelligence workflows, monitor returned data for credential exposure, and enforce data-classification controls.",
@@ -9553,27 +9572,6 @@ export const news: NewsBrief[] = [
       "5cb5c716",
       "chargepoint-home-flex-bypasses-authentication-via-77f3b0",
       "chargepoint-home-flex-bypasses-authentication-via-hard-coded"
-    ]
-  },
-  {
-    "slug": "chargepoint-home-flex-uploadsm-exploits-link-follo-ae25fadd",
-    "title": "ChargePoint Home Flex Uploadsm Exploits Link Follow for LPE",
-    "summary": "A file-type link-following flaw in ChargePoint Home Flex EV chargers allows local attackers to trigger a local privilege escalation after executing low-privileged code. The vulnerability, CVE-2026-131815 with CVSS 7.8, can elevate a user to root, enabling full system compromise. ChargePoint has issued a patch that fixes the uploadsm handling; administrators should update firmware promptly.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1111/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131815"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chargepoint-home-flex-uploadsm-exploits-link-follo",
-      "article-ae25fadd",
-      "ae25fadd",
-      "chargepoint-home-flex-uploadsm-exploits-link-follo-77f3b0",
-      "chargepoint-home-flex-uploadsm-exploits-link-follow-for-lpe"
     ]
   }
 ];

@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "title": "New Balance Japan Breach Reveals 3.7M Customer Records",
+    "headline": "New Balance Japan Breach Reveals 3.7M Customer Records",
+    "summary": "A third-party data breach at New Balance Japan exposed 3.74 million customer records from its online store, including personal identifiers and purchase histories. The incident stemmed from a compromised third-party vendor’s access credentials, allowing unauthorized data exfiltration without a disclosed CVE or exploit.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-11-29T15:16:42.000Z",
+    "ingestedAt": "2026-11-29T15:43:19.871Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
     "title": "Webz.io Offers Self-Service Dark Web APIs with Free Credits",
@@ -8306,22 +8322,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1112/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1111/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1111/",
-    "title": "ChargePoint Home Flex Uploadsm Exploits Link Follow for LPE",
-    "headline": "ChargePoint Home Flex Uploadsm Exploits Link Follow for LPE",
-    "summary": "A file-type link-following flaw in ChargePoint Home Flex EV chargers allows local attackers to trigger a local privilege escalation after executing low-privileged code. The vulnerability, CVE-2026-131815 with CVSS 7.8, can elevate a user to root, enabling full system compromise. ChargePoint has issued a patch that fixes the uploadsm handling; administrators should update firmware promptly.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T05:29:01.132Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1111/",
     "additionalSources": []
   }
 ]

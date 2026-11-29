@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:43:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:43:28 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>New Balance Japan Breach Reveals 3.7M Customer Records</title>
+      <link>https://secubuzz.com/news/new-balance-japan-breach-reveals-3-7m-customer-rec-53711a15</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-balance-japan-breach-reveals-3-7m-customer-rec-53711a15</guid>
+      <description><![CDATA[A third-party data breach at New Balance Japan exposed 3.74 million customer records from its online store, including personal identifiers and purchase histories. The incident stemmed from a compromised third-party vendor’s access credentials, allowing unauthorized data exfiltration without a disclosed CVE or exploit.]]></description>
+      <pubDate>Sun, 29 Nov 2026 15:16:42 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Webz.io Offers Self-Service Dark Web APIs with Free Credits</title>
       <link>https://secubuzz.com/news/webz-io-offers-self-service-dark-web-apis-with-fre-8f88abc9</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 27 Nov 2026 09:30:54 GMT</pubDate>
       <source url="https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/">SecurityWeek</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Q-Dir and DesktopOK Downloads Hijacked for Remote Access Malware</title>
-      <link>https://secubuzz.com/news/q-dir-and-desktopok-downloads-hijacked-for-remote-f6f27228</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/q-dir-and-desktopok-downloads-hijacked-for-remote-f6f27228</guid>
-      <description><![CDATA[Researchers discovered a supply-chain attack that tampered with Q-Dir and DesktopOK installers from SoftwareOK, delivering remote-access malware. Malicious code was injected during both initial downloads and update processes, bypassing integrity checks and granting attackers persistent remote control. Users should verify installer checksums, apply the latest patched versions, and monitor for unauthorized remote-access activity to mitigate the threat.]]></description>
-      <pubDate>Fri, 27 Nov 2026 09:29:30 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html">The Hacker News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
