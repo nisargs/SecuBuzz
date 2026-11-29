@@ -5,13 +5,13 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:43:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:43:13 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>New Balance Japan Breach Reveals 3.7M Customer Records</title>
-      <link>https://secubuzz.com/news/new-balance-japan-breach-reveals-3-7m-customer-rec-53711a15</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-balance-japan-breach-reveals-3-7m-customer-rec-53711a15</guid>
-      <description><![CDATA[A third-party data breach at New Balance Japan exposed 3.74 million customer records from its online store, including personal identifiers and purchase histories. The incident stemmed from a compromised third-party vendor’s access credentials, allowing unauthorized data exfiltration without a disclosed CVE or exploit.]]></description>
+      <title>New Balance Japan Exposes 3.74M Customer Records via Third-Party Vendor Breach</title>
+      <link>https://secubuzz.com/news/new-balance-japan-exposes-3-74m-customer-records-v-6ed1aeff</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-balance-japan-exposes-3-74m-customer-records-v-6ed1aeff</guid>
+      <description><![CDATA[New Balance Japan exposed 3.74 million customer records, including personal identifiers and purchase histories, in a data breach. The breach resulted from compromised credentials of a third-party vendor, granting unauthorized access to KARTE’s data store without a disclosed CVE. New Balance issued a breach notice on November 26, urged customers to monitor accounts, and called for tighter third-party access controls.]]></description>
       <pubDate>Sun, 29 Nov 2026 15:16:42 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/">BleepingComputer</source>
       <category>Breach</category>

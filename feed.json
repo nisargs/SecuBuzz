@@ -2,9 +2,9 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-    "title": "New Balance Japan Breach Reveals 3.7M Customer Records",
-    "headline": "New Balance Japan Breach Reveals 3.7M Customer Records",
-    "summary": "A third-party data breach at New Balance Japan exposed 3.74 million customer records from its online store, including personal identifiers and purchase histories. The incident stemmed from a compromised third-party vendor’s access credentials, allowing unauthorized data exfiltration without a disclosed CVE or exploit.",
+    "title": "New Balance Japan Exposes 3.74M Customer Records via Third-Party Vendor Breach",
+    "headline": "New Balance Japan Exposes 3.74M Customer Records via Third-Party Vendor Breach",
+    "summary": "New Balance Japan exposed 3.74 million customer records, including personal identifiers and purchase histories, in a data breach. The breach resulted from compromised credentials of a third-party vendor, granting unauthorized access to KARTE’s data store without a disclosed CVE. New Balance issued a breach notice on November 26, urged customers to monitor accounts, and called for tighter third-party access controls.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -13,7 +13,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/new-balance-japan-data-breach/"
+      }
+    ]
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",

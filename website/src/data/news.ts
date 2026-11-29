@@ -11,22 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
-    "slug": "new-balance-japan-breach-reveals-3-7m-customer-rec-53711a15",
-    "title": "New Balance Japan Breach Reveals 3.7M Customer Records",
-    "summary": "A third-party data breach at New Balance Japan exposed 3.74 million customer records from its online store, including personal identifiers and purchase histories. The incident stemmed from a compromised third-party vendor’s access credentials, allowing unauthorized data exfiltration without a disclosed CVE or exploit.",
+    "slug": "new-balance-japan-exposes-3-74m-customer-records-v-6ed1aeff",
+    "title": "New Balance Japan Exposes 3.74M Customer Records via Third-Party Vendor Breach",
+    "summary": "New Balance Japan exposed 3.74 million customer records, including personal identifiers and purchase histories, in a data breach. The breach resulted from compromised credentials of a third-party vendor, granting unauthorized access to KARTE’s data store without a disclosed CVE. New Balance issued a breach notice on November 26, urged customers to monitor accounts, and called for tighter third-party access controls.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
     "publishedAt": "2026-11-29T15:16:42.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/new-balance-japan-data-breach/"
+      }
+    ],
     "aliases": [
-      "new-balance-japan-breach-reveals-3-7m-customer-rec",
-      "article-53711a15",
-      "53711a15",
-      "new-balance-japan-breach-reveals-3-7m-customer-rec-70a1f4",
-      "new-balance-japan-breach-reveals-3-7m-customer-records"
+      "new-balance-japan-exposes-3-74m-customer-records-v",
+      "article-6ed1aeff",
+      "6ed1aeff",
+      "new-balance-japan-exposes-3-74m-customer-records-v-70a1f4",
+      "new-balance-japan-exposes-3-74m-customer-records-via-third-p"
     ]
   },
   {
