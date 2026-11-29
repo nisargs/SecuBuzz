@@ -319,7 +319,7 @@ export function MerchToast() {
               className="flex items-center gap-2 text-xs font-medium cursor-pointer"
             >
               <ShoppingBag className="h-3.5 w-3.5 text-accent" />
-              <span>Shop Cyber<span className="text-accent">Treat</span> <span className="text-muted text-[11px] font-normal">Designs</span></span>
+              <span>Shop Cyber<span className="text-accent">Treat</span> Designs</span>
               <ChevronUp className="h-3 w-3 text-muted group-hover:text-accent transition-transform duration-150" />
             </button>
           </motion.div>
