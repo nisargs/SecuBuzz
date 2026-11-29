@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "php-obfuscator-tool-contains-backdoor-6b853b40",
+    "title": "PHP Obfuscator Tool Contains Backdoor",
+    "summary": "A web-based PHP obfuscator, obfuscator.tools, was found to embed a backdoor enabling remote code execution. The injected payload permits unauthenticated attackers to run arbitrary PHP code, threatening any site that uses the tool. Security teams should stop using obfuscator.tools, scan for the backdoor signature, and switch to a trusted obfuscator; no patch exists.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33556",
+    "publishedAt": "2026-11-29T21:02:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "php-obfuscator-tool-contains-backdoor",
+      "article-6b853b40",
+      "6b853b40",
+      "php-obfuscator-tool-contains-backdoor-57dd81"
+    ]
+  },
+  {
     "slug": "microsoft-perception-counters-artex-attacks-3921886f",
     "title": "Microsoft Perception Counters ARTEX Attacks",
     "summary": "Microsoft Perception addresses ARTEX attacks that execute at machine speed. The tool converts a single threat article into automated exposure checks, detections, and prioritized fixes, enabling rapid response to the fast-moving ARTEX vector. Security teams should deploy Microsoft Perception to automate exposure assessments, detect ARTEX activity, and apply prioritized mitigations without manual intervention.",
@@ -9553,27 +9571,6 @@ export const news: NewsBrief[] = [
       "b593930b",
       "zdi-26-1142-autodesk-autocad-dxf-file-parsing-ntlm-77f3bb",
       "zdi-26-1142-autodesk-autocad-dxf-file-parsing-ntlm-response-"
-    ]
-  },
-  {
-    "slug": "autodesk-autocad-ntlm-response-disclosure-vulnerab-0a9a7151",
-    "title": "Autodesk AutoCAD NTLM Response Disclosure Vulnerability",
-    "summary": "A remote information-disclosure flaw in Autodesk AutoCAD allows attackers to obtain NTLM responses from affected installations. The vulnerability requires user interaction, such as visiting a malicious page or opening a malicious file, and is assigned CVE-2026-77940 with a CVSS score of 3.3.",
-    "category": "CVE",
-    "severity": "LOW",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1138/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-77940"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "autodesk-autocad-ntlm-response-disclosure-vulnerab",
-      "article-0a9a7151",
-      "0a9a7151",
-      "autodesk-autocad-ntlm-response-disclosure-vulnerab-77f3b8",
-      "autodesk-autocad-ntlm-response-disclosure-vulnerability"
     ]
   }
 ];

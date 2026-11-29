@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://isc.sans.edu/diary/rss/33556",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33556",
+    "title": "PHP Obfuscator Tool Contains Backdoor",
+    "headline": "PHP Obfuscator Tool Contains Backdoor",
+    "summary": "A web-based PHP obfuscator, obfuscator.tools, was found to embed a backdoor enabling remote code execution. The injected payload permits unauthenticated attackers to run arbitrary PHP code, threatening any site that uses the tool. Security teams should stop using obfuscator.tools, scan for the backdoor signature, and switch to a trusted obfuscator; no patch exists.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "SANS Internet Storm Center",
+    "publishedAt": "2026-11-29T21:02:10.000Z",
+    "ingestedAt": "2026-11-29T21:43:07.439Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://isc.sans.edu/diary/rss/33556",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
     "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
     "title": "Microsoft Perception Counters ARTEX Attacks",
@@ -8312,21 +8328,5 @@
     ],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1138/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1138/",
-    "title": "Autodesk AutoCAD NTLM Response Disclosure Vulnerability",
-    "headline": "Autodesk AutoCAD NTLM Response Disclosure Vulnerability",
-    "summary": "A remote information-disclosure flaw in Autodesk AutoCAD allows attackers to obtain NTLM responses from affected installations. The vulnerability requires user interaction, such as visiting a malicious page or opening a malicious file, and is assigned CVE-2026-77940 with a CVSS score of 3.3.",
-    "category": "CVE",
-    "severity": "LOW",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T06:44:14.669Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1138/",
-    "additionalSources": []
   }
 ]
