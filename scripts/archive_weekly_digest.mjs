@@ -139,19 +139,31 @@ function cleanFlawDescription(desc = '') {
   }
 
   let impact = 'gain unauthorized access or execute arbitrary commands';
-  const impactMatch = clean.match(/(?:which|that)?\s*(?:could|may|can)?\s*allow\s+(?:an?\s+)?(?:unauthenticated\s+)?(?:remote\s+)?(?:admin(?:istrator)?\s+)?(?:attacker|attackers|user|users|admin|administrators)?\s*(?:to\s+)?([^.]+)/i);
-  if (impactMatch && impactMatch[1]) {
-    impact = impactMatch[1].trim().replace(/^to\s+/i, '');
-    impact = impact.slice(0, 95).replace(/\s+\S*$/, '');
+  const verbMatch = clean.match(/\b(?:to\s+|causing\s+|resulting in\s+)(?:an?\s+)?((?:execute|take over|exploit|read|write|bypass|gain|cause|obtain|access|discover|run|inject|modify|escalate|overwrite|delete|crash|hijack|perform|leak|exfiltrate|impersonate|conduct|compromise|disrupt|view|elevate|control)\b[^.]+)/i);
+  if (verbMatch && verbMatch[1]) {
+    impact = verbMatch[1].trim();
+  } else {
+    const impactMatch = clean.match(/(?:which|that)?\s*(?:could|may|can)?\s*allow\s+(?:an?\s+)?(?:unauthenticated\s+)?(?:remote\s+)?(?:admin(?:istrator)?\s+)?(?:attackers?|users?|administrators?|admin)\s*(?:to\s+)?([^.]+)/i);
+    if (impactMatch && impactMatch[1]) {
+      impact = impactMatch[1].trim().replace(/^[a-z]\s+to\s+/i, '').replace(/^to\s+/i, '');
+    }
   }
+
+  if (impact.length > 130) {
+    impact = impact.slice(0, 130).replace(/\s+\S*$/, '');
+  }
+  impact = impact.replace(/\s+(?:via|in|by|for|with|to|from|the|a|an|on|of|at|and|or)$/i, '');
 
   return { vulnType, impact };
 }
 
 function cleanBriefSummary(summary) {
   if (!summary) return '';
-  const firstSentence = summary.split(/\.\s+/)[0];
-  return (firstSentence || summary).trim().replace(/\.$/, '');
+  let clean = summary
+    .replace(/Microsoft and vendors have released patches;?\s*/gi, 'Security advisories recommend migrating away from the defunct library; ')
+    .replace(/Microsoft released patches;?\s*/gi, 'Advisories recommend migrating away from the defunct library; ');
+  const firstSentence = clean.split(/\.\s+/)[0];
+  return (firstSentence || clean).trim().replace(/\.$/, '');
 }
 
 function getIsoWeekDetails(d) {

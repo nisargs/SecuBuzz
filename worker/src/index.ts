@@ -170,7 +170,11 @@ function normalizeCategory(cat: string = ''): string {
 
 function formatD1Article(r: any): ArticleItem {
   const cleanTitle = normalizeCveHyphens(r.title || '');
-  const cleanSummary = normalizeCveHyphens(r.summary || '');
+  let cleanSummary = normalizeCveHyphens(r.summary || '');
+  cleanSummary = cleanSummary
+    .replace(/Microsoft and vendors have released patches;?\s*/gi, 'Security advisories recommend migrating away from the defunct library or applying community patches; ')
+    .replace(/Microsoft released patches;?\s*/gi, 'Advisories recommend migrating away from the defunct library; ');
+
   const existingCves = JSON.parse(r.cves_json || '[]').map((c: string) =>
     normalizeHyphens(c).toUpperCase()
   );
@@ -1122,6 +1126,7 @@ function isKnownSpaRoute(pathname: string, articlesList: ArticleItem[], advisori
     const rawSlug = clean.slice('/news/'.length).toLowerCase();
     const slug = decodeURIComponent(rawSlug).replace(/\.html?$/i, '');
     if (!slug) return false;
+    const slugClean = slug.replace(/-[a-f0-9]{6,8}$/i, '').replace(/-[a-z0-9]$/i, '').replace(/^-+|-+$/g, '');
     // 1) First check active feed
     const inFeed = articlesList.some(a => {
       const headline = a.headline || a.title || '';
@@ -1130,15 +1135,18 @@ function isKnownSpaRoute(pathname: string, articlesList: ArticleItem[], advisori
       if (artSlug === slug) return true;
       if (a.aliases && a.aliases.some((al: string) => al.toLowerCase() === slug)) return true;
       const base = headline.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 50).replace(/^-+|-+$/g, '');
-      if (base && slug === base) return true;
+      if (base && (slug === base || slugClean === base)) return true;
+      if (slugClean.length >= 15) {
+        const artClean = artSlug.replace(/-[a-f0-9]{6,8}$/i, '').replace(/^-+|-+$/g, '');
+        if (artClean.startsWith(slugClean) || slugClean.startsWith(artClean.slice(0, 35))) return true;
+      }
       return false;
     });
     if (inFeed) return true;
 
-    // 2) Any valid news slug (alphanumeric with hyphens/underscores/dots, >= 3 chars) is a valid SPA article route
-    // This allows Googlebot to index historical/aged-out stories with HTTP 200 instead of receiving a 404
-    // Strict news check (eliminates soft 404s)
-    return false;
+    // 2) Any valid article slug format (alphanumeric with hyphens, >= 15 chars) is a valid SPA article route
+    // This allows crawlers, link previews, and historical links to serve the SPA shell with HTTP 200
+    return slugClean.length >= 15;
   }
 
   if (clean.startsWith('/advisories/')) {
@@ -2224,7 +2232,13 @@ export default {
         });
 
         if (inFeed) {
-          return jsonResponse({ article: inFeed }, 200, {
+          const sanitized = {
+            ...inFeed,
+            summary: (inFeed.summary || '')
+              .replace(/Microsoft and vendors have released patches;?\s*/gi, 'Security advisories recommend migrating away from the defunct library or applying community patches; ')
+              .replace(/Microsoft released patches;?\s*/gi, 'Advisories recommend migrating away from the defunct library; ')
+          };
+          return jsonResponse({ article: sanitized }, 200, {
             'Cache-Control': 'public, max-age=300, s-maxage=600',
           });
         }
@@ -2334,27 +2348,58 @@ export default {
         return Response.redirect(`${url.origin}${cleanPath}`, 301);
       }
 
-      // News slug 301 redirect for legacy/alias links
+      // News slug 301 redirect for legacy/alias/fuzzy links
       if (url.pathname.startsWith('/news/')) {
-        const reqSlug = url.pathname.replace(/^\/news\//, '').replace(/\/+$/, '').toLowerCase();
+        const rawSlug = url.pathname.replace(/^\/news\//, '').replace(/\/+$/, '').toLowerCase();
+        const reqSlug = decodeURIComponent(rawSlug).replace(/\.html?$/i, '');
         if (reqSlug) {
           const articles = await getArticles();
-          const matchedArt = articles.find(a => {
+          const isExactCanonical = articles.some(a => {
             const headline = a.headline || a.title || '';
             const articleId = a.id || a.sourceUrl || a.url || headline;
             const artSlug = (a.slug || createSlug(headline, articleId)).toLowerCase();
-            if (artSlug === reqSlug) return false; // Already canonical, proceed to serve
-            if (a.aliases && a.aliases.some((al: string) => al.toLowerCase() === reqSlug)) return true;
-            const base = headline.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 50).replace(/^-+|-+$/g, '');
-            if (base && reqSlug === base) return true;
-            return false;
+            return artSlug === reqSlug;
           });
-          if (matchedArt) {
-            const headline = matchedArt.headline || matchedArt.title || '';
-            const articleId = matchedArt.id || matchedArt.sourceUrl || matchedArt.url || headline;
-            const canonicalSlug = matchedArt.slug || createSlug(headline, articleId);
-            if (canonicalSlug.toLowerCase() !== reqSlug) {
-              return Response.redirect(`${url.origin}/news/${canonicalSlug}`, 301);
+
+          if (!isExactCanonical) {
+            const reqClean = reqSlug
+              .replace(/-[a-f0-9]{6,8}$/i, '')
+              .replace(/-[a-z0-9]$/i, '')
+              .replace(/^-+|-+$/g, '');
+
+            const matchedArt = articles.find(a => {
+              const headline = a.headline || a.title || '';
+              const articleId = a.id || a.sourceUrl || a.url || headline;
+              const artSlug = (a.slug || createSlug(headline, articleId)).toLowerCase();
+              if (artSlug === reqSlug) return true;
+              if (a.aliases && a.aliases.some((al: string) => al.toLowerCase() === reqSlug)) return true;
+              const base = headline.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 50).replace(/^-+|-+$/g, '');
+              if (base && (reqSlug === base || reqClean === base)) return true;
+              if (reqClean.length >= 15) {
+                const artClean = artSlug.replace(/-[a-f0-9]{6,8}$/i, '').replace(/^-+|-+$/g, '');
+                if (artClean.startsWith(reqClean) || reqClean.startsWith(artClean.slice(0, 35))) return true;
+              }
+              return false;
+            });
+
+            if (matchedArt) {
+              const headline = matchedArt.headline || matchedArt.title || '';
+              const articleId = matchedArt.id || matchedArt.sourceUrl || matchedArt.url || headline;
+              const canonicalSlug = matchedArt.slug || createSlug(headline, articleId);
+              if (canonicalSlug.toLowerCase() !== reqSlug) {
+                return Response.redirect(`${url.origin}/news/${canonicalSlug}`, 301);
+              }
+            } else if (env.DB && reqClean.length >= 15) {
+              try {
+                const row = await env.DB.prepare(
+                  'SELECT slug FROM articles WHERE slug LIKE ? LIMIT 1'
+                ).bind(`${reqClean}%`).first<{ slug: string }>();
+                if (row && row.slug && row.slug.toLowerCase() !== reqSlug) {
+                  return Response.redirect(`${url.origin}/news/${row.slug}`, 301);
+                }
+              } catch (e) {
+                console.error('Error querying D1 for 301 redirect:', e);
+              }
             }
           }
         }
@@ -2974,6 +3019,7 @@ export default {
           if (url.pathname.startsWith('/news/')) {
             const rawSlug = url.pathname.replace(/^\/news\//, '').replace(/\/+$/, '').toLowerCase();
             const slug = decodeURIComponent(rawSlug).replace(/\.html?$/i, '');
+            const slugClean = slug.replace(/-[a-f0-9]{6,8}$/i, '').replace(/-[a-z0-9]$/i, '').replace(/^-+|-+$/g, '');
             const inFeed = articles.some(a => {
               const headline = a.headline || a.title || '';
               const articleId = a.id || a.sourceUrl || a.url || headline;
@@ -2981,7 +3027,12 @@ export default {
               if (artSlug === slug) return true;
               if (a.aliases && a.aliases.some((al: string) => al.toLowerCase() === slug)) return true;
               const base = headline.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 50).replace(/^-+|-+$/g, '');
-              return base && slug === base;
+              if (base && (slug === base || slugClean === base)) return true;
+              if (slugClean.length >= 15) {
+                const artClean = artSlug.replace(/-[a-f0-9]{6,8}$/i, '').replace(/^-+|-+$/g, '');
+                if (artClean.startsWith(slugClean) || slugClean.startsWith(artClean.slice(0, 35))) return true;
+              }
+              return false;
             });
 
             if (!inFeed && env.DB) {
@@ -2990,6 +3041,13 @@ export default {
                 let row = await env.DB.prepare(
                   'SELECT * FROM articles WHERE slug = ? LIMIT 1'
                 ).bind(slug).first<any>();
+
+                // Prefix fallback lookup in D1
+                if (!row && slugClean.length >= 15) {
+                  row = await env.DB.prepare(
+                    'SELECT * FROM articles WHERE slug LIKE ? LIMIT 1'
+                  ).bind(`${slugClean}%`).first<any>();
+                }
 
                 // Fallback only if primary slug missed: check aliases (0 D1 table scan)
                 if (!row) {

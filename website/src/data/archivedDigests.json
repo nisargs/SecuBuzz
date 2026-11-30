@@ -260,7 +260,7 @@
           "product": "DiskStation Manager (DSM)",
           "vendorProduct": "Synology DiskStation Manager (DSM)",
           "vulnType": "improper encoding or escaping of output vulnerability",
-          "flawImpact": "improper encoding or escaping of output vulnerability allowing attackers to execute arbitrary code via unspecified",
+          "flawImpact": "improper encoding or escaping of output vulnerability allowing attackers to execute arbitrary code via unspecified vectors",
           "dueDate": "2026-11-21",
           "isOverdue": true,
           "ransomware": true
@@ -272,7 +272,7 @@
           "product": "Research Electronic Data Capture (REDCap)",
           "vendorProduct": "Vanderbilt University Research Electronic Data Capture (REDCap)",
           "vulnType": "code injection vulnerability",
-          "flawImpact": "code injection vulnerability allowing attackers to execute arbitrary code on the",
+          "flawImpact": "code injection vulnerability allowing attackers to execute arbitrary code on the server",
           "dueDate": "2026-11-21",
           "isOverdue": true,
           "ransomware": false
@@ -284,7 +284,7 @@
           "product": "Axis",
           "vendorProduct": "Apache Axis",
           "vulnType": "unsafe reflection vulnerability",
-          "flawImpact": "unsafe reflection vulnerability allowing attackers to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and",
+          "flawImpact": "unsafe reflection vulnerability allowing attackers to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when",
           "dueDate": "2026-11-21",
           "isOverdue": true,
           "ransomware": false
@@ -296,7 +296,7 @@
           "product": "Roller",
           "vendorProduct": "Apache Roller",
           "vulnType": "deserialization of untrusted data vulnerability",
-          "flawImpact": "deserialization of untrusted data vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
+          "flawImpact": "deserialization of untrusted data vulnerability allowing attackers to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication",
           "dueDate": "2026-11-23",
           "isOverdue": true,
           "ransomware": false
@@ -308,7 +308,7 @@
           "product": "VMware vCenter",
           "vendorProduct": "Broadcom VMware vCenter",
           "vulnType": "authentication bypass using an alternate path or channel vulnerability",
-          "flawImpact": "authentication bypass using an alternate path or channel vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
+          "flawImpact": "authentication bypass using an alternate path or channel vulnerability allowing attackers to bypass authentication and gain unauthorized access to the system",
           "dueDate": "2026-11-23",
           "isOverdue": true,
           "ransomware": false
@@ -702,7 +702,7 @@
           "product": "GPUStack",
           "vendorProduct": "GPUStack",
           "vulnType": "improper authentication vulnerability",
-          "flawImpact": "improper authentication vulnerability allowing attackers to istrative access, including user and model changes, persistent administrator API-key creation,",
+          "flawImpact": "improper authentication vulnerability allowing attackers to istrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -714,7 +714,7 @@
           "product": "OpenSSH",
           "vendorProduct": "OpenBSD OpenSSH",
           "vulnType": "unexpected status code or return value vulnerability",
-          "flawImpact": "unexpected status code or return value vulnerability allowing attackers to for authentication",
+          "flawImpact": "unexpected status code or return value vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -738,7 +738,7 @@
           "product": "Aspera Faspex",
           "vendorProduct": "IBM Aspera Faspex",
           "vulnType": "incorrect authorization vulnerability",
-          "flawImpact": "incorrect authorization vulnerability allowing attackers to authenticated user to craft a specific message to bypass authorization, causing privilege",
+          "flawImpact": "incorrect authorization vulnerability allowing attackers to bypass authorization, causing privilege escalations",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -750,7 +750,7 @@
           "product": "Multiple Products",
           "vendorProduct": "Barracuda Networks Multiple Products",
           "vulnType": "OS command injection vulnerability",
-          "flawImpact": "OS command injection vulnerability allowing attackers to authenticated administrator to inject OS commands that execute with root privileges when the",
+          "flawImpact": "OS command injection vulnerability allowing attackers to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed",
           "dueDate": "2026-11-13",
           "isOverdue": true,
           "ransomware": false
@@ -949,7 +949,7 @@
           "product": "WordPress Core",
           "vendorProduct": "WordPress Core",
           "vulnType": "security vulnerability",
-          "flawImpact": "security vulnerability allowing attackers to s to execute code on the server during the upgrade",
+          "flawImpact": "security vulnerability allowing attackers to execute code on the server during the upgrade window",
           "dueDate": "2026-11-06",
           "isOverdue": true,
           "ransomware": false
@@ -961,7 +961,7 @@
           "product": "Multiple Products",
           "vendorProduct": "Apple Multiple Products",
           "vulnType": "authentication bypass flaw",
-          "flawImpact": "authentication bypass flaw allowing attackers to with arbitrary read and write capability to bypass pointer",
+          "flawImpact": "authentication bypass flaw allowing attackers to bypass pointer authentication",
           "dueDate": "2026-11-18",
           "isOverdue": true,
           "ransomware": false
@@ -973,7 +973,7 @@
           "product": "SonicOS SSLVPN",
           "vendorProduct": "SonicWall SonicOS SSLVPN",
           "vulnType": "use of single-factor authentication vulnerability",
-          "flawImpact": "use of single-factor authentication vulnerability allowing attackers to with valid credentials for an alternate authentication method to bypass SAML authentication",
+          "flawImpact": "use of single-factor authentication vulnerability allowing attackers to bypass SAML authentication controls",
           "dueDate": "2026-11-20",
           "isOverdue": true,
           "ransomware": false
@@ -1300,7 +1300,7 @@
           "product": "Kernel",
           "vendorProduct": "Linux Kernel",
           "vulnType": "missing initialization of a variable vulnerability",
-          "flawImpact": "missing initialization of a variable vulnerability allowing attackers to for unintended modification of page-cache-backed data via failure to preserve the",
+          "flawImpact": "missing initialization of a variable vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-10-31",
           "isOverdue": true,
           "ransomware": false
@@ -1312,7 +1312,7 @@
           "product": "Community Edition and Enterprise Edition",
           "vendorProduct": "GitLab Community Edition and Enterprise Edition",
           "vulnType": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability",
-          "flawImpact": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability allowing attackers to execute arbitrary code on the GitLab server via a specially crafted regular expression in a",
+          "flawImpact": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability allowing attackers to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due",
           "dueDate": "2026-11-01",
           "isOverdue": true,
           "ransomware": false
@@ -1324,7 +1324,7 @@
           "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
           "vendorProduct": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software",
           "vulnType": "unchecked return value to NULL pointer dereference vulnerability",
-          "flawImpact": "unchecked return value to NULL pointer dereference vulnerability allowing attackers to unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a",
+          "flawImpact": "unchecked return value to NULL pointer dereference vulnerability allowing attackers to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition",
           "dueDate": "2026-11-01",
           "isOverdue": true,
           "ransomware": false
@@ -1623,7 +1623,7 @@
           "product": "SiteGuard Server Edition",
           "vendorProduct": "EG Secure Solutions SiteGuard Server Edition",
           "vulnType": "OS command injection vulnerability",
-          "flawImpact": "OS command injection vulnerability allowing attackers to execute arbitrary OS commands with root or SYSTEM privileges on the system running the",
+          "flawImpact": "OS command injection vulnerability allowing attackers to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product",
           "dueDate": "2026-10-23",
           "isOverdue": true,
           "ransomware": false
@@ -1635,7 +1635,7 @@
           "product": "Media Server",
           "vendorProduct": "Plex Media Server",
           "vulnType": "external control of file name or path vulnerability",
-          "flawImpact": "external control of file name or path vulnerability allowing attackers to write arbitrary files that may be executed on",
+          "flawImpact": "external control of file name or path vulnerability allowing attackers to write arbitrary files that may be executed on load",
           "dueDate": "2026-10-23",
           "isOverdue": true,
           "ransomware": false
@@ -1647,7 +1647,7 @@
           "product": "Media Server",
           "vendorProduct": "Plex Media Server",
           "vulnType": "improper neutralization of encoded URI schemes in a web page vulnerability",
-          "flawImpact": "improper neutralization of encoded URI schemes in a web page vulnerability allowing attackers to call other plugins' functions and supply their own",
+          "flawImpact": "improper neutralization of encoded URI schemes in a web page vulnerability allowing attackers to call other plugins' functions and supply their own parameters",
           "dueDate": "2026-10-23",
           "isOverdue": true,
           "ransomware": false
@@ -1659,7 +1659,7 @@
           "product": "VeloCloud Orchestrator",
           "vendorProduct": "Arista VeloCloud Orchestrator",
           "vulnType": "SQL injection vulnerability",
-          "flawImpact": "SQL injection vulnerability allowing attackers to access privileged internal functionality and impact the VCO",
+          "flawImpact": "SQL injection vulnerability allowing attackers to access privileged internal functionality and impact the VCO host",
           "dueDate": "2026-10-26",
           "isOverdue": true,
           "ransomware": false
@@ -1975,7 +1975,7 @@
           "product": "Connect Secure",
           "vendorProduct": "Ivanti Connect Secure",
           "vulnType": "authentication bypass by spoofing vulnerability",
-          "flawImpact": "authentication bypass by spoofing vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
+          "flawImpact": "authentication bypass by spoofing vulnerability allowing attackers to execute arbitrary commands",
           "dueDate": "2026-10-16",
           "isOverdue": true,
           "ransomware": false
@@ -1987,7 +1987,7 @@
           "product": "Windows",
           "vendorProduct": "Microsoft Windows",
           "vulnType": "command injection vulnerability",
-          "flawImpact": "command injection vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
+          "flawImpact": "command injection vulnerability allowing attackers to bypass a security feature over a network",
           "dueDate": "2026-10-16",
           "isOverdue": true,
           "ransomware": false
@@ -1999,7 +1999,7 @@
           "product": "AhsayCBS",
           "vendorProduct": "AhsayCBS",
           "vulnType": "command injection vulnerability",
-          "flawImpact": "command injection vulnerability allowing attackers to execute operating system commands via manipulation of the random parameter in the Replication",
+          "flawImpact": "command injection vulnerability allowing attackers to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s",
           "dueDate": "2026-10-17",
           "isOverdue": true,
           "ransomware": false
@@ -2011,7 +2011,7 @@
           "product": "Secure Email Gateway",
           "vendorProduct": "Cisco Secure Email Gateway",
           "vulnType": "relative path traversal vulnerability",
-          "flawImpact": "relative path traversal vulnerability allowing attackers to unauthenticated, remote attacker to write arbitrary files on the underlying operating",
+          "flawImpact": "relative path traversal vulnerability allowing attackers to write arbitrary files on the underlying operating system",
           "dueDate": "2026-10-17",
           "isOverdue": true,
           "ransomware": false
@@ -2023,7 +2023,7 @@
           "product": "AhsayCBS",
           "vendorProduct": "AhsayCBS",
           "vulnType": "improper authentication vulnerability",
-          "flawImpact": "improper authentication vulnerability allowing attackers to bypass authentication via manipulation of the random parameter in the API component’s",
+          "flawImpact": "improper authentication vulnerability allowing attackers to bypass authentication via manipulation of the random parameter in the API component’s checkSysPwd function",
           "dueDate": "2026-10-17",
           "isOverdue": true,
           "ransomware": false
@@ -2242,7 +2242,7 @@
           "product": "BIND",
           "vendorProduct": "ISC BIND",
           "vulnType": "data processing errors vulnerability",
-          "flawImpact": "data processing errors vulnerability allowing attackers to s to cause a denial of service via TKEY",
+          "flawImpact": "data processing errors vulnerability allowing attackers to cause a denial of service via TKEY queries",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
@@ -2254,7 +2254,7 @@
           "product": "Struts",
           "vendorProduct": "Apache Struts",
           "vulnType": "command injection vulnerability",
-          "flawImpact": "command injection vulnerability allowing attackers to s to execute arbitrary code via method:prefix when Dynamic Method Invocation is",
+          "flawImpact": "command injection vulnerability allowing attackers to execute arbitrary code via method:prefix when Dynamic Method Invocation is enabled",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
@@ -2266,7 +2266,7 @@
           "product": "Strapi",
           "vendorProduct": "Strapi",
           "vulnType": "cleartext storage of sensitive information vulnerability",
-          "flawImpact": "cleartext storage of sensitive information vulnerability allowing attackers to s with access to the admin panel to discover sensitive user details via the query",
+          "flawImpact": "cleartext storage of sensitive information vulnerability allowing attackers to discover sensitive user details via the query filter",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
@@ -2278,7 +2278,7 @@
           "product": "Docs",
           "vendorProduct": "ONLYOFFICE Docs",
           "vulnType": "path traversal vulnerability",
-          "flawImpact": "path traversal vulnerability allowing attackers to for remote code",
+          "flawImpact": "path traversal vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
@@ -2290,7 +2290,7 @@
           "product": "ProFTPD",
           "vendorProduct": "ProFTPD",
           "vulnType": "improper access control vulnerability",
-          "flawImpact": "improper access control vulnerability allowing attackers to s to read and write to arbitrary files via the site cpfr and site cpto",
+          "flawImpact": "improper access control vulnerability allowing attackers to read and write to arbitrary files via the site cpfr and site cpto commands",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false

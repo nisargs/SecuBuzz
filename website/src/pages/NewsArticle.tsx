@@ -68,7 +68,9 @@ export function NewsArticle() {
           setArchivedBrief({
             slug: a.slug,
             title: a.title || a.headline,
-            summary: a.summary,
+            summary: (a.summary || '')
+              .replace(/Microsoft and vendors have released patches;?\s*/gi, 'Security advisories recommend migrating away from the defunct library or applying community patches; ')
+              .replace(/Microsoft released patches;?\s*/gi, 'Advisories recommend migrating away from the defunct library; '),
             category: a.category,
             severity: a.severity,
             source: a.source || a.sourceName,

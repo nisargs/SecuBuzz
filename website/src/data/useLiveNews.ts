@@ -82,7 +82,10 @@ function transformFeed(feed: any[]): NewsBrief[] {
     if (!rawTitle) continue;
 
     const title = normalizeCveText(rawTitle);
-    const summary = normalizeCveText((art.summary || '').trim());
+    const rawSummary = normalizeCveText((art.summary || '').trim());
+    const summary = rawSummary
+      .replace(/Microsoft and vendors have released patches;?\s*/gi, 'Security advisories recommend migrating away from the defunct library or applying community patches; ')
+      .replace(/Microsoft released patches;?\s*/gi, 'Advisories recommend migrating away from the defunct library; ');
     const source = (art.source || art.sourceName || 'SecuBuzz').trim();
     const sourceUrl = (art.sourceUrl || art.url || art.id || '').trim();
     const publishedAt = art.publishedAt || new Date().toISOString();
