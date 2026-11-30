@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:24:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:46:57 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 9.6 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8</guid>
+      <description><![CDATA[Red Hat released a kernel update for Enterprise Linux 9.6 Extended Update Support addressing multiple security flaws. The update contains fixes for vulnerabilities with CVSS scores up to 9.0, but no CVE identifiers are listed in the advisory. Security teams should apply the patch immediately; Red Hat provides the kernel package via the standard update channels.]]></description>
+      <pubDate>Mon, 30 Nov 2026 15:23:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104959">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ABB Advises Update for KNXnet/IP Interface Vulnerability</title>
+      <link>https://secubuzz.com/news/abb-advises-update-for-knxnet-ip-interface-vulnera-4228b5ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/abb-advises-update-for-knxnet-ip-interface-vulnera-4228b5ab</guid>
+      <description><![CDATA[ABB issued a security advisory for its KNXnet/IP Interface IPS/S3.1.1, affecting versions up to 1.0.494. The advisory notes a vulnerability that could allow unauthorized access to the control system network, but no CVE is referenced. Users should review the provided links and install any available updates through the vendor’s support portal to mitigate the risk.]]></description>
+      <pubDate>Mon, 30 Nov 2026 15:07:51 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>US Air Force Platform Breached by Undisclosed Vulnerability</title>
+      <link>https://secubuzz.com/news/us-air-force-platform-breached-by-undisclosed-vuln-9b1c9ca9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/us-air-force-platform-breached-by-undisclosed-vuln-9b1c9ca9</guid>
+      <description><![CDATA[Check Point Research reported a breach of the US Air Force’s computing platform, where attackers exploited an undisclosed software vulnerability. The intrusion disrupted application migrations and software updates, potentially exposing sensitive military and personnel data, though the full extent remains unclear. Security teams should conduct a thorough forensic investigation, apply vendor patches, and monitor for further anomalous activity.]]></description>
+      <pubDate>Mon, 30 Nov 2026 14:54:33 GMT</pubDate>
+      <source url="https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/">Check Point Research</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-5aa94130</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-5aa94130</guid>
+      <description><![CDATA[Red Hat released a kernel update for Enterprise Linux 8 addressing several security issues. The fixes cover vulnerabilities with CVSS scores up to 8.5, but no CVE identifiers are disclosed in the advisory. Apply the kernel package via the standard update mechanism to mitigate the identified weaknesses immediately for all systems.]]></description>
+      <pubDate>Mon, 30 Nov 2026 14:29:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104852">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Socket.dev Releases Function-Level Reachability for Rust</title>
+      <link>https://secubuzz.com/news/socket-dev-releases-function-level-reachability-fo-0dc6a948</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/socket-dev-releases-function-level-reachability-fo-0dc6a948</guid>
+      <description><![CDATA[Socket.dev introduces a build-aware, function-level reachability tool for Rust, tracing execution paths through dependencies and generated code to identify vulnerable functions. The tool analyzes binaries and source, mapping call graphs and highlighting functions that may be exposed to security risks without runtime instrumentation. Integrating it into CI pipelines generates reachability reports that help prioritize patching and hardening efforts.]]></description>
+      <pubDate>Mon, 30 Nov 2026 14:19:45 GMT</pubDate>
+      <source url="https://socket.dev/blog/rust-function-level-reachability">Socket.dev</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Dell security advisory (AV26-1213)</title>
+      <link>https://secubuzz.com/news/dell-security-advisory-av26-1213-728cc7c6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dell-security-advisory-av26-1213-728cc7c6</guid>
+      <description><![CDATA[DSA-2026-451: Security Update for Dell Enterprise SONiC Distribution . DSA-2026-507: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple . DSA-2026-386: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple .]]></description>
+      <pubDate>Mon, 30 Nov 2026 14:18:03 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213">Canadian Centre for Cyber Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:104971: Important: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_72_1, and kpatch-patch-4_18_0-553_85_1 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-104971-important-kpatch-patch-4-18-0-553-d9894915</link>
@@ -143,6 +197,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Important Qt5-Qtbase Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-qt5-qtbase-security-updat-a581dea7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-qt5-qtbase-security-updat-a581dea7</guid>
+      <description><![CDATA[Red Hat released an important security update for qt5-qtbase on RHEL 8.6 Advanced Mission Critical Update Support, addressing multiple vulnerabilities. The update patches several CVEs, each with a CVSS base score indicating high risk, with identifiers listed in the advisory references. Users should apply the update via the standard package manager to prevent exploitation.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:04:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104813">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>AI Reclaimed for Public Good</title>
       <link>https://secubuzz.com/news/ai-reclaimed-for-public-good-e4d181ad</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-reclaimed-for-public-good-e4d181ad</guid>
@@ -177,6 +240,15 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
       <source url="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Important Python3.12 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-python3-12-security-upd-796221dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-python3-12-security-upd-796221dd</guid>
+      <description><![CDATA[Red Hat issued an important security update for python3.12 on RHEL 10.0 Extended Update Support, addressing vulnerabilities that could allow code execution. The update patches several CVEs, each with a CVSS base score indicating high risk, with identifiers listed in the advisory references. Customers should apply the update immediately via the standard package manager to mitigate potential exploitation.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:50:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104834">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Releases qt6-qtbase Security Update</title>
@@ -384,78 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 09:46:08 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104679">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Python-Urwid Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-python-urwid-security-update-ef474e01</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-python-urwid-security-update-ef474e01</guid>
-      <description><![CDATA[Red Hat released a security update for the python-urwid library on RHEL 10, addressing a vulnerability that could allow unauthorized code execution. The flaw permits arbitrary code execution via malformed input, with a CVSS score classified as Important, indicating high severity. Red Hat recommends applying the RHSA-2026:104683 update immediately; no additional workarounds are required.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:38:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104683">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GrapheneOS Delays Pixel 11 Support Over Hardware Memory Tagging</title>
-      <link>https://secubuzz.com/news/grapheneos-delays-pixel-11-support-over-hardware-m-eb5e927d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/grapheneos-delays-pixel-11-support-over-hardware-m-eb5e927d</guid>
-      <description><![CDATA[GrapheneOS delayed official operating system builds for Google Pixel 11 devices despite Android restoring key security feature requirements. Google introduced post-quantum cryptography signatures for secure boot processes, though hardware memory tagging implementation concerns caused the deployment hold. GrapheneOS developers continue assessing hardware-level security mechanisms before extending support to the newly released smartphone platform.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:26:34 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel-RT Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-8ff8ca49</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-8ff8ca49</guid>
-      <description><![CDATA[Red Hat released a kernel-rt security update for RHEL 7 ELS, addressing multiple kernel vulnerabilities. The update fixes several CVE-identified flaws, each with a CVSS base score listed in the advisory references, and is rated Important. Apply the kernel-rt patch promptly to prevent exploitation, preserve system stability, and maintain operational continuity.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:15:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104678">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RubyGems Upload Flaw Enables Authenticated RCE</title>
-      <link>https://secubuzz.com/news/rubygems-upload-flaw-enables-authenticated-rce-4d062611</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rubygems-upload-flaw-enables-authenticated-rce-4d062611</guid>
-      <description><![CDATA[RubyGems.org disclosed a critical package upload flaw that allows authenticated attackers to execute code on registry servers by manipulating gem metadata processing. Maintainers demonstrated remote code execution in a local test using Ruby 4.0.9, but no evidence of public exploitation has been observed. Security teams should apply the RubyGems patch immediately and monitor registry logs for anomalous upload activity.]]></description>
-      <pubDate>Mon, 30 Nov 2026 08:57:03 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-rubygems-vulnerability/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>easyDNS Breach Exposes Customer Data and AWS Keys</title>
-      <link>https://secubuzz.com/news/easydns-breach-exposes-customer-data-and-aws-keys-7399ac5a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/easydns-breach-exposes-customer-data-and-aws-keys-7399ac5a</guid>
-      <description><![CDATA[Canadian registrar easyDNS confirmed attackers breached its AWS account, exfiltrating customer personal data and AWS access keys. The breach leveraged unauthorized access to the AWS environment, potentially enabling credential theft and further compromise of customer services. easyDNS has notified affected customers, reset compromised keys, and is conducting a full security review of its AWS infrastructure.]]></description>
-      <pubDate>Mon, 30 Nov 2026 08:53:56 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Android Banking Malware Godfather Tech Targets 182 Banks</title>
-      <link>https://secubuzz.com/news/android-banking-malware-godfather-tech-targets-182-36c9c9e0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-banking-malware-godfather-tech-targets-182-36c9c9e0</guid>
-      <description><![CDATA[Researchers uncovered Android banking malware, Godfather Tech, that impersonates 182 banks across 56 countries and 38 crypto platforms. The malware leverages AI to identify high-value victims, harvesting credentials and facilitating unauthorized financial transfers. Security teams should update Android OS, install reputable security apps, and monitor for suspicious banking app behavior.]]></description>
-      <pubDate>Mon, 30 Nov 2026 08:51:11 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>WP Rocket CVE Enables Unauthenticated PHP Code Execution</title>
-      <link>https://secubuzz.com/news/wp-rocket-cve-enables-unauthenticated-php-code-exe-cf102927</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wp-rocket-cve-enables-unauthenticated-php-code-exe-cf102927</guid>
-      <description><![CDATA[A critical WP Rocket flaw, CVE-2026-125812 (CVSS 9.8), permits unauthenticated attackers to write and execute malicious PHP code on vulnerable WordPress sites. The vulnerability affects WP Rocket versions 3.15 through 3.24.1 and is actively exploitable, as demonstrated by public proof-of-concept attacks. Administrators must upgrade to WP Rocket 3.24.2 or later immediately to block code injection and maintain site integrity.]]></description>
-      <pubDate>Mon, 30 Nov 2026 08:50:23 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Top 10 AI Security Tools Ranked 2026</title>
-      <link>https://secubuzz.com/news/top-10-ai-security-tools-ranked-2026-c4dacb09</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-10-ai-security-tools-ranked-2026-c4dacb09</guid>
-      <description><![CDATA[The article presents a 2026 ranking of AI security solutions, covering LLM runtime protection, AI-SPM, supply-chain hardening, and model red-teaming. Each vendor is scored within its lane, and the list highlights leaders in prompt-injection shielding, asset governance, and model hardening. Security teams can use the rankings to prioritize investments in AI-centric defensive tooling and align procurement with industry best practices.]]></description>
-      <pubDate>Mon, 30 Nov 2026 08:36:32 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-ai-security-tools/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

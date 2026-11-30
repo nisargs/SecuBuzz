@@ -11,6 +11,117 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8",
+    "title": "Red Hat Issues Kernel Update for RHEL 9.6 EUS",
+    "summary": "Red Hat released a kernel update for Enterprise Linux 9.6 Extended Update Support addressing multiple security flaws. The update contains fixes for vulnerabilities with CVSS scores up to 9.0, but no CVE identifiers are listed in the advisory. Security teams should apply the patch immediately; Red Hat provides the kernel package via the standard update channels.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104959",
+    "publishedAt": "2026-11-30T15:23:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-9-6-eus",
+      "article-b60f3ac8",
+      "b60f3ac8",
+      "red-hat-issues-kernel-update-for-rhel-9-6-eus-2ee261"
+    ]
+  },
+  {
+    "slug": "abb-advises-update-for-knxnet-ip-interface-vulnera-4228b5ab",
+    "title": "ABB Advises Update for KNXnet/IP Interface Vulnerability",
+    "summary": "ABB issued a security advisory for its KNXnet/IP Interface IPS/S3.1.1, affecting versions up to 1.0.494. The advisory notes a vulnerability that could allow unauthorized access to the control system network, but no CVE is referenced. Users should review the provided links and install any available updates through the vendor’s support portal to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215",
+    "publishedAt": "2026-11-30T15:07:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "abb-advises-update-for-knxnet-ip-interface-vulnera",
+      "article-4228b5ab",
+      "4228b5ab",
+      "abb-advises-update-for-knxnet-ip-interface-vulnera-9325dc",
+      "abb-advises-update-for-knxnet-ip-interface-vulnerability"
+    ]
+  },
+  {
+    "slug": "us-air-force-platform-breached-by-undisclosed-vuln-9b1c9ca9",
+    "title": "US Air Force Platform Breached by Undisclosed Vulnerability",
+    "summary": "Check Point Research reported a breach of the US Air Force’s computing platform, where attackers exploited an undisclosed software vulnerability. The intrusion disrupted application migrations and software updates, potentially exposing sensitive military and personnel data, though the full extent remains unclear. Security teams should conduct a thorough forensic investigation, apply vendor patches, and monitor for further anomalous activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Check Point Research",
+    "sourceUrl": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
+    "publishedAt": "2026-11-30T14:54:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-air-force-platform-breached-by-undisclosed-vuln",
+      "article-9b1c9ca9",
+      "9b1c9ca9",
+      "us-air-force-platform-breached-by-undisclosed-vuln-73049e",
+      "us-air-force-platform-breached-by-undisclosed-vulnerability"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-8-5aa94130",
+    "title": "Red Hat Issues Kernel Update for RHEL 8",
+    "summary": "Red Hat released a kernel update for Enterprise Linux 8 addressing several security issues. The fixes cover vulnerabilities with CVSS scores up to 8.5, but no CVE identifiers are disclosed in the advisory. Apply the kernel package via the standard update mechanism to mitigate the identified weaknesses immediately for all systems.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104852",
+    "publishedAt": "2026-11-30T14:29:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-8",
+      "article-5aa94130",
+      "5aa94130",
+      "red-hat-issues-kernel-update-for-rhel-8-2ee25d"
+    ]
+  },
+  {
+    "slug": "socket-dev-releases-function-level-reachability-fo-0dc6a948",
+    "title": "Socket.dev Releases Function-Level Reachability for Rust",
+    "summary": "Socket.dev introduces a build-aware, function-level reachability tool for Rust, tracing execution paths through dependencies and generated code to identify vulnerable functions. The tool analyzes binaries and source, mapping call graphs and highlighting functions that may be exposed to security risks without runtime instrumentation. Integrating it into CI pipelines generates reachability reports that help prioritize patching and hardening efforts.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/rust-function-level-reachability",
+    "publishedAt": "2026-11-30T14:19:45.946Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "socket-dev-releases-function-level-reachability-fo",
+      "article-0dc6a948",
+      "0dc6a948",
+      "socket-dev-releases-function-level-reachability-fo-20895f",
+      "socket-dev-releases-function-level-reachability-for-rust"
+    ]
+  },
+  {
+    "slug": "dell-security-advisory-av26-1213-728cc7c6",
+    "title": "Dell security advisory (AV26-1213)",
+    "summary": "DSA-2026-451: Security Update for Dell Enterprise SONiC Distribution . DSA-2026-507: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple . DSA-2026-386: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple .",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213",
+    "publishedAt": "2026-11-30T14:18:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dell-security-advisory-av26-1213",
+      "article-728cc7c6",
+      "728cc7c6",
+      "dell-security-advisory-av26-1213-699b87"
+    ]
+  },
+  {
     "slug": "rhsa-2026-104971-important-kpatch-patch-4-18-0-553-d9894915",
     "title": "RHSA-2026:104971: Important: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_72_1, and kpatch-patch-4_18_0-553_85_1 security update",
     "summary": "An update for kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_72_1, and kpatch-patch-4_18_0-553_85_1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -288,6 +399,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-important-qt5-qtbase-security-updat-a581dea7",
+    "title": "Red Hat Issues Important Qt5-Qtbase Security Update",
+    "summary": "Red Hat released an important security update for qt5-qtbase on RHEL 8.6 Advanced Mission Critical Update Support, addressing multiple vulnerabilities. The update patches several CVEs, each with a CVSS base score indicating high risk, with identifiers listed in the advisory references. Users should apply the update via the standard package manager to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104813",
+    "publishedAt": "2026-11-30T12:04:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-qt5-qtbase-security-updat",
+      "article-a581dea7",
+      "a581dea7",
+      "red-hat-issues-important-qt5-qtbase-security-updat-2ee25d",
+      "red-hat-issues-important-qt5-qtbase-security-update"
+    ]
+  },
+  {
     "slug": "ai-reclaimed-for-public-good-e4d181ad",
     "title": "AI Reclaimed for Public Good",
     "summary": "The essay, part of a MIT Press round table, argues that AI should be harnessed to strengthen human agency and democracy, not undermine them. It cites Melvin Kranzberg's 1985 assertion that technology is neither good nor bad, emphasizing that outcomes depend on economic systems embedding AI. The author calls for designing AI affordances that promote democratic values and human agency.",
@@ -359,6 +489,25 @@ export const news: NewsBrief[] = [
       "article-56899b27",
       "56899b27",
       "quantum-computing-poses-encryption-risks-6a24ea"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-python3-12-security-upd-796221dd",
+    "title": "Red Hat Releases Important Python3.12 Security Update",
+    "summary": "Red Hat issued an important security update for python3.12 on RHEL 10.0 Extended Update Support, addressing vulnerabilities that could allow code execution. The update patches several CVEs, each with a CVSS base score indicating high risk, with identifiers listed in the advisory references. Customers should apply the update immediately via the standard package manager to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104834",
+    "publishedAt": "2026-11-30T11:50:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-python3-12-security-upd",
+      "article-796221dd",
+      "796221dd",
+      "red-hat-releases-important-python3-12-security-upd-2ee25d",
+      "red-hat-releases-important-python3-12-security-update"
     ]
   },
   {
@@ -1020,6 +1169,25 @@ export const news: NewsBrief[] = [
       "5355e58c",
       "malwarebytes-labs-weekly-security-overview-nov-23-472d07",
       "malwarebytes-labs-weekly-security-overview-nov-23-29"
+    ]
+  },
+  {
+    "slug": "crowdstrike-links-build-to-runtime-for-cloud-ai-se-82f510c7",
+    "title": "CrowdStrike Links Build to Runtime for Cloud AI Security",
+    "summary": "CrowdStrike unveiled a solution at AWS re:Invent that links build artifacts to runtime environments, aiming to secure cloud AI infrastructure. The approach integrates build metadata with runtime telemetry, enabling teams to detect anomalies and enforce policies across AI services. CrowdStrike recommends adopting the solution as part of a continuous security pipeline, available via AWS Marketplace and SDKs.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-links-build-to-runtime-for-cloud-ai-se",
+      "article-82f510c7",
+      "82f510c7",
+      "crowdstrike-links-build-to-runtime-for-cloud-ai-se-48f233",
+      "crowdstrike-links-build-to-runtime-for-cloud-ai-security"
     ]
   },
   {
@@ -9344,164 +9512,6 @@ export const news: NewsBrief[] = [
       "article-5d8d7142",
       "5d8d7142",
       "soc-budget-reset-five-priorities-to-cut-costs-7ecfa0"
-    ]
-  },
-  {
-    "slug": "cisa-adds-three-vulnerabilities-to-kev-catalog-d6d46ce7",
-    "title": "CISA Adds Three Vulnerabilities to KEV Catalog",
-    "summary": "CISA added three vulnerabilities-CVE-2026-131914, CVE-2026-132165, and CVE-2026-132224-to its Known Exploited Vulnerabilities catalog after confirming active exploitation. The update signals that these flaws, including Idunno AntiCsrf deserialization, Drupal Core RCE, and Optimizely state data control, pose significant risks to federal agencies. Federal agencies must prioritize rapid remediation per Binding Operational Directive 26-04, applying vendor patches or workarounds to mitigate high-risk vulnerabilities.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-131914",
-      "CVE-2026-132165",
-      "CVE-2026-132224"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-three-vulnerabilities-to-kev-catalog",
-      "article-d6d46ce7",
-      "d6d46ce7",
-      "cisa-adds-three-vulnerabilities-to-kev-catalog-2a7c77"
-    ]
-  },
-  {
-    "slug": "schneider-electric-ecostruxure-rapsody-vulnerabili-85289464",
-    "title": "Schneider Electric EcoStruxure Rapsody Vulnerability",
-    "summary": "Schneider Electric reported a memory corruption flaw in EcoStruxure Power Build Rapsody that can cause heap or stack buffer overflows. The CVSS 5.3 vulnerability permits local attackers to trigger memory corruption and potentially execute arbitrary code if not patched. Affected releases include generic/CVSS Vendor Equipment v3 5.3; users should apply vendor patches or workarounds promptly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "schneider-electric-ecostruxure-rapsody-vulnerabili",
-      "article-85289464",
-      "85289464",
-      "schneider-electric-ecostruxure-rapsody-vulnerabili-41abb8",
-      "schneider-electric-ecostruxure-rapsody-vulnerability"
-    ]
-  },
-  {
-    "slug": "danfoss-ak-sm-8xxa-vulnerability-enables-remote-co-f03778b7",
-    "title": "Danfoss AK-SM 8xxA Vulnerability Enables Remote Code Execution",
-    "summary": "Danfoss AK-SM 8xxA Series suffers a stack-based buffer overflow in an unauthenticated CGI handler that lets attackers send crafted HTTP/S POST requests. CVE-2026-129713 scores CVSS 9.8, causing memory corruption, webserver restart, and potentially arbitrary code execution with webserver privileges. Affected firmware versions are listed by Danfoss; users must apply the vendor patch or upgrade firmware immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-129713"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "danfoss-ak-sm-8xxa-vulnerability-enables-remote-co",
-      "article-f03778b7",
-      "f03778b7",
-      "danfoss-ak-sm-8xxa-vulnerability-enables-remote-co-41abb8",
-      "danfoss-ak-sm-8xxa-vulnerability-enables-remote-code-executi"
-    ]
-  },
-  {
-    "slug": "automationdirect-c-more-ea9-programming-software-4e483033",
-    "title": "AutomationDirect C-More EA9 Programming Software",
-    "summary": "The following versions of AutomationDirect C-More EA9 Programming Software are affected: C-More EA9 Programming Software CVSS Vendor Equipment v3 7.8 AutomationDirect C-More EA9 Programming Software 1 Vulnerability Heap-based Buffer Overflow . An attacker can exploit this vulnerability by convincing a user to open a malicious project file delivered through common distribution channels such as email, file sharing, or removable media. The flaw is tracked as CVE-2026-127280.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-    "publishedAt": "2026-11-24T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-127280"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "automationdirect-c-more-ea9-programming-software",
-      "article-4e483033",
-      "4e483033",
-      "automationdirect-c-more-ea9-programming-software-41abb8"
-    ]
-  },
-  {
-    "slug": "kepco-data-breach-exposes-1-5-million-personal-rec-8eae557f",
-    "title": "KEPCO Data Breach Exposes 1.5 Million Personal Records",
-    "summary": "Hackers accessed KEPCO’s customer portal and supplier relationship management platform, exfiltrating personal data of approximately 1.5 million users. The breach involved names, contact details, and possibly financial identifiers, though the full data scope is unclear. KEPCO has not yet released a detailed incident response plan; affected parties should monitor for identity theft and consider credit monitoring services.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/",
-    "publishedAt": "2026-11-24T11:50:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kepco-data-breach-exposes-1-5-million-personal-rec",
-      "article-8eae557f",
-      "8eae557f",
-      "kepco-data-breach-exposes-1-5-million-personal-rec-c32c46",
-      "kepco-data-breach-exposes-1-5-million-personal-records"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102920-important-thunderbird-security-bu-5e6b18ed",
-    "title": "RHSA-2026:102920: Important: thunderbird security, bug fix, and enhancement update",
-    "summary": "An update for thunderbird is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102920",
-    "publishedAt": "2026-11-24T11:50:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102920-important-thunderbird-security-bu",
-      "article-5e6b18ed",
-      "5e6b18ed",
-      "rhsa-2026-102920-important-thunderbird-security-bu-2ee178",
-      "rhsa-2026-102920-important-thunderbird-security-bug-fix-and-"
-    ]
-  },
-  {
-    "slug": "eviltokens-phishing-persists-after-microsoft-taked-12d2a0bf",
-    "title": "EvilTokens Phishing Persists After Microsoft Takedown",
-    "summary": "Despite Microsoft shutting down the EvilTokens phishing-as-a-service kit, attackers continue to deploy new phishing hosts targeting Microsoft 365 accounts. The campaign exploits social engineering to trick users into revealing credentials, potentially granting attackers full access to corporate Microsoft 365 environments. Security teams should enforce multi-factor authentication, monitor for anomalous sign-ins, and educate users about phishing indicators.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/eviltokens-phishing/",
-    "publishedAt": "2026-11-24T11:36:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eviltokens-phishing-persists-after-microsoft-taked",
-      "article-12d2a0bf",
-      "12d2a0bf",
-      "eviltokens-phishing-persists-after-microsoft-taked-686bbb",
-      "eviltokens-phishing-persists-after-microsoft-takedown"
-    ]
-  },
-  {
-    "slug": "libreoffice-vulnerabilities-patched-in-rhel-9-4-sa-f14f6a42",
-    "title": "LibreOffice Vulnerabilities Patched in RHEL 9.4 SAP",
-    "summary": "Red Hat released a security update for LibreOffice on RHEL 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS base scores available via CVE references, but no active exploitation has been reported. Administrators should apply the latest LibreOffice package to mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102889",
-    "publishedAt": "2026-11-24T11:29:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "libreoffice-vulnerabilities-patched-in-rhel-9-4-sa",
-      "article-f14f6a42",
-      "f14f6a42",
-      "libreoffice-vulnerabilities-patched-in-rhel-9-4-sa-2ee175",
-      "libreoffice-vulnerabilities-patched-in-rhel-9-4-sap"
     ]
   }
 ];
