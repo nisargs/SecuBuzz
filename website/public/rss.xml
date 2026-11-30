@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:45:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:45:34 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues httpd Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-issues-httpd-security-patch-28678ceb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-httpd-security-patch-28678ceb</guid>
+      <description><![CDATA[A vulnerability in httpd on Red Hat Enterprise Linux 6 Extended Lifecycle Support has triggered a security update. The flaw, referenced by linked CVE entries, permits remote code execution through crafted HTTP requests, posing a significant threat to web services. Red Hat advises installing the RHSA-2026:104806 patch or updating httpd to the latest version to eliminate the vulnerability.]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:20:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104806">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104677: Critical: kernel security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104677-critical-kernel-security-bug-fix-0dadbe67</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104677-critical-kernel-security-bug-fix-0dadbe67</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 09:56:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104677">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>MadApe Phishing Kit Hijacks Microsoft 365 via Device Code</title>
+      <link>https://secubuzz.com/news/madape-phishing-kit-hijacks-microsoft-365-via-devi-9ee2392b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/madape-phishing-kit-hijacks-microsoft-365-via-devi-9ee2392b</guid>
+      <description><![CDATA[MadApe phishing kit obtains Microsoft 365 access by exploiting Device Code authentication, bypassing password collection. When the sign-in completes, attackers receive an access token and a refresh token, granting read access to mailboxes and files. Security teams should enforce multi-factor authentication, monitor for anomalous device code usage, and apply Microsoft’s mitigations to protect tenant access.]]></description>
+      <pubDate>Mon, 30 Nov 2026 09:52:24 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases python-urwid Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-releases-python-urwid-security-patch-30857c19</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-python-urwid-security-patch-30857c19</guid>
+      <description><![CDATA[A critical flaw in python-urwid used by Red Hat Enterprise Linux 9 has been identified, prompting a security update. The vulnerability, detailed in linked CVE references, allows attackers to execute arbitrary code via malformed UI data, potentially compromising system integrity. Red Hat recommends applying the RHSA-2026:104682 patch immediately, or upgrading to the latest python-urwid package to mitigate the risk.]]></description>
+      <pubDate>Mon, 30 Nov 2026 09:48:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104682">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104679: Important: kernel security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104679-important-kernel-security-update-75bf4101</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104679-important-kernel-security-update-75bf4101</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 09:46:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104679">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases Python-Urwid Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-python-urwid-security-update-ef474e01</link>
@@ -71,12 +116,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>Ranking 2026 Zero Trust Security Platforms</title>
+      <link>https://secubuzz.com/news/ranking-2026-zero-trust-security-platforms-41aac27d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ranking-2026-zero-trust-security-platforms-41aac27d</guid>
+      <description><![CDATA[The article evaluates zero trust security platforms for 2026, highlighting vendors that anchor identity, network, device, or data pillars. It explains that no single platform delivers a complete architecture, encouraging organizations to combine a lead pillar with integrations for continuous verification. Readers can use the ranking to select a foundational solution and layer tools, aligning with security posture and compliance.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:34:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-zero-trust-platforms/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>DWP Systems Offline After Deliberate Cyberattack</title>
       <link>https://secubuzz.com/news/dwp-systems-offline-after-deliberate-cyberattack-ca7cadd8</link>
       <guid isPermaLink="true">https://secubuzz.com/news/dwp-systems-offline-after-deliberate-cyberattack-ca7cadd8</guid>
       <description><![CDATA[The UK Department for Work and Pensions experienced a deliberate cyberattack that forced its systems offline. The attack likely involved unauthorized access to internal networks, disrupting service availability and potentially exposing sensitive employee data; however, no data exfiltration was reported. Security teams should conduct a full forensic investigation, patch vulnerable systems, and reinforce network segmentation to prevent future incidents.]]></description>
       <pubDate>Mon, 30 Nov 2026 08:22:53 GMT</pubDate>
       <source url="https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>RuneScape Systems Breached, Prompting Shutdown and Token Reset</title>
+      <link>https://secubuzz.com/news/runescape-systems-breached-prompting-shutdown-and-53ab006c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/runescape-systems-breached-prompting-shutdown-and-53ab006c</guid>
+      <description><![CDATA[Hackers breached Jagex's RuneScape login servers, forcing a temporary shutdown of both RuneScape and Old School RuneScape services. The unauthorized access exploited an undisclosed vulnerability in the authentication subsystem, allowing attackers to compromise session tokens and potentially hijack user accounts. Jagex contained the breach, restored service, and reset all authentication tokens, requiring players to verify via email before re-logging.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:07:17 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/runescape-data-breach/">Cyber Security News</source>
       <category>Breach</category>
     </item>
     <item>
@@ -393,69 +456,6 @@
       <pubDate>Fri, 27 Nov 2026 16:36:11 GMT</pubDate>
       <source url="https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html">The Hacker News</source>
       <category>Nation State</category>
-    </item>
-    <item>
-      <title>Matters.AI Secures Largest Indian Cyber Pre-Series A</title>
-      <link>https://secubuzz.com/news/matters-ai-secures-largest-indian-cyber-pre-series-e660a747</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/matters-ai-secures-largest-indian-cyber-pre-series-e660a747</guid>
-      <description><![CDATA[Matters.AI raised India’s largest cybersecurity pre-Series A round, merging four legacy tools into an autonomous AI platform that traces data lineage, analyzes intent, and remediates threats. It fuses data-loss-prevention, identity-access-management, and threat-intelligence engines for continuous monitoring and automated policy enforcement. Funding will accelerate development, expand market reach, and enhance AI-driven remediation for mid-market enterprises.]]></description>
-      <pubDate>Fri, 27 Nov 2026 15:27:20 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>U.S. Air Force Cloud One Platform Breached by Hackers, Exposing Classified Data</title>
-      <link>https://secubuzz.com/news/u-s-air-force-cloud-one-platform-breached-by-hacke-3a62d6c0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/u-s-air-force-cloud-one-platform-breached-by-hacke-3a62d6c0</guid>
-      <description><![CDATA[In early 2024, hackers breached the U.S. Air Force’s Cloud One platform, compromising classified military, personnel, and logistics data. The intrusion exploited unpatched vulnerabilities and misconfigurations uncovered during recent upgrade work, allowing unauthorized access to sensitive information. Air Force security teams are conducting a comprehensive audit, applying pending patches, tightening access controls, and monitoring for further anomalous activity.]]></description>
-      <pubDate>Fri, 27 Nov 2026 15:09:40 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Unmanaged VMs Pose Hidden Security Risks</title>
-      <link>https://secubuzz.com/news/unmanaged-vms-pose-hidden-security-risks-fe89f965</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/unmanaged-vms-pose-hidden-security-risks-fe89f965</guid>
-      <description><![CDATA[Unmanaged virtual machines, often left unpatched with excessive permissions, create security blind spots across IT infrastructures. The flaw arises from incomplete lifecycle management, letting dormant VMs keep open ports and privileged accounts that attackers can exploit for lateral movement. Organizations should adopt centralized management, enforce strict access controls, and automate lifecycle to eliminate orphaned VMs and shrink the attack surface.]]></description>
-      <pubDate>Fri, 27 Nov 2026 15:00:10 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Drupal Sites Hijacked via Second Critical Flaw</title>
-      <link>https://secubuzz.com/news/drupal-sites-hijacked-via-second-critical-flaw-2e4ce2bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/drupal-sites-hijacked-via-second-critical-flaw-2e4ce2bb</guid>
-      <description><![CDATA[Attackers hijack Drupal sites by exploiting a second critical flaw that remains vulnerable after the first patch. The flaw allows remote code execution via malicious module injection, giving attackers full control of the CMS. Drupal released an emergency patch for the second flaw; administrators must apply it immediately and audit installed modules.]]></description>
-      <pubDate>Fri, 27 Nov 2026 14:53:16 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Raise Freezer to 100°C, Lock Technicians Out</title>
-      <link>https://secubuzz.com/news/hackers-raise-freezer-to-100-c-lock-technicians-ou-c1744f43</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-raise-freezer-to-100-c-lock-technicians-ou-c1744f43</guid>
-      <description><![CDATA[Hackers set a freezer chamber’s temperature to 100°C at Salamerija Alpija in Slovenia and blocked technician login to the cooling control system. The attackers replaced the login screen with a photo of Italian minister Matteo Salvini, denying legitimate operators and risking food safety. Operators should verify firmware integrity, apply vendor patches, and enforce multi-factor authentication to prevent unauthorized control changes.]]></description>
-      <pubDate>Fri, 27 Nov 2026 14:52:38 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/freezer-control-cyberattack/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>NFS2ROOT CVE Enables Full Control of Unpatched Servers</title>
-      <link>https://secubuzz.com/news/nfs2root-cve-enables-full-control-of-unpatched-ser-4953ca47</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nfs2root-cve-enables-full-control-of-unpatched-ser-4953ca47</guid>
-      <description><![CDATA[A critical Linux kernel flaw, CVE-2026-99362, lets attackers gain full control of unpatched NFS servers without authentication. The vulnerability affects the NFS server when NFSv4.1 or NFSv4.2 is enabled and the attacker can reach TCP port 2049, enabling remote code execution. Kernel maintainers have released a patch; administrators should update the kernel immediately and disable NFSv4 if possible.]]></description>
-      <pubDate>Fri, 27 Nov 2026 14:48:39 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nfs2root-linux-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Malwarebytes Offers 50% Discount on Security Subscriptions</title>
-      <link>https://secubuzz.com/news/malwarebytes-offers-50-discount-on-security-subscr-f4ccff5a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malwarebytes-offers-50-discount-on-security-subscr-f4ccff5a</guid>
-      <description><![CDATA[Malwarebytes offers a 50% discount on security subscriptions during its 2026 Black Friday and Cyber Monday promotion. The bundle covers antivirus, VPN, identity theft protection, and personal data removal services for individuals, families, and small businesses. Customers should review license terms, confirm activation dates, and monitor renewal schedules to maintain protection after the promotion ends.]]></description>
-      <pubDate>Fri, 27 Nov 2026 14:22:06 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

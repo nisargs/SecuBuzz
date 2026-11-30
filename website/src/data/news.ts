@@ -11,6 +11,98 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-httpd-security-patch-28678ceb",
+    "title": "Red Hat Issues httpd Security Patch",
+    "summary": "A vulnerability in httpd on Red Hat Enterprise Linux 6 Extended Lifecycle Support has triggered a security update. The flaw, referenced by linked CVE entries, permits remote code execution through crafted HTTP requests, posing a significant threat to web services. Red Hat advises installing the RHSA-2026:104806 patch or updating httpd to the latest version to eliminate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104806",
+    "publishedAt": "2026-11-30T10:20:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-httpd-security-patch",
+      "article-28678ceb",
+      "28678ceb",
+      "red-hat-issues-httpd-security-patch-2ee25d"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104677-critical-kernel-security-bug-fix-0dadbe67",
+    "title": "RHSA-2026:104677: Critical: kernel security, bug fix, and enhancement update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104677",
+    "publishedAt": "2026-11-30T09:56:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104677-critical-kernel-security-bug-fix",
+      "article-0dadbe67",
+      "0dadbe67",
+      "rhsa-2026-104677-critical-kernel-security-bug-fix-2ee256",
+      "rhsa-2026-104677-critical-kernel-security-bug-fix-and-enhanc"
+    ]
+  },
+  {
+    "slug": "madape-phishing-kit-hijacks-microsoft-365-via-devi-9ee2392b",
+    "title": "MadApe Phishing Kit Hijacks Microsoft 365 via Device Code",
+    "summary": "MadApe phishing kit obtains Microsoft 365 access by exploiting Device Code authentication, bypassing password collection. When the sign-in completes, attackers receive an access token and a refresh token, granting read access to mailboxes and files. Security teams should enforce multi-factor authentication, monitor for anomalous device code usage, and apply Microsoft’s mitigations to protect tenant access.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
+    "publishedAt": "2026-11-30T09:52:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "madape-phishing-kit-hijacks-microsoft-365-via-devi",
+      "article-9ee2392b",
+      "9ee2392b",
+      "madape-phishing-kit-hijacks-microsoft-365-via-devi-75764f",
+      "madape-phishing-kit-hijacks-microsoft-365-via-device-code"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-python-urwid-security-patch-30857c19",
+    "title": "Red Hat Releases python-urwid Security Patch",
+    "summary": "A critical flaw in python-urwid used by Red Hat Enterprise Linux 9 has been identified, prompting a security update. The vulnerability, detailed in linked CVE references, allows attackers to execute arbitrary code via malformed UI data, potentially compromising system integrity. Red Hat recommends applying the RHSA-2026:104682 patch immediately, or upgrading to the latest python-urwid package to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104682",
+    "publishedAt": "2026-11-30T09:48:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-python-urwid-security-patch",
+      "article-30857c19",
+      "30857c19",
+      "red-hat-releases-python-urwid-security-patch-2ee256"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104679-important-kernel-security-update-75bf4101",
+    "title": "RHSA-2026:104679: Important: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104679",
+    "publishedAt": "2026-11-30T09:46:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104679-important-kernel-security-update",
+      "article-75bf4101",
+      "75bf4101",
+      "rhsa-2026-104679-important-kernel-security-update-2ee256"
+    ]
+  },
+  {
     "slug": "red-hat-releases-python-urwid-security-update-ef474e01",
     "title": "Red Hat Releases Python-Urwid Security Update",
     "summary": "Red Hat released a security update for the python-urwid library on RHEL 10, addressing a vulnerability that could allow unauthorized code execution. The flaw permits arbitrary code execution via malformed input, with a CVSS score classified as Important, indicating high severity. Red Hat recommends applying the RHSA-2026:104683 update immediately; no additional workarounds are required.",
@@ -141,6 +233,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ranking-2026-zero-trust-security-platforms-41aac27d",
+    "title": "Ranking 2026 Zero Trust Security Platforms",
+    "summary": "The article evaluates zero trust security platforms for 2026, highlighting vendors that anchor identity, network, device, or data pillars. It explains that no single platform delivers a complete architecture, encouraging organizations to combine a lead pillar with integrations for continuous verification. Readers can use the ranking to select a foundational solution and layer tools, aligning with security posture and compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-zero-trust-platforms/",
+    "publishedAt": "2026-11-30T08:34:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ranking-2026-zero-trust-security-platforms",
+      "article-41aac27d",
+      "41aac27d",
+      "ranking-2026-zero-trust-security-platforms-7c8fb9"
+    ]
+  },
+  {
     "slug": "dwp-systems-offline-after-deliberate-cyberattack-ca7cadd8",
     "title": "DWP Systems Offline After Deliberate Cyberattack",
     "summary": "The UK Department for Work and Pensions experienced a deliberate cyberattack that forced its systems offline. The attack likely involved unauthorized access to internal networks, disrupting service availability and potentially exposing sensitive employee data; however, no data exfiltration was reported. Security teams should conduct a full forensic investigation, patch vulnerable systems, and reinforce network segmentation to prevent future incidents.",
@@ -156,6 +266,25 @@ export const news: NewsBrief[] = [
       "article-ca7cadd8",
       "ca7cadd8",
       "dwp-systems-offline-after-deliberate-cyberattack-6ed412"
+    ]
+  },
+  {
+    "slug": "runescape-systems-breached-prompting-shutdown-and-53ab006c",
+    "title": "RuneScape Systems Breached, Prompting Shutdown and Token Reset",
+    "summary": "Hackers breached Jagex's RuneScape login servers, forcing a temporary shutdown of both RuneScape and Old School RuneScape services. The unauthorized access exploited an undisclosed vulnerability in the authentication subsystem, allowing attackers to compromise session tokens and potentially hijack user accounts. Jagex contained the breach, restored service, and reset all authentication tokens, requiring players to verify via email before re-logging.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/runescape-data-breach/",
+    "publishedAt": "2026-11-30T08:07:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "runescape-systems-breached-prompting-shutdown-and",
+      "article-53ab006c",
+      "53ab006c",
+      "runescape-systems-breached-prompting-shutdown-and-32d03d",
+      "runescape-systems-breached-prompting-shutdown-and-token-rese"
     ]
   },
   {
@@ -9425,138 +9554,6 @@ export const news: NewsBrief[] = [
       "d6553110",
       "red-hat-recommends-python-oauthlib-patch-for-rhel-2ee175",
       "red-hat-recommends-python-oauthlib-patch-for-rhel-10-2"
-    ]
-  },
-  {
-    "slug": "red-hat-recommends-php-update-for-rhel-9-2-7558e27e",
-    "title": "Red Hat Recommends PHP Update for RHEL 9.2",
-    "summary": "A critical PHP update is released for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions, fixing runtime vulnerabilities. The patch addresses multiple high-severity flaws that could enable remote code execution or privilege escalation, though CVE IDs are not listed. Red Hat advises applying RHSA-2026:102847 immediately via the Customer Portal or using yum/dnf to install the updated PHP package.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102847",
-    "publishedAt": "2026-11-24T07:50:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-recommends-php-update-for-rhel-9-2",
-      "article-7558e27e",
-      "7558e27e",
-      "red-hat-recommends-php-update-for-rhel-9-2-2ee175"
-    ]
-  },
-  {
-    "slug": "ai-hackers-access-3-392-accounts-decrypt-50-ssh-ke-f102eb77",
-    "title": "AI Hackers Access 3,392 Accounts, Decrypt 50 SSH Keys",
-    "summary": "An attacker employing the CyberStrikeAI framework accessed 3,392 user accounts and active session tokens during a four-day cloud intrusion at two AWS accounts and seven EKS clusters in October 2026. The operator also decrypted a bastion host database, recovering 50 SSH private keys, exposing critical credentials. Security teams should isolate affected accounts, rotate credentials, and investigate the breach.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-powered-hackers/",
-    "publishedAt": "2026-11-24T07:47:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-hackers-access-3-392-accounts-decrypt-50-ssh-ke",
-      "article-f102eb77",
-      "f102eb77",
-      "ai-hackers-access-3-392-accounts-decrypt-50-ssh-ke-511f7e",
-      "ai-hackers-access-3-392-accounts-decrypt-50-ssh-keys"
-    ]
-  },
-  {
-    "slug": "top-attack-path-management-tools-ranked-for-2026-2ec886b3",
-    "title": "Top Attack Path Management Tools Ranked for 2026",
-    "summary": "Cyber Security News evaluated defensive tools, ranking the top ten attack path management solutions available in 2026. These tools analyze complex attack chains by converting vulnerability lists into graphs mapping misconfigurations, excessive permissions, and credential reuse. Security teams can deploy attack path management software to identify critical choke points and remediate high-risk operational vectors efficiently.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-attack-path-management/",
-    "publishedAt": "2026-11-24T07:46:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-attack-path-management-tools-ranked-for-2026",
-      "article-2ec886b3",
-      "2ec886b3",
-      "top-attack-path-management-tools-ranked-for-2026-a31adc"
-    ]
-  },
-  {
-    "slug": "hackers-plant-backdoors-in-6-wordpress-plugins-to-1ee8819b",
-    "title": "Hackers Plant Backdoors in 6 WordPress Plugins to Steal Passwords and Take Over Websites",
-    "summary": "Hackers planted a remote-control backdoor in nine versions of six WordPress plugins from WP connect on November 22, 2026. The malware could let an attacker steal password hashes, run commands, and take over a website. But WordPress.org blocked the tainted versions before distributing them and closed all six plugins that evening.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/backdoors-in-6-wordpress-plugins/",
-    "publishedAt": "2026-11-24T07:33:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-plant-backdoors-in-6-wordpress-plugins-to",
-      "article-1ee8819b",
-      "1ee8819b",
-      "hackers-plant-backdoors-in-6-wordpress-plugins-to-25e2cf",
-      "hackers-plant-backdoors-in-6-wordpress-plugins-to-steal-pass"
-    ]
-  },
-  {
-    "slug": "elecbrakes-bluetooth-flaw-enables-remote-brake-con-1f770d18",
-    "title": "Elecbrakes Bluetooth Flaw Enables Remote Brake Control",
-    "summary": "A critical Bluetooth flaw in Elecbrakes trailer brake controllers, CVE-2026-96805, lets attackers within range manipulate brakes without pairing. Rated 9.6 CVSS, the flaw exploits command injection in Bluetooth, enabling unauthenticated remote brake control. Manufacturers should push firmware updates disabling unsecured Bluetooth commands; users must avoid exposing controllers to untrusted devices until patched.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-bluetooth-flaw/",
-    "publishedAt": "2026-11-24T07:21:45.000Z",
-    "cves": [
-      "CVE-2026-96805"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "elecbrakes-bluetooth-flaw-enables-remote-brake-con",
-      "article-1f770d18",
-      "1f770d18",
-      "elecbrakes-bluetooth-flaw-enables-remote-brake-con-ff7b14",
-      "elecbrakes-bluetooth-flaw-enables-remote-brake-control"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-security-update-for-maria-9b915824",
-    "title": "Red Hat Issues Important Security Update for MariaDB",
-    "summary": "Red Hat released a security update addressing security flaws in the mariadb:11.8 module for Red Hat Enterprise Linux 9. Red Hat Product Security rated the operational impact of these vulnerabilities as Important based on Common Vulnerability Scoring System metrics. System administrators should apply the RHSA-2026:102830 advisory updates to mitigate potential exploitation risks across enterprise RHEL environments.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102830",
-    "publishedAt": "2026-11-24T07:08:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-security-update-for-maria",
-      "article-9b915824",
-      "9b915824",
-      "red-hat-issues-important-security-update-for-maria-2ee175",
-      "red-hat-issues-important-security-update-for-mariadb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-webkit2gtk3-update-778a739a",
-    "title": "Red Hat Issues Important WebKit2GTK3 Update",
-    "summary": "Red Hat released an important security update for webkit2gtk3 on RHEL 9.2 for SAP Solutions. The patch addresses undisclosed vulnerabilities that could enable code execution or system compromise, with CVSS scores linked in the CVE references and mitigate potential privilege escalation. Administrators should apply the update immediately to eliminate the exploitation vector.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102838",
-    "publishedAt": "2026-11-24T07:07:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-webkit2gtk3-update",
-      "article-778a739a",
-      "778a739a",
-      "red-hat-issues-important-webkit2gtk3-update-2ee175"
     ]
   }
 ];
