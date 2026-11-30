@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:46:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:45:43 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues frr Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-frr-security-update-12eed99e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-frr-security-update-12eed99e</guid>
+      <description><![CDATA[Red Hat released a security update for the frr routing daemon on RHEL 10.2 EUS, addressing several vulnerabilities. The flaws involve mishandling of routing configuration data, potentially enabling local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.]]></description>
+      <pubDate>Mon, 30 Nov 2026 23:40:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104796">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues libXi Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-libxi-security-update-091303eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-libxi-security-update-091303eb</guid>
+      <description><![CDATA[Red Hat released a security update for the libXi graphics library on RHEL 10.0 EUS, addressing vulnerabilities. The defects involve improper validation of X11 input events, potentially allowing local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.]]></description>
+      <pubDate>Mon, 30 Nov 2026 23:31:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104793">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Google Authenticator Crash Locks iOS 27 Users</title>
+      <link>https://secubuzz.com/news/google-authenticator-crash-locks-ios-27-users-e5afac6f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-authenticator-crash-locks-ios-27-users-e5afac6f</guid>
+      <description><![CDATA[A recent Google Authenticator update crashes the app on iPhones running iOS 27, blocking access to 2FA codes. The crash stems from an unhandled exception in the authentication module, preventing users from retrieving backup codes and locking them out; no exploitation vector is known. Google has issued a patch; users should update or revert to a build to restore 2FA.]]></description>
+      <pubDate>Mon, 30 Nov 2026 23:16:29 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Arctic Wolf Launches Shadow AI Discovery</title>
       <link>https://secubuzz.com/news/arctic-wolf-launches-shadow-ai-discovery-e076c3d3</link>
@@ -44,6 +71,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>CyberAv3ngers Target Water and Wastewater Systems</title>
+      <link>https://secubuzz.com/news/cyberav3ngers-target-water-and-wastewater-systems-a36f59d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cyberav3ngers-target-water-and-wastewater-systems-a36f59d1</guid>
+      <description><![CDATA[Unit 42 uncovered a campaign by the CyberAv3ngers group targeting internet-exposed water and wastewater control systems. The attackers leveraged exposed SCADA interfaces and vulnerable firmware to gain remote access, potentially disrupting water treatment processes; no public exploit is confirmed. Security teams should harden network segmentation, update firmware, and monitor for anomalous SCADA traffic to mitigate the threat.]]></description>
+      <pubDate>Mon, 30 Nov 2026 22:00:04 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/">Unit 42</source>
+      <category>Nation State</category>
+    </item>
+    <item>
       <title>Red Hat Issues qt5-qtdeclarative Update for RHEL7 ELS</title>
       <link>https://secubuzz.com/news/red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd</guid>
@@ -62,6 +98,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Google Ends AI Training Search History Blocking</title>
+      <link>https://secubuzz.com/news/google-ends-ai-training-search-history-blocking-1c8948b7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-ends-ai-training-search-history-blocking-1c8948b7</guid>
+      <description><![CDATA[Google announced it will no longer block search history for users who opt out of AI training. The change follows user protests after the company removed non-shared search results from its training data, potentially affecting personalization and privacy. Google’s updated policy now retains opt-out search data, and users can manage preferences via the privacy settings dashboard.]]></description>
+      <pubDate>Mon, 30 Nov 2026 21:30:00 GMT</pubDate>
+      <source url="https://therecord.media/google-allows-search-history-users-opt-out-ai-training">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Turnitin Confirms Student Data Breach</title>
       <link>https://secubuzz.com/news/turnitin-confirms-student-data-breach-cb967b7a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/turnitin-confirms-student-data-breach-cb967b7a</guid>
@@ -69,6 +114,24 @@
       <pubDate>Mon, 30 Nov 2026 21:26:26 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Ghana Warns of Cyberattacks Disrupting National Banking System</title>
+      <link>https://secubuzz.com/news/ghana-warns-of-cyberattacks-disrupting-national-ba-817a3dab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ghana-warns-of-cyberattacks-disrupting-national-ba-817a3dab</guid>
+      <description><![CDATA[Ghana's central bank issued a warning regarding ongoing cybersecurity incidents impacting dozens of commercial banks across the national financial system. The cyberattacks caused operational disruptions to banking services, threatening the stability and integrity of the country's broader financial infrastructure. Financial institutions must implement heightened monitoring, incident response protocols, and defensive security controls to mitigate further sector-wide operational disruption.]]></description>
+      <pubDate>Mon, 30 Nov 2026 21:15:00 GMT</pubDate>
+      <source url="https://therecord.media/ghana-cyberattack-financial-system">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Former CISO Discusses Evolution of Security Program Management</title>
+      <link>https://secubuzz.com/news/former-ciso-discusses-evolution-of-security-progra-80fa1720</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/former-ciso-discusses-evolution-of-security-progra-80fa1720</guid>
+      <description><![CDATA[Longtime former Chief Information Security Officer Renee Guttmann shared historical insights regarding three decades of cybersecurity leadership across major enterprise environments. According to Guttmann, modern security leadership roles have shifted significantly from traditional risk management toward building operational resilience across enterprises.]]></description>
+      <pubDate>Mon, 30 Nov 2026 20:48:18 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience">Dark Reading</source>
+      <category>General</category>
     </item>
     <item>
       <title>dm Exposes Customer Data in Bazaarvoice Breach</title>
@@ -251,6 +314,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:104963: Important: xorg-x11-server security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104963-important-xorg-x11-server-securit-13f71b6c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104963-important-xorg-x11-server-securit-13f71b6c</guid>
+      <description><![CDATA[An update for xorg-x11-server is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:07:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104963">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:105053: Important: awscli2 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105053-important-awscli2-security-bug-fi-5fceb0e4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105053-important-awscli2-security-bug-fi-5fceb0e4</guid>
+      <description><![CDATA[An update for awscli2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:02:47 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105053">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>College Board Breach: AI-Powered Credential Theft Exposes Student Data</title>
       <link>https://secubuzz.com/news/college-board-breach-ai-powered-credential-theft-e-ed338c06</link>
       <guid isPermaLink="true">https://secubuzz.com/news/college-board-breach-ai-powered-credential-theft-e-ed338c06</guid>
@@ -341,6 +422,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Arctic Wolf Announces Managed Detection and Response Solution</title>
+      <link>https://secubuzz.com/news/arctic-wolf-announces-managed-detection-and-respon-269d0b42</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-announces-managed-detection-and-respon-269d0b42</guid>
+      <description><![CDATA[Arctic Wolf detailed its Managed Detection and Response service designed to protect organizational networks, endpoint devices, and cloud infrastructure environments. The platform provides continuous threat monitoring capabilities to detect active adversary activity, mitigate operational risks, and accelerate incident response timelines.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/datasheet/arctic-wolf-managed-detection-and-response/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Private vulnerability reporting is reshaping open source security on GitHub</title>
       <link>https://secubuzz.com/news/private-vulnerability-reporting-is-reshaping-open-8f9f5604</link>
       <guid isPermaLink="true">https://secubuzz.com/news/private-vulnerability-reporting-is-reshaping-open-8f9f5604</guid>
@@ -366,96 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 15:55:00 GMT</pubDate>
       <source url="https://therecord.media/kazakhstan-bilimclass-second-breach">The Record</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>TrojanPony Targets AI Coding Tools, Spreads Malware</title>
-      <link>https://secubuzz.com/news/trojanpony-targets-ai-coding-tools-spreads-malware-29b3e5ca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trojanpony-targets-ai-coding-tools-spreads-malware-29b3e5ca</guid>
-      <description><![CDATA[TrojanPony malware targets AI coding tools, distributing malicious code across more than 400 repositories, compromising build pipelines. The threat leverages poisoned coding-agent skills and plug-ins, while MopsStealer infections continue to spread, affecting developers. Security teams should audit AI tool dependencies, remove compromised plug-ins, and monitor for MopsStealer activity to mitigate supply-chain risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:48:50 GMT</pubDate>
-      <source url="https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 9.6 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8</guid>
-      <description><![CDATA[Red Hat released a kernel update for Enterprise Linux 9.6 Extended Update Support addressing multiple security flaws. The update contains fixes for vulnerabilities with CVSS scores up to 9.0, but no CVE identifiers are listed in the advisory. Security teams should apply the patch immediately; Red Hat provides the kernel package via the standard update channels.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:23:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104959">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>1Password Breach, iPhone Attacks, Drupal Exploits Recap</title>
-      <link>https://secubuzz.com/news/1password-breach-iphone-attacks-drupal-exploits-re-b7f6c6ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/1password-breach-iphone-attacks-drupal-exploits-re-b7f6c6ed</guid>
-      <description><![CDATA[The recap covers a 1Password breach, iPhone attacks, Drupal exploits, and an encryption backdoor battle. It notes that job interviews, payment emails, and software updates can mask malicious activity, while login pages may be spoofed and trusted developer accounts exploited. The recap warns that security holes persist from previous fixes and that criminals are selling access to corporate systems.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:16:38 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ABB Advises Update for KNXnet/IP Interface Vulnerability</title>
-      <link>https://secubuzz.com/news/abb-advises-update-for-knxnet-ip-interface-vulnera-4228b5ab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/abb-advises-update-for-knxnet-ip-interface-vulnera-4228b5ab</guid>
-      <description><![CDATA[ABB issued a security advisory for its KNXnet/IP Interface IPS/S3.1.1, affecting versions up to 1.0.494. The advisory notes a vulnerability that could allow unauthorized access to the control system network, but no CVE is referenced. Users should review the provided links and install any available updates through the vendor’s support portal to mitigate the risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:07:51 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Update for qt5-qt3d</title>
-      <link>https://secubuzz.com/news/red-hat-issues-update-for-qt5-qt3d-28111703</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-update-for-qt5-qt3d-28111703</guid>
-      <description><![CDATA[Red Hat released an update for qt5-qt3d on RHEL 8.8, fixing a flaw that could allow remote code execution via malformed 3D assets. The flaw, referenced by multiple CVEs, scores 8.5 CVSS, indicating high severity and potential unauthenticated exploitation. Apply the patch or upgrade to the latest RHEL 8.8; until then, disable qt5-qt3d or restrict asset ingestion to mitigate risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:52 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104957">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104949: Important: python-pyasn1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104949-important-python-pyasn1-security-cd6797bd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104949-important-python-pyasn1-security-cd6797bd</guid>
-      <description><![CDATA[An update for python-pyasn1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:04:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104949">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Agents Expose Credentials Without Notice</title>
-      <link>https://secubuzz.com/news/ai-agents-expose-credentials-without-notice-bff1066c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-expose-credentials-without-notice-bff1066c</guid>
-      <description><![CDATA[AI agents used for routine employee requests can unintentionally expose corporate credentials and bypass security controls. NordLayer’s analysis of two incidents shows the agents leveraged privileged API access and lacked proper audit logging, creating a covert credential leakage vector. Organizations should implement strict role-based access controls, monitor agent activity, and enforce least-privilege policies to mitigate this emerging threat.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:01:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Moscow Court Orders Psychiatric Treatment for Russian Post Hacker</title>
-      <link>https://secubuzz.com/news/moscow-court-orders-psychiatric-treatment-for-russ-6465834b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/moscow-court-orders-psychiatric-treatment-for-russ-6465834b</guid>
-      <description><![CDATA[A Moscow court has ordered a programmer to undergo mandatory psychiatric treatment for his involvement in the 2021 cyberattack on Russia’s state-owned postal service. The court cited the hacker’s role in compromising the Russian Post’s network, citing evidence of unauthorized access and data exfiltration. No technical patch or vulnerability is referenced; the ruling underscores the legal consequences of state-level cyberattacks.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-      <source url="https://therecord.media/russia-post-cyberattack-sentencing">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>US Air Force Platform Breached by Undisclosed Vulnerability</title>
-      <link>https://secubuzz.com/news/us-air-force-platform-breached-by-undisclosed-vuln-9b1c9ca9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-air-force-platform-breached-by-undisclosed-vuln-9b1c9ca9</guid>
-      <description><![CDATA[Check Point Research reported a breach of the US Air Force’s computing platform, where attackers exploited an undisclosed software vulnerability. The intrusion disrupted application migrations and software updates, potentially exposing sensitive military and personnel data, though the full extent remains unclear. Security teams should conduct a thorough forensic investigation, apply vendor patches, and monitor for further anomalous activity.]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:54:33 GMT</pubDate>
-      <source url="https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/">Check Point Research</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web</title>
-      <link>https://secubuzz.com/news/hackers-advertise-one-click-google-account-hijacks-9904f8e9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-advertise-one-click-google-account-hijacks-9904f8e9</guid>
-      <description><![CDATA[An underground seller claims a single click on a link hosted on a legitimate Google domain is enough to hijack a Google account. Other sellers are advertising purported Windows zero-days, including a tool that allegedly keeps Microsoft Defender running while stopping its updates.]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:35:16 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/one-click-google-account/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

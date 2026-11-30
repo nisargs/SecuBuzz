@@ -11,6 +11,60 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-frr-security-update-12eed99e",
+    "title": "Red Hat Issues frr Security Update",
+    "summary": "Red Hat released a security update for the frr routing daemon on RHEL 10.2 EUS, addressing several vulnerabilities. The flaws involve mishandling of routing configuration data, potentially enabling local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104796",
+    "publishedAt": "2026-11-30T23:40:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-frr-security-update",
+      "article-12eed99e",
+      "12eed99e",
+      "red-hat-issues-frr-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-libxi-security-update-091303eb",
+    "title": "Red Hat Issues libXi Security Update",
+    "summary": "Red Hat released a security update for the libXi graphics library on RHEL 10.0 EUS, addressing vulnerabilities. The defects involve improper validation of X11 input events, potentially allowing local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104793",
+    "publishedAt": "2026-11-30T23:31:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-libxi-security-update",
+      "article-091303eb",
+      "091303eb",
+      "red-hat-issues-libxi-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "google-authenticator-crash-locks-ios-27-users-e5afac6f",
+    "title": "Google Authenticator Crash Locks iOS 27 Users",
+    "summary": "A recent Google Authenticator update crashes the app on iPhones running iOS 27, blocking access to 2FA codes. The crash stems from an unhandled exception in the authentication module, preventing users from retrieving backup codes and locking them out; no exploitation vector is known. Google has issued a patch; users should update or revert to a build to restore 2FA.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+    "publishedAt": "2026-11-30T23:16:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-authenticator-crash-locks-ios-27-users",
+      "article-e5afac6f",
+      "e5afac6f",
+      "google-authenticator-crash-locks-ios-27-users-67ec05"
+    ]
+  },
+  {
     "slug": "arctic-wolf-launches-shadow-ai-discovery-e076c3d3",
     "title": "Arctic Wolf Launches Shadow AI Discovery",
     "summary": "Arctic Wolf introduces Shadow AI Discovery, a tool that scans an organization’s telemetry to locate unmanaged AI applications. The solution assesses potential data exposure risks and assists in constructing a trusted AI inventory for security teams. Integration with Aurora MDR enables continuous monitoring and rapid remediation of shadow AI usage.",
@@ -83,6 +137,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cyberav3ngers-target-water-and-wastewater-systems-a36f59d1",
+    "title": "CyberAv3ngers Target Water and Wastewater Systems",
+    "summary": "Unit 42 uncovered a campaign by the CyberAv3ngers group targeting internet-exposed water and wastewater control systems. The attackers leveraged exposed SCADA interfaces and vulnerable firmware to gain remote access, potentially disrupting water treatment processes; no public exploit is confirmed. Security teams should harden network segmentation, update firmware, and monitor for anomalous SCADA traffic to mitigate the threat.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+    "publishedAt": "2026-11-30T22:00:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cyberav3ngers-target-water-and-wastewater-systems",
+      "article-a36f59d1",
+      "a36f59d1",
+      "cyberav3ngers-target-water-and-wastewater-systems-4ff5d8"
+    ]
+  },
+  {
     "slug": "red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd",
     "title": "Red Hat Issues qt5-qtdeclarative Update for RHEL7 ELS",
     "summary": "Red Hat released a security update for qt5-qtdeclarative on RHEL7 ELS, addressing multiple vulnerabilities rated as Important to protect against potential exploitation. The update mitigates issues identified in the component, with CVSS base scores provided via CVE references and ensures compliance with security best practices. Red Hat recommends applying the update immediately to maintain system integrity and prevent unauthorized access.",
@@ -120,6 +192,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "google-ends-ai-training-search-history-blocking-1c8948b7",
+    "title": "Google Ends AI Training Search History Blocking",
+    "summary": "Google announced it will no longer block search history for users who opt out of AI training. The change follows user protests after the company removed non-shared search results from its training data, potentially affecting personalization and privacy. Google’s updated policy now retains opt-out search data, and users can manage preferences via the privacy settings dashboard.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+    "publishedAt": "2026-11-30T21:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-ends-ai-training-search-history-blocking",
+      "article-1c8948b7",
+      "1c8948b7",
+      "google-ends-ai-training-search-history-blocking-221e84"
+    ]
+  },
+  {
     "slug": "turnitin-confirms-student-data-breach-cb967b7a",
     "title": "Turnitin Confirms Student Data Breach",
     "summary": "Turnitin confirmed a breach exposing student data after threat actors accessed its systems between Oct 1 and Nov 23. The attackers exploited internal vulnerabilities to retrieve sensitive educational records, though the full extent of exfiltration is still under investigation. Turnitin advised users to monitor account activity, change credentials, and is conducting a forensic review to assess impact.",
@@ -135,6 +225,44 @@ export const news: NewsBrief[] = [
       "article-cb967b7a",
       "cb967b7a",
       "turnitin-confirms-student-data-breach-1798a8"
+    ]
+  },
+  {
+    "slug": "ghana-warns-of-cyberattacks-disrupting-national-ba-817a3dab",
+    "title": "Ghana Warns of Cyberattacks Disrupting National Banking System",
+    "summary": "Ghana's central bank issued a warning regarding ongoing cybersecurity incidents impacting dozens of commercial banks across the national financial system. The cyberattacks caused operational disruptions to banking services, threatening the stability and integrity of the country's broader financial infrastructure. Financial institutions must implement heightened monitoring, incident response protocols, and defensive security controls to mitigate further sector-wide operational disruption.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/ghana-cyberattack-financial-system",
+    "publishedAt": "2026-11-30T21:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ghana-warns-of-cyberattacks-disrupting-national-ba",
+      "article-817a3dab",
+      "817a3dab",
+      "ghana-warns-of-cyberattacks-disrupting-national-ba-1b3e95",
+      "ghana-warns-of-cyberattacks-disrupting-national-banking-syst"
+    ]
+  },
+  {
+    "slug": "former-ciso-discusses-evolution-of-security-progra-80fa1720",
+    "title": "Former CISO Discusses Evolution of Security Program Management",
+    "summary": "Longtime former Chief Information Security Officer Renee Guttmann shared historical insights regarding three decades of cybersecurity leadership across major enterprise environments. According to Guttmann, modern security leadership roles have shifted significantly from traditional risk management toward building operational resilience across enterprises.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+    "publishedAt": "2026-11-30T20:48:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "former-ciso-discusses-evolution-of-security-progra",
+      "article-80fa1720",
+      "80fa1720",
+      "former-ciso-discusses-evolution-of-security-progra-119277",
+      "former-ciso-discusses-evolution-of-security-program-manageme"
     ]
   },
   {
@@ -520,6 +648,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-104963-important-xorg-x11-server-securit-13f71b6c",
+    "title": "RHSA-2026:104963: Important: xorg-x11-server security update",
+    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104963",
+    "publishedAt": "2026-11-30T17:07:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104963-important-xorg-x11-server-securit",
+      "article-13f71b6c",
+      "13f71b6c",
+      "rhsa-2026-104963-important-xorg-x11-server-securit-2ee261",
+      "rhsa-2026-104963-important-xorg-x11-server-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105053-important-awscli2-security-bug-fi-5fceb0e4",
+    "title": "RHSA-2026:105053: Important: awscli2 security, bug fix, and enhancement update",
+    "summary": "An update for awscli2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105053",
+    "publishedAt": "2026-11-30T17:02:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105053-important-awscli2-security-bug-fi",
+      "article-5fceb0e4",
+      "5fceb0e4",
+      "rhsa-2026-105053-important-awscli2-security-bug-fi-2ee2b4",
+      "rhsa-2026-105053-important-awscli2-security-bug-fix-and-enha"
+    ]
+  },
+  {
     "slug": "college-board-breach-ai-powered-credential-theft-e-ed338c06",
     "title": "College Board Breach: AI-Powered Credential Theft Exposes Student Data",
     "summary": "College Board suffered a breach when attackers used AI-powered techniques to compromise user accounts and access sensitive data. The intrusion enabled attackers to reset passwords, steal personal information, and exfiltrate exam registration details, exposing thousands of students. College Board has issued a security advisory, reset affected passwords, and is working with law enforcement to investigate the attack.",
@@ -744,6 +910,25 @@ export const news: NewsBrief[] = [
       "c8c5339f",
       "hackers-sell-fully-configured-artex-ai-pen-testing-7a7291",
       "hackers-sell-fully-configured-artex-ai-pen-testing-service"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-announces-managed-detection-and-respon-269d0b42",
+    "title": "Arctic Wolf Announces Managed Detection and Response Solution",
+    "summary": "Arctic Wolf detailed its Managed Detection and Response service designed to protect organizational networks, endpoint devices, and cloud infrastructure environments. The platform provides continuous threat monitoring capabilities to detect active adversary activity, mitigate operational risks, and accelerate incident response timelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/datasheet/arctic-wolf-managed-detection-and-response/",
+    "publishedAt": "2026-11-30T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-announces-managed-detection-and-respon",
+      "article-269d0b42",
+      "269d0b42",
+      "arctic-wolf-announces-managed-detection-and-respon-59c86c",
+      "arctic-wolf-announces-managed-detection-and-response-solutio"
     ]
   },
   {
@@ -1153,6 +1338,24 @@ export const news: NewsBrief[] = [
       "article-bf97bf78",
       "bf97bf78",
       "red-hat-issues-critical-kernel-update-for-rhel-8-8-2ee261"
+    ]
+  },
+  {
+    "slug": "leptonica-jpeg-2000-image-handling-vulnerability-f6cfcba8",
+    "title": "Leptonica JPEG 2000 Image Handling Vulnerability",
+    "summary": "A flaw in Leptonica’s JPEG 2000 image handling allows attackers to exploit mismatched component dimensions. The bug causes incorrect memory bounds checks, potentially leaking sensitive data; no public exploit yet, but the vulnerability could be used for information disclosure. Ubuntu has issued USN-9219-1 recommending users upgrade to the patched Leptonica library or apply the vendor’s security update.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9219-1",
+    "publishedAt": "2026-11-30T13:35:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "leptonica-jpeg-2000-image-handling-vulnerability",
+      "article-f6cfcba8",
+      "f6cfcba8",
+      "leptonica-jpeg-2000-image-handling-vulnerability-7e6cf6"
     ]
   },
   {
@@ -1574,6 +1777,25 @@ export const news: NewsBrief[] = [
       "720d8de6",
       "ukrainian-officials-targeted-by-phishing-spy-malwa-4af8dd",
       "ukrainian-officials-targeted-by-phishing-spy-malware"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-launches-ai-driven-aurora-agentic-soc-5c7cfb79",
+    "title": "Arctic Wolf Launches AI-Driven Aurora Agentic SOC Platform",
+    "summary": "Arctic Wolf introduced its Aurora Agentic SOC platform, designed to automate security operations using artificial intelligence combined with expert analyst validation. The architecture pairs AI-driven threat triage with human analyst verification to streamline security investigations and reduce operational response latency immediately upon deployment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/datasheet/arctic-wolf-aurora-agentic-soc/",
+    "publishedAt": "2026-11-30T12:00:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-launches-ai-driven-aurora-agentic-soc",
+      "article-5c7cfb79",
+      "5c7cfb79",
+      "arctic-wolf-launches-ai-driven-aurora-agentic-soc-667586",
+      "arctic-wolf-launches-ai-driven-aurora-agentic-soc-platform"
     ]
   },
   {
@@ -2598,6 +2820,24 @@ export const news: NewsBrief[] = [
       "article-d7ccdac3",
       "d7ccdac3",
       "isc-stormcast-podcast-november-30-2026-57dd81"
+    ]
+  },
+  {
+    "slug": "usn-9216-1-gdcm-vulnerabilities-679a5625",
+    "title": "USN-9216-1: GDCM vulnerabilities",
+    "summary": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to execute arbitrary code.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9216-1",
+    "publishedAt": "2026-11-29T23:44:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9216-1-gdcm-vulnerabilities",
+      "article-679a5625",
+      "679a5625",
+      "usn-9216-1-gdcm-vulnerabilities-7e6d01"
     ]
   },
   {
@@ -9280,250 +9520,6 @@ export const news: NewsBrief[] = [
       "4be34062",
       "rhsa-2026-102942-important-mariadb-11-8-security-u-2ee178",
       "rhsa-2026-102942-important-mariadb-11-8-security-update"
-    ]
-  },
-  {
-    "slug": "volant-manticore-deploys-ipfs-based-kuboshell-back-dbe30849",
-    "title": "Volant Manticore Deploys IPFS-Based KuboShell Backdoor",
-    "summary": "Iran-aligned Volant Manticore has targeted telecommunications firms, airlines, and critical infrastructure in Cyprus, using a custom backdoor named KuboShell. KuboShell leverages the InterPlanetary File System for command-and-control and deploys the Homa post-compromise framework, enabling stealthy persistence. Security teams should monitor for IPFS traffic, block known KuboShell signatures, and apply network segmentation to mitigate potential espionage.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-    "publishedAt": "2026-11-24T16:54:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "volant-manticore-deploys-ipfs-based-kuboshell-back",
-      "article-dbe30849",
-      "dbe30849",
-      "volant-manticore-deploys-ipfs-based-kuboshell-back-451f5e",
-      "volant-manticore-deploys-ipfs-based-kuboshell-backdoor"
-    ]
-  },
-  {
-    "slug": "ubuntu-fixes-libheif-dos-vulnerabilities-00bda077",
-    "title": "Ubuntu Fixes libheif DoS Vulnerabilities",
-    "summary": "Ubuntu released USN-8846-2 to patch libheif denial-of-service flaws in Ubuntu 22.04, 24.04, and 26.04 LTS. The bugs, CVE-2026-84384, CVE-2026-84446, and CVE-2026-84447, stem from improper handling of compressed metadata, HEIF sequence data, and image references, enabling remote attackers to trigger service crashes. Apply the update from official repositories immediately; the patch corrects parsing logic to prevent DoS.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-8846-2",
-    "publishedAt": "2026-11-24T16:53:30.000Z",
-    "cves": [
-      "CVE-2026-84384",
-      "CVE-2026-84446",
-      "CVE-2026-84447"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-fixes-libheif-dos-vulnerabilities",
-      "article-00bda077",
-      "00bda077",
-      "ubuntu-fixes-libheif-dos-vulnerabilities-7fcbf0"
-    ]
-  },
-  {
-    "slug": "tanium-vulnerabilities-span-multiple-product-versi-f7e47898",
-    "title": "Tanium Vulnerabilities Span Multiple Product Versions",
-    "summary": "Tanium disclosed vulnerabilities in Core Content, Enhanced Tags, Default Content, Endpoint Configuration Toolset, Engage, Zone Server, and Threat Response across multiple versions. Flaws enable local privilege escalation or arbitrary code execution, with CVSS scores 6.5-8.3, but no active exploitation reported. Apply the latest patches or upgrade to the minimum recommended versions to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1202",
-    "publishedAt": "2026-11-24T16:45:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tanium-vulnerabilities-span-multiple-product-versi",
-      "article-f7e47898",
-      "f7e47898",
-      "tanium-vulnerabilities-span-multiple-product-versi-420fd1",
-      "tanium-vulnerabilities-span-multiple-product-versions"
-    ]
-  },
-  {
-    "slug": "vmware-patches-critical-esx-and-vcenter-vulnerabil-a401c0cd",
-    "title": "VMware Patches Critical ESX and vCenter Vulnerabilities",
-    "summary": "VMware disclosed a critical authentication bypass in vCenter and code execution flaws on ESX hosts, identified by CVE-2026-123903. The flaw permits unauthenticated attackers to gain control of vCenter and run arbitrary code on ESX servers, threatening virtual infrastructure. VMware issued an out-of-band patch; administrators should apply it immediately to secure affected systems.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/",
-    "publishedAt": "2026-11-24T16:32:56.000Z",
-    "cves": [
-      "CVE-2026-123903"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vmware-patches-critical-esx-and-vcenter-vulnerabil",
-      "article-a401c0cd",
-      "a401c0cd",
-      "vmware-patches-critical-esx-and-vcenter-vulnerabil-3b1d10",
-      "vmware-patches-critical-esx-and-vcenter-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "shinyhunters-claims-to-return-after-fbi-arrests-us-310365e0",
-    "title": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
-    "summary": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members.",
-    "category": "Ransomware",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/",
-    "publishedAt": "2026-11-24T16:30:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shinyhunters-claims-to-return-after-fbi-arrests-us",
-      "article-310365e0",
-      "310365e0",
-      "shinyhunters-claims-to-return-after-fbi-arrests-us-329b20",
-      "shinyhunters-claims-to-return-after-fbi-arrests-uses-old-pgp"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-openscap-security-update-d8ca15b6",
-    "title": "Red Hat Issues openscap Security Update",
-    "summary": "Red Hat released a low-severity update for the openscap package on Red Hat Enterprise Linux. The update includes bug fixes and enhancements that address minor critical security issues, with CVSS scores available via CVE references. Administrators should install the latest openscap package from the RHEL repository to apply the fixes.",
-    "category": "Vulnerability",
-    "severity": "LOW",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102890",
-    "publishedAt": "2026-11-24T16:25:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-openscap-security-update",
-      "article-d8ca15b6",
-      "d8ca15b6",
-      "red-hat-issues-openscap-security-update-2ee175"
-    ]
-  },
-  {
-    "slug": "eu-academy-breach-stole-user-data-57513e30",
-    "title": "EU Academy Breach Stole User Data",
-    "summary": "The European Commission confirmed attackers breached its EU Academy learning hub and stole personal data of an undisclosed number of users. The breach exposed user credentials and demographic details, enabling potential identity theft or phishing attacks against EU staff and students. The Commission must investigate, notify affected users, and reinforce access controls on the EU Academy platform.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
-    "publishedAt": "2026-11-24T16:22:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eu-academy-breach-stole-user-data",
-      "article-57513e30",
-      "57513e30",
-      "eu-academy-breach-stole-user-data-21e64d"
-    ]
-  },
-  {
-    "slug": "swarmview-reveals-ai-investigation-transparency-6647b8f8",
-    "title": "SwarmView Reveals AI Investigation Transparency",
-    "summary": "Arctic Wolf demonstrates SwarmView, a feature of its Aurora Agentic SOC, that exposes the internal decision process of AI-driven investigations. The tool displays which AI agents contributed, their weighting, and the points at which a human expert intervened, providing auditability for forensic analysis. Security teams can use SwarmView to validate AI conclusions and adjust agent configurations for improved investigative accuracy.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-swarmview-provides-transparency-around-ai-driven-investigations-and-trustworthy-results/",
-    "publishedAt": "2026-11-24T16:17:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "swarmview-reveals-ai-investigation-transparency",
-      "article-6647b8f8",
-      "6647b8f8",
-      "swarmview-reveals-ai-investigation-transparency-55c353"
-    ]
-  },
-  {
-    "slug": "check-point-servers-compromised-in-22-org-campaign-4e126213",
-    "title": "Check Point Servers Compromised in 22-Org Campaign",
-    "summary": "Threat actors exploited multiple vulnerabilities to compromise Check Point Security management servers in an ongoing campaign that affected 22 organizations. The exploitation enabled attackers to gain administrative control over the servers, potentially exposing configuration data and internal network traffic. Check Point has released patches for the affected vulnerabilities; administrators should apply updates and review server hardening configurations.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
-    "publishedAt": "2026-11-24T16:15:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "check-point-servers-compromised-in-22-org-campaign",
-      "article-4e126213",
-      "4e126213",
-      "check-point-servers-compromised-in-22-org-campaign-32f490"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102931-important-grafana-security-update-083e714c",
-    "title": "RHSA-2026:102931: Important: grafana security update",
-    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102931",
-    "publishedAt": "2026-11-24T16:11:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102931-important-grafana-security-update",
-      "article-083e714c",
-      "083e714c",
-      "rhsa-2026-102931-important-grafana-security-update-2ee178"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-fltk-update-for-rhel-9-6-a8022b8a",
-    "title": "Red Hat releases fltk update for RHEL 9.6",
-    "summary": "Red Hat released an important security update for the FLTK library on Enterprise Linux 9.6 Extended Update Support, addressing several memory-corruption and integer-overflow flaws. Each flaw has a CVSS base score, but no active exploitation has been observed. Apply the RHSA-2026:102939 patch via yum/dnf immediately to protect systems and ensure compliance.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102939",
-    "publishedAt": "2026-11-24T16:10:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-fltk-update-for-rhel-9-6",
-      "article-a8022b8a",
-      "a8022b8a",
-      "red-hat-releases-fltk-update-for-rhel-9-6-2ee178"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-fltk-update-for-rhel-8-6-0e00f955",
-    "title": "Red Hat releases fltk update for RHEL 8.6",
-    "summary": "Red Hat issued an important security update for the FLTK library on Enterprise Linux 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On, fixing multiple memory-corruption and integer-overflow flaws. Each flaw carries a CVSS base score, but no active exploitation has been reported. Apply the RHSA-2026:102940 patch via yum/dnf immediately to secure affected systems.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102940",
-    "publishedAt": "2026-11-24T16:07:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-fltk-update-for-rhel-8-6",
-      "article-0e00f955",
-      "0e00f955",
-      "red-hat-releases-fltk-update-for-rhel-8-6-2ee178"
-    ]
-  },
-  {
-    "slug": "php-critical-security-update-released-a00c5931",
-    "title": "PHP Critical Security Update Released",
-    "summary": "Red Hat issued a critical security update for php on Enterprise Linux 10.0 Extended Update Support, fixing several high-severity bugs. The patch addresses multiple CVEs that could allow remote code execution or privilege escalation, but no active exploitation has been observed. System administrators should apply the php update or install the vendor’s security fix to eliminate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102934",
-    "publishedAt": "2026-11-24T16:06:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-critical-security-update-released",
-      "article-a00c5931",
-      "a00c5931",
-      "php-critical-security-update-released-2ee178"
     ]
   }
 ];

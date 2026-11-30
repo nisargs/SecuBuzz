@@ -52,6 +52,29 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "GHSA-hrpp-p4fc-wwf8",
+    "cveID": "GHSA-hrpp-p4fc-wwf8",
+    "slug": "ghsa-hrpp-p4fc-wwf8",
+    "vendor": "Go",
+    "product": "traefik (v2) · traefik",
+    "name": "Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7,
+    "severity": "High",
+    "cwe": "CWE-488",
+    "ransomware": false,
+    "description": "There is a high severity authentication vulnerability in Traefik's ForwardAuth middleware when the authentication server uses a connection-bound scheme such as NTLM or SPNEGO/Kerberos \"Negotiate\" (for example IIS Windows Authentication).",
+    "requiredAction": "Upgrade traefik (v2) · traefik to version 2.11.60 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hrpp-p4fc-wwf8"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-135388",
     "cveID": "CVE-2026-135388",
     "slug": "cve-2026-135388",
@@ -1812,33 +1835,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77423"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63410",
-    "cveID": "CVE-2026-63410",
-    "slug": "cve-2026-63410",
-    "vendor": "RubyGems",
-    "product": "secp256k1-native",
-    "name": "secp256k1-native has a compiler-induced timing side channel in scalar multiplication",
-    "dateAdded": "2026-11-23",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-208",
-    "ransomware": false,
-    "description": "Point#mul — the default, constant-time scalar multiplication and the library's headline secret-scalar operation — could leak timing information about the secret scalar (a private key or ECDSA-style nonce in a downstream consumer) not because of a source-level bug, but because the compiler reconstructed a branch from branchless source.",
-    "requiredAction": "Upgrade secp256k1-native to version 0.18.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vp2j-gqfm-r3cf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63410"
       }
     ],
     "source": "GITHUB"
