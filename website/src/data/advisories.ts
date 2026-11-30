@@ -2,6 +2,353 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-125160",
+    "slug": "cve-2026-125160",
+    "vendor": "TYPO3",
+    "product": "TYPO3 CMS",
+    "name": "TYPO3 CMS Information Disclosure Vulnerability",
+    "dateAdded": "2026-11-30",
+    "dueDate": "2026-12-14",
+    "severity": "High",
+    "cwe": "CWE-209",
+    "ransomware": false,
+    "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "references": [
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125160"
+      }
+    ],
+    "source": "CISA KEV"
+  },
+  {
+    "cve": "CVE-2026-61500",
+    "slug": "cve-2026-61500",
+    "vendor": "Rejetto",
+    "product": "HTTP File Server (HFS)",
+    "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+    "dateAdded": "2026-11-30",
+    "dueDate": "2026-12-03",
+    "severity": "High",
+    "cwe": "CWE-338",
+    "ransomware": false,
+    "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "references": [
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500"
+      }
+    ],
+    "source": "CISA KEV"
+  },
+  {
+    "cve": "CVE-2026-137189",
+    "cveID": "CVE-2026-137189",
+    "slug": "cve-2026-137189",
+    "vendor": "Pip",
+    "product": "jupyter-mcp-server",
+    "name": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 9.3,
+    "severity": "Critical",
+    "cwe": "CWE-346",
+    "ransomware": false,
+    "description": "The fix for CVE-2026-77359/CVE-2026-77318 (GHSA-9x8x-crjq-g64h) added a middleware that checks whether request.url.hostname is localhost/127.0.0.1/::1 before allowing access to the /api/connect, /api/stop, and /api/healthz management routes. That check reads Starlette's parsed URL, which is built from the client-supplied Host header whenever one is present - not from the actual TCP peer address.",
+    "requiredAction": "Upgrade jupyter-mcp-server to version 2.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137189"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94564",
+    "cveID": "CVE-2026-94564",
+    "slug": "cve-2026-94564",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "An unauthenticated stored Cross-Site Scripting (XSS) vulnerability exists in the Contact module of NukeViet CMS. An anonymous visitor can submit crafted HTML through the message content (fcon) field.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7pv3-g7fw-7xhq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94564"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94565",
+    "cveID": "CVE-2026-94565",
+    "slug": "cve-2026-94565",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 9.3,
+    "severity": "Critical",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "A stored-XSS vulnerability in the Contact module allows any unauthenticated user to inject malicious Javascript.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94565"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94562",
+    "cveID": "CVE-2026-94562",
+    "slug": "cve-2026-94562",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "_What kind of vulnerability is it? Who is impacted?_ The users module lets an administrator define custom profile fields. When a field uses the callback validation type, the supplied function name (func_callback) was accepted after only a function_exists() check — with no allow-list and no restriction on which functions may be used.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hjxg-4v29-j33c"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94562"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94566",
+    "cveID": "CVE-2026-94566",
+    "slug": "cve-2026-94566",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet: Login Lockout Bypass via Untrusted Forwarded-IP Headers",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-307",
+    "ransomware": false,
+    "description": "NukeViet 4.6.00 unconditionally trusts client-controlled proxy headers, including X-Forwarded-For, when determining the client IP. It does not verify that the request came from a trusted reverse proxy. An unauthenticated attacker can therefore rotate the header to bypass the built-in login-attempt blocker.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ccf2-6mf6-j78j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94566"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94561",
+    "cveID": "CVE-2026-94561",
+    "slug": "cve-2026-94561",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "NukeViet 4.6.00 remains vulnerable to pre-authentication SSRF despite the fix for CVE-2026-55372 / GHSA-4chg-4752-w88r. The fix validates the host derived from X-Forwarded-Host, but NukeViet separately retains the ordinary Host header as NV_SERVER_NAME.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8xch-674f-grqr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94561"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94563",
+    "cveID": "CVE-2026-94563",
+    "slug": "cve-2026-94563",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: Authenticated path traversal to arbitrary file write via S/MIME certificate CN in SMTP settings",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 5.5,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "When an authenticated non-super administrator (settings-module admin) adds an S/MIME signing certificate via the smimeadd handler (admin/settings/smtp.php:220-296), the on-disk output filename is derived entirely from the certificate's X.509 Subject CN with only str_replace('@','__') applied.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-j79f-jrwm-2f2h"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94563"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-129995",
+    "cveID": "CVE-2026-129995",
+    "slug": "cve-2026-129995",
+    "vendor": "npm",
+    "product": "mcp-ssh-manager",
+    "name": "mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-78",
+    "ransomware": false,
+    "description": "src/backup-manager.js builds shell command strings for the ssh_backup_ tools by concatenating caller-controlled tool arguments (database, dbUser, dbPassword, dbHost, backupDir, paths, exclude, …) directly into the string with no shell escaping. The resulting string is passed to ssh.execCommand(), which runs it through the remote server's login shell.",
+    "requiredAction": "Upgrade mcp-ssh-manager to version 3.8.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qwwm-vrm9-4mw8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129995"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-86017",
+    "cveID": "CVE-2026-86017",
+    "slug": "cve-2026-86017",
+    "vendor": "npm",
+    "product": "isomorphic-git",
+    "name": "isomorphic-git: Arbitrary File Write via Symlink",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 8,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "There is an arbitrary file write vulnerability in isomorphic-git (verified on v1.38.7). When applying tree changes during git cherry-pick, the helper applyTreeChanges materializes files by joining the worktree root with the entry path and writing the blob contents, but it never checks whether any leading path component is a symbolic link.",
+    "requiredAction": "Upgrade isomorphic-git to version 1.38.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-pvh8-4vwp-j58p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86017"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-61832",
+    "cveID": "CVE-2026-61832",
+    "slug": "cve-2026-61832",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "PHP Object Injection leading to Remote Code Execution (RCE). The extension/store management handlers deserialize an HTTP response body with an unrestricted unserialize() (no allowed_classes restriction), while the bundled HTTP client disables TLS certificate verification by default.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.00 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9xfw-vx6g-wpmm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61832"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-77383",
+    "cveID": "CVE-2026-77383",
+    "slug": "cve-2026-77383",
+    "vendor": "npm",
+    "product": "mcp-ssh-manager",
+    "name": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-78",
+    "ransomware": false,
+    "description": "Every ssh_db_ tool argument — database, table, collection, output/input file paths, and the user / host / port / password connection fields — arrives from tool-call parameters and was interpolated directly into a shell-evaluated command string in src/database-manager.js.",
+    "requiredAction": "Upgrade mcp-ssh-manager to version 3.6.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4jx9-2fwj-pg4j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77383"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-77355",
     "cveID": "CVE-2026-77355",
     "slug": "cve-2026-77355",
@@ -1569,303 +1916,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104883"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104882",
-    "cveID": "CVE-2026-104882",
-    "slug": "cve-2026-104882",
-    "vendor": "Composer",
-    "product": "contao/core-bundle",
-    "name": "contao/core-bundle: Improper access control in the CSV import wizard",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-639",
-    "ransomware": false,
-    "description": "Custom backend module \"key\" actions are dispatched in Backend::getBackendModule() (Backend.php:322-327) after only the module-level USER_CAN_ACCESS_MODULE check - no per-record voter runs. A non-admin editor scoped to certain pages/forms can overwrite the tableitems/listitems/options of arbitrary tl_content / tl_form_field records outside their scope, defeating the per-record access control.",
-    "requiredAction": "Upgrade contao/core-bundle to version 5.3.50 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-23w9-4pg3-xwm3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104882"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104881",
-    "cveID": "CVE-2026-104881",
-    "slug": "cve-2026-104881",
-    "vendor": "Composer",
-    "product": "contao/newsletter-bundle",
-    "name": "contao/newsletter-bundle: Contao newsletter custom actions bypass channel-scoped authorization",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-639",
-    "ransomware": false,
-    "description": "Channel access is enforced only by the DataContainer voters (NewsletterChannelAccessVoter / NewsletterRecipientsAccessVoter, requiring USER_CAN_EDIT_CHANNEL), whose supportsType() fires exclusively for Create/Read/Update/DeleteAction subjects dispatched inside DC_Table's create/edit/delete methods.",
-    "requiredAction": "Upgrade contao/newsletter-bundle to version 5.3.50 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3r9g-pfhv-3228"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104881"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77331",
-    "cveID": "CVE-2026-77331",
-    "slug": "cve-2026-77331",
-    "vendor": "Pip",
-    "product": "memtomem-stm",
-    "name": "memtomem-stm: Concurrent LTM recovery can duplicate reconnects or reuse a cancelled transport session",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 2,
-    "severity": "Low",
-    "cwe": "CWE-362",
-    "ransomware": false,
-    "description": "Concurrent surfacing RPC failures can trigger more than one reconnect for the same dirty session, and cancellation during a post-reconnect retry can leave the replacement session reusable despite an interrupted protocol exchange.",
-    "requiredAction": "Upgrade memtomem-stm to version 0.1.34 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-72jh-722p-rqr3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77331"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77332",
-    "cveID": "CVE-2026-77332",
-    "slug": "cve-2026-77332",
-    "vendor": "Pip",
-    "product": "memtomem-stm",
-    "name": "memtomem-stm: Surfaced memory data can escape the Markdown compatibility boundary",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-116",
-    "ransomware": false,
-    "description": "Untrusted long-term and working-memory fields can introduce Markdown or HTML-compatible structure into the surfaced-memory envelope. A crafted memory may create misleading structural boundaries or visually conceal content. The private fix serializes every untrusted field as inert single-line data, validates copyable memory identifiers, and pins an explicit untrusted-data preamble.",
-    "requiredAction": "Upgrade memtomem-stm to version 0.1.34 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-43hx-xm7w-3mhj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77332"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77309",
-    "cveID": "CVE-2026-77309",
-    "slug": "cve-2026-77309",
-    "vendor": "Pip",
-    "product": "ait-gui",
-    "name": "AIT-GUI route chain allows unauthenticated Python execution in server process",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "A security issue exists where unauthenticated callers can instruct the AIT-GUI server to execute arbitrary Python scripts. The attack vector involves obtaining a session cookie through GET /, followed by a malicious POST /script/run request containing an absolute file path that bypasses the configured script directory restrictions.",
-    "requiredAction": "Upgrade ait-gui to version 2.5.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jrjx-9jjw-747m"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77309"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-61725",
-    "cveID": "CVE-2026-61725",
-    "slug": "cve-2026-61725",
-    "vendor": "Rust (Cargo)",
-    "product": "sevenz-rust2",
-    "name": "sevenz-rust2: decompress builds each output path as dest.join(entry.name()) with no traversal guard, allowing a crafted .7z to write files outside the destination (Zip-Slip)",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 6.1,
-    "severity": "Medium",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "Extracting an attacker-supplied 7z archive can write files outside the destination directory. The 7z header stores each entry's path as a UTF-16 name with nothing constraining it to a relative, in-tree path.",
-    "requiredAction": "Upgrade sevenz-rust2 to version 0.21.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qh76-45cr-8xrc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61725"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63341",
-    "cveID": "CVE-2026-63341",
-    "slug": "cve-2026-63341",
-    "vendor": "npm",
-    "product": "aedes",
-    "name": "Aedes has Uncaught Exception and Uncontrolled Resource Consumption",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "A remote Denial of Service (DoS) vulnerability, allows any remote client to cause a complete crash of the Aedes MQTT broker process. This is achieved by sending a specially crafted MQTT message (via PUBLISH or SUBSCRIBE), or by setting a Will message with such a topic, containing a highly recursive topic string (e.g., with thousands of '/' delimiters).",
-    "requiredAction": "Upgrade aedes to version 1.1.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xxqp-5qx8-gj5q"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63341"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-58254",
-    "cveID": "CVE-2026-58254",
-    "slug": "cve-2026-58254",
-    "vendor": "Go",
-    "product": "nats-server (v2) · nats-io",
-    "name": "nats-server Leaf node connections bypass Nats-Trace-Dest permission check",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "NATS.io is a high performance open source pub-sub distributed communication technology, built for the cloud, on-premise, IoT and edge computing. The NATS Server supports leafnode connections between servers and message tracing through NATS headers. Message trace destination checks were applied to ordinary client connections but not consistently to messages arriving through leafnode connections.",
-    "requiredAction": "Upgrade nats-server (v2) · nats-io to version 2.12.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-p3j5-5hrq-p75h"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58254"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-35376",
-    "cveID": "CVE-2026-35376",
-    "slug": "cve-2026-35376",
-    "vendor": "Rust (Cargo)",
-    "product": "uu_chcon",
-    "name": "chcon: recursive relabel not anchored to traversal dirfd (TOCTOU)",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 4.5,
-    "severity": "Medium",
-    "cwe": "CWE-59",
-    "ransomware": false,
-    "description": "chcon resolved recursive targets from fts_accpath with a fresh path lookup, so traversal and the SELinux get/set were not bound to traversal directory state. A privileged recursive relabel can be redirected to unintended objects under rename/symlink races. Fix opens targets with openat against the traversal cwd fd before the SELinux operation.",
-    "requiredAction": "Upgrade uu_chcon to version 0.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9rv8-9hvg-92mq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35376"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-35377",
-    "cveID": "CVE-2026-35377",
-    "slug": "cve-2026-35377",
-    "vendor": "Rust (Cargo)",
-    "product": "uu_env",
-    "name": " uu_env incorrectly rejects backslashes within single-quoted strings accepted by GNU env",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 3.3,
-    "severity": "Low",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "In env -S, GNU keeps backslashes literal inside single quotes (except \\\\ and \\'); uutils errors on sequences like \\a. This is the backslash-handling issue of the broader -S/--split-string parsing divergence. --- _Zellic private finding (zellic-ext/coreutils-private PR #117).",
-    "requiredAction": "Upgrade uu_env to version 0.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xhrc-7f76-vh96"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35377"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-35374",
-    "cveID": "CVE-2026-35374",
-    "slug": "cve-2026-35374",
-    "vendor": "Rust (Cargo)",
-    "product": "uu_split",
-    "name": "split: TOCTOU output-open allows truncating a swapped file",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-59",
-    "ransomware": false,
-    "description": "split checks input/output identity by path before opening the output, then opens with truncation, leaving a race window on mutable path components. GNU opens first and compares the opened output inode against the input before truncating. The race can cause split to truncate/write a file different from the one validated — including the input file or another file the process can access.",
-    "requiredAction": "Upgrade uu_split to version 0.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fjjq-8hw5-cf9f"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35374"
       }
     ],
     "source": "GITHUB"

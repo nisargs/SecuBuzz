@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:45:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:46:48 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>dm Exposes Customer Data in Bazaarvoice Breach</title>
+      <link>https://secubuzz.com/news/dm-exposes-customer-data-in-bazaarvoice-breach-d3b84ccb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dm-exposes-customer-data-in-bazaarvoice-breach-d3b84ccb</guid>
+      <description><![CDATA[German retailer dm disclosed that customer data were exposed in a breach of Bazaarvoice, its third-party product-review platform. The incident exposed personal information such as names, addresses, and purchase histories, potentially enabling identity theft or targeted phishing. dm notified affected customers and advised them to monitor accounts, change passwords, and enable multi-factor authentication while Bazaarvoice investigates the breach.]]></description>
+      <pubDate>Mon, 30 Nov 2026 20:18:59 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools</title>
+      <link>https://secubuzz.com/news/cve-2026-137930-improper-removal-of-sensitive-info-79ab8de4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-137930-improper-removal-of-sensitive-info-79ab8de4</guid>
+      <description><![CDATA[Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST Description: We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. Impacted versions: Refer to the article for the most up-to-date and complete information.]]></description>
+      <pubDate>Mon, 30 Nov 2026 20:10:27 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Kernel-rt Update Fixes Critical Flaw</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-rt-update-fixes-critical-flaw-5f9e428c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-rt-update-fixes-critical-flaw-5f9e428c</guid>
+      <description><![CDATA[Red Hat issued a kernel-rt update for Enterprise Linux 9.2 SAP, fixing a critical flaw that could enable privilege escalation or denial of service. The kernel bug, rated high CVSS, is exploitable remotely if local access is achieved, potentially compromising system integrity. Red Hat recommends applying the patch via standard update channels; the release also adds hardening enhancements.]]></description>
+      <pubDate>Mon, 30 Nov 2026 19:52:36 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104737">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Kernel Update Addresses Critical Flaw</title>
+      <link>https://secubuzz.com/news/red-hat-kernel-update-addresses-critical-flaw-45d9bd75</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-addresses-critical-flaw-45d9bd75</guid>
+      <description><![CDATA[Red Hat released a kernel update for Enterprise Linux 9.2 SAP, fixing a high-CVSS flaw that could enable privilege escalation or denial of service. The vulnerability, exploitable remotely after local access, threatens system integrity. Red Hat urges users to apply the patch via standard update channels and notes added hardening measures.]]></description>
+      <pubDate>Mon, 30 Nov 2026 19:21:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104738">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Open Source Tools Secure AI Workloads at KubeCon</title>
       <link>https://secubuzz.com/news/open-source-tools-secure-ai-workloads-at-kubecon-c87e90af</link>
@@ -32,6 +68,24 @@
       <description><![CDATA[The 4HTTP2SHELL vulnerability in Cacti allows unauthenticated users to inject SQL and execute arbitrary commands on the server. This flaw enables attackers to gain full control over the Cacti instance, potentially compromising network monitoring data and infrastructure. Administrators should apply the vendor patch or upgrade to the latest Cacti release, and restrict database access to mitigate exploitation.]]></description>
       <pubDate>Mon, 30 Nov 2026 18:38:45 GMT</pubDate>
       <source url="https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-8228-2: Exim regression</title>
+      <link>https://secubuzz.com/news/usn-8228-2-exim-regression-0ce8f7d0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-8228-2-exim-regression-0ce8f7d0</guid>
+      <description><![CDATA[USN-8228-1 fixed vulnerabilities in Exim. Unfortunately, the fix for CVE-2026-40684 introduced an out-of-bounds read when Exim processed certain DNS data. A remote attacker could possibly use this issue to execute arbitrary code. (CVE-2026-40685) It was discovered that Exim incorrectly handled processing of UTF-8 trailing characters.]]></description>
+      <pubDate>Mon, 30 Nov 2026 18:29:06 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-8228-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Ubuntu Removes emSign Certificates in ca-certificates Update</title>
+      <link>https://secubuzz.com/news/ubuntu-removes-emsign-certificates-in-ca-certifica-f78fb07d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-removes-emsign-certificates-in-ca-certifica-f78fb07d</guid>
+      <description><![CDATA[Ubuntu's ca-certificates update removes remaining emSign certificates and replaces outdated entries with the latest Mozilla bundle, fixing trust chain weaknesses. The change corrects a trust anchor flaw that could have enabled man-in-the-middle attacks via compromised or expired emSign certificates, a flaw caused by stale CA data. Ubuntu users should install USN-9225-1 immediately to update ca-certificates and prevent certificate spoofing.]]></description>
+      <pubDate>Mon, 30 Nov 2026 18:02:20 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9225-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -296,6 +350,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:104854: Important: postgresql:18 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104854-important-postgresql-18-security-0e34f9a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104854-important-postgresql-18-security-0e34f9a2</guid>
+      <description><![CDATA[An update for the postgresql:18 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 14:31:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104854">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues Kernel Update for RHEL 8</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-5aa94130</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-5aa94130</guid>
@@ -393,69 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 13:23:43 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104818">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Czechia Shuts Digital Services After Cyberattack</title>
-      <link>https://secubuzz.com/news/czechia-shuts-digital-services-after-cyberattack-3ac48b17</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/czechia-shuts-digital-services-after-cyberattack-3ac48b17</guid>
-      <description><![CDATA[Czech authorities disabled three major digital government portals and the national ID service following an attempted cyberattack. The incident, reported over the weekend, aligns with a broader wave of attacks targeting public institutions across Europe. Czech officials are investigating the breach and coordinating with European cybersecurity agencies to assess potential impact.]]></description>
-      <pubDate>Mon, 30 Nov 2026 13:15:00 GMT</pubDate>
-      <source url="https://therecord.media/czechia-cyberattack-europe-hackers">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Tomcat Update for RHEL 9.8 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-issues-tomcat-update-for-rhel-9-8-eus-c1014217</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tomcat-update-for-rhel-9-8-eus-c1014217</guid>
-      <description><![CDATA[A Tomcat vulnerability targets Red Hat Enterprise Linux 9.8 Extended Update Support, triggering a security patch release. The advisory references multiple CVE entries with CVSS base scores marked Important, yet no specific CVE ID is disclosed. Red Hat advises installing the Tomcat update immediately; no workaround is offered, and affected systems should confirm patch deployment.]]></description>
-      <pubDate>Mon, 30 Nov 2026 13:10:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104858">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Pacific Blue Cross Investigates System Outage Cyberattack</title>
-      <link>https://secubuzz.com/news/pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef</guid>
-      <description><![CDATA[Pacific Blue Cross, a Canadian insurer, is probing a cyber incident that disrupted some internal systems and brought its website offline. The attack, reported on November 30, has not yet revealed any data exfiltration or credential compromise. Pacific Blue Cross is coordinating with cybersecurity teams and law enforcement to determine the breach scope and mitigate further risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 13:08:08 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel Update for RHEL 8.4</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-4-a18aa14e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-4-a18aa14e</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.4 Advanced Mission Critical and Extended Update Support, addressing several critical vulnerabilities. The advisory references CVSS scores via CVE links, but no CVE ID or public exploit is disclosed. Security teams should apply the patch immediately; no workarounds are needed today.]]></description>
-      <pubDate>Mon, 30 Nov 2026 13:07:42 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104853">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Tomcat Update for RHEL 9.6 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-issues-tomcat-update-for-rhel-9-6-eus-fbe26202</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tomcat-update-for-rhel-9-6-eus-fbe26202</guid>
-      <description><![CDATA[A critical Tomcat flaw affects Red Hat Enterprise Linux 9.6 Extended Update Support, prompting an immediate security update. The advisory lists multiple CVE references with CVSS base scores indicating an Important impact, but no single CVE ID is named. Red Hat recommends applying the Tomcat update immediately; no workaround is provided, and affected systems should verify the patch installation.]]></description>
-      <pubDate>Mon, 30 Nov 2026 13:07:01 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104859">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104860: Important: tomcat security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104860-important-tomcat-security-update-01997080</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104860-important-tomcat-security-update-01997080</guid>
-      <description><![CDATA[An update for tomcat is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 13:02:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104860">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Wiz Unveils AI Security Enhancements at Re:Invent</title>
-      <link>https://secubuzz.com/news/wiz-unveils-ai-security-enhancements-at-re-invent-44a55ade</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-unveils-ai-security-enhancements-at-re-invent-44a55ade</guid>
-      <description><![CDATA[Wiz announced new AI security features at Re:Invent, aiming to protect teams from AI-powered attackers and agentic innovation. The enhancements provide deeper coverage and AI understanding from code to runtime, enabling faster detection and response. Teams should evaluate these capabilities for integration into existing security pipelines to maintain proactive AI defenses.]]></description>
-      <pubDate>Mon, 30 Nov 2026 13:01:02 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/wiz-at-reinvent-2026">Wiz Research</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,86 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "dm-exposes-customer-data-in-bazaarvoice-breach-d3b84ccb",
+    "title": "dm Exposes Customer Data in Bazaarvoice Breach",
+    "summary": "German retailer dm disclosed that customer data were exposed in a breach of Bazaarvoice, its third-party product-review platform. The incident exposed personal information such as names, addresses, and purchase histories, potentially enabling identity theft or targeted phishing. dm notified affected customers and advised them to monitor accounts, change passwords, and enable multi-factor authentication while Bazaarvoice investigates the breach.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+    "publishedAt": "2026-11-30T20:18:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dm-exposes-customer-data-in-bazaarvoice-breach",
+      "article-d3b84ccb",
+      "d3b84ccb",
+      "dm-exposes-customer-data-in-bazaarvoice-breach-7dd163"
+    ]
+  },
+  {
+    "slug": "cve-2026-137930-improper-removal-of-sensitive-info-79ab8de4",
+    "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+    "summary": "Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST Description: We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. Impacted versions: Refer to the article for the most up-to-date and complete information.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
+    "publishedAt": "2026-11-30T20:10:27.000Z",
+    "cves": [
+      "CVE-2026-137930"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-137930-improper-removal-of-sensitive-info",
+      "article-79ab8de4",
+      "79ab8de4",
+      "cve-2026-137930-improper-removal-of-sensitive-info-4f5afe",
+      "cve-2026-137930-improper-removal-of-sensitive-information-on"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-rt-update-fixes-critical-flaw-5f9e428c",
+    "title": "Red Hat Kernel-rt Update Fixes Critical Flaw",
+    "summary": "Red Hat issued a kernel-rt update for Enterprise Linux 9.2 SAP, fixing a critical flaw that could enable privilege escalation or denial of service. The kernel bug, rated high CVSS, is exploitable remotely if local access is achieved, potentially compromising system integrity. Red Hat recommends applying the patch via standard update channels; the release also adds hardening enhancements.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104737",
+    "publishedAt": "2026-11-30T19:52:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-rt-update-fixes-critical-flaw",
+      "article-5f9e428c",
+      "5f9e428c",
+      "red-hat-kernel-rt-update-fixes-critical-flaw-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-update-addresses-critical-flaw-45d9bd75",
+    "title": "Red Hat Kernel Update Addresses Critical Flaw",
+    "summary": "Red Hat released a kernel update for Enterprise Linux 9.2 SAP, fixing a high-CVSS flaw that could enable privilege escalation or denial of service. The vulnerability, exploitable remotely after local access, threatens system integrity. Red Hat urges users to apply the patch via standard update channels and notes added hardening measures.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104738",
+    "publishedAt": "2026-11-30T19:21:06.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104726"
+      }
+    ],
+    "aliases": [
+      "red-hat-kernel-update-addresses-critical-flaw",
+      "article-45d9bd75",
+      "45d9bd75",
+      "red-hat-kernel-update-addresses-critical-flaw-2ee25a"
+    ]
+  },
+  {
     "slug": "open-source-tools-secure-ai-workloads-at-kubecon-c87e90af",
     "title": "Open Source Tools Secure AI Workloads at KubeCon",
     "summary": "The KubeCon 2026 conference highlighted the importance of open source for securing AI workloads, emphasizing community-driven solutions. Key takeaways include new open source tools designed to secure agentic AI adoption across cloud-native environments. Security teams are encouraged to integrate these tools to mitigate risks associated with autonomous AI systems in production.",
@@ -63,6 +143,48 @@ export const news: NewsBrief[] = [
       "article-1dba800b",
       "1dba800b",
       "4http2shell-exploits-cacti-sql-injection-for-rce-5a026b"
+    ]
+  },
+  {
+    "slug": "usn-8228-2-exim-regression-0ce8f7d0",
+    "title": "USN-8228-2: Exim regression",
+    "summary": "USN-8228-1 fixed vulnerabilities in Exim. Unfortunately, the fix for CVE-2026-40684 introduced an out-of-bounds read when Exim processed certain DNS data. A remote attacker could possibly use this issue to execute arbitrary code. (CVE-2026-40685) It was discovered that Exim incorrectly handled processing of UTF-8 trailing characters.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-8228-2",
+    "publishedAt": "2026-11-30T18:29:06.000Z",
+    "cves": [
+      "CVE-2026-40684",
+      "CVE-2026-40685",
+      "CVE-2026-40686",
+      "CVE-2026-40687"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-8228-2-exim-regression",
+      "article-0ce8f7d0",
+      "0ce8f7d0",
+      "usn-8228-2-exim-regression-7fdea1"
+    ]
+  },
+  {
+    "slug": "ubuntu-removes-emsign-certificates-in-ca-certifica-f78fb07d",
+    "title": "Ubuntu Removes emSign Certificates in ca-certificates Update",
+    "summary": "Ubuntu's ca-certificates update removes remaining emSign certificates and replaces outdated entries with the latest Mozilla bundle, fixing trust chain weaknesses. The change corrects a trust anchor flaw that could have enabled man-in-the-middle attacks via compromised or expired emSign certificates, a flaw caused by stale CA data. Ubuntu users should install USN-9225-1 immediately to update ca-certificates and prevent certificate spoofing.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9225-1",
+    "publishedAt": "2026-11-30T18:02:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-removes-emsign-certificates-in-ca-certifica",
+      "article-f78fb07d",
+      "f78fb07d",
+      "ubuntu-removes-emsign-certificates-in-ca-certifica-7e6c91",
+      "ubuntu-removes-emsign-certificates-in-ca-certificates-update"
     ]
   },
   {
@@ -641,6 +763,25 @@ export const news: NewsBrief[] = [
       "9904f8e9",
       "hackers-advertise-one-click-google-account-hijacks-4ed0d4",
       "hackers-advertise-one-click-google-account-hijacks-and-windo"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104854-important-postgresql-18-security-0e34f9a2",
+    "title": "RHSA-2026:104854: Important: postgresql:18 security update",
+    "summary": "An update for the postgresql:18 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104854",
+    "publishedAt": "2026-11-30T14:31:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104854-important-postgresql-18-security",
+      "article-0e34f9a2",
+      "0e34f9a2",
+      "rhsa-2026-104854-important-postgresql-18-security-2ee25e",
+      "rhsa-2026-104854-important-postgresql-18-security-update"
     ]
   },
   {
@@ -9400,135 +9541,6 @@ export const news: NewsBrief[] = [
       "article-ef68327d",
       "ef68327d",
       "eu-academy-data-exposed-in-ai-assisted-attack-72f95c"
-    ]
-  },
-  {
-    "slug": "chrome-vulnerability-affects-versions-before-158-0-44fc3e83",
-    "title": "Chrome Vulnerability Affects Versions Before 158.0.8127.88",
-    "summary": "Google issued a security advisory for a vulnerability affecting Chrome versions prior to 158.0.8127.88 on Windows/Mac and 158.0.8127.88 on Linux. The flaw could allow attackers to compromise user sessions or execute code, though no exploitation reports are cited. Users and administrators should update to the latest Chrome release or apply the vendor’s patch as soon as it becomes available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1201",
-    "publishedAt": "2026-11-24T14:41:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-vulnerability-affects-versions-before-158-0",
-      "article-44fc3e83",
-      "44fc3e83",
-      "chrome-vulnerability-affects-versions-before-158-0-170ca6",
-      "chrome-vulnerability-affects-versions-before-158-0-8127-88"
-    ]
-  },
-  {
-    "slug": "cloudera-announces-sovereign-ai-solution-for-enter-3b34ea0e",
-    "title": "Cloudera Announces Sovereign AI Solution for Enterprise Environments",
-    "summary": "Cloudera launched Cloudera for Digital Sovereignty to provide enterprise technical and operational control across cloud, data, and AI lifecycles. The architecture combines Cloudera Anywhere Cloud with open-weight models to support deployments across sovereign clouds, private data centers, and air-gapped environments. Security teams can leverage open standards to maintain governed data pipelines while mitigating vendor lock-in risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/cloudera-digital-sovereignty/",
-    "publishedAt": "2026-11-24T14:33:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudera-announces-sovereign-ai-solution-for-enter",
-      "article-3b34ea0e",
-      "3b34ea0e",
-      "cloudera-announces-sovereign-ai-solution-for-enter-4dfd58",
-      "cloudera-announces-sovereign-ai-solution-for-enterprise-envi"
-    ]
-  },
-  {
-    "slug": "n8n-vulnerabilities-affect-multiple-versions-cb89839d",
-    "title": "n8n Vulnerabilities Affect Multiple Versions",
-    "summary": "n8n disclosed flaws in versions prior to 3.4.0, 2.50.0, 2.49.5, 2.48.8, 1.123.101, 2.49.4, 2.48.7, and 1.123.100. The flaws allow local privilege escalation or arbitrary code execution, with CVSS scores 6.0-8.0, but no active exploitation observed. Apply the latest patches or upgrade to the minimum recommended versions to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/n8n-security-advisory-av26-1200",
-    "publishedAt": "2026-11-24T14:32:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "n8n-vulnerabilities-affect-multiple-versions",
-      "article-cb89839d",
-      "cb89839d",
-      "n8n-vulnerabilities-affect-multiple-versions-3ce52d"
-    ]
-  },
-  {
-    "slug": "chrome-beta-159-released-for-android-fa23abd9",
-    "title": "Chrome Beta 159 Released for Android",
-    "summary": "Google released Chrome Beta 159 (159.0.8154.33) for Android via Google Play. The update adds new features and platform changes noted in the Chromium blog and Git log, with no security issues reported. Android users should install the beta from Play Store and file bugs through the provided channel to stay current.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/11/chrome-beta-for-android-update_0871957487.html",
-    "publishedAt": "2026-11-24T14:28:32.163Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-beta-159-released-for-android",
-      "article-fa23abd9",
-      "fa23abd9",
-      "chrome-beta-159-released-for-android-127ffc"
-    ]
-  },
-  {
-    "slug": "astelia-introduces-autonomous-network-mitigation-a68a5da0",
-    "title": "Astelia Introduces Autonomous Network Mitigation",
-    "summary": "Astelia released autonomous network mitigation that blocks attack paths to reachable vulnerabilities before patches are applied. The solution uses Frontier AI models to cut exploit time to near zero, covering the 1% of vulnerabilities attackers can reach without patching. Deploying the mitigation workflow requires six steps and a single approval branch, enabling organizations to prevent exploitation while awaiting vendor fixes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/astelia-autonomous-network-mitigation/",
-    "publishedAt": "2026-11-24T14:24:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "astelia-introduces-autonomous-network-mitigation",
-      "article-a68a5da0",
-      "a68a5da0",
-      "astelia-introduces-autonomous-network-mitigation-575764"
-    ]
-  },
-  {
-    "slug": "check-point-security-management-servers-targeted-i-e5c91a47",
-    "title": "Check Point Security Management Servers Targeted in Global Attacks",
-    "summary": "Threat actors compromised Check Point Security Management Servers across multiple international organizations using an AI-assisted campaign. Attackers initiated the intrusions from 99 distinct IP addresses to target enterprise networks across various global industry sectors. Network administrators must inspect management server logs for indicators of compromise associated with the identified infrastructure and isolate impacted management nodes.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/",
-    "publishedAt": "2026-11-24T14:21:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "check-point-security-management-servers-targeted-i",
-      "article-e5c91a47",
-      "e5c91a47",
-      "check-point-security-management-servers-targeted-i-2644fe",
-      "check-point-security-management-servers-targeted-in-global-a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102937-important-fltk-security-update-2ee1c1c9",
-    "title": "RHSA-2026:102937: Important: fltk security update",
-    "summary": "An update for fltk is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102937",
-    "publishedAt": "2026-11-24T14:16:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102937-important-fltk-security-update",
-      "article-2ee1c1c9",
-      "2ee1c1c9",
-      "rhsa-2026-102937-important-fltk-security-update-2ee178"
     ]
   }
 ];
