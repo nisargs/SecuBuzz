@@ -29,10 +29,6 @@ const RELEASES: ReleaseItem[] = [
         desc: 'Deterministic executive threat syntheses breaking down active zero-day campaigns, federal CISA KEV deadlines, major breach investigations, and enterprise patch notes in an editorial newsletter format.',
       },
       {
-        title: 'Vendor Outages & Infrastructure Incidents',
-        desc: 'Automated monitoring of cloud availability disruptions, mail filtering collapses, and carrier routing hijacking affecting critical enterprise providers.',
-      },
-      {
         title: 'Deep Historical Threat Archive',
         desc: 'Browse back-catalogs across weeks of structured threat memory with seamless sticky weekly navigation headers docking under the top bar.',
       },
@@ -210,9 +206,6 @@ export function WhatsNewModal({ isOpen, onClose }: WhatsNewModalProps) {
                   {/* Header */}
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="font-mono text-sm font-semibold text-ink">Vendor Outage Monitoring</span>
-                    <span className="rounded border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-[9px] font-mono font-semibold uppercase text-accent">
-                      UPDATE
-                    </span>
                     <span className="font-mono text-xs text-subtle">· Continuous Update</span>
                   </div>
 
