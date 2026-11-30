@@ -163,6 +163,29 @@
       - **Automated Integrity Gate (`scripts/verify_vendor_radar.mjs`)**: Running `npm run verify:radar` audits both website and worker registries, asserting 100% operational baselines and valid HTTPS telemetry endpoints.
 
 ## 6. Native `.aab` Releases & Production Updates
+- **Release v1.2.0 (Web Platform Feature Release — November 29/30, 2026 / Git Commit `1d620f2` / Cloudflare Worker Version `61699281-09b3-4e56-a685-ca3e55f21cfc` / Live on `secubuzz.com`):**
+  - **Weekly Threat Intelligence Digest (`/digest`)**:
+    - **Blog-Style Editorial Intelligence Synthesis**: Deterministic narrative synthesis engine (`website/src/utils/digestEngine.ts`) converting discrete news briefs, CISA KEV zero-day directives, and vendor bulletins into cohesive, executive-ready weekly intelligence briefings.
+    - **100% Deterministic Code Architecture ($0.00 Cost / Zero Generative AI Invariant)**: Runs completely independent of AI LLMs, consuming 0 tokens, 0 API requests, and generating 0 hallucinations. Synthesizes in under 5ms directly in browser or compiles statically.
+    - **Dynamic Threat Volume Thresholding**: Threat landscape dynamically scales news coverage based on weekly volume: heavy weeks (8+ critical zero-days) feature 5 stories with a 3rd narrative paragraph; busy weeks (4–7) feature 4 stories; moderate weeks feature 3; quiet weeks feature 2.
+    - **CISA KEV Deadlines & Overdue Flagging**: Automatically extracts earliest and latest Binding Operational Directive compliance dates, flags overdue deadlines, and dynamically contextualizes unauthenticated remote code execution, deserialization, and path traversal vectors.
+    - **Enterprise Cloud Outages & Availability Radar**: Integrates vendor outage detection (`OUTAGE_REGEX` & `VENDOR_TARGET_REGEX`), tracking disruptions across Microsoft 365, Exchange Web Services, N-able MailAssure, and telecommunications routing infrastructure alongside vendor patch errata.
+    - **Sticky Header Navigation & Viewport Alignment**: Week headers dock cleanly at `sticky top-16 z-20` beneath the 64px site navbar with `backdrop-blur-md` and subtle shadow, providing smooth context as users scroll through multi-week archives.
+    - **Deep Historical Archive (`archivedDigests.json` & `archivedDigests.ts`)**: Permanent 8-week memory back-catalog covering Weeks 41 through 48. Completed past weeks are statically archived to protect against feed rotation while live week synthesizes in real time.
+    - **Automated Weekly Archiver (`scripts/archive_weekly_digest.mjs`)**: Idempotent maintenance routine executed at week boundaries to snapshot completed weeks into `archivedDigests.json`.
+    - **1-Click Markdown Newsletter Export**: Generates clean, standard Markdown copy with hyperlinked CVE advisories and incident briefs, ready for copy-pasting into executive security newsletters, Slack briefings, or Jira tickets.
+    - **Full Production Web & Edge Routing Integration**:
+      - Added `/digest` to `STATIC_ROUTES` in `worker/src/index.ts`.
+      - Added `/digest` URL to `sitemap.xml` with weekly changefreq and priority `0.9` in `worker/src/sitemap.ts`.
+      - Added rich OpenGraph and Schema.org CollectionPage metadata injection in `worker/src/sitemap.ts`.
+    - **Digest Telemetry & Event Tracking (`digest_events`)**:
+      - Zero-PII Cloudflare D1 telemetry table `digest_events` with self-healing table auto-creation.
+      - Public write-only beacon `/api/analytics/digest-event` capturing page views and markdown copy actions with country, referer, and week ID.
+      - Private authenticated endpoint `/api/analytics/digest-events` with 60s memory caching.
+      - Integrated into `scripts/cf_analytics.mjs` CLI reporting.
+    - **What's New Modal & Homepage Announcement**:
+      - Updated `WhatsNewModal.tsx` with v1.2.0 release timeline entry and top continuous update highlight.
+      - Updated homepage hero pill in `Home.tsx` to announce `What's New in v1.2.0 · Weekly Threat Intelligence Digest & Outages`.
 - **Release v1.1.0 (Version Code 11 - PUBLISHED & LIVE on Google Play Store Nov 15, 2026 / Git `af26f31` / Engine: Expo SDK 58.0.25 & React Native 0.88.1):**
   - **Core Runtime & Engine Upgrade (Nov 15, 2026)**:
     - Upgraded Expo from SDK 57 to SDK `58.0.25`, React Native from `0.86.3` to `0.88.1`, React from `19.2.3` to `19.3.0`, and `@types/react` to `19.3.0`.
@@ -478,6 +501,8 @@
   - `POST /api/push-tokens`: Safe write-only device registration on app install (accepts token, never returns any stored token data).
   - `GET /support`: Public 302 redirect to Ko-fi page with automatic D1 click tracking (`support_clicks`).
   - `GET /go/linkedin` (also `/founder`, `/nisarg`): Public 302 redirect to Nisarg Soni's LinkedIn profile with UTM tracking and automatic D1 click tracking (`founder_clicks`).
+  - `POST /api/analytics/digest-event`: Zero-latency beacon recording Weekly Digest page views and Markdown exports (0 rows read, 1 row written).
+  - `GET /api/analytics/digest-events`: Admin-protected Weekly Digest engagement telemetry (total events, by week, by type, recent events).
   - `GET /health`: Watchdog uptime endpoint reporting feed age & R2 status for external monitors (HetrixTools).
   - *Probes & Unknown `/api/*` Routes*: Always return `404 API endpoint not found`.
 - **Telemetry & Count Inquiries Protocol (Zero-Fumble Responsibility):**
@@ -504,6 +529,61 @@
   - AI Summarization: Tri-engine architecture (Groq `openai/gpt-oss-20b` + Google Gemini `gemini-2.5-flash` + OpenRouter fallback). Primary Groq free tier ceiling is 8,000 TPM, 30 RPM, 14,400 RPD; backup Google Gemini free tier offers 1,000,000 TPM, 15 RPM, 1,500 RPD. Ingestion runs every 1 hour, batching 2 articles with a 5s backoff and automated fallback. Adding feeds or increasing feed size respects these ceilings and never incurs costs.
   - Cloudflare: Worker (100k req/day free), R2 (10GB / 1M writes free), D1 (5M reads / 100k writes free).
   - GitHub Actions: 2,000 runner minutes/month free (~480 min used with 1-hour cron, leaving ~1,520 free minutes).
+
+## 11a. Comprehensive Web Platform Feature Inventory (Status Quo)
+As of November 30, 2026 (Release v1.2.0), the SecuBuzz web companion (`https://secubuzz.com`) features the following capabilities:
+
+1. **Live Threat Intelligence Feed (`/` & `/news`)**:
+   - **Concise 60-Word Briefs**: Real-time coverage across 48 primary publications, national security agencies, and vendor PSIRTs.
+   - **Objective Threat Classification**: Grounded strictly in CVSS and CISA KEV criteria (`CRITICAL`, `HIGH`, `MEDIUM`, `LOW`).
+   - **Dynamic Faceted Filters**: Cross-filtering by threat severity and incident category (`Breach`, `Ransomware`, `CVE`, `Vulnerability`, `Nation State`, `General`) with candidate counters.
+   - **Full-Text Live Search**: Sub-millisecond keyword matching with query highlighting, match counter pills (`[ X found ]`), and zero-404 permanent article URL routing.
+   - **Tactile Severity Dividers**: Obsidian cards with 5px micro-dots, crisp 4px architectural corners, and a dynamic crimson divider line for `CRITICAL` stories.
+
+2. **CISA KEV Zero-Days & Advisories Hub (`/advisories`)**:
+   - **Authoritative Catalog**: Exactly 1,806 active security advisories (1,756 live CISA KEV + 50 GitHub Ecosystem advisories).
+   - **FIRST.org EPSS Scoring**: Real-time 30-day exploit prediction probability and global threat percentiles directly on advisory cards.
+   - **Binding Operational Directive Deadlines**: Precise federal compliance countdowns, overdue warnings, and ransomware campaign tags.
+   - **Faceted Advisory Filters**: Filter by severity, advisory source (CISA KEV vs. GitHub), affected vendor, and due date.
+
+3. **Weekly Threat Intelligence Digest (`/digest`)**:
+   - **Editorial Newsletter Syntheses**: Deterministic narrative synthesis breaking down weekly zero-day campaigns, federal deadlines, major breaches, and vendor patch errata into blog-style briefs.
+   - **100% Deterministic Code ($0.00 / Zero AI Hallucinations)**: Generates client-side in under 5ms without LLM latency or API costs.
+   - **Dynamic Volume Thresholding**: Automatically adjusts news coverage (2 to 5 stories) and paragraphs based on weekly threat severity.
+   - **Enterprise Cloud Outages & Availability Radar**: Tracks carrier routing hijacking, mail filter collapse, and cloud availability incidents.
+   - **Sticky Navigation UX**: Week headers dock at `sticky top-16` beneath the site navigation bar for context during deep scroll.
+   - **Deep 8-Week Historical Memory**: Full back-catalog across Weeks 41 through 48 with automated boundary archiver (`scripts/archive_weekly_digest.mjs`).
+   - **1-Click Markdown Export**: Instant standard Markdown generation for corporate newsletters, Slack briefings, or security reports.
+   - **Privacy-First Engagement Telemetry**: Zero-PII Cloudflare D1 event logging for page views and markdown export actions (`digest_events`).
+
+4. **Enterprise Vendor PSIRT & Outage Radar**:
+   - **Real-Time Service Degradation Tracking**: Active status monitoring across 33 enterprise infrastructure and security vendors (Microsoft, Cisco, Palo Alto, AWS, Fortinet, Cloudflare, etc.).
+   - **Dynamic Severity Ratio Bars**: Visual representation of operational health, incident severity, and outbound direct status link routing.
+
+5. **My Stack Footprint Triage (32+ Vendors)**:
+   - **Personalized Infrastructure Isolation**: 1-click filtering of threat feed cards and advisories to match the visitor's specific software stack.
+   - **CVE Watchlist & Pinning**: Pin critical vulnerabilities from cards or custom inputs to monitor patch status across news and advisories with offline storage.
+
+6. **Interactive Device Showcase (`PhoneMockup.tsx`)**:
+   - **Obsidian Hardware Chassis**: Dark `#0A0D14` chassis with flush architectural corners and multi-tier drop shadow.
+   - **Interactive 3-Screen Showcase Controller**: Seamless switching across Briefs, Advisories, and Bookmarks (`/1.jpg`, `/2.jpg`, `/3.jpg`) with 6.5s auto-rotation and hover pause.
+
+7. **Desktop-to-Mobile Conversion Bridge (`/download` & `/qr`)**:
+   - **High-Res Scan-to-Phone QR Code**: Direct desktop conversion bridge (`/qr.png`) for corporate desktop users (89.8% of web traffic).
+   - **Campaign Attribution Telemetry**: Dedicated `/go/play` redirect and click tracking across campaign sources.
+
+8. **Directory of Monitored Sources (`/sources`) & Publishers Hub (`/publishers`)**:
+   - **Transparent Source Catalog**: Comprehensive listing of all 48 monitored primary sources, categorization, update frequencies, and official links.
+   - **Publisher Attribution Standards**: Clear editorial policies, 60-word limits, canonical attribution, and direct publisher removal request routing.
+
+9. **Security, Privacy & Compliance Infrastructure**:
+   - **Zero-Attack-Surface Contact Architecture (`/contact`)**: Authenticated 1-click email action cards replacing insecure form textboxes.
+   - **Compliance Policies (`/privacy`, `/terms`, `/data-privacy`, `/account-deletion`)**: Plain-language guarantees of zero tracking cookies, zero ad profiles, and 100% on-device data retention.
+   - **Edge Security Hardening**: Strict Content Security Policy (CSP), HSTS preload, X-Content-Type-Options: nosniff, frame-ancestors 'none', and preflight origin guards.
+   - **Sitemap & SEO Prerendering**: Dynamic XML sitemap (`/sitemap.xml`) and crawler-friendly pre-rendered HTML fallbacks for all public routes.
+
+10. **Telemetry & Edge Analytics Suite (`scripts/cf_analytics.mjs`)**:
+    - Real-time reporting on zone traffic, unique visitors, page views, fleet version distribution, Google Play clicks, Stripe support clicks, in-app modal opens, and weekly digest engagement.
 
 ## 12. Saved Post-Approval Execution Checklist (On Hold / For Later)
 - [ ] **LinkedIn Profile Integration (Nisarg Soni - `soni-nisarg`)**:
