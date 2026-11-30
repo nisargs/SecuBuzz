@@ -11,6 +11,98 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1",
+    "title": "The Com Group Leader Sentenced to 14.5 Years Imprisonment",
+    "summary": "A leader of cybercrime collective The Com received a 14.5-year prison sentence for extortion activities targeting young girls. The online threat group engaged in systemic blackmail campaigns focused on coercing minor victims across digital platforms. Federal authorities concluded prosecution efforts against the online collective leader following the judicial sentencing ruling.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+    "publishedAt": "2026-11-30T11:24:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "the-com-group-leader-sentenced-to-14-5-years-impri",
+      "article-2b62e8b1",
+      "2b62e8b1",
+      "the-com-group-leader-sentenced-to-14-5-years-impri-448a16",
+      "the-com-group-leader-sentenced-to-14-5-years-imprisonment"
+    ]
+  },
+  {
+    "slug": "rhysida-uses-ai-assistant-for-hospital-and-school-6b140d5f",
+    "title": "Rhysida Uses AI Assistant for Hospital and School Ransomware",
+    "summary": "Rhysida ransomware affiliate used an open-source AI coding assistant to target hospitals and schools, encrypting file and backup servers. The AI tool automated ransomware scripts, enabling rapid deployment without manual coding; the operation encrypted backups and potentially exfiltrated data. No vendor patch exists; teams should monitor for anomalous AI-generated activity, enforce backup isolation, and apply multi-factor authentication.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/",
+    "publishedAt": "2026-11-30T11:21:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhysida-uses-ai-assistant-for-hospital-and-school",
+      "article-6b140d5f",
+      "6b140d5f",
+      "rhysida-uses-ai-assistant-for-hospital-and-school-171ad4",
+      "rhysida-uses-ai-assistant-for-hospital-and-school-ransomware"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-tomcat-security-update-85923d40",
+    "title": "Red Hat Issues Tomcat Security Update",
+    "summary": "Red Hat released a Tomcat security update for RHEL 10.0 Extended Update Support, fixing multiple vulnerabilities. The update is rated Important, with CVSS base scores linked via CVE references, indicating high exploitation risk. Apply the patch immediately through Red Hat’s update channels; no workaround is available, and the fix mitigates potential remote code execution.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104828",
+    "publishedAt": "2026-11-30T11:08:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-tomcat-security-update",
+      "article-85923d40",
+      "85923d40",
+      "red-hat-issues-tomcat-security-update-2ee25d"
+    ]
+  },
+  {
+    "slug": "jagex-confirms-user-data-breach-resets-tokens-bf784c2d",
+    "title": "Jagex Confirms User Data Breach, Resets Tokens",
+    "summary": "Jagex recently confirmed attackers accessed user data, including email addresses, hashed passwords, and authenticator tokens for RuneScape titles. No game or payment data was exposed, but compromised credentials could enable credential stuffing or MFA bypass. Jagex reset authentication tokens and urged users to change passwords; no vendor patch is needed.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
+    "publishedAt": "2026-11-30T10:58:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "jagex-confirms-user-data-breach-resets-tokens",
+      "article-bf784c2d",
+      "bf784c2d",
+      "jagex-confirms-user-data-breach-resets-tokens-7ff8a2"
+    ]
+  },
+  {
+    "slug": "rubygems-regex-injection-enables-authenticated-rce-4496fa67",
+    "title": "RubyGems Regex Injection Enables Authenticated RCE",
+    "summary": "RubyGems.org flaw let any push-capable API key inject attacker-controlled regexes into gem metadata, enabling code execution on the registry. The flaw chains regex injection with a memory-corruption bug in Ruby’s regexp compiler, yielding unauthenticated remote code execution in local tests. RubyGems patched regex handling and compiler; users should apply the fix immediately to stop exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "publishedAt": "2026-11-30T10:43:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rubygems-regex-injection-enables-authenticated-rce",
+      "article-4496fa67",
+      "4496fa67",
+      "rubygems-regex-injection-enables-authenticated-rce-65cc06"
+    ]
+  },
+  {
     "slug": "red-hat-issues-httpd-security-patch-28678ceb",
     "title": "Red Hat Issues httpd Security Patch",
     "summary": "A vulnerability in httpd on Red Hat Enterprise Linux 6 Extended Lifecycle Support has triggered a security update. The flaw, referenced by linked CVE entries, permits remote code execution through crafted HTTP requests, posing a significant threat to web services. Red Hat advises installing the RHSA-2026:104806 patch or updating httpd to the latest version to eliminate the vulnerability.",
@@ -26,6 +118,25 @@ export const news: NewsBrief[] = [
       "article-28678ceb",
       "28678ceb",
       "red-hat-issues-httpd-security-patch-2ee25d"
+    ]
+  },
+  {
+    "slug": "runescape-dev-announces-breach-advises-password-ch-c7286e96",
+    "title": "RuneScape Dev Announces Breach, Advises Password Change",
+    "summary": "Jagex disclosed that attackers breached its systems and stole player data for RuneScape and Old School RuneScape. The compromised data includes email addresses, hashed passwords, and authenticator token information, potentially enabling credential stuffing or MFA bypass. Jagex has reset authentication tokens and urged players to change passwords; no vendor patch is required.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+    "publishedAt": "2026-11-30T10:10:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "runescape-dev-announces-breach-advises-password-ch",
+      "article-c7286e96",
+      "c7286e96",
+      "runescape-dev-announces-breach-advises-password-ch-47f2c2",
+      "runescape-dev-announces-breach-advises-password-change"
     ]
   },
   {
@@ -118,6 +229,25 @@ export const news: NewsBrief[] = [
       "article-ef474e01",
       "ef474e01",
       "red-hat-releases-python-urwid-security-update-2ee256"
+    ]
+  },
+  {
+    "slug": "grapheneos-delays-pixel-11-support-over-hardware-m-eb5e927d",
+    "title": "GrapheneOS Delays Pixel 11 Support Over Hardware Memory Tagging",
+    "summary": "GrapheneOS delayed official operating system builds for Google Pixel 11 devices despite Android restoring key security feature requirements. Google introduced post-quantum cryptography signatures for secure boot processes, though hardware memory tagging implementation concerns caused the deployment hold. GrapheneOS developers continue assessing hardware-level security mechanisms before extending support to the newly released smartphone platform.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/",
+    "publishedAt": "2026-11-30T09:26:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "grapheneos-delays-pixel-11-support-over-hardware-m",
+      "article-eb5e927d",
+      "eb5e927d",
+      "grapheneos-delays-pixel-11-support-over-hardware-m-127ec8",
+      "grapheneos-delays-pixel-11-support-over-hardware-memory-tagg"
     ]
   },
   {
@@ -248,6 +378,25 @@ export const news: NewsBrief[] = [
       "article-41aac27d",
       "41aac27d",
       "ranking-2026-zero-trust-security-platforms-7c8fb9"
+    ]
+  },
+  {
+    "slug": "report-evaluates-top-zero-trust-network-access-sol-ad141031",
+    "title": "Report Evaluates Top Zero Trust Network Access Solutions",
+    "summary": "A cybersecurity market report evaluated zero trust network access solutions designed to replace legacy enterprise virtual private networks. The analysis scored products ranging from lightweight software implementations to broad secure access service edge architectures based on identity verification. Organizations evaluating per-session access controls must review identity verification capabilities and device posture requirements across candidate platforms.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-ztna-solutions-2/",
+    "publishedAt": "2026-11-30T08:31:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "report-evaluates-top-zero-trust-network-access-sol",
+      "article-ad141031",
+      "ad141031",
+      "report-evaluates-top-zero-trust-network-access-sol-5e2d11",
+      "report-evaluates-top-zero-trust-network-access-solutions"
     ]
   },
   {
@@ -9402,158 +9551,6 @@ export const news: NewsBrief[] = [
       "4b5a9c1c",
       "whmcs-sql-injection-exposes-customer-data-without-5ef80c",
       "whmcs-sql-injection-exposes-customer-data-without-login"
-    ]
-  },
-  {
-    "slug": "microsoft-365-copilot-cve-2026-50691-enables-privi-350e8b5e",
-    "title": "Microsoft 365 Copilot CVE-2026-50691 Enables Privilege Escalation",
-    "summary": "Microsoft disclosed CVE-2026-50691, a critical flaw in Microsoft 365 Copilot that lets a low-privileged user elevate network permissions without user interaction. Scored 9.9 on CVSS 3.1, the bug exploits a logic error in Copilot’s permission model, enabling unauthorized access to protected resources. Microsoft urges customers to apply the November 19 patch via Microsoft Update or by updating the Copilot add-in.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-365-copilot-flaw/",
-    "publishedAt": "2026-11-24T08:28:18.000Z",
-    "cves": [
-      "CVE-2026-50691"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-365-copilot-cve-2026-50691-enables-privi",
-      "article-350e8b5e",
-      "350e8b5e",
-      "microsoft-365-copilot-cve-2026-50691-enables-privi-da2520",
-      "microsoft-365-copilot-cve-2026-50691-enables-privilege-escal"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102845-important-cockpit-security-update-99557e81",
-    "title": "RHSA-2026:102845: Important: cockpit security update",
-    "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102845",
-    "publishedAt": "2026-11-24T08:14:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102845-important-cockpit-security-update",
-      "article-99557e81",
-      "99557e81",
-      "rhsa-2026-102845-important-cockpit-security-update-2ee175"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102841-important-webkit2gtk3-security-up-2ea55ced",
-    "title": "RHSA-2026:102841: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102841",
-    "publishedAt": "2026-11-24T08:11:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102841-important-webkit2gtk3-security-up",
-      "article-2ea55ced",
-      "2ea55ced",
-      "rhsa-2026-102841-important-webkit2gtk3-security-up-2ee175",
-      "rhsa-2026-102841-important-webkit2gtk3-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102852-important-python-oauthlib-securit-0ea1961c",
-    "title": "RHSA-2026:102852: Important: python-oauthlib security update",
-    "summary": "An update for python-oauthlib is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102852",
-    "publishedAt": "2026-11-24T08:06:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102852-important-python-oauthlib-securit",
-      "article-0ea1961c",
-      "0ea1961c",
-      "rhsa-2026-102852-important-python-oauthlib-securit-2ee175",
-      "rhsa-2026-102852-important-python-oauthlib-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102842-important-webkit2gtk3-security-up-41e90b35",
-    "title": "RHSA-2026:102842: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102842",
-    "publishedAt": "2026-11-24T08:04:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102842-important-webkit2gtk3-security-up",
-      "article-41e90b35",
-      "41e90b35",
-      "rhsa-2026-102842-important-webkit2gtk3-security-up-2ee175",
-      "rhsa-2026-102842-important-webkit2gtk3-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-python3-12-security-update-for-rhel-c6da3a0a",
-    "title": "Red Hat Issues python3.12 Security Update for RHEL 9.6",
-    "summary": "Red Hat released a security update for python3.12 on RHEL 9.6 EUS, addressing code-execution vulnerabilities. The patch fixes issues with CVSS scores of 7.8-8.5, as listed in the CVE references, with no active exploitation reported. Red Hat recommends applying the update via standard RHEL channels immediately to mitigate potential remote code execution.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102850",
-    "publishedAt": "2026-11-24T08:04:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-python3-12-security-update-for-rhel",
-      "article-c6da3a0a",
-      "c6da3a0a",
-      "red-hat-issues-python3-12-security-update-for-rhel-2ee175",
-      "red-hat-issues-python3-12-security-update-for-rhel-9-6"
-    ]
-  },
-  {
-    "slug": "crowdstrike-signal-reprioritizes-automated-leads-f01ec9ed",
-    "title": "CrowdStrike Signal Reprioritizes Automated Leads",
-    "summary": "CrowdStrike introduced Signal, a feature within its platform that reprioritizes automated leads for security operations. Signal analyzes lead data in real time to surface the most relevant alerts, improving analyst focus and reducing noise. Users can enable Signal to streamline lead triage and accelerate incident response across the platform daily.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
-    "publishedAt": "2026-11-24T08:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-signal-reprioritizes-automated-leads",
-      "article-f01ec9ed",
-      "f01ec9ed",
-      "crowdstrike-signal-reprioritizes-automated-leads-1fa915"
-    ]
-  },
-  {
-    "slug": "red-hat-recommends-python-oauthlib-patch-for-rhel-d6553110",
-    "title": "Red Hat Recommends Python-OAuthlib Patch for RHEL 10.2",
-    "summary": "Red Hat released an important security update for python-oauthlib on RHEL 10.2 Extended Update Support, targeting authentication library flaws. The update fixes multiple high-severity bugs that could allow credential misuse or unauthorized token issuance, though CVE identifiers are not disclosed. Apply RHSA-2026:102851 via the Customer Portal or use yum/dnf to install the latest python-oauthlib package immediately.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102851",
-    "publishedAt": "2026-11-24T07:55:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-recommends-python-oauthlib-patch-for-rhel",
-      "article-d6553110",
-      "d6553110",
-      "red-hat-recommends-python-oauthlib-patch-for-rhel-2ee175",
-      "red-hat-recommends-python-oauthlib-patch-for-rhel-10-2"
     ]
   }
 ];

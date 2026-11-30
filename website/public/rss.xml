@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:45:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:46:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Com Group Leader Sentenced to 14.5 Years Imprisonment</title>
+      <link>https://secubuzz.com/news/the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1</guid>
+      <description><![CDATA[A leader of cybercrime collective The Com received a 14.5-year prison sentence for extortion activities targeting young girls. The online threat group engaged in systemic blackmail campaigns focused on coercing minor victims across digital platforms. Federal authorities concluded prosecution efforts against the online collective leader following the judicial sentencing ruling.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:24:10 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Rhysida Uses AI Assistant for Hospital and School Ransomware</title>
+      <link>https://secubuzz.com/news/rhysida-uses-ai-assistant-for-hospital-and-school-6b140d5f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhysida-uses-ai-assistant-for-hospital-and-school-6b140d5f</guid>
+      <description><![CDATA[Rhysida ransomware affiliate used an open-source AI coding assistant to target hospitals and schools, encrypting file and backup servers. The AI tool automated ransomware scripts, enabling rapid deployment without manual coding; the operation encrypted backups and potentially exfiltrated data. No vendor patch exists; teams should monitor for anomalous AI-generated activity, enforce backup isolation, and apply multi-factor authentication.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:21:29 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/">Cyber Security News</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Tomcat Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-tomcat-security-update-85923d40</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tomcat-security-update-85923d40</guid>
+      <description><![CDATA[Red Hat released a Tomcat security update for RHEL 10.0 Extended Update Support, fixing multiple vulnerabilities. The update is rated Important, with CVSS base scores linked via CVE references, indicating high exploitation risk. Apply the patch immediately through Red Hat’s update channels; no workaround is available, and the fix mitigates potential remote code execution.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:08:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104828">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Jagex Confirms User Data Breach, Resets Tokens</title>
+      <link>https://secubuzz.com/news/jagex-confirms-user-data-breach-resets-tokens-bf784c2d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/jagex-confirms-user-data-breach-resets-tokens-bf784c2d</guid>
+      <description><![CDATA[Jagex recently confirmed attackers accessed user data, including email addresses, hashed passwords, and authenticator tokens for RuneScape titles. No game or payment data was exposed, but compromised credentials could enable credential stuffing or MFA bypass. Jagex reset authentication tokens and urged users to change passwords; no vendor patch is needed.]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:58:13 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>RubyGems Regex Injection Enables Authenticated RCE</title>
+      <link>https://secubuzz.com/news/rubygems-regex-injection-enables-authenticated-rce-4496fa67</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rubygems-regex-injection-enables-authenticated-rce-4496fa67</guid>
+      <description><![CDATA[RubyGems.org flaw let any push-capable API key inject attacker-controlled regexes into gem metadata, enabling code execution on the registry. The flaw chains regex injection with a memory-corruption bug in Ruby’s regexp compiler, yielding unauthenticated remote code execution in local tests. RubyGems patched regex handling and compiler; users should apply the fix immediately to stop exploitation.]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:43:14 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues httpd Security Patch</title>
       <link>https://secubuzz.com/news/red-hat-issues-httpd-security-patch-28678ceb</link>
@@ -15,6 +60,15 @@
       <pubDate>Mon, 30 Nov 2026 10:20:55 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104806">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RuneScape Dev Announces Breach, Advises Password Change</title>
+      <link>https://secubuzz.com/news/runescape-dev-announces-breach-advises-password-ch-c7286e96</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/runescape-dev-announces-breach-advises-password-ch-c7286e96</guid>
+      <description><![CDATA[Jagex disclosed that attackers breached its systems and stole player data for RuneScape and Old School RuneScape. The compromised data includes email addresses, hashed passwords, and authenticator token information, potentially enabling credential stuffing or MFA bypass. Jagex has reset authentication tokens and urged players to change passwords; no vendor patch is required.]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:10:14 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/">BleepingComputer</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>RHSA-2026:104677: Critical: kernel security, bug fix, and enhancement update</title>
@@ -60,6 +114,15 @@
       <pubDate>Mon, 30 Nov 2026 09:38:55 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104683">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GrapheneOS Delays Pixel 11 Support Over Hardware Memory Tagging</title>
+      <link>https://secubuzz.com/news/grapheneos-delays-pixel-11-support-over-hardware-m-eb5e927d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/grapheneos-delays-pixel-11-support-over-hardware-m-eb5e927d</guid>
+      <description><![CDATA[GrapheneOS delayed official operating system builds for Google Pixel 11 devices despite Android restoring key security feature requirements. Google introduced post-quantum cryptography signatures for secure boot processes, though hardware memory tagging implementation concerns caused the deployment hold. GrapheneOS developers continue assessing hardware-level security mechanisms before extending support to the newly released smartphone platform.]]></description>
+      <pubDate>Mon, 30 Nov 2026 09:26:34 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Issues Kernel-RT Security Update</title>
@@ -122,6 +185,15 @@
       <description><![CDATA[The article evaluates zero trust security platforms for 2026, highlighting vendors that anchor identity, network, device, or data pillars. It explains that no single platform delivers a complete architecture, encouraging organizations to combine a lead pillar with integrations for continuous verification. Readers can use the ranking to select a foundational solution and layer tools, aligning with security posture and compliance.]]></description>
       <pubDate>Mon, 30 Nov 2026 08:34:25 GMT</pubDate>
       <source url="https://cybersecuritynews.com/best-zero-trust-platforms/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Report Evaluates Top Zero Trust Network Access Solutions</title>
+      <link>https://secubuzz.com/news/report-evaluates-top-zero-trust-network-access-sol-ad141031</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/report-evaluates-top-zero-trust-network-access-sol-ad141031</guid>
+      <description><![CDATA[A cybersecurity market report evaluated zero trust network access solutions designed to replace legacy enterprise virtual private networks. The analysis scored products ranging from lightweight software implementations to broad secure access service edge architectures based on identity verification. Organizations evaluating per-session access controls must review identity verification capabilities and device posture requirements across candidate platforms.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:31:52 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-ztna-solutions-2/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -384,78 +456,6 @@
       <pubDate>Sat, 28 Nov 2026 09:14:31 GMT</pubDate>
       <source url="https://cybersecuritynews.com/kenya-ecitizen-data-breach/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>QES Signature Exposes 905k Characters in GDPR Export</title>
-      <link>https://secubuzz.com/news/qes-signature-exposes-905k-characters-in-gdpr-expo-17601eda</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/qes-signature-exposes-905k-characters-in-gdpr-expo-17601eda</guid>
-      <description><![CDATA[A Qualified Electronic Signature (QES) validated an 830-page GDPR Article 15 export, yet 1,044 black bars failed to conceal plaintext, exposing 905,672 characters. The export contains usernames and complaint texts for over 1,800 third parties, exposing a plaintext leak. Teams should audit QES workflows, enforce proper redaction before signing, and tighten access controls on exported documents to stop similar exposures.]]></description>
-      <pubDate>Sat, 28 Nov 2026 08:18:09 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Telegram Alerts iPhone Users to Safari Vulnerability Exploit</title>
-      <link>https://secubuzz.com/news/telegram-alerts-iphone-users-to-safari-vulnerabili-6a284e36</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/telegram-alerts-iphone-users-to-safari-vulnerabili-6a284e36</guid>
-      <description><![CDATA[Telegram warns iPhone users on older iOS that a vulnerability lets attackers compromise devices by visiting a malicious website. The flaw exploits Safari’s rendering engine, enabling remote code execution without user interaction, observed in the wild. Apple released an iOS patch; Telegram urges users to update iOS or install the app update to mitigate.]]></description>
-      <pubDate>Sat, 28 Nov 2026 04:48:49 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/iphone-users-are-being-hacked/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>pCloud Pass Breach Exposes Emails, Bypasses 2FA</title>
-      <link>https://secubuzz.com/news/pcloud-pass-breach-exposes-emails-bypasses-2fa-0b9ff3e2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pcloud-pass-breach-exposes-emails-bypasses-2fa-0b9ff3e2</guid>
-      <description><![CDATA[pCloud Pass, a password manager, suffered a breach that exposed user emails and allowed attackers to bypass two-factor authentication. The attack exploited a flaw in the authentication flow, enabling credential reuse or session hijacking and risking account compromise. pCloud responded by notifying affected users, resetting compromised credentials, and strengthening security controls, while urging users to review activity and change passwords.]]></description>
-      <pubDate>Fri, 27 Nov 2026 19:26:04 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Boston Scientific Breach Exposes Personal Medical Data</title>
-      <link>https://secubuzz.com/news/boston-scientific-breach-exposes-personal-medical-76c8944f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/boston-scientific-breach-exposes-personal-medical-76c8944f</guid>
-      <description><![CDATA[A cyberattack compromised Boston Scientific’s systems, exposing personal and medical data of customers. The breach involved unauthorized access to protected health information, though the specific vulnerability remains undisclosed. Boston Scientific has notified affected individuals, is investigating the incident, and is strengthening defenses, including patch management and monitoring, to mitigate future risk.]]></description>
-      <pubDate>Fri, 27 Nov 2026 18:57:42 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ChromeOS LTS Update Addresses Critical Vulnerabilities</title>
-      <link>https://secubuzz.com/news/chromeos-lts-update-addresses-critical-vulnerabili-ff14cb1a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-lts-update-addresses-critical-vulnerabili-ff14cb1a</guid>
-      <description><![CDATA[Google Chrome’s LTS-150 update for ChromeOS addresses multiple critical vulnerabilities affecting device authentication and media handling. The release patches CVE-2026-131023, a race condition in Core, CVE-2026-126921, a use-after-free in Accessibility, and CVE-2026-126892, an out-of-bounds read in Media, among other high-severity flaws. ChromeOS users should install the LTS-150 update immediately to eliminate the vulnerabilities and ensure device integrity.]]></description>
-      <pubDate>Fri, 27 Nov 2026 18:52:47 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/11/long-term-support-channel-update-for_01009121915.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel Update for RHEL 9</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-9-d65db2da</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-9-d65db2da</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 9, fixing several security flaws that could enable privilege escalation or denial of service. The patch addresses multiple vulnerabilities, each with a CVSS base score in the CVE references, though no active exploitation has been reported. Apply the RHSA-2026:104088 package immediately to mitigate potential kernel exploitation.]]></description>
-      <pubDate>Fri, 27 Nov 2026 17:31:41 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104088">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cacti Zero-Day Enables Unauthenticated Remote Code Execution</title>
-      <link>https://secubuzz.com/news/cacti-zero-day-enables-unauthenticated-remote-code-f8e9c0eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cacti-zero-day-enables-unauthenticated-remote-code-f8e9c0eb</guid>
-      <description><![CDATA[A zero-day flaw in the Cacti network monitoring platform permits unauthenticated attackers to execute arbitrary commands on vulnerable servers. The vulnerability, publicly disclosed with a proof-of-concept exploit, lacks a CVE identifier but demonstrates full remote code execution without authentication. Administrators should upgrade to the latest Cacti release or apply the vendor-issued patch immediately to prevent exploitation.]]></description>
-      <pubDate>Fri, 27 Nov 2026 17:06:13 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Vietnam Group Targets Southeast Asian Military for Espionage</title>
-      <link>https://secubuzz.com/news/vietnam-group-targets-southeast-asian-military-for-2fabab7d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vietnam-group-targets-southeast-asian-military-for-2fabab7d</guid>
-      <description><![CDATA[Vietnam-sponsored group WeaveLotus carried out five intrusions into Southeast Asian military and government entities to gather South China Sea defense data. SOCRadar links the attacks to credential theft and lateral movement, but no exfiltration or system compromise has been confirmed. Teams should monitor anomalous activity, enforce strict access controls, and apply timely security updates to mitigate espionage risks.]]></description>
-      <pubDate>Fri, 27 Nov 2026 16:36:11 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html">The Hacker News</source>
-      <category>Nation State</category>
     </item>
   </channel>
 </rss>
