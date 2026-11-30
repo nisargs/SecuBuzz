@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:46:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:46:01 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Arctic Wolf Launches Shadow AI Discovery</title>
+      <link>https://secubuzz.com/news/arctic-wolf-launches-shadow-ai-discovery-e076c3d3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-launches-shadow-ai-discovery-e076c3d3</guid>
+      <description><![CDATA[Arctic Wolf introduces Shadow AI Discovery, a tool that scans an organization’s telemetry to locate unmanaged AI applications. The solution assesses potential data exposure risks and assists in constructing a trusted AI inventory for security teams. Integration with Aurora MDR enables continuous monitoring and rapid remediation of shadow AI usage.]]></description>
+      <pubDate>Mon, 30 Nov 2026 22:34:52 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/datasheet/shadow-ai-discovery/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Updates Python-pyasn1 for RHEL 9.6</title>
+      <link>https://secubuzz.com/news/red-hat-updates-python-pyasn1-for-rhel-9-6-ecb12caa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-python-pyasn1-for-rhel-9-6-ecb12caa</guid>
+      <description><![CDATA[Red Hat released a security update for python-pyasn1 on RHEL 9.6 Extended Update Support, addressing a flaw that could allow memory corruption. The flaw involves improper ASN.1 parsing, which could cause denial of service; CVSS score is listed in the CVE references. Red Hat advises applying the patch via standard update channels; no additional workarounds are required.]]></description>
+      <pubDate>Mon, 30 Nov 2026 22:32:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104715">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Fence-Agents Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-fence-agents-update-b5e74035</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-fence-agents-update-b5e74035</guid>
+      <description><![CDATA[Red Hat issued a critical update for fence-agents on RHEL 10, fixing a flaw that could allow unauthorized remote management access. The issue stems from missing authentication checks, potentially enabling privileged control; CVSS score is listed in the CVE references, but no public exploit is known. Apply the patch via standard RHEL update channels; no workarounds are required.]]></description>
+      <pubDate>Mon, 30 Nov 2026 22:25:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104712">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Arctic Wolf ITDR Enhances Identity Threat Response</title>
+      <link>https://secubuzz.com/news/arctic-wolf-itdr-enhances-identity-threat-response-60d76ebf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-itdr-enhances-identity-threat-response-60d76ebf</guid>
+      <description><![CDATA[Arctic Wolf ITDR offers continuous detection and response to identity-based threats using existing security tools within the same stack. The platform integrates 24×7 investigation, cross-domain correlation, and active response to accelerate containment of compromised accounts. Deploying ITDR improves incident response times, reduces the dwell time of stolen credentials, and strengthens overall identity security.]]></description>
+      <pubDate>Mon, 30 Nov 2026 22:25:34 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/datasheet/identity-threat-detection-and-response-itdr/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Issues qt5-qtdeclarative Update for RHEL7 ELS</title>
       <link>https://secubuzz.com/news/red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd</link>
@@ -188,6 +224,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Qt XML Recursion Vulnerabilities Disclosed</title>
+      <link>https://secubuzz.com/news/qt-xml-recursion-vulnerabilities-disclosed-3260be6f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/qt-xml-recursion-vulnerabilities-disclosed-3260be6f</guid>
+      <description><![CDATA[Qt library contains three XML parsing flaws that let attackers trigger crashes through deeply nested elements, causing denial of service. The defects, CVE-2026-105925, CVE-2026-11573, and CVE-2026-19248, arise from insufficient recursion limits during XML document type definition handling, with no remote code execution. Ubuntu advises installing the latest Qt updates, which add recursion bounds checks, to prevent service disruption.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:19:56 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9223-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Red Hat Issues OpenShift 4.21.44 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-openshift-4-21-44-security-update-34fa30e9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-openshift-4-21-44-security-update-34fa30e9</guid>
@@ -231,6 +276,15 @@
       <pubDate>Mon, 30 Nov 2026 16:38:52 GMT</pubDate>
       <source url="https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Emacs Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-emacs-security-update-17c83957</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-emacs-security-update-17c83957</guid>
+      <description><![CDATA[Red Hat has released an Emacs security update for Red Enterprise Linux 9, addressing identified vulnerabilities. The update mitigates multiple flaws rated as Important, with CVSS base scores provided via CVE links in the advisory. Administrators should apply the update promptly to ensure protection against the disclosed vulnerabilities and maintain system integrity.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:32:56 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104974">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Google Expands SMS Verification After False Account Suspension</title>
@@ -402,60 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 14:35:16 GMT</pubDate>
       <source url="https://cybersecuritynews.com/one-click-google-account/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104854: Important: postgresql:18 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104854-important-postgresql-18-security-0e34f9a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104854-important-postgresql-18-security-0e34f9a2</guid>
-      <description><![CDATA[An update for the postgresql:18 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:31:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104854">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-5aa94130</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-5aa94130</guid>
-      <description><![CDATA[Red Hat released a kernel update for Enterprise Linux 8 addressing several security issues. The fixes cover vulnerabilities with CVSS scores up to 8.5, but no CVE identifiers are disclosed in the advisory. Apply the kernel package via the standard update mechanism to mitigate the identified weaknesses immediately for all systems.]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:29:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104852">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Socket.dev Releases Function-Level Reachability for Rust</title>
-      <link>https://secubuzz.com/news/socket-dev-releases-function-level-reachability-fo-0dc6a948</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/socket-dev-releases-function-level-reachability-fo-0dc6a948</guid>
-      <description><![CDATA[Socket.dev introduces a build-aware, function-level reachability tool for Rust, tracing execution paths through dependencies and generated code to identify vulnerable functions. The tool analyzes binaries and source, mapping call graphs and highlighting functions that may be exposed to security risks without runtime instrumentation. Integrating it into CI pipelines generates reachability reports that help prioritize patching and hardening efforts.]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:19:45 GMT</pubDate>
-      <source url="https://socket.dev/blog/rust-function-level-reachability">Socket.dev</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Dell security advisory (AV26-1213)</title>
-      <link>https://secubuzz.com/news/dell-security-advisory-av26-1213-728cc7c6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dell-security-advisory-av26-1213-728cc7c6</guid>
-      <description><![CDATA[DSA-2026-451: Security Update for Dell Enterprise SONiC Distribution . DSA-2026-507: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple . DSA-2026-386: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple .]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:18:03 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213">Canadian Centre for Cyber Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104971: Important: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_72_1, and kpatch-patch-4_18_0-553_85_1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104971-important-kpatch-patch-4-18-0-553-d9894915</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104971-important-kpatch-patch-4-18-0-553-d9894915</guid>
-      <description><![CDATA[An update for kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_72_1, and kpatch-patch-4_18_0-553_85_1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:08:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104971">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104850: Important: webkit2gtk3 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104850-important-webkit2gtk3-security-up-2a062a71</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104850-important-webkit2gtk3-security-up-2a062a71</guid>
-      <description><![CDATA[An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:05:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104850">Red Hat Security Advisories</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

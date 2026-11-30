@@ -52,6 +52,83 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-135388",
+    "cveID": "CVE-2026-135388",
+    "slug": "cve-2026-135388",
+    "vendor": "Go",
+    "product": "dtls (v3) · pion",
+    "name": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-347",
+    "ransomware": false,
+    "description": "Pion DTLS did not consistently validate that a handshake signature scheme matched the certificate's public key type and required hash algorithm. An attacker could exploit this mismatch to bypass proof of possession of a certificate's private key and impersonate that certificate's owner. Discovered by Anthropic's OSS Scanner, tracking ID 0Q4PYECH.",
+    "requiredAction": "Upgrade dtls (v3) · pion to version 3.1.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135388"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-r73q-gwx2-fpxm",
+    "cveID": "GHSA-r73q-gwx2-fpxm",
+    "slug": "ghsa-r73q-gwx2-fpxm",
+    "vendor": "Go",
+    "product": "hugo · gohugoio",
+    "name": "Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 6.7,
+    "severity": "Medium",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "A theme or module could define its own module.replacements and mount directories anywhere on the host.",
+    "requiredAction": "Upgrade hugo · gohugoio to version 0.168.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r73q-gwx2-fpxm"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-134019",
+    "cveID": "CVE-2026-134019",
+    "slug": "cve-2026-134019",
+    "vendor": "Pip",
+    "product": "tables",
+    "name": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 9.8,
+    "severity": "Critical",
+    "cwe": "CWE-502",
+    "ransomware": false,
+    "description": "PyTables stores non-primitive Python objects as pickled HDF5 attributes and, on read, auto-unpickles them using a heuristic (a numpy.bytes_ scalar whose value ends in b'.' is treated as a pickle) with no allowlist and no safe unpickler. As a result, merely opening a malicious .h5 file and reading a metadata attribute can execute attacker-controlled code.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134019"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-94599",
     "cveID": "CVE-2026-94599",
     "slug": "cve-2026-94599",
@@ -1762,60 +1839,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63410"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-58262",
-    "cveID": "CVE-2026-58262",
-    "slug": "cve-2026-58262",
-    "vendor": "Go",
-    "product": "klever-go · klever-io",
-    "name": "Klever Go counts bitmap padding bits toward BLS quorum, allowing blocks with insufficient signatures",
-    "dateAdded": "2026-11-23",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-345",
-    "ransomware": false,
-    "description": "When validating an incoming block header, HeaderSigVerifier.verifyConsensusSize counts every set bit in PubKeysBitmap — including bits that correspond to no validator (the padding bits of the final byte, which exist whenever the consensus group size is not a multiple of 8).",
-    "requiredAction": "Upgrade klever-go · klever-io to version 1.7.20 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f9h7-4mmq-vgcq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58262"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63402",
-    "cveID": "CVE-2026-63402",
-    "slug": "cve-2026-63402",
-    "vendor": "npm",
-    "product": "i18next",
-    "name": "i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)",
-    "dateAdded": "2026-11-23",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-471",
-    "ransomware": false,
-    "description": "deepExtend in src/utils.js (reached via the public addResourceBundle(lng, ns, data, deep, overwrite) API) checked key existence with the in operator, which walks the prototype chain. A source key matching an inherited built-in (e.g. hasOwnProperty, toString, valueOf) therefore caused the function to recurse into the shared object on Object.prototype.",
-    "requiredAction": "Upgrade i18next to version 26.3.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6jcc-5g8w-32mx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63402"
       }
     ],
     "source": "GITHUB"

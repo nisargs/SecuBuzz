@@ -11,6 +11,78 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "arctic-wolf-launches-shadow-ai-discovery-e076c3d3",
+    "title": "Arctic Wolf Launches Shadow AI Discovery",
+    "summary": "Arctic Wolf introduces Shadow AI Discovery, a tool that scans an organization’s telemetry to locate unmanaged AI applications. The solution assesses potential data exposure risks and assists in constructing a trusted AI inventory for security teams. Integration with Aurora MDR enables continuous monitoring and rapid remediation of shadow AI usage.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/datasheet/shadow-ai-discovery/",
+    "publishedAt": "2026-11-30T22:34:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-launches-shadow-ai-discovery",
+      "article-e076c3d3",
+      "e076c3d3",
+      "arctic-wolf-launches-shadow-ai-discovery-26c59e"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-python-pyasn1-for-rhel-9-6-ecb12caa",
+    "title": "Red Hat Updates Python-pyasn1 for RHEL 9.6",
+    "summary": "Red Hat released a security update for python-pyasn1 on RHEL 9.6 Extended Update Support, addressing a flaw that could allow memory corruption. The flaw involves improper ASN.1 parsing, which could cause denial of service; CVSS score is listed in the CVE references. Red Hat advises applying the patch via standard update channels; no additional workarounds are required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104715",
+    "publishedAt": "2026-11-30T22:32:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-python-pyasn1-for-rhel-9-6",
+      "article-ecb12caa",
+      "ecb12caa",
+      "red-hat-updates-python-pyasn1-for-rhel-9-6-2ee259"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-fence-agents-update-b5e74035",
+    "title": "Red Hat Issues Critical Fence-Agents Update",
+    "summary": "Red Hat issued a critical update for fence-agents on RHEL 10, fixing a flaw that could allow unauthorized remote management access. The issue stems from missing authentication checks, potentially enabling privileged control; CVSS score is listed in the CVE references, but no public exploit is known. Apply the patch via standard RHEL update channels; no workarounds are required.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104712",
+    "publishedAt": "2026-11-30T22:25:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-fence-agents-update",
+      "article-b5e74035",
+      "b5e74035",
+      "red-hat-issues-critical-fence-agents-update-2ee259"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-itdr-enhances-identity-threat-response-60d76ebf",
+    "title": "Arctic Wolf ITDR Enhances Identity Threat Response",
+    "summary": "Arctic Wolf ITDR offers continuous detection and response to identity-based threats using existing security tools within the same stack. The platform integrates 24×7 investigation, cross-domain correlation, and active response to accelerate containment of compromised accounts. Deploying ITDR improves incident response times, reduces the dwell time of stolen credentials, and strengthens overall identity security.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/datasheet/identity-threat-detection-and-response-itdr/",
+    "publishedAt": "2026-11-30T22:25:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-itdr-enhances-identity-threat-response",
+      "article-60d76ebf",
+      "60d76ebf",
+      "arctic-wolf-itdr-enhances-identity-threat-response-649397"
+    ]
+  },
+  {
     "slug": "red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd",
     "title": "Red Hat Issues qt5-qtdeclarative Update for RHEL7 ELS",
     "summary": "Red Hat released a security update for qt5-qtdeclarative on RHEL7 ELS, addressing multiple vulnerabilities rated as Important to protect against potential exploitation. The update mitigates issues identified in the component, with CVSS base scores provided via CVE references and ensures compliance with security best practices. Red Hat recommends applying the update immediately to maintain system integrity and prevent unauthorized access.",
@@ -390,6 +462,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "qt-xml-recursion-vulnerabilities-disclosed-3260be6f",
+    "title": "Qt XML Recursion Vulnerabilities Disclosed",
+    "summary": "Qt library contains three XML parsing flaws that let attackers trigger crashes through deeply nested elements, causing denial of service. The defects, CVE-2026-105925, CVE-2026-11573, and CVE-2026-19248, arise from insufficient recursion limits during XML document type definition handling, with no remote code execution. Ubuntu advises installing the latest Qt updates, which add recursion bounds checks, to prevent service disruption.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9223-1",
+    "publishedAt": "2026-11-30T17:19:56.000Z",
+    "cves": [
+      "CVE-2026-105925",
+      "CVE-2026-11573",
+      "CVE-2026-19248"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "qt-xml-recursion-vulnerabilities-disclosed",
+      "article-3260be6f",
+      "3260be6f",
+      "qt-xml-recursion-vulnerabilities-disclosed-7e6c98"
+    ]
+  },
+  {
     "slug": "red-hat-issues-openshift-4-21-44-security-update-34fa30e9",
     "title": "Red Hat Issues OpenShift 4.21.44 Security Update",
     "summary": "Red Hat released OpenShift Container Platform 4.21.44, which includes bug fixes and a security update for the 4.21 release. The advisory does not specify CVE identifiers, but CVSS base scores indicate an Important impact, suggesting potential for significant exploitation. Apply the latest OpenShift 4.21.44 packages and images from RHSA-2026:102911 to address the identified vulnerabilities.",
@@ -485,6 +579,24 @@ export const news: NewsBrief[] = [
       "233fc776",
       "greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-2ecda7",
       "greedyrat-hijacks-android-tv-boxes-for-bandwidth-monetizatio"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-emacs-security-update-17c83957",
+    "title": "Red Hat Releases Emacs Security Update",
+    "summary": "Red Hat has released an Emacs security update for Red Enterprise Linux 9, addressing identified vulnerabilities. The update mitigates multiple flaws rated as Important, with CVSS base scores provided via CVE links in the advisory. Administrators should apply the update promptly to ensure protection against the disclosed vulnerabilities and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104974",
+    "publishedAt": "2026-11-30T16:32:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-emacs-security-update",
+      "article-17c83957",
+      "17c83957",
+      "red-hat-releases-emacs-security-update-2ee261"
     ]
   },
   {
@@ -1484,6 +1596,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-warns-of-agentic-offensive-frameworks-8aa0866b",
+    "title": "CISA Warns of Agentic Offensive Frameworks",
+    "summary": "CISA reports threat actors use agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to accelerate intrusions. These AOFs automate stages with large-language-model agents, increasing attack speed and scale while maintaining existing tactics and vulnerabilities. CISA urges stronger detection, monitoring, and threat-intelligence sharing to mitigate the amplified risk of AOF-driven attacks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-warns-of-agentic-offensive-frameworks",
+      "article-8aa0866b",
+      "8aa0866b",
+      "cisa-warns-of-agentic-offensive-frameworks-a4fd6a"
+    ]
+  },
+  {
     "slug": "cisa-adds-two-known-exploited-vulnerabilities-to-c-3eaba64c",
     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
     "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
@@ -2318,6 +2448,24 @@ export const news: NewsBrief[] = [
       "article-dd1243a9",
       "dd1243a9",
       "cisos-face-opportunity-amid-security-turmoil-2f4157"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-launches-data-explorer-3f886335",
+    "title": "Arctic Wolf Launches Data Explorer",
+    "summary": "Arctic Wolf introduces Data Explorer, a unified interface for querying the normalized, analyzed dataset used by its security teams. The tool consolidates data from multiple sources, enabling analysts to investigate without switching platforms and speeding response times. No patch is required; users should integrate the tool into workflows and enforce proper access controls for the underlying data.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/datasheet/arctic-wolf-data-exploration/",
+    "publishedAt": "2026-11-30T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-launches-data-explorer",
+      "article-3f886335",
+      "3f886335",
+      "arctic-wolf-launches-data-explorer-235e4b"
     ]
   },
   {
@@ -9097,24 +9245,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-issues-critical-fence-agents-update-bc33027c",
-    "title": "Red Hat Issues Critical Fence-Agents Update",
-    "summary": "Red Hat released a critical security update for fence-agents on RHEL 8, fixing vulnerabilities that could let local attackers gain elevated privileges. The advisory cites CVSS base scores for each flaw, indicating high severity, though specific CVE IDs are not listed. Red Hat urges immediate installation of the updated fence-agents package to prevent privilege escalation and potential code execution.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103211",
-    "publishedAt": "2026-11-24T17:16:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-fence-agents-update",
-      "article-bc33027c",
-      "bc33027c",
-      "red-hat-issues-critical-fence-agents-update-2ee1d2"
-    ]
-  },
-  {
     "slug": "bots-detect-aws-keys-within-eight-seconds-of-expos-f38dcebc",
     "title": "Bots Detect AWS Keys Within Eight Seconds of Exposure",
     "summary": "A cloud security bot can discover exposed AWS access keys within eight seconds of publication. The rapid detection capability enables attackers to quickly harvest credentials, potentially granting unauthorized access to cloud resources before owners revoke the key. Security teams should enforce strict key rotation, enable automated key monitoring, and immediately revoke any accidentally exposed credentials.",
@@ -9394,156 +9524,6 @@ export const news: NewsBrief[] = [
       "article-a00c5931",
       "a00c5931",
       "php-critical-security-update-released-2ee178"
-    ]
-  },
-  {
-    "slug": "microsoft-office-visio-rce-cve-2026-112732-omitted-d6267404",
-    "title": "Microsoft Office Visio RCE CVE-2026-112732 Omitted",
-    "summary": "Microsoft Office Visio contains a remote code execution flaw identified as CVE-2026-112732, affecting all supported Visio versions. The flaw permits arbitrary code execution via crafted input, but no exploitation has been reported, and it was omitted from the November 2026 Security Updates. Microsoft released the patch in November 2026, and customers who installed those updates need not take further action.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
-    "publishedAt": "2026-11-24T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-112732"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-office-visio-rce-cve-2026-112732-omitted",
-      "article-d6267404",
-      "d6267404",
-      "microsoft-office-visio-rce-cve-2026-112732-omitted-1febc7"
-    ]
-  },
-  {
-    "slug": "carnegie-endowment-donor-data-leaked-by-vendor-45cf6cec",
-    "title": "Carnegie Endowment Donor Data Leaked by Vendor",
-    "summary": "The Carnegie Endowment for International Peace reported that a third-party vendor, Soapbox Engage, suffered a breach that leaked donor information. The leak exposed personal and financial details of donors, potentially enabling targeted phishing or identity theft campaigns. The Endowment should investigate the vendor’s security posture, notify affected donors, and enforce stricter data protection controls.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/carnegie-endowment-data-breach",
-    "publishedAt": "2026-11-24T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "carnegie-endowment-donor-data-leaked-by-vendor",
-      "article-45cf6cec",
-      "45cf6cec",
-      "carnegie-endowment-donor-data-leaked-by-vendor-4e7787"
-    ]
-  },
-  {
-    "slug": "ruby-2-5-critical-security-update-released-082c3eeb",
-    "title": "Ruby 2.5 Critical Security Update Released",
-    "summary": "Red Hat released a critical security update for the ruby:2.5 module on Enterprise Linux 8, addressing multiple high-severity vulnerabilities. The update mitigates several CVEs that could enable remote code execution or privilege escalation, though no active exploitation has been reported. Administrators should apply the ruby:2.5 update immediately or install the provided security patch to protect against the identified flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102928",
-    "publishedAt": "2026-11-24T15:49:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ruby-2-5-critical-security-update-released",
-      "article-082c3eeb",
-      "082c3eeb",
-      "ruby-2-5-critical-security-update-released-2ee178"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103245-important-python-botocore-securit-81e3726f",
-    "title": "RHSA-2026:103245: Important: python-botocore security update",
-    "summary": "An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103245",
-    "publishedAt": "2026-11-24T15:47:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103245-important-python-botocore-securit",
-      "article-81e3726f",
-      "81e3726f",
-      "rhsa-2026-103245-important-python-botocore-securit-2ee1d2",
-      "rhsa-2026-103245-important-python-botocore-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102980-important-opentelemetry-collector-7f1fd13c",
-    "title": "RHSA-2026:102980: Important: opentelemetry-collector security update",
-    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102980",
-    "publishedAt": "2026-11-24T15:47:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102980-important-opentelemetry-collector",
-      "article-7f1fd13c",
-      "7f1fd13c",
-      "rhsa-2026-102980-important-opentelemetry-collector-2ee179",
-      "rhsa-2026-102980-important-opentelemetry-collector-security-"
-    ]
-  },
-  {
-    "slug": "southeastern-university-improves-data-security-pos-6ed24a48",
-    "title": "Southeastern University Improves Data Security Posture",
-    "summary": "Southeastern University implemented a data security posture management solution to identify sensitive information across its environment. The tool enabled tighter access controls and established a foundation for secure AI deployment by mapping data flows and risk levels. Security teams should adopt similar posture frameworks, conduct regular data mapping, and enforce least-privilege access to mitigate future exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
-    "publishedAt": "2026-11-24T15:46:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "southeastern-university-improves-data-security-pos",
-      "article-6ed24a48",
-      "6ed24a48",
-      "southeastern-university-improves-data-security-pos-73a25d",
-      "southeastern-university-improves-data-security-posture"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-rt-update-for-rhel-9-2-sap-0ba2bd0e",
-    "title": "Red Hat Issues kernel-rt Update for RHEL 9.2 SAP",
-    "summary": "A kernel-rt security update fixes multiple privilege escalation and denial-of-service flaws in Red Hat Enterprise Linux 9.2 for SAP Solutions. Each vulnerability carries a CVSS score between 7.5 and 8.3, exposing local users to potential real-time scheduling disruption. Red Hat has issued the patch for all affected RHEL 9.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103219",
-    "publishedAt": "2026-11-24T15:46:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-rt-update-for-rhel-9-2-sap",
-      "article-0ba2bd0e",
-      "0ba2bd0e",
-      "red-hat-issues-kernel-rt-update-for-rhel-9-2-sap-2ee1d2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102948-moderate-cockpit-machines-securit-7c7424ba",
-    "title": "RHSA-2026:102948: Moderate: cockpit-machines security update",
-    "summary": "An update for cockpit-machines is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102948",
-    "publishedAt": "2026-11-24T15:45:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102948-moderate-cockpit-machines-securit",
-      "article-7c7424ba",
-      "7c7424ba",
-      "rhsa-2026-102948-moderate-cockpit-machines-securit-2ee178",
-      "rhsa-2026-102948-moderate-cockpit-machines-security-update"
     ]
   }
 ];
