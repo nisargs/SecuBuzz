@@ -19,6 +19,30 @@ interface ReleaseItem {
 
 const RELEASES: ReleaseItem[] = [
   {
+    version: 'v1.2.0',
+    date: 'November 2026',
+    badge: 'NEW WEB FEATURE',
+    tagline: 'Weekly Threat Intelligence Digest, Sticky Navigation & 1-Click Markdown Export',
+    highlights: [
+      {
+        title: 'Blog-Style Weekly Syntheses',
+        desc: 'Deterministic executive threat syntheses breaking down active zero-day campaigns, federal CISA KEV deadlines, major breach investigations, and enterprise patch notes in an editorial newsletter format.',
+      },
+      {
+        title: 'Vendor Outages & Infrastructure Incidents',
+        desc: 'Automated monitoring of cloud availability disruptions, mail filtering collapses, and carrier routing hijacking affecting critical enterprise providers.',
+      },
+      {
+        title: 'Deep Historical Threat Archive',
+        desc: 'Browse back-catalogs across weeks of structured threat memory with seamless sticky weekly navigation headers docking under the top bar.',
+      },
+      {
+        title: '1-Click Markdown Newsletter Export',
+        desc: 'Instant, formatted Markdown generation with direct advisory links, ready to paste into corporate newsletters, team memos, or Slack channels.',
+      },
+    ],
+  },
+  {
     version: 'v1.1.0',
     date: 'November 2026',
     badge: 'LIVE ON GOOGLE PLAY',
@@ -182,7 +206,7 @@ export function WhatsNewModal({ isOpen, onClose }: WhatsNewModalProps) {
 
             {/* Header */}
             <div className="flex flex-wrap items-center gap-2">
-              <span className="font-mono text-sm font-semibold text-ink">Vendor Outage Monitoring</span>
+              <span className="font-mono text-sm font-semibold text-ink">Weekly Threat Intelligence Digest</span>
               <span className="rounded border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-[9px] font-mono font-semibold uppercase text-accent">
                 LATEST
               </span>
@@ -190,8 +214,8 @@ export function WhatsNewModal({ isOpen, onClose }: WhatsNewModalProps) {
             </div>
 
             <p className="mt-2 text-xs leading-relaxed text-muted">
-              <span className="font-medium text-ink">Live Outages &amp; Status Routing:</span>{' '}
-              Real-time incident and service degradation tracking across 33 enterprise cloud and security vendors, featuring dynamic severity ratio bars, expandable incident telemetry, and direct status routing.
+              <span className="font-medium text-ink">Executive Weekly Syntheses:</span>{' '}
+              Explore editorial blog-style briefings covering weekly zero-days, CISA patch deadlines, breach investigations, and cloud vendor outages with instant 1-click Markdown export at <span className="font-mono text-accent">/digest</span>.
             </p>
           </div>
 

@@ -6,6 +6,7 @@ export const SUPPORT_URL = '/support';
 export const mainNav = [
   { label: 'News', to: '/news' },
   { label: 'Advisories', to: '/advisories' },
+  { label: 'Digest', to: '/digest' },
   { label: 'For Publishers', to: '/publishers' },
   { label: 'About', to: '/about' },
 ];
@@ -16,6 +17,7 @@ export const footerNav = [
     links: [
       { label: 'News briefs', to: '/news' },
       { label: 'Advisories', to: '/advisories' },
+      { label: 'Weekly Digest', to: '/digest' },
       { label: 'Download the app', to: '/download' },
       { label: 'RSS Feed', to: '/rss.xml', external: true },
     ],

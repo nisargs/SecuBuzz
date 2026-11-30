@@ -7,6 +7,7 @@ import { News } from './pages/News';
 import { NewsArticle } from './pages/NewsArticle';
 import { Advisories } from './pages/Advisories';
 import { AdvisoryDetail } from './pages/AdvisoryDetail';
+import { Digest } from './pages/Digest';
 import { Download } from './pages/Download';
 import { Publishers } from './pages/Publishers';
 import { Sources } from './pages/Sources';
@@ -41,6 +42,8 @@ export function App() {
             <Route path="/news/:slug" element={<NewsArticle />} />
             <Route path="/advisories" element={<Advisories />} />
             <Route path="/advisories/:slug" element={<AdvisoryDetail />} />
+            <Route path="/digest" element={<Digest />} />
+            <Route path="/digest/:weekId" element={<Digest />} />
             <Route path="/download" element={<Download />} />
             <Route path="/publishers" element={<Publishers />} />
             <Route path="/sources" element={<Sources />} />

@@ -14,3 +14,23 @@ export function trackModalOpen(modal: string, source: string = 'unknown') {
   } catch {}
 }
 
+export function trackDigestEvent(
+  eventType: 'view' | 'copy_markdown',
+  weekId?: string,
+  source: string = 'digest_page'
+) {
+  try {
+    const payload = JSON.stringify({ eventType, weekId, source });
+    if (typeof navigator !== 'undefined' && navigator.sendBeacon) {
+      navigator.sendBeacon('/api/analytics/digest-event', payload);
+    } else {
+      fetch('/api/analytics/digest-event', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: payload,
+        keepalive: true,
+      }).catch(() => {});
+    }
+  } catch {}
+}
+

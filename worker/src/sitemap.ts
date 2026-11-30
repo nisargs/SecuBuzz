@@ -567,6 +567,7 @@ export function generateSitemapXml(
     { loc: 'https://secubuzz.com/', priority: '1.0', changefreq: 'daily' },
     { loc: 'https://secubuzz.com/news', priority: '0.9', changefreq: 'hourly' },
     { loc: 'https://secubuzz.com/advisories', priority: '0.9', changefreq: 'daily' },
+    { loc: 'https://secubuzz.com/digest', priority: '0.9', changefreq: 'weekly' },
     { loc: 'https://secubuzz.com/download', priority: '0.9', changefreq: 'monthly' },
     { loc: 'https://secubuzz.com/publishers', priority: '0.8', changefreq: 'monthly' },
     { loc: 'https://secubuzz.com/sources', priority: '0.8', changefreq: 'weekly' },
@@ -937,6 +938,16 @@ export function injectMetaTags(
       '@type': 'CollectionPage',
       name: 'SecuBuzz Monitored Threat Intelligence Sources',
       url: 'https://secubuzz.com/sources',
+      description,
+    };
+  } else if (pathname === '/digest') {
+    title = 'Weekly Threat Intelligence Digest · SecuBuzz';
+    description = 'Executive weekly cybersecurity intelligence summaries covering critical zero-day CVEs, CISA KEV directives, major breach investigations, and vendor outages.';
+    jsonLdObj = {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'SecuBuzz Weekly Threat Intelligence Digest',
+      url: 'https://secubuzz.com/digest',
       description,
     };
   } else if (pathname === '/publishers') {

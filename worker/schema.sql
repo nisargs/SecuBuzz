@@ -145,3 +145,18 @@ CREATE TABLE IF NOT EXISTS merch_clicks (
 
 CREATE INDEX IF NOT EXISTS idx_merch_clicks_date ON merch_clicks(clicked_at);
 CREATE INDEX IF NOT EXISTS idx_merch_clicks_source ON merch_clicks(source);
+
+-- Tracking of Weekly Digest views and Markdown exports (0 PII)
+CREATE TABLE IF NOT EXISTS digest_events (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  event_type TEXT NOT NULL,
+  week_id TEXT,
+  source TEXT,
+  country TEXT,
+  referer TEXT,
+  user_agent TEXT,
+  created_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_digest_events_date ON digest_events(created_at);
+CREATE INDEX IF NOT EXISTS idx_digest_events_type ON digest_events(event_type);

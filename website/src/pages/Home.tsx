@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRightIcon, QrCode } from 'lucide-react';
+import { ArrowRightIcon, QrCode, CalendarIcon } from 'lucide-react';
 import { PlayStoreButton } from '../components/PlayStoreButton';
 import { PhoneMockup } from '../components/PhoneMockup';
 import { NewsBriefItem } from '../components/NewsBriefItem';
@@ -61,9 +61,9 @@ export function Home() {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
                 </span>
-                <span className="font-semibold">What's New in v1.1.0</span>
+                <span className="font-semibold">What's New in v1.2.0</span>
                 <span className="text-subtle">·</span>
-                <span className="text-ink transition-colors group-hover:text-accent">Expo SDK 58, My Stack & CVE Watchlist</span>
+                <span className="text-ink transition-colors group-hover:text-accent">Weekly Threat Intelligence Digest &amp; Outages</span>
                 <ArrowRightIcon className="h-3 w-3 text-subtle transition-transform duration-150 ease-out group-hover:translate-x-0.5 group-hover:text-accent" aria-hidden="true" />
               </button>
             </div>
@@ -129,6 +129,37 @@ export function Home() {
 
       <section className="mx-auto grid max-w-site gap-12 px-5 py-16 md:px-8 lg:grid-cols-[1fr_360px]">
         <div>
+          {/* Weekly Digest Banner */}
+          <div className="mb-6 rounded-lg border border-line bg-surface/70 p-4 transition-colors hover:border-accent/40">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-center gap-3">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-accent/10 text-accent">
+                  <CalendarIcon className="h-4 w-4" />
+                </div>
+                <div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-accent">
+                      Weekly Threat Intelligence Digest
+                    </span>
+                    <span className="rounded bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-medium text-emerald-400">
+                      Active
+                    </span>
+                  </div>
+                  <p className="mt-0.5 text-xs text-muted">
+                    7-day deterministic rollup: {addedThisWeek} new CISA KEV directives, critical flaws, and vendor PSIRT advisories.
+                  </p>
+                </div>
+              </div>
+              <Link
+                to="/digest"
+                className="inline-flex items-center gap-1.5 whitespace-nowrap text-xs font-semibold text-accent hover:underline self-start sm:self-auto"
+              >
+                <span>Read Digest</span>
+                <ArrowRightIcon className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          </div>
+
           <div className="flex items-end justify-between border-b border-line pb-4">
             <h2 className="text-2xl font-semibold tracking-tight text-ink">Latest briefs</h2>
             <Link to="/news" className="text-sm text-muted transition-colors duration-150 ease-out hover:text-ink">

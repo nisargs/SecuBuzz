@@ -209,6 +209,7 @@ export async function fetchCloudflareAnalytics({ zoneTag = '65259b39c7fd2648a898
   let founderClicks = null;
   let vendorClicks = null;
   let modalOpens = null;
+  let digestEvents = null;
   let deviceTokens = null;
   try {
     const statsRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT COUNT(*) as totalClicks, COUNT(DISTINCT visitor_id) as uniqueClickers, SUM(is_repeat) as repeatClicks FROM install_clicks');
@@ -300,6 +301,24 @@ export async function fetchCloudflareAnalytics({ zoneTag = '65259b39c7fd2648a898
       // Non-fatal
     }
 
+    try {
+      const digestStatsRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT COUNT(*) as totalEvents, COUNT(DISTINCT user_agent) as uniqueUsers FROM digest_events');
+      const digestTypesRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT event_type, COUNT(*) as count FROM digest_events GROUP BY event_type ORDER BY count DESC');
+      const digestWeeksRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT week_id, event_type, COUNT(*) as count FROM digest_events GROUP BY week_id, event_type ORDER BY week_id DESC LIMIT 10');
+      const digestRecentRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT event_type, week_id, source, country, created_at FROM digest_events ORDER BY created_at DESC LIMIT 10');
+
+      const dStats = digestStatsRes?.[0]?.results?.[0] || {};
+      digestEvents = {
+        totalEvents: Number(dStats.totalEvents || 0),
+        uniqueUsers: Number(dStats.uniqueUsers || 0),
+        byType: digestTypesRes?.[0]?.results || [],
+        byWeek: digestWeeksRes?.[0]?.results || [],
+        recent: digestRecentRes?.[0]?.results || []
+      };
+    } catch {
+      // Non-fatal
+    }
+
     const tokenSummaryRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', `
       SELECT 
         COUNT(*) as totalTokens,
@@ -363,6 +382,7 @@ export async function fetchCloudflareAnalytics({ zoneTag = '65259b39c7fd2648a898
     founderClicks,
     vendorClicks,
     modalOpens,
+    digestEvents,
     deviceTokens
   };
 }
@@ -522,6 +542,30 @@ if (process.argv[1]?.endsWith('cf_analytics.mjs')) {
         console.log('  Recent Opens:');
         for (const rc of modalOpens.recent.slice(0, 5)) {
           console.log(`    ${rc.opened_at.slice(0, 19)} | ${rc.country} | ${rc.modal_name} (${rc.source})`);
+        }
+      }
+    }
+
+    const digestEvents = data.digestEvents;
+    if (digestEvents) {
+      console.log('\n--- Weekly Digest Telemetry (/api/analytics/digest-event) ---');
+      console.log(`  Total Events: ${digestEvents.totalEvents || 0} | Unique Users/UAs: ${digestEvents.uniqueUsers || 0}`);
+      if (digestEvents.byType && digestEvents.byType.length > 0) {
+        console.log('  Breakdown by Event Type:');
+        for (const t of digestEvents.byType) {
+          console.log(`    - ${(t.event_type || 'unknown').padEnd(16)}: ${t.count.toString().padStart(3)} events`);
+        }
+      }
+      if (digestEvents.byWeek && digestEvents.byWeek.length > 0) {
+        console.log('  Breakdown by Week:');
+        for (const w of digestEvents.byWeek) {
+          console.log(`    - ${(w.week_id || 'unknown').padEnd(10)} [${w.event_type}]: ${w.count.toString().padStart(3)}`);
+        }
+      }
+      if (digestEvents.recent && digestEvents.recent.length > 0) {
+        console.log('  Recent Events:');
+        for (const re of digestEvents.recent.slice(0, 5)) {
+          console.log(`    ${re.created_at.slice(0, 19)} | ${re.country} | ${re.event_type} (${re.week_id || 'all'})`);
         }
       }
     }

@@ -763,6 +763,8 @@ let cachedStatusClickStats: any = null;
 let cachedStatusClickStatsTime = 0;
 let cachedModalOpenStats: any = null;
 let cachedModalOpenStatsTime = 0;
+let cachedDigestEventStats: any = null;
+let cachedDigestEventStatsTime = 0;
 
 async function getVendorStatusTelemetry(): Promise<Record<string, VendorHealthTelemetry>> {
   const now = Date.now();
@@ -1102,6 +1104,7 @@ function isKnownSpaRoute(pathname: string, articlesList: ArticleItem[], advisori
     '/',
     '/news',
     '/advisories',
+    '/digest',
     '/download',
     '/about',
     '/privacy',
@@ -1876,6 +1879,119 @@ export default {
           });
         } catch (err: any) {
           return jsonResponse({ success: false, error: err.message, totalOpens: 0, byModal: [], bySource: [], recent: [] });
+        }
+      }
+
+      // Beacon: Record Weekly Digest events (views, markdown exports) (0 rows read, 1 row written)
+      if (url.pathname === '/api/analytics/digest-event' && request.method === 'POST') {
+        if (!env.DB) return new Response(null, { status: 204, headers: CORS_HEADERS });
+        try {
+          const body: any = await request.json().catch(() => null);
+          const eventType = String(body?.eventType || body?.event || '').slice(0, 32).trim();
+          if (eventType) {
+            const weekId = String(body?.weekId || '').slice(0, 32);
+            const source = String(body?.source || 'digest_page').slice(0, 64);
+            const country = (request.headers.get('CF-IPCountry') || 'UNKNOWN').slice(0, 10);
+            const referer = (request.headers.get('Referer') || '').slice(0, 255);
+            const userAgent = (request.headers.get('User-Agent') || '').slice(0, 255);
+            const now = new Date().toISOString();
+
+            try {
+              await env.DB.prepare(
+                `INSERT INTO digest_events (event_type, week_id, source, country, referer, user_agent, created_at)
+                 VALUES (?, ?, ?, ?, ?, ?, ?);`
+              ).bind(eventType, weekId, source, country, referer, userAgent, now).run();
+            } catch (dbErr: any) {
+              if (String(dbErr?.message || '').toLowerCase().includes('no such table')) {
+                try {
+                  await env.DB.prepare(
+                    `CREATE TABLE IF NOT EXISTS digest_events (
+                      id INTEGER PRIMARY KEY AUTOINCREMENT,
+                      event_type TEXT NOT NULL,
+                      week_id TEXT,
+                      source TEXT,
+                      country TEXT,
+                      referer TEXT,
+                      user_agent TEXT,
+                      created_at TEXT NOT NULL
+                    );`
+                  ).run();
+                  await env.DB.prepare(
+                    `INSERT INTO digest_events (event_type, week_id, source, country, referer, user_agent, created_at)
+                     VALUES (?, ?, ?, ?, ?, ?, ?);`
+                  ).bind(eventType, weekId, source, country, referer, userAgent, now).run();
+                } catch {}
+              }
+            }
+          }
+        } catch (e) {
+          console.warn('Failed to record digest event:', e);
+        }
+        return new Response(null, { status: 204, headers: CORS_HEADERS });
+      }
+
+      // API: Telemetry for Weekly Digest Events (Private - Admin Only, 60s in-memory cache)
+      if (url.pathname === '/api/analytics/digest-events') {
+        if (!isAuthorized(request, env)) {
+          return errorResponse('Unauthorized. Admin access required.', 401);
+        }
+        if (!env.DB) return jsonResponse({ totalEvents: 0, byType: [], byWeek: [], recent: [] });
+
+        const now = Date.now();
+        if (cachedDigestEventStats && now - cachedDigestEventStatsTime < 60 * 1000) {
+          return jsonResponse({ success: true, ...cachedDigestEventStats, cached: true });
+        }
+
+        try {
+          const totalStats: any = await env.DB.prepare(
+            `SELECT COUNT(*) as total_events FROM digest_events;`
+          ).first();
+
+          const { results: byType } = await env.DB.prepare(
+            `SELECT event_type, COUNT(*) as count
+             FROM digest_events
+             GROUP BY event_type
+             ORDER BY count DESC;`
+          ).all();
+
+          const { results: byWeek } = await env.DB.prepare(
+            `SELECT week_id, event_type, COUNT(*) as count
+             FROM digest_events
+             GROUP BY week_id, event_type
+             ORDER BY week_id DESC, count DESC
+             LIMIT 20;`
+          ).all();
+
+          const { results: topCountries } = await env.DB.prepare(
+            `SELECT country, COUNT(*) as count
+             FROM digest_events
+             GROUP BY country
+             ORDER BY count DESC
+             LIMIT 15;`
+          ).all();
+
+          const { results: recent } = await env.DB.prepare(
+            `SELECT event_type, week_id, source, country, created_at
+             FROM digest_events
+             ORDER BY created_at DESC
+             LIMIT 25;`
+          ).all();
+
+          cachedDigestEventStats = {
+            totalEvents: Number(totalStats?.total_events || 0),
+            byType: byType ?? [],
+            byWeek: byWeek ?? [],
+            topCountries: topCountries ?? [],
+            recent: recent ?? [],
+          };
+          cachedDigestEventStatsTime = now;
+
+          return jsonResponse({
+            success: true,
+            ...cachedDigestEventStats,
+          });
+        } catch (err: any) {
+          return jsonResponse({ success: false, error: err.message, totalEvents: 0, byType: [], byWeek: [], recent: [] });
         }
       }
 
