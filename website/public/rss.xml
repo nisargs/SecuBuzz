@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:45:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:45:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Critical Kernel Update for RHEL 8.8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-8-bf97bf78</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-8-bf97bf78</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services, fixing multiple critical flaws. The update addresses kernel vulnerabilities with CVSS scores available via CVE links, though no public exploit or CVE ID is cited. Apply the patch promptly; no additional workarounds are required to secure the kernel.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:41:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104958">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>JERA Confirms Unauthorized Access to Systems</title>
+      <link>https://secubuzz.com/news/jera-confirms-unauthorized-access-to-systems-7148583c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/jera-confirms-unauthorized-access-to-systems-7148583c</guid>
+      <description><![CDATA[JERA, Japan’s largest power generation firm, reported that an unauthorized party accessed its internal systems. The incident, disclosed on November 30, indicates a breach of critical infrastructure, though no operational impact was confirmed. JERA has initiated an internal investigation and is coordinating with national security agencies to assess the breach scope.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:30:00 GMT</pubDate>
+      <source url="https://therecord.media/japan-jera-cyberattack-energy">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Czechia Shuts Digital Services After Cyberattack</title>
+      <link>https://secubuzz.com/news/czechia-shuts-digital-services-after-cyberattack-3ac48b17</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/czechia-shuts-digital-services-after-cyberattack-3ac48b17</guid>
+      <description><![CDATA[Czech authorities disabled three major digital government portals and the national ID service following an attempted cyberattack. The incident, reported over the weekend, aligns with a broader wave of attacks targeting public institutions across Europe. Czech officials are investigating the breach and coordinating with European cybersecurity agencies to assess potential impact.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:15:00 GMT</pubDate>
+      <source url="https://therecord.media/czechia-cyberattack-europe-hackers">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Pacific Blue Cross Investigates System Outage Cyberattack</title>
+      <link>https://secubuzz.com/news/pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef</guid>
+      <description><![CDATA[Pacific Blue Cross, a Canadian insurer, is probing a cyber incident that disrupted some internal systems and brought its website offline. The attack, reported on November 30, has not yet revealed any data exfiltration or credential compromise. Pacific Blue Cross is coordinating with cybersecurity teams and law enforcement to determine the breach scope and mitigate further risk.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:08:08 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Kernel Update for RHEL 8.4</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-4-a18aa14e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-4-a18aa14e</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 8.4 Advanced Mission Critical and Extended Update Support, addressing several critical vulnerabilities. The advisory references CVSS scores via CVE links, but no CVE ID or public exploit is disclosed. Security teams should apply the patch immediately; no workarounds are needed today.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:07:42 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104853">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel-RT Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-rt-update-for-rhel-8-276aaac6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-rt-update-for-rhel-8-276aaac6</guid>
+      <description><![CDATA[Red Hat released a kernel-rt update for RHEL 8, fixing multiple security bugs and adding performance enhancements. The advisory references CVSS scores via CVE links, but no specific CVE ID or exploit is disclosed. Security teams should apply the patch promptly; no additional workarounds are necessary to secure the kernel-rt today.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:56:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104851">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>SAP Says No Customer Data Breach in GitHub Incident</title>
+      <link>https://secubuzz.com/news/sap-says-no-customer-data-breach-in-github-inciden-2acfb054</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sap-says-no-customer-data-breach-in-github-inciden-2acfb054</guid>
+      <description><![CDATA[SAP confirmed suspicious activity in its GitHub environment last week but denied any unauthorized access to customer data. The company implemented protective measures promptly, citing no evidence of data exfiltration or credential compromise. Security teams should monitor GitHub activity and enforce strict access controls to mitigate potential future incidents today.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:51:36 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>React2Keys AI Campaign Steals 50,000 Credentials</title>
       <link>https://secubuzz.com/news/react2keys-ai-campaign-steals-50-000-credentials-af1c978e</link>
@@ -15,6 +78,15 @@
       <pubDate>Mon, 30 Nov 2026 12:39:54 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>RabbitMQ OAuth2 Flaw Enables Credentialless Admin Tokens</title>
+      <link>https://secubuzz.com/news/rabbitmq-oauth2-flaw-enables-credentialless-admin-24411e85</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rabbitmq-oauth2-flaw-enables-credentialless-admin-24411e85</guid>
+      <description><![CDATA[A flaw in RabbitMQ’s OAuth2 management plugin lets attackers reach the management port and generate privileged tokens without credentials. The vulnerability, tracked as GHSA-cfvg-5q96-8mhm, permits unauthenticated token minting, enabling full administrative control over broker instances. RabbitMQ released patched versions 4.4.1 and 4.3.8 on November 16; operators should upgrade immediately to mitigate the risk.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:23:02 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html">The Hacker News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>ThreatBook Removes CyberStrikeAI After Abuse</title>
@@ -105,6 +177,15 @@
       <pubDate>Mon, 30 Nov 2026 11:21:29 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/">Cyber Security News</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important SQLite Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-sqlite-security-update-4e8aaa43</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-sqlite-security-update-4e8aaa43</guid>
+      <description><![CDATA[Red Hat released an important security update for SQLite on RHEL 8.8 Update Services for SAP Solutions and the Telecommunications Update Service, fixing vulnerabilities. Each flaw carries a CVSS base score and links to its CVE entry, though no specific CVE IDs are cited in the advisory. Apply the update to eliminate code execution and privilege escalation risks within SQLite.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:13:42 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104808">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Releases Important Tomcat Update</title>
@@ -375,87 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 07:46:55 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104052">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Ruby Update for RHEL 10.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-ruby-update-for-rhel-10-2-fd7e7069</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-ruby-update-for-rhel-10-2-fd7e7069</guid>
-      <description><![CDATA[Red Hat issued a critical Ruby update for RHEL 10.2 EUS, fixing vulnerabilities that could enable remote code execution. The patch addresses multiple CVEs with high CVSS scores, caused by improper input validation in Ruby’s core libraries, though no public exploit is known. Red Hat advises immediate application via standard update channels; no workaround is available.]]></description>
-      <pubDate>Mon, 30 Nov 2026 07:39:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104034">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Zurich CISO Discusses Budgeting, AI, and Incident Reporting</title>
-      <link>https://secubuzz.com/news/zurich-ciso-discusses-budgeting-ai-and-incident-re-c1ef39f3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zurich-ciso-discusses-budgeting-ai-and-incident-re-c1ef39f3</guid>
-      <description><![CDATA[Zurich’s city CISO explained risk-based budgeting for security across police, hospitals, and public transport. He outlined plans to pilot an open-source office suite as a Microsoft 365 alternative and incentives that align AI projects with security goals. The interview also covered Switzerland’s 24-hour incident-reporting rule and coordination with law enforcement during late-night incidents.]]></description>
-      <pubDate>Mon, 30 Nov 2026 07:31:22 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CISOs Face Opportunity Amid Security Turmoil</title>
-      <link>https://secubuzz.com/news/cisos-face-opportunity-amid-security-turmoil-dd1243a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisos-face-opportunity-amid-security-turmoil-dd1243a9</guid>
-      <description><![CDATA[The article reviews the current surge of security incidents-breaches, supply-chain attacks, AI-driven tools, and critical vulnerabilities-that strain organizations. These overlapping threats increase pressure on CISOs, forcing a choice between resignation and using the crisis to accelerate security investments. The piece urges proactive strategy adoption, threat-intelligence enhancement, and robust defense building to convert turmoil into a strategic advantage.]]></description>
-      <pubDate>Mon, 30 Nov 2026 06:00:43 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>SOC Retention Requires Clear Analyst Career Paths</title>
-      <link>https://secubuzz.com/news/soc-retention-requires-clear-analyst-career-paths-5a2a3690</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/soc-retention-requires-clear-analyst-career-paths-5a2a3690</guid>
-      <description><![CDATA[The article examines SOC analyst attrition, noting that analysts depart when learning opportunities cease. It identifies lack of career progression, trust erosion, and skill stagnation as root causes, leading to 8-16% attrition rates. It recommends establishing clear career paths into threat hunting, detection engineering, DFIR, and consulting to reduce turnover.]]></description>
-      <pubDate>Mon, 30 Nov 2026 05:30:22 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu Unpatched NoisyTCP, KVM Flaws Persist</title>
-      <link>https://secubuzz.com/news/ubuntu-unpatched-noisytcp-kvm-flaws-persist-12076cb1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-unpatched-noisytcp-kvm-flaws-persist-12076cb1</guid>
-      <description><![CDATA[Ubuntu has not released patches for NoisyTCP (CVE-2026-99288) and KVM nested-VM escape (CVE-2026-99312), exposing to remote crashes and VM escapes. Both flaws are high priority; NoisyTCP permits remote denial-of-service, while the KVM issue could allow a VM to escape to the host. Until official patches arrive, teams should apply workarounds, monitor kernel updates, and disable affected features to mitigate risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 05:22:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>DIGIT Platform SQL Injection Threatens Sensitive Records</title>
-      <link>https://secubuzz.com/news/digit-platform-sql-injection-threatens-sensitive-r-2b0b6760</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/digit-platform-sql-injection-threatens-sensitive-r-2b0b6760</guid>
-      <description><![CDATA[CERT-In warned of a SQL injection flaw in DIGIT Core v2.9 that could let remote attackers read, modify, or delete sensitive database records. The advisory, CIVN-2026-0570, rates the vulnerability as high severity and recommends upgrading to DIGIT Core v2.9.3. Until the update, organizations should restrict database access, enforce input validation, and monitor for suspicious queries.]]></description>
-      <pubDate>Mon, 30 Nov 2026 05:20:21 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Top Open-Source Cybersecurity Tools November 2026</title>
-      <link>https://secubuzz.com/news/top-open-source-cybersecurity-tools-november-2026-c1dffbef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-open-source-cybersecurity-tools-november-2026-c1dffbef</guid>
-      <description><![CDATA[The article curates November 2026’s most notable open-source cybersecurity solutions, highlighting their roles in strengthening security postures. It spotlights tools such as Fireperf, a utility for firewalls and routers, and the IPFire project’s measurement tool that opens fixed-rate connections to assess device behavior. Readers are encouraged to evaluate these free tools for network testing, performance monitoring, and security assessment purposes.]]></description>
-      <pubDate>Mon, 30 Nov 2026 05:00:04 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Decathlon Customer Data Breach Exposes 137,535 Records</title>
-      <link>https://secubuzz.com/news/decathlon-customer-data-breach-exposes-137-535-rec-0dd03d8b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/decathlon-customer-data-breach-exposes-137-535-rec-0dd03d8b</guid>
-      <description><![CDATA[Decathlon’s French website customers were breached on Nov. 22, 2026, when attackers accessed 137,535 records from an external provider, including names, emails, phones, addresses, orders, and deliveries. The breach exploited missing authentication in the provider’s storage, allowing unauthenticated data retrieval without credential theft. Decathlon notified affected customers, advised monitoring, and the provider applied a patch and is investigating.]]></description>
-      <pubDate>Mon, 30 Nov 2026 04:54:58 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/decathlon-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Air Force, SAP, and 1Password Report Security Disclosures</title>
-      <link>https://secubuzz.com/news/air-force-sap-and-1password-report-security-disclo-ede1a75c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/air-force-sap-and-1password-report-security-disclo-ede1a75c</guid>
-      <description><![CDATA[Disclosures revealed intrusions impacting the U.S. Air Force Cloud One platform, SAP repositories, and 1Password customer data. Attackers obtained access to cloud management layers, unauthorized GitHub activity, and customer account records while failing to breach encrypted vaults. Affected organizations require audits of cloud management layers, code repositories, and customer database logging to mitigate unauthorized access risks.]]></description>
-      <pubDate>Mon, 30 Nov 2026 02:43:55 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

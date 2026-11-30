@@ -11,6 +11,134 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-8-bf97bf78",
+    "title": "Red Hat Issues Critical Kernel Update for RHEL 8.8",
+    "summary": "Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services, fixing multiple critical flaws. The update addresses kernel vulnerabilities with CVSS scores available via CVE links, though no public exploit or CVE ID is cited. Apply the patch promptly; no additional workarounds are required to secure the kernel.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104958",
+    "publishedAt": "2026-11-30T13:41:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-update-for-rhel-8-8",
+      "article-bf97bf78",
+      "bf97bf78",
+      "red-hat-issues-critical-kernel-update-for-rhel-8-8-2ee261"
+    ]
+  },
+  {
+    "slug": "jera-confirms-unauthorized-access-to-systems-7148583c",
+    "title": "JERA Confirms Unauthorized Access to Systems",
+    "summary": "JERA, Japan’s largest power generation firm, reported that an unauthorized party accessed its internal systems. The incident, disclosed on November 30, indicates a breach of critical infrastructure, though no operational impact was confirmed. JERA has initiated an internal investigation and is coordinating with national security agencies to assess the breach scope.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/japan-jera-cyberattack-energy",
+    "publishedAt": "2026-11-30T13:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "jera-confirms-unauthorized-access-to-systems",
+      "article-7148583c",
+      "7148583c",
+      "jera-confirms-unauthorized-access-to-systems-1a47ec"
+    ]
+  },
+  {
+    "slug": "czechia-shuts-digital-services-after-cyberattack-3ac48b17",
+    "title": "Czechia Shuts Digital Services After Cyberattack",
+    "summary": "Czech authorities disabled three major digital government portals and the national ID service following an attempted cyberattack. The incident, reported over the weekend, aligns with a broader wave of attacks targeting public institutions across Europe. Czech officials are investigating the breach and coordinating with European cybersecurity agencies to assess potential impact.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/czechia-cyberattack-europe-hackers",
+    "publishedAt": "2026-11-30T13:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "czechia-shuts-digital-services-after-cyberattack",
+      "article-3ac48b17",
+      "3ac48b17",
+      "czechia-shuts-digital-services-after-cyberattack-666ddb"
+    ]
+  },
+  {
+    "slug": "pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef",
+    "title": "Pacific Blue Cross Investigates System Outage Cyberattack",
+    "summary": "Pacific Blue Cross, a Canadian insurer, is probing a cyber incident that disrupted some internal systems and brought its website offline. The attack, reported on November 30, has not yet revealed any data exfiltration or credential compromise. Pacific Blue Cross is coordinating with cybersecurity teams and law enforcement to determine the breach scope and mitigate further risk.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "publishedAt": "2026-11-30T13:08:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pacific-blue-cross-investigates-system-outage-cybe",
+      "article-3c73d1ef",
+      "3c73d1ef",
+      "pacific-blue-cross-investigates-system-outage-cybe-60c869",
+      "pacific-blue-cross-investigates-system-outage-cyberattack"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-4-a18aa14e",
+    "title": "Red Hat Issues Critical Kernel Update for RHEL 8.4",
+    "summary": "Red Hat released a kernel security update for RHEL 8.4 Advanced Mission Critical and Extended Update Support, addressing several critical vulnerabilities. The advisory references CVSS scores via CVE links, but no CVE ID or public exploit is disclosed. Security teams should apply the patch immediately; no workarounds are needed today.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104853",
+    "publishedAt": "2026-11-30T13:07:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-update-for-rhel-8-4",
+      "article-a18aa14e",
+      "a18aa14e",
+      "red-hat-issues-critical-kernel-update-for-rhel-8-4-2ee25d"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-rt-update-for-rhel-8-276aaac6",
+    "title": "Red Hat Issues Kernel-RT Update for RHEL 8",
+    "summary": "Red Hat released a kernel-rt update for RHEL 8, fixing multiple security bugs and adding performance enhancements. The advisory references CVSS scores via CVE links, but no specific CVE ID or exploit is disclosed. Security teams should apply the patch promptly; no additional workarounds are necessary to secure the kernel-rt today.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104851",
+    "publishedAt": "2026-11-30T12:56:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-rt-update-for-rhel-8",
+      "article-276aaac6",
+      "276aaac6",
+      "red-hat-issues-kernel-rt-update-for-rhel-8-2ee25d"
+    ]
+  },
+  {
+    "slug": "sap-says-no-customer-data-breach-in-github-inciden-2acfb054",
+    "title": "SAP Says No Customer Data Breach in GitHub Incident",
+    "summary": "SAP confirmed suspicious activity in its GitHub environment last week but denied any unauthorized access to customer data. The company implemented protective measures promptly, citing no evidence of data exfiltration or credential compromise. Security teams should monitor GitHub activity and enforce strict access controls to mitigate potential future incidents today.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
+    "publishedAt": "2026-11-30T12:51:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sap-says-no-customer-data-breach-in-github-inciden",
+      "article-2acfb054",
+      "2acfb054",
+      "sap-says-no-customer-data-breach-in-github-inciden-4ec29a",
+      "sap-says-no-customer-data-breach-in-github-incident"
+    ]
+  },
+  {
     "slug": "react2keys-ai-campaign-steals-50-000-credentials-af1c978e",
     "title": "React2Keys AI Campaign Steals 50,000 Credentials",
     "summary": "The React2Keys campaign, powered by AI, harvested over 50,000 credentials from 19,000 hosts across 400 organizations. Attackers leveraged automated credential harvesting techniques, exploiting weak or reused passwords and phishing vectors, resulting in widespread credential compromise. Security teams should enforce multi-factor authentication, conduct credential hygiene reviews, and monitor for suspicious login patterns.",
@@ -26,6 +154,25 @@ export const news: NewsBrief[] = [
       "article-af1c978e",
       "af1c978e",
       "react2keys-ai-campaign-steals-50-000-credentials-3375f4"
+    ]
+  },
+  {
+    "slug": "rabbitmq-oauth2-flaw-enables-credentialless-admin-24411e85",
+    "title": "RabbitMQ OAuth2 Flaw Enables Credentialless Admin Tokens",
+    "summary": "A flaw in RabbitMQ’s OAuth2 management plugin lets attackers reach the management port and generate privileged tokens without credentials. The vulnerability, tracked as GHSA-cfvg-5q96-8mhm, permits unauthenticated token minting, enabling full administrative control over broker instances. RabbitMQ released patched versions 4.4.1 and 4.3.8 on November 16; operators should upgrade immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "publishedAt": "2026-11-30T12:23:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rabbitmq-oauth2-flaw-enables-credentialless-admin",
+      "article-24411e85",
+      "24411e85",
+      "rabbitmq-oauth2-flaw-enables-credentialless-admin-200c24",
+      "rabbitmq-oauth2-flaw-enables-credentialless-admin-tokens"
     ]
   },
   {
@@ -209,6 +356,24 @@ export const news: NewsBrief[] = [
       "6b140d5f",
       "rhysida-uses-ai-assistant-for-hospital-and-school-171ad4",
       "rhysida-uses-ai-assistant-for-hospital-and-school-ransomware"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-sqlite-security-update-4e8aaa43",
+    "title": "Red Hat Issues Important SQLite Security Update",
+    "summary": "Red Hat released an important security update for SQLite on RHEL 8.8 Update Services for SAP Solutions and the Telecommunications Update Service, fixing vulnerabilities. Each flaw carries a CVSS base score and links to its CVE entry, though no specific CVE IDs are cited in the advisory. Apply the update to eliminate code execution and privilege escalation risks within SQLite.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104808",
+    "publishedAt": "2026-11-30T11:13:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-sqlite-security-update",
+      "article-4e8aaa43",
+      "4e8aaa43",
+      "red-hat-issues-important-sqlite-security-update-2ee25d"
     ]
   },
   {
@@ -9357,176 +9522,6 @@ export const news: NewsBrief[] = [
       "53df92e4",
       "mfa-bypassed-via-phone-scams-targeting-microsoft-3-6f7ef4",
       "mfa-bypassed-via-phone-scams-targeting-microsoft-365"
-    ]
-  },
-  {
-    "slug": "microsoft-patches-azure-api-management-flaw-target-108a246b",
-    "title": "Microsoft Patches Azure API Management Flaw Targeting Secrets",
-    "summary": "Microsoft discovered a flaw in Azure API Management Classic that allowed attackers to search for access tokens and secrets. The vulnerability, enabling credential theft and unauthorized API access, was reported by Norway's National Security Authority and is actively exploited. Microsoft released a patch in the latest update; customers should apply it immediately and audit API permissions to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-    "publishedAt": "2026-11-24T10:44:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patches-azure-api-management-flaw-target",
-      "article-108a246b",
-      "108a246b",
-      "microsoft-patches-azure-api-management-flaw-target-50ec5f",
-      "microsoft-patches-azure-api-management-flaw-targeting-secret"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102514-important-buildah-conmon-containe-c65b1cfb",
-    "title": "RHSA-2026:102514: Important: buildah, conmon, container-selinux, containers-common, criu, fuse-overlayfs, gvisor-tap-vsock, oci-seccomp-bpf-hook, podman, skopeo, and slirp4netns security, bug fix, and enhancement update",
-    "summary": "An update for buildah, conmon, container-selinux, containers-common, criu, fuse-overlayfs, gvisor-tap-vsock, oci-seccomp-bpf-hook, podman, skopeo, and slirp4netns is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102514",
-    "publishedAt": "2026-11-24T10:44:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102514-important-buildah-conmon-containe",
-      "article-c65b1cfb",
-      "c65b1cfb",
-      "rhsa-2026-102514-important-buildah-conmon-containe-2ee169",
-      "rhsa-2026-102514-important-buildah-conmon-container-selinux-"
-    ]
-  },
-  {
-    "slug": "elecbrakes-bluetooth-flaws-enable-forced-trailer-b-fa27c92f",
-    "title": "Elecbrakes Bluetooth Flaws Enable Forced Trailer Braking",
-    "summary": "Critical Bluetooth vulnerabilities in Elecbrakes trailer controllers allow nearby attackers to force braking, potentially causing accidents. The flaw exploits insecure Bluetooth pairing and command authentication, enabling remote manipulation of braking systems without user interaction. Manufacturers should update firmware to patch the vulnerabilities and disable unused Bluetooth interfaces to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
-    "publishedAt": "2026-11-24T10:44:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "elecbrakes-bluetooth-flaws-enable-forced-trailer-b",
-      "article-fa27c92f",
-      "fa27c92f",
-      "elecbrakes-bluetooth-flaws-enable-forced-trailer-b-95afdd",
-      "elecbrakes-bluetooth-flaws-enable-forced-trailer-braking"
-    ]
-  },
-  {
-    "slug": "rhoso-18-0-24-critical-security-update-released-0032b6c9",
-    "title": "RHOSO 18.0.24 Critical Security Update Released",
-    "summary": "Red Hat OpenStack Services on OpenShift (RHOSO) 18.0 RPMs have been released with a critical security impact, addressing multiple vulnerabilities affecting the platform. Each vulnerability is linked to a CVE and assigned a CVSS base score, but no specific CVE identifiers are disclosed in the advisory. Administrators should install the updated RPMs immediately to mitigate the identified security risks.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102906",
-    "publishedAt": "2026-11-24T10:43:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhoso-18-0-24-critical-security-update-released",
-      "article-0032b6c9",
-      "0032b6c9",
-      "rhoso-18-0-24-critical-security-update-released-2ee178"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-container-tools-rhel8-security-upda-2c96d487",
-    "title": "Red Hat Issues container-tools:rhel8 Security Update for RHEL 8.4",
-    "summary": "Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.4 AMCS and EUS LLA, addressing multiple vulnerabilities. The update contains fixes for issues with CVSS scores listed in the CVE references, but no active exploitation has been reported. Red Hat recommends applying the patch through the standard RHEL update channels to mitigate potential remote code execution.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102902",
-    "publishedAt": "2026-11-24T10:41:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-container-tools-rhel8-security-upda",
-      "article-2c96d487",
-      "2c96d487",
-      "red-hat-issues-container-tools-rhel8-security-upda-2ee178",
-      "red-hat-issues-container-tools-rhel8-security-update-for-rhe"
-    ]
-  },
-  {
-    "slug": "peninsula-energy-halts-trading-after-mine-cyber-in-058b9715",
-    "title": "Peninsula Energy Halts Trading After Mine Cyber Incident",
-    "summary": "Peninsula Energy reported a cybersecurity incident at its Wyoming uranium project, temporarily disrupting operations and prompting a trading halt. The breach details remain undisclosed, but the company indicated that critical operational systems were impacted, raising concerns over supply chain continuity. Peninsula Energy is coordinating with cybersecurity teams and regulators to assess the incident and resume trading.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
-    "publishedAt": "2026-11-24T10:35:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "peninsula-energy-halts-trading-after-mine-cyber-in",
-      "article-058b9715",
-      "058b9715",
-      "peninsula-energy-halts-trading-after-mine-cyber-in-2f1a40",
-      "peninsula-energy-halts-trading-after-mine-cyber-incident"
-    ]
-  },
-  {
-    "slug": "cisa-flags-exploited-vmware-sap-cisco-apache-flaws-bca0d7dc",
-    "title": "CISA Flags Exploited VMware, SAP, Cisco, Apache Flaws",
-    "summary": "CISA added four exploited vulnerabilities affecting VMware vCenter, SAP NetWeaver, Cisco Expressway, and Apache Roller to its KEV catalog. All four flaws were actively exploited in the wild, prompting CISA to urge federal civilian agencies to patch by November 23. Administrators should apply vendor patches or workarounds immediately to mitigate the exploitation risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisa-warns-vmware-sap-cisco-apache-roller-flaws-exploited/",
-    "publishedAt": "2026-11-24T10:00:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-flags-exploited-vmware-sap-cisco-apache-flaws",
-      "article-bca0d7dc",
-      "bca0d7dc",
-      "cisa-flags-exploited-vmware-sap-cisco-apache-flaws-61fd44"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102880-important-imagemagick-security-up-37f0bc25",
-    "title": "RHSA-2026:102880: Important: ImageMagick security update",
-    "summary": "An update for ImageMagick is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102880",
-    "publishedAt": "2026-11-24T09:50:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102880-important-imagemagick-security-up",
-      "article-37f0bc25",
-      "37f0bc25",
-      "rhsa-2026-102880-important-imagemagick-security-up-2ee175",
-      "rhsa-2026-102880-important-imagemagick-security-update"
-    ]
-  },
-  {
-    "slug": "chrome-vulnerability-lets-code-run-outside-sandbox-1fca16de",
-    "title": "Chrome Vulnerability Lets Code Run Outside Sandbox",
-    "summary": "Google Chrome's CVE-2026-134401 flaw permits remote attackers to execute code outside the browser sandbox, potentially compromising the host system. The vulnerability arises from a memory corruption bug in the rendering engine, enabling arbitrary code execution without user interaction. Google released a stable update for Windows, macOS, and Linux; users should install the patch within the next few days to mitigate.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-google-chrome-flaw/",
-    "publishedAt": "2026-11-24T09:37:46.000Z",
-    "cves": [
-      "CVE-2026-134401"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-vulnerability-lets-code-run-outside-sandbox",
-      "article-1fca16de",
-      "1fca16de",
-      "chrome-vulnerability-lets-code-run-outside-sandbox-5c3d42"
     ]
   }
 ];
