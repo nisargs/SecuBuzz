@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "open-source-tools-secure-ai-workloads-at-kubecon-c87e90af",
+    "title": "Open Source Tools Secure AI Workloads at KubeCon",
+    "summary": "The KubeCon 2026 conference highlighted the importance of open source for securing AI workloads, emphasizing community-driven solutions. Key takeaways include new open source tools designed to secure agentic AI adoption across cloud-native environments. Security teams are encouraged to integrate these tools to mitigate risks associated with autonomous AI systems in production.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+    "publishedAt": "2026-11-30T19:15:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "open-source-tools-secure-ai-workloads-at-kubecon",
+      "article-c87e90af",
+      "c87e90af",
+      "open-source-tools-secure-ai-workloads-at-kubecon-22d934"
+    ]
+  },
+  {
+    "slug": "pcloud-reports-access-to-encrypted-password-manage-d910dbf7",
+    "title": "pCloud Reports Access to Encrypted Password Manager Data",
+    "summary": "pCloud disclosed that attackers accessed user emails and an encrypted copy of pCloud Pass data. The breach did not expose master passwords, but the encrypted data could be valuable if decrypted. pCloud recommends users monitor account activity, change passwords, and enable two-factor authentication to mitigate potential compromise, and review account logs.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+    "publishedAt": "2026-11-30T18:55:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pcloud-reports-access-to-encrypted-password-manage",
+      "article-d910dbf7",
+      "d910dbf7",
+      "pcloud-reports-access-to-encrypted-password-manage-6bfb3c",
+      "pcloud-reports-access-to-encrypted-password-manager-data"
+    ]
+  },
+  {
+    "slug": "4http2shell-exploits-cacti-sql-injection-for-rce-1dba800b",
+    "title": "4HTTP2SHELL Exploits Cacti SQL Injection for RCE",
+    "summary": "The 4HTTP2SHELL vulnerability in Cacti allows unauthenticated users to inject SQL and execute arbitrary commands on the server. This flaw enables attackers to gain full control over the Cacti instance, potentially compromising network monitoring data and infrastructure. Administrators should apply the vendor patch or upgrade to the latest Cacti release, and restrict database access to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+    "publishedAt": "2026-11-30T18:38:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "4http2shell-exploits-cacti-sql-injection-for-rce",
+      "article-1dba800b",
+      "1dba800b",
+      "4http2shell-exploits-cacti-sql-injection-for-rce-5a026b"
+    ]
+  },
+  {
     "slug": "weight2shell-exploits-ai-backdoor-on-specific-hard-cd3d102d",
     "title": "Weight2Shell Exploits AI Backdoor on Specific Hardware",
     "summary": "Researchers revealed Weight2Shell, a technique that causes two machines with identical AI models and weights to behave differently, enabling hidden backdoors on specific hardware. The flaw subverts the assumption that identical weights produce identical inference, allowing attackers to embed hardware-specific malicious logic undetected. Mitigation requires validating model integrity, restricting weight changes, and monitoring for anomalous inference patterns on affected hardware.",
@@ -118,6 +173,42 @@ export const news: NewsBrief[] = [
       "article-7251b34e",
       "7251b34e",
       "red-hat-releases-squid-patch-for-rhel-9-2-2ee2b4"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-postgresql-16-security-update-469e3d7b",
+    "title": "Red Hat Issues PostgreSQL 16 Security Update",
+    "summary": "Red Hat released a security update for PostgreSQL 16 on RHEL 8, addressing multiple vulnerabilities. The advisory does not list CVE IDs, but CVSS base scores indicate an Important impact, implying significant exploitation risk. Apply the latest PostgreSQL 16 package from RHSA-2026:105015 to mitigate the identified weaknesses in production environments.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105015",
+    "publishedAt": "2026-11-30T17:29:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-postgresql-16-security-update",
+      "article-469e3d7b",
+      "469e3d7b",
+      "red-hat-issues-postgresql-16-security-update-2ee2b3"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-openshift-4-21-44-security-update-34fa30e9",
+    "title": "Red Hat Issues OpenShift 4.21.44 Security Update",
+    "summary": "Red Hat released OpenShift Container Platform 4.21.44, which includes bug fixes and a security update for the 4.21 release. The advisory does not specify CVE identifiers, but CVSS base scores indicate an Important impact, suggesting potential for significant exploitation. Apply the latest OpenShift 4.21.44 packages and images from RHSA-2026:102911 to address the identified vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102911",
+    "publishedAt": "2026-11-30T17:18:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-openshift-4-21-44-security-update",
+      "article-34fa30e9",
+      "34fa30e9",
+      "red-hat-issues-openshift-4-21-44-security-update-2ee178"
     ]
   },
   {
@@ -404,6 +495,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "trojanpony-targets-ai-coding-tools-spreads-malware-29b3e5ca",
+    "title": "TrojanPony Targets AI Coding Tools, Spreads Malware",
+    "summary": "TrojanPony malware targets AI coding tools, distributing malicious code across more than 400 repositories, compromising build pipelines. The threat leverages poisoned coding-agent skills and plug-ins, while MopsStealer infections continue to spread, affecting developers. Security teams should audit AI tool dependencies, remove compromised plug-ins, and monitor for MopsStealer activity to mitigate supply-chain risk.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+    "publishedAt": "2026-11-30T15:48:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trojanpony-targets-ai-coding-tools-spreads-malware",
+      "article-29b3e5ca",
+      "29b3e5ca",
+      "trojanpony-targets-ai-coding-tools-spreads-malware-585384"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8",
     "title": "Red Hat Issues Kernel Update for RHEL 9.6 EUS",
     "summary": "Red Hat released a kernel update for Enterprise Linux 9.6 Extended Update Support addressing multiple security flaws. The update contains fixes for vulnerabilities with CVSS scores up to 9.0, but no CVE identifiers are listed in the advisory. Security teams should apply the patch immediately; Red Hat provides the kernel package via the standard update channels.",
@@ -419,6 +528,25 @@ export const news: NewsBrief[] = [
       "article-b60f3ac8",
       "b60f3ac8",
       "red-hat-issues-kernel-update-for-rhel-9-6-eus-2ee261"
+    ]
+  },
+  {
+    "slug": "1password-breach-iphone-attacks-drupal-exploits-re-b7f6c6ed",
+    "title": "1Password Breach, iPhone Attacks, Drupal Exploits Recap",
+    "summary": "The recap covers a 1Password breach, iPhone attacks, Drupal exploits, and an encryption backdoor battle. It notes that job interviews, payment emails, and software updates can mask malicious activity, while login pages may be spoofed and trusted developer accounts exploited. The recap warns that security holes persist from previous fixes and that criminals are selling access to corporate systems.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "publishedAt": "2026-11-30T15:16:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "1password-breach-iphone-attacks-drupal-exploits-re",
+      "article-b7f6c6ed",
+      "b7f6c6ed",
+      "1password-breach-iphone-attacks-drupal-exploits-re-321e91",
+      "1password-breach-iphone-attacks-drupal-exploits-recap"
     ]
   },
   {
@@ -679,6 +807,43 @@ export const news: NewsBrief[] = [
       "article-7148583c",
       "7148583c",
       "jera-confirms-unauthorized-access-to-systems-1a47ec"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104953-important-python-pyasn1-security-58acba0f",
+    "title": "RHSA-2026:104953: Important: python-pyasn1 security update",
+    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104953",
+    "publishedAt": "2026-11-30T13:24:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104953-important-python-pyasn1-security",
+      "article-58acba0f",
+      "58acba0f",
+      "rhsa-2026-104953-important-python-pyasn1-security-2ee261",
+      "rhsa-2026-104953-important-python-pyasn1-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104818-important-git-security-update-d4ec2f68",
+    "title": "RHSA-2026:104818: Important: git security update",
+    "summary": "An update for git is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104818",
+    "publishedAt": "2026-11-30T13:23:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104818-important-git-security-update",
+      "article-d4ec2f68",
+      "d4ec2f68",
+      "rhsa-2026-104818-important-git-security-update-2ee25d"
     ]
   },
   {
@@ -1633,9 +1798,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "wp-rocket-cve-enables-unauthenticated-php-code-exe-cf102927",
-    "title": "WP Rocket CVE Enables Unauthenticated PHP Code Execution",
-    "summary": "A critical WP Rocket flaw, CVE-2026-125812 (CVSS 9.8), permits unauthenticated attackers to write and execute malicious PHP code on vulnerable WordPress sites. The vulnerability affects WP Rocket versions 3.15 through 3.24.1 and is actively exploitable, as demonstrated by public proof-of-concept attacks. Administrators must upgrade to WP Rocket 3.24.2 or later immediately to block code injection and maintain site integrity.",
+    "slug": "wp-rocket-cve-2026-125812-enables-unauthenticated-d27362d2",
+    "title": "WP Rocket CVE-2026-125812 Enables Unauthenticated PHP Code Execution",
+    "summary": "WP Rocket plugin suffers critical flaw CVE-2026-125812 that allows unauthenticated attackers to execute arbitrary PHP code on WordPress sites. The vulnerability, affecting versions 3.15 through 3.24.1, is actively exploitable, enabling site-wide code injection and compromising site integrity. Administrators must immediately upgrade to WP Rocket 3.24.2 or later, or disable the plugin, to block exploitation and protect their sites.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
@@ -1644,13 +1809,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-125812"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+      }
+    ],
     "aliases": [
-      "wp-rocket-cve-enables-unauthenticated-php-code-exe",
-      "article-cf102927",
-      "cf102927",
-      "wp-rocket-cve-enables-unauthenticated-php-code-exe-4d5874",
-      "wp-rocket-cve-enables-unauthenticated-php-code-execution"
+      "wp-rocket-cve-2026-125812-enables-unauthenticated",
+      "article-d27362d2",
+      "d27362d2",
+      "wp-rocket-cve-2026-125812-enables-unauthenticated-4d5874",
+      "wp-rocket-cve-2026-125812-enables-unauthenticated-php-code-e"
     ]
   },
   {
@@ -9359,171 +9529,6 @@ export const news: NewsBrief[] = [
       "article-2ee1c1c9",
       "2ee1c1c9",
       "rhsa-2026-102937-important-fltk-security-update-2ee178"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102943-moderate-cockpit-machines-securit-746d88f6",
-    "title": "RHSA-2026:102943: Moderate: cockpit-machines security update",
-    "summary": "An update for cockpit-machines is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102943",
-    "publishedAt": "2026-11-24T14:14:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102943-moderate-cockpit-machines-securit",
-      "article-746d88f6",
-      "746d88f6",
-      "rhsa-2026-102943-moderate-cockpit-machines-securit-2ee178",
-      "rhsa-2026-102943-moderate-cockpit-machines-security-update"
-    ]
-  },
-  {
-    "slug": "volant-manticore-flying-under-the-radar-1ed67c1d",
-    "title": "Volant Manticore: Flying Under the Radar",
-    "summary": "Key Points Introduction Check Point Research is tracking a previously undocumented Iran-nexus threat group who we named Volant Manticore. What started in July 2026 as a single backdoor delivered to a Cyprus-based airline through a fake CV has since expanded into a broader cluster of activity that we traced back to September 2025.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Check Point Research",
-    "sourceUrl": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
-    "publishedAt": "2026-11-24T14:13:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "volant-manticore-flying-under-the-radar",
-      "article-1ed67c1d",
-      "1ed67c1d",
-      "volant-manticore-flying-under-the-radar-3a8350"
-    ]
-  },
-  {
-    "slug": "critical-vmware-esx-flaws-let-remote-attackers-exe-d6ab6346",
-    "title": "Critical VMware ESX Flaws Let Remote Attackers Execute Malicious Code on Virtualization Hosts",
-    "summary": "Broadcom has disclosed 23 VMware vulnerabilities, including two critical flaws that could let attackers run code directly on ESX hosts and a third that could let them access vCenter without signing in. The Broadcom security advisory, VMSA-2026-0011, was published on November 24. It says the flaws were privately reported and does not report active exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/vmware-esx-host-vulnerabilities/",
-    "publishedAt": "2026-11-24T14:11:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "critical-vmware-esx-flaws-let-remote-attackers-exe",
-      "article-d6ab6346",
-      "d6ab6346",
-      "critical-vmware-esx-flaws-let-remote-attackers-exe-17cb24",
-      "critical-vmware-esx-flaws-let-remote-attackers-execute-malic"
-    ]
-  },
-  {
-    "slug": "mcdonald-s-japan-exposes-app-user-location-data-747e255b",
-    "title": "McDonald's Japan Exposes App User Location Data",
-    "summary": "A data breach at McDonald's Japan exposed a database of official smartphone app users, revealing their location information. Attackers accessed the database through an undisclosed vulnerability, compromising personal data for thousands of customers without evidence of credential theft. McDonald's Japan has notified affected users and is working with security teams to investigate the breach and strengthen database access controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-    "publishedAt": "2026-11-24T14:09:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mcdonald-s-japan-exposes-app-user-location-data",
-      "article-747e255b",
-      "747e255b",
-      "mcdonald-s-japan-exposes-app-user-location-data-6af1bf"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102938-important-fltk-security-update-a7f02297",
-    "title": "RHSA-2026:102938: Important: fltk security update",
-    "summary": "An update for fltk is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102938",
-    "publishedAt": "2026-11-24T13:52:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102938-important-fltk-security-update",
-      "article-a7f02297",
-      "a7f02297",
-      "rhsa-2026-102938-important-fltk-security-update-2ee178"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102859-important-python3-12-security-upd-f3b66ced",
-    "title": "RHSA-2026:102859: Important: python3.12 security update",
-    "summary": "An update for python3.12 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102859",
-    "publishedAt": "2026-11-24T13:48:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102859-important-python3-12-security-upd",
-      "article-f3b66ced",
-      "f3b66ced",
-      "rhsa-2026-102859-important-python3-12-security-upd-2ee175",
-      "rhsa-2026-102859-important-python3-12-security-update"
-    ]
-  },
-  {
-    "slug": "uk-ncsc-reports-rise-in-ai-driven-cyber-attacks-6e944715",
-    "title": "UK NCSC Reports Rise in AI-Driven Cyber Attacks",
-    "summary": "Britain's National Cyber Security Centre reported a marked rise in artificial intelligence-assisted cyberattacks since September. NCSC advisories indicate that AI integration has significantly accelerated threat actor speed, operational scale, and persistence during network intrusion attempts. Defense teams must adapt detection strategies to identify high-velocity automated threats and enhance response capabilities against rapid attack lifecycles.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cyberattacks-uk-artificial-intelligence",
-    "publishedAt": "2026-11-24T13:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-ncsc-reports-rise-in-ai-driven-cyber-attacks",
-      "article-6e944715",
-      "6e944715",
-      "uk-ncsc-reports-rise-in-ai-driven-cyber-attacks-184ff5"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-update-for-rhel-9-4-sap-bb9a6e86",
-    "title": "Red Hat Releases kernel Update for RHEL 9.4 SAP",
-    "summary": "A kernel security update addresses several privilege escalation and denial-of-service vulnerabilities in Red Hat Enterprise Linux 9.4 for SAP Solutions. The flaws have CVSS scores ranging from 7.0 to 8.2, allowing local users to potentially disrupt system operations. Red Hat has released the patch for all affected RHEL 9.4 SAP nodes; administrators should apply it immediately to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102712",
-    "publishedAt": "2026-11-24T13:41:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-update-for-rhel-9-4-sap",
-      "article-bb9a6e86",
-      "bb9a6e86",
-      "red-hat-releases-kernel-update-for-rhel-9-4-sap-2ee171"
-    ]
-  },
-  {
-    "slug": "gta-6-hacker-sentenced-released-same-day-3f92ee57",
-    "title": "GTA 6 Hacker Sentenced, Released Same Day",
-    "summary": "A former Lapsus$ member, Arion Kurtaj, was sentenced to seven years for leaking Grand Theft Auto VI footage after a guilty plea. The case involved fraud and computer misuse charges, including unauthorized disclosure of proprietary game content in London. Court granted license release the same day; no further remediation required.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/gta-vi-hacker-sentenced-seven-years-released-on-licence/",
-    "publishedAt": "2026-11-24T13:35:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gta-6-hacker-sentenced-released-same-day",
-      "article-3f92ee57",
-      "3f92ee57",
-      "gta-6-hacker-sentenced-released-same-day-38e906"
     ]
   }
 ];

@@ -2,6 +2,33 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-77355",
+    "cveID": "CVE-2026-77355",
+    "slug": "cve-2026-77355",
+    "vendor": "npm",
+    "product": "isomorphic-git",
+    "name": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "isomorphic-git@1.38.6 incompletely implements Git's reserved .git pathname validation. Its tree parser rejects literal and normalized .git names and selected NTFS 8.3 aliases, but it does not reject a colon after .git. On Windows NTFS, the directory name: aliases the real .git directory.",
+    "requiredAction": "Upgrade isomorphic-git to version 1.38.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6fxm-h49m-4fg3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77355"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-69217",
     "cveID": "CVE-2026-69217",
     "slug": "cve-2026-69217",
@@ -1839,33 +1866,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35374"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104773",
-    "cveID": "CVE-2026-104773",
-    "slug": "cve-2026-104773",
-    "vendor": "Pip",
-    "product": "ckan",
-    "name": "CKAN: Session Fixation in Registration View",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 6.8,
-    "severity": "Medium",
-    "cwe": "CWE-384",
-    "ransomware": false,
-    "description": "Web user registration form is vulnerable to session fixation if the site is configured with server-side session storage (CKAN uses cookie-based session storage by default). The attacker would need to either set a cookie on the victim's browser or steal the victim's currently valid session. Session identifiers are now regenerated after registration.",
-    "requiredAction": "Upgrade ckan to version 2.10.11 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6499-jgj4-2wpf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104773"
       }
     ],
     "source": "GITHUB"
