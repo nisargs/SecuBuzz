@@ -206,7 +206,7 @@ export function WhatsNewModal({ isOpen, onClose }: WhatsNewModalProps) {
 
             {/* Header */}
             <div className="flex flex-wrap items-center gap-2">
-              <span className="font-mono text-sm font-semibold text-ink">Weekly Threat Intelligence Digest</span>
+              <span className="font-mono text-sm font-semibold text-ink">Vendor Outage Monitoring</span>
               <span className="rounded border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-[9px] font-mono font-semibold uppercase text-accent">
                 LATEST
               </span>
@@ -214,8 +214,8 @@ export function WhatsNewModal({ isOpen, onClose }: WhatsNewModalProps) {
             </div>
 
             <p className="mt-2 text-xs leading-relaxed text-muted">
-              <span className="font-medium text-ink">Executive Weekly Syntheses:</span>{' '}
-              Explore editorial blog-style briefings covering weekly zero-days, CISA patch deadlines, breach investigations, and cloud vendor outages with instant 1-click Markdown export at <span className="font-mono text-accent">/digest</span>.
+              <span className="font-medium text-ink">Live Outages &amp; Status Routing:</span>{' '}
+              Real-time incident and service degradation tracking across 33 enterprise cloud and security vendors, featuring dynamic severity ratio bars, expandable incident telemetry, and direct status routing.
             </p>
           </div>
 
