@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd",
+    "title": "Red Hat Issues qt5-qtdeclarative Update for RHEL7 ELS",
+    "summary": "Red Hat released a security update for qt5-qtdeclarative on RHEL7 ELS, addressing multiple vulnerabilities rated as Important to protect against potential exploitation. The update mitigates issues identified in the component, with CVSS base scores provided via CVE references and ensures compliance with security best practices. Red Hat recommends applying the update immediately to maintain system integrity and prevent unauthorized access.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104748",
+    "publishedAt": "2026-11-30T21:37:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-qt5-qtdeclarative-update-for-rhel7",
+      "article-3dbad7cd",
+      "3dbad7cd",
+      "red-hat-issues-qt5-qtdeclarative-update-for-rhel7-2ee25a",
+      "red-hat-issues-qt5-qtdeclarative-update-for-rhel7-els"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-webkit2gtk3-update-for-rhel9-6-eus-d1948261",
+    "title": "Red Hat Issues webkit2gtk3 Update for RHEL9.6 EUS",
+    "summary": "Red Hat released a security update for webkit2gtk3 on RHEL9.6 EUS, addressing multiple vulnerabilities rated as Important to mitigate exploitation risks. The update corrects identified flaws in the component, with CVSS base scores available through CVE references, ensuring compliance with security standards. Red Hat advises applying the update promptly to preserve system integrity and prevent potential unauthorized access.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104759",
+    "publishedAt": "2026-11-30T21:34:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-webkit2gtk3-update-for-rhel9-6-eus",
+      "article-d1948261",
+      "d1948261",
+      "red-hat-issues-webkit2gtk3-update-for-rhel9-6-eus-2ee25a"
+    ]
+  },
+  {
+    "slug": "turnitin-confirms-student-data-breach-cb967b7a",
+    "title": "Turnitin Confirms Student Data Breach",
+    "summary": "Turnitin confirmed a breach exposing student data after threat actors accessed its systems between Oct 1 and Nov 23. The attackers exploited internal vulnerabilities to retrieve sensitive educational records, though the full extent of exfiltration is still under investigation. Turnitin advised users to monitor account activity, change credentials, and is conducting a forensic review to assess impact.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+    "publishedAt": "2026-11-30T21:26:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "turnitin-confirms-student-data-breach",
+      "article-cb967b7a",
+      "cb967b7a",
+      "turnitin-confirms-student-data-breach-1798a8"
+    ]
+  },
+  {
     "slug": "dm-exposes-customer-data-in-bazaarvoice-breach-d3b84ccb",
     "title": "dm Exposes Customer Data in Bazaarvoice Breach",
     "summary": "German retailer dm disclosed that customer data were exposed in a breach of Bazaarvoice, its third-party product-review platform. The incident exposed personal information such as names, addresses, and purchase histories, potentially enabling identity theft or targeted phishing. dm notified affected customers and advised them to monitor accounts, change passwords, and enable multi-factor authentication while Bazaarvoice investigates the breach.",
@@ -65,6 +120,25 @@ export const news: NewsBrief[] = [
       "article-5f9e428c",
       "5f9e428c",
       "red-hat-kernel-rt-update-fixes-critical-flaw-2ee25a"
+    ]
+  },
+  {
+    "slug": "react2keys-campaign-harvests-credentials-via-react-0d1c30d5",
+    "title": "React2Keys Campaign Harvests Credentials via React2Shell",
+    "summary": "The React2Keys campaign automated exploitation of the critical React2Shell flaw in Next.js, harvesting credentials from cloud, AI, and CI/CD systems across 400+ organizations. The flaw permits arbitrary code execution within the application, enabling credential theft without user interaction. Apply vendor patches for React2Shell, enforce least privilege, and monitor authentication logs for suspicious activity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+    "publishedAt": "2026-11-30T19:36:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "react2keys-campaign-harvests-credentials-via-react",
+      "article-0d1c30d5",
+      "0d1c30d5",
+      "react2keys-campaign-harvests-credentials-via-react-2cd311",
+      "react2keys-campaign-harvests-credentials-via-react2shell"
     ]
   },
   {
@@ -688,6 +762,43 @@ export const news: NewsBrief[] = [
       "4228b5ab",
       "abb-advises-update-for-knxnet-ip-interface-vulnera-9325dc",
       "abb-advises-update-for-knxnet-ip-interface-vulnerability"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-update-for-qt5-qt3d-28111703",
+    "title": "Red Hat Issues Update for qt5-qt3d",
+    "summary": "Red Hat released an update for qt5-qt3d on RHEL 8.8, fixing a flaw that could allow remote code execution via malformed 3D assets. The flaw, referenced by multiple CVEs, scores 8.5 CVSS, indicating high severity and potential unauthenticated exploitation. Apply the patch or upgrade to the latest RHEL 8.8; until then, disable qt5-qt3d or restrict asset ingestion to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104957",
+    "publishedAt": "2026-11-30T15:06:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-update-for-qt5-qt3d",
+      "article-28111703",
+      "28111703",
+      "red-hat-issues-update-for-qt5-qt3d-2ee261"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104949-important-python-pyasn1-security-cd6797bd",
+    "title": "RHSA-2026:104949: Important: python-pyasn1 security update",
+    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104949",
+    "publishedAt": "2026-11-30T15:04:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104949-important-python-pyasn1-security",
+      "article-cd6797bd",
+      "cd6797bd",
+      "rhsa-2026-104949-important-python-pyasn1-security-2ee261",
+      "rhsa-2026-104949-important-python-pyasn1-security-update"
     ]
   },
   {
@@ -1370,6 +1481,28 @@ export const news: NewsBrief[] = [
       "083a1347",
       "boston-scientific-data-breach-affects-177-789-user-33a0e1",
       "boston-scientific-data-breach-affects-177-789-users"
+    ]
+  },
+  {
+    "slug": "cisa-adds-two-known-exploited-vulnerabilities-to-c-3eaba64c",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-61500",
+      "CVE-2026-125160"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-two-known-exploited-vulnerabilities-to-c",
+      "article-3eaba64c",
+      "3eaba64c",
+      "cisa-adds-two-known-exploited-vulnerabilities-to-c-d5b455",
+      "cisa-adds-two-known-exploited-vulnerabilities-to-catalog"
     ]
   },
   {
@@ -9411,136 +9544,6 @@ export const news: NewsBrief[] = [
       "7c7424ba",
       "rhsa-2026-102948-moderate-cockpit-machines-securit-2ee178",
       "rhsa-2026-102948-moderate-cockpit-machines-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102941-important-fltk-security-update-39efe707",
-    "title": "RHSA-2026:102941: Important: fltk security update",
-    "summary": "An update for fltk is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102941",
-    "publishedAt": "2026-11-24T15:43:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102941-important-fltk-security-update",
-      "article-39efe707",
-      "39efe707",
-      "rhsa-2026-102941-important-fltk-security-update-2ee178"
-    ]
-  },
-  {
-    "slug": "mcdonald-s-japan-customer-data-breach-confirmed-c2ac64ab",
-    "title": "McDonald’s Japan Customer Data Breach Confirmed",
-    "summary": "McDonald’s Japan confirmed a breach where a third party accessed customer data stored behind its official mobile app. The exposed records included purchase histories, internal customer IDs, IP addresses, and mobile device location data, potentially compromising user privacy. McDonald’s Japan urged affected customers to monitor accounts and advised security teams to review access controls and data handling practices.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/mcdonalds-japan-data-breach/",
-    "publishedAt": "2026-11-24T15:39:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mcdonald-s-japan-customer-data-breach-confirmed",
-      "article-c2ac64ab",
-      "c2ac64ab",
-      "mcdonald-s-japan-customer-data-breach-confirmed-59f768"
-    ]
-  },
-  {
-    "slug": "police-shut-down-57-illegal-streaming-sites-f9e8b72a",
-    "title": "Police Shut Down 57 Illegal Streaming Sites",
-    "summary": "Law enforcement agencies from eleven countries coordinated to shut down 57 illegal streaming services that collectively hosted hundreds of websites. The disrupted platforms attracted more than 7.3 million annual visits, facilitating unlicensed content distribution and potential malware exposure to users. Authorities dismantled the infrastructure and seized domains, reducing the threat surface for future illicit streaming operations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/",
-    "publishedAt": "2026-11-24T15:10:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "police-shut-down-57-illegal-streaming-sites",
-      "article-f9e8b72a",
-      "f9e8b72a",
-      "police-shut-down-57-illegal-streaming-sites-30ec6d"
-    ]
-  },
-  {
-    "slug": "ai-development-adds-vulnerability-noise-calls-for-f1552214",
-    "title": "AI Development Adds Vulnerability Noise, Calls for Resilience",
-    "summary": "AI-driven development increases software supply-chain complexity, flooding security teams with low-risk vulnerabilities. RapidFort argues that runtime visibility, container hardening, and automated remediation can filter noise, reducing false positives and focusing resources on real threats. Security teams should adopt these practices to improve resilience, though no specific patch or CVE is cited.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-    "publishedAt": "2026-11-24T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-development-adds-vulnerability-noise-calls-for",
-      "article-f1552214",
-      "f1552214",
-      "ai-development-adds-vulnerability-noise-calls-for-33dc1c",
-      "ai-development-adds-vulnerability-noise-calls-for-resilience"
-    ]
-  },
-  {
-    "slug": "autonomous-ai-agents-automate-multi-platform-intru-360d7a1c",
-    "title": "Autonomous AI Agents Automate Multi-Platform Intrusions",
-    "summary": "Unit 42 tracked cyber campaigns featuring autonomous AI agents deployed to conduct multi-platform intrusions. Threat actors used these agentic systems to automate complex attacks using standard administrative tools while generating distinct operational traces. Security operations teams must monitor environment-specific telemetry to identify automated agent behaviors and mitigate multi-platform intrusion risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
-    "publishedAt": "2026-11-24T15:00:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "autonomous-ai-agents-automate-multi-platform-intru",
-      "article-360d7a1c",
-      "360d7a1c",
-      "autonomous-ai-agents-automate-multi-platform-intru-38de7d",
-      "autonomous-ai-agents-automate-multi-platform-intrusions"
-    ]
-  },
-  {
-    "slug": "cisa-alerts-on-exploited-n-able-email-bug-1663bd94",
-    "title": "CISA Alerts on Exploited N-Able Email Bug",
-    "summary": "CISA warns that a vulnerability in N-Able’s email security platform has been exploited, threatening government departments. The flaw, identified as CVE-2026-134624, allows attackers to bypass spam and malware filtering, potentially delivering malicious content to users. N-Able has released a patch; agencies must update before Thanksgiving to mitigate the critical risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cisa-nable-cybersecurity-bug",
-    "publishedAt": "2026-11-24T15:00:00.000Z",
-    "cves": [
-      "CVE-2026-134624"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-alerts-on-exploited-n-able-email-bug",
-      "article-1663bd94",
-      "1663bd94",
-      "cisa-alerts-on-exploited-n-able-email-bug-713807"
-    ]
-  },
-  {
-    "slug": "eu-academy-data-exposed-in-ai-assisted-attack-ef68327d",
-    "title": "EU Academy Data Exposed in AI-Assisted Attack",
-    "summary": "The European Commission discovered that an AI-assisted cyberattack exposed names and email addresses of EU Academy users. The breach, identified during an October investigation, indicates attackers accessed user data stored in the Academy’s systems, though no financial or credential theft was reported. The Commission is reviewing access controls and advising affected users to monitor for phishing attempts.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/",
-    "publishedAt": "2026-11-24T14:49:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eu-academy-data-exposed-in-ai-assisted-attack",
-      "article-ef68327d",
-      "ef68327d",
-      "eu-academy-data-exposed-in-ai-assisted-attack-72f95c"
     ]
   }
 ];

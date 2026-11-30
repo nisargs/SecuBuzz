@@ -1,5 +1,248 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-94599",
+    "cveID": "CVE-2026-94599",
+    "slug": "cve-2026-94599",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "This is a reflected Cross-Site Scripting (XSS) vulnerability in the search function of the news module. It is caused by the search keyword being URL-decoded after it has already been sanitized (CWE-174: Double Decoding of the Same Data). The q parameter is read with $nv_Request->get_title(), which neutralizes ', \", < and >.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.5.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3q6c-wfxw-7hj6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94599"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94598",
+    "cveID": "CVE-2026-94598",
+    "slug": "cve-2026-94598",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "A stored cross-site scripting (XSS) vulnerability exists in the HTML sanitizer of NukeViet\\Core\\Request (filterTags() and filterAttr()). When an attribute contains HTML content (the srcdoc attribute of <iframe>), the sanitizer decodes its value and filters it again with filterTags().",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.5.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p7cw-whjw-crcm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94598"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94597",
+    "cveID": "CVE-2026-94597",
+    "slug": "cve-2026-94597",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-184",
+    "ransomware": false,
+    "description": "This is a Remote Code Execution (RCE) vulnerability (CWE-434) reachable through NukeViet's file-upload pipeline (NukeViet\\Files\\Upload::save_file()). The pipeline is used by the admin uploader and by user-facing endpoints: avatar, banner, and comment attachments (when enabled).",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.5.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2cvj-x8hg-6wcq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94597"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-94567",
+    "cveID": "CVE-2026-94567",
+    "slug": "cve-2026-94567",
+    "vendor": "Composer",
+    "product": "nukeviet/nukeviet",
+    "name": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 9.3,
+    "severity": "Critical",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "This is a stored cross-site scripting (XSS) vulnerability. An uploaded SVG can carry a <script> element hidden inside an internal DTD entity; the server-side sanitizer never sees it, stores the file byte-for-byte, and serves it as image/svg+xml, so the script executes in the site's own origin when the file URL is opened in a browser.",
+    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.5.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94567"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-134024",
+    "cveID": "CVE-2026-134024",
+    "slug": "cve-2026-134024",
+    "vendor": "Composer",
+    "product": "tastyigniter/core",
+    "name": "TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 6.8,
+    "severity": "Medium",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "The framework-level media-attachment helper Media::addFromUrl() performs an outbound HTTP GET against a caller-supplied URL with no host/scheme validation — no protection against loopback, link-local/cloud-metadata, or private-network targets.",
+    "requiredAction": "Upgrade tastyigniter/core to version 4.4.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rfq9-vxwf-vmg8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134024"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-134023",
+    "cveID": "CVE-2026-134023",
+    "slug": "cve-2026-134023",
+    "vendor": "Composer",
+    "product": "tastyigniter/ti-ext-user",
+    "name": "TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-208",
+    "ransomware": false,
+    "description": "The password-reset code verification compares the submitted code to the stored value using PHP's != operator instead of a constant-time comparison function, creating a theoretical timing side-channel on a security-sensitive token comparison.",
+    "requiredAction": "Upgrade tastyigniter/ti-ext-user to version 4.2.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134023"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-134022",
+    "cveID": "CVE-2026-134022",
+    "slug": "cve-2026-134022",
+    "vendor": "Composer",
+    "product": "tastyigniter/ti-ext-user",
+    "name": "TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-204",
+    "ransomware": false,
+    "description": "While the \"forgot password\" endpoint returns an identical response body regardless of whether an account exists, it performs measurably more work (a database write plus sending an email) on the \"account exists\" path than on the \"no such account\" path, allowing account enumeration via response timing under a real mail configuration.",
+    "requiredAction": "Upgrade tastyigniter/ti-ext-user to version 4.2.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w5x6-r6v9-m8mg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134022"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-134021",
+    "cveID": "CVE-2026-134021",
+    "slug": "cve-2026-134021",
+    "vendor": "Composer",
+    "product": "tastyigniter/ti-ext-payregister",
+    "name": "TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-345",
+    "ransomware": false,
+    "description": "The Mollie payment gateway's server-to-server payment confirmation endpoint marks an order as paid based solely on whether a Mollie payment ID is \"paid,\" without verifying that the payment actually belongs to that order or that its amount matches the order total. This allows a customer to mark an order as fully paid without paying its actual price.",
+    "requiredAction": "Upgrade tastyigniter/ti-ext-payregister to version 4.3.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-whc7-2g23-hfwj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134021"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137184",
+    "cveID": "CVE-2026-137184",
+    "slug": "cve-2026-137184",
+    "vendor": "npm",
+    "product": "@imrrd/powershell-mcp",
+    "name": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-214",
+    "ransomware": false,
+    "description": "The winrm_exec tool constructed a PowerShell script containing the caller-supplied WinRM username and plaintext password, then passed that full script as the literal value of the PowerShell -Command process argument.",
+    "requiredAction": "Upgrade @imrrd/powershell-mcp to version 0.5.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137184"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-137189",
     "cveID": "CVE-2026-137189",
     "slug": "cve-2026-137189",
@@ -1071,249 +1314,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63402"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-22865",
-    "cveID": "CVE-2026-22865",
-    "slug": "cve-2026-22865",
-    "vendor": "Java (Maven)",
-    "product": "org.gradle:gradle-core",
-    "name": "Gradle causes failure to disable repositories exposing builds to malicious artifacts",
-    "dateAdded": "2026-11-23",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-494",
-    "ransomware": false,
-    "description": "When resolving dependencies, Gradle searches repositories in declaration order. If it encounters connection errors, Gradle will disable the repository and fail dependency resolution. This is necessary for both reproducibility and security reasons to prevent dependencies from being resolved from other repositories without warning.",
-    "requiredAction": "Upgrade org.gradle:gradle-core to version 8.14.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mqwm-5m85-gmcv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22865"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-22816",
-    "cveID": "CVE-2026-22816",
-    "slug": "cve-2026-22816",
-    "vendor": "Java (Maven)",
-    "product": "org.gradle:gradle-core",
-    "name": "Gradle causes Failure to disable repositories can expose builds to malicious artifacts",
-    "dateAdded": "2026-11-23",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-494",
-    "ransomware": false,
-    "description": "When resolving dependencies, Gradle searches repositories in declaration order. If it encounters connection errors, Gradle will disable the repository and fail dependency resolution. This is necessary for both reproducibility and security reasons to prevent dependencies from being resolved from other repositories without warning.",
-    "requiredAction": "Upgrade org.gradle:gradle-core to version 8.14.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-w78c-w6vf-rw82"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22816"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-122247",
-    "cveID": "CVE-2026-122247",
-    "slug": "cve-2026-122247",
-    "vendor": "npm",
-    "product": "@budibase/server",
-    "name": "Budibase: Unauthenticated global-admin & database creation via tenant-confusion bypass of the one-time init guard (`POST /api/global/users/init`)",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "On a self-hosted, single-tenant Budibase instance (multiTenancy:false), the public bootstrap endpoint POST /api/global/users/init remains fully exploitable after the instance has been provisioned. Its \"already initialised\" guard (checkAnyUserExists()) is evaluated inside a tenant-scoped database context derived from an attacker-controlled tenantId in the request body.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-25qc-m4pw-2w8r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122247"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-122244",
-    "cveID": "CVE-2026-122244",
-    "slug": "cve-2026-122244",
-    "vendor": "npm",
-    "product": "@budibase/server",
-    "name": "Budibase: Cross-privilege Stored XSS in the Budibase Builder via broken HTML-escaping in `jsonFormatter.format()` rendered through `{@html}` in the CSP-less Builder origin",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "A low-privileged application end-user (role BASIC - not a builder or admin, and on a public data-collection form, an unauthenticated visitor) can store an HTML/JavaScript payload in ordinary row data.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r2q3-7m4h-63qg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122244"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-132276",
-    "cveID": "CVE-2026-132276",
-    "slug": "cve-2026-132276",
-    "vendor": "Pip",
-    "product": "wcmatch",
-    "name": "wcmatch: Polynomial-time ReDoS when matching untrusted names against multi-star patterns (default flags)",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "With default flags, a pattern that contains several wildcards takes polynomial time, O(n^k) for k stars, to reject a crafted file name. The pattern is an ordinary developer constant such as ____.csv; only the string being matched comes from the attacker. A 255-byte file name (the maximum on common filesystems) takes 73 s with fnmatch.fnmatch() and 86 s with glob.globmatch().",
-    "requiredAction": "Upgrade wcmatch to version 11.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-53pm-wgxf-c6qf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132276"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-132277",
-    "cveID": "CVE-2026-132277",
-    "slug": "cve-2026-132277",
-    "vendor": "Pip",
-    "product": "inscriptis",
-    "name": "Inscriptis: Quadratic memory growth from sibling <table> elements in get_text()",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "Every sibling adds another level of the parent's indentation, so the size of get_text() output grows quadratically with the number of tables. In the measurements below, a 240 KB HTML document produces about 1 billion characters and uses about 1 GB of memory.",
-    "requiredAction": "Upgrade inscriptis to version 2.7.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q87h-c5m7-659j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132277"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-132275",
-    "cveID": "CVE-2026-132275",
-    "slug": "cve-2026-132275",
-    "vendor": "Pip",
-    "product": "svglib",
-    "name": "svglib: Exponential resource consumption via nested <use> references in svg2rlg",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "svg2rlg() expands <use> references without any limit on the total number of expansions. Only direct cycles are rejected (CircularRefError). A group containing N <use> elements that point to another such group multiplies the work by N per nesting level, so an SVG of about 1.4 KB makes svglib clone and render over 100,000 nodes, taking tens of seconds of CPU time and hundreds of MiB of memory.",
-    "requiredAction": "Upgrade svglib to version 2.3.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-555j-qj3j-c8jv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132275"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104884",
-    "cveID": "CVE-2026-104884",
-    "slug": "cve-2026-104884",
-    "vendor": "Composer",
-    "product": "contao/core-bundle",
-    "name": "contao/core-bundle: Cross-site scripting in the frontend search results",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "Commit 23e8cca3136a hardened the search-result title against insert-tag/XSS by setting $objTemplate->title = StringUtil::specialchars(StringUtil::stripInsertTags($arrResult[$i]['title'])). But the legacy HTML5 template does not use that title variable - it prints the raw link variable, which is assigned without escaping.",
-    "requiredAction": "Upgrade contao/core-bundle to version 5.3.50 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h57j-5f5m-789v"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104884"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104883",
-    "cveID": "CVE-2026-104883",
-    "slug": "cve-2026-104883",
-    "vendor": "Composer",
-    "product": "contao/core-bundle",
-    "name": "contao/core-bundle: Non-admin users can self-grant permissions that implicitly make them administrators",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-94",
-    "ransomware": false,
-    "description": "Commit 2b83a60f7763 (5.7.3) hardened the template editor: it added TemplateEditorModuleVoter + CheckTemplateEditorSaveListener so a non-admin cannot self-grant the tpl_editor backend module (editable PHP-capable templates permit server-side code execution). That voter supports only the modules field and the literal value tpl_editor.",
-    "requiredAction": "Upgrade contao/core-bundle to version 5.3.50 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r9qp-pqx5-8369"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104883"
       }
     ],
     "source": "GITHUB"

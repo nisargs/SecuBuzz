@@ -7688,5 +7688,12 @@
   "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
   "https://ubuntu.com/security/notices/USN-8228-2",
   "https://access.redhat.com/errata/RHSA-2026:104854",
-  "https://ubuntu.com/security/notices/USN-9225-1"
+  "https://ubuntu.com/security/notices/USN-9225-1",
+  "https://access.redhat.com/errata/RHSA-2026:104748",
+  "https://access.redhat.com/errata/RHSA-2026:104759",
+  "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+  "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+  "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "https://access.redhat.com/errata/RHSA-2026:104949",
+  "https://access.redhat.com/errata/RHSA-2026:104957"
 ]
