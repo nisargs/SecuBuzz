@@ -31,6 +31,7 @@ export interface NewsletterCveItem {
   vendor: string;
   product: string;
   vendorProduct: string;
+  vulnType: string;
   flawImpact: string;
   dueDate: string;
   isOverdue: boolean;
@@ -52,11 +53,18 @@ export interface NewsletterOutageItem {
   summary: string;
 }
 
+export interface RemainingKevGroup {
+  vendor: string;
+  items: Array<{ cve: string; slug: string; product: string }>;
+}
+
 export interface NewsletterNarrative {
   introParagraph: string;
   cveHeading: string;
   cveLeadSentence: string;
   cveItems: NewsletterCveItem[];
+  remainingKevGroups?: RemainingKevGroup[];
+  remainingKevSummary?: string;
   cveAdvice: string;
   newsHeading: string;
   newsLeadSentence: string;
@@ -135,8 +143,52 @@ function formatRangeLabel(start: Date, end: Date, weekNumber: number, year: numb
 
   return {
     label: `Week ${weekNumber} · ${dateSpan}`,
-    shortLabel: `Week ${weekNumber} (${sMonth} ${sDay}–${eDay})`,
+    shortLabel: sMonth === eMonth
+      ? `Week ${weekNumber} (${sMonth} ${sDay}–${eDay})`
+      : `Week ${weekNumber} (${sMonth} ${sDay} – ${eMonth} ${eDay})`,
   };
+}
+
+export function getCleanVendorProduct(vendor: string = '', product: string = ''): string {
+  const v = (vendor || '').trim();
+  const p = (product || '').trim();
+  if (!v) return p || 'Enterprise Infrastructure';
+  if (!p) return v;
+  if (p.toLowerCase().startsWith(v.toLowerCase())) return p;
+  return `${v} ${p}`;
+}
+
+export function cleanFlawDescription(desc: string = ''): { vulnType: string; impact: string } {
+  let clean = (desc || '').replace(/\s+/g, ' ').trim();
+  clean = clean.replace(/^[A-Za-z0-9\s()\-–—.,]+?\s+contains an?\s+/i, '');
+  clean = clean.replace(/^(?:a|an)\s+/i, '');
+
+  let vulnType = 'security vulnerability';
+  const typeMatch = clean.match(/^([A-Za-z0-9\s\-_/]+?\b(?:vulnerability|flaw|weakness|condition)\b)/i);
+  if (typeMatch) {
+    vulnType = typeMatch[1].trim();
+  } else if (/command injection/i.test(clean)) {
+    vulnType = 'OS command injection vulnerability';
+  } else if (/path traversal/i.test(clean)) {
+    vulnType = 'path traversal vulnerability';
+  } else if (/remote code execution|RCE/i.test(clean)) {
+    vulnType = 'remote code execution vulnerability';
+  } else if (/cross-site scripting|XSS/i.test(clean)) {
+    vulnType = 'cross-site scripting vulnerability';
+  } else if (/deserialization/i.test(clean)) {
+    vulnType = 'deserialization flaw';
+  } else if (/authentication bypass|improper authentication/i.test(clean)) {
+    vulnType = 'authentication bypass flaw';
+  }
+
+  let impact = 'gain unauthorized access or execute arbitrary commands';
+  const impactMatch = clean.match(/(?:which|that)?\s*(?:could|may|can)?\s*allow\s+(?:an?\s+)?(?:unauthenticated\s+)?(?:remote\s+)?(?:admin(?:istrator)?\s+)?(?:attacker|attackers|user|users|admin|administrators)?\s*(?:to\s+)?([^.]+)/i);
+  if (impactMatch && impactMatch[1]) {
+    impact = impactMatch[1].trim().replace(/^to\s+/i, '');
+    impact = impact.slice(0, 95).replace(/\s+\S*$/, '');
+  }
+
+  return { vulnType, impact };
 }
 
 /**
@@ -373,18 +425,48 @@ export function buildWeeklyDigest(
   const cveItems: NewsletterCveItem[] = cisaKevs.slice(0, 5).map((k) => {
     const dueTime = Date.parse(`${k.dueDate}T00:00:00Z`);
     const isOverdue = !isNaN(dueTime) && dueTime < Date.now();
+    const { vulnType, impact } = cleanFlawDescription(k.description || k.name || '');
     return {
       cve: k.cve,
       slug: k.slug,
       vendor: k.vendor,
       product: k.product,
-      vendorProduct: `${k.vendor} ${k.product}`.trim(),
-      flawImpact: cleanVulnerabilityImpact(k.description || k.name || ''),
+      vendorProduct: getCleanVendorProduct(k.vendor, k.product),
+      vulnType,
+      flawImpact: `${vulnType} allowing attackers to ${impact}`,
       dueDate: k.dueDate || 'Immediate',
       isOverdue,
       ransomware: k.ransomware,
     };
   });
+
+  let remainingKevGroups: RemainingKevGroup[] = [];
+  let remainingKevSummary = '';
+  if (cisaKevs.length > 5) {
+    const remaining = cisaKevs.slice(5);
+    const byVendor = new Map<string, Array<{ cve: string; slug: string; product: string }>>();
+    for (const r of remaining) {
+      const v = r.vendor || 'Enterprise Vendor';
+      if (!byVendor.has(v)) byVendor.set(v, []);
+      byVendor.get(v)!.push({
+        cve: r.cve,
+        slug: r.slug,
+        product: r.product,
+      });
+    }
+
+    remainingKevGroups = Array.from(byVendor.entries()).map(([vendor, items]) => ({
+      vendor,
+      items,
+    }));
+
+    const vendorSummaries = remainingKevGroups.map((g) => {
+      const links = g.items.map((it) => `[${it.cve}](https://secubuzz.com/advisories/${it.slug})`).join(', ');
+      return `${g.vendor} (${g.items.length > 1 ? `${g.items.length} flaws: ` : ''}${links})`;
+    });
+
+    remainingKevSummary = `CISA also mandated urgent remediation for ${remaining.length} additional zero-day flaw${remaining.length > 1 ? 's' : ''} added to the KEV catalog this week across ${vendorSummaries.join('; ')}.`;
+  }
 
   const cveAdvice = cisaKevs.length > 0
     ? 'Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.'
@@ -449,7 +531,7 @@ export function buildWeeklyDigest(
   let vendorParagraph = '';
   if (vendorGroups.length > 0) {
     const vendorSummaries = vendorGroups.slice(0, 4).map((vg) => {
-      const topTitle = vg.bulletins[0]?.title ? ` addressing ${vg.bulletins[0].title.toLowerCase()}` : '';
+      const topTitle = vg.bulletins[0]?.title ? ` addressing "${vg.bulletins[0].title}"` : '';
       return `${vg.vendor} (${vg.bulletins.length} bulletin${vg.bulletins.length > 1 ? 's' : ''}${topTitle})`;
     });
     vendorParagraph = `On the vendor front, several major infrastructure providers rolled out scheduled security advisories, including ${vendorSummaries.join(', ')}. Enterprise vendor status radars monitored real-time operational health and incident resolutions across cloud and identity providers.`;
@@ -460,10 +542,11 @@ export function buildWeeklyDigest(
   // Detect major enterprise cloud/vendor outages & service disruptions
   const OUTAGE_REGEX = /\b(outage|outages|offline|downtime|service disruption|major disruption|system crash)\b/i;
   const VENDOR_TARGET_REGEX = /\b(microsoft|azure|m365|aws|amazon|cloudflare|google cloud|gcp|crowdstrike|okta|n-able|cisco|salesforce|github|atlassian|slack)\b/i;
+  const NON_CYBER_FILTER = /\b(economic factors|stock market|shares|revenue|quarterly earnings|ceo resignation|market cap|financial results)\b/i;
 
   const outageBriefs = weekBriefs.filter((b) => {
     const text = `${b.title} ${b.summary}`;
-    return OUTAGE_REGEX.test(text) && VENDOR_TARGET_REGEX.test(text);
+    return OUTAGE_REGEX.test(text) && VENDOR_TARGET_REGEX.test(text) && !NON_CYBER_FILTER.test(text);
   });
 
   const outageItems: NewsletterOutageItem[] = outageBriefs.slice(0, 2).map((b) => ({
@@ -478,6 +561,8 @@ export function buildWeeklyDigest(
     cveHeading,
     cveLeadSentence,
     cveItems,
+    remainingKevGroups,
+    remainingKevSummary,
     cveAdvice,
     newsHeading,
     newsLeadSentence,
@@ -530,10 +615,10 @@ export function formatDigestMarkdown(digest: WeeklyDigestData): string {
     const item2 = cveItems[1];
     const deadlineNote = item1.dueDate === item2.dueDate
       ? `Both carry federal compliance deadlines of ${item1.dueDate}${item1.isOverdue ? ' (now overdue)' : ''}.`
-      : `Federal compliance deadlines are ${item1.dueDate} and ${item2.dueDate} respectively.`;
+      : `Federal compliance deadlines are ${item1.dueDate}${item1.isOverdue ? ' (overdue)' : ''} and ${item2.dueDate}${item2.isOverdue ? ' (overdue)' : ''} respectively.`;
 
     lines.push(
-      `It was an active week on the federal zero-day front, with CISA adding ${cisaKevs.length} actively exploited flaws to the Known Exploited Vulnerabilities catalog. The most urgent threats centered on unauthenticated remote code execution and perimeter bypasses, notably [${item1.cve}](https://secubuzz.com/advisories/${item1.slug}) in **${item1.vendorProduct}**, where attackers can exploit ${item1.flawImpact}, and [${item2.cve}](https://secubuzz.com/advisories/${item2.slug}) in **${item2.vendorProduct}**, which allows ${item2.flawImpact}. ${deadlineNote}`
+      `It was an active week on the federal zero-day front, with CISA adding ${cisaKevs.length} actively exploited flaws to the Known Exploited Vulnerabilities catalog. The most urgent threats centered on unauthenticated remote code execution and perimeter bypasses, notably [${item1.cve}](https://secubuzz.com/advisories/${item1.slug}) in **${item1.vendorProduct}** (${item1.flawImpact}), and [${item2.cve}](https://secubuzz.com/advisories/${item2.slug}) in **${item2.vendorProduct}** (${item2.flawImpact}). ${deadlineNote}`
     );
     lines.push('');
 
@@ -543,18 +628,29 @@ export function formatDigestMarkdown(digest: WeeklyDigestData): string {
       let othersStr = '';
       if (others.length > 0) {
         othersStr = ` Other newly listed targets under active surveillance include ` +
-          others.map((k) => `[${k.cve}](https://secubuzz.com/advisories/${k.slug}) in **${k.vendorProduct}**`).join(' and ') + '.';
+          others.map((k) => `[${k.cve}](https://secubuzz.com/advisories/${k.slug}) in **${k.vendorProduct}** (${k.flawImpact})`).join(' and ') + '.';
       }
+      const deadlineItem3 = item3.isOverdue
+        ? `against the ${item3.dueDate} federal compliance deadline (now overdue)`
+        : `before the ${item3.dueDate} deadline`;
       lines.push(
-        `Admins managing enterprise infrastructure also need to prioritize [${item3.cve}](https://secubuzz.com/advisories/${item3.slug}) affecting **${item3.vendorProduct}** before the ${item3.dueDate} deadline to mitigate ${item3.flawImpact}.${othersStr} Make sure to audit your external exposure and patch vulnerable appliances immediately.`
+        `Admins managing enterprise infrastructure also need to prioritize [${item3.cve}](https://secubuzz.com/advisories/${item3.slug}) affecting **${item3.vendorProduct}** ${deadlineItem3} to address ${item3.vulnType}.${othersStr} Make sure to audit your external exposure and patch vulnerable appliances immediately.`
       );
     } else {
       lines.push(`*${narrative.cveAdvice}*`);
     }
+
+    if (narrative.remainingKevSummary) {
+      lines.push('');
+      lines.push(narrative.remainingKevSummary);
+    }
   } else if (cveItems.length === 1) {
     const item = cveItems[0];
+    const deadlineItem = item.isOverdue
+      ? `${item.dueDate} (now overdue)`
+      : item.dueDate;
     lines.push(
-      `On the federal zero-day front, CISA added [${item.cve}](https://secubuzz.com/advisories/${item.slug}) in **${item.vendorProduct}** to the Known Exploited Vulnerabilities catalog, where attackers can exploit ${item.flawImpact}. Federal compliance deadline: **${item.dueDate}**. ${narrative.cveAdvice}`
+      `On the federal zero-day front, CISA added [${item.cve}](https://secubuzz.com/advisories/${item.slug}) in **${item.vendorProduct}** to the Known Exploited Vulnerabilities catalog (${item.flawImpact}). Federal compliance deadline: **${deadlineItem}**. ${narrative.cveAdvice}`
     );
   } else {
     lines.push(

@@ -12,8 +12,8 @@
     },
     "kpis": {
       "newKevCount": 9,
-      "criticalCount": 59,
-      "vendorPsirtCount": 201,
+      "criticalCount": 0,
+      "vendorPsirtCount": 0,
       "corroboratedCount": 0,
       "ransomwareKevCount": 1
     },
@@ -245,329 +245,8 @@
       }
     ],
     "corroboratedIncidents": [],
-    "vendorGroups": [
-      {
-        "vendor": "Red Hat",
-        "bulletins": [
-          {
-            "slug": "red-hat-issues-critical-php-patch-for-rhel7-944c034d",
-            "title": "Red Hat Issues Critical PHP Patch for RHEL7",
-            "summary": "Red Hat released a critical PHP update for RHEL7 Extended Lifecycle Support, fixing high-severity vulnerabilities that could allow remote code execution. The patch covers several CVE-identified flaws, each rated with a CVSS base score indicating critical impact, though no exploitation has been seen. Apply the update immediately via RHSA-2026:101337 to keep PHP secure.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:101337",
-            "publishedAt": "2026-11-22T03:56:40.000Z",
-            "cves": []
-          },
-          {
-            "slug": "red-hat-issues-critical-php-8-2-update-efc53ac1",
-            "title": "Red Hat Issues Critical PHP 8.2 Update",
-            "summary": "Red Hat issued a critical update for php:8.2 on RHEL8, fixing vulnerabilities that could enable remote code execution via PHP scripts. The CVE entries show CVSS scores up to 9.8, allowing unauthenticated attackers to run arbitrary code on affected servers. Administrators should apply the php:8.2 patch immediately and confirm the new module version is deployed to mitigate the risk.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:101276",
-            "publishedAt": "2026-11-22T02:24:34.000Z",
-            "cves": []
-          },
-          {
-            "slug": "red-hat-issues-critical-update-for-php-8-2-ba37de30",
-            "title": "Red Hat Issues Critical Update for PHP 8.2",
-            "summary": "Red Hat released a critical security update for the php:8.2 module on RHEL 9.8 Extended Update Support, addressing high-impact vulnerabilities. The flaws, listed in CVE references, enable remote code execution via malformed input, with CVSS scores up to 9.8. Red Hat recommends applying the update immediately; no workaround exists, and users should verify module integrity post-installation.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:101253",
-            "publishedAt": "2026-11-21T18:51:48.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "AWS",
-        "bulletins": [
-          {
-            "slug": "cve-2026-130901-improper-limitation-of-a-pathname-825b573f",
-            "title": "CVE-2026-130901 - Improper limitation of a pathname to a restricted directory in Amazon awslabs.document-loader-mcp-server",
-            "summary": "Bulletin ID: 2026-195-AWS Publication Date: 11/20/2026 10:30 AM PST Description: Improper limitation of a pathname to a restricted directory in the file access checks in Amazon awslabs.document-loader-mcp-server 1.0.10 through 1.0.20 might allow a context-dependent actor, via crafted document content processed by an MCP client, to read files outside the intended base directory and, in 1.0.12 through 1.0.20, to write PNG slide images outside it.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-195-aws/",
-            "publishedAt": "2026-11-20T18:45:40.000Z",
-            "cves": [
-              "CVE-2026-130901"
-            ]
-          },
-          {
-            "slug": "aws-ssosync-privilege-escalation-via-reused-email-b0cfb5a6",
-            "title": "AWS ssosync Privilege Escalation via Reused Email Addresses",
-            "summary": "CVE-2026-133199 exposes a privilege-escalation flaw in AWS ssosync before 2.9.5, letting an authenticated user inherit IAM Identity Center group memberships from a reused Google Workspace e-mail address or group name. The flaw results from incorrect privilege assignment during reconciliation, granting elevated permissions without further authentication. AWS released a patch in version 2.9.5; administrators should upgrade immediately to prevent exploitation.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-194-aws/",
-            "publishedAt": "2026-11-20T16:41:29.000Z",
-            "cves": []
-          },
-          {
-            "slug": "ruby-regex-and-case-conversion-vulnerabilities-exp-3c5ea493",
-            "title": "Ruby Regex and Case Conversion Vulnerabilities Expose RCE Risk",
-            "summary": "Ruby maintainers released patches for seven memory-safety flaws in CRuby’s regex engine and string case conversion, including CVE-2026-132825, affecting Ruby versions before 4.0.10, 3.4.13, and 3.3.14. The bugs let unauthenticated actors crash, read memory, or execute code when processing third-party input, potentially exposing Rack-based apps like Rails and Sinatra. All affected releases should upgrade immediately.",
-            "category": "CVE",
-            "severity": "CRITICAL",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-193-aws/",
-            "publishedAt": "2026-11-19T23:06:34.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Ubuntu",
-        "bulletins": [
-          {
-            "slug": "nvidia-tegra-igx-kernel-vulnerabilities-discovered-e3bb6f4f",
-            "title": "NVIDIA Tegra IGX Kernel Vulnerabilities Discovered",
-            "summary": "NVIDIA Tegra IGX Linux kernel subsystems contain vulnerabilities that could let attackers compromise devices. Flaws identified as CVE-2025-21656, CVE-2026-63940, CVE-2026-74350, CVE-2026-98432, and CVE-2026-99999 affect x86 architecture, hardware monitoring drivers, OCFS2, IPv4 networking, Ethernet bridge, Netfilter, and XFRM, enabling potential system compromise. Kernel updates correcting these flaws are available; administrators should apply the patch to mitigate risk.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-9184-1",
-            "publishedAt": "2026-11-20T16:08:41.000Z",
-            "cves": []
-          },
-          {
-            "slug": "ubuntu-kernel-fips-vulnerabilities-span-multiple-s-dffaa0a3",
-            "title": "Ubuntu Kernel FIPS Vulnerabilities Span Multiple Subsystems",
-            "summary": "Ubuntu Linux kernel FIPS vulnerabilities affect numerous subsystems, including USB Gadget drivers, memory management, and various architecture drivers. The flaws could allow an attacker to compromise the system, but no active exploitation or public PoC has been reported. Ubuntu recommends applying the latest kernel updates that include the fixes for these subsystems to maintain system integrity.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-9183-1",
-            "publishedAt": "2026-11-20T15:34:40.000Z",
-            "cves": []
-          },
-          {
-            "slug": "ubuntu-kernel-vulnerabilities-cover-extensive-subs-14226752",
-            "title": "Ubuntu Kernel Vulnerabilities Cover Extensive Subsystems",
-            "summary": "Ubuntu Linux kernel vulnerabilities affect a broad range of subsystems, including device drivers, cryptographic APIs, and hardware interfaces. These flaws could enable an attacker to compromise the system, though no active exploitation or public PoC has been disclosed. Applying the latest kernel updates that incorporate the fixes for these subsystems is recommended to preserve system security.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-9173-2",
-            "publishedAt": "2026-11-20T15:33:51.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Cisco",
-        "bulletins": [
-          {
-            "slug": "cisco-products-exposed-by-critical-nginx-rce-flaws-b0d351eb",
-            "title": "Cisco Products Exposed by Critical nginx RCE Flaws",
-            "summary": "Cisco products using nginx 1.9.5-1.31.8 are vulnerable to remote code execution through critical flaws. The flaws, identified as CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, and CVE-2026-123634, exploit parsing errors in nginx modules and are publicly documented with PoC code. Apply nginx 1.31.9 or 1.30.7 patches immediately and update affected Cisco software to the latest releases.",
-            "category": "CVE",
-            "severity": "CRITICAL",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerabilities+in+nginx+Affecting+Cisco+Products%3A+November+2026%26vs_k%3D1",
-            "publishedAt": "2026-11-20T16:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cisco-patches-clamav-flaws-causing-denial-of-servi-68fc4068",
-            "title": "Cisco Patches ClamAV Flaws Causing Denial of Service",
-            "summary": "Cisco addressed multiple ClamAV vulnerabilities affecting its products that let a remote attacker bypass configured file and scan time limits, causing denial of service that interrupts scanning operations. The Security Impact Rating is High on Windows platforms like Cisco Secure Endpoint Connector, Medium elsewhere, with no available workarounds. Cisco released software updates; administrators should apply them promptly.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DClamAV+Vulnerabilities+Affecting+Cisco+Products%3A+November+2026%26vs_k%3D1",
-            "publishedAt": "2026-11-18T16:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "vulnerability-in-oracle-openjdk-java4shell-affecti-e1a485fe",
-            "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-            "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. For additional information, see the Talos blog post: Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA This advisory will be updated as additional information becomes available.",
-            "category": "CVE",
-            "severity": "CRITICAL",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerability+in+Oracle+OpenJDK+%28Java4Shell%29+Affecting+Cisco+Products%3A+November+2026%26vs_k%3D1",
-            "publishedAt": "2026-11-18T16:00:00.000Z",
-            "cves": [
-              "CVE-2026-114938"
-            ]
-          }
-        ]
-      },
-      {
-        "vendor": "Microsoft",
-        "bulletins": [
-          {
-            "slug": "chromium-use-after-free-vulnerability-cve-2024-753-faad13a5",
-            "title": "Chromium Use-After-Free Vulnerability CVE-2024-7533",
-            "summary": "Chromium's sharing feature contains a use-after-free flaw, identified as CVE-2024-7533, that can be triggered by maliciously crafted shared content. The flaw allows an attacker to execute arbitrary code or crash the browser, potentially compromising user data and session integrity. Google has released a patch in the latest Chromium update; users should upgrade immediately to mitigate the risk.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
-            "publishedAt": "2026-11-20T09:06:50.000Z",
-            "cves": []
-          },
-          {
-            "slug": "chromium-angle-use-after-free-cve-2023-1531-e4eccb3a",
-            "title": "Chromium ANGLE Use-After-Free CVE-2023-1531",
-            "summary": "Chromium's ANGLE component contains a use-after-free flaw identified as CVE-2023-1531. The flaw allows an attacker to corrupt memory after a freed pointer is accessed, potentially enabling arbitrary code execution if exploited. Microsoft and Chromium developers have released a patch in the latest Chromium update; users should upgrade to the newest stable release to mitigate the risk.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
-            "publishedAt": "2026-11-20T09:05:37.000Z",
-            "cves": []
-          },
-          {
-            "slug": "microsoft-acknowledges-cve-2026-85846-elevation-fl-e842d853",
-            "title": "Microsoft Acknowledges CVE-2026-85846 Elevation Flaw",
-            "summary": "Microsoft acknowledges CVE-2026-85846, an elevation of privilege flaw in Web Account Manager. The vulnerability allows attackers to gain higher privileges within the web account context, potentially enabling unauthorized access to protected resources. Microsoft has issued an informational update; no active exploitation reported, and users should apply the forthcoming patch when available.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85846",
-            "publishedAt": "2026-11-19T16:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Apple",
-        "bulletins": [
-          {
-            "slug": "ios-27-3-beta-2-release-notes-86f63df4",
-            "title": "iOS 27.3 Beta 2 Release Notes",
-            "summary": "Apple released iOS 27.3 beta 2 v2, with accompanying release notes available for download and further documentation. The update does not disclose specific security fixes or vulnerability mitigations, leaving the exact changes unspecified. Users should review the release notes and apply the update when ready, following standard beta testing procedures to ensure compatibility.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=11192026a",
-            "publishedAt": "2026-11-19T21:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "ipados-27-3-beta-2-release-notes-ed587d4c",
-            "title": "iPadOS 27.3 Beta 2 Release Notes",
-            "summary": "Apple released iPadOS 27.3 beta 2 v2, with accompanying release notes available for download and further documentation. The update does not disclose specific security fixes or vulnerability mitigations, leaving the exact changes unspecified. Users should review the release notes and apply the update when ready, following standard beta testing procedures to ensure compatibility.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=11192026b",
-            "publishedAt": "2026-11-19T21:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "apple-releases-app-store-connect-api-4-6-1-update-2f7f1e5a",
-            "title": "Apple Releases App Store Connect API 4.6.1 Update",
-            "summary": "Apple released App Store Connect API 4.6.1 to improve developer integration and streamline app management. The update addresses multiple bugs, introduces new features, and enhances stability, but no security vulnerabilities were disclosed. Developers should download the new release, update their integration, and test compatibility with existing workflows to ensure compliance.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=11182026b",
-            "publishedAt": "2026-11-19T00:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Palo Alto Networks",
-        "bulletins": [
-          {
-            "slug": "nginx-cves-impact-palo-alto-products-84c14653",
-            "title": "NGINX CVEs Impact Palo Alto Products",
-            "summary": "Palo Alto Networks reported that CVE-2026-123633 and CVE-2026-123007, NGINX vulnerabilities, impact its firewall and threat prevention products. These critical flaws enable remote code execution in NGINX, potentially compromising Palo Alto devices and exposing network traffic. Patches addressing both CVEs are available; administrators should update affected systems immediately to prevent exploitation.",
-            "category": "CVE",
-            "severity": "CRITICAL",
-            "source": "Palo Alto Networks PSIRT",
-            "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-123633",
-            "publishedAt": "2026-11-20T23:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "GitLab",
-        "bulletins": [
-          {
-            "slug": "gitlab-recommends-immediate-upgrade-to-19-6-1-19-5-e3709a40",
-            "title": "GitLab Recommends Immediate Upgrade to 19.6.1, 19.5.8, 19.4.10",
-            "summary": "GitLab released patch versions 19.6.1, 19.5.8, and 19.4.10 to fix multiple high-severity vulnerabilities in self-managed Community and Enterprise Editions. The flaws involve internal code paths that could enable arbitrary code execution or privilege escalation, though no active exploitation has been reported. Affected installations should upgrade immediately; GitLab.com and Dedicated services already run the fixes, and no workarounds are needed.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "GitLab Security Releases",
-            "sourceUrl": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/",
-            "publishedAt": "2026-11-20T00:00:00.000Z",
-            "cves": []
-          }
-        ]
-      }
-    ],
-    "allCriticalBriefs": [
-      {
-        "slug": "red-hat-issues-critical-php-8-2-update-efc53ac1",
-        "title": "Red Hat Issues Critical PHP 8.2 Update",
-        "summary": "Red Hat issued a critical update for php:8.2 on RHEL8, fixing vulnerabilities that could enable remote code execution via PHP scripts. The CVE entries show CVSS scores up to 9.8, allowing unauthenticated attackers to run arbitrary code on affected servers. Administrators should apply the php:8.2 patch immediately and confirm the new module version is deployed to mitigate the risk.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:101276",
-        "publishedAt": "2026-11-22T02:24:34.000Z",
-        "cves": []
-      },
-      {
-        "slug": "china-linked-hackers-exploit-monai-label-zero-day-bc54a5be",
-        "title": "China-Linked Hackers Exploit MONAI Label Zero-Day",
-        "summary": "China-linked threat actors used autonomous Cairn AI agents to locate and exploit a critical vulnerability in MONAI Label medical software. The flaw permits unauthenticated critical remote code execution via malformed input, enabling data exfiltration from imaging systems. Amazon issued an out-of-band patch; all MONAI Label users should apply it immediately.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-        "publishedAt": "2026-11-21T12:08:50.000Z",
-        "cves": []
-      },
-      {
-        "slug": "ai-agents-exploit-monai-label-zero-day-for-root-ac-7d5446ad",
-        "title": "AI Agents Exploit MONAI Label Zero-Day for Root Access",
-        "summary": "AI agents discovered a zero-day in MONAI Label 0.8.5 and earlier, an open-source medical-imaging server, and used it to gain root on a university server. The flaw permits unauthenticated writes outside the server’s storage folder, enabling full system control without credentials. A patch for MONAI Label 0.8.5+ is available; admins should upgrade immediately and restrict default write permissions.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-        "publishedAt": "2026-11-21T11:03:17.000Z",
-        "cves": []
-      },
-      {
-        "slug": "cisa-adds-vmware-cisco-apache-flaws-to-kev-5718e2a1",
-        "title": "CISA Adds VMware, Cisco, Apache Flaws to KEV",
-        "summary": "CISA added four actively exploited flaws to its KEV list, including a CVE-2026-129448 vulnerability in Broadcom VMware vCenter. The CVE-2026-129448 flaw, a deserialization of untrusted data with CVSS 9.8, enables remote code execution across VMware, Cisco Expressway, Apache Roller, and SAP NetWeaver systems. Patches are available for all affected products; administrators must apply updates immediately to mitigate the high-risk exploitation.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-        "publishedAt": "2026-11-21T08:49:13.000Z",
-        "cves": []
-      },
-      {
-        "slug": "nginx-cves-impact-palo-alto-products-84c14653",
-        "title": "NGINX CVEs Impact Palo Alto Products",
-        "summary": "Palo Alto Networks reported that CVE-2026-123633 and CVE-2026-123007, NGINX vulnerabilities, impact its firewall and threat prevention products. These critical flaws enable remote code execution in NGINX, potentially compromising Palo Alto devices and exposing network traffic. Patches addressing both CVEs are available; administrators should update affected systems immediately to prevent exploitation.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "Palo Alto Networks PSIRT",
-        "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-123633",
-        "publishedAt": "2026-11-20T23:00:00.000Z",
-        "cves": []
-      }
-    ],
+    "vendorGroups": [],
+    "allCriticalBriefs": [],
     "watchlistCves": [],
     "narrative": {
       "introParagraph": "Week 47 was an exceptionally busy threat cycle, marked by 9 CISA KEV zero-day directives and active exploitation campaigns targeting Synology, Vanderbilt University and Apache infrastructure.",
@@ -580,7 +259,8 @@
           "vendor": "Synology",
           "product": "DiskStation Manager (DSM)",
           "vendorProduct": "Synology DiskStation Manager (DSM)",
-          "flawImpact": "execute arbitrary code via unspecified vectors",
+          "vulnType": "improper encoding or escaping of output vulnerability",
+          "flawImpact": "improper encoding or escaping of output vulnerability allowing attackers to execute arbitrary code via unspecified",
           "dueDate": "2026-11-21",
           "isOverdue": true,
           "ransomware": true
@@ -591,7 +271,8 @@
           "vendor": "Vanderbilt University",
           "product": "Research Electronic Data Capture (REDCap)",
           "vendorProduct": "Vanderbilt University Research Electronic Data Capture (REDCap)",
-          "flawImpact": "code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server",
+          "vulnType": "code injection vulnerability",
+          "flawImpact": "code injection vulnerability allowing attackers to execute arbitrary code on the",
           "dueDate": "2026-11-21",
           "isOverdue": true,
           "ransomware": false
@@ -602,7 +283,8 @@
           "vendor": "Apache",
           "product": "Axis",
           "vendorProduct": "Apache Axis",
-          "flawImpact": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker",
+          "vulnType": "unsafe reflection vulnerability",
+          "flawImpact": "unsafe reflection vulnerability allowing attackers to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and",
           "dueDate": "2026-11-21",
           "isOverdue": true,
           "ransomware": false
@@ -613,7 +295,8 @@
           "vendor": "Apache",
           "product": "Roller",
           "vendorProduct": "Apache Roller",
-          "flawImpact": "execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication",
+          "vulnType": "deserialization of untrusted data vulnerability",
+          "flawImpact": "deserialization of untrusted data vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-11-23",
           "isOverdue": true,
           "ransomware": false
@@ -624,68 +307,63 @@
           "vendor": "Broadcom",
           "product": "VMware vCenter",
           "vendorProduct": "Broadcom VMware vCenter",
-          "flawImpact": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in",
+          "vulnType": "authentication bypass using an alternate path or channel vulnerability",
+          "flawImpact": "authentication bypass using an alternate path or channel vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-11-23",
           "isOverdue": true,
           "ransomware": false
         }
       ],
-      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
-      "newsHeading": "On the News Front: Breaches & Incident Reports",
-      "newsLeadSentence": "Supply chain tampering, active data breaches, and enterprise infrastructure intrusions dominated reporting across security newsrooms this week.",
-      "newsItems": [
+      "remainingKevGroups": [
         {
-          "title": "Red Hat Issues Critical PHP 8.2 Update",
-          "slug": "red-hat-issues-critical-php-8-2-update-efc53ac1",
-          "category": "Vulnerability",
-          "source": "Red Hat Security Advisories",
-          "summary": "Red Hat issued a critical update for php:8.2 on RHEL8, fixing vulnerabilities that could enable remote code execution via PHP scripts"
+          "vendor": "SAP",
+          "items": [
+            {
+              "cve": "CVE-2025-42884",
+              "slug": "cve-2025-42884",
+              "product": "NetWeaver"
+            }
+          ]
         },
         {
-          "title": "China-Linked Hackers Exploit MONAI Label Zero-Day",
-          "slug": "china-linked-hackers-exploit-monai-label-zero-day-bc54a5be",
-          "category": "Vulnerability",
-          "source": "SecurityWeek",
-          "summary": "China-linked threat actors used autonomous Cairn AI agents to locate and exploit a critical vulnerability in MONAI Label medical software"
+          "vendor": "Cisco",
+          "items": [
+            {
+              "cve": "CVE-2026-76466",
+              "slug": "cve-2026-76466",
+              "product": "Expressway Series"
+            }
+          ]
         },
         {
-          "title": "AI Agents Exploit MONAI Label Zero-Day for Root Access",
-          "slug": "ai-agents-exploit-monai-label-zero-day-for-root-ac-7d5446ad",
-          "category": "Vulnerability",
-          "source": "The Hacker News",
-          "summary": "AI agents discovered a zero-day in MONAI Label 0.8.5 and earlier, an open-source medical-imaging server, and used it to gain root on a university server"
+          "vendor": "Perforce",
+          "items": [
+            {
+              "cve": "CVE-2026-115731",
+              "slug": "cve-2026-115731",
+              "product": "Puppet Enterprise"
+            }
+          ]
         },
         {
-          "title": "CISA Adds VMware, Cisco, Apache Flaws to KEV",
-          "slug": "cisa-adds-vmware-cisco-apache-flaws-to-kev-5718e2a1",
-          "category": "CVE",
-          "source": "The Hacker News",
-          "summary": "CISA added four actively exploited flaws to its KEV list, including a CVE-2026-129448 vulnerability in Broadcom VMware vCenter"
-        },
-        {
-          "title": "NGINX CVEs Impact Palo Alto Products",
-          "slug": "nginx-cves-impact-palo-alto-products-84c14653",
-          "category": "CVE",
-          "source": "Palo Alto Networks PSIRT",
-          "summary": "Palo Alto Networks reported that CVE-2026-123633 and CVE-2026-123007, NGINX vulnerabilities, impact its firewall and threat prevention products"
+          "vendor": "BerriAI",
+          "items": [
+            {
+              "cve": "CVE-2026-40217",
+              "slug": "cve-2026-40217",
+              "product": "LiteLLM"
+            }
+          ]
         }
       ],
+      "remainingKevSummary": "CISA also mandated urgent remediation for 4 additional zero-day flaws added to the KEV catalog this week across SAP ([CVE-2025-42884](https://secubuzz.com/advisories/cve-2025-42884)); Cisco ([CVE-2026-76466](https://secubuzz.com/advisories/cve-2026-76466)); Perforce ([CVE-2026-115731](https://secubuzz.com/advisories/cve-2026-115731)); BerriAI ([CVE-2026-40217](https://secubuzz.com/advisories/cve-2026-40217)).",
+      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
+      "newsHeading": "On the News Front: Breaches & Incident Reports",
+      "newsLeadSentence": "On the news front, no major enterprise breaches or widespread incident campaigns were reported during this window.",
+      "newsItems": [],
       "vendorHeading": "Enterprise Patch Notes & Vendor Outages",
-      "vendorParagraph": "On the vendor front, several major infrastructure providers rolled out scheduled security advisories, including Red Hat (3 bulletins addressing red hat issues critical php patch for rhel7), AWS (3 bulletins addressing cve-2026-130901 - improper limitation of a pathname to a restricted directory in amazon awslabs.document-loader-mcp-server), Ubuntu (3 bulletins addressing nvidia tegra igx kernel vulnerabilities discovered), Cisco (3 bulletins addressing cisco products exposed by critical nginx rce flaws). Enterprise vendor status radars monitored real-time operational health and incident resolutions across cloud and identity providers.",
-      "outageItems": [
-        {
-          "title": "Nvidia CEO Resignation and Microsoft Outage Highlight AI Volatility",
-          "slug": "nvidia-ceo-resignation-and-microsoft-outage-highli-ad8d3de0",
-          "source": "Dark Reading",
-          "summary": "Dark Reading highlights recent industry news, including Nvidia CEO Jensen Huang’s resignation and a Microsoft cloud outage"
-        },
-        {
-          "title": "N-able Breach Causes Global Mail Assure Outage",
-          "slug": "n-able-breach-causes-global-mail-assure-outage-4916ef61",
-          "source": "BleepingComputer",
-          "summary": "N-able confirmed a server breach that triggered a worldwide outage of its Mail Assure and SpamExperts Hosted Cloud services"
-        }
-      ]
+      "vendorParagraph": "No critical out-of-band enterprise vendor security bulletins or major vendor outages were recorded during this 7-day period.",
+      "outageItems": []
     }
   },
   "2026-W46": {
@@ -701,8 +379,8 @@
     },
     "kpis": {
       "newKevCount": 12,
-      "criticalCount": 40,
-      "vendorPsirtCount": 187,
+      "criticalCount": 0,
+      "vendorPsirtCount": 0,
       "corroboratedCount": 0,
       "ransomwareKevCount": 0
     },
@@ -1009,274 +687,8 @@
       }
     ],
     "corroboratedIncidents": [],
-    "vendorGroups": [
-      {
-        "vendor": "Microsoft",
-        "bulletins": [
-          {
-            "slug": "chromium-cve-2026-126881-improper-initialization-e-58bafcc4",
-            "title": "Chromium CVE-2026-126881 Improper Initialization Exploit",
-            "summary": "Chromium CVE-2026-126881 describes an improper initialization flaw in the Chromium engine. The vulnerability could allow attackers to exploit uninitialized memory, potentially leading to denial of service or memory corruption, though no active exploitation has been reported. Microsoft Edge users should update to the latest Chromium-based release, and Chrome users should apply the patch released by Google.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126881",
-            "publishedAt": "2026-11-13T16:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "chromium-integer-overflow-affects-microsoft-edge-9ac0c451",
-            "title": "Chromium Integer Overflow Affects Microsoft Edge",
-            "summary": "A Chromium integer overflow (CVE-2026-126876) impacts Microsoft Edge (Chromium-based) via its Chromium code ingestion. The flaw lets an attacker overflow a 32-bit counter during URL parsing, potentially corrupting memory and enabling arbitrary code execution; no public PoC yet. Microsoft has fixed the issue in Edge releases; users should update to the version or apply the patch from Chrome release notes.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126876",
-            "publishedAt": "2026-11-13T16:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "chromium-information-leak-affects-microsoft-edge-c0c1ee10",
-            "title": "Chromium Information Leak Affects Microsoft Edge",
-            "summary": "A Chromium information-leak flaw (CVE-2026-126878) targets Microsoft Edge (Chromium-based) through its Chromium code ingestion. The flaw lets an attacker read sensitive data from the browser’s memory during URL processing, potentially exposing credentials or session tokens; no public exploit reported. Microsoft has fixed the issue in Edge releases; users should update to build or apply the patch from Chrome release notes.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126878",
-            "publishedAt": "2026-11-13T16:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Red Hat",
-        "bulletins": [
-          {
-            "slug": "red-hat-satellite-6-19-6-receives-critical-async-u-6d655171",
-            "title": "Red Hat Satellite 6.19.6 Receives Critical Async Update",
-            "summary": "Red Hat released a critical async update for Satellite 6.19.6, addressing a security issue affecting RHEL 9 deployments. The patch resolves a vulnerability that could allow unauthorized access to satellite management functions, potentially compromising configuration data and control plane integrity. Administrators should download and install the RHSA-2026:100120 update immediately, following Red Hat’s installation guidelines to ensure secure operation.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:100120",
-            "publishedAt": "2026-11-13T14:45:23.000Z",
-            "cves": []
-          },
-          {
-            "slug": "red-hat-satellite-6-17-13-receives-critical-async-40212a83",
-            "title": "Red Hat Satellite 6.17.13 receives critical async update",
-            "summary": "Red Hat Satellite 6.17.13 for RHEL 9 contains critical flaws that could let attackers compromise satellite management. The flaws are rated CVSS 9.0+, exposing remote code execution paths that bypass authentication and grant full control over satellite services. Red Hat recommends installing the provided patch immediately; administrators should also verify satellite configuration and apply any additional hardening guidelines.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:99950",
-            "publishedAt": "2026-11-12T23:52:46.000Z",
-            "cves": []
-          },
-          {
-            "slug": "red-hat-satellite-6-18-11-receives-critical-async-50d0fdfe",
-            "title": "Red Hat Satellite 6.18.11 receives critical async update",
-            "summary": "Red Hat Satellite 6.18.11 for RHEL 9 includes critical vulnerabilities that may allow attackers to take control of satellite services. These flaws are rated CVSS 9.0+, providing remote code execution paths that bypass authentication and enable full administrative access. Apply the vendor’s patch immediately and review satellite configuration to enforce least-privilege access controls.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:99952",
-            "publishedAt": "2026-11-12T23:52:16.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Ubuntu",
-        "bulletins": [
-          {
-            "slug": "ubuntu-releases-kernel-patches-for-multiple-fips-v-eb560264",
-            "title": "Ubuntu Releases Kernel Patches for Multiple FIPS Vulnerabilities",
-            "summary": "Ubuntu Security Notices USN-9027-2 addresses five kernel vulnerabilities affecting FIPS-enabled systems. The flaws, identified as CVE-2025-21656, CVE-2026-63940, CVE-2026-74350, CVE-2026-98432, and CVE-2026-99999, could allow attackers to compromise kernel integrity through privilege escalation or denial of service. Ubuntu recommends applying the kernel update immediately; users should also verify that FIPS mode remains enabled after the upgrade.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-9027-2",
-            "publishedAt": "2026-11-13T10:30:15.000Z",
-            "cves": []
-          },
-          {
-            "slug": "ubuntu-patches-kernel-rmp-check-flaw-in-nvidia-teg-984ce3ef",
-            "title": "Ubuntu Patches Kernel RMP Check Flaw in NVIDIA Tegra",
-            "summary": "Ubuntu Security Notices USN-9091-1 fixes a kernel flaw that allows local hypervisor attackers to bypass IOMMU Reverse Map Table checks on NVIDIA Tegra systems. The vulnerability, identified as CVE-2023-20585, could lead to out-of-bounds memory writes and compromise SEV-SNP guest integrity if exploited. Ubuntu advises applying the kernel update promptly and verifying that hypervisor isolation remains intact after the patch.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-9091-1",
-            "publishedAt": "2026-11-13T10:18:40.000Z",
-            "cves": []
-          },
-          {
-            "slug": "apache-http-server-vulnerabilities-enable-potentia-5daaddf2",
-            "title": "Apache HTTP Server Vulnerabilities Enable Potential Code Execution",
-            "summary": "Apache HTTP Server’s mod_dav, mod_vhost_alias, and mod_md modules contain memory corruption flaws that allow attackers to crash or potentially execute code via crafted WebDAV locks or specific requests. CVE-2026-109163’s stack buffer overflow can lead to arbitrary code execution, while CVE-2026-42528 and CVE-2026-109163 also enable denial of service. Administrators should apply patches and restrict WebDAV access until the fixes are deployed.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-9090-1",
-            "publishedAt": "2026-11-12T21:25:57.000Z",
-            "cves": [
-              "CVE-2026-109163",
-              "CVE-2026-42528"
-            ]
-          }
-        ]
-      },
-      {
-        "vendor": "Apple",
-        "bulletins": [
-          {
-            "slug": "apple-releases-tvos-27-2-1-security-update-4049a8e7",
-            "title": "Apple Releases tvOS 27.2.1 Security Update",
-            "summary": "Apple released tvOS 27.2.1 (24K157), a new operating system update for Apple TV devices. The update contains unspecified security, stability, and performance enhancements, typical of Apple’s routine releases, and may address known vulnerabilities. Users should install the update via the Settings app to ensure device security and functionality in the field.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=11132026a",
-            "publishedAt": "2026-11-13T18:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "homeview-releases-version-27-2-with-bug-fixes-2a11ae0d",
-            "title": "HomeView Releases Version 27.2 with Bug Fixes",
-            "summary": "HomeView Software version 27.2 (24V526) was released, offering updated functionality and bug fixes. The update addresses minor stability issues and enhances compatibility with newer operating system versions. Users should download the new build from the vendor portal and apply it to maintain optimal performance and verify integrity before deployment and confirm checksum integrity.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=11122026a",
-            "publishedAt": "2026-11-12T18:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "AWS",
-        "bulletins": [
-          {
-            "slug": "cve-2026-126793-privilege-escalation-in-aurora-pos-84682522",
-            "title": "CVE-2026-126793 - Privilege escalation in Aurora PostgreSQL dialect detection in AWS Advanced Go Wrapper",
-            "summary": "An untrusted search path vulnerability in Aurora PostgreSQL dialect detection in AWS Advanced Go Wrapper (CVE-2026-126793) allows an authenticated attacker to escalate privileges to other database users, including the rds_superuser role, by executing a crafted function during cluster connection. AWS has released patched versions.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-182-aws/",
-            "publishedAt": "2026-11-12T21:11:28.000Z",
-            "cves": [
-              "CVE-2026-126793"
-            ]
-          },
-          {
-            "slug": "cve-2026-127119-unverified-ownership-of-the-defaul-cf8beca4",
-            "title": "CVE-2026-127119 - Unverified ownership of the default EMR cluster log location in AWS SDK for pandas",
-            "summary": "An unverified ownership vulnerability in the EMR module of AWS SDK for pandas (awswrangler) from version 1.1.0 before 3.18.0 allows attackers to exploit default cluster log locations. AWS advises upgrading to awswrangler 3.18.0 or later to resolve the issue. The flaw is tracked as CVE-2026-127119.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-181-aws/",
-            "publishedAt": "2026-11-12T19:07:08.000Z",
-            "cves": [
-              "CVE-2026-127119"
-            ]
-          }
-        ]
-      },
-      {
-        "vendor": "Cisco",
-        "bulletins": [
-          {
-            "slug": "cisco-broadworks-xml-external-entity-vulnerability-d5db2d32",
-            "title": "Cisco BroadWorks XML External Entity Vulnerability",
-            "summary": "Cisco BroadWorks' Open Client Interface XML parser is vulnerable to blind XML external entity injection, letting unauthenticated remote attackers read sensitive configuration files. The flaw stems from default external entity resolution, allowing crafted XML messages to the OCI-P service to expose filesystem data with BroadWorks user privileges. Cisco released patches; no workarounds exist, so administrators must apply updates immediately.",
-            "category": "Vulnerability",
-            "severity": "MEDIUM",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+BroadWorks+Out-of-Band+Blind+XML+External+Entity+Injection+Vulnerability%26vs_k%3D1",
-            "publishedAt": "2026-11-12T17:25:12.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "GitLab",
-        "bulletins": [
-          {
-            "slug": "gitlab-patch-release-19-5-5-19-4-7-be8ffb8f",
-            "title": "GitLab Patch Release: 19.5.5, 19.4.7",
-            "summary": "GitLab released security and maintenance patch updates 19.5.5 and 19.4.7 for Community Edition and Enterprise Edition. The updates resolve native memory-safety bugs in dependencies, fix GCS default credential metadata timeouts, and correct approval policy scanner mappings. GitLab strongly recommends administrators upgrade to these patch versions immediately.",
-            "category": "General",
-            "severity": "MEDIUM",
-            "source": "GitLab Security Releases",
-            "sourceUrl": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-5-released/",
-            "publishedAt": "2026-11-12T00:00:00.000Z",
-            "cves": []
-          }
-        ]
-      }
-    ],
-    "allCriticalBriefs": [
-      {
-        "slug": "n-central-zero-day-rce-exploited-by-4everable2shel-f8fdae3d",
-        "title": "N-Central Zero-Day RCE Exploited by 4EverAble2Shell",
-        "summary": "Threat actors exploit CVE-2026-90436, a zero-day RCE in N-able N-Central servers, using the 4EverAble2Shell tool in the wild. The flaw permits unauthenticated code execution, creating a high-severity risk for N-Central users worldwide. Apply the vendor’s patch, deploy the Sigma rules, and monitor Apache Axis telemetry to detect and block the exploitation.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "CyberNews AI",
-        "sourceUrl": "https://cybernewsai.com/blog/cve-2026-90436-n-central-4everable2shell-zero-day-rce",
-        "publishedAt": "2026-11-14T03:05:27.000Z",
-        "cves": []
-      },
-      {
-        "slug": "check-point-patches-actively-exploited-cve-2026-12-f2d0dffc",
-        "title": "Check Point Patches Actively Exploited CVE-2026-123039 Gateway Flaw Enabling RCE and ESXi Wiping",
-        "summary": "Check Point Security Gateway appliances are actively exploited via CVE-2026-123039, also called PHP2Shell, allowing unauthenticated remote code execution and root access. Attackers compromise virtual infrastructure and deploy data-wiping malware against connected VMware ESXi hosts. Check Point issued an emergency hotfix; administrators must patch immediately, monitor DynamicCLI root socket telemetry, and audit logs for compromise.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/",
-        "publishedAt": "2026-11-13T16:21:43.000Z",
-        "cves": [
-          "CVE-2026-123039"
-        ]
-      },
-      {
-        "slug": "microsoft-windows-codecs-library-remote-code-execu-063796a4",
-        "title": "Microsoft Windows Codecs Library Remote Code Execution",
-        "summary": "An unauthenticated remote code execution flaw exists in the Windows Codecs Library, enabling attackers to run arbitrary code. The issue, labeled 'CVE-2026-113749', is not yet publicly exploited but could be leveraged by scripts targeting vulnerable systems. Microsoft advises installing the Office update that contains the fix and validating codec configurations to mitigate risk.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "Microsoft MSRC",
-        "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-113749",
-        "publishedAt": "2026-11-13T16:00:00.000Z",
-        "cves": []
-      },
-      {
-        "slug": "red-hat-satellite-6-19-6-receives-critical-async-u-6d655171",
-        "title": "Red Hat Satellite 6.19.6 Receives Critical Async Update",
-        "summary": "Red Hat released a critical async update for Satellite 6.19.6, addressing a security issue affecting RHEL 9 deployments. The patch resolves a vulnerability that could allow unauthorized access to satellite management functions, potentially compromising configuration data and control plane integrity. Administrators should download and install the RHSA-2026:100120 update immediately, following Red Hat’s installation guidelines to ensure secure operation.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:100120",
-        "publishedAt": "2026-11-13T14:45:23.000Z",
-        "cves": []
-      },
-      {
-        "slug": "north-korean-hackers-steal-400m-via-deepfake-video-8f86abff",
-        "title": "North Korean Hackers Steal $400M via Deepfake Video Calls",
-        "summary": "North Korean threat actors launched the FaceStealer campaign, targeting corporate executives via deepfake video calls to impersonate trusted contacts and gain access to financial systems. The attack exploited human trust, bypassing authentication and enabling the theft of over $400 million in cryptocurrency. Defenders should verify call authenticity, enforce MFA, and monitor wallet activity for anomalous transfers to mitigate future incidents.",
-        "category": "Nation State",
-        "severity": "CRITICAL",
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html",
-        "publishedAt": "2026-11-13T14:28:58.000Z",
-        "cves": []
-      }
-    ],
+    "vendorGroups": [],
+    "allCriticalBriefs": [],
     "watchlistCves": [],
     "narrative": {
       "introParagraph": "Week 46 was an exceptionally busy threat cycle, marked by 12 CISA KEV zero-day directives and active exploitation campaigns targeting GPUStack, OpenBSD and SignalWire infrastructure.",
@@ -1288,8 +700,9 @@
           "slug": "cve-2026-102895",
           "vendor": "GPUStack",
           "product": "GPUStack",
-          "vendorProduct": "GPUStack GPUStack",
-          "flawImpact": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative",
+          "vendorProduct": "GPUStack",
+          "vulnType": "improper authentication vulnerability",
+          "flawImpact": "improper authentication vulnerability allowing attackers to istrative access, including user and model changes, persistent administrator API-key creation,",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -1300,7 +713,8 @@
           "vendor": "OpenBSD",
           "product": "OpenSSH",
           "vendorProduct": "OpenBSD OpenSSH",
-          "flawImpact": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow",
+          "vulnType": "unexpected status code or return value vulnerability",
+          "flawImpact": "unexpected status code or return value vulnerability allowing attackers to for authentication",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -1311,7 +725,8 @@
           "vendor": "SignalWire",
           "product": "FreeSwitch",
           "vendorProduct": "SignalWire FreeSwitch",
-          "flawImpact": "code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution",
+          "vulnType": "code injection vulnerability",
+          "flawImpact": "code injection vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -1322,7 +737,8 @@
           "vendor": "IBM",
           "product": "Aspera Faspex",
           "vendorProduct": "IBM Aspera Faspex",
-          "flawImpact": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to",
+          "vulnType": "incorrect authorization vulnerability",
+          "flawImpact": "incorrect authorization vulnerability allowing attackers to authenticated user to craft a specific message to bypass authorization, causing privilege",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -1333,68 +749,93 @@
           "vendor": "Barracuda Networks",
           "product": "Multiple Products",
           "vendorProduct": "Barracuda Networks Multiple Products",
-          "flawImpact": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC),",
+          "vulnType": "OS command injection vulnerability",
+          "flawImpact": "OS command injection vulnerability allowing attackers to authenticated administrator to inject OS commands that execute with root privileges when the",
           "dueDate": "2026-11-13",
           "isOverdue": true,
           "ransomware": false
         }
       ],
-      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
-      "newsHeading": "On the News Front: Breaches & Incident Reports",
-      "newsLeadSentence": "Supply chain tampering, active data breaches, and enterprise infrastructure intrusions dominated reporting across security newsrooms this week.",
-      "newsItems": [
+      "remainingKevGroups": [
         {
-          "title": "N-Central Zero-Day RCE Exploited by 4EverAble2Shell",
-          "slug": "n-central-zero-day-rce-exploited-by-4everable2shel-f8fdae3d",
-          "category": "CVE",
-          "source": "CyberNews AI",
-          "summary": "Threat actors exploit CVE-2026-90436, a zero-day RCE in N-able N-Central servers, using the 4EverAble2Shell tool in the wild"
+          "vendor": "Barracuda Networks",
+          "items": [
+            {
+              "cve": "CVE-2026-116606",
+              "slug": "cve-2026-116606",
+              "product": "Barracuda Email Security Gateway (ESG)"
+            }
+          ]
         },
         {
-          "title": "Check Point Patches Actively Exploited CVE-2026-123039 Gateway Flaw Enabling RCE and ESXi Wiping",
-          "slug": "check-point-patches-actively-exploited-cve-2026-12-f2d0dffc",
-          "category": "CVE",
-          "source": "BleepingComputer",
-          "summary": "Check Point Security Gateway appliances are actively exploited via CVE-2026-123039, also called PHP2Shell, allowing unauthenticated remote code execution and root access"
+          "vendor": "UnrealIRCd",
+          "items": [
+            {
+              "cve": "CVE-2026-114713",
+              "slug": "cve-2026-114713",
+              "product": "UnrealIRCd"
+            }
+          ]
         },
         {
-          "title": "Microsoft Windows Codecs Library Remote Code Execution",
-          "slug": "microsoft-windows-codecs-library-remote-code-execu-063796a4",
-          "category": "CVE",
-          "source": "Microsoft MSRC",
-          "summary": "An unauthenticated remote code execution flaw exists in the Windows Codecs Library, enabling attackers to run arbitrary code"
+          "vendor": "Check Point",
+          "items": [
+            {
+              "cve": "CVE-2026-123039",
+              "slug": "cve-2026-123039",
+              "product": "Multiple Products"
+            }
+          ]
         },
         {
-          "title": "Red Hat Satellite 6.19.6 Receives Critical Async Update",
-          "slug": "red-hat-satellite-6-19-6-receives-critical-async-u-6d655171",
-          "category": "Vulnerability",
-          "source": "Red Hat Security Advisories",
-          "summary": "Red Hat released a critical async update for Satellite 6.19.6, addressing a security issue affecting RHEL 9 deployments"
+          "vendor": "Microsoft",
+          "items": [
+            {
+              "cve": "CVE-2026-124194",
+              "slug": "cve-2026-124194",
+              "product": "Office"
+            }
+          ]
         },
         {
-          "title": "North Korean Hackers Steal $400M via Deepfake Video Calls",
-          "slug": "north-korean-hackers-steal-400m-via-deepfake-video-8f86abff",
-          "category": "Nation State",
-          "source": "The Hacker News",
-          "summary": "North Korean threat actors launched the FaceStealer campaign, targeting corporate executives via deepfake video calls to impersonate trusted contacts and gain access to financial systems"
+          "vendor": "Openwave Messaging Limited",
+          "items": [
+            {
+              "cve": "CVE-2026-111793",
+              "slug": "cve-2026-111793",
+              "product": "Webtop Media Transcoder"
+            }
+          ]
+        },
+        {
+          "vendor": "Cisco",
+          "items": [
+            {
+              "cve": "CVE-2026-20320",
+              "slug": "cve-2026-20320",
+              "product": "BroadWorks"
+            }
+          ]
+        },
+        {
+          "vendor": "Google",
+          "items": [
+            {
+              "cve": "CVE-2026-125350",
+              "slug": "cve-2026-125350",
+              "product": "Chromium"
+            }
+          ]
         }
       ],
+      "remainingKevSummary": "CISA also mandated urgent remediation for 7 additional zero-day flaws added to the KEV catalog this week across Barracuda Networks ([CVE-2026-116606](https://secubuzz.com/advisories/cve-2026-116606)); UnrealIRCd ([CVE-2026-114713](https://secubuzz.com/advisories/cve-2026-114713)); Check Point ([CVE-2026-123039](https://secubuzz.com/advisories/cve-2026-123039)); Microsoft ([CVE-2026-124194](https://secubuzz.com/advisories/cve-2026-124194)); Openwave Messaging Limited ([CVE-2026-111793](https://secubuzz.com/advisories/cve-2026-111793)); Cisco ([CVE-2026-20320](https://secubuzz.com/advisories/cve-2026-20320)); Google ([CVE-2026-125350](https://secubuzz.com/advisories/cve-2026-125350)).",
+      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
+      "newsHeading": "On the News Front: Breaches & Incident Reports",
+      "newsLeadSentence": "On the news front, no major enterprise breaches or widespread incident campaigns were reported during this window.",
+      "newsItems": [],
       "vendorHeading": "Enterprise Patch Notes & Vendor Outages",
-      "vendorParagraph": "On the vendor front, several major infrastructure providers rolled out scheduled security advisories, including Microsoft (3 bulletins addressing chromium cve-2026-126881 improper initialization exploit), Red Hat (3 bulletins addressing red hat satellite 6.19.6 receives critical async update), Ubuntu (3 bulletins addressing ubuntu releases kernel patches for multiple fips vulnerabilities), Apple (2 bulletins addressing apple releases tvos 27.2.1 security update). Enterprise vendor status radars monitored real-time operational health and incident resolutions across cloud and identity providers.",
-      "outageItems": [
-        {
-          "title": "Microsoft Phishing Campaign Exploits 365 Service Disruption",
-          "slug": "microsoft-phishing-campaign-exploits-365-service-d-6776ed71",
-          "source": "Cyber Security News",
-          "summary": "Microsoft warns of an active phishing campaign that uses the November 12 Microsoft 365 service disruption to trick users into clicking fake recovery links"
-        },
-        {
-          "title": "Microsoft Battles Global Outage, Email Services Down",
-          "slug": "microsoft-battles-global-outage-email-services-dow-f1308f2a",
-          "source": "SecurityWeek",
-          "summary": "Microsoft experienced a global outage disrupting email and other services across its cloud infrastructure"
-        }
-      ]
+      "vendorParagraph": "No critical out-of-band enterprise vendor security bulletins or major vendor outages were recorded during this 7-day period.",
+      "outageItems": []
     }
   },
   "2026-W45": {
@@ -1410,8 +851,8 @@
     },
     "kpis": {
       "newKevCount": 3,
-      "criticalCount": 40,
-      "vendorPsirtCount": 159,
+      "criticalCount": 0,
+      "vendorPsirtCount": 0,
       "corroboratedCount": 0,
       "ransomwareKevCount": 0
     },
@@ -1493,304 +934,8 @@
       }
     ],
     "corroboratedIncidents": [],
-    "vendorGroups": [
-      {
-        "vendor": "Red Hat",
-        "bulletins": [
-          {
-            "slug": "red-hat-issues-keycloak-26-6-9-security-update-to-86f165d5",
-            "title": "Red Hat Issues Keycloak 26.6.9 Security Update to Mitigate Privilege Escalation Vulnerability",
-            "summary": "Red Hat released a security update for Keycloak 26.6.9, fixing a flaw that could let attackers gain unauthorized access or elevate privileges within deployments. The vulnerability affects both standard and containerized installations, potentially impacting OpenShift and Kubernetes environments. Administrators should download the updated packages or pull the new images from the Red Customer Portal and redeploy Keycloak to maintain security.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:96039",
-            "publishedAt": "2026-11-07T14:49:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "red-hat-issues-critical-openshift-4-22-22-security-33b127e7",
-            "title": "Red Hat Issues Critical OpenShift 4.22.22 Security Update",
-            "summary": "Red Hat released OpenShift Container Platform 4.22.22, addressing multiple security flaws affecting container orchestration components. The update patches several vulnerabilities, each with a CVSS base score indicating high severity, and mitigates potential unauthorized access to cluster resources. Users should apply the 4.22.22 update immediately or enable automatic patching to ensure cluster security.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:95346",
-            "publishedAt": "2026-11-06T18:10:52.000Z",
-            "cves": []
-          },
-          {
-            "slug": "rhsa-2026-95887-important-red-hat-jboss-enterprise-1fcf7082",
-            "title": "RHSA-2026:95887: Important: Red Hat JBoss Enterprise Application Platform 8.1.9 security update",
-            "summary": "A security update is now available for Red Hat JBoss Enterprise Application Platform 8.1. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-            "category": "Vulnerability",
-            "severity": "MEDIUM",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:95887",
-            "publishedAt": "2026-11-06T15:31:53.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "AWS",
-        "bulletins": [
-          {
-            "slug": "cve-2026-119923-and-cve-2026-119924-issues-with-ba-ef80c914",
-            "title": "CVE-2026-119923 and CVE-2026-119924: Issues with Babelfish for Aurora PostgreSQL",
-            "summary": "Bulletin ID: 2026-166-AWS Publication Date: 11/06/2026 10:00 AM PST Description: We identified two issues in the Babelfish TDS protocol layer: - CVE-2026-119923: A memory-safety issue in the TDS connection-handshake handling could allow a remote, unauthenticated actor to affect the database process. - CVE-2026-119924: A memory-safety issue in the TDS remote-procedure-call request handling could allow a remote, authenticated actor to read adjacent process memory or cause a denial of service.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-166-aws/",
-            "publishedAt": "2026-11-06T18:46:27.000Z",
-            "cves": [
-              "CVE-2026-119923",
-              "CVE-2026-119924"
-            ]
-          },
-          {
-            "slug": "cve-2026-122193-issue-with-trusted-remote-executio-9acb1335",
-            "title": "CVE-2026-122193 - Issue with Trusted Remote Execution Setup Guide - OS command injection in the example SSM documents in Trusted Remote Execution (REX)",
-            "summary": "Bulletin ID: 2026-173-AWS Publication Date: 11/06/2026 09:00 AM PST Description: We identified CVE-2026-122193, an OS command injection issue in an example provided in the set-up documentation. The example included a script that creates AWS Systems Manager (SSM) documents (Rex-RO and Rex-RW) for running scripts on managed instances.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-173-aws/",
-            "publishedAt": "2026-11-06T17:19:55.000Z",
-            "cves": [
-              "CVE-2026-122193"
-            ]
-          },
-          {
-            "slug": "cve-2026-119083-gluonts-arbitrary-file-write-durin-fa2b9750",
-            "title": "CVE-2026-119083 - GluonTS arbitrary file write during archive extraction",
-            "summary": "Bulletin ID: 2026-171-AWS Publication Date: 11/05/2026 08:30 AM PST Description: GluonTS is an open-source Python library for probabilistic time series modeling. We identified CVE-2026-119083, an issue in the archive extraction utility in GluonTS before 0.17.0.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-171-aws/",
-            "publishedAt": "2026-11-05T16:43:41.000Z",
-            "cves": [
-              "CVE-2026-119083"
-            ]
-          }
-        ]
-      },
-      {
-        "vendor": "Ubuntu",
-        "bulletins": [
-          {
-            "slug": "ubuntu-tornado-regression-fix-released-74b59201",
-            "title": "Ubuntu Tornado Regression Fix Released",
-            "summary": "USN-8952-2 resolves a regression in Tornado caused by an incomplete fix for CVE-2026-103263, which broke static file serving for applications subclassing StaticFileHandler such as Jupyter. The original update introduced the regression by failing to properly handle certain HTTP requests and network inputs. This revised release restores correct static file serving functionality while maintaining the security fixes from prior advisories.",
-            "category": "Vulnerability",
-            "severity": "MEDIUM",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-8952-2",
-            "publishedAt": "2026-11-06T15:04:17.000Z",
-            "cves": []
-          },
-          {
-            "slug": "kernel-rmp-check-flaw-enables-hypervisor-memory-co-04f2f0ba",
-            "title": "Kernel RMP Check Flaw Enables Hypervisor Memory Compromise",
-            "summary": "A kernel flaw in AMD processors’ IOMMU RMP checks lets a local hypervisor attacker trigger an out‑of‑bounds condition and potentially compromise SEV‑SNP guest memory. CVE‑2023‑20585 affects multiple architectures, including ARM64 and x86, and could lead to integrity violations in virtualized environments. Ubuntu released a kernel update patching RMP validation; admins should apply the latest kernel to mitigate the risk.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-9003-1",
-            "publishedAt": "2026-11-06T11:30:38.000Z",
-            "cves": []
-          },
-          {
-            "slug": "io-uring-cancellation-bug-causes-kernel-crash-3079934a",
-            "title": "io_uring Cancellation Bug Causes Kernel Crash",
-            "summary": "A Linux kernel io_uring flaw lets a local attacker trigger a denial‑of‑service by running operations in the wrong task context. CVE‑2026‑81010 affects multiple architectures and causes system crashes, but requires local privilege and offers no remote code execution. Ubuntu released a kernel update fixing the io_uring cancellation bug; users should apply the latest kernel to avoid crashes.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-9002-1",
-            "publishedAt": "2026-11-06T11:22:23.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Cisco",
-        "bulletins": [
-          {
-            "slug": "cisco-products-hit-by-node-js-brotli-vulnerabiliti-a9298be6",
-            "title": "Cisco Products Hit by Node.js Brotli Vulnerabilities",
-            "summary": "Cisco products are affected by Node.js vulnerabilities, including Brotli decoder, DNS resolution, and TLS hostname validation flaws. The flaws, identified as CVE‑2026‑111497, CVE‑2026‑105482, CVE‑2026‑105483, and CVE‑2026‑106069, enable remote code execution or traffic interception via out‑of‑bounds writes and hostname validation bypasses. Node.js has released patches for the 22.x, 24.x, and 26.x lines; Cisco should apply updates and verify TLS validation behavior.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerabilities+in+Node.js+and+Brotli+Affecting+Cisco+Products%3A+October+2026%26vs_k%3D1",
-            "publishedAt": "2026-11-05T00:32:39.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cisco-unified-cm-vulnerable-to-unauthenticated-xss-f2a268d1",
-            "title": "Cisco Unified CM Vulnerable to Unauthenticated XSS",
-            "summary": "A cross‑site scripting flaw in Cisco Unified Communications Manager’s web interface allows unauthenticated attackers to inject malicious scripts into user sessions. The flaw stems from insufficient input validation, letting attackers run arbitrary code in the browser and access sensitive data. Cisco released patches; administrators should apply them immediately as no workarounds exist.",
-            "category": "Vulnerability",
-            "severity": "MEDIUM",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-xss-5mQn2U5z?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Unified+Communications+Manager+Cross-Site+Scripting+Vulnerability%26vs_k%3D1",
-            "publishedAt": "2026-11-04T16:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cisco-ise-authorization-bypass-vulnerability-f438cbb6",
-            "title": "Cisco ISE Authorization Bypass Vulnerability",
-            "summary": "A flaw in Cisco ISE and ISE‑PIC lets unauthenticated remote attackers obtain endpoint identity certificates via crafted requests. The issue arises from missing authorization checks, and the CVE‑2026‑20241 advisory rates the impact as medium, publicly disclosed. Cisco released patches that address the vulnerability; no workarounds exist, so apply updates immediately.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-cert-mE9BD5GO?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Identity+Services+Engine+Authorization+Bypass+Vulnerability%26vs_k%3D1",
-            "publishedAt": "2026-11-04T16:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Apple",
-        "bulletins": [
-          {
-            "slug": "apple-releases-app-store-connect-api-4-6-update-9f3adfdb",
-            "title": "Apple Releases App Store Connect API 4.6 Update",
-            "summary": "Apple has released version 4.6 of the App Store Connect API, introducing new endpoints and enhancements. The update includes improved file view capabilities, allowing developers to retrieve detailed metadata for app assets. Developers should review the release notes and update integration code for developers to leverage new features and maintain compatibility.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=11042026b",
-            "publishedAt": "2026-11-05T00:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "app-store-connect-3-3-1-patch-release-b35f72ec",
-            "title": "App Store Connect 3.3.1 Patch Release",
-            "summary": "Apple released App Store Connect 3.3.1 addressing multiple security vulnerabilities in its developer management platform. The update resolves flaws that could allow unauthorized access to sensitive store metadata and user account data. Organizations using the tool should immediately install the latest version to maintain secure operations.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=11042026a",
-            "publishedAt": "2026-11-04T17:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "apple-issues-testflight-security-update-df7722d8",
-            "title": "Apple Issues TestFlight Security Update",
-            "summary": "Apple has issued a TestFlight update through its official security updates channel. The accompanying advisory provides no technical details regarding addressed vulnerabilities or exploit vectors, only referencing release notes. Organizations using TestFlight should immediately review the release notes and apply the update to ensure they receive any potential security improvements.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=11032026h",
-            "publishedAt": "2026-11-03T21:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Microsoft",
-        "bulletins": [
-          {
-            "slug": "microsoft-edge-addresses-chromium-cve-2026-76031-u-8b43c3fc",
-            "title": "Microsoft Edge Addresses Chromium CVE-2026-76031 Use‑After‑Free",
-            "summary": "Microsoft Edge, built on Chromium, patched the CVE‑2026‑76031 use‑after‑free flaw. The flaw could allow arbitrary code execution via a use‑after‑free condition and is now mitigated in the update, as noted in Chromium release logs. Users should update to the latest Microsoft Edge or apply the Chromium patch to remove the exploitation risk.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76031",
-            "publishedAt": "2026-11-04T16:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "chromium-cve-2026-76027-memory-corruption-exploit-3c488524",
-            "title": "Chromium CVE-2026-76027 Memory Corruption Exploit",
-            "summary": "Chromium CVE-2026-76027 is a memory corruption flaw in Chrome and Microsoft Edge, fixed in the latest Chromium release. The flaw lets an attacker corrupt memory during rendering, which could enable remote code execution from a malicious web page. Users should upgrade to the newest Chrome or Edge version, and developers should apply the Chromium patch to mitigate the issue.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76027",
-            "publishedAt": "2026-11-04T16:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "chromium-cve-2026-76028-use-after-free-vulnerabili-7dfb5fda",
-            "title": "Chromium CVE-2026-76028 Use‑After‑Free Vulnerability",
-            "summary": "Chromium CVE-2026-76028 is a use‑after‑free flaw affecting Chrome and Microsoft Edge, addressed in the most recent Chromium update. The vulnerability occurs when a freed object is accessed during rendering, allowing attackers to execute arbitrary code via crafted web content. Updating to the latest Chrome or Edge version applies the patch, and developers should incorporate the Chromium fix to prevent exploitation.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76028",
-            "publishedAt": "2026-11-04T16:00:00.000Z",
-            "cves": []
-          }
-        ]
-      }
-    ],
-    "allCriticalBriefs": [
-      {
-        "slug": "openssh-sshole-authentication-bypass-vulnerability-acbc22ef",
-        "title": "OpenSSH SSHole Authentication Bypass Vulnerability (CVE-2026-123158) Patches Released",
-        "summary": "OpenSSH's SSHole authentication bypass (CVE-2026-123158) allows attackers to gain root on Alpine Linux by submitting oversized passwords. The flaw exploits improper length validation in the password handling routine, enabling unauthenticated remote code execution with a CVSS score of 9.8. Administrators should apply the vendor‑issued patch immediately or upgrade to the latest release to mitigate the vulnerability.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "SANS Internet Storm Center",
-        "sourceUrl": "https://isc.sans.edu/diary/rss/33498",
-        "publishedAt": "2026-11-08T15:44:33.000Z",
-        "cves": [
-          "CVE-2026-123158"
-        ]
-      },
-      {
-        "slug": "storm-3358-exploits-ssrf-and-file-upload-in-artex-75f2b7f0",
-        "title": "Storm-3358 Exploits SSRF and File Upload in ARTEX",
-        "summary": "Storm-3358 attackers exploited SSRF and file upload flaws in ARTEX. The flaw allows unauthenticated remote code execution via crafted HTTP requests, enabling attackers to read internal resources and upload malicious payloads, potentially compromising system integrity. ARTEX has released a patch that validates input paths and restricts file types; security teams should apply the update immediately and enforce strict upload policies.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "CyberNews AI",
-        "sourceUrl": "https://cybernewsai.com/blog/artex-abuse-expands-as-cybercriminals-target-financial",
-        "publishedAt": "2026-11-07T19:46:05.000Z",
-        "cves": []
-      },
-      {
-        "slug": "metasploit-unauth-rce-in-perimeter-devices-b2f6a475",
-        "title": "Metasploit Unauth RCE in Perimeter Devices",
-        "summary": "Metasploit contains an unauthenticated remote code execution flaw affecting perimeter devices, enabling attackers to execute arbitrary code without credentials. The vulnerability is actively exploitable, with no known public exploit yet, but could allow full system compromise on affected devices. Security teams should deploy the latest Metasploit patch immediately and implement detection rules to monitor for exploitation attempts.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "CyberNews AI",
-        "sourceUrl": "https://cybernewsai.com/blog/metasploit-wrapup-unauth-rce-modules-in-network-perimet",
-        "publishedAt": "2026-11-07T00:50:13.000Z",
-        "cves": []
-      },
-      {
-        "slug": "cisa-reports-rce-exploitation-of-cve-2023-1380-6bc78273",
-        "title": "CISA Reports RCE Exploitation of CVE-2023-1380",
-        "summary": "CISA identified active exploitation of CVE-2023-1380, a remote code execution vulnerability in unspecified software. The flaw allows attackers to execute arbitrary code without authentication, potentially compromising system integrity and confidentiality. Immediate patching is required; apply vendor‑issued updates, enable network segmentation, enforce least‑privilege access controls, and monitor for suspicious activity to mitigate exposure.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "CyberNews AI",
-        "sourceUrl": "https://cybernewsai.com/blog/cisa-adds-one-known-exploited-vulnerability-to-catalog",
-        "publishedAt": "2026-11-07T00:30:32.000Z",
-        "cves": []
-      },
-      {
-        "slug": "sonicwall-sslvpn-mfa-bypass-cve-2026-19868-enables-c701e62e",
-        "title": "SonicWall SSLVPN MFA Bypass (CVE‑2026‑19868) Enables Remote Code Execution",
-        "summary": "SonicWall SSLVPN suffered a critical MFA bypass flaw (CVE‑2026‑19868) that lets attackers gain unauthenticated access to corporate networks. The vulnerability stems from improper validation of authentication tokens during the SSLVPN handshake, enabling remote code execution and credential‑reuse attacks. SonicWall urges immediate firmware updates and stricter MFA enforcement to mitigate the risk.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-        "publishedAt": "2026-11-07T00:00:55.000Z",
-        "cves": [
-          "CVE-2026-19868"
-        ]
-      }
-    ],
+    "vendorGroups": [],
+    "allCriticalBriefs": [],
     "watchlistCves": [],
     "narrative": {
       "introParagraph": "Week 45 saw heightened threat activity, driven by 3 new federal zero-day mandates affecting WordPress, Apple and SonicWall and multiple high-severity disclosures.",
@@ -1802,8 +947,9 @@
           "slug": "cve-2026-119977",
           "vendor": "WordPress",
           "product": "WordPress Core",
-          "vendorProduct": "WordPress WordPress Core",
-          "flawImpact": "time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window",
+          "vendorProduct": "WordPress Core",
+          "vulnType": "security vulnerability",
+          "flawImpact": "security vulnerability allowing attackers to s to execute code on the server during the upgrade",
           "dueDate": "2026-11-06",
           "isOverdue": true,
           "ransomware": false
@@ -1814,7 +960,8 @@
           "vendor": "Apple",
           "product": "Multiple Products",
           "vendorProduct": "Apple Multiple Products",
-          "flawImpact": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability",
+          "vulnType": "authentication bypass flaw",
+          "flawImpact": "authentication bypass flaw allowing attackers to with arbitrary read and write capability to bypass pointer",
           "dueDate": "2026-11-18",
           "isOverdue": true,
           "ransomware": false
@@ -1825,54 +972,21 @@
           "vendor": "SonicWall",
           "product": "SonicOS SSLVPN",
           "vendorProduct": "SonicWall SonicOS SSLVPN",
-          "flawImpact": "use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls",
+          "vulnType": "use of single-factor authentication vulnerability",
+          "flawImpact": "use of single-factor authentication vulnerability allowing attackers to with valid credentials for an alternate authentication method to bypass SAML authentication",
           "dueDate": "2026-11-20",
           "isOverdue": true,
           "ransomware": false
         }
       ],
+      "remainingKevGroups": [],
+      "remainingKevSummary": "",
       "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
       "newsHeading": "On the News Front: Breaches & Incident Reports",
-      "newsLeadSentence": "Supply chain tampering, active data breaches, and enterprise infrastructure intrusions dominated reporting across security newsrooms this week.",
-      "newsItems": [
-        {
-          "title": "OpenSSH SSHole Authentication Bypass Vulnerability (CVE-2026-123158) Patches Released",
-          "slug": "openssh-sshole-authentication-bypass-vulnerability-acbc22ef",
-          "category": "CVE",
-          "source": "SANS Internet Storm Center",
-          "summary": "OpenSSH's SSHole authentication bypass (CVE-2026-123158) allows attackers to gain root on Alpine Linux by submitting oversized passwords"
-        },
-        {
-          "title": "Storm-3358 Exploits SSRF and File Upload in ARTEX",
-          "slug": "storm-3358-exploits-ssrf-and-file-upload-in-artex-75f2b7f0",
-          "category": "Vulnerability",
-          "source": "CyberNews AI",
-          "summary": "Storm-3358 attackers exploited SSRF and file upload flaws in ARTEX"
-        },
-        {
-          "title": "Metasploit Unauth RCE in Perimeter Devices",
-          "slug": "metasploit-unauth-rce-in-perimeter-devices-b2f6a475",
-          "category": "Vulnerability",
-          "source": "CyberNews AI",
-          "summary": "Metasploit contains an unauthenticated remote code execution flaw affecting perimeter devices, enabling attackers to execute arbitrary code without credentials"
-        },
-        {
-          "title": "CISA Reports RCE Exploitation of CVE-2023-1380",
-          "slug": "cisa-reports-rce-exploitation-of-cve-2023-1380-6bc78273",
-          "category": "CVE",
-          "source": "CyberNews AI",
-          "summary": "CISA identified active exploitation of CVE-2023-1380, a remote code execution vulnerability in unspecified software"
-        },
-        {
-          "title": "SonicWall SSLVPN MFA Bypass (CVE‑2026‑19868) Enables Remote Code Execution",
-          "slug": "sonicwall-sslvpn-mfa-bypass-cve-2026-19868-enables-c701e62e",
-          "category": "CVE",
-          "source": "BleepingComputer",
-          "summary": "SonicWall SSLVPN suffered a critical MFA bypass flaw (CVE‑2026‑19868) that lets attackers gain unauthenticated access to corporate networks"
-        }
-      ],
+      "newsLeadSentence": "On the news front, no major enterprise breaches or widespread incident campaigns were reported during this window.",
+      "newsItems": [],
       "vendorHeading": "Enterprise Patch Notes & Vendor Outages",
-      "vendorParagraph": "On the vendor front, several major infrastructure providers rolled out scheduled security advisories, including Red Hat (3 bulletins addressing red hat issues keycloak 26.6.9 security update to mitigate privilege escalation vulnerability), AWS (3 bulletins addressing cve-2026-119923 and cve-2026-119924: issues with babelfish for aurora postgresql), Ubuntu (3 bulletins addressing ubuntu tornado regression fix released), Cisco (3 bulletins addressing cisco products hit by node.js brotli vulnerabilities). Enterprise vendor status radars monitored real-time operational health and incident resolutions across cloud and identity providers.",
+      "vendorParagraph": "No critical out-of-band enterprise vendor security bulletins or major vendor outages were recorded during this 7-day period.",
       "outageItems": []
     }
   },
@@ -1882,15 +996,15 @@
       "year": 2026,
       "weekNumber": 44,
       "label": "Week 44 · Oct 26 – Nov 1, 2026",
-      "shortLabel": "Week 44 (Oct 26–1)",
+      "shortLabel": "Week 44 (Oct 26 – Nov 1)",
       "start": "2026-10-26T00:00:00.000Z",
       "end": "2026-11-01T23:59:59.999Z",
       "isCurrent": false
     },
     "kpis": {
       "newKevCount": 10,
-      "criticalCount": 39,
-      "vendorPsirtCount": 114,
+      "criticalCount": 0,
+      "vendorPsirtCount": 0,
       "corroboratedCount": 0,
       "ransomwareKevCount": 0
     },
@@ -2147,240 +1261,8 @@
       }
     ],
     "corroboratedIncidents": [],
-    "vendorGroups": [
-      {
-        "vendor": "Red Hat",
-        "bulletins": [
-          {
-            "slug": "kernel-update-for-rhel-10-addresses-multiple-vulne-ebd3b60f",
-            "title": "Kernel Update for RHEL 10 Addresses Multiple Vulnerabilities",
-            "summary": "Red Hat released a kernel update for Enterprise Linux 10 to fix multiple kernel vulnerabilities that could compromise system integrity. The vulnerabilities, rated Important by Red Product Security, have CVSS base scores accessible through CVE links, suggesting moderate to high risk. Apply the kernel patch promptly per Red Hat’s instructions to prevent privilege escalation or denial-of-service attacks.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:93413",
-            "publishedAt": "2026-11-01T22:16:35.000Z",
-            "cves": []
-          },
-          {
-            "slug": "red-hat-releases-critical-kernel-security-update-c7553cc9",
-            "title": "Red Hat Releases Critical Kernel Security Update",
-            "summary": "Red Hat released a kernel update for RHEL 8, fixing critical vulnerabilities that could enable privilege escalation or remote code execution. The advisory lists kernel flaws with CVSS scores but omits CVE IDs; exploitation requires no authentication. Red Hat urges users to apply the update immediately and consult the CVE links for detailed severity information.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:93414",
-            "publishedAt": "2026-11-01T21:39:31.000Z",
-            "cves": []
-          },
-          {
-            "slug": "kernel-rt-update-for-rhel-8-fixes-critical-flaws-25934d50",
-            "title": "Kernel‑rt Update for RHEL 8 Fixes Critical Flaws",
-            "summary": "Red Hat issued a kernel‑rt update for Enterprise Linux 8 to fix critical kernel vulnerabilities that could enable remote code execution. The flaws, rated Critical by Red Product Security, have CVSS base scores linked to CVE references, indicating exploitability and compromise risk. Apply the kernel‑rt patch immediately per Red Hat’s guidance to prevent privilege escalation and preserve real‑time kernel stability.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:93415",
-            "publishedAt": "2026-11-01T20:52:03.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Microsoft",
-        "bulletins": [
-          {
-            "slug": "chromium-use-after-free-cve-2026-118357-in-filesys-97dcff30",
-            "title": "Chromium Use-After-Free CVE-2026-118357 in FileSystem",
-            "summary": "Chromium’s FileSystem module contains a use-after-free flaw (CVE-2026-118357) that can lead to arbitrary code execution on affected browsers. The vulnerability arises when the browser frees a file handle before completing pending operations, allowing attackers to trigger memory corruption. Microsoft Edge and Chrome have released patches; users should update to the latest version or apply the vendor’s hotfix.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118357",
-            "publishedAt": "2026-10-31T14:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "chromium-webaudio-memory-corruption-cve-2026-11835-9a63abf5",
-            "title": "Chromium WebAudio Memory Corruption CVE-2026-118358",
-            "summary": "Chromium’s WebAudio engine contains a memory corruption flaw (CVE-2026-118358) that can enable arbitrary code execution in affected browsers. The bug occurs when the audio context processes malformed audio data, leading to out-of-bounds writes that attackers can exploit. Chrome and Microsoft Edge have issued patches; users should update to the latest release or apply the vendor’s hotfix to prevent exploitation.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118358",
-            "publishedAt": "2026-10-31T14:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "chromium-v8-memory-corruption-flaw-cve-2026-118359-de0fc468",
-            "title": "Chromium V8 Memory Corruption Flaw CVE-2026-118359",
-            "summary": "CVE-2026-118359 is a memory corruption flaw in Chromium’s V8 engine triggered by JavaScript, affecting Microsoft Edge and browsers. The flaw arises from unchecked buffer handling in script parsing, enabling remote code execution with a CVSS of 8.2; no public exploit. Microsoft recommends installing the latest Edge update, and Google advises applying the newest Chrome patch from the Chrome Releases blog.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118359",
-            "publishedAt": "2026-10-31T14:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "AWS",
-        "bulletins": [
-          {
-            "slug": "linux-kernel-tcp-use-after-free-cve-exploitable-40df4bc5",
-            "title": "Linux Kernel TCP Use-After-Free CVE Exploitable",
-            "summary": "AWS identified CVE-2026-98432, a use-after-free flaw in the Linux kernel IPv4 TCP handshake path affecting versions 4.4 and later. The flaw can trigger remote code execution during TCP connection establishment, posing a high risk to exposed services. Updated kernel packages for Amazon Linux 2 and 2023 are available; customers should apply patches and reboot, while managed services receive automatic updates.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-160-aws/",
-            "publishedAt": "2026-10-31T05:21:05.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cve-2026-119117-exposes-aws-credentials-in-logs-59cbbfd9",
-            "title": "CVE-2026-119117 Exposes AWS Credentials in Logs",
-            "summary": "CVE-2026-119117 allows local users to retrieve AWS credentials from logs and process arguments in Amazon Kinesis Producer Library for Java before 1.0.8 when DEBUG logging is enabled. The flaw enables credential disclosure through log files and command-line arguments, compromising application security. AWS recommends upgrading to version 1.0.8 or later to remediate.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-159-aws/",
-            "publishedAt": "2026-10-30T18:18:40.000Z",
-            "cves": []
-          },
-          {
-            "slug": "freertos-kernel-cve-2026-119086-enables-privileged-d2aca18c",
-            "title": "FreeRTOS-Kernel CVE-2026-119086 Enables Privileged Escalation",
-            "summary": "CVE-2026-119086 in FreeRTOS-Kernel allows unprivileged tasks to corrupt privileged memory via missing type validation in xQueueSelectFromSet. The flaw permits an attacker to write beyond intended destinations while executing in privileged context, undermining kernel integrity on MPU-enabled builds with queue sets. Amazon recommends applying the latest FreeRTOS-Kernel patch (v7.4.0+) and disabling queue sets on untrusted tasks to mitigate the vulnerability.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-158-aws/",
-            "publishedAt": "2026-10-30T17:39:33.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Apple",
-        "bulletins": [
-          {
-            "slug": "app-store-connect-release-notes-updated-09a0915f",
-            "title": "App Store Connect Release Notes Updated",
-            "summary": "Apple released an update to App Store Connect, as indicated by the new release notes. The update likely includes platform enhancements and bug fixes, though specific changes are not disclosed in the brief. Users should review the release notes and apply any recommended configuration changes to maintain compatibility and monitor for any reported issues.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=10302026a",
-            "publishedAt": "2026-10-30T17:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "apple-releases-xcode-27-2-update-cc34ede3",
-            "title": "Apple Releases Xcode 27.2 Update",
-            "summary": "Apple released Xcode 27.2 (27B52) update for developers via the Apple Developer portal. Release notes list bug fixes, performance improvements, and no security vulnerabilities are disclosed in the current release. Security teams should review the notes, verify compatibility with existing toolchains, and monitor for any post‑release issues that may affect build pipelines.",
-            "category": "General",
-            "severity": "LOW",
-            "source": "Apple Security Updates",
-            "sourceUrl": "https://developer.apple.com/news/releases/?id=10292026a",
-            "publishedAt": "2026-10-29T17:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Ubuntu",
-        "bulletins": [
-          {
-            "slug": "ubuntu-patches-net-blazor-and-brotli-vulnerabiliti-e049046e",
-            "title": "Ubuntu patches .NET Blazor and Brotli vulnerabilities",
-            "summary": "USN-8958-1 fixes multiple .NET vulnerabilities affecting dotnet10 and dotnet11. CVE-2026-102870 addresses improper escaping in the Blazor WebAssembly debug proxy allowing arbitrary code execution. CVE-2026-111497 fixes Brotli decompression library issues causing denial of service or arbitrary code execution. CVE-2026-114148 addresses improper file ownership handling enabling local privilege escalation.",
-            "category": "Vulnerability",
-            "severity": "MEDIUM",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-8958-1",
-            "publishedAt": "2026-10-29T17:02:55.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Cisco",
-        "bulletins": [
-          {
-            "slug": "cisco-sd-wan-controllers-vulnerability-cve-2026-20-8caf9d97",
-            "title": "Cisco SD‑WAN Controllers Vulnerability (CVE‑2026‑20127) Allows Authentication Bypass and Potential KeyDrift Deployment",
-            "summary": "Cisco SD‑WAN Controllers suffered an authentication‑bypass flaw (CVE‑2026‑20127) that let attackers gain privileged access. The defect allowed unauthenticated remote requests to bypass login, enabling manipulation of NETCONF configurations and potential deployment of the KeyDrift malware framework. Cisco issued an out‑of‑band patch; administrators should apply it immediately and monitor controller logs for signs of compromise.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Catalyst+SD-WAN+Controller+Authentication+Bypass+Vulnerability%26vs_k%3D1",
-            "publishedAt": "2026-10-29T01:54:35.000Z",
-            "cves": [
-              "CVE-2026-20127"
-            ]
-          }
-        ]
-      }
-    ],
-    "allCriticalBriefs": [
-      {
-        "slug": "red-hat-releases-critical-kernel-security-update-c7553cc9",
-        "title": "Red Hat Releases Critical Kernel Security Update",
-        "summary": "Red Hat released a kernel update for RHEL 8, fixing critical vulnerabilities that could enable privilege escalation or remote code execution. The advisory lists kernel flaws with CVSS scores but omits CVE IDs; exploitation requires no authentication. Red Hat urges users to apply the update immediately and consult the CVE links for detailed severity information.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:93414",
-        "publishedAt": "2026-11-01T21:39:31.000Z",
-        "cves": []
-      },
-      {
-        "slug": "kernel-rt-update-for-rhel-8-fixes-critical-flaws-25934d50",
-        "title": "Kernel‑rt Update for RHEL 8 Fixes Critical Flaws",
-        "summary": "Red Hat issued a kernel‑rt update for Enterprise Linux 8 to fix critical kernel vulnerabilities that could enable remote code execution. The flaws, rated Critical by Red Product Security, have CVSS base scores linked to CVE references, indicating exploitability and compromise risk. Apply the kernel‑rt patch immediately per Red Hat’s guidance to prevent privilege escalation and preserve real‑time kernel stability.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:93415",
-        "publishedAt": "2026-11-01T20:52:03.000Z",
-        "cves": []
-      },
-      {
-        "slug": "telegram-android-rce-fix-for-cve-2026-111105-e8fd46ba",
-        "title": "Telegram Android RCE Fix for CVE-2026-111105",
-        "summary": "Telegram Android users face a remote code execution flaw in voice call handling, identified as CVE-2026-111105, in enterprise environments. The flaw stems from unchecked packet validation, allowing unauthenticated attackers to run arbitrary code; no public exploit yet. Telegram released an Android patch; apply it immediately and monitor call traffic for anomalies.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "CyberNews AI",
-        "sourceUrl": "https://cybernewsai.com/blog/telegram-android-flaw-lets-attackers-run-code-when-user",
-        "publishedAt": "2026-11-01T17:39:07.000Z",
-        "cves": []
-      },
-      {
-        "slug": "canonical-lxd-microcloud-vulnerability-enables-cli-e8c6cd66",
-        "title": "Canonical LXD, MicroCloud Vulnerability Enables Client Impersonation",
-        "summary": "A CVSS 10.0 flaw in Canonical’s LXD and MicroCloud lets attackers authenticate as trusted clients without the client’s private key. The attack requires network reach to the HTTPS API and the target’s public certificate, enabling full cluster and VM access. Canonical released a patch revoking the vulnerable flow; admins should apply it immediately and limit API exposure.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
-        "publishedAt": "2026-11-01T08:51:31.000Z",
-        "cves": []
-      },
-      {
-        "slug": "fbi-links-binance-heist-to-north-korean-hackers-80b96de3",
-        "title": "FBI Links Binance Heist to North Korean Hackers",
-        "summary": "The FBI confirmed that North Korean state-sponsored hackers known as TraderTraitor executed a $6.3 billion cryptocurrency theft from Binance. The attack leveraged compromised API keys and privileged credentials to move millions of USDT and other tokens, creating the largest recorded crypto heist. Binance has tightened API key management and urged exchanges to enforce multi‑factor authentication and monitor anomalous transfer activity.",
-        "category": "Breach",
-        "severity": "CRITICAL",
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
-        "publishedAt": "2026-11-01T07:03:00.000Z",
-        "cves": []
-      }
-    ],
+    "vendorGroups": [],
+    "allCriticalBriefs": [],
     "watchlistCves": [],
     "narrative": {
       "introParagraph": "Week 44 was an exceptionally busy threat cycle, marked by 10 CISA KEV zero-day directives and active exploitation campaigns targeting PHP Group, Linux and GitLab infrastructure.",
@@ -2393,7 +1275,8 @@
           "vendor": "PHP Group",
           "product": "PHP",
           "vendorProduct": "PHP Group PHP",
-          "flawImpact": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code",
+          "vulnType": "out-of-memory corruption vulnerability",
+          "flawImpact": "out-of-memory corruption vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-10-29",
           "isOverdue": true,
           "ransomware": false
@@ -2404,7 +1287,8 @@
           "vendor": "PHP Group",
           "product": "PHP",
           "vendorProduct": "PHP Group PHP",
-          "flawImpact": "stale internal request-state vulnerability that allows for unauthenticated remote code execution",
+          "vulnType": "stale internal request-state vulnerability",
+          "flawImpact": "stale internal request-state vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-10-29",
           "isOverdue": true,
           "ransomware": false
@@ -2415,7 +1299,8 @@
           "vendor": "Linux",
           "product": "Kernel",
           "vendorProduct": "Linux Kernel",
-          "flawImpact": "missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ESP input processing to decrypt shared fragments in place",
+          "vulnType": "missing initialization of a variable vulnerability",
+          "flawImpact": "missing initialization of a variable vulnerability allowing attackers to for unintended modification of page-cache-backed data via failure to preserve the",
           "dueDate": "2026-10-31",
           "isOverdue": true,
           "ransomware": false
@@ -2426,7 +1311,8 @@
           "vendor": "GitLab",
           "product": "Community Edition and Enterprise Edition",
           "vendorProduct": "GitLab Community Edition and Enterprise Edition",
-          "flawImpact": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that",
+          "vulnType": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability",
+          "flawImpact": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability allowing attackers to execute arbitrary code on the GitLab server via a specially crafted regular expression in a",
           "dueDate": "2026-11-01",
           "isOverdue": true,
           "ransomware": false
@@ -2437,54 +1323,67 @@
           "vendor": "Cisco",
           "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
           "vendorProduct": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software",
-          "flawImpact": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL",
+          "vulnType": "unchecked return value to NULL pointer dereference vulnerability",
+          "flawImpact": "unchecked return value to NULL pointer dereference vulnerability allowing attackers to unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a",
           "dueDate": "2026-11-01",
           "isOverdue": true,
           "ransomware": false
         }
       ],
-      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
-      "newsHeading": "On the News Front: Breaches & Incident Reports",
-      "newsLeadSentence": "Supply chain tampering, active data breaches, and enterprise infrastructure intrusions dominated reporting across security newsrooms this week.",
-      "newsItems": [
+      "remainingKevGroups": [
         {
-          "title": "Red Hat Releases Critical Kernel Security Update",
-          "slug": "red-hat-releases-critical-kernel-security-update-c7553cc9",
-          "category": "Vulnerability",
-          "source": "Red Hat Security Advisories",
-          "summary": "Red Hat released a kernel update for RHEL 8, fixing critical vulnerabilities that could enable privilege escalation or remote code execution"
+          "vendor": "Ivanti",
+          "items": [
+            {
+              "cve": "CVE-2026-111357",
+              "slug": "cve-2026-111357",
+              "product": "Connect Secure"
+            },
+            {
+              "cve": "CVE-2026-118527",
+              "slug": "cve-2026-118527",
+              "product": "Connect Secure"
+            }
+          ]
         },
         {
-          "title": "Kernel‑rt Update for RHEL 8 Fixes Critical Flaws",
-          "slug": "kernel-rt-update-for-rhel-8-fixes-critical-flaws-25934d50",
-          "category": "Vulnerability",
-          "source": "Red Hat Security Advisories",
-          "summary": "Red Hat issued a kernel‑rt update for Enterprise Linux 8 to fix critical kernel vulnerabilities that could enable remote code execution"
+          "vendor": "Adobe",
+          "items": [
+            {
+              "cve": "CVE-2026-48356",
+              "slug": "cve-2026-48356",
+              "product": "Commerce and Magento"
+            }
+          ]
         },
         {
-          "title": "Telegram Android RCE Fix for CVE-2026-111105",
-          "slug": "telegram-android-rce-fix-for-cve-2026-111105-e8fd46ba",
-          "category": "CVE",
-          "source": "CyberNews AI",
-          "summary": "Telegram Android users face a remote code execution flaw in voice call handling, identified as CVE-2026-111105, in enterprise environments"
+          "vendor": "Google",
+          "items": [
+            {
+              "cve": "CVE-2026-111497",
+              "slug": "cve-2026-111497",
+              "product": "Brotli"
+            }
+          ]
         },
         {
-          "title": "Canonical LXD, MicroCloud Vulnerability Enables Client Impersonation",
-          "slug": "canonical-lxd-microcloud-vulnerability-enables-cli-e8c6cd66",
-          "category": "Vulnerability",
-          "source": "The Hacker News",
-          "summary": "A CVSS 10.0 flaw in Canonical’s LXD and MicroCloud lets attackers authenticate as trusted clients without the client’s private key"
-        },
-        {
-          "title": "FBI Links Binance Heist to North Korean Hackers",
-          "slug": "fbi-links-binance-heist-to-north-korean-hackers-80b96de3",
-          "category": "Breach",
-          "source": "The Hacker News",
-          "summary": "The FBI confirmed that North Korean state-sponsored hackers known as TraderTraitor executed a $6.3 billion cryptocurrency theft from Binance"
+          "vendor": "Broadcom",
+          "items": [
+            {
+              "cve": "CVE-2026-41709",
+              "slug": "cve-2026-41709",
+              "product": "VMware ESX"
+            }
+          ]
         }
       ],
+      "remainingKevSummary": "CISA also mandated urgent remediation for 5 additional zero-day flaws added to the KEV catalog this week across Ivanti (2 flaws: [CVE-2026-111357](https://secubuzz.com/advisories/cve-2026-111357), [CVE-2026-118527](https://secubuzz.com/advisories/cve-2026-118527)); Adobe ([CVE-2026-48356](https://secubuzz.com/advisories/cve-2026-48356)); Google ([CVE-2026-111497](https://secubuzz.com/advisories/cve-2026-111497)); Broadcom ([CVE-2026-41709](https://secubuzz.com/advisories/cve-2026-41709)).",
+      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
+      "newsHeading": "On the News Front: Breaches & Incident Reports",
+      "newsLeadSentence": "On the news front, no major enterprise breaches or widespread incident campaigns were reported during this window.",
+      "newsItems": [],
       "vendorHeading": "Enterprise Patch Notes & Vendor Outages",
-      "vendorParagraph": "On the vendor front, several major infrastructure providers rolled out scheduled security advisories, including Red Hat (3 bulletins addressing kernel update for rhel 10 addresses multiple vulnerabilities), Microsoft (3 bulletins addressing chromium use-after-free cve-2026-118357 in filesystem), AWS (3 bulletins addressing linux kernel tcp use-after-free cve exploitable), Apple (2 bulletins addressing app store connect release notes updated). Enterprise vendor status radars monitored real-time operational health and incident resolutions across cloud and identity providers.",
+      "vendorParagraph": "No critical out-of-band enterprise vendor security bulletins or major vendor outages were recorded during this 7-day period.",
       "outageItems": []
     }
   },
@@ -2501,8 +1400,8 @@
     },
     "kpis": {
       "newKevCount": 8,
-      "criticalCount": 21,
-      "vendorPsirtCount": 39,
+      "criticalCount": 0,
+      "vendorPsirtCount": 0,
       "corroboratedCount": 0,
       "ransomwareKevCount": 0
     },
@@ -2709,277 +1608,8 @@
       }
     ],
     "corroboratedIncidents": [],
-    "vendorGroups": [
-      {
-        "vendor": "Cisco",
-        "bulletins": [
-          {
-            "slug": "cisco-snort-3-vba-decompression-engine-buffer-over-7545b35f",
-            "title": "Cisco Snort 3 VBA Decompression Engine Buffer Overflow Causes Denial of Service",
-            "summary": "Improper range checking in the Snort 3 Visual Basic for Applications decompression engine permits an unauthenticated remote attacker to send crafted VBA data, triggering a stack overflow that restarts the detection engine. The flaw enables denial of service on targeted devices without authentication, impacting network security operations. Cisco has issued software updates and a workaround to resolve the vulnerability.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-vba-bufdos-jAuFdvn9?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DMultiple+Cisco+Products+Snort+3+Visual+Basic+for+Applications+Buffer+Overflow+Denial+of+Service+Vulnerability%26vs_k%3D1",
-            "publishedAt": "2026-10-22T19:03:25.000Z",
-            "cves": []
-          },
-          {
-            "slug": "critical-php-rce-vulnerabilities-impact-cisco-prod-a6b87f5b",
-            "title": "Critical PHP RCE Vulnerabilities Impact Cisco Products",
-            "summary": "Critical PHP vulnerabilities CVE-2026-109618 and CVE-2026-109619 enable remote code execution via out‑of‑memory corruption and stale global state in Cisco products. The flaws allow attackers to execute arbitrary code without authentication, posing a high‑risk threat to affected systems. Cisco has released patches; administrators should apply the updates immediately to mitigate exploitation.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-php-october26-Jj384Daq?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerabilities+in+PHP+Affecting+Cisco+Products%3A+October+2026%26vs_k%3D1",
-            "publishedAt": "2026-10-23T22:39:09.000Z",
-            "cves": []
-          },
-          {
-            "slug": "emudhra-intermediate-ca-private-keys-compromised-9691cd70",
-            "title": "eMudhra Intermediate CA Private Keys Compromised",
-            "summary": "A critical compromise of eMudhra intermediate certificates was discovered, exposing eight private keys due to a key generation ceremony flaw that permits brute‑force acquisition within seconds. The flaw allows attackers to forge certificates for any domain, potentially enabling man‑in‑the‑middle attacks and undermining trust chains. Cisco recommends disabling affected CAs and applying vendor‑issued mitigations immediately.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Cisco PSIRT",
-            "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Informational+for+Emergency+Distrust+of+eMudhra+Root+and+Intermediate+Certificate+Authorities%26vs_k%3D1",
-            "publishedAt": "2026-10-23T16:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Red Hat",
-        "bulletins": [
-          {
-            "slug": "red-hat-ca-certificates-update-addresses-critical-ae740342",
-            "title": "Red Hat ca-certificates Update Addresses Critical Vulnerability",
-            "summary": "Red Hat Enterprise Linux 7 Extended Lifecycle Support receives a critical security update for ca-certificates, addressing an unspecified vulnerability that could allow attackers to tamper with certificate validation. The flaw is rated with a high CVSS score and could enable man‑in‑the‑middle attacks or unauthorized access. Users must install the latest ca-certificates package to ensure secure certificate handling.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:88779",
-            "publishedAt": "2026-10-23T19:53:37.000Z",
-            "cves": []
-          },
-          {
-            "slug": "red-hat-releases-critical-update-for-ca-certificat-5e064124",
-            "title": "Red Hat Releases Critical Update for ca-certificates on RHEL 9.2 SAP Solutions",
-            "summary": "A critical security update for ca-certificates is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions, addressing multiple vulnerabilities with high CVSS scores. The update mitigates certificate validation flaws that could allow attackers to forge trust chains and intercept secure communications. Red Hat has released the patch; administrators should apply it immediately to maintain system integrity.",
-            "category": "Vulnerability",
-            "severity": "CRITICAL",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:88562",
-            "publishedAt": "2026-10-23T19:43:28.000Z",
-            "cves": []
-          },
-          {
-            "slug": "rhsa-2026-88835-important-php-8-2-security-update-412d6e44",
-            "title": "RHSA-2026:88835: Important: php:8.2 security update",
-            "summary": "A vulnerability in the php:8.2 module on Red Hat Enterprise Linux 9.4 for SAP Solutions allows attackers to compromise web applications through the affected PHP runtime. The root cause is an unspecified flaw, with a CVSS base score available via CVE links, and no active exploitation has been reported. Red Hat has released a patch; security teams should apply the update immediately.",
-            "category": "Vulnerability",
-            "severity": "MEDIUM",
-            "source": "Red Hat Security Advisories",
-            "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:88835",
-            "publishedAt": "2026-10-23T19:39:20.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "AWS",
-        "bulletins": [
-          {
-            "slug": "cve-2026-85788-exploits-awslabs-mysql-mcp-server-s-49cb9a66",
-            "title": "CVE-2026-85788 Exploits awslabs mysql-mcp-server SQL Validation Flaw",
-            "summary": "CVE-2026-85788 exposes a flaw in the awslabs mysql-mcp-server SQL validation component, allowing attackers to bypass input restrictions and execute arbitrary SQL commands. The vulnerability arises from incomplete input sanitization, enabling unauthorized data manipulation without authentication. AWS has released a patch; administrators should apply the update immediately to mitigate the risk.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-103-aws/",
-            "publishedAt": "2026-10-23T17:44:25.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cve-2026-84942-stored-xss-via-vega-expression-bypa-208e9163",
-            "title": "CVE-2026-84942: Stored XSS via Vega Expression Bypass in OpenSearch Dashboards",
-            "summary": "A stored cross‑site scripting vulnerability in OpenSearch Dashboards allows attackers to inject malicious Vega expressions that bypass input sanitization. CVE‑2026‑84942 exploits a parser logic bug, enabling unauthenticated script execution that can hijack user sessions. An official patch is available from Elastic; administrators should update OpenSearch Dashboards immediately and review input validation settings to mitigate exploitation.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-102-aws/",
-            "publishedAt": "2026-10-23T17:43:59.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cve-2026-85787-allows-data-modification-beyond-rea-579d03ce",
-            "title": "CVE-2026-85787 Allows Data Modification Beyond Read-Only Scope in awslabs postgres-mcp-server",
-            "summary": "CVE-2026-85787 reveals that the Amazon awslabs postgres-mcp-server SQL validation component fails to enforce disallowed input checks, permitting data modifications beyond the intended read-only scope. The root cause is an incomplete list of prohibited inputs, leading to potential unauthorized data alteration. AWS has issued a fix; users must update the server to prevent exploitation.",
-            "category": "CVE",
-            "severity": "MEDIUM",
-            "source": "AWS Security Bulletins",
-            "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-101-aws/",
-            "publishedAt": "2026-10-23T17:43:25.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Microsoft",
-        "bulletins": [
-          {
-            "slug": "cve-2026-102208-windows-win32-kernel-subsystem-ele-ade2ee78",
-            "title": "CVE-2026-102208: Windows Win32 Kernel Subsystem Elevation of Privilege",
-            "summary": "CVE-2026-102208 is an elevation of privilege flaw in Windows Win32 Kernel Subsystem affecting all Windows versions. The flaw allows local attackers to gain SYSTEM privileges via malformed input, with CVSS 8.5, and a public PoC exists. Microsoft released a patch in the latest cumulative update; administrators should apply it immediately and enforce least privilege.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-102208",
-            "publishedAt": "2026-10-23T14:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cve-2026-83862-windows-network-load-balancing-rce-757919b0",
-            "title": "CVE‑2026‑83862: Windows Network Load Balancing RCE Exploit Adjusted CVSS",
-            "summary": "CVE‑2026‑83862 is a Windows Network Load Balancing Remote Code Execution vulnerability with a CVSS base score of 8.8 after an attack vector adjustment to Adjacent. The flaw requires Layer 2 adjacency and allows authenticated attackers to execute arbitrary code on affected systems. Microsoft has released a patch; customers should install the update immediately to mitigate the risk.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83862",
-            "publishedAt": "2026-10-23T14:00:00.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cve-2026-110063-azure-vm-inspector-elevation-of-pr-a23342c2",
-            "title": "CVE-2026-110063: Azure VM Inspector Elevation of Privilege Vulnerability",
-            "summary": "CVE-2026-110063 exposes an improper link resolution flaw in Azure Virtual Machines’ VM Inspector, enabling attackers to elevate privileges across the network. The vulnerability permits unauthorized file access via link following, bypassing access controls and potentially granting full administrative rights to compromised hosts. Microsoft released a patch correcting link resolution; administrators should apply it immediately to stop privilege escalation.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Microsoft MSRC",
-            "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110063",
-            "publishedAt": "2026-10-22T14:00:00.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Ubuntu",
-        "bulletins": [
-          {
-            "slug": "zlib-heap-buffer-overflow-vulnerability-in-non-blo-9cfaab24",
-            "title": "zlib Heap Buffer Overflow Vulnerability in Non-Blocking Write Operations",
-            "summary": "A zlib heap buffer overflow flaw in non-blocking write operations could allow attackers to trigger denial of service or arbitrary code execution. The vulnerability arises from incorrect handling of write buffers, potentially enabling arbitrary code execution; no CVE is cited, and exploitation remains theoretical with no public PoC reported. Ubuntu has released patch USN-8954-1; users should update zlib to mitigate the risk.",
-            "category": "Vulnerability",
-            "severity": "HIGH",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-8954-1",
-            "publishedAt": "2026-10-22T19:54:53.000Z",
-            "cves": []
-          },
-          {
-            "slug": "openvpn-certificate-subject-field-vulnerability-ex-3d21d539",
-            "title": "OpenVPN Certificate Subject Field Vulnerability Exposes User Impersonation Risk",
-            "summary": "OpenVPN was found to mishandle certificate subject fields, allowing a remote authenticated user to impersonate other users. The flaw stems from improper validation of subject names, creating a potential for credential spoofing without requiring elevated privileges. A vendor patch is available in the latest OpenVPN release; administrators should update immediately and verify certificate handling.",
-            "category": "Vulnerability",
-            "severity": "MEDIUM",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-8953-1",
-            "publishedAt": "2026-10-22T15:38:41.000Z",
-            "cves": []
-          },
-          {
-            "slug": "cve-2026-91990-tornado-http-request-handling-vulne-9d8cd411",
-            "title": "CVE-2026-91990: Tornado HTTP Request Handling Vulnerability",
-            "summary": "Tornado’s failure to properly process certain HTTP requests and network inputs can lead to denial of service, information exposure, or access control bypass. The flaw, identified as CVE-2026-91990, is exploitable via crafted requests and has a public proof‑of‑concept. Ubuntu recommends installing the latest security update to address the issue.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Ubuntu Security Notices",
-            "sourceUrl": "https://ubuntu.com/security/notices/USN-8952-1",
-            "publishedAt": "2026-10-22T12:07:23.000Z",
-            "cves": []
-          }
-        ]
-      },
-      {
-        "vendor": "Palo Alto Networks",
-        "bulletins": [
-          {
-            "slug": "cve-2026-109618-and-cve-2026-109619-impact-palo-al-83adb51c",
-            "title": "CVE-2026-109618 and CVE-2026-109619 Impact Palo Alto Networks Products",
-            "summary": "Palo Alto Networks products are affected by two critical PHP vulnerabilities, CVE-2026-109618 and CVE-2026-109619, which allow authenticated remote code execution. The flaws arise from improper input validation in the PHP interpreter, enabling attackers to inject malicious code and gain full control over affected devices. Palo Alto Networks has issued patches; administrators should apply the latest updates immediately.",
-            "category": "CVE",
-            "severity": "HIGH",
-            "source": "Palo Alto Networks PSIRT",
-            "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-109618",
-            "publishedAt": "2026-10-25T05:25:00.000Z",
-            "cves": []
-          }
-        ]
-      }
-    ],
-    "allCriticalBriefs": [
-      {
-        "slug": "cisco-snort-3-vba-decompression-engine-buffer-over-7545b35f",
-        "title": "Cisco Snort 3 VBA Decompression Engine Buffer Overflow Causes Denial of Service",
-        "summary": "Improper range checking in the Snort 3 Visual Basic for Applications decompression engine permits an unauthenticated remote attacker to send crafted VBA data, triggering a stack overflow that restarts the detection engine. The flaw enables denial of service on targeted devices without authentication, impacting network security operations. Cisco has issued software updates and a workaround to resolve the vulnerability.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "Cisco PSIRT",
-        "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-vba-bufdos-jAuFdvn9?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DMultiple+Cisco+Products+Snort+3+Visual+Basic+for+Applications+Buffer+Overflow+Denial+of+Service+Vulnerability%26vs_k%3D1",
-        "publishedAt": "2026-10-22T19:03:25.000Z",
-        "cves": []
-      },
-      {
-        "slug": "palo-alto-globalprotect-vpn-exploited-flaw-cve-202-8acb8347",
-        "title": "Palo Alto GlobalProtect VPN Exploited Flaw CVE‑2026‑109618",
-        "summary": "Palo Alto Networks’ GlobalProtect VPN suffered an exploited flaw that allows attackers to bypass authentication and gain remote access. The vulnerability, identified as CVE‑2026‑109618, carries a CVSS v4.0 score of 9.2, and a public PoC demonstrates its exploitability. Palo Alto released a patch in the upcoming security update; administrators should apply the fix immediately and verify VPN configuration.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/10/25/week-in-review-php-vulnerabilities-patched-exploited-palo-alto-globalprotect-vpn-flaw/",
-        "publishedAt": "2026-10-25T09:00:56.000Z",
-        "cves": []
-      },
-      {
-        "slug": "palo-alto-confirms-php-rce-vulnerabilities-impact-3ebb29f6",
-        "title": "Palo Alto Confirms PHP RCE Vulnerabilities Impact PAN-OS and Multiple Network Products",
-        "summary": "Palo Alto Networks disclosed two PHP remote code execution vulnerabilities affecting PAN-OS and two cloud services, accessed via exposed management interfaces. The flaws, identified as CVE-2026-109618 and CVE-2026-109619, enable unauthenticated attackers to execute arbitrary code, posing high‑risk operational impact. Palo Alto has released hotfixes and recommends restricting management interface access until patches are applied.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/palo-alto-confirms-php-rce-vulnerabilities/",
-        "publishedAt": "2026-10-24T06:41:29.000Z",
-        "cves": []
-      },
-      {
-        "slug": "cisa-flags-cve-2026-110447-in-collabora-online-and-e59b0b46",
-        "title": "CISA Flags CVE‑2026‑110447 in Collabora Online and Arista VeloCloud (CVE-2026-76466)",
-        "summary": "CISA has flagged CVE‑2026‑110447 as a critical flaw in Collabora Online’s CODE Server and Arista VeloCloud Orchestrator, enabling code execution. The CVSS 9.2 vulnerability permits unauthenticated attackers to run arbitrary code on affected servers, threatening enterprise data and. Both vendors have issued patches; security teams should apply updates immediately to mitigate the exploitation risk today.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/10/cisa-flags-two-actively-exploited.html",
-        "publishedAt": "2026-10-24T06:25:57.000Z",
-        "cves": [
-          "CVE-2026-76466"
-        ]
-      },
-      {
-        "slug": "php2shell-vulnerability-causes-widespread-panic-cv-512edde0",
-        "title": "php2shell Vulnerability Causes Widespread Panic (CVE-2026-115560)",
-        "summary": "The php2shell vulnerability triggered widespread panic among users, affecting PHP installations via a remote code execution vector. The flaw allows unauthenticated attackers to execute arbitrary code with the web server’s privileges, and a public proof‑of‑concept has been released, indicating active exploitation potential. A patch is available from the PHP team; administrators should apply the update immediately and verify configuration hardening.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "SANS Internet Storm Center",
-        "sourceUrl": "https://isc.sans.edu/diary/rss/33452",
-        "publishedAt": "2026-10-23T20:04:47.000Z",
-        "cves": [
-          "CVE-2026-115560",
-          "CVE-2026-109618",
-          "CVE-2026-109619"
-        ]
-      }
-    ],
+    "vendorGroups": [],
+    "allCriticalBriefs": [],
     "watchlistCves": [],
     "narrative": {
       "introParagraph": "Week 43 was an exceptionally busy threat cycle, marked by 8 CISA KEV zero-day directives and active exploitation campaigns targeting EG Secure Solutions, Plex and Arista infrastructure.",
@@ -2992,7 +1622,8 @@
           "vendor": "EG Secure Solutions",
           "product": "SiteGuard Server Edition",
           "vendorProduct": "EG Secure Solutions SiteGuard Server Edition",
-          "flawImpact": "EG Secure Solutions SiteGuard Server Edition contains an OS command injection vulnerability which may allow",
+          "vulnType": "OS command injection vulnerability",
+          "flawImpact": "OS command injection vulnerability allowing attackers to execute arbitrary OS commands with root or SYSTEM privileges on the system running the",
           "dueDate": "2026-10-23",
           "isOverdue": true,
           "ransomware": false
@@ -3003,7 +1634,8 @@
           "vendor": "Plex",
           "product": "Media Server",
           "vendorProduct": "Plex Media Server",
-          "flawImpact": "Plex Media Server contains an external control of file name or path vulnerability which can allow an admin",
+          "vulnType": "external control of file name or path vulnerability",
+          "flawImpact": "external control of file name or path vulnerability allowing attackers to write arbitrary files that may be executed on",
           "dueDate": "2026-10-23",
           "isOverdue": true,
           "ransomware": false
@@ -3014,7 +1646,8 @@
           "vendor": "Plex",
           "product": "Media Server",
           "vendorProduct": "Plex Media Server",
-          "flawImpact": "call other plugins' functions and supply their own parameters",
+          "vulnType": "improper neutralization of encoded URI schemes in a web page vulnerability",
+          "flawImpact": "improper neutralization of encoded URI schemes in a web page vulnerability allowing attackers to call other plugins' functions and supply their own",
           "dueDate": "2026-10-23",
           "isOverdue": true,
           "ransomware": false
@@ -3025,7 +1658,8 @@
           "vendor": "Arista",
           "product": "VeloCloud Orchestrator",
           "vendorProduct": "Arista VeloCloud Orchestrator",
-          "flawImpact": "SQL injection vulnerability that may allow a remote attacker to access privileged internal functionality and impact the VCO host",
+          "vulnType": "SQL injection vulnerability",
+          "flawImpact": "SQL injection vulnerability allowing attackers to access privileged internal functionality and impact the VCO",
           "dueDate": "2026-10-26",
           "isOverdue": true,
           "ransomware": false
@@ -3035,69 +1669,49 @@
           "slug": "cve-2026-110447",
           "vendor": "Collabora",
           "product": "Collabora Online – Built-in CODE Server",
-          "vendorProduct": "Collabora Collabora Online – Built-in CODE Server",
-          "flawImpact": "Collabora Collabora Online – Built-in CODE Server when used within the NextCloud platform contains an OS",
+          "vendorProduct": "Collabora Online – Built-in CODE Server",
+          "vulnType": "OS command injection vulnerability",
+          "flawImpact": "OS command injection vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-10-26",
           "isOverdue": true,
           "ransomware": false
         }
       ],
-      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
-      "newsHeading": "On the News Front: Breaches & Incident Reports",
-      "newsLeadSentence": "Supply chain tampering, active data breaches, and enterprise infrastructure intrusions dominated reporting across security newsrooms this week.",
-      "newsItems": [
+      "remainingKevGroups": [
         {
-          "title": "Cisco Snort 3 VBA Decompression Engine Buffer Overflow Causes Denial of Service",
-          "slug": "cisco-snort-3-vba-decompression-engine-buffer-over-7545b35f",
-          "category": "Vulnerability",
-          "source": "Cisco PSIRT",
-          "summary": "Improper range checking in the Snort 3 Visual Basic for Applications decompression engine permits an unauthenticated remote attacker to send crafted VBA data, triggering a stack overflow that restarts the detection engine"
+          "vendor": "Plex",
+          "items": [
+            {
+              "cve": "CVE-2026-96655",
+              "slug": "cve-2026-96655",
+              "product": "Media Server"
+            },
+            {
+              "cve": "CVE-2026-96652",
+              "slug": "cve-2026-96652",
+              "product": "Media Server"
+            }
+          ]
         },
         {
-          "title": "Palo Alto GlobalProtect VPN Exploited Flaw CVE‑2026‑109618",
-          "slug": "palo-alto-globalprotect-vpn-exploited-flaw-cve-202-8acb8347",
-          "category": "CVE",
-          "source": "Help Net Security",
-          "summary": "Palo Alto Networks’ GlobalProtect VPN suffered an exploited flaw that allows attackers to bypass authentication and gain remote access"
-        },
-        {
-          "title": "Palo Alto Confirms PHP RCE Vulnerabilities Impact PAN-OS and Multiple Network Products",
-          "slug": "palo-alto-confirms-php-rce-vulnerabilities-impact-3ebb29f6",
-          "category": "CVE",
-          "source": "Cyber Security News",
-          "summary": "Palo Alto Networks disclosed two PHP remote code execution vulnerabilities affecting PAN-OS and two cloud services, accessed via exposed management interfaces"
-        },
-        {
-          "title": "CISA Flags CVE‑2026‑110447 in Collabora Online and Arista VeloCloud (CVE-2026-76466)",
-          "slug": "cisa-flags-cve-2026-110447-in-collabora-online-and-e59b0b46",
-          "category": "CVE",
-          "source": "The Hacker News",
-          "summary": "CISA has flagged CVE‑2026‑110447 as a critical flaw in Collabora Online’s CODE Server and Arista VeloCloud Orchestrator, enabling code execution"
-        },
-        {
-          "title": "php2shell Vulnerability Causes Widespread Panic (CVE-2026-115560)",
-          "slug": "php2shell-vulnerability-causes-widespread-panic-cv-512edde0",
-          "category": "CVE",
-          "source": "SANS Internet Storm Center",
-          "summary": "The php2shell vulnerability triggered widespread panic among users, affecting PHP installations via a remote code execution vector"
+          "vendor": "Siemens",
+          "items": [
+            {
+              "cve": "CVE-2026-110936",
+              "slug": "cve-2026-110936",
+              "product": "Software Center"
+            }
+          ]
         }
       ],
+      "remainingKevSummary": "CISA also mandated urgent remediation for 3 additional zero-day flaws added to the KEV catalog this week across Plex (2 flaws: [CVE-2026-96655](https://secubuzz.com/advisories/cve-2026-96655), [CVE-2026-96652](https://secubuzz.com/advisories/cve-2026-96652)); Siemens ([CVE-2026-110936](https://secubuzz.com/advisories/cve-2026-110936)).",
+      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
+      "newsHeading": "On the News Front: Breaches & Incident Reports",
+      "newsLeadSentence": "On the news front, no major enterprise breaches or widespread incident campaigns were reported during this window.",
+      "newsItems": [],
       "vendorHeading": "Enterprise Patch Notes & Vendor Outages",
-      "vendorParagraph": "On the vendor front, several major infrastructure providers rolled out scheduled security advisories, including Cisco (3 bulletins addressing cisco snort 3 vba decompression engine buffer overflow causes denial of service), Red Hat (3 bulletins addressing red hat ca-certificates update addresses critical vulnerability), AWS (3 bulletins addressing cve-2026-85788 exploits awslabs mysql-mcp-server sql validation flaw), Microsoft (3 bulletins addressing cve-2026-102208: windows win32 kernel subsystem elevation of privilege). Enterprise vendor status radars monitored real-time operational health and incident resolutions across cloud and identity providers.",
-      "outageItems": [
-        {
-          "title": "Microsoft Restores Exchange Web Services API for Legacy Applications",
-          "slug": "microsoft-restores-exchange-web-services-api-for-l-80d54669",
-          "source": "BleepingComputer",
-          "summary": "Microsoft has announced that IT administrators can re‑enable the retired Exchange Web Services (EWS) API in Exchange Online to restore functionality for legacy EWS applications"
-        },
-        {
-          "title": "Microsoft Reports VPN Bug Not Fixed in October Updates",
-          "slug": "microsoft-reports-vpn-bug-not-fixed-in-october-upd-df9d432b",
-          "source": "BleepingComputer",
-          "summary": "Microsoft announced that the October 2026 Windows 11 cumulative updates mistakenly marked a bug causing Always On VPN connection failures as resolved"
-        }
-      ]
+      "vendorParagraph": "No critical out-of-band enterprise vendor security bulletins or major vendor outages were recorded during this 7-day period.",
+      "outageItems": []
     }
   },
   "2026-W42": {
@@ -3113,7 +1727,7 @@
     },
     "kpis": {
       "newKevCount": 9,
-      "criticalCount": 7,
+      "criticalCount": 0,
       "vendorPsirtCount": 0,
       "corroboratedCount": 0,
       "ransomwareKevCount": 0
@@ -3347,63 +1961,7 @@
     ],
     "corroboratedIncidents": [],
     "vendorGroups": [],
-    "allCriticalBriefs": [
-      {
-        "slug": "cve-2026-103849-magento-blockstrap-rce-exploit-det-e1c0c43d",
-        "title": "CVE-2026-103849: Magento BlockStrap RCE Exploit Detected",
-        "summary": "Sansec reports a CVSS 10.0 unauthenticated remote code execution flaw in Magento’s BlockStrap component (CVE-2026-103849). The vulnerability allows attackers to inject directives and execute arbitrary code on Magento stores. Immediate patching and disabling of BlockStrap is recommended to prevent exploitation.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "CyberNews AI",
-        "sourceUrl": "https://cybernewsai.com/blog/cve-2026-103849-magento-blockstrap-rce-patch-guide",
-        "publishedAt": "2026-10-17T01:40:55.000Z",
-        "cves": []
-      },
-      {
-        "slug": "cve-2026-102764-beyondtrust-zero-day-rce-exploited-5cd58342",
-        "title": "CVE-2026-102764: BeyondTrust Zero-Day RCE Exploited by Google",
-        "summary": "Google exposed the BeyondTrust zero‑day CVE-2026-102764, used by attackers with SAWFLY and BARECLAW backdoors. The flaw allows remote code execution on BeyondTrust products. Detection involves monitoring for unusual network activity, and patching requires applying the vendor’s latest update.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "CyberNews AI",
-        "sourceUrl": "https://cybernewsai.com/blog/cve-2026-102764-beyondtrust-armory-castle-zero-day-patch",
-        "publishedAt": "2026-10-16T23:17:14.000Z",
-        "cves": []
-      },
-      {
-        "slug": "f5-and-juniper-networks-issue-patches-for-critical-38ff031d",
-        "title": "F5 and Juniper Networks Issue Patches for Critical Vulnerabilities",
-        "summary": "F5 and Juniper Networks have released patches for critical security flaws that could allow attackers to execute remote code and seize full control of affected devices. The vulnerabilities pose a high risk of device takeover, necessitating immediate application of the vendor‑issued updates to protect network infrastructure.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/f5-juniper-networks-patch-critical-vulnerabilities/",
-        "publishedAt": "2026-10-16T09:54:34.000Z",
-        "cves": []
-      },
-      {
-        "slug": "j4care-dcm4che-vulnerabilities-enable-medical-imag-6726166a",
-        "title": "J4Care dcm4che Vulnerabilities Enable Medical Image Deletion and Data Disclosure",
-        "summary": "Multiple CVE-2026-xxxx vulnerabilities in J4Care dcm4che versions 5.35.1 and 4 allow attackers to delete medical images, disclose patient data, inject forged studies, reassign records, overwrite files, and cause denial of service. CVSS score 9.1 indicates critical impact on healthcare infrastructure.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "CISA",
-        "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-288-02",
-        "publishedAt": "2026-10-15T12:00:00.000Z",
-        "cves": []
-      },
-      {
-        "slug": "langflow-s-critical-authenticated-rce-flaw-targete-ae239621",
-        "title": "Langflow's Critical Authenticated RCE Flaw Targeted in 1,423 Honeypot Exploit Attempts",
-        "summary": "Langflow, an open‑source AI application platform, has a critical authenticated remote code execution flaw identified as CVE-2026-105740 with a CVSS score of 9.9. Threat actors have launched 1,423 honeypot exploit attempts targeting this vulnerability, allowing attackers to execute arbitrary code on authenticated accounts.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/10/langflows-critical-authenticated-rce.html",
-        "publishedAt": "2026-10-15T07:07:05.000Z",
-        "cves": []
-      }
-    ],
+    "allCriticalBriefs": [],
     "watchlistCves": [],
     "narrative": {
       "introParagraph": "Week 42 was an exceptionally busy threat cycle, marked by 9 CISA KEV zero-day directives and active exploitation campaigns targeting Ivanti, Microsoft and Ahsay infrastructure.",
@@ -3416,7 +1974,8 @@
           "vendor": "Ivanti",
           "product": "Connect Secure",
           "vendorProduct": "Ivanti Connect Secure",
-          "flawImpact": "Ivanti Connect Secure contains an authentication bypass by spoofing vulnerability that allows a remote",
+          "vulnType": "authentication bypass by spoofing vulnerability",
+          "flawImpact": "authentication bypass by spoofing vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-10-16",
           "isOverdue": true,
           "ransomware": false
@@ -3427,7 +1986,8 @@
           "vendor": "Microsoft",
           "product": "Windows",
           "vendorProduct": "Microsoft Windows",
-          "flawImpact": "command injection vulnerability that allows an unauthorized attacker to bypass a security feature over a network",
+          "vulnType": "command injection vulnerability",
+          "flawImpact": "command injection vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
           "dueDate": "2026-10-16",
           "isOverdue": true,
           "ransomware": false
@@ -3437,8 +1997,9 @@
           "slug": "cve-2026-105134",
           "vendor": "Ahsay",
           "product": "AhsayCBS",
-          "vendorProduct": "Ahsay AhsayCBS",
-          "flawImpact": "execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers",
+          "vendorProduct": "AhsayCBS",
+          "vulnType": "command injection vulnerability",
+          "flawImpact": "command injection vulnerability allowing attackers to execute operating system commands via manipulation of the random parameter in the Replication",
           "dueDate": "2026-10-17",
           "isOverdue": true,
           "ransomware": false
@@ -3449,7 +2010,8 @@
           "vendor": "Cisco",
           "product": "Secure Email Gateway",
           "vendorProduct": "Cisco Secure Email Gateway",
-          "flawImpact": "relative path traversal vulnerability that could allow an unauthenticated, remote attacker to write arbitrary files on the underlying operating system",
+          "vulnType": "relative path traversal vulnerability",
+          "flawImpact": "relative path traversal vulnerability allowing attackers to unauthenticated, remote attacker to write arbitrary files on the underlying operating",
           "dueDate": "2026-10-17",
           "isOverdue": true,
           "ransomware": false
@@ -3459,63 +2021,64 @@
           "slug": "cve-2026-105133",
           "vendor": "Ahsay",
           "product": "AhsayCBS",
-          "vendorProduct": "Ahsay AhsayCBS",
-          "flawImpact": "bypass authentication via manipulation of the random parameter in the API component’s checkSysPwd function",
+          "vendorProduct": "AhsayCBS",
+          "vulnType": "improper authentication vulnerability",
+          "flawImpact": "improper authentication vulnerability allowing attackers to bypass authentication via manipulation of the random parameter in the API component’s",
           "dueDate": "2026-10-17",
           "isOverdue": true,
           "ransomware": false
         }
       ],
-      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
-      "newsHeading": "On the News Front: Breaches & Incident Reports",
-      "newsLeadSentence": "Supply chain tampering, active data breaches, and enterprise infrastructure intrusions dominated reporting across security newsrooms this week.",
-      "newsItems": [
+      "remainingKevGroups": [
         {
-          "title": "CVE-2026-103849: Magento BlockStrap RCE Exploit Detected",
-          "slug": "cve-2026-103849-magento-blockstrap-rce-exploit-det-e1c0c43d",
-          "category": "CVE",
-          "source": "CyberNews AI",
-          "summary": "Sansec reports a CVSS 10.0 unauthenticated remote code execution flaw in Magento’s BlockStrap component (CVE-2026-103849)"
+          "vendor": "Palo Alto Networks",
+          "items": [
+            {
+              "cve": "CVE-2026-0322",
+              "slug": "cve-2026-0322",
+              "product": "PAN-OS"
+            }
+          ]
         },
         {
-          "title": "CVE-2026-102764: BeyondTrust Zero-Day RCE Exploited by Google",
-          "slug": "cve-2026-102764-beyondtrust-zero-day-rce-exploited-5cd58342",
-          "category": "CVE",
-          "source": "CyberNews AI",
-          "summary": "Google exposed the BeyondTrust zero‑day CVE-2026-102764, used by attackers with SAWFLY and BARECLAW backdoors"
+          "vendor": "Atlassian",
+          "items": [
+            {
+              "cve": "CVE-2026-21589",
+              "slug": "cve-2026-21589",
+              "product": "Multiple Products"
+            }
+          ]
         },
         {
-          "title": "F5 and Juniper Networks Issue Patches for Critical Vulnerabilities",
-          "slug": "f5-and-juniper-networks-issue-patches-for-critical-38ff031d",
-          "category": "Vulnerability",
-          "source": "SecurityWeek",
-          "summary": "F5 and Juniper Networks have released patches for critical security flaws that could allow attackers to execute remote code and seize full control of affected devices"
+          "vendor": "BeyondTrust",
+          "items": [
+            {
+              "cve": "CVE-2026-102764",
+              "slug": "cve-2026-102764",
+              "product": "Remote Support"
+            }
+          ]
         },
         {
-          "title": "J4Care dcm4che Vulnerabilities Enable Medical Image Deletion and Data Disclosure",
-          "slug": "j4care-dcm4che-vulnerabilities-enable-medical-imag-6726166a",
-          "category": "Vulnerability",
-          "source": "CISA",
-          "summary": "Multiple CVE-2026-xxxx vulnerabilities in J4Care dcm4che versions 5.35.1 and 4 allow attackers to delete medical images, disclose patient data, inject forged studies, reassign records, overwrite files, and cause denial of service"
-        },
-        {
-          "title": "Langflow's Critical Authenticated RCE Flaw Targeted in 1,423 Honeypot Exploit Attempts",
-          "slug": "langflow-s-critical-authenticated-rce-flaw-targete-ae239621",
-          "category": "CVE",
-          "source": "The Hacker News",
-          "summary": "Langflow, an open‑source AI application platform, has a critical authenticated remote code execution flaw identified as CVE-2026-105740 with a CVSS score of 9.9"
+          "vendor": "Fortinet",
+          "items": [
+            {
+              "cve": "CVE-2025-61624",
+              "slug": "cve-2025-61624",
+              "product": "Multiple Products"
+            }
+          ]
         }
       ],
+      "remainingKevSummary": "CISA also mandated urgent remediation for 4 additional zero-day flaws added to the KEV catalog this week across Palo Alto Networks ([CVE-2026-0322](https://secubuzz.com/advisories/cve-2026-0322)); Atlassian ([CVE-2026-21589](https://secubuzz.com/advisories/cve-2026-21589)); BeyondTrust ([CVE-2026-102764](https://secubuzz.com/advisories/cve-2026-102764)); Fortinet ([CVE-2025-61624](https://secubuzz.com/advisories/cve-2025-61624)).",
+      "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
+      "newsHeading": "On the News Front: Breaches & Incident Reports",
+      "newsLeadSentence": "On the news front, no major enterprise breaches or widespread incident campaigns were reported during this window.",
+      "newsItems": [],
       "vendorHeading": "Enterprise Patch Notes & Vendor Outages",
       "vendorParagraph": "No critical out-of-band enterprise vendor security bulletins or major vendor outages were recorded during this 7-day period.",
-      "outageItems": [
-        {
-          "title": "Yandex Outage: Malicious Bots Migrate Instead of Going Dark",
-          "slug": "yandex-outage-malicious-bots-migrate-instead-of-go-6b6c7494",
-          "source": "Cloudflare Security",
-          "summary": "When Yandex data centers experienced strikes, search crawling stopped, but Cloudflare data showed that malicious bots simply moved to other networks"
-        }
-      ]
+      "outageItems": []
     }
   },
   "2026-W41": {
@@ -3531,7 +2094,7 @@
     },
     "kpis": {
       "newKevCount": 5,
-      "criticalCount": 4,
+      "criticalCount": 0,
       "vendorPsirtCount": 0,
       "corroboratedCount": 0,
       "ransomwareKevCount": 0
@@ -3665,52 +2228,7 @@
     ],
     "corroboratedIncidents": [],
     "vendorGroups": [],
-    "allCriticalBriefs": [
-      {
-        "slug": "grid-protection-alliance-openpdc-and-openhistorian-85eeb0d2",
-        "title": "Grid Protection Alliance openPDC and openHistorian Vulnerable to CVE-2026-100730 Deserialization Exploit",
-        "summary": "The openPDC and openHistorian Docker images are affected by CVE-2026-100730, a deserialization flaw that allows attackers to execute arbitrary code. The vulnerability also includes missing authentication, SSRF, hard‑coded credentials, and unsafe reflection. Affected systems can be compromised without authentication on non‑Windows environments, posing a critical risk to energy infrastructure.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "CISA",
-        "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-281-02",
-        "publishedAt": "2026-10-08T12:00:00.000Z",
-        "cves": []
-      },
-      {
-        "slug": "savannah-lwip-smtp-client-buffer-overflow-vulnerab-de78165b",
-        "title": "Savannah lwIP SMTP Client Buffer Overflow Vulnerability CVE-2026-15340",
-        "summary": "A buffer overflow in Savannah lwIP SMTP client 2.2.1 (CVE-2026-15340) allows remote code execution, potentially crashing devices. The flaw occurs when the client does not check input size, enabling attackers to trigger a classic buffer overflow. A patch has been released to fix the issue.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "CISA",
-        "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-279-02",
-        "publishedAt": "2026-10-06T12:00:00.000Z",
-        "cves": []
-      },
-      {
-        "slug": "dell-system-update-vulnerability-cve-2026-86360-en-23fbd706",
-        "title": "Dell System Update Vulnerability (CVE-2026-86360) Enables Root Privileges",
-        "summary": "Dell System Update (DSU) versions prior to 2.3.0.0 contain CVE-2026-86360, a path traversal flaw with a CVSS score of 9.6. An unauthenticated remote attacker can exploit it to execute arbitrary code with root privileges on Dell PowerEdge servers. Dell urges immediate patching.",
-        "category": "CVE",
-        "severity": "CRITICAL",
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/10/06/dell-system-update-vulnerability-cve-2026-86360/",
-        "publishedAt": "2026-10-06T10:44:41.000Z",
-        "cves": []
-      },
-      {
-        "slug": "citrix-urges-immediate-patch-for-netscaler-rce-vul-69a63193",
-        "title": "Citrix Urges Immediate Patch for NetScaler RCE Vulnerability",
-        "summary": "Citrix warned that a critical, unauthenticated remote code execution flaw exists in NetScaler ADC and Gateway appliances. Administrators must apply the vendor’s patch immediately to prevent exploitation of the vulnerability.",
-        "category": "Vulnerability",
-        "severity": "CRITICAL",
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/citrix-warns-admins-to-patch-new-netscaler-rce-flaw-immediately/",
-        "publishedAt": "2026-10-09T08:27:42.000Z",
-        "cves": []
-      }
-    ],
+    "allCriticalBriefs": [],
     "watchlistCves": [],
     "narrative": {
       "introParagraph": "Week 41 saw heightened threat activity, driven by 5 new federal zero-day mandates affecting ISC, Apache and Strapi and multiple high-severity disclosures.",
@@ -3723,7 +2241,8 @@
           "vendor": "ISC",
           "product": "BIND",
           "vendorProduct": "ISC BIND",
-          "flawImpact": "data processing errors vulnerability that could allow remote attackers to cause a denial of service via TKEY queries",
+          "vulnType": "data processing errors vulnerability",
+          "flawImpact": "data processing errors vulnerability allowing attackers to s to cause a denial of service via TKEY",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
@@ -3734,7 +2253,8 @@
           "vendor": "Apache",
           "product": "Struts",
           "vendorProduct": "Apache Struts",
-          "flawImpact": "command injection vulnerability that could allow remote attackers to execute arbitrary code via method:prefix when Dynamic Method Invocation is enabled",
+          "vulnType": "command injection vulnerability",
+          "flawImpact": "command injection vulnerability allowing attackers to s to execute arbitrary code via method:prefix when Dynamic Method Invocation is",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
@@ -3744,8 +2264,9 @@
           "slug": "cve-2023-22894",
           "vendor": "Strapi",
           "product": "Strapi",
-          "vendorProduct": "Strapi Strapi",
-          "flawImpact": "cleartext storage of sensitive information vulnerability that could allow attackers with access to the admin panel to discover sensitive user details via the query filter",
+          "vendorProduct": "Strapi",
+          "vulnType": "cleartext storage of sensitive information vulnerability",
+          "flawImpact": "cleartext storage of sensitive information vulnerability allowing attackers to s with access to the admin panel to discover sensitive user details via the query",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
@@ -3756,7 +2277,8 @@
           "vendor": "ONLYOFFICE",
           "product": "Docs",
           "vendorProduct": "ONLYOFFICE Docs",
-          "flawImpact": "path traversal vulnerability that can occur when JWT is used, via a /",
+          "vulnType": "path traversal vulnerability",
+          "flawImpact": "path traversal vulnerability allowing attackers to for remote code",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
@@ -3766,56 +2288,23 @@
           "slug": "cve-2015-3306",
           "vendor": "ProFTPD",
           "product": "ProFTPD",
-          "vendorProduct": "ProFTPD ProFTPD",
-          "flawImpact": "ProFTPD contains an improper access control vulnerability that could allow remote attackers to read and write",
+          "vendorProduct": "ProFTPD",
+          "vulnType": "improper access control vulnerability",
+          "flawImpact": "improper access control vulnerability allowing attackers to s to read and write to arbitrary files via the site cpfr and site cpto",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
         }
       ],
+      "remainingKevGroups": [],
+      "remainingKevSummary": "",
       "cveAdvice": "Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.",
       "newsHeading": "On the News Front: Breaches & Incident Reports",
-      "newsLeadSentence": "Supply chain tampering, active data breaches, and enterprise infrastructure intrusions dominated reporting across security newsrooms this week.",
-      "newsItems": [
-        {
-          "title": "Grid Protection Alliance openPDC and openHistorian Vulnerable to CVE-2026-100730 Deserialization Exploit",
-          "slug": "grid-protection-alliance-openpdc-and-openhistorian-85eeb0d2",
-          "category": "CVE",
-          "source": "CISA",
-          "summary": "The openPDC and openHistorian Docker images are affected by CVE-2026-100730, a deserialization flaw that allows attackers to execute arbitrary code"
-        },
-        {
-          "title": "Savannah lwIP SMTP Client Buffer Overflow Vulnerability CVE-2026-15340",
-          "slug": "savannah-lwip-smtp-client-buffer-overflow-vulnerab-de78165b",
-          "category": "CVE",
-          "source": "CISA",
-          "summary": "A buffer overflow in Savannah lwIP SMTP client 2.2.1 (CVE-2026-15340) allows remote code execution, potentially crashing devices"
-        },
-        {
-          "title": "Dell System Update Vulnerability (CVE-2026-86360) Enables Root Privileges",
-          "slug": "dell-system-update-vulnerability-cve-2026-86360-en-23fbd706",
-          "category": "CVE",
-          "source": "Help Net Security",
-          "summary": "Dell System Update (DSU) versions prior to 2.3.0.0 contain CVE-2026-86360, a path traversal flaw with a CVSS score of 9.6"
-        },
-        {
-          "title": "Citrix Urges Immediate Patch for NetScaler RCE Vulnerability",
-          "slug": "citrix-urges-immediate-patch-for-netscaler-rce-vul-69a63193",
-          "category": "Vulnerability",
-          "source": "BleepingComputer",
-          "summary": "Citrix warned that a critical, unauthenticated remote code execution flaw exists in NetScaler ADC and Gateway appliances"
-        }
-      ],
+      "newsLeadSentence": "On the news front, no major enterprise breaches or widespread incident campaigns were reported during this window.",
+      "newsItems": [],
       "vendorHeading": "Enterprise Patch Notes & Vendor Outages",
       "vendorParagraph": "No critical out-of-band enterprise vendor security bulletins or major vendor outages were recorded during this 7-day period.",
-      "outageItems": [
-        {
-          "title": "Cloudflare Radar Redesign Enhances Accessibility for Non-Technical Users",
-          "slug": "cloudflare-radar-redesign-enhances-accessibility-f-92079e80",
-          "source": "Cloudflare Security",
-          "summary": "Cloudflare has updated its Radar platform, adding an interactive map and standardized components to present real‑time global traffic and outage data"
-        }
-      ]
+      "outageItems": []
     }
   }
 }

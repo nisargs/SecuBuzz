@@ -25,7 +25,7 @@ export function NewsArticle() {
   const [archivedBrief, setArchivedBrief] = useState<any | null>(null);
   const [archiveLoading, setArchiveLoading] = useState(false);
 
-  // Match current slug or alias from deduplicated stories (exact matching to eliminate hash collisions)
+  // Match current slug, alias, or trimmed root prefix (resilient to hash variations and truncation)
   const briefFromFeed = news.find((b) => {
     if (!slug) return false;
     const target = slug.toLowerCase();
@@ -36,6 +36,21 @@ export function NewsArticle() {
 
     const base = b.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 50).replace(/^-+|-+$/g, '');
     if (base && target === base) return true;
+
+    // Resilient prefix matching: strip trailing 6-8 character hex hash and single trailing character stubs
+    const targetClean = target.replace(/-[a-f0-9]{6,8}$/, '').replace(/-[a-z0-9]$/, '').replace(/-+$/, '');
+    const sClean = s.replace(/-[a-f0-9]{6,8}$/, '').replace(/-[a-z0-9]$/, '').replace(/-+$/, '');
+    const baseClean = base.replace(/-[a-z0-9]$/, '').replace(/-+$/, '');
+
+    if (targetClean && targetClean.length >= 20) {
+      if (sClean && (targetClean === sClean || sClean.startsWith(targetClean) || targetClean.startsWith(sClean))) {
+        return true;
+      }
+      if (baseClean && (targetClean === baseClean || baseClean.startsWith(targetClean) || targetClean.startsWith(baseClean))) {
+        return true;
+      }
+    }
+
     return false;
   });
 

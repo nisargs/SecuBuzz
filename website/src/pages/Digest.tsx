@@ -99,18 +99,18 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
               >
                 {cveItems[0].cve}
               </Link>{' '}
-              in <strong className="text-ink">{cveItems[0].vendorProduct}</strong>, where attackers can exploit {cveItems[0].flawImpact}, and{' '}
+              in <strong className="text-ink">{cveItems[0].vendorProduct}</strong> ({cveItems[0].flawImpact}), and{' '}
               <Link
                 to={`/advisories/${cveItems[1].slug}`}
                 className="font-mono font-bold text-accent hover:underline"
               >
                 {cveItems[1].cve}
               </Link>{' '}
-              in <strong className="text-ink">{cveItems[1].vendorProduct}</strong>, which allows {cveItems[1].flawImpact}.
+              in <strong className="text-ink">{cveItems[1].vendorProduct}</strong> ({cveItems[1].flawImpact}).
               {cveItems[0].dueDate === cveItems[1].dueDate ? (
                 <> Both carry federal compliance deadlines of {cveItems[0].dueDate}{cveItems[0].isOverdue ? ' (now overdue)' : ''}.</>
               ) : (
-                <> Federal compliance deadlines are {cveItems[0].dueDate} and {cveItems[1].dueDate} respectively.</>
+                <> Federal compliance deadlines are {cveItems[0].dueDate}{cveItems[0].isOverdue ? ' (overdue)' : ''} and {cveItems[1].dueDate}{cveItems[1].isOverdue ? ' (overdue)' : ''} respectively.</>
               )}
             </p>
 
@@ -123,7 +123,13 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
                 >
                   {cveItems[2].cve}
                 </Link>{' '}
-                affecting <strong className="text-ink">{cveItems[2].vendorProduct}</strong> before the {cveItems[2].dueDate} deadline to mitigate {cveItems[2].flawImpact}.
+                affecting <strong className="text-ink">{cveItems[2].vendorProduct}</strong>{' '}
+                {cveItems[2].isOverdue ? (
+                  <>against the {cveItems[2].dueDate} federal compliance deadline (now overdue)</>
+                ) : (
+                  <>before the {cveItems[2].dueDate} deadline</>
+                )}{' '}
+                to address {cveItems[2].vulnType}.
                 {cveItems.length > 3 && (
                   <>
                     {' '}Other newly listed targets under active surveillance include{' '}
@@ -135,13 +141,41 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
                         >
                           {item.cve}
                         </Link>{' '}
-                        in <strong className="text-ink">{item.vendorProduct}</strong>
+                        in <strong className="text-ink">{item.vendorProduct}</strong> ({item.flawImpact})
                         {idx < arr.length - 1 ? ' and ' : ''}
                       </React.Fragment>
                     ))}.
                   </>
                 )}{' '}
                 Make sure to audit your external exposure and patch vulnerable appliances immediately.
+              </p>
+            )}
+
+            {narrative.remainingKevGroups && narrative.remainingKevGroups.length > 0 && (
+              <p className="text-[15px] leading-relaxed text-muted mb-4">
+                CISA also mandated urgent remediation for{' '}
+                <strong className="text-ink font-semibold">
+                  {narrative.remainingKevGroups.reduce((sum, g) => sum + g.items.length, 0)} additional zero-day flaws
+                </strong>{' '}
+                added to the KEV catalog this week across{' '}
+                {narrative.remainingKevGroups.map((g, gIdx, gArr) => (
+                  <React.Fragment key={g.vendor}>
+                    <strong className="text-ink">{g.vendor}</strong> (
+                    {g.items.length > 1 ? `${g.items.length} flaws: ` : ''}
+                    {g.items.map((it, itIdx, itArr) => (
+                      <React.Fragment key={it.cve}>
+                        <Link
+                          to={`/advisories/${it.slug}`}
+                          className="font-mono font-bold text-accent hover:underline"
+                        >
+                          {it.cve}
+                        </Link>
+                        {itIdx < itArr.length - 1 ? ', ' : ''}
+                      </React.Fragment>
+                    ))}
+                    ){gIdx < gArr.length - 1 ? '; ' : ''}
+                  </React.Fragment>
+                ))}.
               </p>
             )}
           </>
@@ -154,7 +188,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
             >
               {cveItems[0].cve}
             </Link>{' '}
-            in <strong className="text-ink">{cveItems[0].vendorProduct}</strong> to the Known Exploited Vulnerabilities catalog, where attackers can exploit {cveItems[0].flawImpact}. Compliance deadline: {cveItems[0].dueDate}. Make sure to audit your external exposure and patch vulnerable appliances immediately.
+            in <strong className="text-ink">{cveItems[0].vendorProduct}</strong> to the Known Exploited Vulnerabilities catalog ({cveItems[0].flawImpact}). Compliance deadline: {cveItems[0].dueDate}{cveItems[0].isOverdue ? ' (now overdue)' : ''}. Make sure to audit your external exposure and patch vulnerable appliances immediately.
           </p>
         ) : (
           <p className="text-[15px] leading-relaxed text-muted mb-4">

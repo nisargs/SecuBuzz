@@ -2203,6 +2203,8 @@ export default {
 
         // 1. Check in-memory / active feed
         const articles = await getArticles();
+        const reqClean = reqSlug.replace(/-[a-f0-9]{6,8}$/, '').replace(/-[a-z0-9]$/, '').replace(/-+$/, '');
+
         const inFeed = articles.find(a => {
           const headline = a.headline || a.title || '';
           const articleId = a.id || a.sourceUrl || a.url || headline;
@@ -2210,7 +2212,15 @@ export default {
           if (artSlug === reqSlug) return true;
           if (a.aliases && a.aliases.some((al: string) => al.toLowerCase() === reqSlug)) return true;
           const base = headline.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 50).replace(/^-+|-+$/g, '');
-          return base && reqSlug === base;
+          if (base && reqSlug === base) return true;
+
+          const artClean = artSlug.replace(/-[a-f0-9]{6,8}$/, '').replace(/-[a-z0-9]$/, '').replace(/-+$/, '');
+          const baseClean = base.replace(/-[a-z0-9]$/, '').replace(/-+$/, '');
+          if (reqClean && reqClean.length >= 20) {
+            if (artClean && (reqClean === artClean || artClean.startsWith(reqClean) || reqClean.startsWith(artClean))) return true;
+            if (baseClean && (reqClean === baseClean || baseClean.startsWith(reqClean) || reqClean.startsWith(baseClean))) return true;
+          }
+          return false;
         });
 
         if (inFeed) {
@@ -2232,7 +2242,7 @@ export default {
              LIMIT 1;`
           ).bind(reqSlug).first<any>();
 
-          // Fallback only if primary key missed: check aliases (0 D1 table scan)
+          // Fallback 1: check aliases (0 D1 table scan)
           if (!row) {
             row = await env.DB.prepare(
               `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
@@ -2240,6 +2250,16 @@ export default {
                WHERE aliases_json LIKE ?
                LIMIT 1;`
             ).bind(`%"${reqSlug}"%`).first<any>();
+          }
+
+          // Fallback 2: prefix match for slug variations
+          if (!row && reqClean && reqClean.length >= 20) {
+            row = await env.DB.prepare(
+              `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
+               FROM articles
+               WHERE slug LIKE ?
+               LIMIT 1;`
+            ).bind(`${reqClean}%`).first<any>();
           }
 
           if (row) {

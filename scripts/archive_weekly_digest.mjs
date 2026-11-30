@@ -106,16 +106,46 @@ function getVendorFromSource(source) {
   return source.replace(/ (PSIRT|Security|MSRC|CERT)$/i, '').trim();
 }
 
-function cleanVulnerabilityImpact(desc) {
-  if (!desc) return 'arbitrary code execution';
-  const clean = desc.replace(/\s+/g, ' ');
-  const match = clean.match(/allows an? (?:unauthenticated )?(?:remote )?attacker to ([^.]+)/i);
-  if (match && match[1]) return match[1].trim();
-  const match2 = clean.match(/could allow an? (?:remote )?attacker to ([^.]+)/i);
-  if (match2 && match2[1]) return match2[1].trim();
-  const match3 = clean.match(/contains a ([^.]+)/i);
-  if (match3 && match3[1]) return match3[1].trim();
-  return clean.slice(0, 110).replace(/\s+\S*$/, '');
+function getCleanVendorProduct(vendor = '', product = '') {
+  const v = (vendor || '').trim();
+  const p = (product || '').trim();
+  if (!v) return p || 'Enterprise Infrastructure';
+  if (!p) return v;
+  if (p.toLowerCase().startsWith(v.toLowerCase())) return p;
+  return `${v} ${p}`;
+}
+
+function cleanFlawDescription(desc = '') {
+  let clean = (desc || '').replace(/\s+/g, ' ').trim();
+  clean = clean.replace(/^[A-Za-z0-9\s()\-–—.,]+?\s+contains an?\s+/i, '');
+  clean = clean.replace(/^(?:a|an)\s+/i, '');
+
+  let vulnType = 'security vulnerability';
+  const typeMatch = clean.match(/^([A-Za-z0-9\s\-_/]+?\b(?:vulnerability|flaw|weakness|condition)\b)/i);
+  if (typeMatch) {
+    vulnType = typeMatch[1].trim();
+  } else if (/command injection/i.test(clean)) {
+    vulnType = 'OS command injection vulnerability';
+  } else if (/path traversal/i.test(clean)) {
+    vulnType = 'path traversal vulnerability';
+  } else if (/remote code execution|RCE/i.test(clean)) {
+    vulnType = 'remote code execution vulnerability';
+  } else if (/cross-site scripting|XSS/i.test(clean)) {
+    vulnType = 'cross-site scripting vulnerability';
+  } else if (/deserialization/i.test(clean)) {
+    vulnType = 'deserialization flaw';
+  } else if (/authentication bypass|improper authentication/i.test(clean)) {
+    vulnType = 'authentication bypass flaw';
+  }
+
+  let impact = 'gain unauthorized access or execute arbitrary commands';
+  const impactMatch = clean.match(/(?:which|that)?\s*(?:could|may|can)?\s*allow\s+(?:an?\s+)?(?:unauthenticated\s+)?(?:remote\s+)?(?:admin(?:istrator)?\s+)?(?:attacker|attackers|user|users|admin|administrators)?\s*(?:to\s+)?([^.]+)/i);
+  if (impactMatch && impactMatch[1]) {
+    impact = impactMatch[1].trim().replace(/^to\s+/i, '');
+    impact = impact.slice(0, 95).replace(/\s+\S*$/, '');
+  }
+
+  return { vulnType, impact };
 }
 
 function cleanBriefSummary(summary) {
@@ -165,7 +195,9 @@ function formatRangeLabel(start, end, weekNumber, year) {
 
   return {
     label: `Week ${weekNumber} · ${dateSpan}`,
-    shortLabel: `Week ${weekNumber} (${sMonth} ${sDay}–${eDay})`,
+    shortLabel: sMonth === eMonth
+      ? `Week ${weekNumber} (${sMonth} ${sDay}–${eDay})`
+      : `Week ${weekNumber} (${sMonth} ${sDay} – ${eMonth} ${eDay})`,
   };
 }
 
@@ -232,18 +264,48 @@ function buildWeeklyDigest(targetPeriod, news, advisories) {
   const cveItems = cisaKevs.slice(0, 5).map((k) => {
     const dueTime = Date.parse(`${k.dueDate}T00:00:00Z`);
     const isOverdue = !isNaN(dueTime) && dueTime < Date.now();
+    const { vulnType, impact } = cleanFlawDescription(k.description || k.name || '');
     return {
       cve: k.cve,
       slug: k.slug,
       vendor: k.vendor,
       product: k.product,
-      vendorProduct: `${k.vendor} ${k.product}`.trim(),
-      flawImpact: cleanVulnerabilityImpact(k.description || k.name || ''),
+      vendorProduct: getCleanVendorProduct(k.vendor, k.product),
+      vulnType,
+      flawImpact: `${vulnType} allowing attackers to ${impact}`,
       dueDate: k.dueDate || 'Immediate',
       isOverdue,
       ransomware: k.ransomware,
     };
   });
+
+  let remainingKevGroups = [];
+  let remainingKevSummary = '';
+  if (cisaKevs.length > 5) {
+    const remaining = cisaKevs.slice(5);
+    const byVendor = new Map();
+    for (const r of remaining) {
+      const v = r.vendor || 'Enterprise Vendor';
+      if (!byVendor.has(v)) byVendor.set(v, []);
+      byVendor.get(v).push({
+        cve: r.cve,
+        slug: r.slug,
+        product: r.product,
+      });
+    }
+
+    remainingKevGroups = Array.from(byVendor.entries()).map(([vendor, items]) => ({
+      vendor,
+      items,
+    }));
+
+    const vendorSummaries = remainingKevGroups.map((g) => {
+      const links = g.items.map((it) => `[${it.cve}](https://secubuzz.com/advisories/${it.slug})`).join(', ');
+      return `${g.vendor} (${g.items.length > 1 ? `${g.items.length} flaws: ` : ''}${links})`;
+    });
+
+    remainingKevSummary = `CISA also mandated urgent remediation for ${remaining.length} additional zero-day flaw${remaining.length > 1 ? 's' : ''} added to the KEV catalog this week across ${vendorSummaries.join('; ')}.`;
+  }
 
   const cveAdvice = cisaKevs.length > 0
     ? 'Make sure to audit your external attack surface, isolate unpatched management interfaces, and apply vendor security updates immediately.'
@@ -303,7 +365,7 @@ function buildWeeklyDigest(targetPeriod, news, advisories) {
   let vendorParagraph = '';
   if (vendorGroups.length > 0) {
     const vendorSummaries = vendorGroups.slice(0, 4).map((vg) => {
-      const topTitle = vg.bulletins[0]?.title ? ` addressing ${vg.bulletins[0].title.toLowerCase()}` : '';
+      const topTitle = vg.bulletins[0]?.title ? ` addressing "${vg.bulletins[0].title}"` : '';
       return `${vg.vendor} (${vg.bulletins.length} bulletin${vg.bulletins.length > 1 ? 's' : ''}${topTitle})`;
     });
     vendorParagraph = `On the vendor front, several major infrastructure providers rolled out scheduled security advisories, including ${vendorSummaries.join(', ')}. Enterprise vendor status radars monitored real-time operational health and incident resolutions across cloud and identity providers.`;
@@ -313,10 +375,11 @@ function buildWeeklyDigest(targetPeriod, news, advisories) {
 
   const OUTAGE_REGEX = /\b(outage|outages|offline|downtime|service disruption|major disruption|system crash)\b/i;
   const VENDOR_TARGET_REGEX = /\b(microsoft|azure|m365|aws|amazon|cloudflare|google cloud|gcp|crowdstrike|okta|n-able|cisco|salesforce|github|atlassian|slack)\b/i;
+  const NON_CYBER_FILTER = /\b(economic factors|stock market|shares|revenue|quarterly earnings|ceo resignation|market cap|financial results)\b/i;
 
   const outageBriefs = weekBriefs.filter((b) => {
     const text = `${b.title} ${b.summary}`;
-    return OUTAGE_REGEX.test(text) && VENDOR_TARGET_REGEX.test(text);
+    return OUTAGE_REGEX.test(text) && VENDOR_TARGET_REGEX.test(text) && !NON_CYBER_FILTER.test(text);
   });
 
   const outageItems = outageBriefs.slice(0, 2).map((b) => ({
@@ -354,6 +417,8 @@ function buildWeeklyDigest(targetPeriod, news, advisories) {
       cveHeading,
       cveLeadSentence,
       cveItems,
+      remainingKevGroups,
+      remainingKevSummary,
       cveAdvice,
       newsHeading,
       newsLeadSentence,
