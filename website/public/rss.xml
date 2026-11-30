@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:49:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:45:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>React2Keys AI Campaign Steals 50,000 Credentials</title>
+      <link>https://secubuzz.com/news/react2keys-ai-campaign-steals-50-000-credentials-af1c978e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/react2keys-ai-campaign-steals-50-000-credentials-af1c978e</guid>
+      <description><![CDATA[The React2Keys campaign, powered by AI, harvested over 50,000 credentials from 19,000 hosts across 400 organizations. Attackers leveraged automated credential harvesting techniques, exploiting weak or reused passwords and phishing vectors, resulting in widespread credential compromise. Security teams should enforce multi-factor authentication, conduct credential hygiene reviews, and monitor for suspicious login patterns.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:39:54 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>ThreatBook Removes CyberStrikeAI After Abuse</title>
+      <link>https://secubuzz.com/news/threatbook-removes-cyberstrikeai-after-abuse-9e35c685</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/threatbook-removes-cyberstrikeai-after-abuse-9e35c685</guid>
+      <description><![CDATA[ThreatBook discontinued its open-source AI penetration-testing platform CyberStrikeAI after threat actors abused it to automate attacks. The platform’s automated exploitation features enabled attackers to scale credential-guessing and vulnerability scanning. ThreatBook removed CyberStrikeAI from GitHub and other open-source communities, advising users to avoid the deprecated version and monitor for related malicious activity.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:04:14 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Reclaimed for Public Good</title>
+      <link>https://secubuzz.com/news/ai-reclaimed-for-public-good-e4d181ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-reclaimed-for-public-good-e4d181ad</guid>
+      <description><![CDATA[The essay, part of a MIT Press round table, argues that AI should be harnessed to strengthen human agency and democracy, not undermine them. It cites Melvin Kranzberg's 1985 assertion that technology is neither good nor bad, emphasizing that outcomes depend on economic systems embedding AI. The author calls for designing AI affordances that promote democratic values and human agency.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:03:29 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Boston Scientific Data Breach Affects 177,789 Users</title>
+      <link>https://secubuzz.com/news/boston-scientific-data-breach-affects-177-789-user-083a1347</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/boston-scientific-data-breach-affects-177-789-user-083a1347</guid>
+      <description><![CDATA[Boston Scientific suffered a vishing-driven breach that exposed personal and medical data from its cloud business applications, affecting 177,789 individuals. Attackers exploited social-engineering phone calls to gain credentials and accessed sensitive records, resulting in widespread data compromise. The company activated incident response protocols, is investigating, and should enforce stricter authentication controls and employee training.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:00:12 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Quantum Computing Poses Encryption Risks</title>
+      <link>https://secubuzz.com/news/quantum-computing-poses-encryption-risks-56899b27</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quantum-computing-poses-encryption-risks-56899b27</guid>
+      <description><![CDATA[The article discusses how quantum computing, while offering significant benefits, also presents notable risks to current encryption schemes. It highlights the potential for quantum algorithms to break widely used cryptographic primitives, threatening data confidentiality and integrity. Security professionals should evaluate quantum-resistant algorithms and plan for a post-quantum transition, ensuring future resilience.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/">SecurityWeek</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Releases qt6-qtbase Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-qt6-qtbase-security-update-19cebec9</link>
@@ -26,6 +71,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases Critical MySQL 8.4 Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-mysql-8-4-update-70d2f2ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-mysql-8-4-update-70d2f2ed</guid>
+      <description><![CDATA[Red Hat issued a critical security update for the mysql:8.4 module on Enterprise Linux 9.8 Extended Update Support. The update fixes multiple high-severity vulnerabilities with CVSS scores of 9.0 or higher that could enable unauthenticated remote code execution or privilege escalation. Administrators should apply the RHSA-2026:104804 update immediately and verify that the mysql:8.4 package is upgraded to the patched version.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:29:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104804">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Skopeo Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-skopeo-update-cd42cd00</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-skopeo-update-cd42cd00</guid>
+      <description><![CDATA[Red Hat released an important security update for the skopeo container transfer tool on Enterprise Linux 10.2 Extended Update Support. The update addresses several vulnerabilities that could allow local privilege escalation or denial of service during container image transfer operations. Users should apply the RHSA-2026:104832 update promptly and verify that the skopeo package is upgraded to the patched version.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:29:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104832">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>The Com Group Leader Sentenced to 14.5 Years Imprisonment</title>
       <link>https://secubuzz.com/news/the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1</link>
       <guid isPermaLink="true">https://secubuzz.com/news/the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1</guid>
@@ -42,6 +105,24 @@
       <pubDate>Mon, 30 Nov 2026 11:21:29 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/">Cyber Security News</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Important Tomcat Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-tomcat-update-431c9dcf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-tomcat-update-431c9dcf</guid>
+      <description><![CDATA[Red Hat released an important Tomcat update for Enterprise Linux 10, addressing vulnerabilities that could allow remote attackers to gain elevated privileges. The flaws involve improper handling of request parameters, and CVSS base scores are available for each vulnerability. Red Hat released the patch in advisory 104827; administrators should apply it immediately and verify Tomcat restarts correctly.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:12:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104827">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical MySQL 8.4 Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-mysql-8-4-update-bd305901</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-mysql-8-4-update-bd305901</guid>
+      <description><![CDATA[Red Hat released a critical MySQL 8.4 update for Enterprise Linux 10.0 Extended Update Support, fixing vulnerabilities that could let remote attackers gain privileges. The flaws involve improper input validation in the query parser, with CVSS scores up to 9.1, and a public PoC demonstrates unauthenticated exploitation. Apply the patch from advisory 104811 immediately and verify MySQL restarts correctly.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:10:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104811">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Updates SQLite on RHEL 8.4</title>
@@ -375,87 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 02:43:55 GMT</pubDate>
       <source url="https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Podcast November 30, 2026</title>
-      <link>https://secubuzz.com/news/isc-stormcast-podcast-november-30-2026-d7ccdac3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-november-30-2026-d7ccdac3</guid>
-      <description><![CDATA[The ISC Stormcast podcast released its Monday episode on November 30, 2026, covering current threat landscape trends. The episode likely discusses emerging malware, APT activity, and defensive strategies, though specific topics are not detailed in the provided description. Listeners can access the full episode via the ISC website for in-depth analysis and threat intelligence updates.]]></description>
-      <pubDate>Mon, 30 Nov 2026 02:00:03 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33558">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PHP Obfuscator Tool Contains Backdoor</title>
-      <link>https://secubuzz.com/news/php-obfuscator-tool-contains-backdoor-6b853b40</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/php-obfuscator-tool-contains-backdoor-6b853b40</guid>
-      <description><![CDATA[A web-based PHP obfuscator, obfuscator.tools, was found to embed a backdoor enabling remote code execution. The injected payload permits unauthenticated attackers to run arbitrary PHP code, threatening any site that uses the tool. Security teams should stop using obfuscator.tools, scan for the backdoor signature, and switch to a trusted obfuscator; no patch exists.]]></description>
-      <pubDate>Sun, 29 Nov 2026 21:02:10 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33556">SANS Internet Storm Center</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Perception Counters ARTEX Attacks</title>
-      <link>https://secubuzz.com/news/microsoft-perception-counters-artex-attacks-3921886f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-perception-counters-artex-attacks-3921886f</guid>
-      <description><![CDATA[Microsoft Perception addresses ARTEX attacks that execute at machine speed. The tool converts a single threat article into automated exposure checks, detections, and prioritized fixes, enabling rapid response to the fast-moving ARTEX vector. Security teams should deploy Microsoft Perception to automate exposure assessments, detect ARTEX activity, and apply prioritized mitigations without manual intervention.]]></description>
-      <pubDate>Sun, 29 Nov 2026 18:15:41 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/">Microsoft Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>New Balance Japan Exposes 3.74M Customer Records via Third-Party Vendor Breach</title>
-      <link>https://secubuzz.com/news/new-balance-japan-exposes-3-74m-customer-records-v-6ed1aeff</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-balance-japan-exposes-3-74m-customer-records-v-6ed1aeff</guid>
-      <description><![CDATA[New Balance Japan exposed 3.74 million customer records, including personal identifiers and purchase histories, in a data breach. The breach resulted from compromised credentials of a third-party vendor, granting unauthorized access to KARTE’s data store without a disclosed CVE. New Balance issued a breach notice on November 26, urged customers to monitor accounts, and called for tighter third-party access controls.]]></description>
-      <pubDate>Sun, 29 Nov 2026 15:16:42 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Webz.io Offers Self-Service Dark Web APIs with Free Credits</title>
-      <link>https://secubuzz.com/news/webz-io-offers-self-service-dark-web-apis-with-fre-8f88abc9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/webz-io-offers-self-service-dark-web-apis-with-fre-8f88abc9</guid>
-      <description><![CDATA[Webz.io launched five self-service dark-web APIs that let teams search for breached accounts, stolen cookies, exposed keys, and underground discussions. The platform offers $5 free monthly credits and a pay-as-you-go model, allowing testing without upfront costs. Teams should integrate the APIs into threat-intelligence workflows, monitor returned data for credential exposure, and enforce data-classification controls.]]></description>
-      <pubDate>Sun, 29 Nov 2026 14:20:29 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>College Board SAT System Breached, Exposes Data, Triggers Resets</title>
-      <link>https://secubuzz.com/news/college-board-sat-system-breached-exposes-data-tri-172c5bd6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/college-board-sat-system-breached-exposes-data-tri-172c5bd6</guid>
-      <description><![CDATA[College Board’s SAT platform was breached, exposing user names and emails and enabling attackers to trigger password resets. The breach exploited unauthorized access to the account-creation subsystem, allowing unauthenticated reset requests; no exfiltration was reported. College Board temporarily suspended SAT registration and CSS Profile services over Thanksgiving weekend, applied a patch, and advised users to change passwords and monitor accounts.]]></description>
-      <pubDate>Sun, 29 Nov 2026 11:07:42 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/sat-provider-college-board-hacked/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>SANS 2026 Holiday Hack Challenge Opens</title>
-      <link>https://secubuzz.com/news/sans-2026-holiday-hack-challenge-opens-624591f6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sans-2026-holiday-hack-challenge-opens-624591f6</guid>
-      <description><![CDATA[SANS has launched the 2026 Holiday Hack Challenge titled 'The Pyramid on the Ice', inviting participants to solve themed security puzzles. The competition focuses on defensive and offensive techniques, encouraging teams to apply real-world skills in a holiday-themed environment. Registrations are open via the SANS website; participants should review the rules and submit solutions before the deadline.]]></description>
-      <pubDate>Sun, 29 Nov 2026 09:24:12 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33544">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>YARA-X Releases 1.24.0 and 1.25.0 Updates</title>
-      <link>https://secubuzz.com/news/yara-x-releases-1-24-0-and-1-25-0-updates-e6412b20</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/yara-x-releases-1-24-0-and-1-25-0-updates-e6412b20</guid>
-      <description><![CDATA[YARA-X has released versions 1.24.0 and 1.25.0, incorporating eight enhancements and fifteen bug fixes that improve rule parsing and performance. The updates address memory safety issues and resolve false-positive detections, but no new vulnerabilities were introduced. Users should upgrade to the latest releases via the YARA-X repository or package manager to benefit from the stability improvements.]]></description>
-      <pubDate>Sun, 29 Nov 2026 09:23:32 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33542">SANS Internet Storm Center</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Wireshark 4.6.10 Patch Addresses 39 Vulnerabilities</title>
-      <link>https://secubuzz.com/news/wireshark-4-6-10-patch-addresses-39-vulnerabilitie-dcdde5e8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wireshark-4-6-10-patch-addresses-39-vulnerabilitie-dcdde5e8</guid>
-      <description><![CDATA[Wireshark released version 4.6.10, fixing 39 security vulnerabilities and 14 bugs that could have enabled privilege escalation or application crashes. The patches address memory corruption and input validation flaws, none of which were publicly exploited before the release. Users should upgrade to 4.6.10 via the official Wireshark site or package manager to mitigate the identified weaknesses.]]></description>
-      <pubDate>Sun, 29 Nov 2026 09:21:14 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33540">SANS Internet Storm Center</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

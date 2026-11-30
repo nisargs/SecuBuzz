@@ -11,6 +11,97 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "react2keys-ai-campaign-steals-50-000-credentials-af1c978e",
+    "title": "React2Keys AI Campaign Steals 50,000 Credentials",
+    "summary": "The React2Keys campaign, powered by AI, harvested over 50,000 credentials from 19,000 hosts across 400 organizations. Attackers leveraged automated credential harvesting techniques, exploiting weak or reused passwords and phishing vectors, resulting in widespread credential compromise. Security teams should enforce multi-factor authentication, conduct credential hygiene reviews, and monitor for suspicious login patterns.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "publishedAt": "2026-11-30T12:39:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "react2keys-ai-campaign-steals-50-000-credentials",
+      "article-af1c978e",
+      "af1c978e",
+      "react2keys-ai-campaign-steals-50-000-credentials-3375f4"
+    ]
+  },
+  {
+    "slug": "threatbook-removes-cyberstrikeai-after-abuse-9e35c685",
+    "title": "ThreatBook Removes CyberStrikeAI After Abuse",
+    "summary": "ThreatBook discontinued its open-source AI penetration-testing platform CyberStrikeAI after threat actors abused it to automate attacks. The platform’s automated exploitation features enabled attackers to scale credential-guessing and vulnerability scanning. ThreatBook removed CyberStrikeAI from GitHub and other open-source communities, advising users to avoid the deprecated version and monitor for related malicious activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "publishedAt": "2026-11-30T12:04:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "threatbook-removes-cyberstrikeai-after-abuse",
+      "article-9e35c685",
+      "9e35c685",
+      "threatbook-removes-cyberstrikeai-after-abuse-618efd"
+    ]
+  },
+  {
+    "slug": "ai-reclaimed-for-public-good-e4d181ad",
+    "title": "AI Reclaimed for Public Good",
+    "summary": "The essay, part of a MIT Press round table, argues that AI should be harnessed to strengthen human agency and democracy, not undermine them. It cites Melvin Kranzberg's 1985 assertion that technology is neither good nor bad, emphasizing that outcomes depend on economic systems embedding AI. The author calls for designing AI affordances that promote democratic values and human agency.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+    "publishedAt": "2026-11-30T12:03:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-reclaimed-for-public-good",
+      "article-e4d181ad",
+      "e4d181ad",
+      "ai-reclaimed-for-public-good-2ac806"
+    ]
+  },
+  {
+    "slug": "boston-scientific-data-breach-affects-177-789-user-083a1347",
+    "title": "Boston Scientific Data Breach Affects 177,789 Users",
+    "summary": "Boston Scientific suffered a vishing-driven breach that exposed personal and medical data from its cloud business applications, affecting 177,789 individuals. Attackers exploited social-engineering phone calls to gain credentials and accessed sensitive records, resulting in widespread data compromise. The company activated incident response protocols, is investigating, and should enforce stricter authentication controls and employee training.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+    "publishedAt": "2026-11-30T12:00:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "boston-scientific-data-breach-affects-177-789-user",
+      "article-083a1347",
+      "083a1347",
+      "boston-scientific-data-breach-affects-177-789-user-33a0e1",
+      "boston-scientific-data-breach-affects-177-789-users"
+    ]
+  },
+  {
+    "slug": "quantum-computing-poses-encryption-risks-56899b27",
+    "title": "Quantum Computing Poses Encryption Risks",
+    "summary": "The article discusses how quantum computing, while offering significant benefits, also presents notable risks to current encryption schemes. It highlights the potential for quantum algorithms to break widely used cryptographic primitives, threatening data confidentiality and integrity. Security professionals should evaluate quantum-resistant algorithms and plan for a post-quantum transition, ensuring future resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "quantum-computing-poses-encryption-risks",
+      "article-56899b27",
+      "56899b27",
+      "quantum-computing-poses-encryption-risks-6a24ea"
+    ]
+  },
+  {
     "slug": "red-hat-releases-qt6-qtbase-security-update-19cebec9",
     "title": "Red Hat Releases qt6-qtbase Security Update",
     "summary": "Red Hat released a security update for qt6-qtbase on RHEL 10.0 EUS, addressing multiple vulnerabilities. The advisory cites several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.",
@@ -44,6 +135,42 @@ export const news: NewsBrief[] = [
       "article-6da41d16",
       "6da41d16",
       "red-hat-issues-qt5-qtbase-security-update-2ee25d"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-mysql-8-4-update-70d2f2ed",
+    "title": "Red Hat Releases Critical MySQL 8.4 Update",
+    "summary": "Red Hat issued a critical security update for the mysql:8.4 module on Enterprise Linux 9.8 Extended Update Support. The update fixes multiple high-severity vulnerabilities with CVSS scores of 9.0 or higher that could enable unauthenticated remote code execution or privilege escalation. Administrators should apply the RHSA-2026:104804 update immediately and verify that the mysql:8.4 package is upgraded to the patched version.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104804",
+    "publishedAt": "2026-11-30T11:29:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-mysql-8-4-update",
+      "article-70d2f2ed",
+      "70d2f2ed",
+      "red-hat-releases-critical-mysql-8-4-update-2ee25d"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-skopeo-update-cd42cd00",
+    "title": "Red Hat Issues Important Skopeo Update",
+    "summary": "Red Hat released an important security update for the skopeo container transfer tool on Enterprise Linux 10.2 Extended Update Support. The update addresses several vulnerabilities that could allow local privilege escalation or denial of service during container image transfer operations. Users should apply the RHSA-2026:104832 update promptly and verify that the skopeo package is upgraded to the patched version.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104832",
+    "publishedAt": "2026-11-30T11:29:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-skopeo-update",
+      "article-cd42cd00",
+      "cd42cd00",
+      "red-hat-issues-important-skopeo-update-2ee25d"
     ]
   },
   {
@@ -82,6 +209,42 @@ export const news: NewsBrief[] = [
       "6b140d5f",
       "rhysida-uses-ai-assistant-for-hospital-and-school-171ad4",
       "rhysida-uses-ai-assistant-for-hospital-and-school-ransomware"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-tomcat-update-431c9dcf",
+    "title": "Red Hat Releases Important Tomcat Update",
+    "summary": "Red Hat released an important Tomcat update for Enterprise Linux 10, addressing vulnerabilities that could allow remote attackers to gain elevated privileges. The flaws involve improper handling of request parameters, and CVSS base scores are available for each vulnerability. Red Hat released the patch in advisory 104827; administrators should apply it immediately and verify Tomcat restarts correctly.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104827",
+    "publishedAt": "2026-11-30T11:12:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-tomcat-update",
+      "article-431c9dcf",
+      "431c9dcf",
+      "red-hat-releases-important-tomcat-update-2ee25d"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-mysql-8-4-update-bd305901",
+    "title": "Red Hat Issues Critical MySQL 8.4 Update",
+    "summary": "Red Hat released a critical MySQL 8.4 update for Enterprise Linux 10.0 Extended Update Support, fixing vulnerabilities that could let remote attackers gain privileges. The flaws involve improper input validation in the query parser, with CVSS scores up to 9.1, and a public PoC demonstrates unauthenticated exploitation. Apply the patch from advisory 104811 immediately and verify MySQL restarts correctly.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104811",
+    "publishedAt": "2026-11-30T11:10:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-mysql-8-4-update",
+      "article-bd305901",
+      "bd305901",
+      "red-hat-issues-critical-mysql-8-4-update-2ee25d"
     ]
   },
   {
@@ -979,22 +1142,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "college-board-breach-revealed-by-unauthorized-pass-314640b3",
-    "title": "College Board Breach Revealed by Unauthorized Password Changes",
-    "summary": "College Board confirmed a breach after students reported unauthorized password changes during Thanksgiving, showing threat actors accessed registration and aid systems. Weak authentication controls were exploited, enabling credential manipulation and risking exposure of financial data, though no exfiltration was detected. College Board issued a password reset policy, notified users, and is conducting a forensic investigation while urging multi-factor authentication.",
+    "slug": "college-board-breach-enables-unauthorized-password-a04c7af5",
+    "title": "College Board Breach Enables Unauthorized Password Changes, Prompting Mass Resets",
+    "summary": "College Board suffered a breach that enabled attackers to alter student registration and financial aid passwords during Thanksgiving. The attack exploited weak authentication controls and AI-driven enumeration, risking exposure of student credentials and financial data without confirmed exfiltration. College Board responded by forcing password resets, notifying users, and implementing multi-factor authentication and forensic investigations.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     "publishedAt": "2026-11-28T17:45:59.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Malwarebytes Labs",
+        "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach"
+      }
+    ],
     "aliases": [
-      "college-board-breach-revealed-by-unauthorized-pass",
-      "article-314640b3",
-      "314640b3",
-      "college-board-breach-revealed-by-unauthorized-pass-9b8cb0",
-      "college-board-breach-revealed-by-unauthorized-password-chang"
+      "college-board-breach-enables-unauthorized-password",
+      "article-a04c7af5",
+      "a04c7af5",
+      "college-board-breach-enables-unauthorized-password-9b8cb0",
+      "college-board-breach-enables-unauthorized-password-changes-p"
     ]
   },
   {
@@ -9359,183 +9527,6 @@ export const news: NewsBrief[] = [
       "article-1fca16de",
       "1fca16de",
       "chrome-vulnerability-lets-code-run-outside-sandbox-5c3d42"
-    ]
-  },
-  {
-    "slug": "globetopper-faces-up-to-2-5-million-in-lost-revenu-cf27e5da",
-    "title": "GlobeTopper faces up to $2.5 million in lost revenue after hackers steal $70,000 in gift cards",
-    "summary": "According to a filing with the U.S. Securities and Exchange Commission (SEC), parent company iQSTEL said GlobeTopper detected the intrusion on October 22 and took the platform offline the next morning after spotting further unauthorized activity.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/globetopper-breach-gift-cards/",
-    "publishedAt": "2026-11-24T09:33:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "globetopper-faces-up-to-2-5-million-in-lost-revenu",
-      "article-cf27e5da",
-      "cf27e5da",
-      "globetopper-faces-up-to-2-5-million-in-lost-revenu-225ebb",
-      "globetopper-faces-up-to-2-5-million-in-lost-revenue-after-ha"
-    ]
-  },
-  {
-    "slug": "suzlon-reports-cyber-incident-no-impact-on-critica-b97d31b8",
-    "title": "Suzlon Reports Cyber Incident, No Impact on Critical Systems",
-    "summary": "Suzlon Energy disclosed a cyber incident on November 23, 2026, claiming no disruption to its wind turbine control or business-critical applications. The company activated incident response procedures, limited potential impact, and notified Indian regulatory authorities, indicating containment of the event. Stakeholders should review Suzlon’s incident response documentation and ensure continued monitoring of operational technology networks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/suzlon-energy-cyberattack/",
-    "publishedAt": "2026-11-24T09:28:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "suzlon-reports-cyber-incident-no-impact-on-critica",
-      "article-b97d31b8",
-      "b97d31b8",
-      "suzlon-reports-cyber-incident-no-impact-on-critica-54a08c",
-      "suzlon-reports-cyber-incident-no-impact-on-critical-systems"
-    ]
-  },
-  {
-    "slug": "anthropic-launches-claude-ship-for-github-pr-revie-2d6b3709",
-    "title": "Anthropic Launches Claude Ship for GitHub PR Review",
-    "summary": "Anthropic released Claude Ship in beta, letting Claude Code review GitHub pull requests, push fixes, and approve changes when policy allows. The tool does not merge code automatically; repository permissions and branch rules still govern integration. Security teams can use Claude Ship to automate reviews, but must enforce branch protection and review policies to retain control.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/claude-that-review-pull-requests-work-fixes-and-approves-it/",
-    "publishedAt": "2026-11-24T09:21:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-launches-claude-ship-for-github-pr-revie",
-      "article-2d6b3709",
-      "2d6b3709",
-      "anthropic-launches-claude-ship-for-github-pr-revie-3189c6",
-      "anthropic-launches-claude-ship-for-github-pr-review"
-    ]
-  },
-  {
-    "slug": "windows-remote-access-api-vulnerability-enables-sy-0927961f",
-    "title": "Windows Remote Access API Vulnerability Enables SYSTEM Privilege Escalation",
-    "summary": "A flaw in the Windows Remote Access API lets an attacker with limited local access run code with SYSTEM privileges. Microsoft assigned CVE-2026-119853 a CVSS score of 7.8 and rated the issue Important, but no active exploitation has been reported. Microsoft released a patch on Patch Tuesday; teams should apply it immediately via Windows Update or WSUS.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/windows-remote-access-api-flaw/",
-    "publishedAt": "2026-11-24T09:12:12.000Z",
-    "cves": [
-      "CVE-2026-119853"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-remote-access-api-vulnerability-enables-sy",
-      "article-0927961f",
-      "0927961f",
-      "windows-remote-access-api-vulnerability-enables-sy-10397a",
-      "windows-remote-access-api-vulnerability-enables-system-privi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102854-critical-ruby-security-update-77e427ff",
-    "title": "RHSA-2026:102854: Critical: ruby security update",
-    "summary": "An update for ruby is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102854",
-    "publishedAt": "2026-11-24T09:09:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102854-critical-ruby-security-update",
-      "article-77e427ff",
-      "77e427ff",
-      "rhsa-2026-102854-critical-ruby-security-update-2ee175"
-    ]
-  },
-  {
-    "slug": "php-critical-security-update-for-rhel-9-4-sap-00df2f33",
-    "title": "PHP Critical Security Update for RHEL 9.4 SAP",
-    "summary": "Red Hat released a critical PHP security update for RHEL 9.4 Update Services for SAP Solutions, addressing multiple vulnerabilities that could allow remote code execution. Each vulnerability is linked to a CVE and assigned a CVSS base score, but specific CVE identifiers are not disclosed in the advisory.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102855",
-    "publishedAt": "2026-11-24T09:08:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-critical-security-update-for-rhel-9-4-sap",
-      "article-00df2f33",
-      "00df2f33",
-      "php-critical-security-update-for-rhel-9-4-sap-2ee175"
-    ]
-  },
-  {
-    "slug": "anthropic-launches-claude-ship-for-ai-code-review-889e1e66",
-    "title": "Anthropic Launches Claude Ship for AI Code Review",
-    "summary": "Anthropic released Claude Ship, a beta AI suite that reviews pull requests, fixes issues, and approves changes per team policies. It merges code review, automated fixes, and policy enforcement to speed development while preserving quality. Deploying Claude Ship into CI/CD pipelines lets teams set approval thresholds and monitor false positives for safe integration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/anthropic-claude-ship-beta/",
-    "publishedAt": "2026-11-24T09:02:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-launches-claude-ship-for-ai-code-review",
-      "article-889e1e66",
-      "889e1e66",
-      "anthropic-launches-claude-ship-for-ai-code-review-2420de"
-    ]
-  },
-  {
-    "slug": "nvidia-kernel-vulnerability-enables-hypervisor-out-031ac3d8",
-    "title": "NVIDIA Kernel Vulnerability Enables Hypervisor Out-of-Bounds",
-    "summary": "A local attacker with hypervisor access can exploit a missing Reverse Map Table check during IOMMU buffer access, enabling an out-of-bounds condition that may corrupt SEV-SNP guest memory. The flaw, CVE-2023-20585, is a local privilege escalation that could undermine guest isolation, with no public exploit yet. Ubuntu released kernel patches; administrators should update or backport the fix.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9192-1",
-    "publishedAt": "2026-11-24T08:42:57.000Z",
-    "cves": [
-      "CVE-2023-20585"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nvidia-kernel-vulnerability-enables-hypervisor-out",
-      "article-031ac3d8",
-      "031ac3d8",
-      "nvidia-kernel-vulnerability-enables-hypervisor-out-7e7785",
-      "nvidia-kernel-vulnerability-enables-hypervisor-out-of-bounds"
-    ]
-  },
-  {
-    "slug": "ubuntu-releases-kernel-patch-for-multiple-azure-vu-1657bc5f",
-    "title": "Ubuntu Releases Kernel Patch for Multiple Azure Vulnerabilities",
-    "summary": "Ubuntu released a kernel update that patches multiple Azure vulnerabilities across subsystems such as ARM64, S390, x86, Bluetooth, GPU, and network drivers. The flaws allow remote or local privilege escalation, enabling attackers to compromise system integrity and run arbitrary code on virtual machines. Admins should promptly apply the latest kernel update or backport the patches to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9191-1",
-    "publishedAt": "2026-11-24T08:42:14.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Ubuntu Security Notices",
-        "sourceUrl": "https://ubuntu.com/security/notices/USN-9168-4"
-      }
-    ],
-    "aliases": [
-      "ubuntu-releases-kernel-patch-for-multiple-azure-vu",
-      "article-1657bc5f",
-      "1657bc5f",
-      "ubuntu-releases-kernel-patch-for-multiple-azure-vu-7e7789",
-      "ubuntu-releases-kernel-patch-for-multiple-azure-vulnerabilit"
     ]
   }
 ];
