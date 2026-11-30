@@ -702,7 +702,7 @@
           "product": "GPUStack",
           "vendorProduct": "GPUStack",
           "vulnType": "improper authentication vulnerability",
-          "flawImpact": "improper authentication vulnerability allowing attackers to istrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker",
+          "flawImpact": "improper authentication vulnerability allowing attackers to gain administrative access, including user and model changes, persistent administrator API-key creation",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -714,7 +714,7 @@
           "product": "OpenSSH",
           "vendorProduct": "OpenBSD OpenSSH",
           "vulnType": "unexpected status code or return value vulnerability",
-          "flawImpact": "unexpected status code or return value vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
+          "flawImpact": "unexpected status code or return value vulnerability allowing attackers to for authentication bypass",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -960,8 +960,8 @@
           "vendor": "Apple",
           "product": "Multiple Products",
           "vendorProduct": "Apple Multiple Products",
-          "vulnType": "authentication bypass flaw",
-          "flawImpact": "authentication bypass flaw allowing attackers to bypass pointer authentication",
+          "vulnType": "improper authentication vulnerability",
+          "flawImpact": "improper authentication vulnerability allowing attackers to bypass pointer authentication",
           "dueDate": "2026-11-18",
           "isOverdue": true,
           "ransomware": false
@@ -1300,7 +1300,7 @@
           "product": "Kernel",
           "vendorProduct": "Linux Kernel",
           "vulnType": "missing initialization of a variable vulnerability",
-          "flawImpact": "missing initialization of a variable vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
+          "flawImpact": "missing initialization of a variable vulnerability allowing attackers to for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer",
           "dueDate": "2026-10-31",
           "isOverdue": true,
           "ransomware": false
@@ -1311,8 +1311,8 @@
           "vendor": "GitLab",
           "product": "Community Edition and Enterprise Edition",
           "vendorProduct": "GitLab Community Edition and Enterprise Edition",
-          "vulnType": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability",
-          "flawImpact": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability allowing attackers to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due",
+          "vulnType": "integer overflow or wraparound vulnerability",
+          "flawImpact": "integer overflow or wraparound vulnerability allowing attackers to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration",
           "dueDate": "2026-11-01",
           "isOverdue": true,
           "ransomware": false
@@ -2278,7 +2278,7 @@
           "product": "Docs",
           "vendorProduct": "ONLYOFFICE Docs",
           "vulnType": "path traversal vulnerability",
-          "flawImpact": "path traversal vulnerability allowing attackers to gain unauthorized access or execute arbitrary commands",
+          "flawImpact": "path traversal vulnerability allowing attackers to for remote code execution",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false

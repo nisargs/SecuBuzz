@@ -160,7 +160,7 @@ export function getCleanVendorProduct(vendor: string = '', product: string = '')
 
 export function cleanFlawDescription(desc: string = ''): { vulnType: string; impact: string } {
   let clean = (desc || '').replace(/\s+/g, ' ').trim();
-  clean = clean.replace(/^[A-Za-z0-9\s()\-–—.,]+?\s+contains an?\s+/i, '');
+  clean = clean.replace(/^[A-Za-z0-9\s()\-–—.,]+?\s+contains?\s+(?:an?\s+)?/i, '');
   clean = clean.replace(/^(?:a|an)\s+/i, '');
 
   let vulnType = 'security vulnerability';
@@ -182,20 +182,34 @@ export function cleanFlawDescription(desc: string = ''): { vulnType: string; imp
   }
 
   let impact = 'gain unauthorized access or execute arbitrary commands';
-  const verbMatch = clean.match(/\b(?:to\s+|causing\s+|resulting in\s+)(?:an?\s+)?((?:execute|take over|exploit|read|write|bypass|gain|cause|obtain|access|discover|run|inject|modify|escalate|overwrite|delete|crash|hijack|perform|leak|exfiltrate|impersonate|conduct|compromise|disrupt|view|elevate|control)\b[^.]+)/i);
-  if (verbMatch && verbMatch[1]) {
-    impact = verbMatch[1].trim();
+  const toMatch = clean.match(/\bto\s+((?:execute|take over|exploit|read|write|bypass|gain|cause|obtain|access|discover|run|inject|modify|escalate|overwrite|delete|crash|hijack|perform|leak|exfiltrate|impersonate|conduct|compromise|disrupt|view|elevate|control)\b[^.]+)/i);
+  const allowMatch = clean.match(/\ballow\s+(?:an?\s+)?(?:unauthenticated\s+|remote\s+|local\s+|authenticated\s+)*((?:administrative\s+access|arbitrary\s+code\s+execution|remote\s+code\s+execution|privilege\s+escalation|denial\s+of\s+service|root\s+access|full\s+control)[^.]+)/i);
+
+  if (toMatch && toMatch[1]) {
+    impact = toMatch[1].trim();
+  } else if (allowMatch && allowMatch[1]) {
+    impact = 'gain ' + allowMatch[1].trim();
   } else {
-    const impactMatch = clean.match(/(?:which|that)?\s*(?:could|may|can)?\s*allow\s+(?:an?\s+)?(?:unauthenticated\s+)?(?:remote\s+)?(?:admin(?:istrator)?\s+)?(?:attackers?|users?|administrators?|admin)\s*(?:to\s+)?([^.]+)/i);
-    if (impactMatch && impactMatch[1]) {
-      impact = impactMatch[1].trim().replace(/^[a-z]\s+to\s+/i, '').replace(/^to\s+/i, '');
+    const fallbackMatch = clean.match(/(?:which|that)?\s*(?:could|may|can)?\s*allow\s+(?:an?\s+)?(?:unauthenticated\s+)?(?:remote\s+)?(?:admin(?:istrator)?\s+)?(?:attackers?|users?|administrators?|admin)?\s*(?:to\s+)?([^.]+)/i);
+    if (fallbackMatch && fallbackMatch[1]) {
+      impact = fallbackMatch[1].trim().replace(/^[a-z]\s+to\s+/i, '').replace(/^to\s+/i, '');
     }
   }
 
-  if (impact.length > 130) {
-    impact = impact.slice(0, 130).replace(/\s+\S*$/, '');
+  // Strip trailing "due to ..." explanations
+  impact = impact.replace(/,\s*due\s+to\s+[^.]+$/i, '');
+  impact = impact.replace(/\s+due\s+to\s+[^.]+$/i, '');
+
+  if (impact.length > 140) {
+    const commaIndex = impact.lastIndexOf(',', 130);
+    if (commaIndex > 50) {
+      impact = impact.slice(0, commaIndex);
+    } else {
+      impact = impact.slice(0, 130).replace(/\s+\S*$/, '');
+    }
   }
-  impact = impact.replace(/\s+(?:via|in|by|for|with|to|from|the|a|an|on|of|at|and|or)$/i, '');
+  impact = impact.replace(/[,;:\s]+$/, '');
+  impact = impact.replace(/\s+(?:via|in|by|for|with|to|from|the|a|an|on|of|at|and|or|due)$/i, '');
 
   return { vulnType, impact };
 }
