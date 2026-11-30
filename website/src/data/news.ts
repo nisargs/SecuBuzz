@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "air-force-sap-and-1password-report-security-disclo-ede1a75c",
+    "title": "Air Force, SAP, and 1Password Report Security Disclosures",
+    "summary": "Disclosures revealed intrusions impacting the U.S. Air Force Cloud One platform, SAP repositories, and 1Password customer data. Attackers obtained access to cloud management layers, unauthorized GitHub activity, and customer account records while failing to breach encrypted vaults. Affected organizations require audits of cloud management layers, code repositories, and customer database logging to mitigate unauthorized access risks.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/",
+    "publishedAt": "2026-11-30T02:43:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "air-force-sap-and-1password-report-security-disclo",
+      "article-ede1a75c",
+      "ede1a75c",
+      "air-force-sap-and-1password-report-security-disclo-7cc0e6",
+      "air-force-sap-and-1password-report-security-disclosures"
+    ]
+  },
+  {
     "slug": "php-obfuscator-tool-contains-backdoor-6b853b40",
     "title": "PHP Obfuscator Tool Contains Backdoor",
     "summary": "A web-based PHP obfuscator, obfuscator.tools, was found to embed a backdoor enabling remote code execution. The injected payload permits unauthenticated attackers to run arbitrary PHP code, threatening any site that uses the tool. Security teams should stop using obfuscator.tools, scan for the backdoor signature, and switch to a trusted obfuscator; no patch exists.",
@@ -9548,27 +9567,6 @@ export const news: NewsBrief[] = [
       "f3f9490a",
       "oracle-autonomous-ai-database-apex-password-change-77f3b8",
       "oracle-autonomous-ai-database-apex-password-change-vulnerabi"
-    ]
-  },
-  {
-    "slug": "zdi-26-1143-oracle-peoplesoft-peoplesoftlisteningc-6aef0d74",
-    "title": "ZDI-26-1143: Oracle PeopleSoft PeopleSoftListeningConnector Server-Side Request Forgery Vulnerability",
-    "summary": "This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of Oracle PeopleSoft. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-114934.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1143/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114934"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1143-oracle-peoplesoft-peoplesoftlisteningc",
-      "article-6aef0d74",
-      "6aef0d74",
-      "zdi-26-1143-oracle-peoplesoft-peoplesoftlisteningc-77f3bb",
-      "zdi-26-1143-oracle-peoplesoft-peoplesoftlisteningconnector-s"
     ]
   }
 ];
