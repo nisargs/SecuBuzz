@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-critical-ruby-update-for-rhel-10-2-fd7e7069",
+    "title": "Red Hat Issues Critical Ruby Update for RHEL 10.2",
+    "summary": "Red Hat issued a critical Ruby update for RHEL 10.2 EUS, fixing vulnerabilities that could enable remote code execution. The patch addresses multiple CVEs with high CVSS scores, caused by improper input validation in Ruby’s core libraries, though no public exploit is known. Red Hat advises immediate application via standard update channels; no workaround is available.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104034",
+    "publishedAt": "2026-11-30T07:39:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-ruby-update-for-rhel-10-2",
+      "article-fd7e7069",
+      "fd7e7069",
+      "red-hat-issues-critical-ruby-update-for-rhel-10-2-2ee23f"
+    ]
+  },
+  {
+    "slug": "zurich-ciso-discusses-budgeting-ai-and-incident-re-c1ef39f3",
+    "title": "Zurich CISO Discusses Budgeting, AI, and Incident Reporting",
+    "summary": "Zurich’s city CISO explained risk-based budgeting for security across police, hospitals, and public transport. He outlined plans to pilot an open-source office suite as a Microsoft 365 alternative and incentives that align AI projects with security goals. The interview also covered Switzerland’s 24-hour incident-reporting rule and coordination with law enforcement during late-night incidents.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+    "publishedAt": "2026-11-30T07:31:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zurich-ciso-discusses-budgeting-ai-and-incident-re",
+      "article-c1ef39f3",
+      "c1ef39f3",
+      "zurich-ciso-discusses-budgeting-ai-and-incident-re-1aaa4a",
+      "zurich-ciso-discusses-budgeting-ai-and-incident-reporting"
+    ]
+  },
+  {
     "slug": "cisos-face-opportunity-amid-security-turmoil-dd1243a9",
     "title": "CISOs Face Opportunity Amid Security Turmoil",
     "summary": "The article reviews the current surge of security incidents-breaches, supply-chain attacks, AI-driven tools, and critical vulnerabilities-that strain organizations. These overlapping threats increase pressure on CISOs, forcing a choice between resignation and using the crisis to accelerate security investments. The piece urges proactive strategy adoption, threat-intelligence enhancement, and robust defense building to convert turmoil into a strategic advantage.",
@@ -9510,48 +9547,6 @@ export const news: NewsBrief[] = [
       "afad9d7c",
       "zdi-26-1120-pwn2own-lm-studio-plugin-sandbox-direc-77f3b4",
       "zdi-26-1120-pwn2own-lm-studio-plugin-sandbox-directory-trave"
-    ]
-  },
-  {
-    "slug": "zdi-26-1118-pwn2own-lm-studio-json-schema-validati-c5f4865a",
-    "title": "ZDI-26-1118: (Pwn2Own) LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-133991.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1118/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-133991"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1118-pwn2own-lm-studio-json-schema-validati",
-      "article-c5f4865a",
-      "c5f4865a",
-      "zdi-26-1118-pwn2own-lm-studio-json-schema-validati-77f3b1",
-      "zdi-26-1118-pwn2own-lm-studio-json-schema-validation-error-m"
-    ]
-  },
-  {
-    "slug": "zdi-26-1117-pwn2own-lm-studio-json-schema-server-s-e12057d7",
-    "title": "ZDI-26-1117: (Pwn2Own) LM Studio JSON Schema Server-Side Request Forgery Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-133989.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1117/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-133989"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1117-pwn2own-lm-studio-json-schema-server-s",
-      "article-e12057d7",
-      "e12057d7",
-      "zdi-26-1117-pwn2own-lm-studio-json-schema-server-s-77f3b1",
-      "zdi-26-1117-pwn2own-lm-studio-json-schema-server-side-reques"
     ]
   }
 ];

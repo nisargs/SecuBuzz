@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104034",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104034",
+    "title": "Red Hat Issues Critical Ruby Update for RHEL 10.2",
+    "headline": "Red Hat Issues Critical Ruby Update for RHEL 10.2",
+    "summary": "Red Hat issued a critical Ruby update for RHEL 10.2 EUS, fixing vulnerabilities that could enable remote code execution. The patch addresses multiple CVEs with high CVSS scores, caused by improper input validation in Ruby’s core libraries, though no public exploit is known. Red Hat advises immediate application via standard update channels; no workaround is available.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-11-30T07:39:50.000Z",
+    "ingestedAt": "2026-11-30T07:43:11.621Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104034",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+    "title": "Zurich CISO Discusses Budgeting, AI, and Incident Reporting",
+    "headline": "Zurich CISO Discusses Budgeting, AI, and Incident Reporting",
+    "summary": "Zurich’s city CISO explained risk-based budgeting for security across police, hospitals, and public transport. He outlined plans to pilot an open-source office suite as a Microsoft 365 alternative and incentives that align AI projects with security goals. The interview also covered Switzerland’s 24-hour incident-reporting rule and coordination with law enforcement during late-night incidents.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-11-30T07:31:22.000Z",
+    "ingestedAt": "2026-11-30T07:43:11.622Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
     "title": "CISOs Face Opportunity Amid Security Turmoil",
@@ -8272,44 +8304,6 @@
     "isFutureSkew": false,
     "cves": [
       "CVE-2026-133994"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1118/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1118/",
-    "title": "ZDI-26-1118: (Pwn2Own) LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability",
-    "headline": "ZDI-26-1118: (Pwn2Own) LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-133991.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T09:03:38.243Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-133991"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1117/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1117/",
-    "title": "ZDI-26-1117: (Pwn2Own) LM Studio JSON Schema Server-Side Request Forgery Information Disclosure Vulnerability",
-    "headline": "ZDI-26-1117: (Pwn2Own) LM Studio JSON Schema Server-Side Request Forgery Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-133989.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T09:03:38.243Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-133989"
     ],
     "additionalSources": [],
     "isFallback": true
