@@ -1062,6 +1062,28 @@ function setCachedSearchResult(key: string, data: { count: number; results: any[
   searchCache.set(key, { data, cachedAt: Date.now() });
 }
 
+// In-memory alias dictionary to avoid scanning 5,000+ D1 rows on unindexed aliases_json column
+const STATIC_ARCHIVE_ALIASES: Record<string, string> = {
+  'fortimail-authorization-bypass-cve-2026-20183-928489a1': 'fortimail-authorization-bypass-cve-2026-126159-7dc89dc9',
+  'fortimanager-gui-authorization-bypass-cve-2026-201-031a68ae': 'fortimanager-gui-authorization-bypass-cve-2026-126-266c7f04',
+  'adobe-commerce-and-magento-file-upload-rce-flaw-cv': 'adobe-commerce-and-magento-file-upload-rce-flaw-cv-d6c9bec3',
+  'article-d6c9bec3': 'adobe-commerce-and-magento-file-upload-rce-flaw-cv-d6c9bec3',
+  'd6c9bec3': 'adobe-commerce-and-magento-file-upload-rce-flaw-cv-d6c9bec3',
+  'openssh-gpustack-exploited-via-cve-2026-123218-f2cc45ed': 'openssh-and-gpustack-exploited-via-cve-2026-123158-a4cdc7a6',
+  'xen-orchestra-auth-bypass-cve-2026-123158-patched-0e92fe33': 'xen-orchestra-auth-bypass-vsa-2026-062-patched-afced55d',
+  'meta-fairchem-deserialization-rce-exploit-cve-2026-6bd83f8a': 'meta-fairchem-deserialization-rce-exploit-8693f79e',
+  'meta-fairchem-mlippredictunit-rce-vulnerability-cv-a6a1ed72': 'meta-fairchem-mlippredictunit-rce-vulnerability-d3d96450',
+  'meta-fairchem-npz-parsing-rce-cve-2026-111760-fdfdc26f': 'meta-fairchem-npz-parsing-rce-5b5e896e',
+  'meta-fairchem-rce-via-deserialization-cve-2026-111-a15736f3': 'meta-fairchem-rce-via-deserialization-357ce245',
+  'meta-fairseq-rce-via-deserialization-cve-2026-1117-bd1d9ba3': 'meta-fairseq-rce-via-deserialization-88743634',
+  'meta-fairseq-yaml-parsing-rce-vulnerability-cve-20-af5f171d': 'meta-fairseq-multireshubertmodel-yaml-parsing-rce-aa351697',
+  'meta-fairseq-ctccriterion-yaml-rce-vulnerability-c-f8299d2d': 'meta-fairseq-ctccriterion-yaml-rce-vulnerability-831e7ca9',
+  'meta-fairseq-yaml-code-injection-flaw-cve-2026-111-d1e8367c': 'meta-fairseq-vulnerable-to-yaml-code-injection-9c7df172',
+  'meta-fairseq-wav2vec2model-yaml-injection-vulnerab-56e873fe': 'meta-fairseq-yaml-parsing-vulnerability-cve-2026-1-0b041a28',
+  'chromium-update-addresses-cve-2026-113971-bb8a4c72': 'chromium-monthly-update-addresses-pan-sa-2026-0014-7ba43557',
+  'meta-fairseq-code-injection-vulnerability-cve-2026-d15972ca': 'meta-fairseq-code-injection-vulnerability-e7f0058e'
+};
+
 let cachedKnownCves: Set<string> | null = null;
 let cachedKnownCvesTime = 0;
 
@@ -2114,91 +2136,122 @@ export default {
           return jsonResponse({ count: 0, results: [] });
         }
 
+        // 1. Edge Cache Check (0 Worker CPU, 0 D1 rows read)
+        const cache = (caches as any).default;
+        const cacheKey = new Request(url.toString(), request);
+        try {
+          const cachedRes = await cache.match(cacheKey);
+          if (cachedRes) {
+            return cachedRes;
+          }
+        } catch {}
+
         const q = normalizeHyphens(rawQ);
         const cveMatch = q.match(/^CVE-(\d{4})-(\d{4,7})$/i);
-        const cacheKey = q.toLowerCase();
+        const memCacheKey = q.toLowerCase();
 
-        // 1. Check in-memory search cache (0 D1 rows read)
-        const cached = getCachedSearchResult(cacheKey);
+        // 2. Check in-memory search cache (0 D1 rows read)
+        const cached = getCachedSearchResult(memCacheKey);
         if (cached) {
-          return jsonResponse(cached, 200, {
+          const res = jsonResponse(cached, 200, {
             'Cache-Control': 'public, max-age=3600, s-maxage=86400',
           });
+          try {
+            if (ctx && ctx.waitUntil) ctx.waitUntil(cache.put(cacheKey, res.clone()));
+          } catch {}
+          return res;
         }
 
-        // 2. Query D1
+        // 3. Search in-memory active feed first (0 D1 rows read)
+        const activeArticles = await getArticles();
+        const cleanQ = normalizeHyphens(q).toLowerCase();
+        const searchTerms = cleanQ === 'switzerland' ? ['switzerland', 'swiss'] : cleanQ === 'swiss' ? ['swiss', 'switzerland'] : [cleanQ];
+        const activeMatches = activeArticles.filter((a) => {
+          const headline = normalizeHyphens(a.headline || a.title || '').toLowerCase();
+          const summary = normalizeHyphens(a.summary || '').toLowerCase();
+          const cves = (a.cves || []).map((c: string) => normalizeHyphens(c).toLowerCase());
+          return searchTerms.some((t) => headline.includes(t) || summary.includes(t) || cves.some((c: string) => c.includes(t)));
+        });
+
+        // 4. Query D1 only if active feed matches are sparse and DB is available
         let rows: any[] = [];
         try {
-          if (cveMatch) {
-            // SQL '_' wildcard matches both ASCII '-' and Unicode dashes (e.g. U+2011)
-            const wildTerm = `%CVE_${cveMatch[1]}_${cveMatch[2]}%`;
-            const { results } = await env.DB.prepare(
-              `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
-               FROM articles
-               WHERE title LIKE ? OR summary LIKE ? OR cves_json LIKE ?
-               ORDER BY published_at DESC
-               LIMIT 100;`
-            ).bind(wildTerm, wildTerm, wildTerm).all();
-
-            const exactRegex = new RegExp(`CVE-${cveMatch[1]}-${cveMatch[2]}(?!\\d)`, 'i');
-            rows = (results || [])
-              .filter((r: any) =>
-                exactRegex.test(normalizeHyphens(`${r.title || ''} ${r.summary || ''} ${r.cves_json || ''}`))
-              )
-              .slice(0, 50);
-          } else {
-            const lowerQ = q.toLowerCase();
-            const queryTerms = lowerQ === 'switzerland'
-              ? ['switzerland', 'swiss']
-              : lowerQ === 'swiss'
-                ? ['swiss', 'switzerland']
-                : [q];
-
-            if (queryTerms.length > 1) {
-              const clauses = queryTerms.map(() => '(title LIKE ? OR summary LIKE ?)').join(' OR ');
-              const binds = queryTerms.flatMap((t) => [`%${t}%`, `%${t}%`]);
+          if (env.DB && activeMatches.length < 5) {
+            if (cveMatch) {
+              const wildTerm = `%CVE_${cveMatch[1]}_${cveMatch[2]}%`;
               const { results } = await env.DB.prepare(
                 `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
                  FROM articles
-                 WHERE ${clauses}
+                 WHERE title LIKE ? OR summary LIKE ? OR cves_json LIKE ?
                  ORDER BY published_at DESC
                  LIMIT 50;`
-              ).bind(...binds).all();
-              rows = results || [];
+              ).bind(wildTerm, wildTerm, wildTerm).all();
+
+              const exactRegex = new RegExp(`CVE-${cveMatch[1]}-${cveMatch[2]}(?!\\d)`, 'i');
+              rows = (results || [])
+                .filter((r: any) =>
+                  exactRegex.test(normalizeHyphens(`${r.title || ''} ${r.summary || ''} ${r.cves_json || ''}`))
+                )
+                .slice(0, 30);
             } else {
-              const term = `%${q}%`;
-              const altTerm = q.includes('-') ? `%${q.replace(/-/g, '\u2011')}%` : term;
-              const { results } = await env.DB.prepare(
-                `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
-                 FROM articles
-                 WHERE title LIKE ? OR summary LIKE ? OR cves_json LIKE ? OR title LIKE ? OR summary LIKE ?
-                 ORDER BY published_at DESC
-                 LIMIT 50;`
-              ).bind(term, term, term, altTerm, altTerm).all();
-              rows = results || [];
+              const lowerQ = q.toLowerCase();
+              const queryTerms = lowerQ === 'switzerland'
+                ? ['switzerland', 'swiss']
+                : lowerQ === 'swiss'
+                  ? ['swiss', 'switzerland']
+                  : [q];
+
+              if (queryTerms.length > 1) {
+                const clauses = queryTerms.map(() => '(title LIKE ? OR summary LIKE ?)').join(' OR ');
+                const binds = queryTerms.flatMap((t) => [`%${t}%`, `%${t}%`]);
+                const { results } = await env.DB.prepare(
+                  `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
+                   FROM articles
+                   WHERE ${clauses}
+                   ORDER BY published_at DESC
+                   LIMIT 30;`
+                ).bind(...binds).all();
+                rows = results || [];
+              } else {
+                const term = `%${q}%`;
+                const altTerm = q.includes('-') ? `%${q.replace(/-/g, '\u2011')}%` : term;
+                const { results } = await env.DB.prepare(
+                  `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
+                   FROM articles
+                   WHERE title LIKE ? OR summary LIKE ? OR cves_json LIKE ? OR title LIKE ? OR summary LIKE ?
+                   ORDER BY published_at DESC
+                   LIMIT 30;`
+                ).bind(term, term, term, altTerm, altTerm).all();
+                rows = results || [];
+              }
             }
           }
 
-          const formatted = rows.map(formatD1Article);
-          const responseData = { count: formatted.length, results: formatted };
-          setCachedSearchResult(cacheKey, responseData);
+          const formattedD1 = rows.map(formatD1Article);
+          const seenSlugs = new Set<string>();
+          const combined: any[] = [];
+          for (const a of [...activeMatches, ...formattedD1]) {
+            const s = (a.slug || '').toLowerCase();
+            if (s && !seenSlugs.has(s)) {
+              seenSlugs.add(s);
+              combined.push(a);
+            }
+          }
 
-          return jsonResponse(responseData, 200, {
+          const responseData = { count: combined.length, results: combined.slice(0, 50) };
+          setCachedSearchResult(memCacheKey, responseData);
+
+          const res = jsonResponse(responseData, 200, {
             'Cache-Control': 'public, max-age=3600, s-maxage=86400',
           });
+          try {
+            if (ctx && ctx.waitUntil) ctx.waitUntil(cache.put(cacheKey, res.clone()));
+          } catch {}
+          return res;
         } catch (dbErr: any) {
           console.warn('D1 search query fallback (quota or error):', dbErr?.message);
-          // Graceful fallback to filtering in-memory active feed
-          const articles = await getArticles();
-          const cleanQ = normalizeHyphens(q).toLowerCase();
-          const terms = cleanQ === 'switzerland' ? ['switzerland', 'swiss'] : cleanQ === 'swiss' ? ['swiss', 'switzerland'] : [cleanQ];
-          const fallbackMatches = articles.filter((a) => {
-            const headline = normalizeHyphens(a.headline || a.title || '').toLowerCase();
-            const summary = normalizeHyphens(a.summary || '').toLowerCase();
-            const cves = (a.cves || []).map((c: string) => normalizeHyphens(c).toLowerCase());
-            return terms.some((t) => headline.includes(t) || summary.includes(t) || cves.some((c: string) => c.includes(t)));
-          });
-          return jsonResponse({ count: fallbackMatches.length, results: fallbackMatches.slice(0, 50) }, 200, {
+          const responseData = { count: activeMatches.length, results: activeMatches.slice(0, 50) };
+          return jsonResponse(responseData, 200, {
             'Cache-Control': 'public, max-age=300',
           });
         }
@@ -2247,6 +2300,19 @@ export default {
           return errorResponse('Article not found', 404);
         }
 
+        // Edge Cache Check for D1 lookups & negative responses (0 Worker CPU, 0 D1 rows read)
+        const cache = (caches as any).default;
+        const cacheKey = new Request(url.toString(), request);
+        try {
+          const cachedRes = await cache.match(cacheKey);
+          if (cachedRes) {
+            return cachedRes;
+          }
+        } catch {}
+
+        // Resolve alias from in-memory dictionary (0 D1 row reads)
+        const targetSlug = STATIC_ARCHIVE_ALIASES[reqSlug] || reqSlug;
+
         // 2. Direct indexed primary key lookup in D1 (EXACTLY 1 row read)
         try {
           let row = await env.DB.prepare(
@@ -2254,39 +2320,39 @@ export default {
              FROM articles
              WHERE slug = ?
              LIMIT 1;`
-          ).bind(reqSlug).first<any>();
+          ).bind(targetSlug).first<any>();
 
-          // Fallback 1: check aliases (0 D1 table scan)
-          if (!row) {
-            row = await env.DB.prepare(
-              `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
-               FROM articles
-               WHERE aliases_json LIKE ?
-               LIMIT 1;`
-            ).bind(`%"${reqSlug}"%`).first<any>();
-          }
-
-          // Fallback 2: prefix match for slug variations
+          // Fallback: indexed range match on slug prefix using primary key index (1 row read, 0 table scan)
           if (!row && reqClean && reqClean.length >= 20) {
             row = await env.DB.prepare(
               `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
                FROM articles
-               WHERE slug LIKE ?
+               WHERE slug >= ? AND slug < ?
                LIMIT 1;`
-            ).bind(`${reqClean}%`).first<any>();
+            ).bind(reqClean, reqClean + '\uffff').first<any>();
           }
 
           if (row) {
             const article = formatD1Article(row);
-            return jsonResponse({ article }, 200, {
+            const res = jsonResponse({ article }, 200, {
               'Cache-Control': 'public, max-age=3600, s-maxage=86400',
             });
+            try {
+              if (ctx && ctx.waitUntil) ctx.waitUntil(cache.put(cacheKey, res.clone()));
+            } catch {}
+            return res;
           }
         } catch (dbErr: any) {
           console.warn('D1 article slug lookup failed (quota or error):', dbErr?.message);
         }
 
-        return errorResponse('Article not found', 404);
+        const notFoundRes = errorResponse('Article not found', 404, {
+          'Cache-Control': 'public, max-age=300, s-maxage=600',
+        });
+        try {
+          if (ctx && ctx.waitUntil) ctx.waitUntil(cache.put(cacheKey, notFoundRes.clone()));
+        } catch {}
+        return notFoundRes;
       }
 
       // API: Ingestion Hook to Archive Synthesized Stories
@@ -3037,23 +3103,18 @@ export default {
 
             if (!inFeed && env.DB) {
               try {
+                const targetSlug = STATIC_ARCHIVE_ALIASES[slug] || slug;
+
                 // Direct indexed lookup (1 row read)
                 let row = await env.DB.prepare(
                   'SELECT * FROM articles WHERE slug = ? LIMIT 1'
-                ).bind(slug).first<any>();
+                ).bind(targetSlug).first<any>();
 
-                // Prefix fallback lookup in D1
+                // Indexed range lookup on primary key (1 row read, 0 table scan)
                 if (!row && slugClean.length >= 15) {
                   row = await env.DB.prepare(
-                    'SELECT * FROM articles WHERE slug LIKE ? LIMIT 1'
-                  ).bind(`${slugClean}%`).first<any>();
-                }
-
-                // Fallback only if primary slug missed: check aliases (0 D1 table scan)
-                if (!row) {
-                  row = await env.DB.prepare(
-                    'SELECT * FROM articles WHERE aliases_json LIKE ? LIMIT 1'
-                  ).bind(`%"${slug}"%`).first<any>();
+                    'SELECT * FROM articles WHERE slug >= ? AND slug < ? LIMIT 1'
+                  ).bind(slugClean, slugClean + '\uffff').first<any>();
                 }
 
                 if (row) {
