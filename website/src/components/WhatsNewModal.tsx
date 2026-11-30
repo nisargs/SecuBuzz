@@ -21,7 +21,7 @@ const RELEASES: ReleaseItem[] = [
   {
     version: 'v1.2.0',
     date: 'November 2026',
-    badge: 'NEW WEB FEATURE',
+    badge: 'LATEST',
     tagline: 'Weekly Threat Intelligence Digest, Sticky Navigation & 1-Click Markdown Export',
     highlights: [
       {
@@ -197,58 +197,62 @@ export function WhatsNewModal({ isOpen, onClose }: WhatsNewModalProps) {
 
         {/* Modal Body (Scrollable Releases Timeline) */}
         <div className="overflow-y-auto px-6 py-5 space-y-8">
-          {/* Latest Live Update - Positioned Above v1.0.4 */}
-          <div className="relative pl-6 border-l border-line/60 pb-2">
-            {/* Trimmed sub-update timeline marker */}
-            <div className="absolute -left-[5px] top-1.5 flex h-2.5 w-2.5 items-center justify-center rounded-full border border-accent/70 bg-surface">
-              <span className="h-1 w-1 rounded-full bg-accent" />
-            </div>
-
-            {/* Header */}
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="font-mono text-sm font-semibold text-ink">Vendor Outage Monitoring</span>
-              <span className="rounded border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-[9px] font-mono font-semibold uppercase text-accent">
-                LATEST
-              </span>
-              <span className="font-mono text-xs text-subtle">· Continuous Update</span>
-            </div>
-
-            <p className="mt-2 text-xs leading-relaxed text-muted">
-              <span className="font-medium text-ink">Live Outages &amp; Status Routing:</span>{' '}
-              Real-time incident and service degradation tracking across 33 enterprise cloud and security vendors, featuring dynamic severity ratio bars, expandable incident telemetry, and direct status routing.
-            </p>
-          </div>
-
           {RELEASES.map((rel, idx) => (
-            <div key={rel.version} className="relative pl-6 border-l border-line/60 last:border-transparent">
-              {/* Timeline marker */}
-              <div className="absolute -left-[9px] top-0.5 flex h-4 w-4 items-center justify-center rounded-full border border-accent bg-surface">
-                <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <React.Fragment key={rel.version}>
+              {/* Continuous Update: Vendor Outage Monitoring (Chronologically Positioned Above v1.0.4) */}
+              {rel.version === 'v1.0.4' && (
+                <div className="relative pl-6 border-l border-line/60 pb-2">
+                  {/* Trimmed sub-update timeline marker */}
+                  <div className="absolute -left-[5px] top-1.5 flex h-2.5 w-2.5 items-center justify-center rounded-full border border-accent/70 bg-surface">
+                    <span className="h-1 w-1 rounded-full bg-accent" />
+                  </div>
+
+                  {/* Header */}
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="font-mono text-sm font-semibold text-ink">Vendor Outage Monitoring</span>
+                    <span className="rounded border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-[9px] font-mono font-semibold uppercase text-accent">
+                      UPDATE
+                    </span>
+                    <span className="font-mono text-xs text-subtle">· Continuous Update</span>
+                  </div>
+
+                  <p className="mt-2 text-xs leading-relaxed text-muted">
+                    <span className="font-medium text-ink">Live Outages &amp; Status Routing:</span>{' '}
+                    Real-time incident and service degradation tracking across 33 enterprise cloud and security vendors, featuring dynamic severity ratio bars, expandable incident telemetry, and direct status routing.
+                  </p>
+                </div>
+              )}
+
+              <div className="relative pl-6 border-l border-line/60 last:border-transparent">
+                {/* Timeline marker */}
+                <div className="absolute -left-[9px] top-0.5 flex h-4 w-4 items-center justify-center rounded-full border border-accent bg-surface">
+                  <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+                </div>
+
+                {/* Release Header */}
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="font-mono text-sm font-semibold text-ink">{rel.version}</span>
+                  {rel.badge && (
+                    <span className="rounded border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-[9px] font-mono font-semibold uppercase text-accent">
+                      {rel.badge}
+                    </span>
+                  )}
+                  <span className="font-mono text-xs text-subtle">· {rel.date}</span>
+                </div>
+
+                <p className="mt-1 text-xs font-medium text-muted">{rel.tagline}</p>
+
+                {/* Highlights List */}
+                <ul className="mt-3 space-y-2.5">
+                  {rel.highlights.map((h) => (
+                    <li key={h.title} className="text-xs leading-relaxed text-muted">
+                      <span className="font-medium text-ink">{h.title}:</span>{' '}
+                      <span>{h.desc}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
-
-              {/* Release Header */}
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="font-mono text-sm font-semibold text-ink">{rel.version}</span>
-                {rel.badge && (
-                  <span className="rounded border border-accent/40 bg-accent/10 px-1.5 py-0.5 text-[9px] font-mono font-semibold uppercase text-accent">
-                    {rel.badge}
-                  </span>
-                )}
-                <span className="font-mono text-xs text-subtle">· {rel.date}</span>
-              </div>
-
-              <p className="mt-1 text-xs font-medium text-muted">{rel.tagline}</p>
-
-              {/* Highlights List */}
-              <ul className="mt-3 space-y-2.5">
-                {rel.highlights.map((h) => (
-                  <li key={h.title} className="text-xs leading-relaxed text-muted">
-                    <span className="font-medium text-ink">{h.title}:</span>{' '}
-                    <span>{h.desc}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            </React.Fragment>
           ))}
         </div>
 
