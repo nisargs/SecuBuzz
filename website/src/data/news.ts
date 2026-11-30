@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188",
+    "title": "RHSA-2026:105009: Important: xorg-x11-server security update",
+    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105009",
+    "publishedAt": "2026-11-30T16:40:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105009-important-xorg-x11-server-securit",
+      "article-1f6b7188",
+      "1f6b7188",
+      "rhsa-2026-105009-important-xorg-x11-server-securit-2ee2b3",
+      "rhsa-2026-105009-important-xorg-x11-server-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-kernel-security-update-b99d869c",
+    "title": "Red Hat Releases Critical Kernel Security Update",
+    "summary": "Red Hat issued a kernel security update for RHEL 9.8 Extended Update Support, addressing multiple critical vulnerabilities. The update carries a CVSS base score of 9.0-10.0 for each CVE referenced, indicating high exploitability and potential for remote code execution. Red Hat recommends applying the patch immediately and reviewing affected kernel modules; no work-around is available until the update is installed.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104951",
+    "publishedAt": "2026-11-30T16:23:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-security-update",
+      "article-b99d869c",
+      "b99d869c",
+      "red-hat-releases-critical-kernel-security-update-2ee261"
+    ]
+  },
+  {
+    "slug": "private-vulnerability-reporting-is-reshaping-open-8f9f5604",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "summary": "More repositories are opening a private channel for vulnerability reports-and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "publishedAt": "2026-11-30T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "private-vulnerability-reporting-is-reshaping-open",
+      "article-8f9f5604",
+      "8f9f5604",
+      "private-vulnerability-reporting-is-reshaping-open-30aa87",
+      "private-vulnerability-reporting-is-reshaping-open-source-sec"
+    ]
+  },
+  {
+    "slug": "bilimclass-suffers-second-student-targeted-breach-1d5cb024",
+    "title": "BilimClass Suffers Second Student-Targeted Breach",
+    "summary": "BilimClass, a widely used Kazakh education platform, experienced a breach over the weekend that triggered a brief shutdown. The attack targeted student accounts, exploiting an undisclosed vulnerability that allowed unauthorized access to the platform’s user database. No patch is currently available; administrators should enforce multi-factor authentication and monitor for anomalous login activity until a vendor fix is released.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+    "publishedAt": "2026-11-30T15:55:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bilimclass-suffers-second-student-targeted-breach",
+      "article-1d5cb024",
+      "1d5cb024",
+      "bilimclass-suffers-second-student-targeted-breach-631e44"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8",
     "title": "Red Hat Issues Kernel Update for RHEL 9.6 EUS",
     "summary": "Red Hat released a kernel update for Enterprise Linux 9.6 Extended Update Support addressing multiple security flaws. The update contains fixes for vulnerabilities with CVSS scores up to 9.0, but no CVE identifiers are listed in the advisory. Security teams should apply the patch immediately; Red Hat provides the kernel package via the standard update channels.",
@@ -45,6 +119,43 @@ export const news: NewsBrief[] = [
       "4228b5ab",
       "abb-advises-update-for-knxnet-ip-interface-vulnera-9325dc",
       "abb-advises-update-for-knxnet-ip-interface-vulnerability"
+    ]
+  },
+  {
+    "slug": "ai-agents-expose-credentials-without-notice-bff1066c",
+    "title": "AI Agents Expose Credentials Without Notice",
+    "summary": "AI agents used for routine employee requests can unintentionally expose corporate credentials and bypass security controls. NordLayer’s analysis of two incidents shows the agents leveraged privileged API access and lacked proper audit logging, creating a covert credential leakage vector. Organizations should implement strict role-based access controls, monitor agent activity, and enforce least-privilege policies to mitigate this emerging threat.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "publishedAt": "2026-11-30T15:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-expose-credentials-without-notice",
+      "article-bff1066c",
+      "bff1066c",
+      "ai-agents-expose-credentials-without-notice-61b6d6"
+    ]
+  },
+  {
+    "slug": "moscow-court-orders-psychiatric-treatment-for-russ-6465834b",
+    "title": "Moscow Court Orders Psychiatric Treatment for Russian Post Hacker",
+    "summary": "A Moscow court has ordered a programmer to undergo mandatory psychiatric treatment for his involvement in the 2021 cyberattack on Russia’s state-owned postal service. The court cited the hacker’s role in compromising the Russian Post’s network, citing evidence of unauthorized access and data exfiltration. No technical patch or vulnerability is referenced; the ruling underscores the legal consequences of state-level cyberattacks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/russia-post-cyberattack-sentencing",
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "moscow-court-orders-psychiatric-treatment-for-russ",
+      "article-6465834b",
+      "6465834b",
+      "moscow-court-orders-psychiatric-treatment-for-russ-5c415b",
+      "moscow-court-orders-psychiatric-treatment-for-russian-post-h"
     ]
   },
   {
@@ -378,6 +489,42 @@ export const news: NewsBrief[] = [
       "24411e85",
       "rabbitmq-oauth2-flaw-enables-credentialless-admin-200c24",
       "rabbitmq-oauth2-flaw-enables-credentialless-admin-tokens"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-qt5-qtbase-on-rhel-9-2-a6113ad1",
+    "title": "Red Hat Updates qt5-qtbase on RHEL 9.2",
+    "summary": "Red Hat released an update for qt5-qtbase on RHEL 9.2 for SAP Solutions, addressing vulnerabilities that could affect Qt applications. The update includes fixes for multiple flaws, each with a CVSS base score available in the CVE references, potentially allowing remote code execution. Red Hat advises applying the patch promptly via the standard RHEL update channels to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104815",
+    "publishedAt": "2026-11-30T12:17:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-qt5-qtbase-on-rhel-9-2",
+      "article-a6113ad1",
+      "a6113ad1",
+      "red-hat-updates-qt5-qtbase-on-rhel-9-2-2ee25d"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-mysql-8-4-on-rhel-10-2-eus-6c9d3480",
+    "title": "Red Hat Updates MySQL 8.4 on RHEL 10.2 EUS",
+    "summary": "Red Hat released an update for MySQL 8.4 on RHEL 10.2 EUS, addressing vulnerabilities that could impact database servers. The update covers flaws, each with a CVSS base score listed in the CVE references, indicating remote code execution. Red Hat recommends applying the patch immediately to mitigate the risk; the update is available through the standard RHEL update channels.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104822",
+    "publishedAt": "2026-11-30T12:11:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-mysql-8-4-on-rhel-10-2-eus",
+      "article-6c9d3480",
+      "6c9d3480",
+      "red-hat-updates-mysql-8-4-on-rhel-10-2-eus-2ee25d"
     ]
   },
   {
@@ -2225,24 +2372,6 @@ export const news: NewsBrief[] = [
       "a6e3e1ce",
       "cisa-adds-three-exploited-vulnerabilities-to-catal-64c76d",
       "cisa-adds-three-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-security-update-974e1e88",
-    "title": "Red Hat Releases Critical Kernel Security Update",
-    "summary": "Red Hat released a critical kernel security update for RHEL 10.0 EUS, addressing several high-severity kernel flaws. The advisory lists CVSS base scores for each vulnerability, though specific CVE identifiers are not named, indicating potential privilege escalation or denial-of-service risks. Red Hat recommends applying the kernel update immediately; CVE links in the references provide detailed severity information.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104032",
-    "publishedAt": "2026-11-27T11:50:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-security-update",
-      "article-974e1e88",
-      "974e1e88",
-      "red-hat-releases-critical-kernel-security-update-2ee23f"
     ]
   },
   {
@@ -9361,157 +9490,6 @@ export const news: NewsBrief[] = [
       "eca8506d",
       "openai-cisco-release-shirudo-to-protect-unpatched-5f649f",
       "openai-cisco-release-shirudo-to-protect-unpatched-linux"
-    ]
-  },
-  {
-    "slug": "rhel-10-cifs-utils-update-released-ff7b7890",
-    "title": "RHEL 10 cifs-utils Update Released",
-    "summary": "Red Hat released a security update for cifs-utils on RHEL 10, fixing vulnerabilities that could enable remote code execution via SMB. Each flaw carries a CVSS base score, but the advisory lists no specific CVE identifiers. Apply the patch through standard RHEL update channels immediately; no configuration changes are required.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102887",
-    "publishedAt": "2026-11-24T12:12:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel-10-cifs-utils-update-released",
-      "article-ff7b7890",
-      "ff7b7890",
-      "rhel-10-cifs-utils-update-released-2ee175"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-ruby-3-3-security-update-bc4fc911",
-    "title": "Red Hat Issues Critical Ruby 3.3 Security Update",
-    "summary": "Red Hat released a critical security update for the ruby:3.3 module on RHEL9, addressing multiple vulnerabilities. The update mitigates high-severity flaws, each with a CVSS base score detailed in the referenced CVE links, though no active exploitation has been reported. Administrators should apply the ruby:3.3 update immediately to prevent potential denial-of-service or privilege escalation attacks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102869",
-    "publishedAt": "2026-11-24T12:10:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-ruby-3-3-security-update",
-      "article-bc4fc911",
-      "bc4fc911",
-      "red-hat-issues-critical-ruby-3-3-security-update-2ee175"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-libreoffice-security-upda-180d6662",
-    "title": "Red Hat Issues Important LibreOffice Security Update",
-    "summary": "Red Hat released an important security update for LibreOffice on RHEL9.6 Extended Update Support, addressing several vulnerabilities. Each flaw carries a CVSS base score listed in the CVE references, though no active exploitation has been documented. Users should install the LibreOffice update promptly to mitigate potential denial-of-service or privilege escalation risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102888",
-    "publishedAt": "2026-11-24T12:10:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-libreoffice-security-upda",
-      "article-180d6662",
-      "180d6662",
-      "red-hat-issues-important-libreoffice-security-upda-2ee175",
-      "red-hat-issues-important-libreoffice-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102905-important-container-tools-rhel8-s-60bcb6ec",
-    "title": "RHSA-2026:102905: Important: container-tools:rhel8 security update",
-    "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102905",
-    "publishedAt": "2026-11-24T12:08:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102905-important-container-tools-rhel8-s",
-      "article-60bcb6ec",
-      "60bcb6ec",
-      "rhsa-2026-102905-important-container-tools-rhel8-s-2ee178",
-      "rhsa-2026-102905-important-container-tools-rhel8-security-up"
-    ]
-  },
-  {
-    "slug": "infrastructure-vulnerabilities-highlight-systemic-3b11aa68",
-    "title": "Infrastructure Vulnerabilities Highlight Systemic Fragility",
-    "summary": "Schneier's essay examines how America’s critical infrastructure remains fragile due to aging systems, piecemeal patching, and hobbyist maintenance. The author argues that centralization and incremental upgrades create a single point of failure, causing widespread outages when components fail. The piece calls for systemic investment and coordinated security practices to reduce the risk of cascading infrastructure breakdowns.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
-    "publishedAt": "2026-11-24T12:06:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "infrastructure-vulnerabilities-highlight-systemic",
-      "article-3b11aa68",
-      "3b11aa68",
-      "infrastructure-vulnerabilities-highlight-systemic-6dbeac",
-      "infrastructure-vulnerabilities-highlight-systemic-fragility"
-    ]
-  },
-  {
-    "slug": "azure-api-management-flaw-used-to-steal-credential-770aa984",
-    "title": "Azure API Management flaw used to steal credentials",
-    "summary": "Microsoft warned that a vulnerability in Azure API Management (APIM) was exploited to exfiltrate credentials from customers’ instances, affecting Norwegian energy firms and others. The flaw in APIM Classic tiers lets attackers bypass authentication and retrieve stored secrets, potentially compromising downstream services. Microsoft recommends applying the latest APIM patch, disabling Classic tiers, and rotating exposed credentials immediately.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/azure-apim-vulnerability-credential-theft/",
-    "publishedAt": "2026-11-24T12:04:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "azure-api-management-flaw-used-to-steal-credential",
-      "article-770aa984",
-      "770aa984",
-      "azure-api-management-flaw-used-to-steal-credential-3bd7d5",
-      "azure-api-management-flaw-used-to-steal-credentials"
-    ]
-  },
-  {
-    "slug": "google-researcher-exposes-net-bit-flip-code-integr-9d93c4f8",
-    "title": "Google Researcher Exposes .NET Bit-Flip Code Integrity Bypass",
-    "summary": "A Google Project Zero researcher demonstrated that a single bit flip in .NET files bypasses Windows code integrity, allowing local attackers to run untrusted code. The flaw also bypassed VirtualBox process hardening on Windows and is tracked as CVE-2026-87268, exposing local privilege escalation. Administrators should update .NET Framework to the latest patch or apply vendor mitigations to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-    "publishedAt": "2026-11-24T12:02:00.000Z",
-    "cves": [
-      "CVE-2026-87268"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "google-researcher-exposes-net-bit-flip-code-integr",
-      "article-9d93c4f8",
-      "9d93c4f8",
-      "google-researcher-exposes-net-bit-flip-code-integr-54b258",
-      "google-researcher-exposes-net-bit-flip-code-integrity-bypass"
-    ]
-  },
-  {
-    "slug": "soc-budget-reset-five-priorities-to-cut-costs-5d8d7142",
-    "title": "SOC Budget Reset: Five Priorities to Cut Costs",
-    "summary": "The article outlines five priorities for SOC budget optimization aimed at reducing analyst time and lowering cyber risk. ANY.RUN estimates that threat analysis and IOC research can recover 450 analyst hours per 1,000 alerts, highlighting inefficiencies from manual investigations and redundant escalations. SOC teams should adopt automated workflows, reduce routine checks, and focus resources on investigations to achieve cost savings.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-    "publishedAt": "2026-11-24T12:01:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "soc-budget-reset-five-priorities-to-cut-costs",
-      "article-5d8d7142",
-      "5d8d7142",
-      "soc-budget-reset-five-priorities-to-cut-costs-7ecfa0"
     ]
   }
 ];

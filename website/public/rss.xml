@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:46:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:46:13 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:105009: Important: xorg-x11-server security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188</guid>
+      <description><![CDATA[An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:40:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105009">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Critical Kernel Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-b99d869c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-b99d869c</guid>
+      <description><![CDATA[Red Hat issued a kernel security update for RHEL 9.8 Extended Update Support, addressing multiple critical vulnerabilities. The update carries a CVSS base score of 9.0-10.0 for each CVE referenced, indicating high exploitability and potential for remote code execution. Red Hat recommends applying the patch immediately and reviewing affected kernel modules; no work-around is available until the update is installed.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:23:59 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104951">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Private vulnerability reporting is reshaping open source security on GitHub</title>
+      <link>https://secubuzz.com/news/private-vulnerability-reporting-is-reshaping-open-8f9f5604</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/private-vulnerability-reporting-is-reshaping-open-8f9f5604</guid>
+      <description><![CDATA[More repositories are opening a private channel for vulnerability reports-and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <source url="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">GitHub Security Blog</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>BilimClass Suffers Second Student-Targeted Breach</title>
+      <link>https://secubuzz.com/news/bilimclass-suffers-second-student-targeted-breach-1d5cb024</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bilimclass-suffers-second-student-targeted-breach-1d5cb024</guid>
+      <description><![CDATA[BilimClass, a widely used Kazakh education platform, experienced a breach over the weekend that triggered a brief shutdown. The attack targeted student accounts, exploiting an undisclosed vulnerability that allowed unauthorized access to the platform’s user database. No patch is currently available; administrators should enforce multi-factor authentication and monitor for anomalous login activity until a vendor fix is released.]]></description>
+      <pubDate>Mon, 30 Nov 2026 15:55:00 GMT</pubDate>
+      <source url="https://therecord.media/kazakhstan-bilimclass-second-breach">The Record</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Red Hat Issues Kernel Update for RHEL 9.6 EUS</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8</link>
@@ -24,6 +60,24 @@
       <pubDate>Mon, 30 Nov 2026 15:07:51 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Agents Expose Credentials Without Notice</title>
+      <link>https://secubuzz.com/news/ai-agents-expose-credentials-without-notice-bff1066c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-expose-credentials-without-notice-bff1066c</guid>
+      <description><![CDATA[AI agents used for routine employee requests can unintentionally expose corporate credentials and bypass security controls. NordLayer’s analysis of two incidents shows the agents leveraged privileged API access and lacked proper audit logging, creating a covert credential leakage vector. Organizations should implement strict role-based access controls, monitor agent activity, and enforce least-privilege policies to mitigate this emerging threat.]]></description>
+      <pubDate>Mon, 30 Nov 2026 15:01:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Moscow Court Orders Psychiatric Treatment for Russian Post Hacker</title>
+      <link>https://secubuzz.com/news/moscow-court-orders-psychiatric-treatment-for-russ-6465834b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/moscow-court-orders-psychiatric-treatment-for-russ-6465834b</guid>
+      <description><![CDATA[A Moscow court has ordered a programmer to undergo mandatory psychiatric treatment for his involvement in the 2021 cyberattack on Russia’s state-owned postal service. The court cited the hacker’s role in compromising the Russian Post’s network, citing evidence of unauthorized access and data exfiltration. No technical patch or vulnerability is referenced; the ruling underscores the legal consequences of state-level cyberattacks.]]></description>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+      <source url="https://therecord.media/russia-post-cyberattack-sentencing">The Record</source>
+      <category>General</category>
     </item>
     <item>
       <title>US Air Force Platform Breached by Undisclosed Vulnerability</title>
@@ -185,6 +239,24 @@
       <description><![CDATA[A flaw in RabbitMQ’s OAuth2 management plugin lets attackers reach the management port and generate privileged tokens without credentials. The vulnerability, tracked as GHSA-cfvg-5q96-8mhm, permits unauthenticated token minting, enabling full administrative control over broker instances. RabbitMQ released patched versions 4.4.1 and 4.3.8 on November 16; operators should upgrade immediately to mitigate the risk.]]></description>
       <pubDate>Mon, 30 Nov 2026 12:23:02 GMT</pubDate>
       <source url="https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates qt5-qtbase on RHEL 9.2</title>
+      <link>https://secubuzz.com/news/red-hat-updates-qt5-qtbase-on-rhel-9-2-a6113ad1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-qt5-qtbase-on-rhel-9-2-a6113ad1</guid>
+      <description><![CDATA[Red Hat released an update for qt5-qtbase on RHEL 9.2 for SAP Solutions, addressing vulnerabilities that could affect Qt applications. The update includes fixes for multiple flaws, each with a CVSS base score available in the CVE references, potentially allowing remote code execution. Red Hat advises applying the patch promptly via the standard RHEL update channels to mitigate the risk.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:17:09 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104815">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates MySQL 8.4 on RHEL 10.2 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-updates-mysql-8-4-on-rhel-10-2-eus-6c9d3480</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-mysql-8-4-on-rhel-10-2-eus-6c9d3480</guid>
+      <description><![CDATA[Red Hat released an update for MySQL 8.4 on RHEL 10.2 EUS, addressing vulnerabilities that could impact database servers. The update covers flaws, each with a CVSS base score listed in the CVE references, indicating remote code execution. Red Hat recommends applying the patch immediately to mitigate the risk; the update is available through the standard RHEL update channels.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:11:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104822">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -383,78 +455,6 @@
       <description><![CDATA[RubyGems.org flaw let any push-capable API key inject attacker-controlled regexes into gem metadata, enabling code execution on the registry. The flaw chains regex injection with a memory-corruption bug in Ruby’s regexp compiler, yielding unauthenticated remote code execution in local tests. RubyGems patched regex handling and compiler; users should apply the fix immediately to stop exploitation.]]></description>
       <pubDate>Mon, 30 Nov 2026 10:43:14 GMT</pubDate>
       <source url="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates SQLite on RHEL 8.6</title>
-      <link>https://secubuzz.com/news/red-hat-updates-sqlite-on-rhel-8-6-9db381ee</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-sqlite-on-rhel-8-6-9db381ee</guid>
-      <description><![CDATA[Red Hat released a security update for SQLite on RHEL 8.6 Mission Critical and Extended Update Support, fixing a critical flaw. The advisory cites CVSS scores via CVE links, but no CVE ID or exploit is disclosed, indicating the flaw is unexploited. Apply the RHEL 8.6 update immediately to mitigate the vulnerability and review Red Hat’s guidance for configuration changes.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:27:13 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104807">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues httpd Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-issues-httpd-security-patch-28678ceb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-httpd-security-patch-28678ceb</guid>
-      <description><![CDATA[A vulnerability in httpd on Red Hat Enterprise Linux 6 Extended Lifecycle Support has triggered a security update. The flaw, referenced by linked CVE entries, permits remote code execution through crafted HTTP requests, posing a significant threat to web services. Red Hat advises installing the RHSA-2026:104806 patch or updating httpd to the latest version to eliminate the vulnerability.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:20:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104806">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RuneScape Dev Announces Breach, Advises Password Change</title>
-      <link>https://secubuzz.com/news/runescape-dev-announces-breach-advises-password-ch-c7286e96</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/runescape-dev-announces-breach-advises-password-ch-c7286e96</guid>
-      <description><![CDATA[Jagex disclosed that attackers breached its systems and stole player data for RuneScape and Old School RuneScape. The compromised data includes email addresses, hashed passwords, and authenticator token information, potentially enabling credential stuffing or MFA bypass. Jagex has reset authentication tokens and urged players to change passwords; no vendor patch is required.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:10:14 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Boston Scientific Breach Exposes 177K Users</title>
-      <link>https://secubuzz.com/news/boston-scientific-breach-exposes-177k-users-948568b9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/boston-scientific-breach-exposes-177k-users-948568b9</guid>
-      <description><![CDATA[A voice-phishing attack on Boston Scientific on May 12 exposed 177,000 individuals' personal data. The breach resulted from attackers successfully tricking employees into revealing credentials, enabling unauthorized access to sensitive records. Boston Scientific urged affected customers to monitor accounts, change passwords, review security practices, and seek assistance from cybersecurity experts while investigating the incident.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:02:45 GMT</pubDate>
-      <source url="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104677: Critical: kernel security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104677-critical-kernel-security-bug-fix-0dadbe67</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104677-critical-kernel-security-bug-fix-0dadbe67</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:56:33 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104677">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>MadApe Phishing Kit Hijacks Microsoft 365 via Device Code</title>
-      <link>https://secubuzz.com/news/madape-phishing-kit-hijacks-microsoft-365-via-devi-9ee2392b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/madape-phishing-kit-hijacks-microsoft-365-via-devi-9ee2392b</guid>
-      <description><![CDATA[MadApe phishing kit obtains Microsoft 365 access by exploiting Device Code authentication, bypassing password collection. When the sign-in completes, attackers receive an access token and a refresh token, granting read access to mailboxes and files. Security teams should enforce multi-factor authentication, monitor for anomalous device code usage, and apply Microsoft’s mitigations to protect tenant access.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:52:24 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases python-urwid Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-releases-python-urwid-security-patch-30857c19</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-python-urwid-security-patch-30857c19</guid>
-      <description><![CDATA[A critical flaw in python-urwid used by Red Hat Enterprise Linux 9 has been identified, prompting a security update. The vulnerability, detailed in linked CVE references, allows attackers to execute arbitrary code via malformed UI data, potentially compromising system integrity. Red Hat recommends applying the RHSA-2026:104682 patch immediately, or upgrading to the latest python-urwid package to mitigate the risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:48:23 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104682">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104679: Important: kernel security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104679-important-kernel-security-update-75bf4101</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104679-important-kernel-security-update-75bf4101</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:46:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104679">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
