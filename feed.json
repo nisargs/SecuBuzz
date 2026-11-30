@@ -229,6 +229,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
+    "sourceUrl": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
+    "title": "QES Signature Exposes 905k Characters in GDPR Export",
+    "headline": "QES Signature Exposes 905k Characters in GDPR Export",
+    "summary": "A Qualified Electronic Signature (QES) validated an 830-page GDPR Article 15 export, yet 1,044 black bars failed to conceal plaintext, exposing 905,672 characters. The export contains usernames and complaint texts for over 1,800 third parties, exposing a plaintext leak. Teams should audit QES workflows, enforce proper redaction before signing, and tighten access controls on exported documents to stop similar exposures.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-11-28T08:18:09.000Z",
+    "ingestedAt": "2026-11-30T02:43:03.609Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
     "sourceUrl": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
     "title": "Telegram Alerts iPhone Users to Safari Vulnerability Exploit",
@@ -8306,25 +8322,6 @@
     "isFutureSkew": false,
     "cves": [
       "CVE-2026-114934"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1142/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1142/",
-    "title": "ZDI-26-1142: Autodesk AutoCAD DXF File Parsing NTLM Response Information Disclosure Vulnerability",
-    "headline": "ZDI-26-1142: Autodesk AutoCAD DXF File Parsing NTLM Response Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-77944.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T06:44:02.102Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-77944"
     ],
     "additionalSources": [],
     "isFallback": true

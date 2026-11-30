@@ -278,6 +278,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "qes-signature-exposes-905k-characters-in-gdpr-expo-17601eda",
+    "title": "QES Signature Exposes 905k Characters in GDPR Export",
+    "summary": "A Qualified Electronic Signature (QES) validated an 830-page GDPR Article 15 export, yet 1,044 black bars failed to conceal plaintext, exposing 905,672 characters. The export contains usernames and complaint texts for over 1,800 third parties, exposing a plaintext leak. Teams should audit QES workflows, enforce proper redaction before signing, and tighten access controls on exported documents to stop similar exposures.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
+    "publishedAt": "2026-11-28T08:18:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "qes-signature-exposes-905k-characters-in-gdpr-expo",
+      "article-17601eda",
+      "17601eda",
+      "qes-signature-exposes-905k-characters-in-gdpr-expo-59098e",
+      "qes-signature-exposes-905k-characters-in-gdpr-export"
+    ]
+  },
+  {
     "slug": "telegram-alerts-iphone-users-to-safari-vulnerabili-6a284e36",
     "title": "Telegram Alerts iPhone Users to Safari Vulnerability Exploit",
     "summary": "Telegram warns iPhone users on older iOS that a vulnerability lets attackers compromise devices by visiting a malicious website. The flaw exploits Safari’s rendering engine, enabling remote code execution without user interaction, observed in the wild. Apple released an iOS patch; Telegram urges users to update iOS or install the app update to mitigate.",
@@ -9550,27 +9569,6 @@ export const news: NewsBrief[] = [
       "6aef0d74",
       "zdi-26-1143-oracle-peoplesoft-peoplesoftlisteningc-77f3bb",
       "zdi-26-1143-oracle-peoplesoft-peoplesoftlisteningconnector-s"
-    ]
-  },
-  {
-    "slug": "zdi-26-1142-autodesk-autocad-dxf-file-parsing-ntlm-b593930b",
-    "title": "ZDI-26-1142: Autodesk AutoCAD DXF File Parsing NTLM Response Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-77944.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1142/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-77944"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1142-autodesk-autocad-dxf-file-parsing-ntlm",
-      "article-b593930b",
-      "b593930b",
-      "zdi-26-1142-autodesk-autocad-dxf-file-parsing-ntlm-77f3bb",
-      "zdi-26-1142-autodesk-autocad-dxf-file-parsing-ntlm-response-"
     ]
   }
 ];
