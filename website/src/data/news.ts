@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cisos-face-opportunity-amid-security-turmoil-dd1243a9",
+    "title": "CISOs Face Opportunity Amid Security Turmoil",
+    "summary": "The article reviews the current surge of security incidents-breaches, supply-chain attacks, AI-driven tools, and critical vulnerabilities-that strain organizations. These overlapping threats increase pressure on CISOs, forcing a choice between resignation and using the crisis to accelerate security investments. The piece urges proactive strategy adoption, threat-intelligence enhancement, and robust defense building to convert turmoil into a strategic advantage.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
+    "publishedAt": "2026-11-30T06:00:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisos-face-opportunity-amid-security-turmoil",
+      "article-dd1243a9",
+      "dd1243a9",
+      "cisos-face-opportunity-amid-security-turmoil-2f4157"
+    ]
+  },
+  {
     "slug": "soc-retention-requires-clear-analyst-career-paths-5a2a3690",
     "title": "SOC Retention Requires Clear Analyst Career Paths",
     "summary": "The article examines SOC analyst attrition, noting that analysts depart when learning opportunities cease. It identifies lack of career progression, trust erosion, and skill stagnation as root causes, leading to 8-16% attrition rates. It recommends establishing clear career paths into threat hunting, detection engineering, DFIR, and consulting to reduce turnover.",
@@ -29,6 +47,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-unpatched-noisytcp-kvm-flaws-persist-12076cb1",
+    "title": "Ubuntu Unpatched NoisyTCP, KVM Flaws Persist",
+    "summary": "Ubuntu has not released patches for NoisyTCP (CVE-2026-99288) and KVM nested-VM escape (CVE-2026-99312), exposing to remote crashes and VM escapes. Both flaws are high priority; NoisyTCP permits remote denial-of-service, while the KVM issue could allow a VM to escape to the host. Until official patches arrive, teams should apply workarounds, monitor kernel updates, and disable affected features to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/",
+    "publishedAt": "2026-11-30T05:22:08.000Z",
+    "cves": [
+      "CVE-2026-99288",
+      "CVE-2026-99312"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-unpatched-noisytcp-kvm-flaws-persist",
+      "article-12076cb1",
+      "12076cb1",
+      "ubuntu-unpatched-noisytcp-kvm-flaws-persist-4f6ae9"
+    ]
+  },
+  {
+    "slug": "digit-platform-sql-injection-threatens-sensitive-r-2b0b6760",
+    "title": "DIGIT Platform SQL Injection Threatens Sensitive Records",
+    "summary": "CERT-In warned of a SQL injection flaw in DIGIT Core v2.9 that could let remote attackers read, modify, or delete sensitive database records. The advisory, CIVN-2026-0570, rates the vulnerability as high severity and recommends upgrading to DIGIT Core v2.9.3. Until the update, organizations should restrict database access, enforce input validation, and monitor for suspicious queries.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw/",
+    "publishedAt": "2026-11-30T05:20:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "digit-platform-sql-injection-threatens-sensitive-r",
+      "article-2b0b6760",
+      "2b0b6760",
+      "digit-platform-sql-injection-threatens-sensitive-r-418793",
+      "digit-platform-sql-injection-threatens-sensitive-records"
+    ]
+  },
+  {
     "slug": "top-open-source-cybersecurity-tools-november-2026-c1dffbef",
     "title": "Top Open-Source Cybersecurity Tools November 2026",
     "summary": "The article curates November 2026’s most notable open-source cybersecurity solutions, highlighting their roles in strengthening security postures. It spotlights tools such as Fireperf, a utility for firewalls and routers, and the IPFire project’s measurement tool that opens fixed-rate connections to assess device behavior. Readers are encouraged to evaluate these free tools for network testing, performance monitoring, and security assessment purposes.",
@@ -44,6 +102,25 @@ export const news: NewsBrief[] = [
       "article-c1dffbef",
       "c1dffbef",
       "top-open-source-cybersecurity-tools-november-2026-5068c2"
+    ]
+  },
+  {
+    "slug": "decathlon-customer-data-breach-exposes-137-535-rec-0dd03d8b",
+    "title": "Decathlon Customer Data Breach Exposes 137,535 Records",
+    "summary": "Decathlon’s French website customers were breached on Nov. 22, 2026, when attackers accessed 137,535 records from an external provider, including names, emails, phones, addresses, orders, and deliveries. The breach exploited missing authentication in the provider’s storage, allowing unauthenticated data retrieval without credential theft. Decathlon notified affected customers, advised monitoring, and the provider applied a patch and is investigating.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/decathlon-data-breach/",
+    "publishedAt": "2026-11-30T04:54:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "decathlon-customer-data-breach-exposes-137-535-rec",
+      "article-0dd03d8b",
+      "0dd03d8b",
+      "decathlon-customer-data-breach-exposes-137-535-rec-7c949f",
+      "decathlon-customer-data-breach-exposes-137-535-records"
     ]
   },
   {
@@ -312,9 +389,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "erlang-otp-flaw-enables-tls-server-impersonation-12abc48b",
-    "title": "Erlang/OTP Flaw Enables TLS Server Impersonation",
-    "summary": "A critical Erlang/OTP flaw (CVE-2026-124286) lets attackers impersonate TLS servers and intercept TLS-1.2 traffic. The flaw bypasses server-certificate validation during the handshake, enabling unauthenticated man-in-the-middle attacks with a CVSS 9.1 score. Erlang/OTP issued an urgent patch on November 24, 2026; update immediately or disable TLS-1.2 until the fix is applied.",
+    "slug": "erlang-otp-cve-2026-124286-enables-tls-server-impe-1b822ddf",
+    "title": "Erlang/OTP CVE-2026-124286 Enables TLS Server Impersonation",
+    "summary": "A critical flaw in Erlang/OTP’s SSH implementation (CVE-2026-124286) allows attackers to impersonate TLS servers and intercept traffic. The vulnerability bypasses server-certificate validation during the TLS handshake, enabling unauthenticated man-in-the-middle attacks without credentials. Erlang/OTP released an urgent patch on November 24, 2026; update immediately or disable TLS-1.2 until the fix is applied.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
@@ -323,12 +400,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-124286"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+      }
+    ],
     "aliases": [
-      "erlang-otp-flaw-enables-tls-server-impersonation",
-      "article-12abc48b",
-      "12abc48b",
-      "erlang-otp-flaw-enables-tls-server-impersonation-5c58e2"
+      "erlang-otp-cve-2026-124286-enables-tls-server-impe",
+      "article-1b822ddf",
+      "1b822ddf",
+      "erlang-otp-cve-2026-124286-enables-tls-server-impe-5c58e2",
+      "erlang-otp-cve-2026-124286-enables-tls-server-impersonation"
     ]
   },
   {
@@ -9469,95 +9552,6 @@ export const news: NewsBrief[] = [
       "e12057d7",
       "zdi-26-1117-pwn2own-lm-studio-json-schema-server-s-77f3b1",
       "zdi-26-1117-pwn2own-lm-studio-json-schema-server-side-reques"
-    ]
-  },
-  {
-    "slug": "oracle-apex-vulnerability-cve-2026-114850-enables-dbe8006f",
-    "title": "Oracle APEX Vulnerability CVE-2026-114850 Enables Session Tampering and Validation Bypass",
-    "summary": "Oracle Autonomous AI Database APEX is affected by CVE-2026-114850, a remote flaw that allows attackers to tamper with session data or bypass validation without authentication. The vulnerability can enable session hijacking or unauthorized workspace manipulation, potentially exposing sensitive user information. Oracle has released a patch; administrators should update the APEX component immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "LOW",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1131/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114850"
-    ],
-    "additionalSources": [
-      {
-        "source": "ZDI Advisories",
-        "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1129/"
-      }
-    ],
-    "aliases": [
-      "oracle-apex-vulnerability-cve-2026-114850-enables",
-      "article-dbe8006f",
-      "dbe8006f",
-      "oracle-apex-vulnerability-cve-2026-114850-enables-77f3b7",
-      "oracle-apex-vulnerability-cve-2026-114850-enables-session-ta"
-    ]
-  },
-  {
-    "slug": "oracle-autonomous-ai-database-apex-signature-verif-20df6311",
-    "title": "Oracle Autonomous AI Database APEX Signature Verification Bypass Vulnerability",
-    "summary": "Oracle Autonomous AI Database APEX suffers a remote URL integrity bypass that lets attackers alter request signatures without authentication. The flaw, CVE-2026-114850, carries a CVSS score of 6.5 and could enable malicious request manipulation. Oracle has issued a patch; applying it will restore proper cryptographic verification of APEX requests securely.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1128/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114850"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-autonomous-ai-database-apex-signature-verif",
-      "article-20df6311",
-      "20df6311",
-      "oracle-autonomous-ai-database-apex-signature-verif-77f3b5",
-      "oracle-autonomous-ai-database-apex-signature-verification-by"
-    ]
-  },
-  {
-    "slug": "oracle-autonomous-ai-database-apex-input-validatio-a8e5db21",
-    "title": "Oracle Autonomous AI Database APEX Input Validation Flaw",
-    "summary": "A remote input validation flaw in Oracle Autonomous AI Database APEX permits attackers to bypass security checks without authentication. CVE-2026-114849 has a CVSS score of 4.8 and may allow attackers to inject malicious data into APEX forms. Oracle has released a patch; updating APEX will eliminate the input validation vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1125/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114849"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-autonomous-ai-database-apex-input-validatio",
-      "article-a8e5db21",
-      "a8e5db21",
-      "oracle-autonomous-ai-database-apex-input-validatio-77f3b4",
-      "oracle-autonomous-ai-database-apex-input-validation-flaw"
-    ]
-  },
-  {
-    "slug": "zdi-26-1137-pwn2own-oracle-autonomous-ai-database-c5bb9c6e",
-    "title": "ZDI-26-1137: (Pwn2Own) Oracle Autonomous AI Database ONNX Runtime Tree Ensemble Use-After-Free Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The following CVEs are assigned: CVE-2026-114822.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1137/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114822"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1137-pwn2own-oracle-autonomous-ai-database",
-      "article-c5bb9c6e",
-      "c5bb9c6e",
-      "zdi-26-1137-pwn2own-oracle-autonomous-ai-database-77f3b8",
-      "zdi-26-1137-pwn2own-oracle-autonomous-ai-database-onnx-runti"
     ]
   }
 ];
