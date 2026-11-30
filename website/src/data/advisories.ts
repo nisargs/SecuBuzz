@@ -2,6 +2,33 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-69200",
+    "cveID": "CVE-2026-69200",
+    "slug": "cve-2026-69200",
+    "vendor": "npm",
+    "product": "node-opcua-client",
+    "name": "node-opcua-client is vulnerable to prototype pollution via fieldsToJson()",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "A Prototype Pollution vulnerability exists in node-opcua-client@2.144.0 due to an unsafe internal implementation of the fieldsToJson() function, which allows attackers to inject malicious properties into the global prototype chain via unsanitized field names.",
+    "requiredAction": "Upgrade node-opcua-client to version 2.139.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cv5q-7543-48q4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69200"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-120705",
     "slug": "cve-2026-120705",
     "vendor": "OSGeo",
@@ -1839,33 +1866,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103026"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-115565",
-    "cveID": "CVE-2026-115565",
-    "slug": "cve-2026-115565",
-    "vendor": "npm",
-    "product": "storyblok-backup",
-    "name": "storyblok-backup: Stored path traversal via unsanitized Storyblok component names in backup output",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 5.7,
-    "severity": "Medium",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "storyblok-backup writes files using unsanitized names for Storyblok components, which are content type or schema definitions. This allows a component name containing path traversal sequences to cause backup files to be written outside the intended backup directory.",
-    "requiredAction": "Upgrade storyblok-backup to version 0.7.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vcx7-pfrh-mcfg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115565"
       }
     ],
     "source": "GITHUB"

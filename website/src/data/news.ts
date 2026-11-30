@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-105060-important-squid-security-update-91dcfa56",
+    "title": "RHSA-2026:105060: Important: squid security update",
+    "summary": "An update for squid is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105060",
+    "publishedAt": "2026-11-30T17:40:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105060-important-squid-security-update",
+      "article-91dcfa56",
+      "91dcfa56",
+      "rhsa-2026-105060-important-squid-security-update-2ee2b4"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105068-important-mrtg-security-update-6eb79644",
+    "title": "RHSA-2026:105068: Important: mrtg security update",
+    "summary": "An update for mrtg is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105068",
+    "publishedAt": "2026-11-30T17:40:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105068-important-mrtg-security-update",
+      "article-6eb79644",
+      "6eb79644",
+      "rhsa-2026-105068-important-mrtg-security-update-2ee2b4"
+    ]
+  },
+  {
     "slug": "rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188",
     "title": "RHSA-2026:105009: Important: xorg-x11-server security update",
     "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -45,6 +81,78 @@ export const news: NewsBrief[] = [
       "article-b99d869c",
       "b99d869c",
       "red-hat-releases-critical-kernel-security-update-2ee261"
+    ]
+  },
+  {
+    "slug": "usn-9222-1-rsync-vulnerabilities-871cb067",
+    "title": "USN-9222-1: rsync vulnerabilities",
+    "summary": "An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9222-1",
+    "publishedAt": "2026-11-30T16:12:56.000Z",
+    "cves": [
+      "CVE-2026-53783",
+      "CVE-2026-53789",
+      "CVE-2026-53784",
+      "CVE-2026-53785",
+      "CVE-2026-53786",
+      "CVE-2026-53788",
+      "CVE-2026-53790",
+      "CVE-2026-53791",
+      "CVE-2026-53792",
+      "CVE-2026-53793",
+      "CVE-2026-53794",
+      "CVE-2026-53795",
+      "CVE-2026-53796",
+      "CVE-2026-53797",
+      "CVE-2026-53798",
+      "CVE-2026-53799",
+      "CVE-2026-53800",
+      "CVE-2026-53801",
+      "CVE-2026-53802",
+      "CVE-2026-53803",
+      "CVE-2026-70452",
+      "CVE-2026-70453",
+      "CVE-2026-70454",
+      "CVE-2026-70455",
+      "CVE-2026-70456",
+      "CVE-2026-70457",
+      "CVE-2026-70458",
+      "CVE-2026-70459",
+      "CVE-2026-70460",
+      "CVE-2026-70461",
+      "CVE-2026-70462",
+      "CVE-2026-70463",
+      "CVE-2026-70464",
+      "CVE-2026-119741"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9222-1-rsync-vulnerabilities",
+      "article-871cb067",
+      "871cb067",
+      "usn-9222-1-rsync-vulnerabilities-7e6c9c"
+    ]
+  },
+  {
+    "slug": "hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f",
+    "title": "Hackers Sell Fully Configured ARTEX AI Pen Testing Service",
+    "summary": "Hackers are offering a $250 service to install and configure ARTEX, a self-hosted AI penetration testing platform, on customers' servers. The service includes a Russian-language version with ten built-in functions, OpenRouter support, and customization, but lacks independent verification of features and setup times. Security teams should avoid using unverified third-party services and verify ARTEX installations through official channels.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/artex-ai-sold-as-service/",
+    "publishedAt": "2026-11-30T16:00:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-sell-fully-configured-artex-ai-pen-testing",
+      "article-c8c5339f",
+      "c8c5339f",
+      "hackers-sell-fully-configured-artex-ai-pen-testing-7a7291",
+      "hackers-sell-fully-configured-artex-ai-pen-testing-service"
     ]
   },
   {
@@ -175,6 +283,25 @@ export const news: NewsBrief[] = [
       "9b1c9ca9",
       "us-air-force-platform-breached-by-undisclosed-vuln-73049e",
       "us-air-force-platform-breached-by-undisclosed-vulnerability"
+    ]
+  },
+  {
+    "slug": "hackers-advertise-one-click-google-account-hijacks-9904f8e9",
+    "title": "Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web",
+    "summary": "An underground seller claims a single click on a link hosted on a legitimate Google domain is enough to hijack a Google account. Other sellers are advertising purported Windows zero-days, including a tool that allegedly keeps Microsoft Defender running while stopping its updates.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/one-click-google-account/",
+    "publishedAt": "2026-11-30T14:35:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-advertise-one-click-google-account-hijacks",
+      "article-9904f8e9",
+      "9904f8e9",
+      "hackers-advertise-one-click-google-account-hijacks-4ed0d4",
+      "hackers-advertise-one-click-google-account-hijacks-and-windo"
     ]
   },
   {
@@ -381,6 +508,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-104860-important-tomcat-security-update-01997080",
+    "title": "RHSA-2026:104860: Important: tomcat security update",
+    "summary": "An update for tomcat is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104860",
+    "publishedAt": "2026-11-30T13:02:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104860-important-tomcat-security-update",
+      "article-01997080",
+      "01997080",
+      "rhsa-2026-104860-important-tomcat-security-update-2ee25e"
+    ]
+  },
+  {
     "slug": "wiz-unveils-ai-security-enhancements-at-re-invent-44a55ade",
     "title": "Wiz Unveils AI Security Enhancements at Re:Invent",
     "summary": "Wiz announced new AI security features at Re:Invent, aiming to protect teams from AI-powered attackers and agentic innovation. The enhancements provide deeper coverage and AI understanding from code to runtime, enabling faster detection and response. Teams should evaluate these capabilities for integration into existing security pipelines to maintain proactive AI defenses.",
@@ -396,6 +541,24 @@ export const news: NewsBrief[] = [
       "article-44a55ade",
       "44a55ade",
       "wiz-unveils-ai-security-enhancements-at-re-invent-5641fa"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104856-important-tomcat-security-update-0ad137d6",
+    "title": "RHSA-2026:104856: Important: tomcat security update",
+    "summary": "An update for tomcat is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104856",
+    "publishedAt": "2026-11-30T12:59:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104856-important-tomcat-security-update",
+      "article-0ad137d6",
+      "0ad137d6",
+      "rhsa-2026-104856-important-tomcat-security-update-2ee25e"
     ]
   },
   {
@@ -9361,135 +9524,6 @@ export const news: NewsBrief[] = [
       "738d6a07",
       "rhsa-2026-102524-important-buildah-conmon-containe-2ee169",
       "rhsa-2026-102524-important-buildah-conmon-container-selinux-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102526-important-container-tools-rhel8-s-9221ff20",
-    "title": "RHSA-2026:102526: Important: container-tools:rhel8 security update",
-    "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102526",
-    "publishedAt": "2026-11-24T12:41:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102526-important-container-tools-rhel8-s",
-      "article-9221ff20",
-      "9221ff20",
-      "rhsa-2026-102526-important-container-tools-rhel8-s-2ee169",
-      "rhsa-2026-102526-important-container-tools-rhel8-security-up"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102534-moderate-ruby-2-5-security-update-de3bf5ee",
-    "title": "RHSA-2026:102534: Moderate: ruby:2.5 security update",
-    "summary": "An update for the ruby:2.5 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102534",
-    "publishedAt": "2026-11-24T12:35:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102534-moderate-ruby-2-5-security-update",
-      "article-de3bf5ee",
-      "de3bf5ee",
-      "rhsa-2026-102534-moderate-ruby-2-5-security-update-2ee169"
-    ]
-  },
-  {
-    "slug": "bedrock-data-launches-intent-aware-ai-agent-dlp-b146ea2c",
-    "title": "Bedrock Data Launches Intent-Aware AI Agent DLP",
-    "summary": "Bedrock Data launched Agent DLP, a runtime data loss prevention tool that infers user intent and evaluates AI agent actions against policy. The tool weighs intent and behavior, enabling continued AI agent use while protecting sensitive data across tool and LLM calls. It also supports off-the-shelf integrations and offers a policy enforcement framework for AI workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/bedrock-data-agent-dlp/",
-    "publishedAt": "2026-11-24T12:34:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bedrock-data-launches-intent-aware-ai-agent-dlp",
-      "article-b146ea2c",
-      "b146ea2c",
-      "bedrock-data-launches-intent-aware-ai-agent-dlp-114ac7"
-    ]
-  },
-  {
-    "slug": "elastic-deploys-ai-agents-to-triage-soc-alerts-4214ea31",
-    "title": "Elastic Deploys AI Agents to Triage SOC Alerts",
-    "summary": "Elastic Security 9.6 introduces AlertZero, AI agents that triage alerts, hunt threats, and tune detection rules. The release adds Linux ransomware protection, expands entity resolution, and adds 143 detection rules for AI agents and LLM platforms. AlertZero groups workers into four watches-triage, threat hunting, detection engineering, and others-to automate SOC backlog.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/",
-    "publishedAt": "2026-11-24T12:27:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "elastic-deploys-ai-agents-to-triage-soc-alerts",
-      "article-4214ea31",
-      "4214ea31",
-      "elastic-deploys-ai-agents-to-triage-soc-alerts-7db374"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-thunderbird-update-for-important-vu-f9fe74d9",
-    "title": "Red Hat Issues Thunderbird Update for Important Vulnerabilities",
-    "summary": "Red Hat Enterprise Linux 8.6 receives a security update for Thunderbird, addressing several important vulnerabilities. The advisory references multiple CVEs with CVSS base scores, indicating potential remote code execution or privilege escalation if unpatched. Users should apply the update immediately to mitigate the risk, as the patch resolves all identified flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102921",
-    "publishedAt": "2026-11-24T12:23:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-thunderbird-update-for-important-vu",
-      "article-f9fe74d9",
-      "f9fe74d9",
-      "red-hat-issues-thunderbird-update-for-important-vu-2ee178",
-      "red-hat-issues-thunderbird-update-for-important-vulnerabilit"
-    ]
-  },
-  {
-    "slug": "malwarebytes-labs-announces-windows-baseline-check-5b234c95",
-    "title": "Malwarebytes Labs Announces Windows Baseline Check",
-    "summary": "Malwarebytes Labs announced a new Windows baseline protection check that identifies missing safeguards on a PC. The check highlights eight security controls and guides users to enable them, potentially preventing applications from blocking access in Windows 10 and 11. Users should run the baseline check and activate any disabled safeguards to maintain system integrity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/11/new-windows-security-check-could-let-apps-block-access",
-    "publishedAt": "2026-11-24T12:22:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malwarebytes-labs-announces-windows-baseline-check",
-      "article-5b234c95",
-      "5b234c95",
-      "malwarebytes-labs-announces-windows-baseline-check-22b5b4"
-    ]
-  },
-  {
-    "slug": "openai-cisco-release-shirudo-to-protect-unpatched-eca8506d",
-    "title": "OpenAI, Cisco Release Shirudo to Protect Unpatched Linux",
-    "summary": "OpenAI and Cisco unveiled Shirudo, an open-source AI-driven shield that protects Linux systems still lacking vendor patches. Shirudo generates runtime mitigations to block exploitation of known vulnerabilities until official patches are released, though it remains untested for production use. Security teams can deploy Shirudo as a temporary defense, but should continue applying vendor patches and monitor for tool updates.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/",
-    "publishedAt": "2026-11-24T12:20:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-cisco-release-shirudo-to-protect-unpatched",
-      "article-eca8506d",
-      "eca8506d",
-      "openai-cisco-release-shirudo-to-protect-unpatched-5f649f",
-      "openai-cisco-release-shirudo-to-protect-unpatched-linux"
     ]
   }
 ];

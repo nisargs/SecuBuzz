@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:46:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:46:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:105060: Important: squid security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105060-important-squid-security-update-91dcfa56</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105060-important-squid-security-update-91dcfa56</guid>
+      <description><![CDATA[An update for squid is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:40:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105060">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:105068: Important: mrtg security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105068-important-mrtg-security-update-6eb79644</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105068-important-mrtg-security-update-6eb79644</guid>
+      <description><![CDATA[An update for mrtg is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:40:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105068">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:105009: Important: xorg-x11-server security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188</link>
@@ -24,6 +42,24 @@
       <pubDate>Mon, 30 Nov 2026 16:23:59 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104951">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9222-1: rsync vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9222-1-rsync-vulnerabilities-871cb067</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9222-1-rsync-vulnerabilities-871cb067</guid>
+      <description><![CDATA[An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:12:56 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9222-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Hackers Sell Fully Configured ARTEX AI Pen Testing Service</title>
+      <link>https://secubuzz.com/news/hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f</guid>
+      <description><![CDATA[Hackers are offering a $250 service to install and configure ARTEX, a self-hosted AI penetration testing platform, on customers' servers. The service includes a Russian-language version with ten built-in functions, OpenRouter support, and customization, but lacks independent verification of features and setup times. Security teams should avoid using unverified third-party services and verify ARTEX installations through official channels.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:00:36 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/artex-ai-sold-as-service/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Private vulnerability reporting is reshaping open source security on GitHub</title>
@@ -87,6 +123,15 @@
       <pubDate>Mon, 30 Nov 2026 14:54:33 GMT</pubDate>
       <source url="https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/">Check Point Research</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web</title>
+      <link>https://secubuzz.com/news/hackers-advertise-one-click-google-account-hijacks-9904f8e9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-advertise-one-click-google-account-hijacks-9904f8e9</guid>
+      <description><![CDATA[An underground seller claims a single click on a link hosted on a legitimate Google domain is enough to hijack a Google account. Other sellers are advertising purported Windows zero-days, including a tool that allegedly keeps Microsoft Defender running while stopping its updates.]]></description>
+      <pubDate>Mon, 30 Nov 2026 14:35:16 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/one-click-google-account/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues Kernel Update for RHEL 8</title>
@@ -188,6 +233,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:104860: Important: tomcat security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104860-important-tomcat-security-update-01997080</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104860-important-tomcat-security-update-01997080</guid>
+      <description><![CDATA[An update for tomcat is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:02:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104860">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Wiz Unveils AI Security Enhancements at Re:Invent</title>
       <link>https://secubuzz.com/news/wiz-unveils-ai-security-enhancements-at-re-invent-44a55ade</link>
       <guid isPermaLink="true">https://secubuzz.com/news/wiz-unveils-ai-security-enhancements-at-re-invent-44a55ade</guid>
@@ -195,6 +249,15 @@
       <pubDate>Mon, 30 Nov 2026 13:01:02 GMT</pubDate>
       <source url="https://www.wiz.io/blog/wiz-at-reinvent-2026">Wiz Research</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104856: Important: tomcat security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104856-important-tomcat-security-update-0ad137d6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104856-important-tomcat-security-update-0ad137d6</guid>
+      <description><![CDATA[An update for tomcat is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:59:09 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104856">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues Kernel-RT Update for RHEL 8</title>
@@ -392,69 +455,6 @@
       <description><![CDATA[Red Hat released an important security update for SQLite on RHEL 8.8 Update Services for SAP Solutions and the Telecommunications Update Service, fixing vulnerabilities. Each flaw carries a CVSS base score and links to its CVE entry, though no specific CVE IDs are cited in the advisory. Apply the update to eliminate code execution and privilege escalation risks within SQLite.]]></description>
       <pubDate>Mon, 30 Nov 2026 11:13:42 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104808">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Important Tomcat Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-important-tomcat-update-431c9dcf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-tomcat-update-431c9dcf</guid>
-      <description><![CDATA[Red Hat released an important Tomcat update for Enterprise Linux 10, addressing vulnerabilities that could allow remote attackers to gain elevated privileges. The flaws involve improper handling of request parameters, and CVSS base scores are available for each vulnerability. Red Hat released the patch in advisory 104827; administrators should apply it immediately and verify Tomcat restarts correctly.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:12:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104827">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical MySQL 8.4 Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-mysql-8-4-update-bd305901</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-mysql-8-4-update-bd305901</guid>
-      <description><![CDATA[Red Hat released a critical MySQL 8.4 update for Enterprise Linux 10.0 Extended Update Support, fixing vulnerabilities that could let remote attackers gain privileges. The flaws involve improper input validation in the query parser, with CVSS scores up to 9.1, and a public PoC demonstrates unauthenticated exploitation. Apply the patch from advisory 104811 immediately and verify MySQL restarts correctly.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:10:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104811">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates SQLite on RHEL 8.4</title>
-      <link>https://secubuzz.com/news/red-hat-updates-sqlite-on-rhel-8-4-63ae18f2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-sqlite-on-rhel-8-4-63ae18f2</guid>
-      <description><![CDATA[Red Hat released a security update for SQLite on RHEL 8.4 Mission Critical and Extended Update Support, fixing a critical flaw. The advisory cites CVSS scores via CVE links, but no CVE ID or exploit is disclosed, indicating the flaw is unexploited. Apply the RHEL 8.4 update immediately to mitigate the vulnerability and review Red Hat’s guidance for configuration changes.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:08:42 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104809">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Tomcat Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-tomcat-security-update-85923d40</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tomcat-security-update-85923d40</guid>
-      <description><![CDATA[Red Hat released a Tomcat security update for RHEL 10.0 Extended Update Support, fixing multiple vulnerabilities. The update is rated Important, with CVSS base scores linked via CVE references, indicating high exploitation risk. Apply the patch immediately through Red Hat’s update channels; no workaround is available, and the fix mitigates potential remote code execution.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:08:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104828">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Jagex Confirms User Data Breach, Resets Tokens</title>
-      <link>https://secubuzz.com/news/jagex-confirms-user-data-breach-resets-tokens-bf784c2d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jagex-confirms-user-data-breach-resets-tokens-bf784c2d</guid>
-      <description><![CDATA[Jagex recently confirmed attackers accessed user data, including email addresses, hashed passwords, and authenticator tokens for RuneScape titles. No game or payment data was exposed, but compromised credentials could enable credential stuffing or MFA bypass. Jagex reset authentication tokens and urged users to change passwords; no vendor patch is needed.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:58:13 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Linux Kernel Updates Bug Reporting Guidelines</title>
-      <link>https://secubuzz.com/news/linux-kernel-updates-bug-reporting-guidelines-7f809f08</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-updates-bug-reporting-guidelines-7f809f08</guid>
-      <description><![CDATA[Linus Torvalds merged an update to the Linux kernel’s security bug-reporting guide ahead of Linux 7.4-rc5, redefining report submission and follow-up. The revision consolidates inconsistent instructions, clarifying AI-discovered bug handling and public fix procedures, but introduces no new flaw. The guide is now part of the kernel source; developers should reference it when reporting vulnerabilities to maintain consistency.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:57:11 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RubyGems Regex Injection Enables Authenticated RCE</title>
-      <link>https://secubuzz.com/news/rubygems-regex-injection-enables-authenticated-rce-4496fa67</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rubygems-regex-injection-enables-authenticated-rce-4496fa67</guid>
-      <description><![CDATA[RubyGems.org flaw let any push-capable API key inject attacker-controlled regexes into gem metadata, enabling code execution on the registry. The flaw chains regex injection with a memory-corruption bug in Ruby’s regexp compiler, yielding unauthenticated remote code execution in local tests. RubyGems patched regex handling and compiler; users should apply the fix immediately to stop exploitation.]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:43:14 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
   </channel>
