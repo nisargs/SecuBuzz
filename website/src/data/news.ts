@@ -11,6 +11,136 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-python-urwid-security-update-ef474e01",
+    "title": "Red Hat Releases Python-Urwid Security Update",
+    "summary": "Red Hat released a security update for the python-urwid library on RHEL 10, addressing a vulnerability that could allow unauthorized code execution. The flaw permits arbitrary code execution via malformed input, with a CVSS score classified as Important, indicating high severity. Red Hat recommends applying the RHSA-2026:104683 update immediately; no additional workarounds are required.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104683",
+    "publishedAt": "2026-11-30T09:38:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-python-urwid-security-update",
+      "article-ef474e01",
+      "ef474e01",
+      "red-hat-releases-python-urwid-security-update-2ee256"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-rt-security-update-8ff8ca49",
+    "title": "Red Hat Issues Kernel-RT Security Update",
+    "summary": "Red Hat released a kernel-rt security update for RHEL 7 ELS, addressing multiple kernel vulnerabilities. The update fixes several CVE-identified flaws, each with a CVSS base score listed in the advisory references, and is rated Important. Apply the kernel-rt patch promptly to prevent exploitation, preserve system stability, and maintain operational continuity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104678",
+    "publishedAt": "2026-11-30T09:15:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-rt-security-update",
+      "article-8ff8ca49",
+      "8ff8ca49",
+      "red-hat-issues-kernel-rt-security-update-2ee256"
+    ]
+  },
+  {
+    "slug": "rubygems-upload-flaw-enables-authenticated-rce-4d062611",
+    "title": "RubyGems Upload Flaw Enables Authenticated RCE",
+    "summary": "RubyGems.org disclosed a critical package upload flaw that allows authenticated attackers to execute code on registry servers by manipulating gem metadata processing. Maintainers demonstrated remote code execution in a local test using Ruby 4.0.9, but no evidence of public exploitation has been observed. Security teams should apply the RubyGems patch immediately and monitor registry logs for anomalous upload activity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-rubygems-vulnerability/",
+    "publishedAt": "2026-11-30T08:57:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rubygems-upload-flaw-enables-authenticated-rce",
+      "article-4d062611",
+      "4d062611",
+      "rubygems-upload-flaw-enables-authenticated-rce-78839f"
+    ]
+  },
+  {
+    "slug": "easydns-breach-exposes-customer-data-and-aws-keys-7399ac5a",
+    "title": "easyDNS Breach Exposes Customer Data and AWS Keys",
+    "summary": "Canadian registrar easyDNS confirmed attackers breached its AWS account, exfiltrating customer personal data and AWS access keys. The breach leveraged unauthorized access to the AWS environment, potentially enabling credential theft and further compromise of customer services. easyDNS has notified affected customers, reset compromised keys, and is conducting a full security review of its AWS infrastructure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "publishedAt": "2026-11-30T08:53:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "easydns-breach-exposes-customer-data-and-aws-keys",
+      "article-7399ac5a",
+      "7399ac5a",
+      "easydns-breach-exposes-customer-data-and-aws-keys-2ee726"
+    ]
+  },
+  {
+    "slug": "android-banking-malware-godfather-tech-targets-182-36c9c9e0",
+    "title": "Android Banking Malware Godfather Tech Targets 182 Banks",
+    "summary": "Researchers uncovered Android banking malware, Godfather Tech, that impersonates 182 banks across 56 countries and 38 crypto platforms. The malware leverages AI to identify high-value victims, harvesting credentials and facilitating unauthorized financial transfers. Security teams should update Android OS, install reputable security apps, and monitor for suspicious banking app behavior.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "publishedAt": "2026-11-30T08:51:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-banking-malware-godfather-tech-targets-182",
+      "article-36c9c9e0",
+      "36c9c9e0",
+      "android-banking-malware-godfather-tech-targets-182-1f6159",
+      "android-banking-malware-godfather-tech-targets-182-banks"
+    ]
+  },
+  {
+    "slug": "wp-rocket-cve-enables-unauthenticated-php-code-exe-cf102927",
+    "title": "WP Rocket CVE Enables Unauthenticated PHP Code Execution",
+    "summary": "A critical WP Rocket flaw, CVE-2026-125812 (CVSS 9.8), permits unauthenticated attackers to write and execute malicious PHP code on vulnerable WordPress sites. The vulnerability affects WP Rocket versions 3.15 through 3.24.1 and is actively exploitable, as demonstrated by public proof-of-concept attacks. Administrators must upgrade to WP Rocket 3.24.2 or later immediately to block code injection and maintain site integrity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/",
+    "publishedAt": "2026-11-30T08:50:23.000Z",
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "wp-rocket-cve-enables-unauthenticated-php-code-exe",
+      "article-cf102927",
+      "cf102927",
+      "wp-rocket-cve-enables-unauthenticated-php-code-exe-4d5874",
+      "wp-rocket-cve-enables-unauthenticated-php-code-execution"
+    ]
+  },
+  {
+    "slug": "top-10-ai-security-tools-ranked-2026-c4dacb09",
+    "title": "Top 10 AI Security Tools Ranked 2026",
+    "summary": "The article presents a 2026 ranking of AI security solutions, covering LLM runtime protection, AI-SPM, supply-chain hardening, and model red-teaming. Each vendor is scored within its lane, and the list highlights leaders in prompt-injection shielding, asset governance, and model hardening. Security teams can use the rankings to prioritize investments in AI-centric defensive tooling and align procurement with industry best practices.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-ai-security-tools/",
+    "publishedAt": "2026-11-30T08:36:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-ai-security-tools-ranked-2026",
+      "article-c4dacb09",
+      "c4dacb09",
+      "top-10-ai-security-tools-ranked-2026-669134"
+    ]
+  },
+  {
     "slug": "dwp-systems-offline-after-deliberate-cyberattack-ca7cadd8",
     "title": "DWP Systems Offline After Deliberate Cyberattack",
     "summary": "The UK Department for Work and Pensions experienced a deliberate cyberattack that forced its systems offline. The attack likely involved unauthorized access to internal networks, disrupting service availability and potentially exposing sensitive employee data; however, no data exfiltration was reported. Security teams should conduct a full forensic investigation, patch vulnerable systems, and reinforce network segmentation to prevent future incidents.",
@@ -9427,117 +9557,6 @@ export const news: NewsBrief[] = [
       "article-778a739a",
       "778a739a",
       "red-hat-issues-important-webkit2gtk3-update-2ee175"
-    ]
-  },
-  {
-    "slug": "hackers-compromise-check-point-management-servers-360328a1",
-    "title": "Hackers Compromise Check Point Management Servers",
-    "summary": "Hackers have compromised Check Point Security Management Servers, which store firewall rule sets that govern corporate traffic filtering. The ongoing campaign has affected at least 22 organizations worldwide, and attackers retain active access to many servers, exposing critical network controls. Check Point recommends applying the latest firmware patches, disabling unused management interfaces, and monitoring for anomalous configuration changes.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/check-point-security-management-servers/",
-    "publishedAt": "2026-11-24T07:03:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-compromise-check-point-management-servers",
-      "article-360328a1",
-      "360328a1",
-      "hackers-compromise-check-point-management-servers-4c8a3c"
-    ]
-  },
-  {
-    "slug": "google-cloud-ciso-discusses-agentic-ai-in-soc-f18561ce",
-    "title": "Google Cloud CISO Discusses Agentic AI in SOC",
-    "summary": "Google Cloud CISO Chris Betz spoke about agentic AI in security operations during a Help Net Security interview. He noted that automation lets attackers traverse networks in minutes, questioned junior analyst roles, and urged reassessment of controls and board oversight. Betz advised organizations to evolve SOC workflows with AI-driven threat hunting and governance to counter increasingly stealthy espionage groups.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/chris-betz-google-agentic-ai-security/",
-    "publishedAt": "2026-11-24T07:00:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-cloud-ciso-discusses-agentic-ai-in-soc",
-      "article-f18561ce",
-      "f18561ce",
-      "google-cloud-ciso-discusses-agentic-ai-in-soc-72b4c2"
-    ]
-  },
-  {
-    "slug": "ransomware-groups-multiply-despite-fewer-victim-pa-db29ac26",
-    "title": "Ransomware Groups Multiply Despite Fewer Victim Payments",
-    "summary": "Check Point Research’s State of Ransomware Q3 2026 report lists 2,830 victims on data-leak sites, the highest quarterly total on record. July, August, and September accounted for 964, 1,042, and 824 victims respectively, indicating a sustained expansion of active ransomware groups. The report shows declining payments but continued brand proliferation, stressing the need for stronger defensive measures.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/check-point-ransomware-attacks-q3-2026-report/",
-    "publishedAt": "2026-11-24T06:30:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ransomware-groups-multiply-despite-fewer-victim-pa",
-      "article-db29ac26",
-      "db29ac26",
-      "ransomware-groups-multiply-despite-fewer-victim-pa-78ca87",
-      "ransomware-groups-multiply-despite-fewer-victim-payments"
-    ]
-  },
-  {
-    "slug": "aws-european-sovereign-cloud-architecture-and-comp-1475af38",
-    "title": "AWS European Sovereign Cloud: Architecture and Compliance Overview",
-    "summary": "AWS European Sovereign Cloud offers infrastructure designed to meet European data sovereignty requirements, providing isolated regions and compliance with local regulations. The architecture provides physical and logical separation, encryption controls, and audit capabilities, enabling organizations to retain full data control while leveraging AWS services. Customers can evaluate the platform against certifications and compliance frameworks to determine suitability for sensitive workloads.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/aws-european-sovereign-cloud-details/",
-    "publishedAt": "2026-11-24T06:15:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aws-european-sovereign-cloud-architecture-and-comp",
-      "article-1475af38",
-      "1475af38",
-      "aws-european-sovereign-cloud-architecture-and-comp-ae595c",
-      "aws-european-sovereign-cloud-architecture-and-compliance-ove"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-cockpit-security-update-bbd94913",
-    "title": "Red Hat Releases Cockpit Security Update",
-    "summary": "Red Hat issued an Important security update for the cockpit component on Enterprise Linux 9.4 Update Services for SAP Solutions. The advisory cites several CVEs with CVSS scores, but no specific CVE ID is listed. Administrators should apply the cockpit update immediately to mitigate the identified vulnerabilities and consult the CVE links for detailed impact.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102813",
-    "publishedAt": "2026-11-24T06:12:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-cockpit-security-update",
-      "article-bbd94913",
-      "bbd94913",
-      "red-hat-releases-cockpit-security-update-2ee174"
-    ]
-  },
-  {
-    "slug": "splitsecure-unveils-secret-splitting-access-contro-2a84a83e",
-    "title": "SplitSecure Unveils Secret-Splitting Access Control Platform",
-    "summary": "SplitSecure announced a new access control platform built on secret-splitting technology to replace password managers, PAM, and vaults. The architecture supports passwords, passkeys, one-time codes, SAML & OIDC federation, and SSH, enabling secure credential handling for humans and AI agents. Organizations should evaluate the platform for integration with existing identity systems and assess its impact on compliance and operational workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/splitsecure-launches-new-access-control-architecture-for-humans-and-ai-agents/",
-    "publishedAt": "2026-11-24T06:07:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "splitsecure-unveils-secret-splitting-access-contro",
-      "article-2a84a83e",
-      "2a84a83e",
-      "splitsecure-unveils-secret-splitting-access-contro-5b17cc",
-      "splitsecure-unveils-secret-splitting-access-control-platform"
     ]
   }
 ];

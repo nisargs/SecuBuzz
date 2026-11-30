@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:45:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:45:33 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Python-Urwid Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-python-urwid-security-update-ef474e01</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-python-urwid-security-update-ef474e01</guid>
+      <description><![CDATA[Red Hat released a security update for the python-urwid library on RHEL 10, addressing a vulnerability that could allow unauthorized code execution. The flaw permits arbitrary code execution via malformed input, with a CVSS score classified as Important, indicating high severity. Red Hat recommends applying the RHSA-2026:104683 update immediately; no additional workarounds are required.]]></description>
+      <pubDate>Mon, 30 Nov 2026 09:38:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104683">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel-RT Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-8ff8ca49</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-rt-security-update-8ff8ca49</guid>
+      <description><![CDATA[Red Hat released a kernel-rt security update for RHEL 7 ELS, addressing multiple kernel vulnerabilities. The update fixes several CVE-identified flaws, each with a CVSS base score listed in the advisory references, and is rated Important. Apply the kernel-rt patch promptly to prevent exploitation, preserve system stability, and maintain operational continuity.]]></description>
+      <pubDate>Mon, 30 Nov 2026 09:15:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104678">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RubyGems Upload Flaw Enables Authenticated RCE</title>
+      <link>https://secubuzz.com/news/rubygems-upload-flaw-enables-authenticated-rce-4d062611</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rubygems-upload-flaw-enables-authenticated-rce-4d062611</guid>
+      <description><![CDATA[RubyGems.org disclosed a critical package upload flaw that allows authenticated attackers to execute code on registry servers by manipulating gem metadata processing. Maintainers demonstrated remote code execution in a local test using Ruby 4.0.9, but no evidence of public exploitation has been observed. Security teams should apply the RubyGems patch immediately and monitor registry logs for anomalous upload activity.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:57:03 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/critical-rubygems-vulnerability/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>easyDNS Breach Exposes Customer Data and AWS Keys</title>
+      <link>https://secubuzz.com/news/easydns-breach-exposes-customer-data-and-aws-keys-7399ac5a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/easydns-breach-exposes-customer-data-and-aws-keys-7399ac5a</guid>
+      <description><![CDATA[Canadian registrar easyDNS confirmed attackers breached its AWS account, exfiltrating customer personal data and AWS access keys. The breach leveraged unauthorized access to the AWS environment, potentially enabling credential theft and further compromise of customer services. easyDNS has notified affected customers, reset compromised keys, and is conducting a full security review of its AWS infrastructure.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:53:56 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Android Banking Malware Godfather Tech Targets 182 Banks</title>
+      <link>https://secubuzz.com/news/android-banking-malware-godfather-tech-targets-182-36c9c9e0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/android-banking-malware-godfather-tech-targets-182-36c9c9e0</guid>
+      <description><![CDATA[Researchers uncovered Android banking malware, Godfather Tech, that impersonates 182 banks across 56 countries and 38 crypto platforms. The malware leverages AI to identify high-value victims, harvesting credentials and facilitating unauthorized financial transfers. Security teams should update Android OS, install reputable security apps, and monitor for suspicious banking app behavior.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:51:11 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>WP Rocket CVE Enables Unauthenticated PHP Code Execution</title>
+      <link>https://secubuzz.com/news/wp-rocket-cve-enables-unauthenticated-php-code-exe-cf102927</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wp-rocket-cve-enables-unauthenticated-php-code-exe-cf102927</guid>
+      <description><![CDATA[A critical WP Rocket flaw, CVE-2026-125812 (CVSS 9.8), permits unauthenticated attackers to write and execute malicious PHP code on vulnerable WordPress sites. The vulnerability affects WP Rocket versions 3.15 through 3.24.1 and is actively exploitable, as demonstrated by public proof-of-concept attacks. Administrators must upgrade to WP Rocket 3.24.2 or later immediately to block code injection and maintain site integrity.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:50:23 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Top 10 AI Security Tools Ranked 2026</title>
+      <link>https://secubuzz.com/news/top-10-ai-security-tools-ranked-2026-c4dacb09</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-10-ai-security-tools-ranked-2026-c4dacb09</guid>
+      <description><![CDATA[The article presents a 2026 ranking of AI security solutions, covering LLM runtime protection, AI-SPM, supply-chain hardening, and model red-teaming. Each vendor is scored within its lane, and the list highlights leaders in prompt-injection shielding, asset governance, and model hardening. Security teams can use the rankings to prioritize investments in AI-centric defensive tooling and align procurement with industry best practices.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:36:32 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-ai-security-tools/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>DWP Systems Offline After Deliberate Cyberattack</title>
       <link>https://secubuzz.com/news/dwp-systems-offline-after-deliberate-cyberattack-ca7cadd8</link>
@@ -393,69 +456,6 @@
       <pubDate>Fri, 27 Nov 2026 14:22:06 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/">BleepingComputer</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Japan Education Ministry Exposes Procurement System Breach</title>
-      <link>https://secubuzz.com/news/japan-education-ministry-exposes-procurement-syste-98eb9007</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/japan-education-ministry-exposes-procurement-syste-98eb9007</guid>
-      <description><![CDATA[Hackers breached Japan’s education ministry procurement system, accessing business records and email addresses. The breach exploited an unspecified vulnerability in the ministry’s procurement platform, exposing sensitive corporate data and potentially enabling credential compromise. The ministry has disclosed the incident and is investigating; affected parties should monitor for phishing and consider credential rotation.]]></description>
-      <pubDate>Fri, 27 Nov 2026 14:15:00 GMT</pubDate>
-      <source url="https://therecord.media/japan-education-ministry-cyberattack">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Mitel Advises Update for OpenScape 4000 Vulnerability</title>
-      <link>https://secubuzz.com/news/mitel-advises-update-for-openscape-4000-vulnerabil-d2404ffb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mitel-advises-update-for-openscape-4000-vulnerabil-d2404ffb</guid>
-      <description><![CDATA[Mitel issued an advisory for a vulnerability affecting OpenScape 4000 and its Manager before version 11 R2.14. The flaw allows unauthorized access to configuration data, potentially enabling attackers to modify system settings; no public exploit is reported. Administrators should review the Mitel links and apply the available patch to secure the affected components.]]></description>
-      <pubDate>Fri, 27 Nov 2026 13:36:37 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1212">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Ruby 4.0 Update for RHEL 9.8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-ruby-4-0-update-for-rhel-9-a3a0ff11</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-ruby-4-0-update-for-rhel-9-a3a0ff11</guid>
-      <description><![CDATA[Red Hat released a critical security update for the ruby:4.0 module on RHEL 9.8 Extended Update Support. The patch addresses multiple high-severity vulnerabilities with CVSS scores, though specific CVE identifiers are not disclosed; the impact is classified as Critical. System administrators should apply the ruby:4.0 update immediately and verify the CVSS details linked in the advisory.]]></description>
-      <pubDate>Fri, 27 Nov 2026 13:26:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104035">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical Ruby 3.3 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-ruby-3-3-security-update-1935c625</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-ruby-3-3-security-update-1935c625</guid>
-      <description><![CDATA[Red Hat issued a critical update for ruby:3.3 on RHEL 9.4 for SAP Solutions, fixing multiple high-impact flaws. The patch addresses several CVE-linked vulnerabilities, each with a high CVSS base score, though the advisory does not list specific CVE IDs. System administrators should apply the ruby:3.3 update promptly and verify application compatibility per Red Hat’s deployment guidance.]]></description>
-      <pubDate>Fri, 27 Nov 2026 13:25:41 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104036">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FIFA Systems Breached, Personal Data Exposed</title>
-      <link>https://secubuzz.com/news/fifa-systems-breached-personal-data-exposed-d9a1938a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fifa-systems-breached-personal-data-exposed-d9a1938a</guid>
-      <description><![CDATA[FIFA’s internal systems were compromised, exposing a limited set of personal and business data to attackers. The intrusion involved unauthorized access to protected databases, but the attack vector and exact timing remain undisclosed. FIFA is coordinating with law enforcement and has initiated an internal investigation, urging affected parties to monitor for potential data misuse.]]></description>
-      <pubDate>Fri, 27 Nov 2026 13:21:50 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>SAP Confirms Source Code Breach Incident</title>
-      <link>https://secubuzz.com/news/sap-confirms-source-code-breach-incident-416d8256</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sap-confirms-source-code-breach-incident-416d8256</guid>
-      <description><![CDATA[SAP confirmed a cybersecurity incident after reports that attackers accessed its software development infrastructure, potentially compromising source code. The breach involved unauthorized intrusion into development environments, raising concerns about intellectual property theft and future product integrity. SAP is investigating the incident, reviewing access controls, and will disclose further remediation steps once the scope is fully understood.]]></description>
-      <pubDate>Fri, 27 Nov 2026 13:15:00 GMT</pubDate>
-      <source url="https://therecord.media/sap-germany-cyberattack-github">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel Update for RHEL 10.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-10-da4c3b22</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-10-da4c3b22</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 10.2 EUS addressing critical security issues. The update mitigates several vulnerabilities with CVSS scores, though specific CVE identifiers are not listed; the severity rating is classified as Critical by Product Security. Administrators should apply the kernel patch immediately to eliminate the exposed flaws and review the CVSS details linked in the advisory.]]></description>
-      <pubDate>Fri, 27 Nov 2026 13:09:00 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104044">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
