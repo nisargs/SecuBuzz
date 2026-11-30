@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:44:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:45:38 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DWP Systems Offline After Deliberate Cyberattack</title>
+      <link>https://secubuzz.com/news/dwp-systems-offline-after-deliberate-cyberattack-ca7cadd8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dwp-systems-offline-after-deliberate-cyberattack-ca7cadd8</guid>
+      <description><![CDATA[The UK Department for Work and Pensions experienced a deliberate cyberattack that forced its systems offline. The attack likely involved unauthorized access to internal networks, disrupting service availability and potentially exposing sensitive employee data; however, no data exfiltration was reported. Security teams should conduct a full forensic investigation, patch vulnerable systems, and reinforce network segmentation to prevent future incidents.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:22:53 GMT</pubDate>
+      <source url="https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Malwarebytes Labs Weekly Security Overview: Nov 23-29</title>
+      <link>https://secubuzz.com/news/malwarebytes-labs-weekly-security-overview-nov-23-5355e58c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malwarebytes-labs-weekly-security-overview-nov-23-5355e58c</guid>
+      <description><![CDATA[Malwarebytes Labs released a comprehensive weekly security roundup covering topics from November 23 to November 29, 2026. The overview includes trends in malware, threat intelligence, defensive tooling, and emerging attack vectors observed during that period daily. The report serves as a concise reference for security professionals monitoring current threats and best practices.]]></description>
+      <pubDate>Mon, 30 Nov 2026 08:01:00 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Update for MySQL 8.4 on RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-mysql-8-4-on-rh-ea95e86c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-update-for-mysql-8-4-on-rh-ea95e86c</guid>
+      <description><![CDATA[Red Hat released a critical update for mysql:8.4 on RHEL 8, fixing remote code execution risks. The patch addresses input-validation flaws that could trigger buffer overflows and privilege escalation; CVSS scores are high, but CVE IDs are not listed. Administrators must install the mysql:8.4 update immediately to eliminate the critical vulnerability.]]></description>
+      <pubDate>Mon, 30 Nov 2026 07:48:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104053">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Update for MySQL 8.4 on RHEL 9</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-mysql-8-4-on-rh-eb95e9ff</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-update-for-mysql-8-4-on-rh-eb95e9ff</guid>
+      <description><![CDATA[Red Hat released a critical update for mysql:8.4 on RHEL 9, fixing remote code execution risks. The patch addresses input-validation flaws that could trigger buffer overflows and privilege escalation; CVSS scores are high, but CVE IDs are not listed. Administrators must install the mysql:8.4 update immediately to eliminate the critical vulnerability.]]></description>
+      <pubDate>Mon, 30 Nov 2026 07:46:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104052">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Critical Ruby Update for RHEL 10.2</title>
       <link>https://secubuzz.com/news/red-hat-issues-critical-ruby-update-for-rhel-10-2-fd7e7069</link>
@@ -420,42 +456,6 @@
       <pubDate>Fri, 27 Nov 2026 13:09:00 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104044">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical MySQL 8.4 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-mysql-8-4-security-update-a32a6b44</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-mysql-8-4-security-update-a32a6b44</guid>
-      <description><![CDATA[Red Hat released a critical security update for MySQL 8.4 on RHEL 10, fixing multiple vulnerabilities that could enable remote code execution. Each flaw carries a CVSS base score listed in the references, indicating high severity, though specific CVE identifiers are not disclosed. Security teams should apply the patch immediately; Red Hat provides detailed guidance in the advisory.]]></description>
-      <pubDate>Fri, 27 Nov 2026 12:52:32 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104048">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>SYS010 Malware Steals Meta Business Accounts via Fake Ads</title>
-      <link>https://secubuzz.com/news/sys010-malware-steals-meta-business-accounts-via-f-7f849f4b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sys010-malware-steals-meta-business-accounts-via-f-7f849f4b</guid>
-      <description><![CDATA[Fake Facebook ads distribute SYS010, an information stealer that targets Meta Business accounts and Gmail. The malware installs a wallpaper app that runs background code, forces browsers to install cookie-stealing extensions, and harvests session cookies and advertising data. Users should avoid suspicious ads, uninstall the wallpaper app, and update browsers to block malicious extensions.]]></description>
-      <pubDate>Fri, 27 Nov 2026 12:29:38 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/new-sys010-malware/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Remus Stealer Chrome Extension Compromises Gmail Data</title>
-      <link>https://secubuzz.com/news/remus-stealer-chrome-extension-compromises-gmail-d-a8cd6948</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/remus-stealer-chrome-extension-compromises-gmail-d-a8cd6948</guid>
-      <description><![CDATA[Remus Stealer’s malicious Chrome extension infiltrated Gmail accounts, reading unread messages without requiring password theft. The extension exploits the browser’s permission model, accessing Gmail data after re-authentication or during an open session, enabling covert data exfiltration. Users should immediately remove the extension, revoke its permissions, and monitor account activity for unauthorized access to mitigate the threat.]]></description>
-      <pubDate>Fri, 27 Nov 2026 12:09:14 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Outages at Major Firms Attributed to Economic Factors</title>
-      <link>https://secubuzz.com/news/outages-at-major-firms-attributed-to-economic-fact-2af56320</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/outages-at-major-firms-attributed-to-economic-fact-2af56320</guid>
-      <description><![CDATA[Outages at Microsoft, FAA, banks, United Airlines, NSA network, and Apple were reported. Investigations found no coordinated cyberattack or malicious activity; the disruptions stemmed from unrelated economic or operational failures. No security patches or mitigations are required; organizations should review internal resilience and contingency planning to address such economic disruptions.]]></description>
-      <pubDate>Fri, 27 Nov 2026 12:02:23 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html">Schneier on Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

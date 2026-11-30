@@ -1,5 +1,69 @@
 [
   {
+    "id": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "sourceUrl": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "title": "DWP Systems Offline After Deliberate Cyberattack",
+    "headline": "DWP Systems Offline After Deliberate Cyberattack",
+    "summary": "The UK Department for Work and Pensions experienced a deliberate cyberattack that forced its systems offline. The attack likely involved unauthorized access to internal networks, disrupting service availability and potentially exposing sensitive employee data; however, no data exfiltration was reported. Security teams should conduct a full forensic investigation, patch vulnerable systems, and reinforce network segmentation to prevent future incidents.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-11-30T08:22:53.000Z",
+    "ingestedAt": "2026-11-30T08:43:18.232Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
+    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
+    "title": "Malwarebytes Labs Weekly Security Overview: Nov 23-29",
+    "headline": "Malwarebytes Labs Weekly Security Overview: Nov 23-29",
+    "summary": "Malwarebytes Labs released a comprehensive weekly security roundup covering topics from November 23 to November 29, 2026. The overview includes trends in malware, threat intelligence, defensive tooling, and emerging attack vectors observed during that period daily. The report serves as a concise reference for security professionals monitoring current threats and best practices.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "publishedAt": "2026-11-30T08:01:00.000Z",
+    "ingestedAt": "2026-11-30T08:43:18.233Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104053",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104053",
+    "title": "Red Hat Issues Critical Update for MySQL 8.4 on RHEL 8",
+    "headline": "Red Hat Issues Critical Update for MySQL 8.4 on RHEL 8",
+    "summary": "Red Hat released a critical update for mysql:8.4 on RHEL 8, fixing remote code execution risks. The patch addresses input-validation flaws that could trigger buffer overflows and privilege escalation; CVSS scores are high, but CVE IDs are not listed. Administrators must install the mysql:8.4 update immediately to eliminate the critical vulnerability.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-11-30T07:48:50.000Z",
+    "ingestedAt": "2026-11-30T08:43:18.232Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104053",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104052",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104052",
+    "title": "Red Hat Issues Critical Update for MySQL 8.4 on RHEL 9",
+    "headline": "Red Hat Issues Critical Update for MySQL 8.4 on RHEL 9",
+    "summary": "Red Hat released a critical update for mysql:8.4 on RHEL 9, fixing remote code execution risks. The patch addresses input-validation flaws that could trigger buffer overflows and privilege escalation; CVSS scores are high, but CVE IDs are not listed. Administrators must install the mysql:8.4 update immediately to eliminate the critical vulnerability.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-11-30T07:46:55.000Z",
+    "ingestedAt": "2026-11-30T08:43:18.232Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104052",
+    "additionalSources": []
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:104034",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104034",
     "title": "Red Hat Issues Critical Ruby Update for RHEL 10.2",
@@ -8232,80 +8296,5 @@
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:102823",
     "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-    "sourceUrl": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-    "title": "OpenAI, Cisco Launch AI-Assisted Linux Shield Tool",
-    "headline": "OpenAI, Cisco Launch AI-Assisted Linux Shield Tool",
-    "summary": "OpenAI and Cisco unveiled Shirudo, an AI-assisted Linux runtime that deploys temporary eBPF controls to block exploit behaviors before patches. The system generates programs that intercept vulnerable system calls, preventing exploitation without rebooting and narrowing the exposure window. Deploy Shirudo on exposed hosts, monitor logs, and apply vendor patches promptly to eliminate the root flaw.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "publishedAt": "2026-11-24T06:02:57.000Z",
-    "ingestedAt": "2026-11-24T06:43:23.750Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "sourceUrl": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "title": "CISA Adds Actively Exploited N-able MailAssure SSRF Flaw to KEV Catalog",
-    "headline": "CISA Adds Actively Exploited N-able MailAssure SSRF Flaw to KEV Catalog",
-    "summary": "CISA added the critical SSRF vulnerability CVE-2026-134624 in N-able MailAssure's LDAP synchronization to its Known Exploited Vulnerabilities catalog, confirming active exploitation. The flaw allows authenticated attackers to force server-side requests to internal resources, enabling data exposure and lateral movement within protected networks. Administrators must immediately apply N-able's patch and enforce strict LDAP restrictions to mitigate the SSRF risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "publishedAt": "2026-11-24T06:02:45.000Z",
-    "ingestedAt": "2026-11-24T06:43:14.301Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/critical-n-able-mail-assure-ssrf-vulnerability/"
-      }
-    ],
-    "cves": [
-      "CVE-2026-134624"
-    ]
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/11/24/cisco-openai-shirudo/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/cisco-openai-shirudo/",
-    "title": "OpenAI, Cisco Release Shirudo to Shield Linux Until Patches",
-    "headline": "OpenAI, Cisco Release Shirudo to Shield Linux Until Patches",
-    "summary": "OpenAI and Cisco released Shirudo, a Linux runtime that deploys temporary eBPF controls to block exploit behaviors while patches are pending. Shirudo generates small programs that intercept vulnerable system calls, preventing exploitation without rebooting and narrowing the exposure window. Deploy Shirudo on exposed hosts, monitor logs, and apply vendor patches promptly to eliminate the root flaw.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-11-24T06:00:50.000Z",
-    "ingestedAt": "2026-11-24T06:43:23.750Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/11/24/cisco-openai-shirudo/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1120/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1120/",
-    "title": "ZDI-26-1120: (Pwn2Own) LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability",
-    "headline": "ZDI-26-1120: (Pwn2Own) LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability",
-    "summary": "This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-133994.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "ingestedAt": "2026-11-25T09:03:38.242Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-133994"
-    ],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]
