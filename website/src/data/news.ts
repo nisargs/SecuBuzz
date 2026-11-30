@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "soc-retention-requires-clear-analyst-career-paths-5a2a3690",
+    "title": "SOC Retention Requires Clear Analyst Career Paths",
+    "summary": "The article examines SOC analyst attrition, noting that analysts depart when learning opportunities cease. It identifies lack of career progression, trust erosion, and skill stagnation as root causes, leading to 8-16% attrition rates. It recommends establishing clear career paths into threat hunting, detection engineering, DFIR, and consulting to reduce turnover.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
+    "publishedAt": "2026-11-30T05:30:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "soc-retention-requires-clear-analyst-career-paths",
+      "article-5a2a3690",
+      "5a2a3690",
+      "soc-retention-requires-clear-analyst-career-paths-72dfa0"
+    ]
+  },
+  {
+    "slug": "top-open-source-cybersecurity-tools-november-2026-c1dffbef",
+    "title": "Top Open-Source Cybersecurity Tools November 2026",
+    "summary": "The article curates November 2026’s most notable open-source cybersecurity solutions, highlighting their roles in strengthening security postures. It spotlights tools such as Fireperf, a utility for firewalls and routers, and the IPFire project’s measurement tool that opens fixed-rate connections to assess device behavior. Readers are encouraged to evaluate these free tools for network testing, performance monitoring, and security assessment purposes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
+    "publishedAt": "2026-11-30T05:00:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-open-source-cybersecurity-tools-november-2026",
+      "article-c1dffbef",
+      "c1dffbef",
+      "top-open-source-cybersecurity-tools-november-2026-5068c2"
+    ]
+  },
+  {
     "slug": "air-force-sap-and-1password-report-security-disclo-ede1a75c",
     "title": "Air Force, SAP, and 1Password Report Security Disclosures",
     "summary": "Disclosures revealed intrusions impacting the U.S. Air Force Cloud One platform, SAP repositories, and 1Password customer data. Attackers obtained access to cloud management layers, unauthorized GitHub activity, and customer account records while failing to breach encrypted vaults. Affected organizations require audits of cloud management layers, code repositories, and customer database logging to mitigate unauthorized access risks.",
@@ -27,6 +63,24 @@ export const news: NewsBrief[] = [
       "ede1a75c",
       "air-force-sap-and-1password-report-security-disclo-7cc0e6",
       "air-force-sap-and-1password-report-security-disclosures"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-podcast-november-30-2026-d7ccdac3",
+    "title": "ISC Stormcast Podcast November 30, 2026",
+    "summary": "The ISC Stormcast podcast released its Monday episode on November 30, 2026, covering current threat landscape trends. The episode likely discusses emerging malware, APT activity, and defensive strategies, though specific topics are not detailed in the provided description. Listeners can access the full episode via the ISC website for in-depth analysis and threat intelligence updates.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33558",
+    "publishedAt": "2026-11-30T02:00:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-podcast-november-30-2026",
+      "article-d7ccdac3",
+      "d7ccdac3",
+      "isc-stormcast-podcast-november-30-2026-57dd81"
     ]
   },
   {
@@ -9504,69 +9558,6 @@ export const news: NewsBrief[] = [
       "c5bb9c6e",
       "zdi-26-1137-pwn2own-oracle-autonomous-ai-database-77f3b8",
       "zdi-26-1137-pwn2own-oracle-autonomous-ai-database-onnx-runti"
-    ]
-  },
-  {
-    "slug": "zdi-26-1136-autodesk-autocad-acpal-ntlm-response-i-8c1504da",
-    "title": "ZDI-26-1136: Autodesk AutoCAD AcPal NTLM Response Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-77941.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1136/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-77941"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1136-autodesk-autocad-acpal-ntlm-response-i",
-      "article-8c1504da",
-      "8c1504da",
-      "zdi-26-1136-autodesk-autocad-acpal-ntlm-response-i-77f3b8",
-      "zdi-26-1136-autodesk-autocad-acpal-ntlm-response-information"
-    ]
-  },
-  {
-    "slug": "oracle-autonomous-ai-database-apex-integrity-check-603dd4a2",
-    "title": "Oracle Autonomous AI Database APEX Integrity Check Vulnerability",
-    "summary": "A remote attacker can bypass form integrity controls on Oracle Autonomous AI Database APEX installations via an integrity check interpretation conflict. The flaw, identified as CVE-2026-114850, requires no authentication and carries a CVSS score of 5.9, indicating medium severity. Oracle has released a patch; administrators should apply the update promptly to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1135/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114850"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-autonomous-ai-database-apex-integrity-check",
-      "article-603dd4a2",
-      "603dd4a2",
-      "oracle-autonomous-ai-database-apex-integrity-check-77f3b8",
-      "oracle-autonomous-ai-database-apex-integrity-check-vulnerabi"
-    ]
-  },
-  {
-    "slug": "oracle-autonomous-ai-database-apex-password-change-f3f9490a",
-    "title": "Oracle Autonomous AI Database APEX Password Change Vulnerability",
-    "summary": "A remote attacker can bypass authorization checks on Oracle Autonomous AI Database APEX password change functionality through a missing authorization flaw. The vulnerability, CVE-2026-114850, does not require authentication and has a CVSS score of 5.9, classifying it as medium severity. Oracle has issued a patch; users should update their APEX installations immediately to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1133/",
-    "publishedAt": "2026-11-24T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114850"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "oracle-autonomous-ai-database-apex-password-change",
-      "article-f3f9490a",
-      "f3f9490a",
-      "oracle-autonomous-ai-database-apex-password-change-77f3b8",
-      "oracle-autonomous-ai-database-apex-password-change-vulnerabi"
     ]
   }
 ];
