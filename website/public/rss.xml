@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:46:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:49:34 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases qt6-qtbase Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-qt6-qtbase-security-update-19cebec9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-qt6-qtbase-security-update-19cebec9</guid>
+      <description><![CDATA[Red Hat released a security update for qt6-qtbase on RHEL 10.0 EUS, addressing multiple vulnerabilities. The advisory cites several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:44:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104810">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues qt5-qtbase Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-qt5-qtbase-security-update-6da41d16</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-qt5-qtbase-security-update-6da41d16</guid>
+      <description><![CDATA[Red Hat issued a security update for qt5-qtbase on RHEL 8.4 EUS, addressing multiple vulnerabilities. The advisory references several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:42:32 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104812">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>The Com Group Leader Sentenced to 14.5 Years Imprisonment</title>
       <link>https://secubuzz.com/news/the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1</link>
@@ -24,6 +42,15 @@
       <pubDate>Mon, 30 Nov 2026 11:21:29 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/">Cyber Security News</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Red Hat Updates SQLite on RHEL 8.4</title>
+      <link>https://secubuzz.com/news/red-hat-updates-sqlite-on-rhel-8-4-63ae18f2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-sqlite-on-rhel-8-4-63ae18f2</guid>
+      <description><![CDATA[Red Hat released a security update for SQLite on RHEL 8.4 Mission Critical and Extended Update Support, fixing a critical flaw. The advisory cites CVSS scores via CVE links, but no CVE ID or exploit is disclosed, indicating the flaw is unexploited. Apply the RHEL 8.4 update immediately to mitigate the vulnerability and review Red Hat’s guidance for configuration changes.]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:08:42 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104809">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues Tomcat Security Update</title>
@@ -44,12 +71,30 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Linux Kernel Updates Bug Reporting Guidelines</title>
+      <link>https://secubuzz.com/news/linux-kernel-updates-bug-reporting-guidelines-7f809f08</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-updates-bug-reporting-guidelines-7f809f08</guid>
+      <description><![CDATA[Linus Torvalds merged an update to the Linux kernel’s security bug-reporting guide ahead of Linux 7.4-rc5, redefining report submission and follow-up. The revision consolidates inconsistent instructions, clarifying AI-discovered bug handling and public fix procedures, but introduces no new flaw. The guide is now part of the kernel source; developers should reference it when reporting vulnerabilities to maintain consistency.]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:57:11 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RubyGems Regex Injection Enables Authenticated RCE</title>
       <link>https://secubuzz.com/news/rubygems-regex-injection-enables-authenticated-rce-4496fa67</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rubygems-regex-injection-enables-authenticated-rce-4496fa67</guid>
       <description><![CDATA[RubyGems.org flaw let any push-capable API key inject attacker-controlled regexes into gem metadata, enabling code execution on the registry. The flaw chains regex injection with a memory-corruption bug in Ruby’s regexp compiler, yielding unauthenticated remote code execution in local tests. RubyGems patched regex handling and compiler; users should apply the fix immediately to stop exploitation.]]></description>
       <pubDate>Mon, 30 Nov 2026 10:43:14 GMT</pubDate>
       <source url="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates SQLite on RHEL 8.6</title>
+      <link>https://secubuzz.com/news/red-hat-updates-sqlite-on-rhel-8-6-9db381ee</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-sqlite-on-rhel-8-6-9db381ee</guid>
+      <description><![CDATA[Red Hat released a security update for SQLite on RHEL 8.6 Mission Critical and Extended Update Support, fixing a critical flaw. The advisory cites CVSS scores via CVE links, but no CVE ID or exploit is disclosed, indicating the flaw is unexploited. Apply the RHEL 8.6 update immediately to mitigate the vulnerability and review Red Hat’s guidance for configuration changes.]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:27:13 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104807">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -68,6 +113,15 @@
       <description><![CDATA[Jagex disclosed that attackers breached its systems and stole player data for RuneScape and Old School RuneScape. The compromised data includes email addresses, hashed passwords, and authenticator token information, potentially enabling credential stuffing or MFA bypass. Jagex has reset authentication tokens and urged players to change passwords; no vendor patch is required.]]></description>
       <pubDate>Mon, 30 Nov 2026 10:10:14 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Boston Scientific Breach Exposes 177K Users</title>
+      <link>https://secubuzz.com/news/boston-scientific-breach-exposes-177k-users-948568b9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/boston-scientific-breach-exposes-177k-users-948568b9</guid>
+      <description><![CDATA[A voice-phishing attack on Boston Scientific on May 12 exposed 177,000 individuals' personal data. The breach resulted from attackers successfully tricking employees into revealing credentials, enabling unauthorized access to sensitive records. Boston Scientific urged affected customers to monitor accounts, change passwords, review security practices, and seek assistance from cybersecurity experts while investigating the incident.]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:02:45 GMT</pubDate>
+      <source url="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/">SecurityWeek</source>
       <category>Breach</category>
     </item>
     <item>
@@ -402,60 +456,6 @@
       <pubDate>Sun, 29 Nov 2026 09:21:14 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33540">SANS Internet Storm Center</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Entra Flaw Exploited, GL.iNet Cloud Breached</title>
-      <link>https://secubuzz.com/news/microsoft-entra-flaw-exploited-gl-inet-cloud-breac-3babe3dd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-entra-flaw-exploited-gl-inet-cloud-breac-3babe3dd</guid>
-      <description><![CDATA[Attackers exploited a flaw in Microsoft Entra Connect Health, granting unauthorized access to tenant configuration data. GL.iNet’s cloud infrastructure was compromised, exposing customer credentials and internal management interfaces, though no exfiltration was reported. Microsoft urges applying the latest Connect Health patch immediately, promptly; GL.iNet recommends password changes and MFA enforcement.]]></description>
-      <pubDate>Sun, 29 Nov 2026 09:00:10 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Air Force Cloud Compromised, Critical Systems Safe</title>
-      <link>https://secubuzz.com/news/air-force-cloud-compromised-critical-systems-safe-9474bde2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/air-force-cloud-compromised-critical-systems-safe-9474bde2</guid>
-      <description><![CDATA[Hackers accessed the Air Force cloud environment, bypassing perimeter defenses while leaving critical mission systems untouched. The breach exploited a misconfigured access control, enabling unauthorized API calls without credential theft and risking lateral movement. Air Force teams patched IAM policies, and the incident is under joint investigation by the White House National Security Council and Homeland Security Council.]]></description>
-      <pubDate>Sun, 29 Nov 2026 08:30:58 GMT</pubDate>
-      <source url="https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>College Board Breach Revealed by Unauthorized Password Changes</title>
-      <link>https://secubuzz.com/news/college-board-breach-revealed-by-unauthorized-pass-314640b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/college-board-breach-revealed-by-unauthorized-pass-314640b3</guid>
-      <description><![CDATA[College Board confirmed a breach after students reported unauthorized password changes during Thanksgiving, showing threat actors accessed registration and aid systems. Weak authentication controls were exploited, enabling credential manipulation and risking exposure of financial data, though no exfiltration was detected. College Board issued a password reset policy, notified users, and is conducting a forensic investigation while urging multi-factor authentication.]]></description>
-      <pubDate>Sat, 28 Nov 2026 17:45:59 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Q-Dir, DesktopOK Utilities Compromise Deploys Python RAT</title>
-      <link>https://secubuzz.com/news/q-dir-desktopok-utilities-compromise-deploys-pytho-3b4b663a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/q-dir-desktopok-utilities-compromise-deploys-pytho-3b4b663a</guid>
-      <description><![CDATA[Distributors of Q-Dir and DesktopOK Windows utilities were compromised, enabling attackers to deliver trojanized installers embedding a Python-based remote access trojan. The supply-chain breach injects malicious code during installation, giving the RAT credential-stealing, keystroke-logging, and persistence capabilities. Users should verify installer checksums, download only from official sites, apply vendor updates, and enforce application whitelisting to mitigate.]]></description>
-      <pubDate>Sat, 28 Nov 2026 15:32:49 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Erlang/OTP CVE-2026-124286 Enables TLS Server Impersonation</title>
-      <link>https://secubuzz.com/news/erlang-otp-cve-2026-124286-enables-tls-server-impe-1b822ddf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/erlang-otp-cve-2026-124286-enables-tls-server-impe-1b822ddf</guid>
-      <description><![CDATA[A critical flaw in Erlang/OTP’s SSH implementation (CVE-2026-124286) allows attackers to impersonate TLS servers and intercept traffic. The vulnerability bypasses server-certificate validation during the TLS handshake, enabling unauthenticated man-in-the-middle attacks without credentials. Erlang/OTP released an urgent patch on November 24, 2026; update immediately or disable TLS-1.2 until the fix is applied.]]></description>
-      <pubDate>Sat, 28 Nov 2026 10:09:43 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-erlang-otp-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Kenya eCitizen Data Leak Exposes 32 Million Identities</title>
-      <link>https://secubuzz.com/news/kenya-ecitizen-data-leak-exposes-32-million-identi-facef1aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kenya-ecitizen-data-leak-exposes-32-million-identi-facef1aa</guid>
-      <description><![CDATA[Hackers accessed Kenya’s eCitizen identity platform and began publishing personal records on the dark web. The breach exploited an undisclosed weakness allowing unauthorized extraction of 32,128,394 Kenyan citizen records, exposing sensitive personal information to identity theft. Kenyan authorities have not confirmed a fix; security teams should enforce strict access controls, monitor for credential misuse, and apply any forthcoming platform updates.]]></description>
-      <pubDate>Sat, 28 Nov 2026 09:14:31 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/kenya-ecitizen-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104810",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104810",
+    "title": "Red Hat Releases qt6-qtbase Security Update",
+    "headline": "Red Hat Releases qt6-qtbase Security Update",
+    "summary": "Red Hat released a security update for qt6-qtbase on RHEL 10.0 EUS, addressing multiple vulnerabilities. The advisory cites several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-11-30T11:44:54.000Z",
+    "ingestedAt": "2026-11-30T11:47:58.103Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104810",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104812",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104812",
+    "title": "Red Hat Issues qt5-qtbase Security Update",
+    "headline": "Red Hat Issues qt5-qtbase Security Update",
+    "summary": "Red Hat issued a security update for qt5-qtbase on RHEL 8.4 EUS, addressing multiple vulnerabilities. The advisory references several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-11-30T11:42:32.000Z",
+    "ingestedAt": "2026-11-30T11:47:58.103Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104812",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
     "title": "The Com Group Leader Sentenced to 14.5 Years Imprisonment",
@@ -29,6 +61,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104809",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104809",
+    "title": "Red Hat Updates SQLite on RHEL 8.4",
+    "headline": "Red Hat Updates SQLite on RHEL 8.4",
+    "summary": "Red Hat released a security update for SQLite on RHEL 8.4 Mission Critical and Extended Update Support, fixing a critical flaw. The advisory cites CVSS scores via CVE links, but no CVE ID or exploit is disclosed, indicating the flaw is unexploited. Apply the RHEL 8.4 update immediately to mitigate the vulnerability and review Red Hat’s guidance for configuration changes.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-11-30T11:08:42.000Z",
+    "ingestedAt": "2026-11-30T11:48:01.557Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104809",
     "additionalSources": []
   },
   {
@@ -64,6 +112,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+    "title": "Linux Kernel Updates Bug Reporting Guidelines",
+    "headline": "Linux Kernel Updates Bug Reporting Guidelines",
+    "summary": "Linus Torvalds merged an update to the Linux kernel’s security bug-reporting guide ahead of Linux 7.4-rc5, redefining report submission and follow-up. The revision consolidates inconsistent instructions, clarifying AI-discovered bug handling and public fix procedures, but introduces no new flaw. The guide is now part of the kernel source; developers should reference it when reporting vulnerabilities to maintain consistency.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-11-30T10:57:11.000Z",
+    "ingestedAt": "2026-11-30T11:47:58.103Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
     "sourceUrl": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
     "title": "RubyGems Regex Injection Enables Authenticated RCE",
@@ -77,6 +141,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104807",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104807",
+    "title": "Red Hat Updates SQLite on RHEL 8.6",
+    "headline": "Red Hat Updates SQLite on RHEL 8.6",
+    "summary": "Red Hat released a security update for SQLite on RHEL 8.6 Mission Critical and Extended Update Support, fixing a critical flaw. The advisory cites CVSS scores via CVE links, but no CVE ID or exploit is disclosed, indicating the flaw is unexploited. Apply the RHEL 8.6 update immediately to mitigate the vulnerability and review Red Hat’s guidance for configuration changes.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-11-30T10:27:13.000Z",
+    "ingestedAt": "2026-11-30T11:48:01.557Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104807",
     "additionalSources": []
   },
   {
@@ -109,6 +189,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+    "sourceUrl": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+    "title": "Boston Scientific Breach Exposes 177K Users",
+    "headline": "Boston Scientific Breach Exposes 177K Users",
+    "summary": "A voice-phishing attack on Boston Scientific on May 12 exposed 177,000 individuals' personal data. The breach resulted from attackers successfully tricking employees into revealing credentials, enabling unauthorized access to sensitive records. Boston Scientific urged affected customers to monitor accounts, change passwords, review security practices, and seek assistance from cybersecurity experts while investigating the incident.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-11-30T10:02:45.000Z",
+    "ingestedAt": "2026-11-30T11:47:58.103Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
     "additionalSources": []
   },
   {
@@ -8192,106 +8288,5 @@
         "sourceUrl": "https://ubuntu.com/security/notices/USN-9168-4"
       }
     ]
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9190-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9190-1",
-    "title": "Kernel Vulnerabilities Threaten System Integrity",
-    "headline": "Kernel Vulnerabilities Threaten System Integrity",
-    "summary": "A range of kernel subsystems in Linux contain vulnerabilities that could enable attackers to compromise system integrity. The flaws affect architecture layers, device drivers, and file system components, posing a broad local privilege escalation risk. Ubuntu released kernel patches addressing these issues; administrators should update to the latest kernel or backport the fixes.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-11-24T08:41:13.000Z",
-    "ingestedAt": "2026-11-24T10:43:10.624Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9190-1",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9173-3",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9173-3",
-    "title": "Ubuntu and Red Hat Patch NVIDIA Kernel Vulnerabilities",
-    "headline": "Ubuntu and Red Hat Patch NVIDIA Kernel Vulnerabilities",
-    "summary": "Ubuntu and Red Hat have released kernel updates to address multiple NVIDIA subsystem vulnerabilities affecting Linux systems. The flaws span device drivers, data paths, architecture modules, cryptographic APIs, and hardware interfaces, potentially enabling privilege escalation or data exfiltration. Administrators should apply the latest kernel patches immediately to mitigate risk, as no active exploitation has been reported.",
-    "category": "VULNERABILITY",
-    "severity": "LOW",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-11-24T08:41:02.000Z",
-    "ingestedAt": "2026-11-24T11:43:14.853Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9173-3",
-    "additionalSources": [
-      {
-        "source": "Ubuntu Security Notices",
-        "sourceUrl": "https://ubuntu.com/security/notices/USN-9174-2"
-      }
-    ]
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9167-3",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9167-3",
-    "title": "Linux Kernel Vulnerabilities Patched",
-    "headline": "Linux Kernel Vulnerabilities Patched",
-    "summary": "Multiple kernel vulnerabilities were identified across various subsystems, potentially allowing attackers to compromise affected Linux systems. The flaws affect stream parsing, architecture modules, drivers, Bluetooth, GPU, Hyper-V, network, and other hardware interfaces, yet no active exploitation has been reported. Red Hat and Ubuntu have issued kernel updates that patch these subsystems; administrators should install the latest kernel to mitigate risk.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-11-24T08:40:58.000Z",
-    "ingestedAt": "2026-11-24T11:43:14.854Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9167-3",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9165-2",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9165-2",
-    "title": "Linux Kernel Vulnerabilities Patching Update Released",
-    "headline": "Linux Kernel Vulnerabilities Patching Update Released",
-    "summary": "The Linux kernel contains multiple vulnerabilities, including CVE-2026-99218, that could allow attackers to compromise affected systems. These flaws span cryptographic API, file system infrastructure, key management, io_uring, PID namespace, and tracing subsystems, potentially enabling privilege escalation or arbitrary code execution. Kernel maintainers have released an update patching all listed CVEs; administrators should apply the update promptly.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-11-24T08:40:41.000Z",
-    "ingestedAt": "2026-11-24T10:43:58.145Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9165-2",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9170-4",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9170-4",
-    "title": "Microsoft Uncovers Linux Kernel Vulnerabilities in Azure",
-    "headline": "Microsoft Uncovers Linux Kernel Vulnerabilities in Azure",
-    "summary": "Microsoft identified multiple Linux kernel flaws in Azure that could allow attackers to compromise affected systems. The vulnerabilities affect IPv4 networking, Ethernet bridge, Netfilter, SCTP, and XFRM subsystems, and are catalogued as CVE-2026-64564, CVE-2026-98432, and CVE-2026-99999, potentially enabling remote code execution. Administrators should apply the latest kernel updates or install the provided patches to eliminate the exploitation vector.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-11-24T08:40:41.000Z",
-    "ingestedAt": "2026-11-24T09:44:25.507Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9170-4",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-    "sourceUrl": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-    "title": "WHMCS SQL Injection Exposes Customer Data Without Login",
-    "headline": "WHMCS SQL Injection Exposes Customer Data Without Login",
-    "summary": "A remote SQL injection flaw in WHMCS’s shopping cart lets unauthenticated attackers retrieve customer records and admin password hashes from the database. The flaw bypasses authentication, enabling data exfiltration without credentials; no public exploit is known, yet it could expose sensitive user data.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "publishedAt": "2026-11-24T08:34:20.000Z",
-    "ingestedAt": "2026-11-24T20:43:42.722Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-    "additionalSources": []
   }
 ]
