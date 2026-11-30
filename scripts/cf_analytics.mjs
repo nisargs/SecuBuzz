@@ -207,6 +207,7 @@ export async function fetchCloudflareAnalytics({ zoneTag = '65259b39c7fd2648a898
   let installClicks = null;
   let supportClicks = null;
   let founderClicks = null;
+  let merchClicks = null;
   let vendorClicks = null;
   let modalOpens = null;
   let digestEvents = null;
@@ -260,6 +261,25 @@ export async function fetchCloudflareAnalytics({ zoneTag = '65259b39c7fd2648a898
         breakdown: fBreakdownRes?.[0]?.results || [],
         countries: fCountriesRes?.[0]?.results || [],
         recent: fRecentRes?.[0]?.results || []
+      };
+    } catch {
+      // Non-fatal
+    }
+
+    try {
+      const mStatsRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT COUNT(*) as totalClicks, COUNT(DISTINCT visitor_id) as uniqueClickers, SUM(is_repeat) as repeatClicks FROM merch_clicks');
+      const mBreakdownRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT source, COUNT(*) as count, COUNT(DISTINCT visitor_id) as unique_clickers, SUM(is_repeat) as repeats FROM merch_clicks GROUP BY source ORDER BY count DESC');
+      const mCountriesRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT country, COUNT(*) as count FROM merch_clicks GROUP BY country ORDER BY count DESC LIMIT 10');
+      const mRecentRes = await queryD1(token, accountTag, '13e7169f-7237-46a3-97fd-d0e4762b94e2', 'SELECT source, is_repeat, country, referer, clicked_at FROM merch_clicks ORDER BY clicked_at DESC LIMIT 25');
+
+      const mStats = mStatsRes?.[0]?.results?.[0] || {};
+      merchClicks = {
+        totalClicks: Number(mStats.totalClicks || 0),
+        uniqueClickers: Number(mStats.uniqueClickers || 0),
+        repeatClicks: Number(mStats.repeatClicks || 0),
+        breakdown: mBreakdownRes?.[0]?.results || [],
+        countries: mCountriesRes?.[0]?.results || [],
+        recent: mRecentRes?.[0]?.results || []
       };
     } catch {
       // Non-fatal
@@ -380,6 +400,7 @@ export async function fetchCloudflareAnalytics({ zoneTag = '65259b39c7fd2648a898
     installClicks,
     supportClicks,
     founderClicks,
+    merchClicks,
     vendorClicks,
     modalOpens,
     digestEvents,
@@ -497,6 +518,33 @@ if (process.argv[1]?.endsWith('cf_analytics.mjs')) {
       if (founderClicks.recent && founderClicks.recent.length > 0) {
         console.log('  Recent Referrals:');
         for (const rc of founderClicks.recent.slice(0, 5)) {
+          const repeatTag = rc.is_repeat ? '[Repeat]' : '[New]';
+          const ref = rc.referer ? ` via ${rc.referer}` : '';
+          console.log(`    ${rc.clicked_at.slice(0, 19)} | ${rc.country} | ${rc.source} ${repeatTag}${ref}`);
+        }
+      }
+    }
+
+    const merchClicks = data.merchClicks;
+    if (merchClicks) {
+      console.log('\n--- CyberTreat Merch / Redbubble Clicks (/api/telemetry/merch-click) ---');
+      console.log(`  Total Clicks: ${merchClicks.totalClicks || 0} | Unique Clickers: ${merchClicks.uniqueClickers || 0} | Repeat Clicks: ${merchClicks.repeatClicks || 0}`);
+      
+      if (merchClicks.breakdown && merchClicks.breakdown.length > 0) {
+        console.log('  Breakdown by Source:');
+        for (const b of merchClicks.breakdown) {
+          console.log(`    - ${b.source.padEnd(20)}: ${b.count.toString().padStart(3)} clicks (${b.unique_clickers || b.count} uniques, ${b.repeats || 0} repeats)`);
+        }
+      }
+
+      if (merchClicks.countries && merchClicks.countries.length > 0) {
+        console.log('  Top Countries:');
+        console.log(`    ${merchClicks.countries.map(c => `${c.country}: ${c.count}`).join(' | ')}`);
+      }
+
+      if (merchClicks.recent && merchClicks.recent.length > 0) {
+        console.log('  Recent Clicks:');
+        for (const rc of merchClicks.recent.slice(0, 8)) {
           const repeatTag = rc.is_repeat ? '[Repeat]' : '[New]';
           const ref = rc.referer ? ` via ${rc.referer}` : '';
           console.log(`    ${rc.clicked_at.slice(0, 19)} | ${rc.country} | ${rc.source} ${repeatTag}${ref}`);
