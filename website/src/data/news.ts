@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "weight2shell-exploits-ai-backdoor-on-specific-hard-cd3d102d",
+    "title": "Weight2Shell Exploits AI Backdoor on Specific Hardware",
+    "summary": "Researchers revealed Weight2Shell, a technique that causes two machines with identical AI models and weights to behave differently, enabling hidden backdoors on specific hardware. The flaw subverts the assumption that identical weights produce identical inference, allowing attackers to embed hardware-specific malicious logic undetected. Mitigation requires validating model integrity, restricting weight changes, and monitoring for anomalous inference patterns on affected hardware.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "publishedAt": "2026-11-30T17:53:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "weight2shell-exploits-ai-backdoor-on-specific-hard",
+      "article-cd3d102d",
+      "cd3d102d",
+      "weight2shell-exploits-ai-backdoor-on-specific-hard-73590c",
+      "weight2shell-exploits-ai-backdoor-on-specific-hardware"
+    ]
+  },
+  {
+    "slug": "ai-cryptanalysis-rumors-prompt-cirg-review-de84f3b0",
+    "title": "AI Cryptanalysis Rumors Prompt CIRG Review",
+    "summary": "Rumors of AI-driven cryptanalysis targeting public-key algorithms have prompted the new Cryptography Incident Review Group to prepare a review process. The discussion focuses on theoretical weaknesses in widely used public-key schemes, with no concrete exploit or CVE disclosed. Cryptographers emphasize conservative design and ongoing analysis, while CIRG will evaluate any AI-derived results for operational relevance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+    "publishedAt": "2026-11-30T17:45:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-cryptanalysis-rumors-prompt-cirg-review",
+      "article-de84f3b0",
+      "de84f3b0",
+      "ai-cryptanalysis-rumors-prompt-cirg-review-26414c"
+    ]
+  },
+  {
     "slug": "rhsa-2026-105060-important-squid-security-update-91dcfa56",
     "title": "RHSA-2026:105060: Important: squid security update",
     "summary": "An update for squid is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -47,6 +84,85 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-103451-moderate-openshift-container-plat-15496396",
+    "title": "RHSA-2026:103451: Moderate: OpenShift Container Platform 4.22.24 packages and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.22.24 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103451",
+    "publishedAt": "2026-11-30T17:40:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-103451-moderate-openshift-container-plat",
+      "article-15496396",
+      "15496396",
+      "rhsa-2026-103451-moderate-openshift-container-plat-2ee1da",
+      "rhsa-2026-103451-moderate-openshift-container-platform-4-22-"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-squid-patch-for-rhel-9-2-7251b34e",
+    "title": "Red Hat Releases Squid Patch for RHEL 9.2",
+    "summary": "A vulnerability in Squid on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions allows remote attackers to exploit the software via network traffic. Rated Important by Red Hat Product Security, the flaw lacks a disclosed CVE but has a CVSS base score in the advisory. Red Hat has released a patch; administrators should apply it immediately.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105059",
+    "publishedAt": "2026-11-30T17:37:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-squid-patch-for-rhel-9-2",
+      "article-7251b34e",
+      "7251b34e",
+      "red-hat-releases-squid-patch-for-rhel-9-2-2ee2b4"
+    ]
+  },
+  {
+    "slug": "wiz-workstation-sensor-public-preview-launches-22f1e817",
+    "title": "Wiz Workstation Sensor Public Preview Launches",
+    "summary": "Wiz has released its Workstation Sensor in public preview, aiming to map the blast radius from local workstations to the cloud. The sensor monitors rogue coding agents and malicious packages that could drift from user intent, preventing potential cloud breaches. Security teams should integrate the sensor into their endpoint detection and response workflows and monitor alerts for anomalous code execution.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/wiz-workstation-sensor-public-preview",
+    "publishedAt": "2026-11-30T17:08:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-workstation-sensor-public-preview-launches",
+      "article-22f1e817",
+      "22f1e817",
+      "wiz-workstation-sensor-public-preview-launches-46cdce"
+    ]
+  },
+  {
+    "slug": "college-board-breach-ai-powered-credential-theft-e-ed338c06",
+    "title": "College Board Breach: AI-Powered Credential Theft Exposes Student Data",
+    "summary": "College Board suffered a breach when attackers used AI-powered techniques to compromise user accounts and access sensitive data. The intrusion enabled attackers to reset passwords, steal personal information, and exfiltrate exam registration details, exposing thousands of students. College Board has issued a security advisory, reset affected passwords, and is working with law enforcement to investigate the attack.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cyberattack-college-board-ai",
+    "publishedAt": "2026-11-30T16:45:00.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
+      }
+    ],
+    "aliases": [
+      "college-board-breach-ai-powered-credential-theft-e",
+      "article-ed338c06",
+      "ed338c06",
+      "college-board-breach-ai-powered-credential-theft-e-5c0358",
+      "college-board-breach-ai-powered-credential-theft-exposes-stu"
+    ]
+  },
+  {
     "slug": "rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188",
     "title": "RHSA-2026:105009: Important: xorg-x11-server security update",
     "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -63,6 +179,44 @@ export const news: NewsBrief[] = [
       "1f6b7188",
       "rhsa-2026-105009-important-xorg-x11-server-securit-2ee2b3",
       "rhsa-2026-105009-important-xorg-x11-server-security-update"
+    ]
+  },
+  {
+    "slug": "greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-233fc776",
+    "title": "GreedyRat Hijacks Android TV Boxes for Bandwidth Monetization",
+    "summary": "GreedyRat has infected inexpensive Android TV boxes, covertly running multiple legitimate bandwidth-sharing apps to monetize owners’ internet traffic. Infected devices run six to eight programs from Pawns.app, Honeygain, and Repocket, routing traffic through home networks without user awareness. Security teams should monitor outbound traffic for anomalies and restrict bandwidth-sharing apps on IoT devices.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "publishedAt": "2026-11-30T16:38:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "greedyrat-hijacks-android-tv-boxes-for-bandwidth-m",
+      "article-233fc776",
+      "233fc776",
+      "greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-2ecda7",
+      "greedyrat-hijacks-android-tv-boxes-for-bandwidth-monetizatio"
+    ]
+  },
+  {
+    "slug": "google-expands-sms-verification-after-false-accoun-a2fff035",
+    "title": "Google Expands SMS Verification After False Account Suspension",
+    "summary": "Google reported that its automated security system mistakenly suspended user @itsnoahd, unrelated to its Gemini or Antigravity AI platforms. The company clarified the suspension was an error and announced an expanded SMS verification process for temporarily locked accounts. Affected users should verify their accounts via SMS and contact support if the lock persists, as no security breach was reported.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/google-confirms-account-suspension-error/",
+    "publishedAt": "2026-11-30T16:30:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-expands-sms-verification-after-false-accoun",
+      "article-a2fff035",
+      "a2fff035",
+      "google-expands-sms-verification-after-false-accoun-f07414",
+      "google-expands-sms-verification-after-false-account-suspensi"
     ]
   },
   {
@@ -137,6 +291,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "wiz-launches-cloud-guardrails-to-close-misconfigur-e1f41d4b",
+    "title": "Wiz Launches Cloud Guardrails to Close Misconfiguration Loop",
+    "summary": "Wiz has introduced Cloud Guardrails and a Code-to-Cloud Agent to complete the remediation loop for cloud misconfigurations. The solution automatically detects root causes, applies corrective changes, and prevents recurrence of misconfigurations across cloud environments. Security teams should integrate the Guardrails into their cloud governance pipelines and monitor alerts for policy violations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention",
+    "publishedAt": "2026-11-30T16:07:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-launches-cloud-guardrails-to-close-misconfigur",
+      "article-e1f41d4b",
+      "e1f41d4b",
+      "wiz-launches-cloud-guardrails-to-close-misconfigur-230b51",
+      "wiz-launches-cloud-guardrails-to-close-misconfiguration-loop"
+    ]
+  },
+  {
+    "slug": "easydns-breach-exposes-aws-keys-and-password-hashe-3469777b",
+    "title": "easyDNS Breach Exposes AWS Keys and Password Hashes",
+    "summary": "easyDNS suffered a breach that exposed AWS keys stored by customers and password hashes from its easyMail service, following an unauthorized login to the registrar’s own AWS account. The incident compromised sensitive customer data, including contact information and credentials, and enabled attackers to misuse stored keys for unauthorized access to customer resources. easyDNS revoked keys and advised credential rotation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "publishedAt": "2026-11-30T16:02:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "easydns-breach-exposes-aws-keys-and-password-hashe",
+      "article-3469777b",
+      "3469777b",
+      "easydns-breach-exposes-aws-keys-and-password-hashe-2d5bfd",
+      "easydns-breach-exposes-aws-keys-and-password-hashes"
+    ]
+  },
+  {
     "slug": "hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f",
     "title": "Hackers Sell Fully Configured ARTEX AI Pen Testing Service",
     "summary": "Hackers are offering a $250 service to install and configure ARTEX, a self-hosted AI penetration testing platform, on customers' servers. The service includes a Russian-language version with ten built-in functions, OpenRouter support, and customization, but lacks independent verification of features and setup times. Security teams should avoid using unverified third-party services and verify ARTEX installations through official channels.",
@@ -172,6 +364,25 @@ export const news: NewsBrief[] = [
       "8f9f5604",
       "private-vulnerability-reporting-is-reshaping-open-30aa87",
       "private-vulnerability-reporting-is-reshaping-open-source-sec"
+    ]
+  },
+  {
+    "slug": "rabbitmq-vulnerability-grants-unauthenticated-admi-56f82190",
+    "title": "RabbitMQ Vulnerability Grants Unauthenticated Admin Access",
+    "summary": "A critical RabbitMQ vulnerability allows attackers to gain administrator access without authentication, enabling them to read, forge, or delete messages on affected brokers. The flaw targets deployments using OAuth2 for the RabbitMQ management interface and was disclosed in a critical OAuth2 security advisory issued on November 27, 2026. RabbitMQ released a patch; update brokers immediately.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/",
+    "publishedAt": "2026-11-30T15:58:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rabbitmq-vulnerability-grants-unauthenticated-admi",
+      "article-56f82190",
+      "56f82190",
+      "rabbitmq-vulnerability-grants-unauthenticated-admi-75c182",
+      "rabbitmq-vulnerability-grants-unauthenticated-admin-access"
     ]
   },
   {
@@ -417,6 +628,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "8-105-hosts-run-autonomous-ai-hacking-frameworks-86912511",
+    "title": "8,105 Hosts Run Autonomous AI Hacking Frameworks",
+    "summary": "Researchers identified 8,105 hosts worldwide running autonomous AI hacking frameworks, with 10,848 services detected in a November 24 snapshot. The study uncovered 128 AI-assisted intrusion events targeting cryptocurrency exchanges, retailers, and firms deploying AI tools, illustrating widespread threat exposure. Security teams should monitor for anomalous AI framework activity, enforce strict access controls, and apply patches to mitigate potential exploitation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/autonomous-ai-hacking-frameworks/",
+    "publishedAt": "2026-11-30T13:58:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "8-105-hosts-run-autonomous-ai-hacking-frameworks",
+      "article-86912511",
+      "86912511",
+      "8-105-hosts-run-autonomous-ai-hacking-frameworks-fc3d47"
+    ]
+  },
+  {
     "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-8-bf97bf78",
     "title": "Red Hat Issues Critical Kernel Update for RHEL 8.8",
     "summary": "Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services, fixing multiple critical flaws. The update addresses kernel vulnerabilities with CVSS scores available via CVE links, though no public exploit or CVE ID is cited. Apply the patch promptly; no additional workarounds are required to secure the kernel.",
@@ -471,6 +700,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-tomcat-update-for-rhel-9-8-eus-c1014217",
+    "title": "Red Hat Issues Tomcat Update for RHEL 9.8 EUS",
+    "summary": "A Tomcat vulnerability targets Red Hat Enterprise Linux 9.8 Extended Update Support, triggering a security patch release. The advisory references multiple CVE entries with CVSS base scores marked Important, yet no specific CVE ID is disclosed. Red Hat advises installing the Tomcat update immediately; no workaround is offered, and affected systems should confirm patch deployment.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104858",
+    "publishedAt": "2026-11-30T13:10:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-tomcat-update-for-rhel-9-8-eus",
+      "article-c1014217",
+      "c1014217",
+      "red-hat-issues-tomcat-update-for-rhel-9-8-eus-2ee25e"
+    ]
+  },
+  {
     "slug": "pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef",
     "title": "Pacific Blue Cross Investigates System Outage Cyberattack",
     "summary": "Pacific Blue Cross, a Canadian insurer, is probing a cyber incident that disrupted some internal systems and brought its website offline. The attack, reported on November 30, has not yet revealed any data exfiltration or credential compromise. Pacific Blue Cross is coordinating with cybersecurity teams and law enforcement to determine the breach scope and mitigate further risk.",
@@ -505,6 +752,24 @@ export const news: NewsBrief[] = [
       "article-a18aa14e",
       "a18aa14e",
       "red-hat-issues-critical-kernel-update-for-rhel-8-4-2ee25d"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-tomcat-update-for-rhel-9-6-eus-fbe26202",
+    "title": "Red Hat Issues Tomcat Update for RHEL 9.6 EUS",
+    "summary": "A critical Tomcat flaw affects Red Hat Enterprise Linux 9.6 Extended Update Support, prompting an immediate security update. The advisory lists multiple CVE references with CVSS base scores indicating an Important impact, but no single CVE ID is named. Red Hat recommends applying the Tomcat update immediately; no workaround is provided, and affected systems should verify the patch installation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104859",
+    "publishedAt": "2026-11-30T13:07:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-tomcat-update-for-rhel-9-6-eus",
+      "article-fbe26202",
+      "fbe26202",
+      "red-hat-issues-tomcat-update-for-rhel-9-6-eus-2ee25e"
     ]
   },
   {
@@ -559,6 +824,24 @@ export const news: NewsBrief[] = [
       "article-0ad137d6",
       "0ad137d6",
       "rhsa-2026-104856-important-tomcat-security-update-2ee25e"
+    ]
+  },
+  {
+    "slug": "818-fake-bank-sites-steal-banking-credentials-4fedc8dc",
+    "title": "818 Fake Bank Sites Steal Banking Credentials",
+    "summary": "A phishing campaign created 818 counterfeit bank websites to harvest banking credentials from customers of more than 170 U.S. banks and credit unions. The sites mimicked regional lenders and predominantly used the .icu top-level domain, exploiting users’ trust during the holiday shopping season. Security teams should block .icu domains, enforce multi-factor authentication, and educate customers to verify official banking URLs.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-build-818-fake-bank-websites/",
+    "publishedAt": "2026-11-30T12:56:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "818-fake-bank-sites-steal-banking-credentials",
+      "article-4fedc8dc",
+      "4fedc8dc",
+      "818-fake-bank-sites-steal-banking-credentials-18969b"
     ]
   },
   {
@@ -9241,289 +9524,6 @@ export const news: NewsBrief[] = [
       "article-3f92ee57",
       "3f92ee57",
       "gta-6-hacker-sentenced-released-same-day-38e906"
-    ]
-  },
-  {
-    "slug": "hackers-deploy-zqagent-backdoor-to-run-malicious-c-dafeda16",
-    "title": "Hackers Deploy ZQAgent Backdoor to Run Malicious Commands and Access Files on Linux Servers",
-    "summary": "A new Linux backdoor called ZQAgent is giving attackers a long-term foothold on compromised servers. It can run commands, move through folders, read files and open network tunnels. The malware was dropped by ARTEX, an AI-driven hacking framework.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-deploy-zqagent-backdoor/",
-    "publishedAt": "2026-11-24T13:35:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-deploy-zqagent-backdoor-to-run-malicious-c",
-      "article-dafeda16",
-      "dafeda16",
-      "hackers-deploy-zqagent-backdoor-to-run-malicious-c-4fec88",
-      "hackers-deploy-zqagent-backdoor-to-run-malicious-commands-an"
-    ]
-  },
-  {
-    "slug": "shirudo-ai-tool-protects-unpatched-linux-systems-fa91e5d3",
-    "title": "Shirudo AI Tool Protects Unpatched Linux Systems",
-    "summary": "OpenAI and Cisco released Shirudo, an open-source Linux security tool that deploys temporary runtime protections to block exploitation of unpatched vulnerabilities. Shirudo leverages AI-driven heuristics to detect and mitigate exploitation attempts against known CVEs without requiring service restarts, addressing the gap before patch deployment. Administrators can deploy Shirudo immediately to shield systems, then apply official patches once available.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-    "publishedAt": "2026-11-24T13:34:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shirudo-ai-tool-protects-unpatched-linux-systems",
-      "article-fa91e5d3",
-      "fa91e5d3",
-      "shirudo-ai-tool-protects-unpatched-linux-systems-5c4b77"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-9-sap-01dbf79d",
-    "title": "Red Hat Issues kernel Update for RHEL 9 SAP",
-    "summary": "A kernel security update fixes multiple privilege escalation and denial-of-service flaws in Red Hat Enterprise Linux 9. The vulnerabilities carry CVSS scores between 7.2 and 8.0, exposing local users to potential system disruption. Red Hat has issued the patch for all affected RHEL 9 nodes; administrators should apply it promptly to close the gaps.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102590",
-    "publishedAt": "2026-11-24T13:31:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-9-sap",
-      "article-01dbf79d",
-      "01dbf79d",
-      "red-hat-issues-kernel-update-for-rhel-9-sap-2ee16a"
-    ]
-  },
-  {
-    "slug": "anthropic-enhances-enterprise-ai-misuse-detection-d206bbec",
-    "title": "Anthropic Enhances Enterprise AI Misuse Detection",
-    "summary": "Anthropic introduced an Enterprise File System (EFS) feature to detect Claude AI misuse across multiple requests for zero-retention customers. The mechanism scans request patterns, flags anomalous usage, and preserves conversation data within the customer’s own cloud, preventing data leakage. Security teams should enable EFS, monitor flagged sessions, and maintain local data retention policies to mitigate potential misuse.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/",
-    "publishedAt": "2026-11-24T13:30:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-enhances-enterprise-ai-misuse-detection",
-      "article-d206bbec",
-      "d206bbec",
-      "anthropic-enhances-enterprise-ai-misuse-detection-138f1d"
-    ]
-  },
-  {
-    "slug": "vmware-vcenter-hit-by-another-critical-9-8-rated-a-1d91cc69",
-    "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-    "summary": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system. It resides in the VMware Directory Service (\"vmdir\").",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-    "publishedAt": "2026-11-24T13:28:26.000Z",
-    "cves": [
-      "CVE-2026-123903"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vmware-vcenter-hit-by-another-critical-9-8-rated-a",
-      "article-1d91cc69",
-      "1d91cc69",
-      "vmware-vcenter-hit-by-another-critical-9-8-rated-a-222651",
-      "vmware-vcenter-hit-by-another-critical-9-8-rated-auth-bypass"
-    ]
-  },
-  {
-    "slug": "okta-links-shinyhunters-vishing-cluster-to-incepti-f3157339",
-    "title": "Okta Links ShinyHunters Vishing Cluster to INCEPTION",
-    "summary": "Okta's Threat Intelligence team linked the O-UNC-053 cluster, previously tied to the ShinyHunters extortion crew, to a new INCEPTION data-leak site. The cluster employs voice phishing attacks to coerce victims into entering credentials on phishing pages, facilitating credential theft. Security teams should monitor for vishing indicators and enforce multi-factor authentication to mitigate credential compromise.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-    "publishedAt": "2026-11-24T13:28:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "okta-links-shinyhunters-vishing-cluster-to-incepti",
-      "article-f3157339",
-      "f3157339",
-      "okta-links-shinyhunters-vishing-cluster-to-incepti-58e25a",
-      "okta-links-shinyhunters-vishing-cluster-to-inception"
-    ]
-  },
-  {
-    "slug": "codesys-visualization-vulnerabilities-pre-4-11-0-0-a5bd4129",
-    "title": "Codesys Visualization Vulnerabilities Pre-4.11.0.0 Advisory",
-    "summary": "The Canadian Centre for Cyber Security issued advisory AV26-1199, warning that Codesys Visualization versions prior to 4.11.0.0 contain multiple vulnerabilities. These flaws could allow attackers to gain unauthorized access or execute arbitrary code within the visualization component, potentially compromising industrial control systems. Users should review the provided links and apply available updates or workarounds as soon as patches are released.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1199",
-    "publishedAt": "2026-11-24T13:23:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "codesys-visualization-vulnerabilities-pre-4-11-0-0",
-      "article-a5bd4129",
-      "a5bd4129",
-      "codesys-visualization-vulnerabilities-pre-4-11-0-0-3684ae",
-      "codesys-visualization-vulnerabilities-pre-4-11-0-0-advisory"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102588-important-liblerc-security-update-0baf4d23",
-    "title": "RHSA-2026:102588: Important: liblerc security update",
-    "summary": "An update for liblerc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102588",
-    "publishedAt": "2026-11-24T13:18:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102588-important-liblerc-security-update",
-      "article-0baf4d23",
-      "0baf4d23",
-      "rhsa-2026-102588-important-liblerc-security-update-2ee16a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102302-critical-php-security-update-8009f33f",
-    "title": "RHSA-2026:102302: Critical: php security update",
-    "summary": "An update for php is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102302",
-    "publishedAt": "2026-11-24T13:07:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102302-critical-php-security-update",
-      "article-8009f33f",
-      "8009f33f",
-      "rhsa-2026-102302-critical-php-security-update-2ee161"
-    ]
-  },
-  {
-    "slug": "wiz-enhances-openai-daybreak-defense-with-security-a49c15f9",
-    "title": "Wiz Enhances OpenAI Daybreak Defense with Security Intelligence",
-    "summary": "Wiz Research announced integration of its cloud security intelligence into OpenAI's Daybreak Defense Factory, aiming to improve AI-driven vulnerability analysis. The integration leverages Wiz's data feeds to identify code remediation opportunities, but no specific vulnerability is disclosed. OpenAI can now apply Wiz insights to prioritize patching and reduce exposure to emerging threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-openai-codex-integration",
-    "publishedAt": "2026-11-24T13:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-enhances-openai-daybreak-defense-with-security",
-      "article-a49c15f9",
-      "a49c15f9",
-      "wiz-enhances-openai-daybreak-defense-with-security-6be72e",
-      "wiz-enhances-openai-daybreak-defense-with-security-intellige"
-    ]
-  },
-  {
-    "slug": "mcdonald-s-japan-breach-reveals-purchase-and-locat-61cd47bb",
-    "title": "McDonald’s Japan Breach Reveals Purchase and Location Data",
-    "summary": "McDonald’s Japan announced a cybersecurity breach that exposed customers’ purchase histories and mobile device location data. The incident involved unauthorized access to the company’s customer database, potentially compromising sensitive personal information for a large user base. The company is investigating the breach and has notified affected customers, while security teams should monitor for phishing or credential misuse.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/japan-mcdonalds-cyberattack-breach",
-    "publishedAt": "2026-11-24T13:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mcdonald-s-japan-breach-reveals-purchase-and-locat",
-      "article-61cd47bb",
-      "61cd47bb",
-      "mcdonald-s-japan-breach-reveals-purchase-and-locat-3b6181",
-      "mcdonald-s-japan-breach-reveals-purchase-and-location-data"
-    ]
-  },
-  {
-    "slug": "suse-advises-neuvector-stack-buffer-overflow-vulne-93af351c",
-    "title": "SUSE Advises NeuVector Stack Buffer Overflow Vulnerabilities",
-    "summary": "SUSE reports stack buffer overflow vulnerabilities in NeuVector dataplane affecting versions prior to 5.7.0, 5.5.6, and 5.6.5, triggered by DLP/WAF rule limits. The 2048-byte overflow can corrupt memory and cause denial-of-service, but no remote code execution or active exploitation has been confirmed. Users should apply the SUSE update or upgrade NeuVector to a newer release to mitigate the DoS risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/suse-linux-security-advisory-av26-1198",
-    "publishedAt": "2026-11-24T12:59:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "suse-advises-neuvector-stack-buffer-overflow-vulne",
-      "article-93af351c",
-      "93af351c",
-      "suse-advises-neuvector-stack-buffer-overflow-vulne-59d0d1",
-      "suse-advises-neuvector-stack-buffer-overflow-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "cve-2026-131914-enables-unauthenticated-asp-net-rc-3fcb8aae",
-    "title": "CVE-2026-131914 Enables Unauthenticated ASP.NET RCE",
-    "summary": "Attackers exploited CVE-2026-131914, a critical flaw in Idunno AntiCsrf used by ASP.NET WebForms, to trigger web redirects and confirm exploitation. The vulnerability allows unauthenticated remote code execution with a CVSS score of 9.8, and threat actors have actively leveraged it. Microsoft and vendors have released patches; administrators should update the AntiCsrf library and disable redirects until the fix is applied.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-asp-net-anticsrf-flaw-exploited/",
-    "publishedAt": "2026-11-24T12:55:28.000Z",
-    "cves": [
-      "CVE-2026-131914"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-131914-enables-unauthenticated-asp-net-rc",
-      "article-3fcb8aae",
-      "3fcb8aae",
-      "cve-2026-131914-enables-unauthenticated-asp-net-rc-139fe7",
-      "cve-2026-131914-enables-unauthenticated-asp-net-rce"
-    ]
-  },
-  {
-    "slug": "shinyhunters-crew-reappears-on-new-leak-site-d710e72a",
-    "title": "ShinyHunters Crew Reappears on New Leak Site",
-    "summary": "Okta’s threat intelligence team uncovered the ShinyHunters-linked crew resurfacing on a leak site called 'Inception', continuing social engineering and credential-harvesting campaigns. Since March 2026, the O-UNC-053 cluster has targeted technology, healthcare, biotech, finance, insurance, entertainment, gaming, retail, transportation, hospitality, and legal sectors. Security teams should monitor credential-stealing phishing attempts and enforce multi-factor authentication to mitigate the crew’s exploitation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/24/shinyhunters-inception-leak-site-okta/",
-    "publishedAt": "2026-11-24T12:47:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shinyhunters-crew-reappears-on-new-leak-site",
-      "article-d710e72a",
-      "d710e72a",
-      "shinyhunters-crew-reappears-on-new-leak-site-72ea5a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102524-important-buildah-conmon-containe-738d6a07",
-    "title": "RHSA-2026:102524: Important: buildah, conmon, container-selinux, containernetworking-plugins, containers-common, criu, crun, fuse-overlayfs, oci-seccomp-bpf-hook, podman, runc, skopeo, and slirp4netns security, bug fix, and enhancement update",
-    "summary": "An update for buildah, conmon, container-selinux, containernetworking-plugins, containers-common, criu, crun, fuse-overlayfs, oci-seccomp-bpf-hook, podman, runc, skopeo, and slirp4netns is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102524",
-    "publishedAt": "2026-11-24T12:41:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102524-important-buildah-conmon-containe",
-      "article-738d6a07",
-      "738d6a07",
-      "rhsa-2026-102524-important-buildah-conmon-containe-2ee169",
-      "rhsa-2026-102524-important-buildah-conmon-container-selinux-"
     ]
   }
 ];

@@ -2,6 +2,141 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-69217",
+    "cveID": "CVE-2026-69217",
+    "slug": "cve-2026-69217",
+    "vendor": "Java (Maven)",
+    "product": "org.http4s:http4s-ember-core_2.12",
+    "name": "http4s: Ember Server Accepts Duplicate Content-Length Headers",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-444",
+    "ransomware": false,
+    "description": "Ember's HTTP/1.1 parser accepts a request that carries two Content-Length headers with differing values, accepting the latter value. RFC 9112 §6.3 requires a recipient to respond 400 (Bad Request) and close the connection. When an Ember server is deployed behind a intermediary that frames on a different occurrence of the header, HTTP request smuggling (CL.CL desync) is possible.",
+    "requiredAction": "Upgrade org.http4s:http4s-ember-core_2.12 to version 0.23.35 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p83c-4wj9-p6w9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69217"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-69212",
+    "cveID": "CVE-2026-69212",
+    "slug": "cve-2026-69212",
+    "vendor": "Java (Maven)",
+    "product": "org.http4s:http4s-client_2.12",
+    "name": "http4s: FollowRedirect exposes sensitive headers on same-authority HTTPS-to-HTTP redirects",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "The FollowRedirect client middleware strips sensitive headers (e.g., Authorization, Cookie) headers only when the redirect target has a different authority. Because authority excludes the scheme, a redirect from to (same authority) is treated as same-origin, and the sensitive headers are propagated over the plaintext hop where a network observer can capture them.",
+    "requiredAction": "Upgrade org.http4s:http4s-client_2.12 to version 0.23.35 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2rgg-r783-mrx4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69212"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-69211",
+    "cveID": "CVE-2026-69211",
+    "slug": "cve-2026-69211",
+    "vendor": "Java (Maven)",
+    "product": "org.http4s:http4s-core_2.12",
+    "name": "http4s: Set-Cookie rendering does not escape attribute delimiters",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-113",
+    "ransomware": false,
+    "description": "ResponseCookie.render writes the cookie name, content, domain, path, and extension fields verbatim, with no sanitization of ; or control characters. An application that places attacker-controlled data into any of these fields lets the attacker inject additional cookie attributes (Domain=, Path=, SameSite=None, etc.) by embedding ; , widening a cookie's scope or downgrading its protections.",
+    "requiredAction": "Upgrade org.http4s:http4s-core_2.12 to version 0.23.35 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7qh7-rghh-698h"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69211"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-69210",
+    "cveID": "CVE-2026-69210",
+    "slug": "cve-2026-69210",
+    "vendor": "Java (Maven)",
+    "product": "org.http4s:http4s-core_2.12",
+    "name": "http4s WebSocket decoder accepts negative length, causing infinite decode loop",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-835",
+    "ransomware": false,
+    "description": "WebSocket's FrameTranscoder.bodyLength reads a 64-bit extended payload length and rejects only values greater than Integer.MAX_VALUE. A negative length passes validation. This makes the decoder return an empty frame without advancing the buffer, and drives the decode loop into an uninterruptible infinite loop. This pins a CPU and grows an ArrayBuffer unbounded.",
+    "requiredAction": "Upgrade org.http4s:http4s-core_2.12 to version 0.23.35 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3j86-pj9g-jchr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69210"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137182",
+    "cveID": "CVE-2026-137182",
+    "slug": "cve-2026-137182",
+    "vendor": "Go",
+    "product": "tinyauth · tinyauthapp",
+    "name": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+    "dateAdded": "2026-11-30",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-807",
+    "ransomware": false,
+    "description": "Summary Tinyauth's Nginx forward-auth endpoint trusts the client-supplied X-Original-URL header when determining which application's access controls to enforce. This allows an attacker to bypass authentication by referencing another application's public path or bypass application-specific access restrictions by referencing an application they are authorized to access.",
+    "requiredAction": "Upgrade tinyauth · tinyauthapp to version 1.0.1-0.20260825140756-847d8325c70b or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137182"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-69200",
     "cveID": "CVE-2026-69200",
     "slug": "cve-2026-69200",
@@ -1731,141 +1866,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104773"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69133",
-    "cveID": "CVE-2026-69133",
-    "slug": "cve-2026-69133",
-    "vendor": "Java (Maven)",
-    "product": "io.netty.incubator:netty-incubator-codec-ohttp",
-    "name": "netty-incubator-codec-ohttp: OHTTP codecs retain consumed outer cumulation buffers after completed exchanges",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-772",
-    "ransomware": false,
-    "description": "OHttpClientCodec and OHttpServerCodec retain the encrypted outer HttpContent in a handler-level cumulationBuffer. After a valid OHTTP exchange completes, the OHTTP request/response context is destroyed, but the outer cumulationBuffer is not released or reset. It remains referenced by the codec until a later inbound content frame replaces it or the handler is removed/channel is closed.",
-    "requiredAction": "Upgrade io.netty.incubator:netty-incubator-codec-ohttp to version 0.0.27.Final or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cg26-4c6j-2x8h"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69133"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-105803",
-    "cveID": "CVE-2026-105803",
-    "slug": "cve-2026-105803",
-    "vendor": "Go",
-    "product": "git-lfs · git-lfs",
-    "name": "Git LFS may execute arbitrary commands via crafted Git LFS configurations",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-777",
-    "ransomware": false,
-    "description": "When fetching objects from a malicious repository, Git LFS may execute an arbitrary command or binary after failing to sufficiently restrict the set of configuration options defined in an .lfsconfig file in the repository.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x72p-hmqp-46hw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105803"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-105802",
-    "cveID": "CVE-2026-105802",
-    "slug": "cve-2026-105802",
-    "vendor": "Go",
-    "product": "git-lfs · git-lfs",
-    "name": "Git LFS may execute arbitrary commands via crafted Git configurations",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-144",
-    "ransomware": false,
-    "description": "When fetching objects from a malicious repository, Git LFS may execute an arbitrary command or binary after incorrectly parsing the Git configuration options defined for a submodule. Git LFS reads Git configuration options without checking for embedded line-ending control characters.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xrgv-7vx6-5vx6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105802"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104885",
-    "cveID": "CVE-2026-104885",
-    "slug": "cve-2026-104885",
-    "vendor": "Java (Maven)",
-    "product": "io.openremote:openremote-manager",
-    "name": "OpenRemote: Cross-realm MQTT session disconnect without authorization",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "Cross-realm MQTT session disconnect without authorization",
-    "requiredAction": "Upgrade io.openremote:openremote-manager to version 1.31.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3h6w-xcw3-9xjj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104885"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-103026",
-    "cveID": "CVE-2026-103026",
-    "slug": "cve-2026-103026",
-    "vendor": "Composer",
-    "product": "paymenter/paymenter",
-    "name": "Paymenter: Unauthenticated arbitrary method invocation in Livewire components",
-    "dateAdded": "2026-11-20",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-470",
-    "ransomware": false,
-    "description": "A Livewire function allowed attackers to call any public function, allowing attackers to call any public method on the component. Because an attacker can call any function, they can also overwrite locked data.",
-    "requiredAction": "Upgrade paymenter/paymenter to version 1.5.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-prhx-9q2h-ph2x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103026"
       }
     ],
     "source": "GITHUB"

@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:46:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:45:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Weight2Shell Exploits AI Backdoor on Specific Hardware</title>
+      <link>https://secubuzz.com/news/weight2shell-exploits-ai-backdoor-on-specific-hard-cd3d102d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/weight2shell-exploits-ai-backdoor-on-specific-hard-cd3d102d</guid>
+      <description><![CDATA[Researchers revealed Weight2Shell, a technique that causes two machines with identical AI models and weights to behave differently, enabling hidden backdoors on specific hardware. The flaw subverts the assumption that identical weights produce identical inference, allowing attackers to embed hardware-specific malicious logic undetected. Mitigation requires validating model integrity, restricting weight changes, and monitoring for anomalous inference patterns on affected hardware.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:53:41 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Cryptanalysis Rumors Prompt CIRG Review</title>
+      <link>https://secubuzz.com/news/ai-cryptanalysis-rumors-prompt-cirg-review-de84f3b0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-cryptanalysis-rumors-prompt-cirg-review-de84f3b0</guid>
+      <description><![CDATA[Rumors of AI-driven cryptanalysis targeting public-key algorithms have prompted the new Cryptography Incident Review Group to prepare a review process. The discussion focuses on theoretical weaknesses in widely used public-key schemes, with no concrete exploit or CVE disclosed. Cryptographers emphasize conservative design and ongoing analysis, while CIRG will evaluate any AI-derived results for operational relevance.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:45:16 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:105060: Important: squid security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-105060-important-squid-security-update-91dcfa56</link>
@@ -26,6 +44,42 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:103451: Moderate: OpenShift Container Platform 4.22.24 packages and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-103451-moderate-openshift-container-plat-15496396</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-103451-moderate-openshift-container-plat-15496396</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.22.24 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:40:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:103451">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Squid Patch for RHEL 9.2</title>
+      <link>https://secubuzz.com/news/red-hat-releases-squid-patch-for-rhel-9-2-7251b34e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-squid-patch-for-rhel-9-2-7251b34e</guid>
+      <description><![CDATA[A vulnerability in Squid on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions allows remote attackers to exploit the software via network traffic. Rated Important by Red Hat Product Security, the flaw lacks a disclosed CVE but has a CVSS base score in the advisory. Red Hat has released a patch; administrators should apply it immediately.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:37:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105059">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Wiz Workstation Sensor Public Preview Launches</title>
+      <link>https://secubuzz.com/news/wiz-workstation-sensor-public-preview-launches-22f1e817</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-workstation-sensor-public-preview-launches-22f1e817</guid>
+      <description><![CDATA[Wiz has released its Workstation Sensor in public preview, aiming to map the blast radius from local workstations to the cloud. The sensor monitors rogue coding agents and malicious packages that could drift from user intent, preventing potential cloud breaches. Security teams should integrate the sensor into their endpoint detection and response workflows and monitor alerts for anomalous code execution.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:08:00 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/wiz-workstation-sensor-public-preview">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>College Board Breach: AI-Powered Credential Theft Exposes Student Data</title>
+      <link>https://secubuzz.com/news/college-board-breach-ai-powered-credential-theft-e-ed338c06</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/college-board-breach-ai-powered-credential-theft-e-ed338c06</guid>
+      <description><![CDATA[College Board suffered a breach when attackers used AI-powered techniques to compromise user accounts and access sensitive data. The intrusion enabled attackers to reset passwords, steal personal information, and exfiltrate exam registration details, exposing thousands of students. College Board has issued a security advisory, reset affected passwords, and is working with law enforcement to investigate the attack.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:45:00 GMT</pubDate>
+      <source url="https://therecord.media/cyberattack-college-board-ai">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>RHSA-2026:105009: Important: xorg-x11-server security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188</guid>
@@ -33,6 +87,24 @@
       <pubDate>Mon, 30 Nov 2026 16:40:51 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:105009">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GreedyRat Hijacks Android TV Boxes for Bandwidth Monetization</title>
+      <link>https://secubuzz.com/news/greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-233fc776</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-233fc776</guid>
+      <description><![CDATA[GreedyRat has infected inexpensive Android TV boxes, covertly running multiple legitimate bandwidth-sharing apps to monetize owners’ internet traffic. Infected devices run six to eight programs from Pawns.app, Honeygain, and Repocket, routing traffic through home networks without user awareness. Security teams should monitor outbound traffic for anomalies and restrict bandwidth-sharing apps on IoT devices.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:38:52 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Google Expands SMS Verification After False Account Suspension</title>
+      <link>https://secubuzz.com/news/google-expands-sms-verification-after-false-accoun-a2fff035</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-expands-sms-verification-after-false-accoun-a2fff035</guid>
+      <description><![CDATA[Google reported that its automated security system mistakenly suspended user @itsnoahd, unrelated to its Gemini or Antigravity AI platforms. The company clarified the suspension was an error and announced an expanded SMS verification process for temporarily locked accounts. Affected users should verify their accounts via SMS and contact support if the lock persists, as no security breach was reported.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:30:26 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/google-confirms-account-suspension-error/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Releases Critical Kernel Security Update</title>
@@ -53,6 +125,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Wiz Launches Cloud Guardrails to Close Misconfiguration Loop</title>
+      <link>https://secubuzz.com/news/wiz-launches-cloud-guardrails-to-close-misconfigur-e1f41d4b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-launches-cloud-guardrails-to-close-misconfigur-e1f41d4b</guid>
+      <description><![CDATA[Wiz has introduced Cloud Guardrails and a Code-to-Cloud Agent to complete the remediation loop for cloud misconfigurations. The solution automatically detects root causes, applies corrective changes, and prevents recurrence of misconfigurations across cloud environments. Security teams should integrate the Guardrails into their cloud governance pipelines and monitor alerts for policy violations.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:07:24 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>easyDNS Breach Exposes AWS Keys and Password Hashes</title>
+      <link>https://secubuzz.com/news/easydns-breach-exposes-aws-keys-and-password-hashe-3469777b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/easydns-breach-exposes-aws-keys-and-password-hashe-3469777b</guid>
+      <description><![CDATA[easyDNS suffered a breach that exposed AWS keys stored by customers and password hashes from its easyMail service, following an unauthorized login to the registrar’s own AWS account. The incident compromised sensitive customer data, including contact information and credentials, and enabled attackers to misuse stored keys for unauthorized access to customer resources. easyDNS revoked keys and advised credential rotation.]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:02:56 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Hackers Sell Fully Configured ARTEX AI Pen Testing Service</title>
       <link>https://secubuzz.com/news/hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f</guid>
@@ -68,6 +158,15 @@
       <description><![CDATA[More repositories are opening a private channel for vulnerability reports-and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.]]></description>
       <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
       <source url="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">GitHub Security Blog</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RabbitMQ Vulnerability Grants Unauthenticated Admin Access</title>
+      <link>https://secubuzz.com/news/rabbitmq-vulnerability-grants-unauthenticated-admi-56f82190</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rabbitmq-vulnerability-grants-unauthenticated-admi-56f82190</guid>
+      <description><![CDATA[A critical RabbitMQ vulnerability allows attackers to gain administrator access without authentication, enabling them to read, forge, or delete messages on affected brokers. The flaw targets deployments using OAuth2 for the RabbitMQ management interface and was disclosed in a critical OAuth2 security advisory issued on November 27, 2026. RabbitMQ released a patch; update brokers immediately.]]></description>
+      <pubDate>Mon, 30 Nov 2026 15:58:38 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -188,6 +287,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>8,105 Hosts Run Autonomous AI Hacking Frameworks</title>
+      <link>https://secubuzz.com/news/8-105-hosts-run-autonomous-ai-hacking-frameworks-86912511</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/8-105-hosts-run-autonomous-ai-hacking-frameworks-86912511</guid>
+      <description><![CDATA[Researchers identified 8,105 hosts worldwide running autonomous AI hacking frameworks, with 10,848 services detected in a November 24 snapshot. The study uncovered 128 AI-assisted intrusion events targeting cryptocurrency exchanges, retailers, and firms deploying AI tools, illustrating widespread threat exposure. Security teams should monitor for anomalous AI framework activity, enforce strict access controls, and apply patches to mitigate potential exploitation.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:58:26 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/autonomous-ai-hacking-frameworks/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Issues Critical Kernel Update for RHEL 8.8</title>
       <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-8-bf97bf78</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-8-bf97bf78</guid>
@@ -215,6 +323,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Tomcat Update for RHEL 9.8 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-issues-tomcat-update-for-rhel-9-8-eus-c1014217</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tomcat-update-for-rhel-9-8-eus-c1014217</guid>
+      <description><![CDATA[A Tomcat vulnerability targets Red Hat Enterprise Linux 9.8 Extended Update Support, triggering a security patch release. The advisory references multiple CVE entries with CVSS base scores marked Important, yet no specific CVE ID is disclosed. Red Hat advises installing the Tomcat update immediately; no workaround is offered, and affected systems should confirm patch deployment.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:10:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104858">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Pacific Blue Cross Investigates System Outage Cyberattack</title>
       <link>https://secubuzz.com/news/pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef</link>
       <guid isPermaLink="true">https://secubuzz.com/news/pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef</guid>
@@ -230,6 +347,15 @@
       <description><![CDATA[Red Hat released a kernel security update for RHEL 8.4 Advanced Mission Critical and Extended Update Support, addressing several critical vulnerabilities. The advisory references CVSS scores via CVE links, but no CVE ID or public exploit is disclosed. Security teams should apply the patch immediately; no workarounds are needed today.]]></description>
       <pubDate>Mon, 30 Nov 2026 13:07:42 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104853">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Tomcat Update for RHEL 9.6 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-issues-tomcat-update-for-rhel-9-6-eus-fbe26202</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tomcat-update-for-rhel-9-6-eus-fbe26202</guid>
+      <description><![CDATA[A critical Tomcat flaw affects Red Hat Enterprise Linux 9.6 Extended Update Support, prompting an immediate security update. The advisory lists multiple CVE references with CVSS base scores indicating an Important impact, but no single CVE ID is named. Red Hat recommends applying the Tomcat update immediately; no workaround is provided, and affected systems should verify the patch installation.]]></description>
+      <pubDate>Mon, 30 Nov 2026 13:07:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104859">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -258,6 +384,15 @@
       <pubDate>Mon, 30 Nov 2026 12:59:09 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104856">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>818 Fake Bank Sites Steal Banking Credentials</title>
+      <link>https://secubuzz.com/news/818-fake-bank-sites-steal-banking-credentials-4fedc8dc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/818-fake-bank-sites-steal-banking-credentials-4fedc8dc</guid>
+      <description><![CDATA[A phishing campaign created 818 counterfeit bank websites to harvest banking credentials from customers of more than 170 U.S. banks and credit unions. The sites mimicked regional lenders and predominantly used the .icu top-level domain, exploiting users’ trust during the holiday shopping season. Security teams should block .icu domains, enforce multi-factor authentication, and educate customers to verify official banking URLs.]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:56:49 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-build-818-fake-bank-websites/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat Issues Kernel-RT Update for RHEL 8</title>
@@ -320,141 +455,6 @@
       <description><![CDATA[Red Hat released an update for MySQL 8.4 on RHEL 10.2 EUS, addressing vulnerabilities that could impact database servers. The update covers flaws, each with a CVSS base score listed in the CVE references, indicating remote code execution. Red Hat recommends applying the patch immediately to mitigate the risk; the update is available through the standard RHEL update channels.]]></description>
       <pubDate>Mon, 30 Nov 2026 12:11:22 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104822">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ThreatBook Removes CyberStrikeAI After Abuse</title>
-      <link>https://secubuzz.com/news/threatbook-removes-cyberstrikeai-after-abuse-9e35c685</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/threatbook-removes-cyberstrikeai-after-abuse-9e35c685</guid>
-      <description><![CDATA[ThreatBook discontinued its open-source AI penetration-testing platform CyberStrikeAI after threat actors abused it to automate attacks. The platform’s automated exploitation features enabled attackers to scale credential-guessing and vulnerability scanning. ThreatBook removed CyberStrikeAI from GitHub and other open-source communities, advising users to avoid the deprecated version and monitor for related malicious activity.]]></description>
-      <pubDate>Mon, 30 Nov 2026 12:04:14 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Qt5-Qtbase Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-qt5-qtbase-security-updat-a581dea7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-qt5-qtbase-security-updat-a581dea7</guid>
-      <description><![CDATA[Red Hat released an important security update for qt5-qtbase on RHEL 8.6 Advanced Mission Critical Update Support, addressing multiple vulnerabilities. The update patches several CVEs, each with a CVSS base score indicating high risk, with identifiers listed in the advisory references. Users should apply the update via the standard package manager to prevent exploitation.]]></description>
-      <pubDate>Mon, 30 Nov 2026 12:04:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104813">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Reclaimed for Public Good</title>
-      <link>https://secubuzz.com/news/ai-reclaimed-for-public-good-e4d181ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-reclaimed-for-public-good-e4d181ad</guid>
-      <description><![CDATA[The essay, part of a MIT Press round table, argues that AI should be harnessed to strengthen human agency and democracy, not undermine them. It cites Melvin Kranzberg's 1985 assertion that technology is neither good nor bad, emphasizing that outcomes depend on economic systems embedding AI. The author calls for designing AI affordances that promote democratic values and human agency.]]></description>
-      <pubDate>Mon, 30 Nov 2026 12:03:29 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ukrainian Officials Targeted by Phishing Spy Malware</title>
-      <link>https://secubuzz.com/news/ukrainian-officials-targeted-by-phishing-spy-malwa-720d8de6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ukrainian-officials-targeted-by-phishing-spy-malwa-720d8de6</guid>
-      <description><![CDATA[Hackers sent a forged military funding letter to Ukrainian officials, embedding a disguised Windows shortcut masquerading as an official document. The shortcut, lacking a PDF, tricked users into executing malicious code that installs spy malware on Windows, potentially exfiltrating data. Teams should block shortcut files, enforce email filtering for suspicious attachments, and train staff to verify documents before opening.]]></description>
-      <pubDate>Mon, 30 Nov 2026 12:03:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-target-ukrainian-government/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Boston Scientific Data Breach Affects 177,789 Users</title>
-      <link>https://secubuzz.com/news/boston-scientific-data-breach-affects-177-789-user-083a1347</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/boston-scientific-data-breach-affects-177-789-user-083a1347</guid>
-      <description><![CDATA[Boston Scientific suffered a vishing-driven breach that exposed personal and medical data from its cloud business applications, affecting 177,789 individuals. Attackers exploited social-engineering phone calls to gain credentials and accessed sensitive records, resulting in widespread data compromise. The company activated incident response protocols, is investigating, and should enforce stricter authentication controls and employee training.]]></description>
-      <pubDate>Mon, 30 Nov 2026 12:00:12 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Quantum Computing Poses Encryption Risks</title>
-      <link>https://secubuzz.com/news/quantum-computing-poses-encryption-risks-56899b27</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/quantum-computing-poses-encryption-risks-56899b27</guid>
-      <description><![CDATA[The article discusses how quantum computing, while offering significant benefits, also presents notable risks to current encryption schemes. It highlights the potential for quantum algorithms to break widely used cryptographic primitives, threatening data confidentiality and integrity. Security professionals should evaluate quantum-resistant algorithms and plan for a post-quantum transition, ensuring future resilience.]]></description>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Important Python3.12 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-important-python3-12-security-upd-796221dd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-python3-12-security-upd-796221dd</guid>
-      <description><![CDATA[Red Hat issued an important security update for python3.12 on RHEL 10.0 Extended Update Support, addressing vulnerabilities that could allow code execution. The update patches several CVEs, each with a CVSS base score indicating high risk, with identifiers listed in the advisory references. Customers should apply the update immediately via the standard package manager to mitigate potential exploitation.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:50:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104834">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases qt6-qtbase Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-qt6-qtbase-security-update-19cebec9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-qt6-qtbase-security-update-19cebec9</guid>
-      <description><![CDATA[Red Hat released a security update for qt6-qtbase on RHEL 10.0 EUS, addressing multiple vulnerabilities. The advisory cites several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:44:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104810">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues qt5-qtbase Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-qt5-qtbase-security-update-6da41d16</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-qt5-qtbase-security-update-6da41d16</guid>
-      <description><![CDATA[Red Hat issued a security update for qt5-qtbase on RHEL 8.4 EUS, addressing multiple vulnerabilities. The advisory references several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:42:32 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104812">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical MySQL 8.4 Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-mysql-8-4-update-70d2f2ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-mysql-8-4-update-70d2f2ed</guid>
-      <description><![CDATA[Red Hat issued a critical security update for the mysql:8.4 module on Enterprise Linux 9.8 Extended Update Support. The update fixes multiple high-severity vulnerabilities with CVSS scores of 9.0 or higher that could enable unauthenticated remote code execution or privilege escalation. Administrators should apply the RHSA-2026:104804 update immediately and verify that the mysql:8.4 package is upgraded to the patched version.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:29:29 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104804">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Skopeo Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-skopeo-update-cd42cd00</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-skopeo-update-cd42cd00</guid>
-      <description><![CDATA[Red Hat released an important security update for the skopeo container transfer tool on Enterprise Linux 10.2 Extended Update Support. The update addresses several vulnerabilities that could allow local privilege escalation or denial of service during container image transfer operations. Users should apply the RHSA-2026:104832 update promptly and verify that the skopeo package is upgraded to the patched version.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:29:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104832">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>The Com Group Leader Sentenced to 14.5 Years Imprisonment</title>
-      <link>https://secubuzz.com/news/the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1</guid>
-      <description><![CDATA[A leader of cybercrime collective The Com received a 14.5-year prison sentence for extortion activities targeting young girls. The online threat group engaged in systemic blackmail campaigns focused on coercing minor victims across digital platforms. Federal authorities concluded prosecution efforts against the online collective leader following the judicial sentencing ruling.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:24:10 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Rhysida Uses AI Assistant for Hospital and School Ransomware</title>
-      <link>https://secubuzz.com/news/rhysida-uses-ai-assistant-for-hospital-and-school-6b140d5f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhysida-uses-ai-assistant-for-hospital-and-school-6b140d5f</guid>
-      <description><![CDATA[Rhysida ransomware affiliate used an open-source AI coding assistant to target hospitals and schools, encrypting file and backup servers. The AI tool automated ransomware scripts, enabling rapid deployment without manual coding; the operation encrypted backups and potentially exfiltrated data. No vendor patch exists; teams should monitor for anomalous AI-generated activity, enforce backup isolation, and apply multi-factor authentication.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:21:29 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/">Cyber Security News</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Tomcat Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-tomcat-security-update-92d71934</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-tomcat-security-update-92d71934</guid>
-      <description><![CDATA[Red Hat issued a Tomcat security update for Enterprise Linux 10.2 Extended Update Support, addressing multiple vulnerabilities with an Important impact rating. The update mitigates CVE-linked flaws, though specific CVE identifiers are referenced in the advisory's links, and the CVSS base score indicates a high risk. Customers should apply the update immediately and verify Tomcat functionality to ensure secure operation.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:16:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104826">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important SQLite Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-sqlite-security-update-4e8aaa43</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-sqlite-security-update-4e8aaa43</guid>
-      <description><![CDATA[Red Hat released an important security update for SQLite on RHEL 8.8 Update Services for SAP Solutions and the Telecommunications Update Service, fixing vulnerabilities. Each flaw carries a CVSS base score and links to its CVE entry, though no specific CVE IDs are cited in the advisory. Apply the update to eliminate code execution and privilege escalation risks within SQLite.]]></description>
-      <pubDate>Mon, 30 Nov 2026 11:13:42 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104808">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
