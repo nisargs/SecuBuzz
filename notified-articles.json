@@ -6997,5 +6997,12 @@
   "https://access.redhat.com/errata/RHSA-2026:104744",
   "https://access.redhat.com/errata/RHSA-2026:104782",
   "https://ubuntu.com/security/notices/USN-9285-1",
-  "https://ubuntu.com/security/notices/USN-9286-1"
+  "https://ubuntu.com/security/notices/USN-9286-1",
+  "https://access.redhat.com/errata/RHSA-2026:104735",
+  "https://access.redhat.com/errata/RHSA-2026:104792",
+  "https://ubuntu.com/security/notices/USN-9287-1",
+  "https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/",
+  "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/",
+  "https://access.redhat.com/errata/RHSA-2026:104724",
+  "https://access.redhat.com/errata/RHSA-2026:104701"
 ]

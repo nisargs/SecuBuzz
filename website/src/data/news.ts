@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-nodejs-24-security-update-6e45446b",
+    "title": "Red Hat Issues nodejs:24 Security Update",
+    "summary": "A security update for the nodejs:24 module on Red Hat Enterprise Linux 9 addresses multiple vulnerabilities. The update carries an Important impact rating, with CVSS base scores listed for each referenced CVE, indicating medium-to-high severity flaws. Red Hat recommends applying the nodejs:24 update immediately to mitigate the identified weaknesses and ensure system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104735",
+    "publishedAt": "2026-12-01T04:31:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-nodejs-24-security-update",
+      "article-6e45446b",
+      "6e45446b",
+      "red-hat-issues-nodejs-24-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gimp-security-update-d4c21fbd",
+    "title": "Red Hat Issues gimp Security Update",
+    "summary": "Red Hat Enterprise Linux 9 users receive a security update for the gimp image editor. The update is rated Important, with CVSS base scores provided for each referenced CVE, reflecting medium-to-high severity flaws. Applying the gimp update promptly is advised to eliminate the identified vulnerabilities and maintain system security and protect user data.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104792",
+    "publishedAt": "2026-12-01T04:29:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gimp-security-update",
+      "article-d4c21fbd",
+      "d4c21fbd",
+      "red-hat-issues-gimp-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "google-authenticator-crash-locks-iphone-users-f654728f",
+    "title": "Google Authenticator Crash Locks iPhone Users",
+    "summary": "A Google Authenticator update released on November 30, 2026 crashes on iPhones running iOS 27, blocking users from generating one-time codes. The crash happens after the logo appears, closing before code display, effectively locking users out of two-factor authentication. Google recommends uninstalling the 5.2.2 release and reinstalling a stable version or awaiting a patch.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/",
+    "publishedAt": "2026-12-01T04:23:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-authenticator-crash-locks-iphone-users",
+      "article-f654728f",
+      "f654728f",
+      "google-authenticator-crash-locks-iphone-users-bd2b64"
+    ]
+  },
+  {
+    "slug": "anthropic-finds-theoretical-quantum-attack-on-nist-df97bcf6",
+    "title": "Anthropic Finds Theoretical Quantum Attack on NIST PQC Standards",
+    "summary": "Anthropic researchers using a Claude model identified a theoretical quantum attack on the mathematical foundations of two NIST post-quantum cryptography standards. The method, faster than prior approaches for mathematical problems, does not break the standards at current settings and lacks a practical implementation. Security teams should monitor research progress, evaluate PQC deployment risks, and prepare mitigations as the attack matures.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/",
+    "publishedAt": "2026-12-01T04:03:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-finds-theoretical-quantum-attack-on-nist",
+      "article-df97bcf6",
+      "df97bcf6",
+      "anthropic-finds-theoretical-quantum-attack-on-nist-7bfbe4",
+      "anthropic-finds-theoretical-quantum-attack-on-nist-pqc-stand"
+    ]
+  },
+  {
     "slug": "red-hat-updates-gimp-2-8-for-security-d8bc3d17",
     "title": "Red Hat Updates GIMP 2.8 for Security",
     "summary": "A security update for the gimp:2.8 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities that could allow attackers to exploit the application. The advisory lists CVSS base scores for each flaw, but no CVE identifiers are provided. Red Hat recommends installing the update immediately; no workarounds are required.",
@@ -218,6 +291,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "xmlbeans-vulnerability-enables-xml-entity-expansio-2153f413",
+    "title": "XMLBeans Vulnerability Enables XML Entity Expansion",
+    "summary": "An Ubuntu security notice reports a flaw in XMLBeans that fails to configure XML parsers against malicious input. The vulnerability permits XML entity expansion attacks, potentially exhausting system resources and causing a denial-of-service condition. Users should update to the latest XMLBeans package or apply the provided patch to mitigate the resource-exhaustion risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9287-1",
+    "publishedAt": "2026-12-01T00:37:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "xmlbeans-vulnerability-enables-xml-entity-expansio",
+      "article-2153f413",
+      "2153f413",
+      "xmlbeans-vulnerability-enables-xml-entity-expansio-7e69cf",
+      "xmlbeans-vulnerability-enables-xml-entity-expansion"
+    ]
+  },
+  {
     "slug": "phppgadmin-deserialization-flaw-enables-arbitrary-c7e5cbbb",
     "title": "phpPgAdmin Deserialization Flaw Enables Arbitrary Code Execution",
     "summary": "A deserialization flaw in phpPgAdmin permits attackers to execute arbitrary code by feeding untrusted data into the application. The vulnerability arises from improper handling of serialized input, which can be exploited remotely without authentication to gain full control of the server. Security teams should update phpPgAdmin to the latest version and enforce strict input validation to mitigate the risk.",
@@ -379,6 +471,44 @@ export const news: NewsBrief[] = [
       "article-681b4e68",
       "681b4e68",
       "xmltooling-ssrf-vulnerability-discovered-7e69cb"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104701-critical-edk2-security-bug-fix-an-ddc07716",
+    "title": "RHSA-2026:104701: Critical: edk2 security, bug fix, and enhancement update",
+    "summary": "An update for edk2 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104701",
+    "publishedAt": "2026-12-01T00:13:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104701-critical-edk2-security-bug-fix-an",
+      "article-ddc07716",
+      "ddc07716",
+      "rhsa-2026-104701-critical-edk2-security-bug-fix-an-2ee259",
+      "rhsa-2026-104701-critical-edk2-security-bug-fix-and-enhancem"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104724-important-python-pyasn1-security-643821c3",
+    "title": "RHSA-2026:104724: Important: python-pyasn1 security update",
+    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104724",
+    "publishedAt": "2026-12-01T00:12:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104724-important-python-pyasn1-security",
+      "article-643821c3",
+      "643821c3",
+      "rhsa-2026-104724-important-python-pyasn1-security-2ee259",
+      "rhsa-2026-104724-important-python-pyasn1-security-update"
     ]
   },
   {
@@ -9421,136 +9551,6 @@ export const news: NewsBrief[] = [
       "article-0aaea4d3",
       "0aaea4d3",
       "pcre-jit-exploit-may-leak-sensitive-data-7e7781"
-    ]
-  },
-  {
-    "slug": "cifs-utils-update-addresses-security-issues-in-rhe-f6105dd0",
-    "title": "cifs-utils Update Addresses Security Issues in RHEL9",
-    "summary": "Red Hat released a security update for cifs-utils on RHEL 9, fixing vulnerabilities that could enable privilege escalation or data exposure. The advisory cites multiple CVE identifiers with CVSS scores between 7.0 and 8.5, indicating high-severity flaws in SMB client handling. Administrators should apply RHSA-2026:102952 immediately and confirm cifs-utils is at least version 6.0.0-3.el9.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102952",
-    "publishedAt": "2026-11-24T20:55:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cifs-utils-update-addresses-security-issues-in-rhe",
-      "article-f6105dd0",
-      "f6105dd0",
-      "cifs-utils-update-addresses-security-issues-in-rhe-2ee179",
-      "cifs-utils-update-addresses-security-issues-in-rhel9"
-    ]
-  },
-  {
-    "slug": "mycolorado-app-breach-stole-data-of-150-000-users-e22aa361",
-    "title": "myColorado App Breach Stole Data of 150,000 Users",
-    "summary": "The state of Colorado confirmed a cyberattack that disabled the myColorado mobile application and compromised personal data of approximately 150,000 residents. The breach exposed identifiers, contact information, and document storage details, potentially enabling identity theft or phishing campaigns against affected users. Colorado authorities urged users to monitor accounts, change passwords, and report suspicious activity while the agency investigates the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/mycolorado-app-down-data-breach",
-    "publishedAt": "2026-11-24T20:52:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mycolorado-app-breach-stole-data-of-150-000-users",
-      "article-e22aa361",
-      "e22aa361",
-      "mycolorado-app-breach-stole-data-of-150-000-users-77b7d8"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gnome-remote-desktop-security-upd-fed8c6a1",
-    "title": "Red Hat Releases gnome-remote-desktop Security Update",
-    "summary": "A security update for gnome-remote-desktop on Red Hat Enterprise Linux 10 addresses multiple vulnerabilities that could allow remote code execution. The flaws, rated Important by Red Hat Product Security, carry CVSS scores that indicate high exploitation risk, though no active exploits have been reported.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103408",
-    "publishedAt": "2026-11-24T20:29:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gnome-remote-desktop-security-upd",
-      "article-fed8c6a1",
-      "fed8c6a1",
-      "red-hat-releases-gnome-remote-desktop-security-upd-2ee1da",
-      "red-hat-releases-gnome-remote-desktop-security-update"
-    ]
-  },
-  {
-    "slug": "inception-gang-launches-large-scale-vishing-campai-6668275b",
-    "title": "Inception Gang Launches Large-Scale Vishing Campaign",
-    "summary": "Inception, a new extortion group, launched a large-scale vishing campaign targeting SSO credentials of global brands and firms. The campaign uses social engineering calls to harvest SSO tokens, potentially enabling unauthorized corporate account access; no encryption or exfiltration has been reported. Teams should enforce MFA, monitor login anomalies, and train staff on phishing to mitigate the threat.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-    "publishedAt": "2026-11-24T20:21:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "inception-gang-launches-large-scale-vishing-campai",
-      "article-6668275b",
-      "6668275b",
-      "inception-gang-launches-large-scale-vishing-campai-45b38e",
-      "inception-gang-launches-large-scale-vishing-campaign"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-openssl-security-patch-a854ee06",
-    "title": "Red Hat Issues openssl Security Patch",
-    "summary": "An OpenSSL security update for Red Hat Enterprise Linux 10.2 EUS addresses multiple cryptographic flaws that could enable downgrade attacks. The vulnerabilities, rated Moderate by Red Hat Product Security, have CVSS scores indicating moderate risk and no confirmed wild exploitation. Red Hat has issued the patch; users should update OpenSSL to the latest version to prevent potential downgrade exploits.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103381",
-    "publishedAt": "2026-11-24T20:14:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-openssl-security-patch",
-      "article-a854ee06",
-      "a854ee06",
-      "red-hat-issues-openssl-security-patch-2ee1d7"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-opentelemetry-collector-0b55a8c3",
-    "title": "Red Hat Updates OpenTelemetry Collector",
-    "summary": "Red Hat released a security update for OpenTelemetry Collector on RHEL 9, addressing vulnerabilities that could allow attackers to compromise the telemetry service. The update covers flaws with CVSS scores detailed in referenced CVE links, though no specific CVE identifiers are named. Red Hat recommends applying the patch immediately to mitigate exploitation, with no additional workarounds required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102979",
-    "publishedAt": "2026-11-24T20:11:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-opentelemetry-collector",
-      "article-0b55a8c3",
-      "0b55a8c3",
-      "red-hat-updates-opentelemetry-collector-2ee179"
-    ]
-  },
-  {
-    "slug": "qt5-qtdeclarative-update-fixes-security-flaws-in-r-02f9bfd5",
-    "title": "qt5-qtdeclarative Update Fixes Security Flaws in RHEL8.4",
-    "summary": "Red Hat issued a security update for qt5-qtdeclarative on RHEL 8.4, addressing vulnerabilities that could lead to memory corruption or denial of service. The advisory references several CVE identifiers with CVSS scores ranging from 6.5 to 8.0, indicating moderate to high severity. Systems should install RHSA-2026:103374 promptly and verify qt5-qtdeclarative is updated to the patched version.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103374",
-    "publishedAt": "2026-11-24T20:06:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "qt5-qtdeclarative-update-fixes-security-flaws-in-r",
-      "article-02f9bfd5",
-      "02f9bfd5",
-      "qt5-qtdeclarative-update-fixes-security-flaws-in-r-2ee1d7",
-      "qt5-qtdeclarative-update-fixes-security-flaws-in-rhel8-4"
     ]
   }
 ];

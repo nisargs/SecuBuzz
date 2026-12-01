@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:45:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:45:45 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues nodejs:24 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-nodejs-24-security-update-6e45446b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-nodejs-24-security-update-6e45446b</guid>
+      <description><![CDATA[A security update for the nodejs:24 module on Red Hat Enterprise Linux 9 addresses multiple vulnerabilities. The update carries an Important impact rating, with CVSS base scores listed for each referenced CVE, indicating medium-to-high severity flaws. Red Hat recommends applying the nodejs:24 update immediately to mitigate the identified weaknesses and ensure system integrity.]]></description>
+      <pubDate>Tue, 01 Dec 2026 04:31:59 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104735">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues gimp Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gimp-security-update-d4c21fbd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gimp-security-update-d4c21fbd</guid>
+      <description><![CDATA[Red Hat Enterprise Linux 9 users receive a security update for the gimp image editor. The update is rated Important, with CVSS base scores provided for each referenced CVE, reflecting medium-to-high severity flaws. Applying the gimp update promptly is advised to eliminate the identified vulnerabilities and maintain system security and protect user data.]]></description>
+      <pubDate>Tue, 01 Dec 2026 04:29:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104792">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Google Authenticator Crash Locks iPhone Users</title>
+      <link>https://secubuzz.com/news/google-authenticator-crash-locks-iphone-users-f654728f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-authenticator-crash-locks-iphone-users-f654728f</guid>
+      <description><![CDATA[A Google Authenticator update released on November 30, 2026 crashes on iPhones running iOS 27, blocking users from generating one-time codes. The crash happens after the logo appears, closing before code display, effectively locking users out of two-factor authentication. Google recommends uninstalling the 5.2.2 release and reinstalling a stable version or awaiting a patch.]]></description>
+      <pubDate>Tue, 01 Dec 2026 04:23:27 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Anthropic Finds Theoretical Quantum Attack on NIST PQC Standards</title>
+      <link>https://secubuzz.com/news/anthropic-finds-theoretical-quantum-attack-on-nist-df97bcf6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-finds-theoretical-quantum-attack-on-nist-df97bcf6</guid>
+      <description><![CDATA[Anthropic researchers using a Claude model identified a theoretical quantum attack on the mathematical foundations of two NIST post-quantum cryptography standards. The method, faster than prior approaches for mathematical problems, does not break the standards at current settings and lacks a practical implementation. Security teams should monitor research progress, evaluate PQC deployment risks, and prepare mitigations as the attack matures.]]></description>
+      <pubDate>Tue, 01 Dec 2026 04:03:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Updates GIMP 2.8 for Security</title>
       <link>https://secubuzz.com/news/red-hat-updates-gimp-2-8-for-security-d8bc3d17</link>
@@ -107,6 +143,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>XMLBeans Vulnerability Enables XML Entity Expansion</title>
+      <link>https://secubuzz.com/news/xmlbeans-vulnerability-enables-xml-entity-expansio-2153f413</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/xmlbeans-vulnerability-enables-xml-entity-expansio-2153f413</guid>
+      <description><![CDATA[An Ubuntu security notice reports a flaw in XMLBeans that fails to configure XML parsers against malicious input. The vulnerability permits XML entity expansion attacks, potentially exhausting system resources and causing a denial-of-service condition. Users should update to the latest XMLBeans package or apply the provided patch to mitigate the resource-exhaustion risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:37:51 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9287-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>phpPgAdmin Deserialization Flaw Enables Arbitrary Code Execution</title>
       <link>https://secubuzz.com/news/phppgadmin-deserialization-flaw-enables-arbitrary-c7e5cbbb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/phppgadmin-deserialization-flaw-enables-arbitrary-c7e5cbbb</guid>
@@ -176,6 +221,24 @@
       <description><![CDATA[XMLTooling accepts malformed KeyInfo elements, enabling attackers to craft XML signatures that may trigger server-side request forgery. The flaw stems from inadequate validation of KeyInfo content, exposing internal services without authentication; no public exploit exists yet. Ubuntu advises installing the latest patch that corrects XMLTooling’s signature parsing, and recommends limiting outbound traffic from affected services.]]></description>
       <pubDate>Tue, 01 Dec 2026 00:29:41 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9288-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104701: Critical: edk2 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104701-critical-edk2-security-bug-fix-an-ddc07716</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104701-critical-edk2-security-bug-fix-an-ddc07716</guid>
+      <description><![CDATA[An update for edk2 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:13:34 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104701">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104724: Important: python-pyasn1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104724-important-python-pyasn1-security-643821c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104724-important-python-pyasn1-security-643821c3</guid>
+      <description><![CDATA[An update for python-pyasn1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:12:49 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104724">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -393,69 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 20:18:59 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/">BleepingComputer</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools</title>
-      <link>https://secubuzz.com/news/cve-2026-137930-improper-removal-of-sensitive-info-79ab8de4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-137930-improper-removal-of-sensitive-info-79ab8de4</guid>
-      <description><![CDATA[Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST Description: We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. Impacted versions: Refer to the article for the most up-to-date and complete information.]]></description>
-      <pubDate>Mon, 30 Nov 2026 20:10:27 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Kernel-rt Update Fixes Critical Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-rt-update-fixes-critical-flaw-5f9e428c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-rt-update-fixes-critical-flaw-5f9e428c</guid>
-      <description><![CDATA[Red Hat issued a kernel-rt update for Enterprise Linux 9.2 SAP, fixing a critical flaw that could enable privilege escalation or denial of service. The kernel bug, rated high CVSS, is exploitable remotely if local access is achieved, potentially compromising system integrity. Red Hat recommends applying the patch via standard update channels; the release also adds hardening enhancements.]]></description>
-      <pubDate>Mon, 30 Nov 2026 19:52:36 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104737">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>React2Keys Campaign Harvests Credentials via React2Shell</title>
-      <link>https://secubuzz.com/news/react2keys-campaign-harvests-credentials-via-react-0d1c30d5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/react2keys-campaign-harvests-credentials-via-react-0d1c30d5</guid>
-      <description><![CDATA[The React2Keys campaign automated exploitation of the critical React2Shell flaw in Next.js, harvesting credentials from cloud, AI, and CI/CD systems across 400+ organizations. The flaw permits arbitrary code execution within the application, enabling credential theft without user interaction. Apply vendor patches for React2Shell, enforce least privilege, and monitor authentication logs for suspicious activity.]]></description>
-      <pubDate>Mon, 30 Nov 2026 19:36:32 GMT</pubDate>
-      <source url="https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell">Dark Reading</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Kernel Update Addresses Critical Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-addresses-critical-flaw-45d9bd75</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-addresses-critical-flaw-45d9bd75</guid>
-      <description><![CDATA[Red Hat released a kernel update for Enterprise Linux 9.2 SAP, fixing a high-CVSS flaw that could enable privilege escalation or denial of service. The vulnerability, exploitable remotely after local access, threatens system integrity. Red Hat urges users to apply the patch via standard update channels and notes added hardening measures.]]></description>
-      <pubDate>Mon, 30 Nov 2026 19:21:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104738">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Open Source Tools Secure AI Workloads at KubeCon</title>
-      <link>https://secubuzz.com/news/open-source-tools-secure-ai-workloads-at-kubecon-c87e90af</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/open-source-tools-secure-ai-workloads-at-kubecon-c87e90af</guid>
-      <description><![CDATA[The KubeCon 2026 conference highlighted the importance of open source for securing AI workloads, emphasizing community-driven solutions. Key takeaways include new open source tools designed to secure agentic AI adoption across cloud-native environments. Security teams are encouraged to integrate these tools to mitigate risks associated with autonomous AI systems in production.]]></description>
-      <pubDate>Mon, 30 Nov 2026 19:15:23 GMT</pubDate>
-      <source url="https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>pCloud Reports Access to Encrypted Password Manager Data</title>
-      <link>https://secubuzz.com/news/pcloud-reports-access-to-encrypted-password-manage-d910dbf7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pcloud-reports-access-to-encrypted-password-manage-d910dbf7</guid>
-      <description><![CDATA[pCloud disclosed that attackers accessed user emails and an encrypted copy of pCloud Pass data. The breach did not expose master passwords, but the encrypted data could be valuable if decrypted. pCloud recommends users monitor account activity, change passwords, and enable two-factor authentication to mitigate potential compromise, and review account logs.]]></description>
-      <pubDate>Mon, 30 Nov 2026 18:55:41 GMT</pubDate>
-      <source url="https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>4HTTP2SHELL Exploits Cacti SQL Injection for RCE</title>
-      <link>https://secubuzz.com/news/4http2shell-exploits-cacti-sql-injection-for-rce-1dba800b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/4http2shell-exploits-cacti-sql-injection-for-rce-1dba800b</guid>
-      <description><![CDATA[The 4HTTP2SHELL vulnerability in Cacti allows unauthenticated users to inject SQL and execute arbitrary commands on the server. This flaw enables attackers to gain full control over the Cacti instance, potentially compromising network monitoring data and infrastructure. Administrators should apply the vendor patch or upgrade to the latest Cacti release, and restrict database access to mitigate exploitation.]]></description>
-      <pubDate>Mon, 30 Nov 2026 18:38:45 GMT</pubDate>
-      <source url="https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/">SecurityWeek</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
