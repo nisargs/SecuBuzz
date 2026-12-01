@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "issuerd-earns-openid-certification-as-keycloak-alt-87d75b3a",
+    "title": "Issuerd Earns OpenID Certification as Keycloak Alternative",
+    "summary": "Issuerd, an open-source Rust identity server, has passed the OpenID Foundation’s certification tests, positioning it as a viable Keycloak replacement. The single-binary distribution eliminates Java dependencies, maintains Keycloak’s realm model and admin API, and is released under the Apache-2.0 license. Security teams can deploy Issuerd without additional runtime requirements, benefiting from open-source transparency and official conformance across 11 OpenID profiles.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/",
+    "publishedAt": "2026-12-01T07:00:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "issuerd-earns-openid-certification-as-keycloak-alt",
+      "article-87d75b3a",
+      "87d75b3a",
+      "issuerd-earns-openid-certification-as-keycloak-alt-1b745f",
+      "issuerd-earns-openid-certification-as-keycloak-alternative"
+    ]
+  },
+  {
+    "slug": "xerox-replaces-qr-labels-after-adult-content-issue-f1b319ed",
+    "title": "Xerox Replaces QR Labels After Adult Content Issue",
+    "summary": "Xerox is replacing UK printer QR labels after links to an expired domain began showing adult content. The QR codes, embedded in device labels, resolved to the domain, which now hosts pornographic material, exposing users to inappropriate content. Xerox advises customers to avoid scanning the current QR codes and to wait for replacement labels while investigating the domain misuse.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "publishedAt": "2026-12-01T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "xerox-replaces-qr-labels-after-adult-content-issue",
+      "article-f1b319ed",
+      "f1b319ed",
+      "xerox-replaces-qr-labels-after-adult-content-issue-2be201"
+    ]
+  },
+  {
+    "slug": "anthropic-postpones-new-ai-model-training-for-safe-eefdb1b1",
+    "title": "Anthropic Postpones New AI Model Training for Safety",
+    "summary": "Anthropic has postponed the training of its newest AI model by at least six weeks to ensure compliance with internal safety standards. The delay reflects the company’s focus on mitigating potential misuse risks and refining safety mitigations before public release. Security teams should monitor Anthropic’s updates and adjust model deployment timelines accordingly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+    "publishedAt": "2026-12-01T06:56:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-postpones-new-ai-model-training-for-safe",
+      "article-eefdb1b1",
+      "eefdb1b1",
+      "anthropic-postpones-new-ai-model-training-for-safe-427328",
+      "anthropic-postpones-new-ai-model-training-for-safety"
+    ]
+  },
+  {
+    "slug": "wp-rocket-plugin-exploited-for-unauthenticated-rce-029f8586",
+    "title": "WP Rocket Plugin Exploited for Unauthenticated RCE",
+    "summary": "Threat actors are actively exploiting a critical flaw in the WP Rocket caching plugin for WordPress, enabling unauthenticated remote code execution. The vulnerability, CVE-2026-125812, scores 9.8 on CVSS and affects all plugin versions before 3.24.2, allowing attackers to run arbitrary code. WP Rocket released version 3.24.2 on November 19, 2026; administrators must upgrade immediately to eliminate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "publishedAt": "2026-12-01T06:20:22.000Z",
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "wp-rocket-plugin-exploited-for-unauthenticated-rce",
+      "article-029f8586",
+      "029f8586",
+      "wp-rocket-plugin-exploited-for-unauthenticated-rce-22d498"
+    ]
+  },
+  {
     "slug": "attacks-in-2026-left-no-damage-0f460102",
     "title": "Attacks in 2026 left no damage",
     "summary": "In 2026, numerous application attacks, such as SQL injection and buffer overflows, were observed but did not cause system failures. The lack of observable impact highlights that many exploits fail silently, leaving performance degradations like increased error rates and latency spikes. Security teams should focus on observability metrics to detect silent failures and implement defensive controls before attacks can succeed.",
@@ -175,6 +251,24 @@ export const news: NewsBrief[] = [
       "ebb60fff",
       "red-hat-releases-critical-kernel-update-for-rhel-1-2ee2cb",
       "red-hat-releases-critical-kernel-update-for-rhel-10"
+    ]
+  },
+  {
+    "slug": "qtsvg-recursion-bug-enables-denial-of-service-22188ec8",
+    "title": "QtSvg Recursion Bug Enables Denial of Service",
+    "summary": "A flaw in QtSvg’s recursion handling lets attackers craft deeply nested SVG files that trigger a stack overflow, crashing applications. The issue arises from missing bounds checks during SVG parsing, causing denial of service without authentication; no CVE is assigned. Until an official Qt update is issued, users should avoid automatic SVG rendering or validate file depth before processing.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9291-1",
+    "publishedAt": "2026-12-01T04:41:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "qtsvg-recursion-bug-enables-denial-of-service",
+      "article-22188ec8",
+      "22188ec8",
+      "qtsvg-recursion-bug-enables-denial-of-service-7e6971"
     ]
   },
   {
@@ -413,6 +507,42 @@ export const news: NewsBrief[] = [
       "article-156dd0b2",
       "156dd0b2",
       "rhsa-2026-104781-important-frr-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-nodejs22-security-patch-a9fe2e79",
+    "title": "Red Hat Issues Nodejs22 Security Patch",
+    "summary": "The update addresses important security issues in the nodejs22 runtime on RHEL 10, potentially allowing attackers to execute arbitrary code. CVSS base scores for each vulnerability are listed in the CVE references, indicating the severity of the flaws. Red Hat has released a patch that should be applied promptly to maintain secure operation and prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104740",
+    "publishedAt": "2026-12-01T01:13:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-nodejs22-security-patch",
+      "article-a9fe2e79",
+      "a9fe2e79",
+      "red-hat-issues-nodejs22-security-patch-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-edk2-firmware-patch-8ef62cf6",
+    "title": "Red Hat Issues Critical edk2 Firmware Patch",
+    "summary": "The update addresses critical vulnerabilities in the edk2 UEFI firmware component of RHEL 9.6 EUS, potentially enabling remote code execution. The CVSS base score for each vulnerability is available via the CVE links in the references. Red Hat has released a patch that must be applied immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104710",
+    "publishedAt": "2026-12-01T01:09:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-edk2-firmware-patch",
+      "article-8ef62cf6",
+      "8ef62cf6",
+      "red-hat-issues-critical-edk2-firmware-patch-2ee259"
     ]
   },
   {
@@ -9402,140 +9532,6 @@ export const news: NewsBrief[] = [
       "1903016d",
       "wordpress-blocks-six-backdoored-wp-connect-plugins-d9e1bb",
       "wordpress-blocks-six-backdoored-wp-connect-plugins-before-ma"
-    ]
-  },
-  {
-    "slug": "open-source-gpu-task-manager-released-ef4272a6",
-    "title": "Open-Source GPU Task Manager Released",
-    "summary": "gputaskman is a terminal tool that displays GPU memory usage and AI model attribution on Windows, Linux, WSL, and Apple Silicon Macs. Native task managers report only raw memory; gputaskman shows which processes own GPU resources. The project is on GitHub and can be installed via package managers or built from source; no vendor patch needed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/gputaskman-open-source-gpu-task-manager/",
-    "publishedAt": "2026-11-25T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "open-source-gpu-task-manager-released",
-      "article-ef4272a6",
-      "ef4272a6",
-      "open-source-gpu-task-manager-released-23efa5"
-    ]
-  },
-  {
-    "slug": "security-foundations-sscp-demonstrates-practical-r-a030682b",
-    "title": "Security+ Foundations, SSCP Demonstrates Practical Readiness",
-    "summary": "The article argues that Security+ certifications provide essential theoretical knowledge, while SSCP demonstrates the ability to apply that knowledge in real-world scenarios. It stresses that operational readiness demands continuous practice, rapid response, and maintaining a 'ready state' amid escalating threats. Readers are encouraged to pursue both foundational and applied certifications to bridge theory and execution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/isc2-systems-security-certified-practitioner-sscp-certification/",
-    "publishedAt": "2026-11-25T05:30:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "security-foundations-sscp-demonstrates-practical-r",
-      "article-a030682b",
-      "a030682b",
-      "security-foundations-sscp-demonstrates-practical-r-375156",
-      "security-foundations-sscp-demonstrates-practical-readiness"
-    ]
-  },
-  {
-    "slug": "holiday-scam-victims-cut-essentials-amid-rising-lo-6dd67b45",
-    "title": "Holiday Scam Victims Cut Essentials Amid Rising Losses",
-    "summary": "McAfee research shows that 42% of Americans have fallen for holiday shopping scams, a near doubling from 22% the previous year. The study indicates a decline in consumer confidence, with only 75% able to recognize online scams compared to 90% in 2025. The findings highlight the need for heightened consumer education and improved fraud-detection tools to mitigate rising losses.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/mcafee-holiday-shopping-scams-report/",
-    "publishedAt": "2026-11-25T05:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "holiday-scam-victims-cut-essentials-amid-rising-lo",
-      "article-6dd67b45",
-      "6dd67b45",
-      "holiday-scam-victims-cut-essentials-amid-rising-lo-12dd97",
-      "holiday-scam-victims-cut-essentials-amid-rising-losses"
-    ]
-  },
-  {
-    "slug": "microsoft-declares-code-red-over-24-hour-m365-outa-3ccca14e",
-    "title": "Microsoft Declares Code Red Over 24-Hour M365 Outage",
-    "summary": "Microsoft announced an internal Code Red after a nearly 24-hour outage of Microsoft 365 services, affecting Outlook, Teams, Copilot, and Exchange Online on November 12-13, 2026. The incident prompted Microsoft to prioritize rapid recovery and prevent future service disruptions, with CEO Satya Nadella apologizing. Security teams should monitor service health dashboards and review incident response plans for Microsoft 365 deployments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-declares-code-red/",
-    "publishedAt": "2026-11-25T03:05:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-declares-code-red-over-24-hour-m365-outa",
-      "article-3ccca14e",
-      "3ccca14e",
-      "microsoft-declares-code-red-over-24-hour-m365-outa-31672b",
-      "microsoft-declares-code-red-over-24-hour-m365-outage"
-    ]
-  },
-  {
-    "slug": "ubuntu-libxrender-vulnerabilities-allow-potential-7addc5e5",
-    "title": "Ubuntu libXrender Vulnerabilities Allow Potential RCE",
-    "summary": "Ubuntu Security Notices reported two libXrender flaws, CVE-2026-88807 and CVE-2016-7949/7950, that mishandle X server responses, enabling heap buffer overflows. An attacker controlling an X server could exploit these flaws to crash applications or execute arbitrary code, causing denial of service. Ubuntu released patches for Ubuntu 14.04 LTS; users should apply updates immediately to mitigate the vulnerabilities.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9194-1",
-    "publishedAt": "2026-11-25T02:38:24.000Z",
-    "cves": [
-      "CVE-2026-88807",
-      "CVE-2016-7949"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-libxrender-vulnerabilities-allow-potential",
-      "article-7addc5e5",
-      "7addc5e5",
-      "ubuntu-libxrender-vulnerabilities-allow-potential-7e777d",
-      "ubuntu-libxrender-vulnerabilities-allow-potential-rce"
-    ]
-  },
-  {
-    "slug": "cia-odni-breach-exposes-unclassified-intelligence-3524fbde",
-    "title": "CIA, ODNI Breach Exposes Unclassified Intelligence Data",
-    "summary": "The CIA and ODNI experienced a cyber intrusion that exposed unclassified intelligence information on a shared analysis network. The attack leveraged vulnerabilities in the shared network’s security controls, allowing attackers to access publicly available material analysis tools without authentication. Investigations are ongoing; agencies are tightening network segmentation, enforcing stricter access controls, and reviewing audit logs to contain the breach.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cia-and-odni-suffer-cyberattack/",
-    "publishedAt": "2026-11-25T02:32:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cia-odni-breach-exposes-unclassified-intelligence",
-      "article-3524fbde",
-      "3524fbde",
-      "cia-odni-breach-exposes-unclassified-intelligence-5ec1fa",
-      "cia-odni-breach-exposes-unclassified-intelligence-data"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-podcast-released-283a6847",
-    "title": "ISC Stormcast Podcast Released",
-    "summary": "The SANS Internet Storm Center released its weekly Stormcast podcast for Wednesday, November 25, 2026. The episode discusses current threat trends, emerging attack techniques, and analyst insights, offering actionable intelligence for security teams. Listeners can access the full recording and supporting materials through the ISC website link provided in the release.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33554",
-    "publishedAt": "2026-11-25T02:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-podcast-released",
-      "article-283a6847",
-      "283a6847",
-      "isc-stormcast-podcast-released-57dd81"
     ]
   }
 ];

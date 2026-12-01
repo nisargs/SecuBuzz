@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:06:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:45:41 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Issuerd Earns OpenID Certification as Keycloak Alternative</title>
+      <link>https://secubuzz.com/news/issuerd-earns-openid-certification-as-keycloak-alt-87d75b3a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/issuerd-earns-openid-certification-as-keycloak-alt-87d75b3a</guid>
+      <description><![CDATA[Issuerd, an open-source Rust identity server, has passed the OpenID Foundation’s certification tests, positioning it as a viable Keycloak replacement. The single-binary distribution eliminates Java dependencies, maintains Keycloak’s realm model and admin API, and is released under the Apache-2.0 license. Security teams can deploy Issuerd without additional runtime requirements, benefiting from open-source transparency and official conformance across 11 OpenID profiles.]]></description>
+      <pubDate>Tue, 01 Dec 2026 07:00:29 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Xerox Replaces QR Labels After Adult Content Issue</title>
+      <link>https://secubuzz.com/news/xerox-replaces-qr-labels-after-adult-content-issue-f1b319ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/xerox-replaces-qr-labels-after-adult-content-issue-f1b319ed</guid>
+      <description><![CDATA[Xerox is replacing UK printer QR labels after links to an expired domain began showing adult content. The QR codes, embedded in device labels, resolved to the domain, which now hosts pornographic material, exposing users to inappropriate content. Xerox advises customers to avoid scanning the current QR codes and to wait for replacement labels while investigating the domain misuse.]]></description>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Anthropic Postpones New AI Model Training for Safety</title>
+      <link>https://secubuzz.com/news/anthropic-postpones-new-ai-model-training-for-safe-eefdb1b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-postpones-new-ai-model-training-for-safe-eefdb1b1</guid>
+      <description><![CDATA[Anthropic has postponed the training of its newest AI model by at least six weeks to ensure compliance with internal safety standards. The delay reflects the company’s focus on mitigating potential misuse risks and refining safety mitigations before public release. Security teams should monitor Anthropic’s updates and adjust model deployment timelines accordingly.]]></description>
+      <pubDate>Tue, 01 Dec 2026 06:56:20 GMT</pubDate>
+      <source url="https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>WP Rocket Plugin Exploited for Unauthenticated RCE</title>
+      <link>https://secubuzz.com/news/wp-rocket-plugin-exploited-for-unauthenticated-rce-029f8586</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wp-rocket-plugin-exploited-for-unauthenticated-rce-029f8586</guid>
+      <description><![CDATA[Threat actors are actively exploiting a critical flaw in the WP Rocket caching plugin for WordPress, enabling unauthenticated remote code execution. The vulnerability, CVE-2026-125812, scores 9.8 on CVSS and affects all plugin versions before 3.24.2, allowing attackers to run arbitrary code. WP Rocket released version 3.24.2 on November 19, 2026; administrators must upgrade immediately to eliminate the risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 06:20:22 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Attacks in 2026 left no damage</title>
       <link>https://secubuzz.com/news/attacks-in-2026-left-no-damage-0f460102</link>
@@ -86,6 +122,15 @@
       <description><![CDATA[A critical kernel update has been released for Red Hat Enterprise Linux 10, addressing multiple security vulnerabilities. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores indicating high severity; specific CVE identifiers are listed in the advisory references. Red Hat recommends applying the kernel update immediately to mitigate the identified risks.]]></description>
       <pubDate>Tue, 01 Dec 2026 04:48:03 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:105695">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>QtSvg Recursion Bug Enables Denial of Service</title>
+      <link>https://secubuzz.com/news/qtsvg-recursion-bug-enables-denial-of-service-22188ec8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/qtsvg-recursion-bug-enables-denial-of-service-22188ec8</guid>
+      <description><![CDATA[A flaw in QtSvg’s recursion handling lets attackers craft deeply nested SVG files that trigger a stack overflow, crashing applications. The issue arises from missing bounds checks during SVG parsing, causing denial of service without authentication; no CVE is assigned. Until an official Qt update is issued, users should avoid automatic SVG rendering or validate file depth before processing.]]></description>
+      <pubDate>Tue, 01 Dec 2026 04:41:44 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9291-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -203,6 +248,24 @@
       <description><![CDATA[An update for frr is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Tue, 01 Dec 2026 01:36:42 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104781">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Nodejs22 Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-issues-nodejs22-security-patch-a9fe2e79</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-nodejs22-security-patch-a9fe2e79</guid>
+      <description><![CDATA[The update addresses important security issues in the nodejs22 runtime on RHEL 10, potentially allowing attackers to execute arbitrary code. CVSS base scores for each vulnerability are listed in the CVE references, indicating the severity of the flaws. Red Hat has released a patch that should be applied promptly to maintain secure operation and prevent exploitation.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:13:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104740">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical edk2 Firmware Patch</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-edk2-firmware-patch-8ef62cf6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-edk2-firmware-patch-8ef62cf6</guid>
+      <description><![CDATA[The update addresses critical vulnerabilities in the edk2 UEFI firmware component of RHEL 9.6 EUS, potentially enabling remote code execution. The CVSS base score for each vulnerability is available via the CVE links in the references. Red Hat has released a patch that must be applied immediately to mitigate the risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:09:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104710">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -392,69 +455,6 @@
       <description><![CDATA[Red Hat released a security update for webkitgtk4 on RHEL 7 ELS, addressing a vulnerability affecting the web rendering engine. The flaw allows potential remote code execution via crafted web content, with an unspecified CVSS score indicated as Important; no public exploit reported. Red Hat recommends applying the webkitgtk4 update immediately; no additional workarounds are provided.]]></description>
       <pubDate>Mon, 30 Nov 2026 23:56:54 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104744">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues frr Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-frr-security-update-12eed99e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-frr-security-update-12eed99e</guid>
-      <description><![CDATA[Red Hat released a security update for the frr routing daemon on RHEL 10.2 EUS, addressing several vulnerabilities. The flaws involve mishandling of routing configuration data, potentially enabling local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 23:40:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104796">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues libXi Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-libxi-security-update-091303eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-libxi-security-update-091303eb</guid>
-      <description><![CDATA[Red Hat released a security update for the libXi graphics library on RHEL 10.0 EUS, addressing vulnerabilities. The defects involve improper validation of X11 input events, potentially allowing local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 23:31:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104793">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104750: Important: python-dns security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104750-important-python-dns-security-upd-fdf01e26</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104750-important-python-dns-security-upd-fdf01e26</guid>
-      <description><![CDATA[An update for python-dns is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Mon, 30 Nov 2026 23:31:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104750">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104746: Important: fltk security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104746-important-fltk-security-update-d4109461</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104746-important-fltk-security-update-d4109461</guid>
-      <description><![CDATA[An update for fltk is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Mon, 30 Nov 2026 23:17:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104746">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Google Authenticator Crash Locks iOS 27 Users</title>
-      <link>https://secubuzz.com/news/google-authenticator-crash-locks-ios-27-users-e5afac6f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-authenticator-crash-locks-ios-27-users-e5afac6f</guid>
-      <description><![CDATA[A recent Google Authenticator update crashes the app on iPhones running iOS 27, blocking access to 2FA codes. The crash stems from an unhandled exception in the authentication module, preventing users from retrieving backup codes and locking them out; no exploitation vector is known. Google has issued a patch; users should update or revert to a build to restore 2FA.]]></description>
-      <pubDate>Mon, 30 Nov 2026 23:16:29 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Launches Shadow AI Discovery</title>
-      <link>https://secubuzz.com/news/arctic-wolf-launches-shadow-ai-discovery-e076c3d3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-launches-shadow-ai-discovery-e076c3d3</guid>
-      <description><![CDATA[Arctic Wolf introduces Shadow AI Discovery, a tool that scans an organization’s telemetry to locate unmanaged AI applications. The solution assesses potential data exposure risks and assists in constructing a trusted AI inventory for security teams. Integration with Aurora MDR enables continuous monitoring and rapid remediation of shadow AI usage.]]></description>
-      <pubDate>Mon, 30 Nov 2026 22:34:52 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/datasheet/shadow-ai-discovery/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Updates Python-pyasn1 for RHEL 9.6</title>
-      <link>https://secubuzz.com/news/red-hat-updates-python-pyasn1-for-rhel-9-6-ecb12caa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-python-pyasn1-for-rhel-9-6-ecb12caa</guid>
-      <description><![CDATA[Red Hat released a security update for python-pyasn1 on RHEL 9.6 Extended Update Support, addressing a flaw that could allow memory corruption. The flaw involves improper ASN.1 parsing, which could cause denial of service; CVSS score is listed in the CVE references. Red Hat advises applying the patch via standard update channels; no additional workarounds are required.]]></description>
-      <pubDate>Mon, 30 Nov 2026 22:32:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104715">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
