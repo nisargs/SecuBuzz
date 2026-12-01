@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:48:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:49:55 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>TZRat Android malware turns on developer mode to spy on screens</title>
+      <link>https://secubuzz.com/news/tzrat-android-malware-turns-on-developer-mode-to-s-a3b8c88d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/tzrat-android-malware-turns-on-developer-mode-to-s-a3b8c88d</guid>
+      <description><![CDATA[ESET researchers have found new Android malware, TZRat, that switches on a phone’s wireless debugging, pairs the phone with itself, and streams the victim’s screen to its operators. ESET spotted the malware on devices in Romania and the United Arab Emirates in late September and early October 2026, disguised as the Chrome browser.]]></description>
+      <pubDate>Tue, 01 Dec 2026 10:00:28 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:105880: Important: gimp security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105880-important-gimp-security-update-a8f4a043</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105880-important-gimp-security-update-a8f4a043</guid>
+      <description><![CDATA[An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:54:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105880">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Chromium V8 Type Confusion CVE-2026-87564</title>
       <link>https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87564-6accc3a9</link>
@@ -15,6 +33,15 @@
       <pubDate>Tue, 01 Dec 2026 09:30:30 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564">Microsoft MSRC</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>easyDNS Breach Exposes AWS Keys and Password Hashes</title>
+      <link>https://secubuzz.com/news/easydns-breach-exposes-aws-keys-and-password-hashe-d6969373</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/easydns-breach-exposes-aws-keys-and-password-hashe-d6969373</guid>
+      <description><![CDATA[easyDNS disclosed a breach exposing AWS access keys, contact data, and password hashes for 28,941 easyMail mailboxes across 14,780 domains. The keys came from customers who supplied credentials for easyRoute53, allowing attackers to potentially access AWS resources and compromise services. Affected users should rotate keys, review IAM permissions, and monitor for suspicious activity, underscoring secure credential management in third-party integrations.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:23:44 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/easydns-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>New USB2shell Attack Lets Hackers Gain Root Access with a Malicious USB</title>
@@ -33,6 +60,15 @@
       <pubDate>Tue, 01 Dec 2026 09:12:07 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373">Microsoft MSRC</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Canada Detects Hackers Inside Government Networks, Warns Public Websites Could Go Offline</title>
+      <link>https://secubuzz.com/news/canada-detects-hackers-inside-government-networks-8768eb94</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/canada-detects-hackers-inside-government-networks-8768eb94</guid>
+      <description><![CDATA[Canada says it detected unauthorized activity inside federal government networks over several weeks and may temporarily take some public websites and online services offline to install security patches. The Office of the Chief Information Officer said on November 30 that hackers appear to have used AI-powered tools.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:04:26 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/canada-government-network-breach/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>JERA Data Breach: 400 Records Stolen</title>
@@ -77,6 +113,15 @@
       <description><![CDATA[An update for json-glib is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Tue, 01 Dec 2026 08:44:54 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:105857">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases libgsf Security Update for RHEL 8.8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-libgsf-security-update-for-rhel-8-7b8316f8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-libgsf-security-update-for-rhel-8-7b8316f8</guid>
+      <description><![CDATA[Red Hat issued a security update for libgsf on RHEL 8.8 Update Services for SAP Solutions and the Telecommunications Update Service, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS base scores detailed in the CVE links provided in the advisory references. Users should apply the libgsf patch immediately to mitigate potential exploitation and maintain system integrity.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:44:40 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105856">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -141,6 +186,15 @@
       <pubDate>Tue, 01 Dec 2026 06:56:20 GMT</pubDate>
       <source url="https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>AI Agent Exploits Leaked GitHub Secret in Minutes</title>
+      <link>https://secubuzz.com/news/ai-agent-exploits-leaked-github-secret-in-minutes-4623658b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-exploits-leaked-github-secret-in-minutes-4623658b</guid>
+      <description><![CDATA[Microsoft disclosed an intrusion in which an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault, according to Microsoft Threat Intelligence.]]></description>
+      <pubDate>Tue, 01 Dec 2026 06:30:17 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/">Help Net Security</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>WP Rocket Plugin Exploited for Unauthenticated RCE</title>
@@ -350,6 +404,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Updates Node.js 24 on RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-updates-node-js-24-on-rhel-8-cfe114df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-node-js-24-on-rhel-8-cfe114df</guid>
+      <description><![CDATA[Red Hat issued an important security, bug fix, and enhancement update for the nodejs:24 module on Red Hat Enterprise Linux 8. The advisory assigns an Important security impact and points to CVE references, but it provides no CVSS score or evidence of active exploitation. Security teams should update Node.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:39:17 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104741">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:104736: Moderate: python3.9 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3</guid>
@@ -368,6 +431,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Patches Xwayland on RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-patches-xwayland-on-rhel-10-5abe9255</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-xwayland-on-rhel-10-5abe9255</guid>
+      <description><![CDATA[Red Hat released an important security update for xorg-x11-server-Xwayland on Red Hat Enterprise Linux 10 to address vulnerabilities in the X Wayland server. The advisory rates the update as Important and references CVE identifiers, but it does not disclose a CVSS score or confirm active exploitation in the wild.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:35:56 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104765">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues Important frr10 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-important-frr10-security-update-5237f5d3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-frr10-security-update-5237f5d3</guid>
@@ -383,78 +455,6 @@
       <description><![CDATA[Red Hat released a security update for the clevis component in Red Hat Enterprise Linux 8.6 Extended Update Support. The update addresses a moderate-severity vulnerability, rated by Red Hat Product Security as Moderate; CVSS base scores are provided via CVE links in the references. Administrators should apply the clevis update through the standard RHEL update channels to mitigate the vulnerability.]]></description>
       <pubDate>Tue, 01 Dec 2026 01:27:33 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104729">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Patches json-glib for High-Severity Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-patches-json-glib-for-high-severity-flaw-2e909c8d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-json-glib-for-high-severity-flaw-2e909c8d</guid>
-      <description><![CDATA[Red Hat issued a security update for json-glib on RHEL 10.2 Extended Update Support, targeting an important-severity flaw. The flaw allows local privilege escalation via a buffer overflow in the JSON parsing routine, with a CVSS score in the high range. Red Hat advises installing the patched json-glib package immediately; no additional mitigations are required.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:23:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104788">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates grafana-pcp for Moderate Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-updates-grafana-pcp-for-moderate-flaw-d1ba63be</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-grafana-pcp-for-moderate-flaw-d1ba63be</guid>
-      <description><![CDATA[Red Hat released a security update for grafana-pcp on RHEL 10, addressing a moderate-severity flaw. The vulnerability, detailed in the advisory, permits unauthorized data exposure through insufficient input validation, with a CVSS base score indicating medium risk. Red Hat recommends applying the latest grafana-pcp package immediately to mitigate potential exploitation; no work-around is documented.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:20:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104767">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Nodejs22 Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-issues-nodejs22-security-patch-a9fe2e79</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-nodejs22-security-patch-a9fe2e79</guid>
-      <description><![CDATA[The update addresses important security issues in the nodejs22 runtime on RHEL 10, potentially allowing attackers to execute arbitrary code. CVSS base scores for each vulnerability are listed in the CVE references, indicating the severity of the flaws. Red Hat has released a patch that should be applied promptly to maintain secure operation and prevent exploitation.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:13:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104740">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical edk2 Firmware Patch</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-edk2-firmware-patch-8ef62cf6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-edk2-firmware-patch-8ef62cf6</guid>
-      <description><![CDATA[The update addresses critical vulnerabilities in the edk2 UEFI firmware component of RHEL 9.6 EUS, potentially enabling remote code execution. The CVSS base score for each vulnerability is available via the CVE links in the references. Red Hat has released a patch that must be applied immediately to mitigate the risk.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:09:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104710">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Post-Quantum Cryptography Remains Secure</title>
-      <link>https://secubuzz.com/news/post-quantum-cryptography-remains-secure-970fa084</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/post-quantum-cryptography-remains-secure-970fa084</guid>
-      <description><![CDATA[Anthropic researchers released proofs that lattice-based post-quantum schemes resist attacks even with future quantum computers. The study shows quantum resources required far exceed practical limits, with runtimes longer than the universe’s age, confirming current encrypted data remains safe. Practitioners should adopt post-quantum algorithms in long-term roadmaps, though no immediate action is necessary.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:04:14 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/pq-is-still-safe/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>GNU C Library iconv Denial-of-Service Vulnerability</title>
-      <link>https://secubuzz.com/news/gnu-c-library-iconv-denial-of-service-vulnerabilit-acc557a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gnu-c-library-iconv-denial-of-service-vulnerabilit-acc557a2</guid>
-      <description><![CDATA[A flaw in GNU C Library’s iconv function on Ubuntu 14.04-20.04 lets attackers trigger a denial of service. The bug, CVE-2026-4046, mishandles IBM character sets, potentially exhausting resources but not enabling code execution. Ubuntu’s USN-8611-2 patch addresses the issue across all supported releases; apply it promptly to prevent service disruption.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:49:23 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-8611-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Ubuntu Publishes ZNC Vulnerability Fixes</title>
-      <link>https://secubuzz.com/news/ubuntu-publishes-znc-vulnerability-fixes-3be005c7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-publishes-znc-vulnerability-fixes-3be005c7</guid>
-      <description><![CDATA[Ubuntu updated ZNC on 16.04, 18.04, 20.04, and 22.04 LTS to fix three flaws that let authenticated remote users crash or run code. The flaws are CVE-2019-9917, CVE-2026-82373, and a NULL pointer dereference in the crypt module, each with a CVSS base score. Apply the latest ZNC packages immediately; no workarounds are needed.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:40:25 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9290-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>zip Vulnerability Allows Arbitrary Command Execution</title>
-      <link>https://secubuzz.com/news/zip-vulnerability-allows-arbitrary-command-executi-ba6fe445</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zip-vulnerability-allows-arbitrary-command-executi-ba6fe445</guid>
-      <description><![CDATA[A flaw in Ubuntu's zip utility lets attackers execute arbitrary commands by exploiting improper quoting of archive names during the -T test. The issue occurs when a user or automated system processes a specially crafted archive name, potentially enabling remote code execution. Update to the latest zip package; no workarounds are available.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:38:57 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9289-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
   </channel>

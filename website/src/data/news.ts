@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "tzrat-android-malware-turns-on-developer-mode-to-s-a3b8c88d",
+    "title": "TZRat Android malware turns on developer mode to spy on screens",
+    "summary": "ESET researchers have found new Android malware, TZRat, that switches on a phone’s wireless debugging, pairs the phone with itself, and streams the victim’s screen to its operators. ESET spotted the malware on devices in Romania and the United Arab Emirates in late September and early October 2026, disguised as the Chrome browser.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/",
+    "publishedAt": "2026-12-01T10:00:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tzrat-android-malware-turns-on-developer-mode-to-s",
+      "article-a3b8c88d",
+      "a3b8c88d",
+      "tzrat-android-malware-turns-on-developer-mode-to-s-5cce63",
+      "tzrat-android-malware-turns-on-developer-mode-to-spy-on-scre"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105880-important-gimp-security-update-a8f4a043",
+    "title": "RHSA-2026:105880: Important: gimp security update",
+    "summary": "An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105880",
+    "publishedAt": "2026-12-01T09:54:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105880-important-gimp-security-update",
+      "article-a8f4a043",
+      "a8f4a043",
+      "rhsa-2026-105880-important-gimp-security-update-2ee2d2"
+    ]
+  },
+  {
     "slug": "chromium-v8-type-confusion-cve-2026-87564-6accc3a9",
     "title": "Chromium V8 Type Confusion CVE-2026-87564",
     "summary": "A type confusion flaw in Chromium’s V8 JavaScript engine lets attackers manipulate memory via crafted scripts. Identified as CVE-2026-87564, the bug can enable arbitrary code execution when untrusted content is processed, though no public exploit exists. Microsoft and Chromium teams have issued a patch in the latest update; users should apply it immediately to mitigate the risk.",
@@ -28,6 +65,25 @@ export const news: NewsBrief[] = [
       "article-6accc3a9",
       "6accc3a9",
       "chromium-v8-type-confusion-cve-2026-87564-743f18"
+    ]
+  },
+  {
+    "slug": "easydns-breach-exposes-aws-keys-and-password-hashe-d6969373",
+    "title": "easyDNS Breach Exposes AWS Keys and Password Hashes",
+    "summary": "easyDNS disclosed a breach exposing AWS access keys, contact data, and password hashes for 28,941 easyMail mailboxes across 14,780 domains. The keys came from customers who supplied credentials for easyRoute53, allowing attackers to potentially access AWS resources and compromise services. Affected users should rotate keys, review IAM permissions, and monitor for suspicious activity, underscoring secure credential management in third-party integrations.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/easydns-data-breach/",
+    "publishedAt": "2026-12-01T09:23:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "easydns-breach-exposes-aws-keys-and-password-hashe",
+      "article-d6969373",
+      "d6969373",
+      "easydns-breach-exposes-aws-keys-and-password-hashe-2b8416",
+      "easydns-breach-exposes-aws-keys-and-password-hashes"
     ]
   },
   {
@@ -69,6 +125,25 @@ export const news: NewsBrief[] = [
       "article-28cf220b",
       "28cf220b",
       "mono-authenticode-spoofing-cve-2023-35373-13392f"
+    ]
+  },
+  {
+    "slug": "canada-detects-hackers-inside-government-networks-8768eb94",
+    "title": "Canada Detects Hackers Inside Government Networks, Warns Public Websites Could Go Offline",
+    "summary": "Canada says it detected unauthorized activity inside federal government networks over several weeks and may temporarily take some public websites and online services offline to install security patches. The Office of the Chief Information Officer said on November 30 that hackers appear to have used AI-powered tools.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/canada-government-network-breach/",
+    "publishedAt": "2026-12-01T09:04:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "canada-detects-hackers-inside-government-networks",
+      "article-8768eb94",
+      "8768eb94",
+      "canada-detects-hackers-inside-government-networks-64d432",
+      "canada-detects-hackers-inside-government-networks-warns-publ"
     ]
   },
   {
@@ -163,6 +238,25 @@ export const news: NewsBrief[] = [
       "115beb12",
       "rhsa-2026-105857-important-json-glib-security-upda-2ee2d2",
       "rhsa-2026-105857-important-json-glib-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-libgsf-security-update-for-rhel-8-7b8316f8",
+    "title": "Red Hat Releases libgsf Security Update for RHEL 8.8",
+    "summary": "Red Hat issued a security update for libgsf on RHEL 8.8 Update Services for SAP Solutions and the Telecommunications Update Service, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS base scores detailed in the CVE links provided in the advisory references. Users should apply the libgsf patch immediately to mitigate potential exploitation and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105856",
+    "publishedAt": "2026-12-01T08:44:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-libgsf-security-update-for-rhel-8",
+      "article-7b8316f8",
+      "7b8316f8",
+      "red-hat-releases-libgsf-security-update-for-rhel-8-2ee2d2",
+      "red-hat-releases-libgsf-security-update-for-rhel-8-8"
     ]
   },
   {
@@ -295,6 +389,24 @@ export const news: NewsBrief[] = [
       "eefdb1b1",
       "anthropic-postpones-new-ai-model-training-for-safe-427328",
       "anthropic-postpones-new-ai-model-training-for-safety"
+    ]
+  },
+  {
+    "slug": "ai-agent-exploits-leaked-github-secret-in-minutes-4623658b",
+    "title": "AI Agent Exploits Leaked GitHub Secret in Minutes",
+    "summary": "Microsoft disclosed an intrusion in which an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault, according to Microsoft Threat Intelligence.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
+    "publishedAt": "2026-12-01T06:30:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-exploits-leaked-github-secret-in-minutes",
+      "article-4623658b",
+      "4623658b",
+      "ai-agent-exploits-leaked-github-secret-in-minutes-19f7b3"
     ]
   },
   {
@@ -723,6 +835,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-updates-node-js-24-on-rhel-8-cfe114df",
+    "title": "Red Hat Updates Node.js 24 on RHEL 8",
+    "summary": "Red Hat issued an important security, bug fix, and enhancement update for the nodejs:24 module on Red Hat Enterprise Linux 8. The advisory assigns an Important security impact and points to CVE references, but it provides no CVSS score or evidence of active exploitation. Security teams should update Node.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104741",
+    "publishedAt": "2026-12-01T01:39:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-node-js-24-on-rhel-8",
+      "article-cfe114df",
+      "cfe114df",
+      "red-hat-updates-node-js-24-on-rhel-8-2ee25a"
+    ]
+  },
+  {
     "slug": "rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3",
     "title": "RHSA-2026:104736: Moderate: python3.9 security update",
     "summary": "An update for python3.9 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -757,6 +887,24 @@ export const news: NewsBrief[] = [
       "article-156dd0b2",
       "156dd0b2",
       "rhsa-2026-104781-important-frr-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-patches-xwayland-on-rhel-10-5abe9255",
+    "title": "Red Hat Patches Xwayland on RHEL 10",
+    "summary": "Red Hat released an important security update for xorg-x11-server-Xwayland on Red Hat Enterprise Linux 10 to address vulnerabilities in the X Wayland server. The advisory rates the update as Important and references CVE identifiers, but it does not disclose a CVSS score or confirm active exploitation in the wild.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104765",
+    "publishedAt": "2026-12-01T01:35:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-patches-xwayland-on-rhel-10",
+      "article-5abe9255",
+      "5abe9255",
+      "red-hat-patches-xwayland-on-rhel-10-2ee25a"
     ]
   },
   {
@@ -1256,6 +1404,24 @@ export const news: NewsBrief[] = [
       "article-fa9a5420",
       "fa9a5420",
       "red-hat-issues-libgsf-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "uk-pm-says-ai-enabled-dwp-cyberattack-646abdde",
+    "title": "UK PM Says AI Enabled DWP Cyberattack",
+    "summary": "British Prime Minister Andy Burnham told a parliamentary committee that a cyberattack against the Department for Work and Pensions last week was enabled by artificial intelligence. The disclosure did not identify the attack vector, affected systems, or whether data was compromised, leaving the operational impact unclear.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-pm-says-ai-enabled-dwp-cyberattack",
+      "article-646abdde",
+      "646abdde",
+      "uk-pm-says-ai-enabled-dwp-cyberattack-4087b9"
     ]
   },
   {
@@ -2429,25 +2595,6 @@ export const news: NewsBrief[] = [
       "e1f41d4b",
       "wiz-launches-cloud-guardrails-to-close-misconfigur-230b51",
       "wiz-launches-cloud-guardrails-to-close-misconfiguration-loop"
-    ]
-  },
-  {
-    "slug": "easydns-breach-exposes-aws-keys-and-password-hashe-3469777b",
-    "title": "easyDNS Breach Exposes AWS Keys and Password Hashes",
-    "summary": "easyDNS suffered a breach that exposed AWS keys stored by customers and password hashes from its easyMail service, following an unauthorized login to the registrar’s own AWS account. The incident compromised sensitive customer data, including contact information and credentials, and enabled attackers to misuse stored keys for unauthorized access to customer resources. easyDNS revoked keys and advised credential rotation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-    "publishedAt": "2026-11-30T16:02:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "easydns-breach-exposes-aws-keys-and-password-hashe",
-      "article-3469777b",
-      "3469777b",
-      "easydns-breach-exposes-aws-keys-and-password-hashe-2d5bfd",
-      "easydns-breach-exposes-aws-keys-and-password-hashes"
     ]
   },
   {
@@ -9345,179 +9492,6 @@ export const news: NewsBrief[] = [
       "f9c5e1de",
       "hisense-tv-continues-tracking-users-despite-ad-set-ed2012",
       "hisense-tv-continues-tracking-users-despite-ad-settings"
-    ]
-  },
-  {
-    "slug": "critical-9-9-dell-enterprise-sonic-flaw-could-let-920a1957",
-    "title": "Critical 9.9 Dell Enterprise SONiC Flaw Could Let Hackers Execute Malicious Commands on Network Switches",
-    "summary": "Dell Technologies has patched a critical flaw in Dell Enterprise SONiC Distribution that could let a remote attacker with limited privileges run commands of their choice on an affected network switch. The vulnerability, tracked as CVE-2026-103782, could also expose files and directories the attacker is not authorized to access.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-dell-enterprise-sonic-flaw/",
-    "publishedAt": "2026-11-25T10:20:51.000Z",
-    "cves": [
-      "CVE-2026-103782"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "critical-9-9-dell-enterprise-sonic-flaw-could-let",
-      "article-920a1957",
-      "920a1957",
-      "critical-9-9-dell-enterprise-sonic-flaw-could-let-5358e9",
-      "critical-9-9-dell-enterprise-sonic-flaw-could-let-hackers-ex"
-    ]
-  },
-  {
-    "slug": "drupal-rce-flaw-exploited-to-hijack-sites-935522ec",
-    "title": "Drupal RCE Flaw Exploited to Hijack Sites",
-    "summary": "A critical Drupal RCE vulnerability is actively exploited in the wild to hijack unpatched sites. The flaw allows unauthenticated remote code execution via crafted requests, giving attackers full site control; it has a CVSS score of 9.8. Drupal released a patch; administrators must update immediately and verify configuration to block exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-    "publishedAt": "2026-11-25T10:10:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-rce-flaw-exploited-to-hijack-sites",
-      "article-935522ec",
-      "935522ec",
-      "drupal-rce-flaw-exploited-to-hijack-sites-5e2ccd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103485-important-cifs-utils-security-upd-54fa4dcb",
-    "title": "RHSA-2026:103485: Important: cifs-utils security update",
-    "summary": "An update for cifs-utils is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103485",
-    "publishedAt": "2026-11-25T10:09:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103485-important-cifs-utils-security-upd",
-      "article-54fa4dcb",
-      "54fa4dcb",
-      "rhsa-2026-103485-important-cifs-utils-security-upd-2ee1da",
-      "rhsa-2026-103485-important-cifs-utils-security-update"
-    ]
-  },
-  {
-    "slug": "anthropic-beta-release-detects-malicious-ai-activi-def7b5ca",
-    "title": "Anthropic Beta Release Detects Malicious AI Activity Securely",
-    "summary": "Anthropic launched a public beta of Enterprise Frontier Safeguards to help organizations detect harmful artificial intelligence activity. The system analyzes customer-controlled cloud conversations to flag suspicious behaviors while preserving zero data retention through customer-managed encryption keys. Enterprise security teams can implement the platform to monitor multi-interaction threat patterns without exposing sensitive internal data to external retention.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/anthropic-enterprise-frontier-safeguards-public-beta/",
-    "publishedAt": "2026-11-25T09:20:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-beta-release-detects-malicious-ai-activi",
-      "article-def7b5ca",
-      "def7b5ca",
-      "anthropic-beta-release-detects-malicious-ai-activi-316bfa",
-      "anthropic-beta-release-detects-malicious-ai-activity-securel"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102933-low-dhcp-security-update-6d989a11",
-    "title": "RHSA-2026:102933: Low: dhcp security update",
-    "summary": "An update for dhcp is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102933",
-    "publishedAt": "2026-11-25T09:10:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102933-low-dhcp-security-update",
-      "article-6d989a11",
-      "6d989a11",
-      "rhsa-2026-102933-low-dhcp-security-update-2ee178"
-    ]
-  },
-  {
-    "slug": "hex-pm-rce-flaw-compromises-six-package-registry-s-05bc54dc",
-    "title": "Hex.pm RCE Flaw Compromises Six Package Registry Servers",
-    "summary": "An attacker ran OS commands on six Hex.pm servers by exploiting a CVSS 10.0 RCE flaw. The flaw, present since February 2016, allows unauthenticated remote code execution via crafted API requests, enabling full system compromise. Hex.pm applied a patched build within 15 minutes of the first request; administrators should ensure all servers run the latest release.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-    "publishedAt": "2026-11-25T09:06:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hex-pm-rce-flaw-compromises-six-package-registry-s",
-      "article-05bc54dc",
-      "05bc54dc",
-      "hex-pm-rce-flaw-compromises-six-package-registry-s-7760da",
-      "hex-pm-rce-flaw-compromises-six-package-registry-servers"
-    ]
-  },
-  {
-    "slug": "idunno-anticsrf-library-rce-exploited-via-cve-2026-9368b221",
-    "title": "Idunno AntiCsrf Library RCE Exploited via CVE-2026-131914",
-    "summary": "Attackers exploit CVE-2026-131914 in the defunct Idunno AntiCsrf library to achieve remote code execution. The flaw permits execution of arbitrary code through a single crafted web request, enabling full server compromise without authentication. Since the library is defunct, developers should remove Idunno dependencies and apply the vendor patch or migrate to a maintained CSRF solution.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
-    "publishedAt": "2026-11-25T09:05:13.000Z",
-    "cves": [
-      "CVE-2026-131914"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "idunno-anticsrf-library-rce-exploited-via-cve-2026",
-      "article-9368b221",
-      "9368b221",
-      "idunno-anticsrf-library-rce-exploited-via-cve-2026-1b30ee",
-      "idunno-anticsrf-library-rce-exploited-via-cve-2026-131914"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102924-important-gdm-security-bug-fix-an-d663037b",
-    "title": "RHSA-2026:102924: Important: gdm security, bug fix, and enhancement update",
-    "summary": "An update for gdm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102924",
-    "publishedAt": "2026-11-25T09:03:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102924-important-gdm-security-bug-fix-an",
-      "article-d663037b",
-      "d663037b",
-      "rhsa-2026-102924-important-gdm-security-bug-fix-an-2ee178",
-      "rhsa-2026-102924-important-gdm-security-bug-fix-and-enhancem"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102930-important-qt5-qtdeclarative-secur-c0780108",
-    "title": "RHSA-2026:102930: Important: qt5-qtdeclarative security update",
-    "summary": "An update for qt5-qtdeclarative is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102930",
-    "publishedAt": "2026-11-25T09:03:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102930-important-qt5-qtdeclarative-secur",
-      "article-c0780108",
-      "c0780108",
-      "rhsa-2026-102930-important-qt5-qtdeclarative-secur-2ee178",
-      "rhsa-2026-102930-important-qt5-qtdeclarative-security-update"
     ]
   }
 ];
