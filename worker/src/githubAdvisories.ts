@@ -1,5 +1,167 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-137199",
+    "cveID": "CVE-2026-137199",
+    "slug": "cve-2026-137199",
+    "vendor": "npm",
+    "product": "cross-spawn",
+    "name": "cross-spawn: Command injection on Windows when spawning batch files",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 9.2,
+    "severity": "Critical",
+    "cwe": "CWE-78",
+    "ransomware": false,
+    "description": "On Windows, cross-spawn runs commands that aren't executables (.exe or .com), such as batch files (.bat or .cmd), through cmd.exe, and escapes the command and its arguments for it. A batch file that forwards its arguments, e.g. with %*, makes cmd.exe parse them a second time. cross-spawn only accounted for that second parse when the batch file was an npm cmd-shim located in node_modules/.bin.",
+    "requiredAction": "Upgrade cross-spawn to version 7.1.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137199"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137200",
+    "cveID": "CVE-2026-137200",
+    "slug": "cve-2026-137200",
+    "vendor": "npm",
+    "product": "engine.io",
+    "name": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "A Denial-of-Service (DoS) vulnerability exists in Engine.IO server due to unhandled socket errors when processing invalid upgrade requests.",
+    "requiredAction": "Upgrade engine.io to version 6.6.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v775-f652-7rv6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137200"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137181",
+    "cveID": "CVE-2026-137181",
+    "slug": "cve-2026-137181",
+    "vendor": "Go",
+    "product": "openfga · openfga",
+    "name": "OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "In OpenFGA, the Check or BatchCheck APIs, as well as ListObjects or StreamedListObjects with --listObjects-pipeline-enabled=false, could return incorrect results. This applies if all of the following are true: 1. An application uses Check, BatchCheck, or ListObjects/StreamedListObjects with --listObjects-pipeline-enabled=false to enforce access, and 2.",
+    "requiredAction": "Upgrade openfga · openfga to version 1.23.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-637h-v79h-mvqf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137181"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-139995",
+    "cveID": "CVE-2026-139995",
+    "slug": "cve-2026-139995",
+    "vendor": "npm",
+    "product": "react-router",
+    "name": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "React Router applications performing server-side route discovery may consume excessive server resources when processing specially crafted requests, potentially resulting in denial of service. Affected Modes: Framework, RSC Data (unstable), and RSC Framework (unstable). In Framework Mode, exposure requires server-side rendering with lazy route discovery enabled.",
+    "requiredAction": "Upgrade react-router to version 7.18.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139995"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-139996",
+    "cveID": "CVE-2026-139996",
+    "slug": "cve-2026-139996",
+    "vendor": "npm",
+    "product": "react-router",
+    "name": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "A prototype pollution vulnerability in React Router’s data deserialization may allow attacker-controlled serialized data to interfere with application behavior, potentially compromising application integrity or availability. Affected Modes: Framework. Exploitation requires attacker influence over serialized data processed by the affected decoder.",
+    "requiredAction": "Upgrade react-router to version 7.18.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139996"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-139994",
+    "cveID": "CVE-2026-139994",
+    "slug": "cve-2026-139994",
+    "vendor": "npm",
+    "product": "react-router",
+    "name": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "React Router’s unstable React Server Components support contains a cross-site scripting vulnerability when rendering redirects containing untrusted input, potentially allowing JavaScript execution in the application’s origin. Affected Modes: RSC Data (unstable) and RSC Framework (unstable).",
+    "requiredAction": "Upgrade react-router to version 8.4.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139994"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-4whp-jx7j-xvrm",
     "cveID": "GHSA-4whp-jx7j-xvrm",
     "slug": "ghsa-4whp-jx7j-xvrm",
@@ -1155,168 +1317,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69210"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137182",
-    "cveID": "CVE-2026-137182",
-    "slug": "cve-2026-137182",
-    "vendor": "Go",
-    "product": "tinyauth · tinyauthapp",
-    "name": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 9.1,
-    "severity": "Critical",
-    "cwe": "CWE-807",
-    "ransomware": false,
-    "description": "Summary Tinyauth's Nginx forward-auth endpoint trusts the client-supplied X-Original-URL header when determining which application's access controls to enforce. This allows an attacker to bypass authentication by referencing another application's public path or bypass application-specific access restrictions by referencing an application they are authorized to access.",
-    "requiredAction": "Upgrade tinyauth · tinyauthapp to version 1.0.1-0.20260825140756-847d8325c70b or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137182"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69200",
-    "cveID": "CVE-2026-69200",
-    "slug": "cve-2026-69200",
-    "vendor": "npm",
-    "product": "node-opcua-client",
-    "name": "node-opcua-client is vulnerable to prototype pollution via fieldsToJson()",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-1321",
-    "ransomware": false,
-    "description": "A Prototype Pollution vulnerability exists in node-opcua-client@2.144.0 due to an unsafe internal implementation of the fieldsToJson() function, which allows attackers to inject malicious properties into the global prototype chain via unsanitized field names.",
-    "requiredAction": "Upgrade node-opcua-client to version 2.139.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cv5q-7543-48q4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69200"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69181",
-    "cveID": "CVE-2026-69181",
-    "slug": "cve-2026-69181",
-    "vendor": "Composer",
-    "product": "tastyigniter/tastyigniter",
-    "name": "TastyIgniter permits Path Traversal in Media Upload",
-    "dateAdded": "2026-11-25",
-    "dueDate": "",
-    "cvss": 7.6,
-    "severity": "High",
-    "cwe": "CWE-23",
-    "ransomware": false,
-    "description": "Arbitrary file write outside media/uploads/",
-    "requiredAction": "Upgrade tastyigniter/tastyigniter to version 4.3.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rj59-9f77-mvg5"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69181"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69179",
-    "cveID": "CVE-2026-69179",
-    "slug": "cve-2026-69179",
-    "vendor": "Composer",
-    "product": "tastyigniter/tastyigniter",
-    "name": "TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager",
-    "dateAdded": "2026-11-25",
-    "dueDate": "",
-    "cvss": 9.1,
-    "severity": "Critical",
-    "cwe": "CWE-434",
-    "ransomware": false,
-    "description": "Media manager accepts .htaccess file which can be used to perform RCE.",
-    "requiredAction": "Upgrade tastyigniter/tastyigniter to version 4.3.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7wwv-x6mc-pxqx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69179"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69178",
-    "cveID": "CVE-2026-69178",
-    "slug": "cve-2026-69178",
-    "vendor": "Composer",
-    "product": "tastyigniter/tastyigniter",
-    "name": "TastyIgniter mail template editor allows remote code execution via server-side template injection",
-    "dateAdded": "2026-11-25",
-    "dueDate": "",
-    "cvss": 9.1,
-    "severity": "Critical",
-    "cwe": "CWE-1336",
-    "ransomware": false,
-    "description": "Where: POST /admin/mail_templates/edit/{id} → body field Who can trigger: Any admin user with Admin.MailTemplates permission Impact: Arbitrary PHP execution on the server — full RCE",
-    "requiredAction": "Upgrade tastyigniter/tastyigniter to version 4.3.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-743w-g9pf-8p94"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69178"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69177",
-    "cveID": "CVE-2026-69177",
-    "slug": "cve-2026-69177",
-    "vendor": "Composer",
-    "product": "tastyigniter/tastyigniter",
-    "name": "TastyIgniter allows stored XSS via file upload",
-    "dateAdded": "2026-11-25",
-    "dueDate": "",
-    "cvss": 6.8,
-    "severity": "Medium",
-    "cwe": "—",
-    "ransomware": false,
-    "description": "Stored XSS via uploading SVG files",
-    "requiredAction": "Upgrade tastyigniter/tastyigniter to version 4.3.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mqg7-fw3f-mhp7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69177"
       }
     ],
     "source": "GITHUB"

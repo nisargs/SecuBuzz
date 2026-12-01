@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-updates-gimp-2-8-for-security-d8bc3d17",
+    "title": "Red Hat Updates GIMP 2.8 for Security",
+    "summary": "A security update for the gimp:2.8 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities that could allow attackers to exploit the application. The advisory lists CVSS base scores for each flaw, but no CVE identifiers are provided. Red Hat recommends installing the update immediately; no workarounds are required.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104789",
+    "publishedAt": "2026-12-01T03:24:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-gimp-2-8-for-security",
+      "article-d8bc3d17",
+      "d8bc3d17",
+      "red-hat-updates-gimp-2-8-for-security-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-json-glib-for-security-18ed0d63",
+    "title": "Red Hat Updates json-glib for Security",
+    "summary": "Red Hat released a security update for the json-glib library on Enterprise Linux 8 to fix multiple vulnerabilities that could allow attackers to compromise the application. The advisory provides CVSS base scores for each flaw, but no CVE identifiers are listed. Install the json-glib update immediately; no additional workarounds are necessary.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104790",
+    "publishedAt": "2026-12-01T03:23:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-json-glib-for-security",
+      "article-18ed0d63",
+      "18ed0d63",
+      "red-hat-updates-json-glib-for-security-2ee25a"
+    ]
+  },
+  {
+    "slug": "claude-ai-discovers-theoretical-quantum-attack-on-10dcd635",
+    "title": "Claude AI Discovers Theoretical Quantum Attack on ML-KEM, ML-DSA",
+    "summary": "Anthropic’s Claude models uncovered a quantum algorithm that, in theory, can solve the math behind ML-KEM and ML-DSA faster as key sizes grow. These schemes are NIST post-quantum standards, yet 21 cryptographers assessed the results and found no practical exploitation path. No patch is required now; teams should watch for future proof-of-concept releases but the attack remains theoretical.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "publishedAt": "2026-12-01T02:29:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "claude-ai-discovers-theoretical-quantum-attack-on",
+      "article-10dcd635",
+      "10dcd635",
+      "claude-ai-discovers-theoretical-quantum-attack-on-c977cb",
+      "claude-ai-discovers-theoretical-quantum-attack-on-ml-kem-ml-"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-released-for-dec-1-2026-8b2376fd",
+    "title": "ISC Stormcast Released for Dec 1, 2026",
+    "summary": "The SANS Internet Storm Center published its weekly Stormcast briefing for Tuesday, December 1, 2026. The briefing summarizes global threat activity, emerging tactics, and notable incidents, providing analysts with contextual insights and trend analysis. No security patches or vulnerability disclosures are included; the release serves as a general threat intelligence update.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33560",
+    "publishedAt": "2026-12-01T02:00:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-released-for-dec-1-2026",
+      "article-8b2376fd",
+      "8b2376fd",
+      "isc-stormcast-released-for-dec-1-2026-57dd81"
+    ]
+  },
+  {
     "slug": "anthropic-adds-claude-security-scans-to-github-prs-2d6d0a01",
     "title": "Anthropic Adds Claude Security Scans to GitHub PRs",
     "summary": "Anthropic expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before merge. The GitHub Actions integration reviews proposed code changes, posts findings with fixes, and can block merges when severity thresholds are met. Developers can use the tool to detect issues early, but no patch or vulnerability is disclosed.",
@@ -102,6 +175,89 @@ export const news: NewsBrief[] = [
       "acc557a2",
       "gnu-c-library-iconv-denial-of-service-vulnerabilit-7fe98f",
       "gnu-c-library-iconv-denial-of-service-vulnerability"
+    ]
+  },
+  {
+    "slug": "ubuntu-publishes-znc-vulnerability-fixes-3be005c7",
+    "title": "Ubuntu Publishes ZNC Vulnerability Fixes",
+    "summary": "Ubuntu updated ZNC on 16.04, 18.04, 20.04, and 22.04 LTS to fix three flaws that let authenticated remote users crash or run code. The flaws are CVE-2019-9917, CVE-2026-82373, and a NULL pointer dereference in the crypt module, each with a CVSS base score. Apply the latest ZNC packages immediately; no workarounds are needed.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9290-1",
+    "publishedAt": "2026-12-01T00:40:25.000Z",
+    "cves": [
+      "CVE-2019-9917",
+      "CVE-2026-82373"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-publishes-znc-vulnerability-fixes",
+      "article-3be005c7",
+      "3be005c7",
+      "ubuntu-publishes-znc-vulnerability-fixes-7e6975"
+    ]
+  },
+  {
+    "slug": "zip-vulnerability-allows-arbitrary-command-executi-ba6fe445",
+    "title": "zip Vulnerability Allows Arbitrary Command Execution",
+    "summary": "A flaw in Ubuntu's zip utility lets attackers execute arbitrary commands by exploiting improper quoting of archive names during the -T test. The issue occurs when a user or automated system processes a specially crafted archive name, potentially enabling remote code execution. Update to the latest zip package; no workarounds are available.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9289-1",
+    "publishedAt": "2026-12-01T00:38:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zip-vulnerability-allows-arbitrary-command-executi",
+      "article-ba6fe445",
+      "ba6fe445",
+      "zip-vulnerability-allows-arbitrary-command-executi-7e69c7",
+      "zip-vulnerability-allows-arbitrary-command-execution"
+    ]
+  },
+  {
+    "slug": "phppgadmin-deserialization-flaw-enables-arbitrary-c7e5cbbb",
+    "title": "phpPgAdmin Deserialization Flaw Enables Arbitrary Code Execution",
+    "summary": "A deserialization flaw in phpPgAdmin permits attackers to execute arbitrary code by feeding untrusted data into the application. The vulnerability arises from improper handling of serialized input, which can be exploited remotely without authentication to gain full control of the server. Security teams should update phpPgAdmin to the latest version and enforce strict input validation to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9286-1",
+    "publishedAt": "2026-12-01T00:37:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phppgadmin-deserialization-flaw-enables-arbitrary",
+      "article-c7e5cbbb",
+      "c7e5cbbb",
+      "phppgadmin-deserialization-flaw-enables-arbitrary-7e69d3",
+      "phppgadmin-deserialization-flaw-enables-arbitrary-code-execu"
+    ]
+  },
+  {
+    "slug": "pgpool-ii-exposes-credentials-bypasses-authenticat-eac427d2",
+    "title": "Pgpool-II Exposes Credentials, Bypasses Authentication - CVE-2023-2025",
+    "summary": "Three CVEs (CVE-2023-22332, CVE-2024-45624, CVE-2025-46801) in Pgpool-II allow authenticated attackers to read other users’ credentials or bypass authentication on Ubuntu 16.04, 20.04, 22.04, and 24.04. The flaws stem from improper table-access enforcement and faulty client-authentication handling, enabling credential leakage or unauthorized login. Ubuntu has issued patches for all affected releases; administrators should apply them immediately to eliminate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9285-1",
+    "publishedAt": "2026-12-01T00:37:22.000Z",
+    "cves": [
+      "CVE-2023-2025",
+      "CVE-2023-22332",
+      "CVE-2024-45624",
+      "CVE-2025-46801"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "pgpool-ii-exposes-credentials-bypasses-authenticat",
+      "article-eac427d2",
+      "eac427d2",
+      "pgpool-ii-exposes-credentials-bypasses-authenticat-7e69d6",
+      "pgpool-ii-exposes-credentials-bypasses-authentication-cve-20"
     ]
   },
   {
@@ -223,6 +379,42 @@ export const news: NewsBrief[] = [
       "article-681b4e68",
       "681b4e68",
       "xmltooling-ssrf-vulnerability-discovered-7e69cb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-libgsf-security-update-fa9a5420",
+    "title": "Red Hat Issues LibGSF Security Update",
+    "summary": "Red Hat issued a security update for libgsf on RHEL 10.0 EUS, correcting a flaw in the library that handles OLE compound documents. The vulnerability permits remote code execution through malformed OLE files, with an unspecified CVSS score marked as Important; no exploit has been publicly disclosed. Red Hat advises installing the libgsf update immediately; no further mitigations are required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104782",
+    "publishedAt": "2026-12-01T00:07:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-libgsf-security-update",
+      "article-fa9a5420",
+      "fa9a5420",
+      "red-hat-issues-libgsf-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-webkitgtk4-security-update-e8e3c0a1",
+    "title": "Red Hat Issues WebKitGTK4 Security Update",
+    "summary": "Red Hat released a security update for webkitgtk4 on RHEL 7 ELS, addressing a vulnerability affecting the web rendering engine. The flaw allows potential remote code execution via crafted web content, with an unspecified CVSS score indicated as Important; no public exploit reported. Red Hat recommends applying the webkitgtk4 update immediately; no additional workarounds are provided.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104744",
+    "publishedAt": "2026-11-30T23:56:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-webkitgtk4-security-update",
+      "article-e8e3c0a1",
+      "e8e3c0a1",
+      "red-hat-issues-webkitgtk4-security-update-2ee25a"
     ]
   },
   {
@@ -802,6 +994,42 @@ export const news: NewsBrief[] = [
       "f78fb07d",
       "ubuntu-removes-emsign-certificates-in-ca-certifica-7e6c91",
       "ubuntu-removes-emsign-certificates-in-ca-certificates-update"
+    ]
+  },
+  {
+    "slug": "ios-27-3-beta-3-released-27bcae4b",
+    "title": "iOS 27.3 Beta 3 Released",
+    "summary": "Apple released iOS 27.3 beta 3, version 24C5058a, as part of its ongoing beta testing cycle. The update includes unspecified changes and improvements, with release notes available for download, detailing minor UI tweaks. Users should install the beta to test new features, but no security patches or vulnerability fixes are announced.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130f/",
+    "publishedAt": "2026-11-30T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ios-27-3-beta-3-released",
+      "article-27bcae4b",
+      "27bcae4b",
+      "ios-27-3-beta-3-released-289771"
+    ]
+  },
+  {
+    "slug": "ipados-27-3-beta-3-released-98f3267d",
+    "title": "iPadOS 27.3 Beta 3 Released",
+    "summary": "Apple released iPadOS 27.3 beta 3, version 24C5058a, as part of its beta testing program. The update contains unspecified changes and improvements, with release notes available for download, detailing minor UI tweaks. Users should install the beta to evaluate new features, but no security patches or vulnerability fixes are announced.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130e/",
+    "publishedAt": "2026-11-30T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ipados-27-3-beta-3-released",
+      "article-98f3267d",
+      "98f3267d",
+      "ipados-27-3-beta-3-released-289772"
     ]
   },
   {
@@ -9323,231 +9551,6 @@ export const news: NewsBrief[] = [
       "02f9bfd5",
       "qt5-qtdeclarative-update-fixes-security-flaws-in-r-2ee1d7",
       "qt5-qtdeclarative-update-fixes-security-flaws-in-rhel8-4"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-qt5-qtdeclarative-security-update-dd61ed48",
-    "title": "Red Hat Issues qt5-qtdeclarative Security Update",
-    "summary": "Red Hat released a security update for qt5-qtdeclarative on RHEL 8.6 Advanced Mission Critical and Extended Update Support platforms. The update addresses unspecified vulnerabilities rated Important by Product Security, with CVSS base scores linked to CVE references. Users should apply the update immediately to mitigate potential exploitation; no workaround is provided.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103373",
-    "publishedAt": "2026-11-24T20:06:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-qt5-qtdeclarative-security-update",
-      "article-dd61ed48",
-      "dd61ed48",
-      "red-hat-issues-qt5-qtdeclarative-security-update-2ee1d7"
-    ]
-  },
-  {
-    "slug": "erlang-otp-vulnerabilities-prompt-update-029a9067",
-    "title": "Erlang OTP Vulnerabilities Prompt Update",
-    "summary": "Erlang OTP multiple versions are affected by security flaws that could allow unauthorized code execution via the runtime system. The advisory, issued by the Canadian Centre for Cyber Security, does not list specific CVE identifiers but notes a CVSS base score indicating moderate severity. Administrators should review the provided web link and apply any available updates to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1204",
-    "publishedAt": "2026-11-24T19:59:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "erlang-otp-vulnerabilities-prompt-update",
-      "article-029a9067",
-      "029a9067",
-      "erlang-otp-vulnerabilities-prompt-update-544801"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gdm-security-update-0df66551",
-    "title": "Red Hat Issues gdm Security Update",
-    "summary": "Red Hat released a security update for the GDM display manager on RHEL 10. The update addresses unspecified vulnerabilities rated Important by Product Security, with CVSS base scores linked to CVE references. Users should apply the update promptly to mitigate potential exploitation and ensure system integrity; no workaround is provided.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103378",
-    "publishedAt": "2026-11-24T19:53:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gdm-security-update",
-      "article-0df66551",
-      "0df66551",
-      "red-hat-issues-gdm-security-update-2ee1d7"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103384-important-grafana-security-update-1cae7b74",
-    "title": "RHSA-2026:103384: Important: grafana security update",
-    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103384",
-    "publishedAt": "2026-11-24T19:53:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103384-important-grafana-security-update",
-      "article-1cae7b74",
-      "1cae7b74",
-      "rhsa-2026-103384-important-grafana-security-update-2ee1d7"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-qt6-qtdeclarative-updat-30fbc220",
-    "title": "Red Hat Releases Important qt6-qtdeclarative Update",
-    "summary": "Red Hat has issued an important security update for the qt6-qtdeclarative package on RHEL 10.0 Extended Update Support. The update addresses multiple vulnerabilities, each referenced by a CVE identifier, and carries a CVSS base score that classifies them as high-severity. Administrators should apply the update immediately to ensure protection against the identified security weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103375",
-    "publishedAt": "2026-11-24T19:49:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-qt6-qtdeclarative-updat",
-      "article-30fbc220",
-      "30fbc220",
-      "red-hat-releases-important-qt6-qtdeclarative-updat-2ee1d7",
-      "red-hat-releases-important-qt6-qtdeclarative-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-curl-security-update-a31d5225",
-    "title": "Red Hat Issues curl Security Update",
-    "summary": "Red Hat released a curl security update for RHEL 9.2 Update Services. The update addresses multiple vulnerabilities rated Important by Red Hat, with CVSS scores available via CVE links, indicating potential remote code execution or privilege escalation risks. Administrators should apply the latest curl package from the RHEL 9.2 Update Services repository to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103305",
-    "publishedAt": "2026-11-24T19:37:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-curl-security-update",
-      "article-a31d5225",
-      "a31d5225",
-      "red-hat-issues-curl-security-update-2ee1d6"
-    ]
-  },
-  {
-    "slug": "california-privacy-agency-director-kemp-resigns-af-bdd646fe",
-    "title": "California Privacy Agency Director Kemp Resigns After Two Years",
-    "summary": "California Privacy Protection Agency director Charles Kemp announced his departure after a two-year tenure. His exit follows the launch of the agency’s first-in-the-nation platform that enables consumers to opt out of data sharing. The agency will continue to enforce privacy regulations and support consumer data rights under new effective leadership.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/california-privacy-agency-kemp",
-    "publishedAt": "2026-11-24T19:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "california-privacy-agency-director-kemp-resigns-af",
-      "article-bdd646fe",
-      "bdd646fe",
-      "california-privacy-agency-director-kemp-resigns-af-745ee9",
-      "california-privacy-agency-director-kemp-resigns-after-two-ye"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-php-7-4-security-update-da566a77",
-    "title": "Red Hat Issues Critical PHP 7.4 Security Update",
-    "summary": "Red Hat released a critical security update for the php:7.4 module on RHEL 8.4 Advanced Mission Critical Update Support and RHEL 8.4 Extended Update Support. The patch addresses multiple high-risk vulnerabilities; Red Hat Product Security rated the impact as Critical, though specific CVE identifiers are not listed. Apply the update immediately to prevent exploitation of the affected PHP 7.4 code.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103276",
-    "publishedAt": "2026-11-24T19:28:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-php-7-4-security-update",
-      "article-da566a77",
-      "da566a77",
-      "red-hat-issues-critical-php-7-4-security-update-2ee1d3"
-    ]
-  },
-  {
-    "slug": "cve-2026-135614-sensitive-data-redaction-bypass-in-c7149bd2",
-    "title": "CVE-2026-135614 - Sensitive data redaction bypass in the troubleshooting tool in Amazon ECS MCP Server",
-    "summary": "Bulletin ID: 2026-200-AWS Publication Date: 11/24/2026 11:00 AM PST Description: Amazon ECS MCP Server is an open-source Model Context Protocol server that lets AI agents and assistants manage and troubleshoot Amazon ECS workloads using the operator's AWS credentials. We identified CVE-2026-135614, an issue in the troubleshooting tool of the Amazon ECS MCP Server (awslabs.ecs-mcp-server) before 0.1.36.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-200-aws/",
-    "publishedAt": "2026-11-24T19:27:19.000Z",
-    "cves": [
-      "CVE-2026-135614"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-135614-sensitive-data-redaction-bypass-in",
-      "article-c7149bd2",
-      "c7149bd2",
-      "cve-2026-135614-sensitive-data-redaction-bypass-in-562e61",
-      "cve-2026-135614-sensitive-data-redaction-bypass-in-the-troub"
-    ]
-  },
-  {
-    "slug": "cve-2026-135414-server-side-request-forgery-in-sna-3f6f69aa",
-    "title": "CVE-2026-135414 - Server-side request forgery in snapshot repository registration in Amazon OpenSearch Service",
-    "summary": "Bulletin ID: 2026-201-AWS Publication Date: 11/24/2026 11:15 AM PST Description: Amazon OpenSearch Service is a managed service for deploying, operating, and scaling OpenSearch clusters in the AWS Cloud. We identified CVE-2026-135414, an issue in snapshot repository registration in Amazon OpenSearch Service.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-201-aws/",
-    "publishedAt": "2026-11-24T19:27:19.000Z",
-    "cves": [
-      "CVE-2026-135414"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-135414-server-side-request-forgery-in-sna",
-      "article-3f6f69aa",
-      "3f6f69aa",
-      "cve-2026-135414-server-side-request-forgery-in-sna-547988",
-      "cve-2026-135414-server-side-request-forgery-in-snapshot-repo"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-cockpit-machines-update-cc46c81c",
-    "title": "Red Hat Issues Moderate Cockpit-Machines Update",
-    "summary": "Red Hat released a moderate security update for the cockpit-machines component on RHEL 10.2 Extended Update Support. The update mitigates several vulnerabilities with CVSS scores indicating moderate risk; specific CVE identifiers are referenced in the advisory. Security teams should apply the patch to maintain the integrity of cockpit-machines critical services.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103325",
-    "publishedAt": "2026-11-24T19:25:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-cockpit-machines-update",
-      "article-cc46c81c",
-      "cc46c81c",
-      "red-hat-issues-moderate-cockpit-machines-update-2ee1d6"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-grafana-pcp-security-upda-7e51e9f4",
-    "title": "Red Hat Issues Important grafana-pcp Security Update",
-    "summary": "Red Hat released an important security update for grafana-pcp on RHEL 9.6 EUS, addressing multiple vulnerabilities in the monitoring plugin. The update mitigates authentication bypass and privilege escalation flaws, though specific CVE identifiers are not listed in the advisory. Administrators should apply the grafana-pcp update immediately to maintain secure monitoring operations on RHEL 9.6.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103287",
-    "publishedAt": "2026-11-24T19:17:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-grafana-pcp-security-upda",
-      "article-7e51e9f4",
-      "7e51e9f4",
-      "red-hat-issues-important-grafana-pcp-security-upda-2ee1d3",
-      "red-hat-issues-important-grafana-pcp-security-update"
     ]
   }
 ];
