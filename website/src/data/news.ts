@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "attacks-in-2026-left-no-damage-0f460102",
+    "title": "Attacks in 2026 left no damage",
+    "summary": "In 2026, numerous application attacks, such as SQL injection and buffer overflows, were observed but did not cause system failures. The lack of observable impact highlights that many exploits fail silently, leaving performance degradations like increased error rates and latency spikes. Security teams should focus on observability metrics to detect silent failures and implement defensive controls before attacks can succeed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/sweet-security-application-security-threats/",
+    "publishedAt": "2026-12-01T06:00:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attacks-in-2026-left-no-damage",
+      "article-0f460102",
+      "0f460102",
+      "attacks-in-2026-left-no-damage-54b172"
+    ]
+  },
+  {
+    "slug": "raspberry-pi-drops-browsers-daily-os-image-patches-d87de3d5",
+    "title": "Raspberry Pi Drops Browsers, Daily OS Image Patches",
+    "summary": "Raspberry Pi now rebuilds its OS images daily, removing Chromium and Firefox to curb known browser vulnerabilities. The update targets the high volume of security holes that historically appear in web browsers, shrinking the attack surface for users. Users should download the latest images and avoid legacy browser packages; Raspberry Pi recommends updating to current builds to maintain security.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/",
+    "publishedAt": "2026-12-01T05:58:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "raspberry-pi-drops-browsers-daily-os-image-patches",
+      "article-d87de3d5",
+      "d87de3d5",
+      "raspberry-pi-drops-browsers-daily-os-image-patches-53d478"
+    ]
+  },
+  {
     "slug": "phishing-operator-exposed-via-malware-on-own-compu-143166b7",
     "title": "Phishing Operator Exposed via Malware on Own Computers",
     "summary": "A phishing operation used 818 domains to target customers of over 170 U.S. banks and credit unions, primarily regional institutions. The campaign’s infrastructure was traced to an operator whose own computers were infected with malware that harvested records, enabling attribution and evidence collection. The operator’s probable identity and supporting evidence were shared with law enforcement, facilitating potential legal action.",
@@ -49,6 +85,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-node-js-26-security-update-08b0d294",
+    "title": "Red Hat Releases Node.js 26 Security Update",
+    "summary": "Red Hat has issued a security update for the nodejs:26 module on RHEL 9, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS scores available via referenced CVE links, indicating moderate to high risk. Administrators should apply the nodejs:26 update promptly to eliminate the identified weaknesses and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104733",
+    "publishedAt": "2026-12-01T05:16:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-node-js-26-security-update",
+      "article-08b0d294",
+      "08b0d294",
+      "red-hat-releases-node-js-26-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-grafana-security-update-8bdad703",
+    "title": "Red Hat Issues Grafana Security Update",
+    "summary": "Red Hat released a security update for Grafana on RHEL 9, addressing several vulnerabilities. The update is rated Moderate, with CVSS scores linked to CVE references, reflecting medium risk. Users should install the Grafana update to mitigate the identified weaknesses, preserve platform stability, and ensure compliance with security best practices.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104779",
+    "publishedAt": "2026-12-01T05:16:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-grafana-security-update",
+      "article-8bdad703",
+      "8bdad703",
+      "red-hat-issues-grafana-security-update-2ee25a"
+    ]
+  },
+  {
     "slug": "cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429",
     "title": "CISA Flags Exploited Rejetto HFS Vulnerability",
     "summary": "CISA identified active exploitation of a Rejetto HTTP File Server flaw, CVE-2026-61500, targeting Check Point servers. The vulnerability arises from a cryptographically weak pseudo-random number generator, rated CVSS 9.3, enabling attackers to bypass authentication and execute arbitrary code. Red Hat and Check Point should apply the available patches and disable the vulnerable HFS service immediately.",
@@ -66,6 +138,24 @@ export const news: NewsBrief[] = [
       "article-6ca0d429",
       "6ca0d429",
       "cisa-flags-exploited-rejetto-hfs-vulnerability-6ab9c5"
+    ]
+  },
+  {
+    "slug": "cybersecurity-jobs-open-dec-1-2026-93af1b75",
+    "title": "Cybersecurity Jobs Open Dec 1, 2026",
+    "summary": "Help Net Security posted several cybersecurity roles for December 1, 2026, including analyst and technical specialist positions. The analyst role in Ireland focuses on incident investigations, detection use-case validation, and vulnerability management oversight. The UK technical specialist position emphasizes design, review, and support of security controls across IT environments globally.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/cybersecurity-jobs-available-right-now-december-1-2026/",
+    "publishedAt": "2026-12-01T05:00:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cybersecurity-jobs-open-dec-1-2026",
+      "article-93af1b75",
+      "93af1b75",
+      "cybersecurity-jobs-open-dec-1-2026-118f6d"
     ]
   },
   {
@@ -158,6 +248,24 @@ export const news: NewsBrief[] = [
       "df97bcf6",
       "anthropic-finds-theoretical-quantum-attack-on-nist-7bfbe4",
       "anthropic-finds-theoretical-quantum-attack-on-nist-pqc-stand"
+    ]
+  },
+  {
+    "slug": "icu-genrb-buffer-overflow-vulnerability-identified-4333a6c8",
+    "title": "ICU Genrb Buffer Overflow Vulnerability Identified",
+    "summary": "A buffer overflow flaw in Ubuntu’s ICU genrb utility can be triggered by malicious resource bundle files. The flaw stems from improper handling of fixed-size buffers during parsing, potentially causing stack corruption or denial of service. Ubuntu recommends compiling ICU with default safety options or applying the latest security update to mitigate the overflow risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9210-1",
+    "publishedAt": "2026-12-01T03:27:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "icu-genrb-buffer-overflow-vulnerability-identified",
+      "article-4333a6c8",
+      "4333a6c8",
+      "icu-genrb-buffer-overflow-vulnerability-identified-7e6d18"
     ]
   },
   {
@@ -552,6 +660,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-python-pyasn1-security-update-e7cc8e25",
+    "title": "Red Hat releases python-pyasn1 security update",
+    "summary": "Red Hat issued a security update for python-pyasn1 on Red Hat Enterprise Linux 9.8 Extended Update Support. The advisory indicates an Important impact per CVSS, but no specific CVE identifiers are listed. Administrators should install the updated python-pyasn1 package promptly and consult the advisory for CVE references to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104730",
+    "publishedAt": "2026-12-01T00:30:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-python-pyasn1-security-update",
+      "article-e7cc8e25",
+      "e7cc8e25",
+      "red-hat-releases-python-pyasn1-security-update-2ee259"
+    ]
+  },
+  {
     "slug": "xmltooling-ssrf-vulnerability-discovered-681b4e68",
     "title": "XMLTooling SSRF Vulnerability Discovered",
     "summary": "XMLTooling accepts malformed KeyInfo elements, enabling attackers to craft XML signatures that may trigger server-side request forgery. The flaw stems from inadequate validation of KeyInfo content, exposing internal services without authentication; no public exploit exists yet. Ubuntu advises installing the latest patch that corrects XMLTooling’s signature parsing, and recommends limiting outbound traffic from affected services.",
@@ -567,6 +693,24 @@ export const news: NewsBrief[] = [
       "article-681b4e68",
       "681b4e68",
       "xmltooling-ssrf-vulnerability-discovered-7e69cb"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-json-glib-security-update-323bfb53",
+    "title": "Red Hat releases json-glib security update",
+    "summary": "Red Hat released a security update for json-glib on Red Hat Enterprise Linux 10. The update addresses multiple vulnerabilities with a CVSS base score indicating an Important impact, though specific CVE identifiers are not listed in the advisory. Users should apply the json-glib update immediately to mitigate potential exploitation and consult the advisory for detailed CVE references.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104770",
+    "publishedAt": "2026-12-01T00:29:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-json-glib-security-update",
+      "article-323bfb53",
+      "323bfb53",
+      "red-hat-releases-json-glib-security-update-2ee25a"
     ]
   },
   {
@@ -1257,6 +1401,24 @@ export const news: NewsBrief[] = [
       "f78fb07d",
       "ubuntu-removes-emsign-certificates-in-ca-certifica-7e6c91",
       "ubuntu-removes-emsign-certificates-in-ca-certificates-update"
+    ]
+  },
+  {
+    "slug": "watchos-27-3-beta-3-released-094fc9dc",
+    "title": "watchOS 27.3 beta 3 released",
+    "summary": "Apple released watchOS 27.3 beta 3, version 24S5304a, and published its release notes for developers. The beta update is part of the watchOS 27.3 series and includes unspecified changes and performance improvements for Apple Watch devices. Developers can download the beta package from Apple’s developer portal to test new features and report issues.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130a/",
+    "publishedAt": "2026-11-30T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "watchos-27-3-beta-3-released",
+      "article-094fc9dc",
+      "094fc9dc",
+      "watchos-27-3-beta-3-released-289772"
     ]
   },
   {
@@ -9374,187 +9536,6 @@ export const news: NewsBrief[] = [
       "article-283a6847",
       "283a6847",
       "isc-stormcast-podcast-released-57dd81"
-    ]
-  },
-  {
-    "slug": "red-hat-satellite-client-critical-update-f951611b",
-    "title": "Red Hat Satellite Client Critical Update",
-    "summary": "Red Hat released a critical security update for Satellite 6 Client to address multiple vulnerabilities affecting the client component. The update is rated Critical by Red Hat Product Security, though specific CVSS scores are not disclosed in the advisory. Users should apply the patch immediately or upgrade to the latest Satellite 6 Client release to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103450",
-    "publishedAt": "2026-11-25T00:22:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-satellite-client-critical-update",
-      "article-f951611b",
-      "f951611b",
-      "red-hat-satellite-client-critical-update-2ee1da"
-    ]
-  },
-  {
-    "slug": "gitlab-patch-release-19-6-2-19-5-9-19-4-11-19-3-10-40952464",
-    "title": "GitLab Patch Release: 19.6.2, 19.5.9, 19.4.11, 19.3.10, 19.2.11, 19.1.11, 19.0.12, 18.11.15",
-    "summary": "On November 25, 2026, we released versions 19.6.2, 19.5.9, 19.4.11 for GitLab Community Edition (CE) and Enterprise Edition (EE). These versions contain important bug and security fixes, and we strongly recommend that all self-managed GitLab installations be upgraded to one of these versions immediately. GitLab releases fixes for vulnerabilities in patch releases. The vulnerabilities are tracked as CVE-2026-105437, CVE-2026-129975, CVE-2026-119452.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "GitLab Security Releases",
-    "sourceUrl": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/",
-    "publishedAt": "2026-11-25T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-105437",
-      "CVE-2026-129975",
-      "CVE-2026-119452",
-      "CVE-2026-132156",
-      "CVE-2026-132822",
-      "CVE-2026-81336",
-      "CVE-2026-131867",
-      "CVE-2026-135221",
-      "CVE-2026-17194",
-      "CVE-2026-132102",
-      "CVE-2026-16744",
-      "CVE-2026-107633",
-      "CVE-2026-132794",
-      "CVE-2026-129982",
-      "CVE-2026-135636"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-patch-release-19-6-2-19-5-9-19-4-11-19-3-10",
-      "article-40952464",
-      "40952464",
-      "gitlab-patch-release-19-6-2-19-5-9-19-4-11-19-3-10-4be69c",
-      "gitlab-patch-release-19-6-2-19-5-9-19-4-11-19-3-10-19-2-11-1"
-    ]
-  },
-  {
-    "slug": "fincen-takes-systems-offline-after-breach-e479314c",
-    "title": "FinCEN Takes Systems Offline After Breach",
-    "summary": "FinCEN disabled several internal systems after a cybersecurity incident that granted unauthorized access to a limited subset of its infrastructure. Investigations suggest credential compromise, potentially exposing sensitive financial compliance data, though no exfiltration has been confirmed. FinCEN engaged external security firms, applied patches, and is auditing affected services to restore operations and strengthen defenses.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident",
-    "publishedAt": "2026-11-25T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fincen-takes-systems-offline-after-breach",
-      "article-e479314c",
-      "e479314c",
-      "fincen-takes-systems-offline-after-breach-37ee13"
-    ]
-  },
-  {
-    "slug": "ai-system-uncovers-critical-nginx-rce-path-a8efc5e0",
-    "title": "AI System Uncovers Critical Nginx RCE Path",
-    "summary": "Xint.io’s AI tool discovered a critical, unauthenticated RCE path in Nginx in 90 minutes. The flaw permits code execution without credentials by exploiting a logic error in request parsing, threatening any server running the affected Nginx version. Nginx released a patch; teams should upgrade immediately or apply the vendor’s temporary workaround to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
-    "publishedAt": "2026-11-24T23:30:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-system-uncovers-critical-nginx-rce-path",
-      "article-a8efc5e0",
-      "a8efc5e0",
-      "ai-system-uncovers-critical-nginx-rce-path-728969"
-    ]
-  },
-  {
-    "slug": "pan-alto-fixes-oss-cves-in-pan-os-7c2292e8",
-    "title": "Pan-Alto Fixes OSS CVEs in PAN-OS",
-    "summary": "Palo Alto Networks issued PAN-SA-2026-0015, noting that several open-source software CVEs have been fixed in PAN-OS. The bulletin lists the resolved vulnerabilities but provides no CVE identifiers or exploit details, and it is classified as informational. Users should upgrade to the latest PAN-OS version to apply the patches, with no additional workarounds required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
-    "publishedAt": "2026-11-24T23:10:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pan-alto-fixes-oss-cves-in-pan-os",
-      "article-7c2292e8",
-      "7c2292e8",
-      "pan-alto-fixes-oss-cves-in-pan-os-101918"
-    ]
-  },
-  {
-    "slug": "nginx-http-2-use-after-free-cve-2026-123633-0358bc2c",
-    "title": "NGINX HTTP/2 Use-After-Free CVE-2026-123633",
-    "summary": "NGINX’s HTTP/2 implementation contains a use-after-free flaw (CVE-2026-123633) that can be triggered by malformed HTTP/2 frames. The vulnerability may allow attackers to crash the server or execute arbitrary code, depending on the context, and is not yet confirmed as actively exploited. NGINX has released a patch for affected versions; administrators should update or apply the provided mitigations to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
-    "publishedAt": "2026-11-24T23:00:14.000Z",
-    "cves": [
-      "CVE-2026-123633"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nginx-http-2-use-after-free-cve-2026-123633",
-      "article-0358bc2c",
-      "0358bc2c",
-      "nginx-http-2-use-after-free-cve-2026-123633-7a4663"
-    ]
-  },
-  {
-    "slug": "cia-unclassified-system-breached-47717a35",
-    "title": "CIA Unclassified System Breached",
-    "summary": "A cyberattack breached an unclassified CIA system, though the specific data compromised and the attacker remain unidentified. The breach indicates potential exploitation of internal network defenses, but no evidence of credential theft or data exfiltration has been disclosed. Security teams should review CIA network hardening measures and monitor for anomalous activity following the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
-    "publishedAt": "2026-11-24T22:41:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cia-unclassified-system-breached",
-      "article-47717a35",
-      "47717a35",
-      "cia-unclassified-system-breached-1302b2"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-openssl-security-update-2998ddd6",
-    "title": "Red Hat Releases OpenSSL Security Update",
-    "summary": "Red Hat has issued a security update for OpenSSL on Red Enterprise Linux 9.8 Extended Update Support, addressing multiple vulnerabilities. The update carries a moderate impact rating, with CVSS base scores available via the referenced CVE links, but no active exploitation has been reported. Administrators should apply the patch promptly to maintain OpenSSL security posture and prevent potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103395",
-    "publishedAt": "2026-11-24T22:21:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-openssl-security-update",
-      "article-2998ddd6",
-      "2998ddd6",
-      "red-hat-releases-openssl-security-update-2ee1d7"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-librabbitmq-security-update-4d11bcbe",
-    "title": "Red Hat Releases librabbitmq Security Update",
-    "summary": "Red Hat released a security update for the librabbitmq library on RHEL 9, fixing vulnerabilities that could enable remote code execution. The flaws involve improper input validation in AMQP handling, with CVSS scores of 7.5-8.3, and are documented but not yet exploited. Apply the latest librabbitmq package immediately to ensure the patched version is in use.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103286",
-    "publishedAt": "2026-11-24T22:09:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-librabbitmq-security-update",
-      "article-4d11bcbe",
-      "4d11bcbe",
-      "red-hat-releases-librabbitmq-security-update-2ee1d3"
     ]
   }
 ];

@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:45:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:06:32 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Attacks in 2026 left no damage</title>
+      <link>https://secubuzz.com/news/attacks-in-2026-left-no-damage-0f460102</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/attacks-in-2026-left-no-damage-0f460102</guid>
+      <description><![CDATA[In 2026, numerous application attacks, such as SQL injection and buffer overflows, were observed but did not cause system failures. The lack of observable impact highlights that many exploits fail silently, leaving performance degradations like increased error rates and latency spikes. Security teams should focus on observability metrics to detect silent failures and implement defensive controls before attacks can succeed.]]></description>
+      <pubDate>Tue, 01 Dec 2026 06:00:20 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/sweet-security-application-security-threats/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Raspberry Pi Drops Browsers, Daily OS Image Patches</title>
+      <link>https://secubuzz.com/news/raspberry-pi-drops-browsers-daily-os-image-patches-d87de3d5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/raspberry-pi-drops-browsers-daily-os-image-patches-d87de3d5</guid>
+      <description><![CDATA[Raspberry Pi now rebuilds its OS images daily, removing Chromium and Firefox to curb known browser vulnerabilities. The update targets the high volume of security holes that historically appear in web browsers, shrinking the attack surface for users. Users should download the latest images and avoid legacy browser packages; Raspberry Pi recommends updating to current builds to maintain security.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:58:43 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Phishing Operator Exposed via Malware on Own Computers</title>
       <link>https://secubuzz.com/news/phishing-operator-exposed-via-malware-on-own-compu-143166b7</link>
@@ -26,6 +44,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases Node.js 26 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-node-js-26-security-update-08b0d294</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-node-js-26-security-update-08b0d294</guid>
+      <description><![CDATA[Red Hat has issued a security update for the nodejs:26 module on RHEL 9, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS scores available via referenced CVE links, indicating moderate to high risk. Administrators should apply the nodejs:26 update promptly to eliminate the identified weaknesses and maintain system integrity.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:16:16 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104733">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Grafana Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-grafana-security-update-8bdad703</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-grafana-security-update-8bdad703</guid>
+      <description><![CDATA[Red Hat released a security update for Grafana on RHEL 9, addressing several vulnerabilities. The update is rated Moderate, with CVSS scores linked to CVE references, reflecting medium risk. Users should install the Grafana update to mitigate the identified weaknesses, preserve platform stability, and ensure compliance with security best practices.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:16:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104779">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>CISA Flags Exploited Rejetto HFS Vulnerability</title>
       <link>https://secubuzz.com/news/cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429</guid>
@@ -33,6 +69,15 @@
       <pubDate>Tue, 01 Dec 2026 05:10:24 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html">The Hacker News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Cybersecurity Jobs Open Dec 1, 2026</title>
+      <link>https://secubuzz.com/news/cybersecurity-jobs-open-dec-1-2026-93af1b75</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cybersecurity-jobs-open-dec-1-2026-93af1b75</guid>
+      <description><![CDATA[Help Net Security posted several cybersecurity roles for December 1, 2026, including analyst and technical specialist positions. The analyst role in Ireland focuses on incident investigations, detection use-case validation, and vulnerability management oversight. The UK technical specialist position emphasizes design, review, and support of security controls across IT environments globally.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:00:38 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/cybersecurity-jobs-available-right-now-december-1-2026/">Help Net Security</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Releases Critical Kernel Update for RHEL 10</title>
@@ -77,6 +122,15 @@
       <description><![CDATA[Anthropic researchers using a Claude model identified a theoretical quantum attack on the mathematical foundations of two NIST post-quantum cryptography standards. The method, faster than prior approaches for mathematical problems, does not break the standards at current settings and lacks a practical implementation. Security teams should monitor research progress, evaluate PQC deployment risks, and prepare mitigations as the attack matures.]]></description>
       <pubDate>Tue, 01 Dec 2026 04:03:42 GMT</pubDate>
       <source url="https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ICU Genrb Buffer Overflow Vulnerability Identified</title>
+      <link>https://secubuzz.com/news/icu-genrb-buffer-overflow-vulnerability-identified-4333a6c8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/icu-genrb-buffer-overflow-vulnerability-identified-4333a6c8</guid>
+      <description><![CDATA[A buffer overflow flaw in Ubuntu’s ICU genrb utility can be triggered by malicious resource bundle files. The flaw stems from improper handling of fixed-size buffers during parsing, potentially causing stack corruption or denial of service. Ubuntu recommends compiling ICU with default safety options or applying the latest security update to mitigate the overflow risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 03:27:57 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9210-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -260,12 +314,30 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Red Hat releases python-pyasn1 security update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-python-pyasn1-security-update-e7cc8e25</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-python-pyasn1-security-update-e7cc8e25</guid>
+      <description><![CDATA[Red Hat issued a security update for python-pyasn1 on Red Hat Enterprise Linux 9.8 Extended Update Support. The advisory indicates an Important impact per CVSS, but no specific CVE identifiers are listed. Administrators should install the updated python-pyasn1 package promptly and consult the advisory for CVE references to mitigate potential exploitation.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:30:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104730">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>XMLTooling SSRF Vulnerability Discovered</title>
       <link>https://secubuzz.com/news/xmltooling-ssrf-vulnerability-discovered-681b4e68</link>
       <guid isPermaLink="true">https://secubuzz.com/news/xmltooling-ssrf-vulnerability-discovered-681b4e68</guid>
       <description><![CDATA[XMLTooling accepts malformed KeyInfo elements, enabling attackers to craft XML signatures that may trigger server-side request forgery. The flaw stems from inadequate validation of KeyInfo content, exposing internal services without authentication; no public exploit exists yet. Ubuntu advises installing the latest patch that corrects XMLTooling’s signature parsing, and recommends limiting outbound traffic from affected services.]]></description>
       <pubDate>Tue, 01 Dec 2026 00:29:41 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9288-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat releases json-glib security update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-json-glib-security-update-323bfb53</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-json-glib-security-update-323bfb53</guid>
+      <description><![CDATA[Red Hat released a security update for json-glib on Red Hat Enterprise Linux 10. The update addresses multiple vulnerabilities with a CVSS base score indicating an Important impact, though specific CVE identifiers are not listed in the advisory. Users should apply the json-glib update immediately to mitigate potential exploitation and consult the advisory for detailed CVE references.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:29:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104770">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -383,78 +455,6 @@
       <description><![CDATA[Red Hat released a security update for python-pyasn1 on RHEL 9.6 Extended Update Support, addressing a flaw that could allow memory corruption. The flaw involves improper ASN.1 parsing, which could cause denial of service; CVSS score is listed in the CVE references. Red Hat advises applying the patch via standard update channels; no additional workarounds are required.]]></description>
       <pubDate>Mon, 30 Nov 2026 22:32:25 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104715">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Fence-Agents Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-fence-agents-update-b5e74035</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-fence-agents-update-b5e74035</guid>
-      <description><![CDATA[Red Hat issued a critical update for fence-agents on RHEL 10, fixing a flaw that could allow unauthorized remote management access. The issue stems from missing authentication checks, potentially enabling privileged control; CVSS score is listed in the CVE references, but no public exploit is known. Apply the patch via standard RHEL update channels; no workarounds are required.]]></description>
-      <pubDate>Mon, 30 Nov 2026 22:25:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104712">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Arctic Wolf ITDR Enhances Identity Threat Response</title>
-      <link>https://secubuzz.com/news/arctic-wolf-itdr-enhances-identity-threat-response-60d76ebf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-itdr-enhances-identity-threat-response-60d76ebf</guid>
-      <description><![CDATA[Arctic Wolf ITDR offers continuous detection and response to identity-based threats using existing security tools within the same stack. The platform integrates 24×7 investigation, cross-domain correlation, and active response to accelerate containment of compromised accounts. Deploying ITDR improves incident response times, reduces the dwell time of stolen credentials, and strengthens overall identity security.]]></description>
-      <pubDate>Mon, 30 Nov 2026 22:25:34 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/datasheet/identity-threat-detection-and-response-itdr/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Android Fraud Toolkit Targets 182 Banks</title>
-      <link>https://secubuzz.com/news/android-fraud-toolkit-targets-182-banks-2156d6a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-fraud-toolkit-targets-182-banks-2156d6a2</guid>
-      <description><![CDATA[Godfather Tech released an Android malware toolkit that targets 182 banks by leveraging AI to evaluate victims' financial profiles. The tool collects banking credentials and transaction data, enabling fraudsters to siphon funds without triggering typical security alerts. Security teams should enforce app vetting, monitor anomalous banking app behavior, and apply the latest Android security patches to mitigate exploitation.]]></description>
-      <pubDate>Mon, 30 Nov 2026 22:09:52 GMT</pubDate>
-      <source url="https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>libmodulemd Vulnerability Affects RHEL 8</title>
-      <link>https://secubuzz.com/news/libmodulemd-vulnerability-affects-rhel-8-a41388bd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/libmodulemd-vulnerability-affects-rhel-8-a41388bd</guid>
-      <description><![CDATA[Red Enterprise Linux 8 users encounter a security flaw in the libmodulemd library that could allow unauthorized manipulation of module metadata. The advisory rates the issue as Moderate and provides a CVSS base score in its references, suggesting a moderate impact. A patched libmodulemd package is now available; administrators should update to mitigate the vulnerability.]]></description>
-      <pubDate>Mon, 30 Nov 2026 22:04:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104763">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Crun Runtime Vulnerability Affects RHEL 9.4 SAP</title>
-      <link>https://secubuzz.com/news/crun-runtime-vulnerability-affects-rhel-9-4-sap-a0583d81</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/crun-runtime-vulnerability-affects-rhel-9-4-sap-a0583d81</guid>
-      <description><![CDATA[Red Enterprise Linux 9.4 Update Services for SAP Solutions users face a security flaw in the crun container runtime that could enable privilege escalation. Red Hat rates it Important and lists a CVSS base score, indicating moderate to high impact. A patched crun version is now available; administrators should apply the update immediately to mitigate the risk.]]></description>
-      <pubDate>Mon, 30 Nov 2026 22:03:46 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104718">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CyberAv3ngers Target Water and Wastewater Systems</title>
-      <link>https://secubuzz.com/news/cyberav3ngers-target-water-and-wastewater-systems-a36f59d1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cyberav3ngers-target-water-and-wastewater-systems-a36f59d1</guid>
-      <description><![CDATA[Unit 42 uncovered a campaign by the CyberAv3ngers group targeting internet-exposed water and wastewater control systems. The attackers leveraged exposed SCADA interfaces and vulnerable firmware to gain remote access, potentially disrupting water treatment processes; no public exploit is confirmed. Security teams should harden network segmentation, update firmware, and monitor for anomalous SCADA traffic to mitigate the threat.]]></description>
-      <pubDate>Mon, 30 Nov 2026 22:00:04 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/">Unit 42</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Update for python-dns Vulnerability</title>
-      <link>https://secubuzz.com/news/red-hat-issues-update-for-python-dns-vulnerability-8b261844</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-update-for-python-dns-vulnerability-8b261844</guid>
-      <description><![CDATA[A security flaw in the python-dns library used by Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Extended Update Support enables potential exploitation. Red Hat Product Security rates the issue as Important, with a CVSS base score available via referenced CVE links. The vendor has released an update; administrators should apply the patch to mitigate the vulnerability.]]></description>
-      <pubDate>Mon, 30 Nov 2026 21:57:09 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104752">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Update for perl-Net-DNS Vulnerability</title>
-      <link>https://secubuzz.com/news/red-hat-issues-update-for-perl-net-dns-vulnerabili-ee357a99</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-update-for-perl-net-dns-vulnerabili-ee357a99</guid>
-      <description><![CDATA[A security flaw in the perl-Net-DNS library used by Red Hat Enterprise Linux 8 enables potential exploitation. Red Hat Product Security rates the issue as Important, with a CVSS base score available through referenced CVE links. The vendor has issued an update; administrators should apply the patch immediately to eliminate the vulnerability.]]></description>
-      <pubDate>Mon, 30 Nov 2026 21:55:10 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104757">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
