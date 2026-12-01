@@ -1,5 +1,213 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-141526",
+    "cveID": "CVE-2026-141526",
+    "slug": "cve-2026-141526",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable: Regular Expression Denial of Service in templates with exploded variables next to other variables",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "Within the URI template implementation in Addressable, some templates with exploded variables still generate regular expressions vulnerable to excessive backtracking. GHSA-4w5q-wg7v-w6gp reported expressions with several exploded variables and listed 2.9.1 as patched, but its fix didn't cover these shapes: 1.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xfg6-27c4-wr4r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141526"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141527",
+    "cveID": "CVE-2026-141527",
+    "slug": "cve-2026-141527",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable: Regular Expression Denial of Service in templates with literal text between expressions",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "Within the URI template implementation in Addressable, templates with literal text between expressions generate regular expressions vulnerable to excessive backtracking when a variable before the literal text can also match it. Realistic templates are affected: - /{year}-{month}-{day}, where each variable can contain - - /v{major}.{minor}.{patch}, where each variable can contain .",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-grhv-8jgq-r74x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141527"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141525",
+    "cveID": "CVE-2026-141525",
+    "slug": "cve-2026-141525",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable: Regular Expression Denial of Service in Addressable templates on MRI Ruby 3.2 and TruffleRuby",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "Addressable 2.9.1 changed the regular expressions generated for URI templates to fix GHSA-9f42-57jx-vpp3 and GHSA-4w5q-wg7v-w6gp. The new regular expressions contain lookaround assertions for some expressions, such as {a}{b}, {a,b}, {/a,b}, {?a,b} and expressions with an exploded variable followed by unexploded ones.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jrfq-gw62-2f3j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141525"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141524",
+    "cveID": "CVE-2026-141524",
+    "slug": "cve-2026-141524",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable::Template#match and #extract take variable names from the URI, so a URI can add or reassign variables",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "Addressable::Template#match and #extract take the name of a variable in a ;, ? or & expression from the URI, not from the template, when the variable isn't exploded. The template /search{?q} matches /search?admin=true and gives {\"q\" => nil, \"admin\" => \"true\"}: the mapping has a variable the template doesn't have, and q is missing its value.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q5vw-6v74-fg2g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141524"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141469",
+    "cveID": "CVE-2026-141469",
+    "slug": "cve-2026-141469",
+    "vendor": "npm",
+    "product": "fast-xml-parser",
+    "name": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Reported by Nikhil Agrawal, Mettle Labs; reproduced only against a clean local install of fast-xml-parser@5.11.2 on their own machine. scanAttributeTokens in src/validator.js rescans a leading-whitespace run on every loop iteration when it hits a stray =, giving Theta(n^2) time. A few-hundred-KB input stalls the event loop for tens of seconds.",
+    "requiredAction": "Upgrade fast-xml-parser to version 5.12.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141469"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-jwjq-c2gw-w78m",
+    "cveID": "GHSA-jwjq-c2gw-w78m",
+    "slug": "ghsa-jwjq-c2gw-w78m",
+    "vendor": "Pip",
+    "product": "executor-engine",
+    "name": "Malicious code in executor-engine (PyPI)",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 8.5,
+    "severity": "High",
+    "cwe": "CWE-506",
+    "ransomware": false,
+    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of executor-engine were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jwjq-c2gw-w78m"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-2cv2-jjxv-85fg",
+    "cveID": "GHSA-2cv2-jjxv-85fg",
+    "slug": "ghsa-2cv2-jjxv-85fg",
+    "vendor": "Pip",
+    "product": "funcdesc",
+    "name": "Malicious code in funcdesc (PyPI)",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 8.5,
+    "severity": "High",
+    "cwe": "CWE-506",
+    "ransomware": false,
+    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of funcdesc were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully characterized here.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2cv2-jjxv-85fg"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-123824",
+    "cveID": "CVE-2026-123824",
+    "slug": "cve-2026-123824",
+    "vendor": "Composer",
+    "product": "symfony/config",
+    "name": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 2.3,
+    "severity": "Low",
+    "cwe": "CWE-611",
+    "ransomware": false,
+    "description": "Symfony\\Component\\Config\\Util\\XmlUtils::parse() sets $dom->validateOnParse = true immediately before calling loadXML(), and only rejects documents carrying a doctype afterwards. Enabling DTD validation makes libxml load and process the doctype during loadXML(), which includes resolving external entities.",
+    "requiredAction": "Upgrade symfony/config to version 5.4.56 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5jff-8h8q-r5qx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123824"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-123746",
     "cveID": "CVE-2026-123746",
     "slug": "cve-2026-123746",
@@ -1121,222 +1329,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-f858-585q-v7xp"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63194",
-    "cveID": "CVE-2026-63194",
-    "slug": "cve-2026-63194",
-    "vendor": "Java (Maven)",
-    "product": "org.bahmni.module:bahmnicore-omod",
-    "name": "Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "Insufficient validation of input paths during the admin CSV import process allows for potential arbitrary file write. Patches should be applied to bahmnicore-omod versions 0.93 and above. 1. On the ingress-controller or proxy block/restrict access to /openmrs/ws/rest/v1/bahmnicore/admin/upload/* onto trusted IP addresses. 2.",
-    "requiredAction": "Upgrade org.bahmni.module:bahmnicore-omod to version 0.93.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pmw7-2mfv-4592"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63194"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63192",
-    "cveID": "CVE-2026-63192",
-    "slug": "cve-2026-63192",
-    "vendor": "Java (Maven)",
-    "product": "org.bahmni.module:bahmnicore-omod",
-    "name": "Bahmni-Core: High Risk Patient Search is Vulnerable to SQL Injection",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-89",
-    "ransomware": false,
-    "description": "An attacker with authenticated access could potentially exfiltrate sensitive data from the database. Attack demonstrates read-only access to sensitive data. Although no data is returned, attacker can use techniques like boolean blind and error based exfil to identify patient data. Should be applied to bahmnicore-omod 0.93 and above. 1.",
-    "requiredAction": "Upgrade org.bahmni.module:bahmnicore-omod to version 0.93.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cg9w-r5g6-cxq5"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63192"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137199",
-    "cveID": "CVE-2026-137199",
-    "slug": "cve-2026-137199",
-    "vendor": "npm",
-    "product": "cross-spawn",
-    "name": "cross-spawn: Command injection on Windows when spawning batch files",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 9.2,
-    "severity": "Critical",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "On Windows, cross-spawn runs commands that aren't executables (.exe or .com), such as batch files (.bat or .cmd), through cmd.exe, and escapes the command and its arguments for it. A batch file that forwards its arguments, e.g. with %*, makes cmd.exe parse them a second time. cross-spawn only accounted for that second parse when the batch file was an npm cmd-shim located in node_modules/.bin.",
-    "requiredAction": "Upgrade cross-spawn to version 7.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137199"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137200",
-    "cveID": "CVE-2026-137200",
-    "slug": "cve-2026-137200",
-    "vendor": "npm",
-    "product": "engine.io",
-    "name": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "A Denial-of-Service (DoS) vulnerability exists in Engine.IO server due to unhandled socket errors when processing invalid upgrade requests.",
-    "requiredAction": "Upgrade engine.io to version 6.6.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v775-f652-7rv6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137200"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137181",
-    "cveID": "CVE-2026-137181",
-    "slug": "cve-2026-137181",
-    "vendor": "Go",
-    "product": "openfga · openfga",
-    "name": "OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "In OpenFGA, the Check or BatchCheck APIs, as well as ListObjects or StreamedListObjects with --listObjects-pipeline-enabled=false, could return incorrect results. This applies if all of the following are true: 1. An application uses Check, BatchCheck, or ListObjects/StreamedListObjects with --listObjects-pipeline-enabled=false to enforce access, and 2.",
-    "requiredAction": "Upgrade openfga · openfga to version 1.23.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-637h-v79h-mvqf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137181"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139995",
-    "cveID": "CVE-2026-139995",
-    "slug": "cve-2026-139995",
-    "vendor": "npm",
-    "product": "react-router",
-    "name": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "React Router applications performing server-side route discovery may consume excessive server resources when processing specially crafted requests, potentially resulting in denial of service. Affected Modes: Framework, RSC Data (unstable), and RSC Framework (unstable). In Framework Mode, exposure requires server-side rendering with lazy route discovery enabled.",
-    "requiredAction": "Upgrade react-router to version 7.18.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139995"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139996",
-    "cveID": "CVE-2026-139996",
-    "slug": "cve-2026-139996",
-    "vendor": "npm",
-    "product": "react-router",
-    "name": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-1321",
-    "ransomware": false,
-    "description": "A prototype pollution vulnerability in React Router’s data deserialization may allow attacker-controlled serialized data to interfere with application behavior, potentially compromising application integrity or availability. Affected Modes: Framework. Exploitation requires attacker influence over serialized data processed by the affected decoder.",
-    "requiredAction": "Upgrade react-router to version 7.18.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139996"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139994",
-    "cveID": "CVE-2026-139994",
-    "slug": "cve-2026-139994",
-    "vendor": "npm",
-    "product": "react-router",
-    "name": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 4.7,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "React Router’s unstable React Server Components support contains a cross-site scripting vulnerability when rendering redirects containing untrusted input, potentially allowing JavaScript execution in the application’s origin. Affected Modes: RSC Data (unstable) and RSC Framework (unstable).",
-    "requiredAction": "Upgrade react-router to version 8.4.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139994"
       }
     ],
     "source": "GITHUB"

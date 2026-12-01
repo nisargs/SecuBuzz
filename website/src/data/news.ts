@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "pplhost-poc-enables-edr-bypass-after-admin-comprom-17fa13ca",
+    "title": "PPLhost PoC Enables EDR Bypass After Admin Compromise",
+    "summary": "Unit 42 demonstrated PPLhost, a proof-of-concept that uses BYOVSDLL and custom service routines to bypass Windows Protected Process Light after admin compromise. The technique exploits a flaw in PPL’s enforcement of process isolation, allowing tampering with security monitoring components and evading detection. Security teams should harden PPL settings, restrict DLL loading, and monitor for service creation to mitigate this bypass.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+    "publishedAt": "2026-12-01T23:00:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pplhost-poc-enables-edr-bypass-after-admin-comprom",
+      "article-17fa13ca",
+      "17fa13ca",
+      "pplhost-poc-enables-edr-bypass-after-admin-comprom-15cadc",
+      "pplhost-poc-enables-edr-bypass-after-admin-compromise"
+    ]
+  },
+  {
     "slug": "red-hat-releases-moderate-rpm-security-update-4e26eea6",
     "title": "Red Hat Releases Moderate rpm Security Update",
     "summary": "Red Hat has issued a moderate security update for rpm affecting RHEL 8.8 Update Services for SAP Solutions and RHEL 8.8 Telecommunications Update Service. The update addresses multiple vulnerabilities with a CVSS base score listed in the CVE references, but no single CVE ID is highlighted. Security teams should apply the rpm update promptly to mitigate the identified weaknesses.",
@@ -68,6 +87,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhel-8-4-receives-rpm-security-update-2e9a3f4f",
+    "title": "RHEL 8.4 Receives RPM Security Update",
+    "summary": "Red Hat released a security update for the rpm package on RHEL 8.4 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple vulnerabilities, each with a CVSS base score available via referenced CVE links, and is rated moderate. Users should install the rpm update to maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106338",
+    "publishedAt": "2026-12-01T21:56:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhel-8-4-receives-rpm-security-update",
+      "article-2e9a3f4f",
+      "2e9a3f4f",
+      "rhel-8-4-receives-rpm-security-update-2ee333"
+    ]
+  },
+  {
+    "slug": "rhel-9-6-receives-container-networking-update-c423f005",
+    "title": "RHEL 9.6 Receives Container Networking Update",
+    "summary": "Red Hat released a security update for containernetworking-plugins on RHEL 9.6 Extended Update Support. The update addresses several vulnerabilities, each with a CVSS base score available via referenced CVE links, and is rated as Important. Users should apply the containernetworking-plugins update to ensure secure container networking operations in production environments.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106335",
+    "publishedAt": "2026-12-01T21:53:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhel-9-6-receives-container-networking-update",
+      "article-c423f005",
+      "c423f005",
+      "rhel-9-6-receives-container-networking-update-2ee333"
+    ]
+  },
+  {
     "slug": "ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f",
     "title": "AI Accelerates Cyberattacks, Unit 42 Calls for Defenses",
     "summary": "Unit 42 highlighted that artificial intelligence is amplifying the speed and volume of cyberattacks worldwide. The trend enables attackers to launch automated, large-scale campaigns with minimal human oversight, increasing the likelihood of successful breaches across diverse sectors. Organizations are urged to adopt AI-powered defensive tools and autonomous containment strategies to mitigate the escalating threat landscape.",
@@ -84,6 +139,69 @@ export const news: NewsBrief[] = [
       "75d3c87f",
       "ai-accelerates-cyberattacks-unit-42-calls-for-defe-2604e4",
       "ai-accelerates-cyberattacks-unit-42-calls-for-defenses"
+    ]
+  },
+  {
+    "slug": "zvbi-memory-flaws-could-enable-denial-or-code-exec-c2157711",
+    "title": "zvbi Memory Flaws Could Enable Denial or Code Execution",
+    "summary": "Memory handling flaws in the zvbi library could let attackers trigger denial of service or arbitrary code execution via crafted input. The issues, CVE-2025-2173 through CVE-2025-2177, arise from improper bounds checks during user data processing and have not been seen in the wild. Ubuntu advises installing the latest security updates that patch these CVEs; no interim workarounds exist.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9367-1",
+    "publishedAt": "2026-12-01T21:13:47.000Z",
+    "cves": [
+      "CVE-2025-2173",
+      "CVE-2025-2177"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zvbi-memory-flaws-could-enable-denial-or-code-exec",
+      "article-c2157711",
+      "c2157711",
+      "zvbi-memory-flaws-could-enable-denial-or-code-exec-7e5ca0",
+      "zvbi-memory-flaws-could-enable-denial-or-code-execution"
+    ]
+  },
+  {
+    "slug": "usbguard-d-bus-interface-allows-unrestricted-usb-c-d853458b",
+    "title": "USBGuard D-Bus Interface Allows Unrestricted USB Connections",
+    "summary": "A flaw in USBGuard’s D-Bus interface fails to enforce access controls, enabling local attackers to connect any USB device. The vulnerability, present in usbguard-dbus daemon versions prior to the latest release, could allow malicious peripherals to bypass security policies without requiring elevated privileges. Users should update to the newest USBGuard package and verify D-Bus permissions; no temporary workaround is available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9366-1",
+    "publishedAt": "2026-12-01T21:13:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usbguard-d-bus-interface-allows-unrestricted-usb-c",
+      "article-d853458b",
+      "d853458b",
+      "usbguard-d-bus-interface-allows-unrestricted-usb-c-7e5ca4",
+      "usbguard-d-bus-interface-allows-unrestricted-usb-connections"
+    ]
+  },
+  {
+    "slug": "aws-language-servers-patch-consent-and-boundary-fl-5ba6960e",
+    "title": "AWS Language Servers Patch Consent and Boundary Flaws",
+    "summary": "AWS disclosed five vulnerabilities in its Language Servers for AWS, affecting MCP consent checks, code review, and workspace boundary enforcement for symbolic links. The flaws, identified as CVE-2026-137931 through CVE-2026-137935, allow attackers to bypass consent or manipulate workspace boundaries, enabling code execution. AWS recommends upgrading to Language Servers 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130) and restarting the IDE; no workarounds exist.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+    "publishedAt": "2026-12-01T21:12:05.000Z",
+    "cves": [
+      "CVE-2026-137931",
+      "CVE-2026-137935"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aws-language-servers-patch-consent-and-boundary-fl",
+      "article-5ba6960e",
+      "5ba6960e",
+      "aws-language-servers-patch-consent-and-boundary-fl-4bf14d",
+      "aws-language-servers-patch-consent-and-boundary-flaws"
     ]
   },
   {
@@ -196,6 +314,44 @@ export const news: NewsBrief[] = [
       "69da9291",
       "microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-4f081d",
       "microsoft-store-fake-2fa-and-ai-apps-hide-backdoors"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-102912-important-openshift-container-pla-efe8e345",
+    "title": "RHSA-2026:102912: Important: OpenShift Container Platform 4.19.57 packages and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.19.57 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102912",
+    "publishedAt": "2026-12-01T20:08:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-102912-important-openshift-container-pla",
+      "article-efe8e345",
+      "efe8e345",
+      "rhsa-2026-102912-important-openshift-container-pla-2ee178",
+      "rhsa-2026-102912-important-openshift-container-platform-4-19"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-102893-important-openshift-container-pla-bd2e72ed",
+    "title": "RHSA-2026:102893: Important: OpenShift Container Platform 4.20.48 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.20.48 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102893",
+    "publishedAt": "2026-12-01T20:01:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-102893-important-openshift-container-pla",
+      "article-bd2e72ed",
+      "bd2e72ed",
+      "rhsa-2026-102893-important-openshift-container-pla-2ee175",
+      "rhsa-2026-102893-important-openshift-container-platform-4-20"
     ]
   },
   {
@@ -766,6 +922,44 @@ export const news: NewsBrief[] = [
       "article-2f6da2b8",
       "2f6da2b8",
       "red-hat-releases-openshift-4-19-57-security-update-2ee178"
+    ]
+  },
+  {
+    "slug": "google-enables-opt-out-for-ai-training-on-search-h-097ddb7e",
+    "title": "Google Enables Opt-Out for AI Training on Search History",
+    "summary": "Google introduced a new privacy configuration allowing account holders to exclude personal Search activity from generative AI training datasets. The update prevents search interaction data from being ingested into model development pipelines while maintaining active user Search histories. Administrators and individual users can apply the selective privacy setting directly within Google account preferences to restrict data exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+    "publishedAt": "2026-12-01T16:10:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-enables-opt-out-for-ai-training-on-search-h",
+      "article-097ddb7e",
+      "097ddb7e",
+      "google-enables-opt-out-for-ai-training-on-search-h-1f7e68",
+      "google-enables-opt-out-for-ai-training-on-search-history"
+    ]
+  },
+  {
+    "slug": "iranian-group-targets-us-water-systems-across-mult-48ed22b1",
+    "title": "Iranian Group Targets US Water Systems Across Multiple Vendors",
+    "summary": "Iranian-aligned threat group CyberAv3ngers developed an attack platform specifically targeting operational technology deployments across United States water utility systems. The adversary escalated operations beyond external website and display defacements to directly compromise programmable logic controllers from multiple equipment vendors. Operators running industrial control networks must enforce strict network segmentation and isolate programmable logic controllers from public-facing access vectors.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+    "publishedAt": "2026-12-01T15:42:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iranian-group-targets-us-water-systems-across-mult",
+      "article-48ed22b1",
+      "48ed22b1",
+      "iranian-group-targets-us-water-systems-across-mult-6add71",
+      "iranian-group-targets-us-water-systems-across-multiple-vendo"
     ]
   },
   {
@@ -2279,6 +2473,89 @@ export const news: NewsBrief[] = [
       "article-0f460102",
       "0f460102",
       "attacks-in-2026-left-no-damage-54b172"
+    ]
+  },
+  {
+    "slug": "autodesk-fusion-enables-remote-code-execution-5000a07d",
+    "title": "Autodesk Fusion Enables Remote Code Execution",
+    "summary": "A heap-based buffer overflow in Autodesk Fusion’s F3D file parser allows remote attackers to execute arbitrary code on affected installations. The flaw, identified as CVE-2026-88913, requires user interaction-opening a malicious file or visiting a compromised page-and carries a CVSS score of 7.8, indicating high severity. Affected users should apply Autodesk’s security update when released to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1161/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-88913"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "autodesk-fusion-enables-remote-code-execution",
+      "article-5000a07d",
+      "5000a07d",
+      "autodesk-fusion-enables-remote-code-execution-77f3c3"
+    ]
+  },
+  {
+    "slug": "autodesk-fusion-vulnerability-allows-remote-code-e-9ef925e0",
+    "title": "Autodesk Fusion Vulnerability Allows Remote Code Execution",
+    "summary": "A heap-based buffer overflow in Autodesk Fusion’s F3D file parser allows remote attackers to execute arbitrary code on affected installations. The flaw, identified as CVE-2026-88911, requires user interaction-opening a malicious file or visiting a compromised page-and carries a CVSS score of 7.8, indicating high severity. Affected users should apply Autodesk’s security update when released to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1160/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-88911"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "autodesk-fusion-vulnerability-allows-remote-code-e",
+      "article-9ef925e0",
+      "9ef925e0",
+      "autodesk-fusion-vulnerability-allows-remote-code-e-77f3c3",
+      "autodesk-fusion-vulnerability-allows-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "zdi-26-1167-apache-pinot-ingestfromuri-exposed-dan-6194a725",
+    "title": "ZDI-26-1167: Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-134858.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1167/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-134858"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1167-apache-pinot-ingestfromuri-exposed-dan",
+      "article-6194a725",
+      "6194a725",
+      "zdi-26-1167-apache-pinot-ingestfromuri-exposed-dan-77f3c3",
+      "zdi-26-1167-apache-pinot-ingestfromuri-exposed-dangerous-met"
+    ]
+  },
+  {
+    "slug": "zdi-26-1166-oracle-autonomous-ai-database-apex-fin-01491743",
+    "title": "ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-114849.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1166/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-114849"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1166-oracle-autonomous-ai-database-apex-fin",
+      "article-01491743",
+      "01491743",
+      "zdi-26-1166-oracle-autonomous-ai-database-apex-fin-77f3c3",
+      "zdi-26-1166-oracle-autonomous-ai-database-apex-find-item-by-"
     ]
   },
   {
@@ -9164,263 +9441,6 @@ export const news: NewsBrief[] = [
       "article-69ccea01",
       "69ccea01",
       "top-phishing-kits-overcoming-security-controls-7999cc"
-    ]
-  },
-  {
-    "slug": "fbi-uses-among-us-chat-to-find-missing-teen-9551d333",
-    "title": "FBI Uses Among Us Chat to Find Missing Teen",
-    "summary": "FBI investigators used a chat thread in the game Among Us to locate a 17-year-old missing for 521 days. The conversation, which referenced a specific location, provided a lead that guided officers to the teen’s current residence. This incident shows how informal digital interactions can be leveraged by law-enforcement agencies to resolve missing-person cases.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat",
-    "publishedAt": "2026-11-26T10:57:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-uses-among-us-chat-to-find-missing-teen",
-      "article-9551d333",
-      "9551d333",
-      "fbi-uses-among-us-chat-to-find-missing-teen-592d43"
-    ]
-  },
-  {
-    "slug": "microsoft-windows-updates-break-sso-and-third-part-2d620086",
-    "title": "Microsoft Windows Updates Break SSO and Third-Party Logins",
-    "summary": "Microsoft confirmed that the November 2026 Windows security updates can cause sign-in failures in third-party applications and devices that rely on NTLM authentication. The issue affects authentication proxies, SSO tools, and packaging products after installing the November 10 update or any later update with the same changes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/november-update-breaks-authentication/",
-    "publishedAt": "2026-11-26T10:24:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-windows-updates-break-sso-and-third-part",
-      "article-2d620086",
-      "2d620086",
-      "microsoft-windows-updates-break-sso-and-third-part-2dbf03",
-      "microsoft-windows-updates-break-sso-and-third-party-logins"
-    ]
-  },
-  {
-    "slug": "co-founder-indicted-for-paying-ransomware-gangs-e554d7a7",
-    "title": "Co-founder Indicted for Paying Ransomware Gangs",
-    "summary": "Juan Ricardo Palacio Escobar, co-founder of a Florida data recovery firm, was indicted for allegedly paying ransomware gangs while claiming no involvement. He faces three wire-fraud counts, each punishable by up to 20 years, under a Rhode Island grand jury indictment. The case underscores the need for recovery firms to maintain transparent payment policies and comply with anti-money-laundering regulations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/26/ransomware-recovery-fraud-florida-firm-co-founder-charged/",
-    "publishedAt": "2026-11-26T09:59:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "co-founder-indicted-for-paying-ransomware-gangs",
-      "article-e554d7a7",
-      "e554d7a7",
-      "co-founder-indicted-for-paying-ransomware-gangs-15833f"
-    ]
-  },
-  {
-    "slug": "usn-9208-1-alsa-lib-vulnerabilities-048fc635",
-    "title": "USN-9208-1: alsa-lib vulnerabilities",
-    "summary": "It was discovered that the ALSA library incorrectly handled certain crafted topology files and control element identifiers. An attacker could possibly use these issues to cause a denial of service or expose sensitive information. These issues were only addressed in Ubuntu 22.04 LTS, Ubuntu 24.04 LTS and Ubuntu 26.04 LTS.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9208-1",
-    "publishedAt": "2026-11-26T09:37:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9208-1-alsa-lib-vulnerabilities",
-      "article-048fc635",
-      "048fc635",
-      "usn-9208-1-alsa-lib-vulnerabilities-7e6d6e"
-    ]
-  },
-  {
-    "slug": "usn-9209-1-simple-directmedia-layer-vulnerability-5cf000c8",
-    "title": "USN-9209-1: Simple DirectMedia Layer vulnerability",
-    "summary": "It was discovered that Simple DirectMedia Layer incorrectly handled memory when encountering errors during OpenGL ES streaming texture creation. An attacker could possibly use this issue to cause applications using Simple DirectMedia Layer to consume resources, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9209-1",
-    "publishedAt": "2026-11-26T09:14:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9209-1-simple-directmedia-layer-vulnerability",
-      "article-5cf000c8",
-      "5cf000c8",
-      "usn-9209-1-simple-directmedia-layer-vulnerability-7e6d6a"
-    ]
-  },
-  {
-    "slug": "hacker-servers-expose-u-s-hospital-credentials-and-877e7623",
-    "title": "Hacker Servers Expose U.S. Hospital Credentials and Cloud Access",
-    "summary": "Exposed web directories on hacker servers revealed U.S. hospital credential records, 155,000 cloud storage objects, and a map of law firm remote-access systems. Operators had used a valid cloud token, suggesting credential reuse and potential unauthorized access to sensitive medical and legal data. Teams should secure directories, revoke tokens, enforce MFA, and investigate lateral movement to mitigate data exfiltration risks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/exposed-hacker-servers/",
-    "publishedAt": "2026-11-26T08:41:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hacker-servers-expose-u-s-hospital-credentials-and",
-      "article-877e7623",
-      "877e7623",
-      "hacker-servers-expose-u-s-hospital-credentials-and-5821f1",
-      "hacker-servers-expose-u-s-hospital-credentials-and-cloud-acc"
-    ]
-  },
-  {
-    "slug": "apache-commons-bcel-vulnerability-allows-class-cac-05a6392e",
-    "title": "Apache Commons BCEL Vulnerability Allows Class Cache Manipulation",
-    "summary": "The Apache Commons BCEL library contains a flaw that permits improper caching of classes under self-declared names. An attacker could exploit this to cause BCEL to return or verify a different class than requested, potentially enabling code execution. Ubuntu recommends applying the updated package that corrects the caching logic to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9207-1",
-    "publishedAt": "2026-11-26T08:23:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apache-commons-bcel-vulnerability-allows-class-cac",
-      "article-05a6392e",
-      "05a6392e",
-      "apache-commons-bcel-vulnerability-allows-class-cac-7e6d72",
-      "apache-commons-bcel-vulnerability-allows-class-cache-manipul"
-    ]
-  },
-  {
-    "slug": "fifa-breach-12-2-gb-documents-exposed-8230537f",
-    "title": "FIFA Breach: 12.2 GB Documents Exposed",
-    "summary": "FIFA confirmed unauthorized access to personal and business data by the Handsome Boy Hacking Club. The attackers allegedly exfiltrated 12.2 GB of internal documents, including sensitive personnel records, though the group has not yet published the files. FIFA has not released a remediation plan yet; security teams should monitor for credential leaks and enforce multi-factor authentication.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fifa-alleged-breach/",
-    "publishedAt": "2026-11-26T08:07:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fifa-breach-12-2-gb-documents-exposed",
-      "article-8230537f",
-      "8230537f",
-      "fifa-breach-12-2-gb-documents-exposed-e5c0aa"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103790-critical-ruby4-0-security-bug-fix-1ed7eccd",
-    "title": "RHSA-2026:103790: Critical: ruby4.0 security, bug fix, and enhancement update",
-    "summary": "An update for ruby4.0 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103790",
-    "publishedAt": "2026-11-26T08:01:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103790-critical-ruby4-0-security-bug-fix",
-      "article-1ed7eccd",
-      "1ed7eccd",
-      "rhsa-2026-103790-critical-ruby4-0-security-bug-fix-2ee1e6",
-      "rhsa-2026-103790-critical-ruby4-0-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "cyprus-targeted-by-iranian-espionage-group-d56b9d3c",
-    "title": "Cyprus Targeted by Iranian Espionage Group",
-    "summary": "Cyprus has become a new espionage target for the Iranian threat group Volant Manticore. The group is conducting intelligence gathering against Cypriot organizations, likely collecting corporate data and credentials, though specific exploits remain undocumented. Security teams should harden network perimeter, monitor for anomalous lateral movement, and apply threat intelligence feeds on Volant Manticore activity.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-    "publishedAt": "2026-11-26T08:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cyprus-targeted-by-iranian-espionage-group",
-      "article-d56b9d3c",
-      "d56b9d3c",
-      "cyprus-targeted-by-iranian-espionage-group-7247cd"
-    ]
-  },
-  {
-    "slug": "insider-threat-management-solutions-ranked-for-202-940b4ae0",
-    "title": "Insider Threat Management Solutions Ranked for 2026",
-    "summary": "The article ranks insider threat management solutions for 2026, focusing on tools that detect risky behavior by authenticated users. It compares platforms by detection emphasis, including user behavior, data movement, and analytics, while noting benign actions can trigger alerts. Security teams should evaluate these options against insider risk use cases, deployment needs, and alert triage workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-insider-threat-management/",
-    "publishedAt": "2026-11-26T07:42:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "insider-threat-management-solutions-ranked-for-202",
-      "article-940b4ae0",
-      "940b4ae0",
-      "insider-threat-management-solutions-ranked-for-202-38ca89",
-      "insider-threat-management-solutions-ranked-for-2026"
-    ]
-  },
-  {
-    "slug": "2026-phishing-simulation-tools-ranked-f4785167",
-    "title": "2026 Phishing Simulation Tools Ranked",
-    "summary": "The piece lists the leading phishing simulation tools for 2026, stressing the importance of click-down and report-up metrics. It notes that effective tools combine behavioral scoring, realistic spear-phishing pretexts, and a report-to-triage workflow to improve detection. Organizations should prioritize tools offering per-person risk metrics, leaderboards, and realistic content that adapts to evolving LLM-grade pretexts.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-phishing-simulation-tools/",
-    "publishedAt": "2026-11-26T07:40:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-phishing-simulation-tools-ranked",
-      "article-f4785167",
-      "f4785167",
-      "2026-phishing-simulation-tools-ranked-3d4573"
-    ]
-  },
-  {
-    "slug": "microsoft-warns-of-artex-ai-credential-theft-cf52a39c",
-    "title": "Microsoft Warns of ARTEX AI Credential Theft",
-    "summary": "Microsoft warned that state-backed hackers employ the ARTEX AI framework to locate exposed systems and steal credentials. ARTEX can transition from scanning to privileged persistence within minutes, exploiting misconfigurations and weak authentication, potentially compromising enterprise networks and cloud environments. Organizations should disable unused services, enforce MFA, and monitor for anomalous credential usage to mitigate ARTEX attacks.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/artex-ai-agents-2/",
-    "publishedAt": "2026-11-26T07:39:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-warns-of-artex-ai-credential-theft",
-      "article-cf52a39c",
-      "cf52a39c",
-      "microsoft-warns-of-artex-ai-credential-theft-7ccd00"
-    ]
-  },
-  {
-    "slug": "2026-security-awareness-training-platforms-ranked-11305b74",
-    "title": "2026 Security Awareness Training Platforms Ranked",
-    "summary": "The article ranks top security awareness training platforms for 2026, focusing on engagement metrics like click-through and reporting rates. It highlights realistic simulations, per-person risk scoring, and content that avoids user fatigue to drive behavioral change. Readers should evaluate platforms offering adaptive content, robust analytics, and proven improvements in click-through and reporting.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-security-awareness-training/",
-    "publishedAt": "2026-11-26T07:38:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-security-awareness-training-platforms-ranked",
-      "article-11305b74",
-      "11305b74",
-      "2026-security-awareness-training-platforms-ranked-1ab5e6"
     ]
   }
 ];
