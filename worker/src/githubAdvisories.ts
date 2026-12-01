@@ -1,5 +1,86 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-114496",
+    "cveID": "CVE-2026-114496",
+    "slug": "cve-2026-114496",
+    "vendor": "npm",
+    "product": "codebase-memory-mcp",
+    "name": "codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.5,
+    "severity": "Medium",
+    "cwe": "CWE-88",
+    "ransomware": false,
+    "description": "Before 0.9.0 the base_branch argument of the detect_changes tool was checked for shell metacharacters but not for a leading dash. The value was placed in the revision position of a git diff invocation, so a value shaped like a git option was honoured by git. An option such as --output=<path> made git write its diff to a caller-chosen file.",
+    "requiredAction": "Upgrade codebase-memory-mcp to version 0.9.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114496"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-114495",
+    "cveID": "CVE-2026-114495",
+    "slug": "cve-2026-114495",
+    "vendor": "npm",
+    "product": "codebase-memory-mcp",
+    "name": "codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-190",
+    "ransomware": false,
+    "description": "When a repository contains a .codebase-memory/ artifact, indexing it imports the artifact automatically. Before 0.9.0 the decompression buffer was allocated with the 64-bit original_size from the attacker-controlled artifact.json, but the capacity handed to the Zstandard decompressor was truncated to int.",
+    "requiredAction": "Upgrade codebase-memory-mcp to version 0.9.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114495"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-114494",
+    "cveID": "CVE-2026-114494",
+    "slug": "cve-2026-114494",
+    "vendor": "npm",
+    "product": "codebase-memory-mcp",
+    "name": "codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-121",
+    "ransomware": false,
+    "description": "Before 0.9.0 the Cypher parser did not bound the number of projection items in a RETURN or WITH clause, while the projection executors indexed fixed 32-element stack arrays with a loop bounded by the parsed count. A query with more than 32 projection items written through the query_graph tool wrote past those arrays.",
+    "requiredAction": "Upgrade codebase-memory-mcp to version 0.9.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114494"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-hrpp-p4fc-wwf8",
     "cveID": "GHSA-hrpp-p4fc-wwf8",
     "slug": "ghsa-hrpp-p4fc-wwf8",
@@ -1252,87 +1333,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59192"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63304",
-    "cveID": "CVE-2026-63304",
-    "slug": "cve-2026-63304",
-    "vendor": "Composer",
-    "product": "wwbn/avideo",
-    "name": "AVideo API vulnerable to OS command injection through an unescaped FFmpeg process keyword",
-    "dateAdded": "2026-11-23",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "The helper listFFmpegProcesses($keyword) in plugin/API/standAlone/functions.php builds a shell pipeline by interpolating $keyword inside single quotes and running it with exec(): The two callers in plugin/API/standAlone/ffmpeg.json.php (the list mode and the isKeywordRunning mode) pass the RAW decrypted codeToExec field, not the sanitized $keyword variable that the endpoint allowlists elsewhere.",
-    "requiredAction": "Upgrade wwbn/avideo to version 29.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-j44m-77cc-p3cc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63304"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63476",
-    "cveID": "CVE-2026-63476",
-    "slug": "cve-2026-63476",
-    "vendor": "npm",
-    "product": "isomorphic-git",
-    "name": "isomorphic-git allows unbounded memory allocation from attacker-controlled delta target size (DoS)",
-    "dateAdded": "2026-11-23",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "When applying a delta object from a packfile, isomorphic-git reads a server-controlled targetSize and calls Buffer.alloc(targetSize) with no upper bound. A single malicious HTTP response to git.clone()/git.fetch() can force a ~2 GB allocation → memory exhaustion / DoS (process killed on memory-constrained hosts).",
-    "requiredAction": "Upgrade isomorphic-git to version 1.38.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9x82-4j54-863h"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63476"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77423",
-    "cveID": "CVE-2026-77423",
-    "slug": "cve-2026-77423",
-    "vendor": "Java (Maven)",
-    "product": "org.jline:jline-builtins",
-    "name": "jline3 leads to ReDoS in Built-in Less Viewer Search",
-    "dateAdded": "2026-11-23",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "The JLine3 built-in less pager compiles user-supplied search patterns directly as Java regular expressions with no sanitization, timeout, or backtracking bound. A malicious pattern such as (a+)+b can trigger catastrophic backtracking and hang the session thread at 100% CPU.",
-    "requiredAction": "Upgrade org.jline:jline-builtins to version 3.30.15 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2v9w-34q6-wpqx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77423"
       }
     ],
     "source": "GITHUB"

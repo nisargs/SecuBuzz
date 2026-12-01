@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:45:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:45:32 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Red Hat Issues frr Security Update</title>
@@ -24,6 +24,24 @@
       <pubDate>Mon, 30 Nov 2026 23:31:11 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104793">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104750: Important: python-dns security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104750-important-python-dns-security-upd-fdf01e26</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104750-important-python-dns-security-upd-fdf01e26</guid>
+      <description><![CDATA[An update for python-dns is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Mon, 30 Nov 2026 23:31:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104750">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104746: Important: fltk security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104746-important-fltk-security-update-d4109461</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104746-important-fltk-security-update-d4109461</guid>
+      <description><![CDATA[An update for fltk is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Mon, 30 Nov 2026 23:17:31 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104746">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>Google Authenticator Crash Locks iOS 27 Users</title>
@@ -305,6 +323,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>OpenShift 5.0.3 Releases Critical Bug Fix Update</title>
+      <link>https://secubuzz.com/news/openshift-5-0-3-releases-critical-bug-fix-update-263385ef</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openshift-5-0-3-releases-critical-bug-fix-update-263385ef</guid>
+      <description><![CDATA[Red Hat released OpenShift Container Platform 5.0.3, addressing multiple bugs and adding security fixes for the 5.0 product line. Product Security rated the update as Critical, with CVSS base scores linked to individual CVE references, indicating high-severity vulnerabilities. Administrators should apply the 5.0.3 release immediately, ensuring all affected packages and images are updated to mitigate the identified risks.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:12:48 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:102895">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>OpenShift 4.22.24 Releases Bug Fixes and Security Update</title>
+      <link>https://secubuzz.com/news/openshift-4-22-24-releases-bug-fixes-and-security-6788bd9e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openshift-4-22-24-releases-bug-fixes-and-security-6788bd9e</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform 4.22.24 introduces bug fixes and a security update addressing multiple vulnerabilities in the platform. The update carries an Important security impact rating, with CVSS base scores linked to each CVE, indicating moderate to high severity. Administrators should apply the 4.22.24 release promptly, updating container images and packages to comply with vendor security recommendations.]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:10:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:103452">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Wiz Workstation Sensor Public Preview Launches</title>
       <link>https://secubuzz.com/news/wiz-workstation-sensor-public-preview-launches-22f1e817</link>
       <guid isPermaLink="true">https://secubuzz.com/news/wiz-workstation-sensor-public-preview-launches-22f1e817</guid>
@@ -420,42 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 16:00:36 GMT</pubDate>
       <source url="https://cybersecuritynews.com/artex-ai-sold-as-service/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Announces Managed Detection and Response Solution</title>
-      <link>https://secubuzz.com/news/arctic-wolf-announces-managed-detection-and-respon-269d0b42</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-announces-managed-detection-and-respon-269d0b42</guid>
-      <description><![CDATA[Arctic Wolf detailed its Managed Detection and Response service designed to protect organizational networks, endpoint devices, and cloud infrastructure environments. The platform provides continuous threat monitoring capabilities to detect active adversary activity, mitigate operational risks, and accelerate incident response timelines.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/datasheet/arctic-wolf-managed-detection-and-response/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Private vulnerability reporting is reshaping open source security on GitHub</title>
-      <link>https://secubuzz.com/news/private-vulnerability-reporting-is-reshaping-open-8f9f5604</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/private-vulnerability-reporting-is-reshaping-open-8f9f5604</guid>
-      <description><![CDATA[More repositories are opening a private channel for vulnerability reports-and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">GitHub Security Blog</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RabbitMQ Vulnerability Grants Unauthenticated Admin Access</title>
-      <link>https://secubuzz.com/news/rabbitmq-vulnerability-grants-unauthenticated-admi-56f82190</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rabbitmq-vulnerability-grants-unauthenticated-admi-56f82190</guid>
-      <description><![CDATA[A critical RabbitMQ vulnerability allows attackers to gain administrator access without authentication, enabling them to read, forge, or delete messages on affected brokers. The flaw targets deployments using OAuth2 for the RabbitMQ management interface and was disclosed in a critical OAuth2 security advisory issued on November 27, 2026. RabbitMQ released a patch; update brokers immediately.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:58:38 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>BilimClass Suffers Second Student-Targeted Breach</title>
-      <link>https://secubuzz.com/news/bilimclass-suffers-second-student-targeted-breach-1d5cb024</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bilimclass-suffers-second-student-targeted-breach-1d5cb024</guid>
-      <description><![CDATA[BilimClass, a widely used Kazakh education platform, experienced a breach over the weekend that triggered a brief shutdown. The attack targeted student accounts, exploiting an undisclosed vulnerability that allowed unauthorized access to the platform’s user database. No patch is currently available; administrators should enforce multi-factor authentication and monitor for anomalous login activity until a vendor fix is released.]]></description>
-      <pubDate>Mon, 30 Nov 2026 15:55:00 GMT</pubDate>
-      <source url="https://therecord.media/kazakhstan-bilimclass-second-breach">The Record</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

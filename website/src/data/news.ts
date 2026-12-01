@@ -47,6 +47,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-104750-important-python-dns-security-upd-fdf01e26",
+    "title": "RHSA-2026:104750: Important: python-dns security update",
+    "summary": "An update for python-dns is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104750",
+    "publishedAt": "2026-11-30T23:31:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104750-important-python-dns-security-upd",
+      "article-fdf01e26",
+      "fdf01e26",
+      "rhsa-2026-104750-important-python-dns-security-upd-2ee25a",
+      "rhsa-2026-104750-important-python-dns-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104746-important-fltk-security-update-d4109461",
+    "title": "RHSA-2026:104746: Important: fltk security update",
+    "summary": "An update for fltk is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104746",
+    "publishedAt": "2026-11-30T23:17:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104746-important-fltk-security-update",
+      "article-d4109461",
+      "d4109461",
+      "rhsa-2026-104746-important-fltk-security-update-2ee25a"
+    ]
+  },
+  {
     "slug": "google-authenticator-crash-locks-ios-27-users-e5afac6f",
     "title": "Google Authenticator Crash Locks iOS 27 Users",
     "summary": "A recent Google Authenticator update crashes the app on iPhones running iOS 27, blocking access to 2FA codes. The crash stems from an unhandled exception in the authentication module, preventing users from retrieving backup codes and locking them out; no exploitation vector is known. Google has issued a patch; users should update or revert to a build to restore 2FA.",
@@ -627,6 +664,43 @@ export const news: NewsBrief[] = [
       "article-34fa30e9",
       "34fa30e9",
       "red-hat-issues-openshift-4-21-44-security-update-2ee178"
+    ]
+  },
+  {
+    "slug": "openshift-5-0-3-releases-critical-bug-fix-update-263385ef",
+    "title": "OpenShift 5.0.3 Releases Critical Bug Fix Update",
+    "summary": "Red Hat released OpenShift Container Platform 5.0.3, addressing multiple bugs and adding security fixes for the 5.0 product line. Product Security rated the update as Critical, with CVSS base scores linked to individual CVE references, indicating high-severity vulnerabilities. Administrators should apply the 5.0.3 release immediately, ensuring all affected packages and images are updated to mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102895",
+    "publishedAt": "2026-11-30T17:12:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openshift-5-0-3-releases-critical-bug-fix-update",
+      "article-263385ef",
+      "263385ef",
+      "openshift-5-0-3-releases-critical-bug-fix-update-2ee175"
+    ]
+  },
+  {
+    "slug": "openshift-4-22-24-releases-bug-fixes-and-security-6788bd9e",
+    "title": "OpenShift 4.22.24 Releases Bug Fixes and Security Update",
+    "summary": "Red Hat OpenShift Container Platform 4.22.24 introduces bug fixes and a security update addressing multiple vulnerabilities in the platform. The update carries an Important security impact rating, with CVSS base scores linked to each CVE, indicating moderate to high severity. Administrators should apply the 4.22.24 release promptly, updating container images and packages to comply with vendor security recommendations.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103452",
+    "publishedAt": "2026-11-30T17:10:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openshift-4-22-24-releases-bug-fixes-and-security",
+      "article-6788bd9e",
+      "6788bd9e",
+      "openshift-4-22-24-releases-bug-fixes-and-security-2ee1da",
+      "openshift-4-22-24-releases-bug-fixes-and-security-update"
     ]
   },
   {
@@ -2820,6 +2894,28 @@ export const news: NewsBrief[] = [
       "article-d7ccdac3",
       "d7ccdac3",
       "isc-stormcast-podcast-november-30-2026-57dd81"
+    ]
+  },
+  {
+    "slug": "rsyslog-vulnerabilities-enable-remote-dos-via-log-768759bc",
+    "title": "rsyslog Vulnerabilities Enable Remote DoS via Log Parsing",
+    "summary": "rsyslog failed to handle certain log messages, exposing attackers to potential denial-of-service on Ubuntu systems. The flaw, CVE-2026-129833 and CVE-2026-129837, stems from improper parsing of log entries with unusual timestamps, enabling attackers to trigger resource exhaustion without authentication. Ubuntu released security updates patching the parsing logic; administrators should apply the latest rsyslog packages immediately to mitigate the DoS risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9217-1",
+    "publishedAt": "2026-11-30T00:37:20.000Z",
+    "cves": [
+      "CVE-2026-129833",
+      "CVE-2026-129837"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "rsyslog-vulnerabilities-enable-remote-dos-via-log",
+      "article-768759bc",
+      "768759bc",
+      "rsyslog-vulnerabilities-enable-remote-dos-via-log-7e6cfe",
+      "rsyslog-vulnerabilities-enable-remote-dos-via-log-parsing"
     ]
   },
   {
@@ -9444,82 +9540,6 @@ export const news: NewsBrief[] = [
       "article-6970bc18",
       "6970bc18",
       "radware-breach-exposes-customer-cloud-access-keys-6983f3"
-    ]
-  },
-  {
-    "slug": "lawmakers-urge-id-verification-firms-to-strengthen-208dbf8c",
-    "title": "Lawmakers Urge ID Verification Firms to Strengthen Security",
-    "summary": "Lawmakers issued a bipartisan letter urging identity verification firms to strengthen security following the September data breach at IDscan. The letter highlights ongoing vulnerabilities in ID verification services and calls for enhanced safeguards to protect user data. Industry stakeholders should review compliance frameworks and implement robust controls to mitigate future breaches.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/idscan-data-breach-warning-congressional-letter",
-    "publishedAt": "2026-11-24T17:49:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lawmakers-urge-id-verification-firms-to-strengthen",
-      "article-208dbf8c",
-      "208dbf8c",
-      "lawmakers-urge-id-verification-firms-to-strengthen-7d700a",
-      "lawmakers-urge-id-verification-firms-to-strengthen-security"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-resource-agent-8d7ff866",
-    "title": "Red Hat Issues Important Update for resource-agents",
-    "summary": "Red Hat released an Important security update for the resource-agents package on Enterprise Linux 8, addressing multiple vulnerabilities that could affect cluster resource management. The advisory references CVSS base scores for each flaw, indicating high-severity risks that could lead to unauthorized access or denial of service within the cluster. Administrators should apply the update immediately to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103254",
-    "publishedAt": "2026-11-24T17:17:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-resource-agent",
-      "article-8d7ff866",
-      "8d7ff866",
-      "red-hat-issues-important-update-for-resource-agent-2ee1d3",
-      "red-hat-issues-important-update-for-resource-agents"
-    ]
-  },
-  {
-    "slug": "bots-detect-aws-keys-within-eight-seconds-of-expos-f38dcebc",
-    "title": "Bots Detect AWS Keys Within Eight Seconds of Exposure",
-    "summary": "A cloud security bot can discover exposed AWS access keys within eight seconds of publication. The rapid detection capability enables attackers to quickly harvest credentials, potentially granting unauthorized access to cloud resources before owners revoke the key. Security teams should enforce strict key rotation, enable automated key monitoring, and immediately revoke any accidentally exposed credentials.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/11/a-bot-tested-an-aws-key-within-8-seconds-of-exposure",
-    "publishedAt": "2026-11-24T17:08:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bots-detect-aws-keys-within-eight-seconds-of-expos",
-      "article-f38dcebc",
-      "f38dcebc",
-      "bots-detect-aws-keys-within-eight-seconds-of-expos-1bc796",
-      "bots-detect-aws-keys-within-eight-seconds-of-exposure"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102942-important-mariadb-11-8-security-u-4be34062",
-    "title": "RHSA-2026:102942: Important: mariadb:11.8 security update",
-    "summary": "An update for the mariadb:11.8 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102942",
-    "publishedAt": "2026-11-24T17:00:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102942-important-mariadb-11-8-security-u",
-      "article-4be34062",
-      "4be34062",
-      "rhsa-2026-102942-important-mariadb-11-8-security-u-2ee178",
-      "rhsa-2026-102942-important-mariadb-11-8-security-update"
     ]
   }
 ];

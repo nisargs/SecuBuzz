@@ -6964,5 +6964,10 @@
   "https://arcticwolf.com/resources/datasheet/arctic-wolf-aurora-agentic-soc/",
   "https://ubuntu.com/security/notices/USN-9216-1",
   "https://access.redhat.com/errata/RHSA-2026:105053",
-  "https://access.redhat.com/errata/RHSA-2026:104963"
+  "https://access.redhat.com/errata/RHSA-2026:104963",
+  "https://access.redhat.com/errata/RHSA-2026:104750",
+  "https://access.redhat.com/errata/RHSA-2026:104746",
+  "https://ubuntu.com/security/notices/USN-9217-1",
+  "https://access.redhat.com/errata/RHSA-2026:103452",
+  "https://access.redhat.com/errata/RHSA-2026:102895"
 ]
