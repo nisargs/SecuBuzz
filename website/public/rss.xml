@@ -5,8 +5,89 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:49:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:48:51 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Important libgsf Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-libgsf-security-update-43a1adfc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-libgsf-security-update-43a1adfc</guid>
+      <description><![CDATA[Red Hat released a security update for the libgsf library in RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update fixes multiple vulnerabilities in libgsf, each with a CVSS base score listed in the CVE references, potentially enabling memory corruption or privilege escalation. Apply the update immediately; no additional workarounds are required.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:36:18 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105917">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important libfontenc Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-libfontenc-security-updat-bb0c4c5c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-libfontenc-security-updat-bb0c4c5c</guid>
+      <description><![CDATA[Red Hat released a security update for the libfontenc library in RHEL 10. The update addresses critical vulnerabilities identified in libfontenc, each with a CVSS base score available via the CVE references, which could allow memory corruption or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are needed.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:28:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105915">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>React2Keys Steals 50,000 Credentials via React2Shell</title>
+      <link>https://secubuzz.com/news/react2keys-steals-50-000-credentials-via-react2she-5180f5c7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/react2keys-steals-50-000-credentials-via-react2she-5180f5c7</guid>
+      <description><![CDATA[The React2Keys campaign leveraged the React2Shell vulnerability to steal 50,000 high-value credentials from over 400 organizations. Attackers validated and stockpiled the credentials, enabling potential lateral movement and targeted phishing across the victim network. Security teams should apply the vendor-issued patch for React2Shell, enforce multi-factor authentication, and monitor for credential reuse.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:22:16 GMT</pubDate>
+      <source url="https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Boomi Autopilot Maps Enterprise Data Flows with AI</title>
+      <link>https://secubuzz.com/news/boomi-autopilot-maps-enterprise-data-flows-with-ai-99211f00</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/boomi-autopilot-maps-enterprise-data-flows-with-ai-99211f00</guid>
+      <description><![CDATA[Boomi Autopilot introduces AI agents that map enterprise data flows, enabling automated discovery of vulnerabilities such as stale credentials. The agents operate within the expanded Boomi Data Control Plane, governing data usage and supporting human oversight, reducing unauthorized data access risk. Organizations can adopt Boomi Autopilot to accelerate modernization and AI growth, clearing project backlogs and optimizing integration estates.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:15:00 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>GitHub Copilot Adds Multiple AI Reviewers to Code</title>
+      <link>https://secubuzz.com/news/github-copilot-adds-multiple-ai-reviewers-to-code-21c0f3f3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-copilot-adds-multiple-ai-reviewers-to-code-21c0f3f3</guid>
+      <description><![CDATA[GitHub Copilot now runs several AI reviewers on a single code change, aggregating their findings into one consolidated review. Each reviewer operates independently, allowing distinct models to detect bugs that others might miss, and supports multiple providers for broader coverage. The update introduces Lite, Balanced, and Max tiers, with the Max tier offering the most thorough analysis for enterprise teams.]]></description>
+      <pubDate>Tue, 01 Dec 2026 11:03:12 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>WP Rocket Vulnerability Exploited After Patch</title>
+      <link>https://secubuzz.com/news/wp-rocket-vulnerability-exploited-after-patch-0f3de2d8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wp-rocket-vulnerability-exploited-after-patch-0f3de2d8</guid>
+      <description><![CDATA[A critical WP Rocket plugin flaw enabled unauthenticated code execution via insufficient payload download validation. CVE-2026-125812 was patched publicly but remained exploitable for days, allowing attackers to download malicious payloads without authentication. Site owners should confirm the latest WP Rocket update is installed and disable the vulnerable feature until a full patch is applied.]]></description>
+      <pubDate>Tue, 01 Dec 2026 10:59:57 GMT</pubDate>
+      <source url="https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Turnitin Breach Exposes User Names and Emails</title>
+      <link>https://secubuzz.com/news/turnitin-breach-exposes-user-names-and-emails-1467f6ce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/turnitin-breach-exposes-user-names-and-emails-1467f6ce</guid>
+      <description><![CDATA[Turnitin said attackers exploited software flaws to access systems supporting four academic integrity products from Oct 1 to Nov 23, 2026. The breach may have exposed user names and email addresses, but no data exfiltration beyond the affected systems has been confirmed. Turnitin has applied remediation and advises users to monitor activity and change credentials as a precaution.]]></description>
+      <pubDate>Tue, 01 Dec 2026 10:50:12 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-exploit-turnitin-flaws/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>CISA Warns of AI-Powered Attacks on Federal Agencies</title>
+      <link>https://secubuzz.com/news/cisa-warns-of-ai-powered-attacks-on-federal-agenci-19302884</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-warns-of-ai-powered-attacks-on-federal-agenci-19302884</guid>
+      <description><![CDATA[CISA warned that attackers are using AI tools to target federal agencies' networks. AI-driven techniques accelerate reconnaissance, exploit vulnerabilities, and facilitate credential theft, expanding the attack surface for critical infrastructure. CISA recommends implementing AI-aware monitoring, enforcing strict access controls, and updating security configurations to mitigate emerging threats in the near term.]]></description>
+      <pubDate>Tue, 01 Dec 2026 10:47:28 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
+      <link>https://secubuzz.com/news/artex-ai-hacking-tool-used-by-cybercriminals-can-b-e04d3d76</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artex-ai-hacking-tool-used-by-cybercriminals-can-b-e04d3d76</guid>
+      <description><![CDATA[ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.]]></description>
+      <pubDate>Tue, 01 Dec 2026 10:23:27 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>TZRat Android malware turns on developer mode to spy on screens</title>
       <link>https://secubuzz.com/news/tzrat-android-malware-turns-on-developer-mode-to-s-a3b8c88d</link>
@@ -24,6 +105,15 @@
       <pubDate>Tue, 01 Dec 2026 09:54:38 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:105880">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Protopterus Spyware Targets Azerbaijani Political Prisoner Families</title>
+      <link>https://secubuzz.com/news/protopterus-spyware-targets-azerbaijani-political-ebd1ed00</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/protopterus-spyware-targets-azerbaijani-political-ebd1ed00</guid>
+      <description><![CDATA[A new Windows spyware family, Protopterus, targets families of Azerbaijani political prisoners via spear-phishing emails. Access Now, Citizen Lab, and Qurium’s DIE Project traced the campaign to social-engineering delivery of persistent monitoring tools. Defenders should block malicious domains, enforce email filtering, and train users to avoid unknown attachments and links.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:37:01 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html">The Hacker News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Chromium V8 Type Confusion CVE-2026-87564</title>
@@ -95,6 +185,15 @@
       <description><![CDATA[Microsoft revamped its Azure and Identity bug bounty programs, moving Entra ID into the Identity program and revising reward criteria for cloud and sign-in flaws. The Microsoft Identity Bounty Program lists awards up to $100,000 for select critical findings, not a guaranteed Azure payout. Security researchers should review the updated scope and submission requirements before reporting vulnerabilities.]]></description>
       <pubDate>Tue, 01 Dec 2026 08:58:52 GMT</pubDate>
       <source url="https://cybersecuritynews.com/microsoft-revamps-entra-id-bug-bounty/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>FBI Initiates 90-Day Countershift Campaign Against AI Cyberattacks</title>
+      <link>https://secubuzz.com/news/fbi-initiates-90-day-countershift-campaign-against-5fecd750</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fbi-initiates-90-day-countershift-campaign-against-5fecd750</guid>
+      <description><![CDATA[The FBI launched Countershift, a 90-day campaign targeting AI-driven cyberattacks, credential theft, and identity fraud across businesses, utilities, and local governments. The initiative tackles the rapid rise of AI-assisted phishing and credential harvesting that exploit social engineering and automated credential stuffing. Organizations should adopt the campaign’s guidance, including multi-factor authentication, AI-based threat detection, and rapid incident response planning.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:54:52 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -194,6 +293,15 @@
       <description><![CDATA[Microsoft disclosed an intrusion in which an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault, according to Microsoft Threat Intelligence.]]></description>
       <pubDate>Tue, 01 Dec 2026 06:30:17 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Canada’s Export Permit System Breached in AI-Assisted Attack</title>
+      <link>https://secubuzz.com/news/canada-s-export-permit-system-breached-in-ai-assis-f637c29b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/canada-s-export-permit-system-breached-in-ai-assis-f637c29b</guid>
+      <description><![CDATA[Hackers accessed Canada’s New Export Controls Online (NEXCOL) system, breaching the export permit database during a suspected AI-assisted attack. The intrusion, detected amid weeks of unauthorized activity on federal networks, indicates attackers leveraged automated tools to compromise authentication mechanisms. Global Affairs Canada removed NEXCOL from service, applied security patches, and restored the platform after a thorough forensic review.]]></description>
+      <pubDate>Tue, 01 Dec 2026 06:26:48 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html">The Hacker News</source>
       <category>Breach</category>
     </item>
     <item>
@@ -347,114 +455,6 @@
       <description><![CDATA[A buffer overflow flaw in Ubuntu’s ICU genrb utility can be triggered by malicious resource bundle files. The flaw stems from improper handling of fixed-size buffers during parsing, potentially causing stack corruption or denial of service. Ubuntu recommends compiling ICU with default safety options or applying the latest security update to mitigate the overflow risk.]]></description>
       <pubDate>Tue, 01 Dec 2026 03:27:57 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9210-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates GIMP 2.8 for Security</title>
-      <link>https://secubuzz.com/news/red-hat-updates-gimp-2-8-for-security-d8bc3d17</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gimp-2-8-for-security-d8bc3d17</guid>
-      <description><![CDATA[A security update for the gimp:2.8 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities that could allow attackers to exploit the application. The advisory lists CVSS base scores for each flaw, but no CVE identifiers are provided. Red Hat recommends installing the update immediately; no workarounds are required.]]></description>
-      <pubDate>Tue, 01 Dec 2026 03:24:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104789">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates json-glib for Security</title>
-      <link>https://secubuzz.com/news/red-hat-updates-json-glib-for-security-18ed0d63</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-json-glib-for-security-18ed0d63</guid>
-      <description><![CDATA[Red Hat released a security update for the json-glib library on Enterprise Linux 8 to fix multiple vulnerabilities that could allow attackers to compromise the application. The advisory provides CVSS base scores for each flaw, but no CVE identifiers are listed. Install the json-glib update immediately; no additional workarounds are necessary.]]></description>
-      <pubDate>Tue, 01 Dec 2026 03:23:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104790">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple App Store Spyware Steals WhatsApp Chats, Records Audio</title>
-      <link>https://secubuzz.com/news/apple-app-store-spyware-steals-whatsapp-chats-reco-2e9982f6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-app-store-spyware-steals-whatsapp-chats-reco-2e9982f6</guid>
-      <description><![CDATA[A malicious iPhone app named MySupport, listed in Apple’s App Store for six months, acted as spyware, recording audio, tracking location, and accessing contacts. It captured WhatsApp chats and communications, constituting a data-theft threat without exploiting a known vulnerability. Apple removed the app; security teams should verify permissions, enforce least-privilege policies, and monitor for unauthorized microphone or location use.]]></description>
-      <pubDate>Tue, 01 Dec 2026 03:22:31 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/spyware-hid-in-apples-app-store/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Claude AI Discovers Theoretical Quantum Attack on ML-KEM, ML-DSA</title>
-      <link>https://secubuzz.com/news/claude-ai-discovers-theoretical-quantum-attack-on-10dcd635</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/claude-ai-discovers-theoretical-quantum-attack-on-10dcd635</guid>
-      <description><![CDATA[Anthropic’s Claude models uncovered a quantum algorithm that, in theory, can solve the math behind ML-KEM and ML-DSA faster as key sizes grow. These schemes are NIST post-quantum standards, yet 21 cryptographers assessed the results and found no practical exploitation path. No patch is required now; teams should watch for future proof-of-concept releases but the attack remains theoretical.]]></description>
-      <pubDate>Tue, 01 Dec 2026 02:29:47 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Released for Dec 1, 2026</title>
-      <link>https://secubuzz.com/news/isc-stormcast-released-for-dec-1-2026-8b2376fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-released-for-dec-1-2026-8b2376fd</guid>
-      <description><![CDATA[The SANS Internet Storm Center published its weekly Stormcast briefing for Tuesday, December 1, 2026. The briefing summarizes global threat activity, emerging tactics, and notable incidents, providing analysts with contextual insights and trend analysis. No security patches or vulnerability disclosures are included; the release serves as a general threat intelligence update.]]></description>
-      <pubDate>Tue, 01 Dec 2026 02:00:02 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33560">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Anthropic Adds Claude Security Scans to GitHub PRs</title>
-      <link>https://secubuzz.com/news/anthropic-adds-claude-security-scans-to-github-prs-2d6d0a01</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-adds-claude-security-scans-to-github-prs-2d6d0a01</guid>
-      <description><![CDATA[Anthropic expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before merge. The GitHub Actions integration reviews proposed code changes, posts findings with fixes, and can block merges when severity thresholds are met. Developers can use the tool to detect issues early, but no patch or vulnerability is disclosed.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:57:54 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/claude-security-scans-to-github/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Updates Node.js 24 on RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-updates-node-js-24-on-rhel-8-cfe114df</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-node-js-24-on-rhel-8-cfe114df</guid>
-      <description><![CDATA[Red Hat issued an important security, bug fix, and enhancement update for the nodejs:24 module on Red Hat Enterprise Linux 8. The advisory assigns an Important security impact and points to CVE references, but it provides no CVSS score or evidence of active exploitation. Security teams should update Node.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:39:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104741">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104736: Moderate: python3.9 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3</guid>
-      <description><![CDATA[An update for python3.9 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:36:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104736">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104781: Important: frr security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104781-important-frr-security-update-156dd0b2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104781-important-frr-security-update-156dd0b2</guid>
-      <description><![CDATA[An update for frr is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:36:42 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104781">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Patches Xwayland on RHEL 10</title>
-      <link>https://secubuzz.com/news/red-hat-patches-xwayland-on-rhel-10-5abe9255</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-xwayland-on-rhel-10-5abe9255</guid>
-      <description><![CDATA[Red Hat released an important security update for xorg-x11-server-Xwayland on Red Hat Enterprise Linux 10 to address vulnerabilities in the X Wayland server. The advisory rates the update as Important and references CVE identifiers, but it does not disclose a CVSS score or confirm active exploitation in the wild.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:35:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104765">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important frr10 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-frr10-security-update-5237f5d3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-frr10-security-update-5237f5d3</guid>
-      <description><![CDATA[Red Hat released an Important frr10 security update for RHEL 9.8 Extended Update Support. The advisory provides CVSS severity ratings through referenced CVE links but does not name a specific vulnerability or confirm active exploitation. Administrators should apply the updated frr10 packages through Red Hat channels and review the referenced CVE details for exposure assessment.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:32:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104797">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Moderate Clevis Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-moderate-clevis-security-update-9211f3ca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-clevis-security-update-9211f3ca</guid>
-      <description><![CDATA[Red Hat released a security update for the clevis component in Red Hat Enterprise Linux 8.6 Extended Update Support. The update addresses a moderate-severity vulnerability, rated by Red Hat Product Security as Moderate; CVSS base scores are provided via CVE links in the references. Administrators should apply the clevis update through the standard RHEL update channels to mitigate the vulnerability.]]></description>
-      <pubDate>Tue, 01 Dec 2026 01:27:33 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104729">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

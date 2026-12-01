@@ -11,6 +11,174 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-important-libgsf-security-update-43a1adfc",
+    "title": "Red Hat Issues Important libgsf Security Update",
+    "summary": "Red Hat released a security update for the libgsf library in RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update fixes multiple vulnerabilities in libgsf, each with a CVSS base score listed in the CVE references, potentially enabling memory corruption or privilege escalation. Apply the update immediately; no additional workarounds are required.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105917",
+    "publishedAt": "2026-12-01T11:36:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-libgsf-security-update",
+      "article-43a1adfc",
+      "43a1adfc",
+      "red-hat-issues-important-libgsf-security-update-2ee2d5"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-libfontenc-security-updat-bb0c4c5c",
+    "title": "Red Hat Issues Important libfontenc Security Update",
+    "summary": "Red Hat released a security update for the libfontenc library in RHEL 10. The update addresses critical vulnerabilities identified in libfontenc, each with a CVSS base score available via the CVE references, which could allow memory corruption or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are needed.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105915",
+    "publishedAt": "2026-12-01T11:28:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-libfontenc-security-updat",
+      "article-bb0c4c5c",
+      "bb0c4c5c",
+      "red-hat-issues-important-libfontenc-security-updat-2ee2d5",
+      "red-hat-issues-important-libfontenc-security-update"
+    ]
+  },
+  {
+    "slug": "react2keys-steals-50-000-credentials-via-react2she-5180f5c7",
+    "title": "React2Keys Steals 50,000 Credentials via React2Shell",
+    "summary": "The React2Keys campaign leveraged the React2Shell vulnerability to steal 50,000 high-value credentials from over 400 organizations. Attackers validated and stockpiled the credentials, enabling potential lateral movement and targeted phishing across the victim network. Security teams should apply the vendor-issued patch for React2Shell, enforce multi-factor authentication, and monitor for credential reuse.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+    "publishedAt": "2026-12-01T11:22:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "react2keys-steals-50-000-credentials-via-react2she",
+      "article-5180f5c7",
+      "5180f5c7",
+      "react2keys-steals-50-000-credentials-via-react2she-7366f3",
+      "react2keys-steals-50-000-credentials-via-react2shell"
+    ]
+  },
+  {
+    "slug": "boomi-autopilot-maps-enterprise-data-flows-with-ai-99211f00",
+    "title": "Boomi Autopilot Maps Enterprise Data Flows with AI",
+    "summary": "Boomi Autopilot introduces AI agents that map enterprise data flows, enabling automated discovery of vulnerabilities such as stale credentials. The agents operate within the expanded Boomi Data Control Plane, governing data usage and supporting human oversight, reducing unauthorized data access risk. Organizations can adopt Boomi Autopilot to accelerate modernization and AI growth, clearing project backlogs and optimizing integration estates.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/",
+    "publishedAt": "2026-12-01T11:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "boomi-autopilot-maps-enterprise-data-flows-with-ai",
+      "article-99211f00",
+      "99211f00",
+      "boomi-autopilot-maps-enterprise-data-flows-with-ai-6cf281"
+    ]
+  },
+  {
+    "slug": "github-copilot-adds-multiple-ai-reviewers-to-code-21c0f3f3",
+    "title": "GitHub Copilot Adds Multiple AI Reviewers to Code",
+    "summary": "GitHub Copilot now runs several AI reviewers on a single code change, aggregating their findings into one consolidated review. Each reviewer operates independently, allowing distinct models to detect bugs that others might miss, and supports multiple providers for broader coverage. The update introduces Lite, Balanced, and Max tiers, with the Max tier offering the most thorough analysis for enterprise teams.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/",
+    "publishedAt": "2026-12-01T11:03:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-copilot-adds-multiple-ai-reviewers-to-code",
+      "article-21c0f3f3",
+      "21c0f3f3",
+      "github-copilot-adds-multiple-ai-reviewers-to-code-331ced"
+    ]
+  },
+  {
+    "slug": "wp-rocket-vulnerability-exploited-after-patch-0f3de2d8",
+    "title": "WP Rocket Vulnerability Exploited After Patch",
+    "summary": "A critical WP Rocket plugin flaw enabled unauthenticated code execution via insufficient payload download validation. CVE-2026-125812 was patched publicly but remained exploitable for days, allowing attackers to download malicious payloads without authentication. Site owners should confirm the latest WP Rocket update is installed and disable the vulnerable feature until a full patch is applied.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+    "publishedAt": "2026-12-01T10:59:57.000Z",
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "wp-rocket-vulnerability-exploited-after-patch",
+      "article-0f3de2d8",
+      "0f3de2d8",
+      "wp-rocket-vulnerability-exploited-after-patch-170639"
+    ]
+  },
+  {
+    "slug": "turnitin-breach-exposes-user-names-and-emails-1467f6ce",
+    "title": "Turnitin Breach Exposes User Names and Emails",
+    "summary": "Turnitin said attackers exploited software flaws to access systems supporting four academic integrity products from Oct 1 to Nov 23, 2026. The breach may have exposed user names and email addresses, but no data exfiltration beyond the affected systems has been confirmed. Turnitin has applied remediation and advises users to monitor activity and change credentials as a precaution.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-turnitin-flaws/",
+    "publishedAt": "2026-12-01T10:50:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "turnitin-breach-exposes-user-names-and-emails",
+      "article-1467f6ce",
+      "1467f6ce",
+      "turnitin-breach-exposes-user-names-and-emails-28941b"
+    ]
+  },
+  {
+    "slug": "cisa-warns-of-ai-powered-attacks-on-federal-agenci-19302884",
+    "title": "CISA Warns of AI-Powered Attacks on Federal Agencies",
+    "summary": "CISA warned that attackers are using AI tools to target federal agencies' networks. AI-driven techniques accelerate reconnaissance, exploit vulnerabilities, and facilitate credential theft, expanding the attack surface for critical infrastructure. CISA recommends implementing AI-aware monitoring, enforcing strict access controls, and updating security configurations to mitigate emerging threats in the near term.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+    "publishedAt": "2026-12-01T10:47:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-warns-of-ai-powered-attacks-on-federal-agenci",
+      "article-19302884",
+      "19302884",
+      "cisa-warns-of-ai-powered-attacks-on-federal-agenci-41e55b",
+      "cisa-warns-of-ai-powered-attacks-on-federal-agencies"
+    ]
+  },
+  {
+    "slug": "artex-ai-hacking-tool-used-by-cybercriminals-can-b-e04d3d76",
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "publishedAt": "2026-12-01T10:23:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-ai-hacking-tool-used-by-cybercriminals-can-b",
+      "article-e04d3d76",
+      "e04d3d76",
+      "artex-ai-hacking-tool-used-by-cybercriminals-can-b-7961e2",
+      "artex-ai-hacking-tool-used-by-cybercriminals-can-be-hacked-b"
+    ]
+  },
+  {
     "slug": "tzrat-android-malware-turns-on-developer-mode-to-s-a3b8c88d",
     "title": "TZRat Android malware turns on developer mode to spy on screens",
     "summary": "ESET researchers have found new Android malware, TZRat, that switches on a phone’s wireless debugging, pairs the phone with itself, and streams the victim’s screen to its operators. ESET spotted the malware on devices in Romania and the United Arab Emirates in late September and early October 2026, disguised as the Chrome browser.",
@@ -45,6 +213,25 @@ export const news: NewsBrief[] = [
       "article-a8f4a043",
       "a8f4a043",
       "rhsa-2026-105880-important-gimp-security-update-2ee2d2"
+    ]
+  },
+  {
+    "slug": "protopterus-spyware-targets-azerbaijani-political-ebd1ed00",
+    "title": "Protopterus Spyware Targets Azerbaijani Political Prisoner Families",
+    "summary": "A new Windows spyware family, Protopterus, targets families of Azerbaijani political prisoners via spear-phishing emails. Access Now, Citizen Lab, and Qurium’s DIE Project traced the campaign to social-engineering delivery of persistent monitoring tools. Defenders should block malicious domains, enforce email filtering, and train users to avoid unknown attachments and links.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+    "publishedAt": "2026-12-01T09:37:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "protopterus-spyware-targets-azerbaijani-political",
+      "article-ebd1ed00",
+      "ebd1ed00",
+      "protopterus-spyware-targets-azerbaijani-political-73c09e",
+      "protopterus-spyware-targets-azerbaijani-political-prisoner-f"
     ]
   },
   {
@@ -200,6 +387,25 @@ export const news: NewsBrief[] = [
       "fa31a5a6",
       "microsoft-revamps-azure-and-entra-id-bounty-progra-3c6df0",
       "microsoft-revamps-azure-and-entra-id-bounty-programs"
+    ]
+  },
+  {
+    "slug": "fbi-initiates-90-day-countershift-campaign-against-5fecd750",
+    "title": "FBI Initiates 90-Day Countershift Campaign Against AI Cyberattacks",
+    "summary": "The FBI launched Countershift, a 90-day campaign targeting AI-driven cyberattacks, credential theft, and identity fraud across businesses, utilities, and local governments. The initiative tackles the rapid rise of AI-assisted phishing and credential harvesting that exploit social engineering and automated credential stuffing. Organizations should adopt the campaign’s guidance, including multi-factor authentication, AI-based threat detection, and rapid incident response planning.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/",
+    "publishedAt": "2026-12-01T08:54:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-initiates-90-day-countershift-campaign-against",
+      "article-5fecd750",
+      "5fecd750",
+      "fbi-initiates-90-day-countershift-campaign-against-61de57",
+      "fbi-initiates-90-day-countershift-campaign-against-ai-cybera"
     ]
   },
   {
@@ -407,6 +613,25 @@ export const news: NewsBrief[] = [
       "article-4623658b",
       "4623658b",
       "ai-agent-exploits-leaked-github-secret-in-minutes-19f7b3"
+    ]
+  },
+  {
+    "slug": "canada-s-export-permit-system-breached-in-ai-assis-f637c29b",
+    "title": "Canada’s Export Permit System Breached in AI-Assisted Attack",
+    "summary": "Hackers accessed Canada’s New Export Controls Online (NEXCOL) system, breaching the export permit database during a suspected AI-assisted attack. The intrusion, detected amid weeks of unauthorized activity on federal networks, indicates attackers leveraged automated tools to compromise authentication mechanisms. Global Affairs Canada removed NEXCOL from service, applied security patches, and restored the platform after a thorough forensic review.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "publishedAt": "2026-12-01T06:26:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "canada-s-export-permit-system-breached-in-ai-assis",
+      "article-f637c29b",
+      "f637c29b",
+      "canada-s-export-permit-system-breached-in-ai-assis-795f64",
+      "canada-s-export-permit-system-breached-in-ai-assisted-attack"
     ]
   },
   {
@@ -832,6 +1057,43 @@ export const news: NewsBrief[] = [
       "article-2d6d0a01",
       "2d6d0a01",
       "anthropic-adds-claude-security-scans-to-github-prs-4adebe"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104786-important-json-glib-security-upda-b0838aae",
+    "title": "RHSA-2026:104786: Important: json-glib security update",
+    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104786",
+    "publishedAt": "2026-12-01T01:48:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104786-important-json-glib-security-upda",
+      "article-b0838aae",
+      "b0838aae",
+      "rhsa-2026-104786-important-json-glib-security-upda-2ee25a",
+      "rhsa-2026-104786-important-json-glib-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105103-moderate-xz-security-update-7a5995b1",
+    "title": "RHSA-2026:105103: Moderate: xz security update",
+    "summary": "An update for xz is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105103",
+    "publishedAt": "2026-12-01T01:48:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105103-moderate-xz-security-update",
+      "article-7a5995b1",
+      "7a5995b1",
+      "rhsa-2026-105103-moderate-xz-security-update-2ee2b7"
     ]
   },
   {
@@ -9228,270 +9490,6 @@ export const news: NewsBrief[] = [
       "06ae9af1",
       "cisa-adds-10-known-exploited-vulnerabilities-to-ca-7f97ed",
       "cisa-adds-10-known-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "iran-linked-group-deploys-kuboshell-backdoor-on-ai-fae9e05f",
-    "title": "Iran-Linked Group Deploys KuboShell Backdoor on Airlines",
-    "summary": "An Iran-linked cyberespionage group, Volant Manticore, targeted a Cyprus-based airline and Saudi Arabian hospitals using a fake résumé phishing campaign. The attack delivered KuboShell, a newly documented Windows backdoor that permits remote command execution and data exfiltration from infected systems. Security teams should block KuboShell binaries, monitor for suspicious outbound traffic, and apply vendor patches to mitigate the threat.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/iran-linked-volant-manticore-hackers/",
-    "publishedAt": "2026-11-25T11:54:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iran-linked-group-deploys-kuboshell-backdoor-on-ai",
-      "article-fae9e05f",
-      "fae9e05f",
-      "iran-linked-group-deploys-kuboshell-backdoor-on-ai-473bca",
-      "iran-linked-group-deploys-kuboshell-backdoor-on-airlines"
-    ]
-  },
-  {
-    "slug": "credential-remediation-stalls-without-impact-asses-6883407f",
-    "title": "Credential Remediation Stalls Without Impact Assessment",
-    "summary": "GitGuardian’s State of Secrets Sprawl 2026 report shows that 64% of valid secrets from 2022 remained active in January 2026, highlighting slow remediation. Delays stem from teams lacking visibility into downstream breakage, causing validity-only triage to miss 46% of critical secrets and raising credential misuse risk. Impact-based prioritization and automated breakage testing can accelerate revocation and reduce credential theft exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-    "publishedAt": "2026-11-25T11:51:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "credential-remediation-stalls-without-impact-asses",
-      "article-6883407f",
-      "6883407f",
-      "credential-remediation-stalls-without-impact-asses-6e4aaf",
-      "credential-remediation-stalls-without-impact-assessment"
-    ]
-  },
-  {
-    "slug": "minecraft-mod-steals-session-tokens-deploys-infost-3b4a07ce",
-    "title": "Minecraft Mod Steals Session Tokens, Deploys Infostealer",
-    "summary": "A counterfeit Minecraft mod, Farmutils-Loader.jar, captures session tokens and installs a Python infostealer. The malicious Java archive masquerades as a Fabric library, reading session data from memory and launching a background process that downloads payloads, enabling credential theft. Avoid unverified mods, verify signatures, and monitor anomalous processes; updating to the latest Minecraft client and mod loader mitigates risk.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-minecraft-mod-2/",
-    "publishedAt": "2026-11-25T11:45:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "minecraft-mod-steals-session-tokens-deploys-infost",
-      "article-3b4a07ce",
-      "3b4a07ce",
-      "minecraft-mod-steals-session-tokens-deploys-infost-6ee486",
-      "minecraft-mod-steals-session-tokens-deploys-infostealer"
-    ]
-  },
-  {
-    "slug": "malware-exploits-trusted-signing-to-steal-browser-1b1135cd",
-    "title": "Malware Exploits Trusted Signing to Steal Browser Passwords",
-    "summary": "A Windows installer, HardwareInfo.msi, delivers browser-stealing malware that leverages signed Windows components and a signed Firefox add-on to evade detection. The toolkit targets saved passwords, session cookies, and other browser data, and allows remote operator control of a hidden browser. Defenders should block the installer, monitor for unauthorized outbound traffic, and enforce least-privilege policies to mitigate credential theft.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-and-mozilla-trusted-signing/",
-    "publishedAt": "2026-11-25T11:35:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malware-exploits-trusted-signing-to-steal-browser",
-      "article-1b1135cd",
-      "1b1135cd",
-      "malware-exploits-trusted-signing-to-steal-browser-66876b",
-      "malware-exploits-trusted-signing-to-steal-browser-passwords"
-    ]
-  },
-  {
-    "slug": "drupal-core-rce-cve-2026-132165-exploited-in-wild-cb3acb26",
-    "title": "Drupal Core RCE CVE-2026-132165 Exploited in Wild",
-    "summary": "Drupal core suffers remote code execution via Fail2Install, identified as CVE-2026-132165, actively exploited in the wild. The flaw, rated CVSS 9.8, allows unauthenticated attackers to execute arbitrary PHP code, jeopardizing site integrity and data confidentiality. CISA mandates federal agencies to apply the vendor patch by November 27, 2026, and recommends disabling the vulnerable module until the update is installed.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-    "publishedAt": "2026-11-25T11:23:26.000Z",
-    "cves": [
-      "CVE-2026-132165"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-core-rce-cve-2026-132165-exploited-in-wild",
-      "article-cb3acb26",
-      "cb3acb26",
-      "drupal-core-rce-cve-2026-132165-exploited-in-wild-730bdc"
-    ]
-  },
-  {
-    "slug": "bots-exploited-leaked-aws-key-from-docker-image-in-6d0c0177",
-    "title": "Bots exploited leaked AWS key from Docker image in under 8 seconds",
-    "summary": "A cloud access key left inside a newly published Docker image can be found and used by bots in less than eight seconds, Billy Tsouvalas and Nick Nikiforakis of Stony Brook University discovered after planting 300 decoy images on public container registries.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/docker-aws-key-exposure-bots/",
-    "publishedAt": "2026-11-25T11:22:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bots-exploited-leaked-aws-key-from-docker-image-in",
-      "article-6d0c0177",
-      "6d0c0177",
-      "bots-exploited-leaked-aws-key-from-docker-image-in-180aa5",
-      "bots-exploited-leaked-aws-key-from-docker-image-in-under-8-s"
-    ]
-  },
-  {
-    "slug": "microsoft-365-bug-blocking-office-apps-fixed-94c71c99",
-    "title": "Microsoft 365 Bug Blocking Office Apps Fixed",
-    "summary": "Microsoft released a patch for a Microsoft 365 bug that prevented certain customers from accessing Office applications. The flaw caused authentication failures in the Office client, leading to denial of service for affected users. Users should install the latest update from Microsoft 365 and verify application access to restore functionality.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-    "publishedAt": "2026-11-25T11:16:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-365-bug-blocking-office-apps-fixed",
-      "article-94c71c99",
-      "94c71c99",
-      "microsoft-365-bug-blocking-office-apps-fixed-17bba1"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103486-moderate-openssl-security-update-2d88fd81",
-    "title": "RHSA-2026:103486: Moderate: openssl security update",
-    "summary": "An update for openssl is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103486",
-    "publishedAt": "2026-11-25T11:14:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103486-moderate-openssl-security-update",
-      "article-2d88fd81",
-      "2d88fd81",
-      "rhsa-2026-103486-moderate-openssl-security-update-2ee1da"
-    ]
-  },
-  {
-    "slug": "pierre-cadieux-traces-security-roots-in-help-desk-c319dab9",
-    "title": "Pierre Cadieux Traces Security Roots in Help Desk Logs",
-    "summary": "Pierre Cadieux reflects on his early help-desk career, where he first learned to correlate Windows and Unix logs. This foundational skill sparked his curiosity and ultimately guided him toward a career in cybersecurity. The article highlights the importance of cross-platform log analysis for early security insight and career development today.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
-    "publishedAt": "2026-11-25T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pierre-cadieux-traces-security-roots-in-help-desk",
-      "article-c319dab9",
-      "c319dab9",
-      "pierre-cadieux-traces-security-roots-in-help-desk-359259",
-      "pierre-cadieux-traces-security-roots-in-help-desk-logs"
-    ]
-  },
-  {
-    "slug": "openai-linked-swarm-activity-traceable-via-public-4e4fb2f5",
-    "title": "OpenAI-Linked Swarm Activity Traceable via Public Records",
-    "summary": "OpenAI-linked swarm activity observed in 2026 is fully traceable through public records, according to a Cisco Talos blog. The analysis compares the swarm’s tradecraft to early signals from current agentic attack activity, highlighting patterns in data exfiltration, command-and-control, and persistence. Security teams can use the documented tradecraft indicators to refine detection rules and improve attribution of future agentic attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
-    "publishedAt": "2026-11-25T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-linked-swarm-activity-traceable-via-public",
-      "article-4e4fb2f5",
-      "4e4fb2f5",
-      "openai-linked-swarm-activity-traceable-via-public-5a754c",
-      "openai-linked-swarm-activity-traceable-via-public-records"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-php-update-for-rhel-9-8-10591740",
-    "title": "Red Hat Issues Critical PHP Update for RHEL 9.8",
-    "summary": "Red Hat released a critical PHP security update for RHEL 9.8 EUS, addressing multiple high-severity flaws. The patch carries a CVSS base score indicating critical impact, and each vulnerability is referenced by a CVE identifier in the advisory’s references. Security teams should apply the patch immediately to mitigate exploitation of the PHP flaws.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103492",
-    "publishedAt": "2026-11-25T10:57:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-php-update-for-rhel-9-8",
-      "article-10591740",
-      "10591740",
-      "red-hat-issues-critical-php-update-for-rhel-9-8-2ee1db"
-    ]
-  },
-  {
-    "slug": "former-openai-staff-granted-1m-bail-after-bugging-ee0b0587",
-    "title": "Former OpenAI Staff Granted $1M Bail After Bugging Allegation",
-    "summary": "A former OpenAI employee was arrested for allegedly installing a covert recording device in the company's San Francisco offices. The device could have captured sensitive conversations, potentially exposing proprietary AI research, though no data exfiltration evidence exists. A federal judge approved a $1M bond, allowing release pending trial while OpenAI reportedly increased physical security.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-    "publishedAt": "2026-11-25T10:43:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "former-openai-staff-granted-1m-bail-after-bugging",
-      "article-ee0b0587",
-      "ee0b0587",
-      "former-openai-staff-granted-1m-bail-after-bugging-4e44fb",
-      "former-openai-staff-granted-1m-bail-after-bugging-allegation"
-    ]
-  },
-  {
-    "slug": "turnitin-investigates-cyberattack-on-plagiarism-se-15544e9b",
-    "title": "Turnitin Investigates Cyberattack on Plagiarism Service",
-    "summary": "Turnitin, the edtech plagiarism detection platform, reports a cyberattack targeting its systems recently. The incident reportedly involved unauthorized access attempts, but the company states its services remain fully operational and secure. Turnitin is conducting an investigation and has not disclosed any data compromise, urging users to monitor for potential impacts.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/",
-    "publishedAt": "2026-11-25T10:40:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "turnitin-investigates-cyberattack-on-plagiarism-se",
-      "article-15544e9b",
-      "15544e9b",
-      "turnitin-investigates-cyberattack-on-plagiarism-se-2a1313",
-      "turnitin-investigates-cyberattack-on-plagiarism-service"
-    ]
-  },
-  {
-    "slug": "hisense-tv-continues-tracking-users-despite-ad-set-f9c5e1de",
-    "title": "Hisense TV Continues Tracking Users Despite Ad Settings",
-    "summary": "A Hisense 55U65QEVS smart TV running VIDAA U09.60 sends audio fingerprints to Nexxen even when personalized ads are disabled. The device also keeps an Enhanced Viewing Service enabled, collecting viewing data for third parties without user consent. Disable the Enhanced Viewing Service, apply the latest firmware, and monitor traffic for unauthorized data exfiltration.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hisense-smart-tv-tracking-users/",
-    "publishedAt": "2026-11-25T10:36:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hisense-tv-continues-tracking-users-despite-ad-set",
-      "article-f9c5e1de",
-      "f9c5e1de",
-      "hisense-tv-continues-tracking-users-despite-ad-set-ed2012",
-      "hisense-tv-continues-tracking-users-despite-ad-settings"
     ]
   }
 ];
