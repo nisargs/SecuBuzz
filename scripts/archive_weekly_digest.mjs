@@ -140,18 +140,30 @@ function cleanFlawDescription(desc = '') {
 
   let impact = 'gain unauthorized access or execute arbitrary commands';
   const toMatch = clean.match(/\bto\s+((?:execute|take over|exploit|read|write|bypass|gain|cause|obtain|access|discover|run|inject|modify|escalate|overwrite|delete|crash|hijack|perform|leak|exfiltrate|impersonate|conduct|compromise|disrupt|view|elevate|control)\b[^.]+)/i);
-  const allowMatch = clean.match(/\ballow\s+(?:an?\s+)?(?:unauthenticated\s+|remote\s+|local\s+|authenticated\s+)*((?:administrative\s+access|arbitrary\s+code\s+execution|remote\s+code\s+execution|privilege\s+escalation|denial\s+of\s+service|root\s+access|full\s+control)[^.]+)/i);
+  const allowForMatch = clean.match(/\ballow\s+(?:for\s+)?(?:an?\s+)?(?:unauthenticated\s+|remote\s+|local\s+|authenticated\s+)*((?:administrative\s+access|arbitrary\s+code\s+execution|remote\s+code\s+execution|privilege\s+escalation|denial\s+of\s+service|root\s+access|full\s+control|authentication\s+bypass|unintended\s+modification)[^.]*)/i);
 
   if (toMatch && toMatch[1]) {
     impact = toMatch[1].trim();
-  } else if (allowMatch && allowMatch[1]) {
-    impact = 'gain ' + allowMatch[1].trim();
+  } else if (allowForMatch && allowForMatch[1]) {
+    const rawTarget = allowForMatch[1].trim();
+    if (/^authentication\s+bypass/i.test(rawTarget)) {
+      impact = 'bypass authentication';
+    } else if (/^(?:remote\s+code\s+execution|arbitrary\s+code\s+execution)/i.test(rawTarget)) {
+      impact = 'execute arbitrary code on affected systems';
+    } else if (/^unintended\s+modification\s+of\s+/i.test(rawTarget)) {
+      impact = rawTarget.replace(/^unintended\s+modification\s+of\s+/i, 'modify ');
+    } else {
+      impact = 'gain ' + rawTarget;
+    }
   } else {
     const fallbackMatch = clean.match(/(?:which|that)?\s*(?:could|may|can)?\s*allow\s+(?:an?\s+)?(?:unauthenticated\s+)?(?:remote\s+)?(?:admin(?:istrator)?\s+)?(?:attackers?|users?|administrators?|admin)?\s*(?:to\s+)?([^.]+)/i);
     if (fallbackMatch && fallbackMatch[1]) {
       impact = fallbackMatch[1].trim().replace(/^[a-z]\s+to\s+/i, '').replace(/^to\s+/i, '');
     }
   }
+
+  // Ensure impact never starts with prepositions
+  impact = impact.replace(/^(?:for|to|of|with|in|by)\s+/i, '');
 
   // Strip trailing "due to ..." explanations
   impact = impact.replace(/,\s*due\s+to\s+[^.]+$/i, '');

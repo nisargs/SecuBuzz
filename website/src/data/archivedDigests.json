@@ -714,7 +714,7 @@
           "product": "OpenSSH",
           "vendorProduct": "OpenBSD OpenSSH",
           "vulnType": "unexpected status code or return value vulnerability",
-          "flawImpact": "unexpected status code or return value vulnerability allowing attackers to for authentication bypass",
+          "flawImpact": "unexpected status code or return value vulnerability allowing attackers to bypass authentication",
           "dueDate": "2026-11-12",
           "isOverdue": true,
           "ransomware": false
@@ -1300,7 +1300,7 @@
           "product": "Kernel",
           "vendorProduct": "Linux Kernel",
           "vulnType": "missing initialization of a variable vulnerability",
-          "flawImpact": "missing initialization of a variable vulnerability allowing attackers to for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer",
+          "flawImpact": "missing initialization of a variable vulnerability allowing attackers to modify page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing",
           "dueDate": "2026-10-31",
           "isOverdue": true,
           "ransomware": false
@@ -2278,7 +2278,7 @@
           "product": "Docs",
           "vendorProduct": "ONLYOFFICE Docs",
           "vulnType": "path traversal vulnerability",
-          "flawImpact": "path traversal vulnerability allowing attackers to for remote code execution",
+          "flawImpact": "path traversal vulnerability allowing attackers to execute arbitrary code on affected systems",
           "dueDate": "2026-10-11",
           "isOverdue": true,
           "ransomware": false
