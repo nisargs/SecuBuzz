@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:45:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:46:21 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:104736: Moderate: python3.9 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3</guid>
+      <description><![CDATA[An update for python3.9 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:36:48 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104736">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104781: Important: frr security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104781-important-frr-security-update-156dd0b2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104781-important-frr-security-update-156dd0b2</guid>
+      <description><![CDATA[An update for frr is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:36:42 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104781">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Firebird XDR Handling Bug Causes Crash</title>
+      <link>https://secubuzz.com/news/firebird-xdr-handling-bug-causes-crash-059c542e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/firebird-xdr-handling-bug-causes-crash-059c542e</guid>
+      <description><![CDATA[Firebird’s XDR message handling incorrectly processes certain client packets, leading to a NULL pointer dereference that can crash the database server. The flaw is a denial-of-service vulnerability; it requires an attacker to send malformed XDR data. Ubuntu recommends applying the provided patch that fixes XDR parsing, and suggests restarting Firebird to clear any corrupted state.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:35:53 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9277-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9274-1: Apache Log4j 2 vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9274-1-apache-log4j-2-vulnerabilities-9eafb858</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9274-1-apache-log4j-2-vulnerabilities-9eafb858</guid>
+      <description><![CDATA[It was discovered that Apache Log4j 2 was vulnerable to a remote code execution attack when configured to use a JDBC Appender with a JNDI LDAP data source URI. This issue only affected Ubuntu 16.04 LTS. (CVE-2021-44832) Hideki Okamoto and Guy Lederfein discovered that Apache Log4j 2 did not protect against infinite recursion in lookup evaluation.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:35:08 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9274-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>XMLTooling SSRF Vulnerability Discovered</title>
+      <link>https://secubuzz.com/news/xmltooling-ssrf-vulnerability-discovered-681b4e68</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/xmltooling-ssrf-vulnerability-discovered-681b4e68</guid>
+      <description><![CDATA[XMLTooling accepts malformed KeyInfo elements, enabling attackers to craft XML signatures that may trigger server-side request forgery. The flaw stems from inadequate validation of KeyInfo content, exposing internal services without authentication; no public exploit exists yet. Ubuntu advises installing the latest patch that corrects XMLTooling’s signature parsing, and recommends limiting outbound traffic from affected services.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:29:41 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9288-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues frr Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-frr-security-update-12eed99e</link>
@@ -96,6 +141,24 @@
       <pubDate>Mon, 30 Nov 2026 22:00:04 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/">Unit 42</source>
       <category>Nation State</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Update for python-dns Vulnerability</title>
+      <link>https://secubuzz.com/news/red-hat-issues-update-for-python-dns-vulnerability-8b261844</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-update-for-python-dns-vulnerability-8b261844</guid>
+      <description><![CDATA[A security flaw in the python-dns library used by Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Extended Update Support enables potential exploitation. Red Hat Product Security rates the issue as Important, with a CVSS base score available via referenced CVE links. The vendor has released an update; administrators should apply the patch to mitigate the vulnerability.]]></description>
+      <pubDate>Mon, 30 Nov 2026 21:57:09 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104752">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Update for perl-Net-DNS Vulnerability</title>
+      <link>https://secubuzz.com/news/red-hat-issues-update-for-perl-net-dns-vulnerabili-ee357a99</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-update-for-perl-net-dns-vulnerabili-ee357a99</guid>
+      <description><![CDATA[A security flaw in the perl-Net-DNS library used by Red Hat Enterprise Linux 8 enables potential exploitation. Red Hat Product Security rates the issue as Important, with a CVSS base score available through referenced CVE links. The vendor has issued an update; administrators should apply the patch immediately to eliminate the vulnerability.]]></description>
+      <pubDate>Mon, 30 Nov 2026 21:55:10 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104757">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues qt5-qtdeclarative Update for RHEL7 ELS</title>
@@ -392,69 +455,6 @@
       <description><![CDATA[GreedyRat has infected inexpensive Android TV boxes, covertly running multiple legitimate bandwidth-sharing apps to monetize owners’ internet traffic. Infected devices run six to eight programs from Pawns.app, Honeygain, and Repocket, routing traffic through home networks without user awareness. Security teams should monitor outbound traffic for anomalies and restrict bandwidth-sharing apps on IoT devices.]]></description>
       <pubDate>Mon, 30 Nov 2026 16:38:52 GMT</pubDate>
       <source url="https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Emacs Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-emacs-security-update-17c83957</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-emacs-security-update-17c83957</guid>
-      <description><![CDATA[Red Hat has released an Emacs security update for Red Enterprise Linux 9, addressing identified vulnerabilities. The update mitigates multiple flaws rated as Important, with CVSS base scores provided via CVE links in the advisory. Administrators should apply the update promptly to ensure protection against the disclosed vulnerabilities and maintain system integrity.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:32:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104974">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Expands SMS Verification After False Account Suspension</title>
-      <link>https://secubuzz.com/news/google-expands-sms-verification-after-false-accoun-a2fff035</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-expands-sms-verification-after-false-accoun-a2fff035</guid>
-      <description><![CDATA[Google reported that its automated security system mistakenly suspended user @itsnoahd, unrelated to its Gemini or Antigravity AI platforms. The company clarified the suspension was an error and announced an expanded SMS verification process for temporarily locked accounts. Affected users should verify their accounts via SMS and contact support if the lock persists, as no security breach was reported.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:30:26 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/google-confirms-account-suspension-error/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical Kernel Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-b99d869c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-b99d869c</guid>
-      <description><![CDATA[Red Hat issued a kernel security update for RHEL 9.8 Extended Update Support, addressing multiple critical vulnerabilities. The update carries a CVSS base score of 9.0-10.0 for each CVE referenced, indicating high exploitability and potential for remote code execution. Red Hat recommends applying the patch immediately and reviewing affected kernel modules; no work-around is available until the update is installed.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:23:59 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104951">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9222-1: rsync vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9222-1-rsync-vulnerabilities-871cb067</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9222-1-rsync-vulnerabilities-871cb067</guid>
-      <description><![CDATA[An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:12:56 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9222-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Wiz Launches Cloud Guardrails to Close Misconfiguration Loop</title>
-      <link>https://secubuzz.com/news/wiz-launches-cloud-guardrails-to-close-misconfigur-e1f41d4b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-launches-cloud-guardrails-to-close-misconfigur-e1f41d4b</guid>
-      <description><![CDATA[Wiz has introduced Cloud Guardrails and a Code-to-Cloud Agent to complete the remediation loop for cloud misconfigurations. The solution automatically detects root causes, applies corrective changes, and prevents recurrence of misconfigurations across cloud environments. Security teams should integrate the Guardrails into their cloud governance pipelines and monitor alerts for policy violations.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:07:24 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>easyDNS Breach Exposes AWS Keys and Password Hashes</title>
-      <link>https://secubuzz.com/news/easydns-breach-exposes-aws-keys-and-password-hashe-3469777b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/easydns-breach-exposes-aws-keys-and-password-hashe-3469777b</guid>
-      <description><![CDATA[easyDNS suffered a breach that exposed AWS keys stored by customers and password hashes from its easyMail service, following an unauthorized login to the registrar’s own AWS account. The incident compromised sensitive customer data, including contact information and credentials, and enabled attackers to misuse stored keys for unauthorized access to customer resources. easyDNS revoked keys and advised credential rotation.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:02:56 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers Sell Fully Configured ARTEX AI Pen Testing Service</title>
-      <link>https://secubuzz.com/news/hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f</guid>
-      <description><![CDATA[Hackers are offering a $250 service to install and configure ARTEX, a self-hosted AI penetration testing platform, on customers' servers. The service includes a Russian-language version with ten built-in functions, OpenRouter support, and customization, but lacks independent verification of features and setup times. Security teams should avoid using unverified third-party services and verify ARTEX installations through official channels.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:00:36 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/artex-ai-sold-as-service/">Cyber Security News</source>
       <category>General</category>
     </item>
   </channel>

@@ -2,6 +2,241 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-137196",
+    "cveID": "CVE-2026-137196",
+    "slug": "cve-2026-137196",
+    "vendor": "npm",
+    "product": "glob",
+    "name": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "glob sets braceExpandMax: 10_000 when it parses pattern patterns, but the Ignore class builds its own minimatch options and omits braceExpandMax entirely, so ignore patterns fall back to minimatch's default of 100_000.",
+    "requiredAction": "Upgrade glob to version 14.0.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qxr8-q827-836c"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137196"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137190",
+    "cveID": "CVE-2026-137190",
+    "slug": "cve-2026-137190",
+    "vendor": "npm",
+    "product": "vite-plus",
+    "name": "Vite+: Shell Command Injection via an Unvalidated Registry Version String",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7,
+    "severity": "High",
+    "cwe": "CWE-78",
+    "ransomware": false,
+    "description": "vp env use changes the active runtime for the current terminal by printing shell statements that a wrapper in the user's profile evaluates, so anything in that output is shell code.",
+    "requiredAction": "Upgrade vite-plus to version 1.5.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137190"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137191",
+    "cveID": "CVE-2026-137191",
+    "slug": "cve-2026-137191",
+    "vendor": "npm",
+    "product": "vite-plus",
+    "name": "Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-494",
+    "ransomware": false,
+    "description": "A newly installed or upgraded Vite+ downloads the pnpm build it pins for internal use and executes it without comparing any digest (CWE-494). That happens before anything else, because Vite+ installs its own dependencies first, and it takes its registry from configuration inside the project directory.",
+    "requiredAction": "Upgrade vite-plus to version 1.5.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137191"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-8r27-mm5g-38ww",
+    "cveID": "GHSA-8r27-mm5g-38ww",
+    "slug": "ghsa-8r27-mm5g-38ww",
+    "vendor": "Go",
+    "product": "ar · blakesmith",
+    "name": "blakesmith/ar: Denial of service through negative archive-member size",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-129",
+    "ransomware": false,
+    "description": "Reader.Next parses the 10-byte decimal size field of an archive member header with strconv.ParseInt without rejecting negative values. A header with a negative size leaves the reader with a negative remaining byte count, causing the subsequent call to Reader.Read to panic with a slice bounds out of range error when slicing the caller's buffer.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8r27-mm5g-38ww"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-q8r2-h7c5-29vp",
+    "cveID": "GHSA-q8r2-h7c5-29vp",
+    "slug": "ghsa-q8r2-h7c5-29vp",
+    "vendor": "Go",
+    "product": "go-eventlog · google",
+    "name": "Go Event Log: Denial of service through unknown event types",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "In github.com/google/go-eventlog/tcg, Event exposes UntrustedType, which returns the raw event type header from the TCG event log without verifying that the event data matches its digest. Callers that dispatch on Event.UntrustedType after ParseAndReplay can be tricked by a modified event type field for events whose digests are not verified against EventData.",
+    "requiredAction": "Upgrade go-eventlog · google to version 0.0.3-0.20261001001437-1991f15bc4b0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q8r2-h7c5-29vp"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137188",
+    "cveID": "CVE-2026-137188",
+    "slug": "cve-2026-137188",
+    "vendor": "npm",
+    "product": "@pinepaper.studio/mcp-server",
+    "name": "PinePaper MCP: Server-side request forgery in URL fetching",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "In @pinepaper.studio/mcp-server 1.6.13 through 1.6.21, tools that fetch a URL taken from their arguments did so from the MCP server process without checking the destination. Internal, loopback and link-local addresses were not refused, redirects were followed without re-checking each hop, and the NAT64 local-use prefix 64:ff9b:1::/48 was not treated as internal.",
+    "requiredAction": "Upgrade @pinepaper.studio/mcp-server to version 1.6.22 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137188"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137187",
+    "cveID": "CVE-2026-137187",
+    "slug": "cve-2026-137187",
+    "vendor": "npm",
+    "product": "@zereight/mcp-gitlab",
+    "name": "@zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "gitlab_api_request (tools/gitlab-api-request.ts) is gated by an operator-configured per-project allowlist (allowedProjectIds) intended to restrict which GitLab projects this MCP server's caller can reach via arbitrary /api/v4 paths.",
+    "requiredAction": "Upgrade @zereight/mcp-gitlab to version 2.3.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137187"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-114499",
+    "cveID": "CVE-2026-114499",
+    "slug": "cve-2026-114499",
+    "vendor": "npm",
+    "product": "codebase-memory-mcp",
+    "name": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.5,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "The indexer's own .gitignore matcher implemented and * by backtracking without a bound. A pattern crafted with many wildcards, matched against a long path, made the matcher's work grow exponentially, so a repository could stall discovery indefinitely with a single ignore rule.",
+    "requiredAction": "Upgrade codebase-memory-mcp to version 0.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114499"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-114497",
+    "cveID": "CVE-2026-114497",
+    "slug": "cve-2026-114497",
+    "vendor": "npm",
+    "product": "codebase-memory-mcp",
+    "name": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.5,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "The optional graph UI exposed a POST /api/process-kill route to stop indexing jobs it had spawned. On POSIX the handler verified that the target PID belonged to one of its own jobs; on Windows that check was compiled out, so any PID could be passed to TerminateProcess.",
+    "requiredAction": "Upgrade codebase-memory-mcp to version 0.9.1-rc.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114497"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-114496",
     "cveID": "CVE-2026-114496",
     "slug": "cve-2026-114496",
@@ -1476,33 +1711,6 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
-    "cve": "CVE-2026-64670",
-    "cveID": "CVE-2026-64670",
-    "slug": "cve-2026-64670",
-    "vendor": "npm",
-    "product": "@waline/client",
-    "name": "@waline/client vulnerable to stored XSS through unsanitized comment edit previews",
-    "dateAdded": "2026-11-25",
-    "dueDate": "",
-    "cvss": 9.3,
-    "severity": "Critical",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "@waline/client renders the comment editor's live preview with marked and no sanitizer (utils/markdown.ts), and the preview is injected with v-html. When a comment is edited, the editor is seeded with the comment's raw, un-sanitized body (orig). Only administrators and the comment owner can edit.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64670"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
     "cve": "CVE-2026-132224",
     "slug": "cve-2026-132224",
     "vendor": "Optimizely",
@@ -1576,218 +1784,6 @@ export const advisories: Advisory[] = [
       }
     ],
     "source": "CISA KEV"
-  },
-  {
-    "cve": "CVE-2026-64855",
-    "cveID": "CVE-2026-64855",
-    "slug": "cve-2026-64855",
-    "vendor": "Pip",
-    "product": "soapbar",
-    "name": "soapbar: verify_envelope_bsp accepts an unauthenticated embedded certificate (signature forgery / authentication bypass)",
-    "dateAdded": "2026-11-24",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "verify_envelope_bsp() derived its trust anchor from the message it was verifying. It read the X.509 certificate out of the caller-untrusted wsse:BinarySecurityToken, validated only that certificate's not-before / not-after dates, and then verified the signature against that same certificate. There was no CA-chain validation, no issuer/subject allowlist, and no pinning.",
-    "requiredAction": "Upgrade soapbar to version 0.13.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-859w-52fx-hcm6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64855"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-59191",
-    "cveID": "CVE-2026-59191",
-    "slug": "cve-2026-59191",
-    "vendor": "Composer",
-    "product": "cakephp/twig-view",
-    "name": "TwigView FileLoader may allow arbitrary file reads through user-controlled template paths",
-    "dateAdded": "2026-11-24",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "If FileLoader::findTemplate() is supplied un-validated user controlled data, arbitrary files can be read. 1.3.3 and 2.1.2 contain a fix for this issue. Don't supply user controlled data to include and extends tags.",
-    "requiredAction": "Upgrade cakephp/twig-view to version 1.3.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hq9r-72jq-2pxp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59191"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-59831",
-    "cveID": "CVE-2026-59831",
-    "slug": "cve-2026-59831",
-    "vendor": "Go",
-    "product": "cli (v2) · cli",
-    "name": "GitHub CLI gh codespace jupyter may allow code execution via unvalidated URLs from malicious Codespaces",
-    "dateAdded": "2026-11-24",
-    "dueDate": "",
-    "cvss": 4.4,
-    "severity": "Medium",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "A security vulnerability has been identified in GitHub CLI that could allow remote code execution when users connect to a malicious Codespace using the gh codespace jupyter command. The command opens JupyterLab by launching a URL in the user's browser, but that URL is supplied by a process running inside the Codespace and the CLI opens it without validating it.",
-    "requiredAction": "Upgrade cli (v2) · cli to version 2.96.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8cg3-r6g9-fpg2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59831"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-jp3c-6v3g-mpxv",
-    "cveID": "GHSA-jp3c-6v3g-mpxv",
-    "slug": "ghsa-jp3c-6v3g-mpxv",
-    "vendor": "Go",
-    "product": "dhcp · insomniacslk",
-    "name": "github.com/insomniacslk/dhcp permits denial of service through a malformed IPv4 payload length",
-    "dateAdded": "2026-11-24",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-1284",
-    "ransomware": false,
-    "description": "In github.com/insomniacslk/dhcp/dhcpv4/nclient4, BroadcastRawUDPConn.ReadFrom does not validate that the IPv4 payload length is sufficient to hold a UDP header before calculating the DHCP payload length. A frame with an IPv4 total-length field specifying fewer than eight payload bytes results in a negative DHCP length, causing a panic in buf.Consume due to a negative slice bound.",
-    "requiredAction": "Upgrade dhcp · insomniacslk to version 0.0.0-20260719225207-c76316d4aa82 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jp3c-6v3g-mpxv"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-59818",
-    "cveID": "CVE-2026-59818",
-    "slug": "cve-2026-59818",
-    "vendor": "Go",
-    "product": "go.etcd.io/etcd/v3",
-    "name": "etcd: CRL enforcement bypass on gRPC listener when `--listen-client-http-urls` is configured",
-    "dateAdded": "2026-11-24",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "_What kind of vulnerability is it? Who is impacted?_ When etcd is configured with --listen-client-http-urls to split the HTTP and gRPC client endpoints onto separate listeners, the --client-crl-file Certificate Revocation List is not enforced on the gRPC listener.",
-    "requiredAction": "Upgrade go.etcd.io/etcd/v3 to version 3.5.32 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3wh4-j44w-pg92"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59818"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-59726",
-    "cveID": "CVE-2026-59726",
-    "slug": "cve-2026-59726",
-    "vendor": "npm",
-    "product": "ruflo",
-    "name": "ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments",
-    "dateAdded": "2026-11-24",
-    "dueDate": "",
-    "cvss": 10,
-    "severity": "Critical",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "The MCP bridge shipping in ruflo/docker-compose.yml exposed POST /mcp with no authentication. The docker-compose defaults bound the bridge and MongoDB to all interfaces.",
-    "requiredAction": "Upgrade ruflo to version 3.16.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c4hm-4h84-2cf3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59726"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63305",
-    "cveID": "CVE-2026-63305",
-    "slug": "cve-2026-63305",
-    "vendor": "Composer",
-    "product": "wwbn/avideo",
-    "name": "AVideo API FFmpeg process permits OS command injection via notifyCode/callback",
-    "dateAdded": "2026-11-24",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "The standalone FFmpeg execution endpoint plugin/API/standAlone/ffmpeg.json.php builds a shell command string that is passed to execAsync() and run via nohup sh -c \"<command>\".",
-    "requiredAction": "Upgrade wwbn/avideo to version 29.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g9x9-q7qj-6mv5"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63305"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-59192",
-    "cveID": "CVE-2026-59192",
-    "slug": "cve-2026-59192",
-    "vendor": "Composer",
-    "product": "cakephp/twig-view",
-    "name": "Cakephp twig-view unserialize Twig filter allows arbitrary object deserialization",
-    "dateAdded": "2026-11-24",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-502",
-    "ransomware": false,
-    "description": "The unserialize filter has no restriction on which classes are allowed. This can be used as a deserialization remote-code-execution gadget. 1.3.3 and 2.1.2 contain a fix for this issue. The fix may impact backwards compatibility if you are relying on deserializing PHP objects in your templates. Don't use the unserialize filter.",
-    "requiredAction": "Upgrade cakephp/twig-view to version 1.3.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-48qj-5wxh-m8hc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59192"
-      }
-    ],
-    "source": "GITHUB"
   },
   {
     "cve": "CVE-2026-133968",

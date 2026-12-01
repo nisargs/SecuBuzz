@@ -7771,5 +7771,12 @@
   "https://access.redhat.com/errata/RHSA-2026:104746",
   "https://ubuntu.com/security/notices/USN-9217-1",
   "https://access.redhat.com/errata/RHSA-2026:103452",
-  "https://access.redhat.com/errata/RHSA-2026:102895"
+  "https://access.redhat.com/errata/RHSA-2026:102895",
+  "https://ubuntu.com/security/notices/USN-9274-1",
+  "https://access.redhat.com/errata/RHSA-2026:104736",
+  "https://access.redhat.com/errata/RHSA-2026:104781",
+  "https://access.redhat.com/errata/RHSA-2026:104757",
+  "https://access.redhat.com/errata/RHSA-2026:104752",
+  "https://ubuntu.com/security/notices/USN-9288-1",
+  "https://ubuntu.com/security/notices/USN-9277-1"
 ]

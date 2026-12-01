@@ -11,6 +11,101 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3",
+    "title": "RHSA-2026:104736: Moderate: python3.9 security update",
+    "summary": "An update for python3.9 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104736",
+    "publishedAt": "2026-12-01T01:36:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104736-moderate-python3-9-security-updat",
+      "article-6ebbc4d3",
+      "6ebbc4d3",
+      "rhsa-2026-104736-moderate-python3-9-security-updat-2ee25a",
+      "rhsa-2026-104736-moderate-python3-9-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104781-important-frr-security-update-156dd0b2",
+    "title": "RHSA-2026:104781: Important: frr security update",
+    "summary": "An update for frr is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104781",
+    "publishedAt": "2026-12-01T01:36:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104781-important-frr-security-update",
+      "article-156dd0b2",
+      "156dd0b2",
+      "rhsa-2026-104781-important-frr-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "firebird-xdr-handling-bug-causes-crash-059c542e",
+    "title": "Firebird XDR Handling Bug Causes Crash",
+    "summary": "Firebird’s XDR message handling incorrectly processes certain client packets, leading to a NULL pointer dereference that can crash the database server. The flaw is a denial-of-service vulnerability; it requires an attacker to send malformed XDR data. Ubuntu recommends applying the provided patch that fixes XDR parsing, and suggests restarting Firebird to clear any corrupted state.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9277-1",
+    "publishedAt": "2026-12-01T00:35:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "firebird-xdr-handling-bug-causes-crash",
+      "article-059c542e",
+      "059c542e",
+      "firebird-xdr-handling-bug-causes-crash-7e6a43"
+    ]
+  },
+  {
+    "slug": "usn-9274-1-apache-log4j-2-vulnerabilities-9eafb858",
+    "title": "USN-9274-1: Apache Log4j 2 vulnerabilities",
+    "summary": "It was discovered that Apache Log4j 2 was vulnerable to a remote code execution attack when configured to use a JDBC Appender with a JNDI LDAP data source URI. This issue only affected Ubuntu 16.04 LTS. (CVE-2021-44832) Hideki Okamoto and Guy Lederfein discovered that Apache Log4j 2 did not protect against infinite recursion in lookup evaluation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9274-1",
+    "publishedAt": "2026-12-01T00:35:08.000Z",
+    "cves": [
+      "CVE-2021-44832",
+      "CVE-2021-45105",
+      "CVE-2025-68161"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9274-1-apache-log4j-2-vulnerabilities",
+      "article-9eafb858",
+      "9eafb858",
+      "usn-9274-1-apache-log4j-2-vulnerabilities-7e6a4f"
+    ]
+  },
+  {
+    "slug": "xmltooling-ssrf-vulnerability-discovered-681b4e68",
+    "title": "XMLTooling SSRF Vulnerability Discovered",
+    "summary": "XMLTooling accepts malformed KeyInfo elements, enabling attackers to craft XML signatures that may trigger server-side request forgery. The flaw stems from inadequate validation of KeyInfo content, exposing internal services without authentication; no public exploit exists yet. Ubuntu advises installing the latest patch that corrects XMLTooling’s signature parsing, and recommends limiting outbound traffic from affected services.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9288-1",
+    "publishedAt": "2026-12-01T00:29:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "xmltooling-ssrf-vulnerability-discovered",
+      "article-681b4e68",
+      "681b4e68",
+      "xmltooling-ssrf-vulnerability-discovered-7e69cb"
+    ]
+  },
+  {
     "slug": "red-hat-issues-frr-security-update-12eed99e",
     "title": "Red Hat Issues frr Security Update",
     "summary": "Red Hat released a security update for the frr routing daemon on RHEL 10.2 EUS, addressing several vulnerabilities. The flaws involve mishandling of routing configuration data, potentially enabling local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.",
@@ -189,6 +284,43 @@ export const news: NewsBrief[] = [
       "article-a36f59d1",
       "a36f59d1",
       "cyberav3ngers-target-water-and-wastewater-systems-4ff5d8"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-update-for-python-dns-vulnerability-8b261844",
+    "title": "Red Hat Issues Update for python-dns Vulnerability",
+    "summary": "A security flaw in the python-dns library used by Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Extended Update Support enables potential exploitation. Red Hat Product Security rates the issue as Important, with a CVSS base score available via referenced CVE links. The vendor has released an update; administrators should apply the patch to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104752",
+    "publishedAt": "2026-11-30T21:57:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-update-for-python-dns-vulnerability",
+      "article-8b261844",
+      "8b261844",
+      "red-hat-issues-update-for-python-dns-vulnerability-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-update-for-perl-net-dns-vulnerabili-ee357a99",
+    "title": "Red Hat Issues Update for perl-Net-DNS Vulnerability",
+    "summary": "A security flaw in the perl-Net-DNS library used by Red Hat Enterprise Linux 8 enables potential exploitation. Red Hat Product Security rates the issue as Important, with a CVSS base score available through referenced CVE links. The vendor has issued an update; administrators should apply the patch immediately to eliminate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104757",
+    "publishedAt": "2026-11-30T21:55:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-update-for-perl-net-dns-vulnerabili",
+      "article-ee357a99",
+      "ee357a99",
+      "red-hat-issues-update-for-perl-net-dns-vulnerabili-2ee25a",
+      "red-hat-issues-update-for-perl-net-dns-vulnerability"
     ]
   },
   {
@@ -9408,138 +9540,6 @@ export const news: NewsBrief[] = [
       "article-03c1f428",
       "03c1f428",
       "chrome-early-stable-update-released-for-desktop-223215"
-    ]
-  },
-  {
-    "slug": "wiz-shares-fedramp-vdr-ver-insights-39a59a07",
-    "title": "Wiz Shares FedRAMP VDR & VER Insights",
-    "summary": "Wiz Research hosted a FedRAMP VDR & VER event on November 12, gathering government officials, industry experts, and its own FedRAMP team to discuss modernizing vulnerability management. The session highlighted new FedRAMP requirements, emphasizing automated vulnerability detection, continuous verification, and streamlined remediation workflows. Participants were urged to use Wiz’s platform for real-time compliance monitoring and align operations with FedRAMP.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways",
-    "publishedAt": "2026-11-24T18:36:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-shares-fedramp-vdr-ver-insights",
-      "article-39a59a07",
-      "39a59a07",
-      "wiz-shares-fedramp-vdr-ver-insights-4c453c"
-    ]
-  },
-  {
-    "slug": "grafana-pcp-update-addresses-important-security-is-fe412e6c",
-    "title": "Grafana-pcp Update Addresses Important Security Issue",
-    "summary": "Red Hat released a security update for grafana-pcp on RHEL 10.0 EUS, addressing an important vulnerability. The update mitigates a flaw identified by CVE references, with a CVSS base score indicating significant risk, potentially enabling unauthorized access to system metrics. Red Hat recommends applying the patch immediately to maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103274",
-    "publishedAt": "2026-11-24T18:31:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "grafana-pcp-update-addresses-important-security-is",
-      "article-fe412e6c",
-      "fe412e6c",
-      "grafana-pcp-update-addresses-important-security-is-2ee1d3",
-      "grafana-pcp-update-addresses-important-security-issue"
-    ]
-  },
-  {
-    "slug": "chrome-beta-updates-desktop-clients-to-159-0-8154-5a9d70cc",
-    "title": "Chrome Beta Updates Desktop Clients to 159.0.8154.33",
-    "summary": "Google Chrome updated its Beta channel to version 159.0.8154.33 for Windows, Mac, and Linux desktop clients. The release contains minor bug fixes and performance enhancements, with no disclosed security vulnerabilities or CVEs. Beta users should enable auto-update or manually install the new build to stay current with the latest features.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/11/chrome-beta-for-desktop-update_0422009936.html",
-    "publishedAt": "2026-11-24T18:28:33.237Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-beta-updates-desktop-clients-to-159-0-8154",
-      "article-5a9d70cc",
-      "5a9d70cc",
-      "chrome-beta-updates-desktop-clients-to-159-0-8154-ae14b1",
-      "chrome-beta-updates-desktop-clients-to-159-0-8154-33"
-    ]
-  },
-  {
-    "slug": "socket-provides-free-patches-for-all-critical-ruby-d62555b9",
-    "title": "Socket Provides Free Patches for All Critical RubyGems CVEs",
-    "summary": "Socket has released free patches that address every critical RubyGems vulnerability without requiring dependency upgrades. The patches cover all CVEs flagged as critical by the RubyGems security team, ensuring immediate remediation for affected projects. Security teams should download the patches from Socket’s repository and apply them via the provided installation scripts or package managers.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/free-patches-critical-ruby-cves",
-    "publishedAt": "2026-11-24T18:27:14.893Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-provides-free-patches-for-all-critical-ruby",
-      "article-d62555b9",
-      "d62555b9",
-      "socket-provides-free-patches-for-all-critical-ruby-718eab",
-      "socket-provides-free-patches-for-all-critical-rubygems-cves"
-    ]
-  },
-  {
-    "slug": "chrome-for-android-update-23c3fa76",
-    "title": "Chrome for Android Update",
-    "summary": "We've just released Chrome 159 (159.0.8154.33) for Android to a small percentage of users. It'll become available on Google Play over the next few days. If you find a new issue, please let us know by filing a bug .",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/11/chrome-for-android-update_082592203.html",
-    "publishedAt": "2026-11-24T18:12:30.107Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-for-android-update",
-      "article-23c3fa76",
-      "23c3fa76",
-      "chrome-for-android-update-c48cf1"
-    ]
-  },
-  {
-    "slug": "aws-pgactive-buffer-overflow-enables-authenticated-9a41b041",
-    "title": "AWS pgactive Buffer Overflow Enables Authenticated RCE",
-    "summary": "A stack-based buffer overflow in AWS pgactive’s replication origin name parsing lets an authenticated database user with specific privileges run arbitrary OS commands. The flaw, CVE-2026-134068, permits privilege-escalated code execution on the database host, threatening the entire PostgreSQL cluster. AWS has issued a patch for all affected versions (≥ 2.1.0); administrators should apply it immediately to close the RCE vector.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-198-aws/",
-    "publishedAt": "2026-11-24T18:09:02.000Z",
-    "cves": [
-      "CVE-2026-134068"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aws-pgactive-buffer-overflow-enables-authenticated",
-      "article-9a41b041",
-      "9a41b041",
-      "aws-pgactive-buffer-overflow-enables-authenticated-2baf4c",
-      "aws-pgactive-buffer-overflow-enables-authenticated-rce"
-    ]
-  },
-  {
-    "slug": "radware-breach-exposes-customer-cloud-access-keys-6970bc18",
-    "title": "Radware Breach Exposes Customer Cloud Access Keys",
-    "summary": "Radware reported that attackers accessed customer account details and cloud access keys via an unsecured internal Cloud WAF management API left exposed online. The exposed API permitted retrieval of credentials that could be used to compromise customer cloud environments. Radware has disclosed the breach; affected customers should review logs and rotate keys.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-    "publishedAt": "2026-11-24T17:49:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "radware-breach-exposes-customer-cloud-access-keys",
-      "article-6970bc18",
-      "6970bc18",
-      "radware-breach-exposes-customer-cloud-access-keys-6983f3"
     ]
   }
 ];
