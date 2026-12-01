@@ -11,6 +11,64 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "google-anthropic-discover-18-year-old-uefi-secure-72baf050",
+    "title": "Google, Anthropic Discover 18-Year-Old UEFI Secure Boot Flaw",
+    "summary": "An 18-year-old flaw in EDK II’s network-boot code, identified as CVE-2026-97631, was independently discovered by AI models at Google and Anthropic. The vulnerability permits a network-reachable attacker to execute code during pre-OS boot, bypassing Secure Boot protections and enabling arbitrary firmware-level compromise before the operating system loads. Affected firmware vendors should release updates; until then, disabling network boot mitigates risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "publishedAt": "2026-12-01T16:31:45.000Z",
+    "cves": [
+      "CVE-2026-97631"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "google-anthropic-discover-18-year-old-uefi-secure",
+      "article-72baf050",
+      "72baf050",
+      "google-anthropic-discover-18-year-old-uefi-secure-31b273",
+      "google-anthropic-discover-18-year-old-uefi-secure-boot-flaw"
+    ]
+  },
+  {
+    "slug": "chinese-speaking-hackers-target-android-phones-in-99d0d855",
+    "title": "Chinese-speaking Hackers Target Android Phones in Romania, UAE",
+    "summary": "ESET researchers identified a group of Chinese-language hackers targeting Android devices in Romania and the UAE. The attackers have deployed new malware with broad capabilities, including data exfiltration and remote control, though no confirmed compromise has been reported. Security teams should monitor for suspicious app installations, enforce device-level encryption, and apply the latest OS patches to mitigate potential threats.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation",
+    "publishedAt": "2026-12-01T16:28:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-speaking-hackers-target-android-phones-in",
+      "article-99d0d855",
+      "99d0d855",
+      "chinese-speaking-hackers-target-android-phones-in-65a1fe",
+      "chinese-speaking-hackers-target-android-phones-in-romania-ua"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-openshift-4-19-57-security-update-2f6da2b8",
+    "title": "Red Hat Releases OpenShift 4.19.57 Security Update",
+    "summary": "Red Hat has issued OpenShift Container Platform 4.19.57, which includes bug fixes and a security update for the 4.19 series. The update addresses multiple vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Administrators should upgrade to 4.19.57 or apply the relevant patches to mitigate the identified security issues.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102913",
+    "publishedAt": "2026-12-01T16:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-openshift-4-19-57-security-update",
+      "article-2f6da2b8",
+      "2f6da2b8",
+      "red-hat-releases-openshift-4-19-57-security-update-2ee178"
+    ]
+  },
+  {
     "slug": "huntress-launches-managed-espm-to-detect-remote-ac-5d8b41db",
     "title": "Huntress Launches Managed ESPM to Detect Remote Access Tools",
     "summary": "Huntress introduced Managed Endpoint Security Posture Management (ESPM) that scans Windows endpoints for remote access tools. The solution identifies malicious RMM and ClickFix utilities, providing visibility into potential vulnerabilities and preventing unauthorized remote monitoring. Customers can deploy the fully managed ESPM to enforce endpoint hardening, apply patches, and block detected tools, enhancing overall Windows security posture.",
@@ -259,6 +317,99 @@ export const news: NewsBrief[] = [
       "f7dabc68",
       "hypersql-sql-injection-enables-arbitrary-code-exec-7e6957",
       "hypersql-sql-injection-enables-arbitrary-code-execution"
+    ]
+  },
+  {
+    "slug": "usn-9297-1-gorilla-csrf-vulnerability-e4da260d",
+    "title": "USN-9297-1: Gorilla CSRF vulnerability",
+    "summary": "It was discovered that Gorilla CSRF did not properly validate the Origin and Referer headers of cross-origin requests. After this update, Gorilla CSRF treats all requests as HTTPS requests unless the application marks them as plaintext HTTP requests.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9297-1",
+    "publishedAt": "2026-12-01T12:48:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9297-1-gorilla-csrf-vulnerability",
+      "article-e4da260d",
+      "e4da260d",
+      "usn-9297-1-gorilla-csrf-vulnerability-7e695b"
+    ]
+  },
+  {
+    "slug": "usn-9296-1-geographiclib-vulnerability-44635838",
+    "title": "USN-9296-1: GeographicLib vulnerability",
+    "summary": "It was discovered that GeographicLib incorrectly handled parsing certain angles in degrees, minutes, and seconds format, leading to a buffer overflow. An attacker could possibly use this issue to cause GeographicLib to crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9296-1",
+    "publishedAt": "2026-12-01T12:48:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9296-1-geographiclib-vulnerability",
+      "article-44635838",
+      "44635838",
+      "usn-9296-1-geographiclib-vulnerability-7e695e"
+    ]
+  },
+  {
+    "slug": "usn-9295-1-apache-commons-vfs-vulnerability-a42cbeff",
+    "title": "USN-9295-1: Apache Commons VFS vulnerability",
+    "summary": "Arnout Engelen discovered that Apache Commons VFS incorrectly handled encoded parent directory references in paths when resolving files within a base directory. An attacker could possibly use this issue to access files outside of the intended directory.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9295-1",
+    "publishedAt": "2026-12-01T12:47:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9295-1-apache-commons-vfs-vulnerability",
+      "article-a42cbeff",
+      "a42cbeff",
+      "usn-9295-1-apache-commons-vfs-vulnerability-7e6962"
+    ]
+  },
+  {
+    "slug": "usn-9301-1-openexr-vulnerabilities-d9a8b937",
+    "title": "USN-9301-1: OpenEXR vulnerabilities",
+    "summary": "This issue only affected Ubuntu 22.04 LTS. (CVE-2021-45942) It was discovered that OpenEXR did not properly validate the number of samples in deep scan line image files, leading to a heap-based buffer overflow. This issue only affected Ubuntu 24.04 LTS. (CVE-2023-5841) It was discovered that OpenEXR incorrectly handled certain uncompressed tiled image files, leading to a heap-based buffer overflow.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9301-1",
+    "publishedAt": "2026-12-01T12:45:07.000Z",
+    "cves": [
+      "CVE-2021-45942",
+      "CVE-2023-5841",
+      "CVE-2025-12495",
+      "CVE-2025-12839",
+      "CVE-2026-41142",
+      "CVE-2026-42216",
+      "CVE-2026-42217",
+      "CVE-2026-55059",
+      "CVE-2026-55373",
+      "CVE-2026-59183",
+      "CVE-2026-59184",
+      "CVE-2026-59186",
+      "CVE-2026-59189",
+      "CVE-2026-59981",
+      "CVE-2026-59982",
+      "CVE-2026-59983",
+      "CVE-2026-59984",
+      "CVE-2026-59985",
+      "CVE-2026-61555",
+      "CVE-2026-68515"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9301-1-openexr-vulnerabilities",
+      "article-d9a8b937",
+      "d9a8b937",
+      "usn-9301-1-openexr-vulnerabilities-7e5f71"
     ]
   },
   {
@@ -1086,6 +1237,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-105828-important-tigervnc-security-updat-d805ed37",
+    "title": "RHSA-2026:105828: Important: tigervnc security update",
+    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105828",
+    "publishedAt": "2026-12-01T07:32:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105828-important-tigervnc-security-updat",
+      "article-d805ed37",
+      "d805ed37",
+      "rhsa-2026-105828-important-tigervnc-security-updat-2ee2d2",
+      "rhsa-2026-105828-important-tigervnc-security-update"
+    ]
+  },
+  {
     "slug": "issuerd-earns-openid-certification-as-keycloak-alt-87d75b3a",
     "title": "Issuerd Earns OpenID Certification as Keycloak Alternative",
     "summary": "Issuerd, an open-source Rust identity server, has passed the OpenID Foundation’s certification tests, positioning it as a viable Keycloak replacement. The single-binary distribution eliminates Java dependencies, maintains Keycloak’s realm model and admin API, and is released under the Apache-2.0 license. Security teams can deploy Issuerd without additional runtime requirements, benefiting from open-source transparency and official conformance across 11 OpenID profiles.",
@@ -1546,6 +1716,44 @@ export const news: NewsBrief[] = [
       "2e9982f6",
       "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
       "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104739-important-nodejs-22-security-bug-6918761b",
+    "title": "RHSA-2026:104739: Important: nodejs:22 security, bug fix, and enhancement update",
+    "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104739",
+    "publishedAt": "2026-12-01T02:52:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104739-important-nodejs-22-security-bug",
+      "article-6918761b",
+      "6918761b",
+      "rhsa-2026-104739-important-nodejs-22-security-bug-2ee25a",
+      "rhsa-2026-104739-important-nodejs-22-security-bug-fix-and-en"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104758-important-perl-net-dns-security-u-998de325",
+    "title": "RHSA-2026:104758: Important: perl-Net-DNS security update",
+    "summary": "An update for perl-Net-DNS is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104758",
+    "publishedAt": "2026-12-01T02:52:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104758-important-perl-net-dns-security-u",
+      "article-998de325",
+      "998de325",
+      "rhsa-2026-104758-important-perl-net-dns-security-u-2ee25a",
+      "rhsa-2026-104758-important-perl-net-dns-security-update"
     ]
   },
   {
@@ -9296,197 +9504,6 @@ export const news: NewsBrief[] = [
       "article-27a80b9e",
       "27a80b9e",
       "juniper-adds-cve-2026-103406-to-kev-catalog-68f6ca"
-    ]
-  },
-  {
-    "slug": "soc-management-2027-five-steps-against-ai-threats-066166bb",
-    "title": "SOC Management 2027: Five Steps Against AI Threats",
-    "summary": "The article outlines five steps for SOCs and MSSPs to manage AI-driven threats in 2027. It highlights the need to balance evolving attack speeds with limited resources, emphasizing detection, threat intelligence, and automation to counter phishing and expanding attack surfaces. The guidance encourages scaling operations, fostering innovation, and adopting AI tools to improve response times and reduce analyst fatigue.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/soc-management-in-2027/",
-    "publishedAt": "2026-11-25T15:30:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "soc-management-2027-five-steps-against-ai-threats",
-      "article-066166bb",
-      "066166bb",
-      "soc-management-2027-five-steps-against-ai-threats-7d44fa"
-    ]
-  },
-  {
-    "slug": "geoserver-cves-2026-120705-2026-129243-exploited-a0f1dffb",
-    "title": "GeoServer CVEs 2026-120705, 2026-129243 Exploited",
-    "summary": "GeoServer versions before 2.27.7, 2.28.6, and 3.0.2 are vulnerable to two CVEs, CVE-2026-120705 and CVE-2026-129243, which attackers are exploiting in the wild. Both CVEs allow remote code execution through improper input validation in GeoServer's API, resulting in full system compromise. Administrators should immediately apply the latest GeoServer 2.27.7, 2.28.6, or 3.0.2 releases or install the vendor-issued patch to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/geoserver-security-advisory-av26-1207",
-    "publishedAt": "2026-11-25T15:29:23.000Z",
-    "cves": [
-      "CVE-2026-120705",
-      "CVE-2026-129243"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "geoserver-cves-2026-120705-2026-129243-exploited",
-      "article-a0f1dffb",
-      "a0f1dffb",
-      "geoserver-cves-2026-120705-2026-129243-exploited-680247"
-    ]
-  },
-  {
-    "slug": "geoserver-high-severity-flaws-targeted-for-rce-555042be",
-    "title": "GeoServer High-Severity Flaws Targeted for RCE",
-    "summary": "Attackers are probing GeoServer instances for two vulnerabilities that can be chained with other bugs to achieve remote code execution. The flaws stem from insufficient input sanitization in GeoServer's configuration handling, allowing attackers to inject malicious payloads that bypass authentication. Administrators should update to the latest GeoServer release or apply the vendor-issued patch to close the vulnerabilities and prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-    "publishedAt": "2026-11-25T15:27:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "geoserver-high-severity-flaws-targeted-for-rce",
-      "article-555042be",
-      "555042be",
-      "geoserver-high-severity-flaws-targeted-for-rce-61efa8"
-    ]
-  },
-  {
-    "slug": "solarwinds-serv-u-and-dameware-vulnerabilities-dis-4f915205",
-    "title": "SolarWinds Serv-U and Dameware Vulnerabilities Disclosed",
-    "summary": "SolarWinds disclosed two vulnerabilities in Serv-U and Dameware, enabling privilege escalation and command injection. The Serv-U flaw (CVE-2026-123167) permits directory traversal for privilege gain, while Dameware (CVE-2026-28336) allows arbitrary command execution. Apply the latest patches or firmware updates immediately, and review the advisory links for detailed guidance to mitigate risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1206",
-    "publishedAt": "2026-11-25T15:23:14.000Z",
-    "cves": [
-      "CVE-2026-123167",
-      "CVE-2026-28336"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "solarwinds-serv-u-and-dameware-vulnerabilities-dis",
-      "article-4f915205",
-      "4f915205",
-      "solarwinds-serv-u-and-dameware-vulnerabilities-dis-6ef0c6",
-      "solarwinds-serv-u-and-dameware-vulnerabilities-disclosed"
-    ]
-  },
-  {
-    "slug": "hackers-exploit-fortinet-flaws-to-breach-commercia-5ba5ae83",
-    "title": "Hackers Exploit Fortinet Flaws to Breach Commercial Ships and Access Control Networks",
-    "summary": "U.S. authorities are investigating whether Iran was behind cyberattacks that may have compromised up to 50 commercial ships. A U.S. official familiar with the inquiry told NPR that hackers exploited known flaws in Fortinet FortiGate devices used aboard vessels.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fortinet-flaws-to-breach-commercial-ships/",
-    "publishedAt": "2026-11-25T15:22:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-exploit-fortinet-flaws-to-breach-commercia",
-      "article-5ba5ae83",
-      "5ba5ae83",
-      "hackers-exploit-fortinet-flaws-to-breach-commercia-907da6",
-      "hackers-exploit-fortinet-flaws-to-breach-commercial-ships-an"
-    ]
-  },
-  {
-    "slug": "bot-detection-losing-battle-privileged-access-must-d4f20836",
-    "title": "Bot Detection Losing Battle, Privileged Access Must Equal",
-    "summary": "Bot detection has become a losing game as automated actors outpace traditional controls. The root cause is the rapid proliferation of sophisticated bots that mimic legitimate users, making privilege escalation indistinguishable from human activity. Security teams must enforce equal privileged access controls for humans and machines, adopting zero-trust and continuous monitoring to mitigate bot-driven threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-    "publishedAt": "2026-11-25T15:20:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bot-detection-losing-battle-privileged-access-must",
-      "article-d4f20836",
-      "d4f20836",
-      "bot-detection-losing-battle-privileged-access-must-2e62cd",
-      "bot-detection-losing-battle-privileged-access-must-equal"
-    ]
-  },
-  {
-    "slug": "adobe-aem-vulnerabilities-fixed-in-hotfix-644111b1",
-    "title": "Adobe AEM Vulnerabilities Fixed in Hotfix",
-    "summary": "Adobe Experience Manager Cloud Service, AEM 6.5, and AEM 6.5 LTS are affected by multiple vulnerabilities, including the issue identified as GRANITE-76751. The flaw permits unauthorized access to administrative interfaces and could allow attackers to execute arbitrary code, though no public exploit is confirmed. Adobe has released cumulative hotfixes; administrators should apply the updates promptly to secure their deployments.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1205",
-    "publishedAt": "2026-11-25T15:15:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-aem-vulnerabilities-fixed-in-hotfix",
-      "article-644111b1",
-      "644111b1",
-      "adobe-aem-vulnerabilities-fixed-in-hotfix-4e96ef"
-    ]
-  },
-  {
-    "slug": "ai-reduces-pentester-workload-boosts-engagements-d7abd981",
-    "title": "AI Reduces Pentester Workload, Boosts Engagements",
-    "summary": "Pentesters spend a large portion of engagements on documentation and reporting, limiting test throughput. PentestPad shows AI can automate these peripheral tasks, enabling teams to handle more tests while keeping sensitive client data on their own infrastructure. AI workflow tools cut manual effort, improve consistency, and free pentesters for technical testing, yet demand secure data governance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-    "publishedAt": "2026-11-25T15:00:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-reduces-pentester-workload-boosts-engagements",
-      "article-d7abd981",
-      "d7abd981",
-      "ai-reduces-pentester-workload-boosts-engagements-7d38f1"
-    ]
-  },
-  {
-    "slug": "ai-driven-attacks-rise-speed-and-edge-ai-offer-def-8de0c884",
-    "title": "AI-Driven Attacks Rise; Speed and Edge AI Offer Defense",
-    "summary": "Unit 42 examines AI-powered cyberattacks, noting attackers use machine learning to accelerate reconnaissance and exploitation. The report stresses speed, edge AI, and baseline behavior modeling as essential for detecting and stopping these adaptive threats. Teams should implement real-time anomaly detection, edge analytics, and continuous baseline updates to counter AI-driven attacks while protecting data privacy.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
-    "publishedAt": "2026-11-25T15:00:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-driven-attacks-rise-speed-and-edge-ai-offer-def",
-      "article-8de0c884",
-      "8de0c884",
-      "ai-driven-attacks-rise-speed-and-edge-ai-offer-def-2ab2ea",
-      "ai-driven-attacks-rise-speed-and-edge-ai-offer-defense"
-    ]
-  },
-  {
-    "slug": "infratrust-highlights-exploited-supply-chain-flaws-f86918ec",
-    "title": "InfraTrust Highlights Exploited Supply Chain Flaws in Network Appliances",
-    "summary": "InfraTrust's November report warns that most recent advisories involve exploited third-party software bundled into network appliances, not vendor code. These supply-chain flaws allow attackers to inject malicious code or gain unauthorized access, threatening device integrity and network security. Teams should audit appliance firmware, verify component provenance, and apply vendor patches or mitigations promptly.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-    "publishedAt": "2026-11-25T15:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "infratrust-highlights-exploited-supply-chain-flaws",
-      "article-f86918ec",
-      "f86918ec",
-      "infratrust-highlights-exploited-supply-chain-flaws-1c992c",
-      "infratrust-highlights-exploited-supply-chain-flaws-in-networ"
     ]
   }
 ];

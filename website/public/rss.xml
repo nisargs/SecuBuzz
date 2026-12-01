@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:44:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:44:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google, Anthropic Discover 18-Year-Old UEFI Secure Boot Flaw</title>
+      <link>https://secubuzz.com/news/google-anthropic-discover-18-year-old-uefi-secure-72baf050</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-anthropic-discover-18-year-old-uefi-secure-72baf050</guid>
+      <description><![CDATA[An 18-year-old flaw in EDK II’s network-boot code, identified as CVE-2026-97631, was independently discovered by AI models at Google and Anthropic. The vulnerability permits a network-reachable attacker to execute code during pre-OS boot, bypassing Secure Boot protections and enabling arbitrary firmware-level compromise before the operating system loads. Affected firmware vendors should release updates; until then, disabling network boot mitigates risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 16:31:45 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chinese-speaking Hackers Target Android Phones in Romania, UAE</title>
+      <link>https://secubuzz.com/news/chinese-speaking-hackers-target-android-phones-in-99d0d855</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-speaking-hackers-target-android-phones-in-99d0d855</guid>
+      <description><![CDATA[ESET researchers identified a group of Chinese-language hackers targeting Android devices in Romania and the UAE. The attackers have deployed new malware with broad capabilities, including data exfiltration and remote control, though no confirmed compromise has been reported. Security teams should monitor for suspicious app installations, enforce device-level encryption, and apply the latest OS patches to mitigate potential threats.]]></description>
+      <pubDate>Tue, 01 Dec 2026 16:28:00 GMT</pubDate>
+      <source url="https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation">The Record</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Red Hat Releases OpenShift 4.19.57 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-openshift-4-19-57-security-update-2f6da2b8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openshift-4-19-57-security-update-2f6da2b8</guid>
+      <description><![CDATA[Red Hat has issued OpenShift Container Platform 4.19.57, which includes bug fixes and a security update for the 4.19 series. The update addresses multiple vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Administrators should upgrade to 4.19.57 or apply the relevant patches to mitigate the identified security issues.]]></description>
+      <pubDate>Tue, 01 Dec 2026 16:15:00 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:102913">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Huntress Launches Managed ESPM to Detect Remote Access Tools</title>
       <link>https://secubuzz.com/news/huntress-launches-managed-espm-to-detect-remote-ac-5d8b41db</link>
@@ -123,6 +150,42 @@
       <pubDate>Tue, 01 Dec 2026 12:49:05 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9298-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9297-1: Gorilla CSRF vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9297-1-gorilla-csrf-vulnerability-e4da260d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9297-1-gorilla-csrf-vulnerability-e4da260d</guid>
+      <description><![CDATA[It was discovered that Gorilla CSRF did not properly validate the Origin and Referer headers of cross-origin requests. After this update, Gorilla CSRF treats all requests as HTTPS requests unless the application marks them as plaintext HTTP requests.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:48:46 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9297-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9296-1: GeographicLib vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9296-1-geographiclib-vulnerability-44635838</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9296-1-geographiclib-vulnerability-44635838</guid>
+      <description><![CDATA[It was discovered that GeographicLib incorrectly handled parsing certain angles in degrees, minutes, and seconds format, leading to a buffer overflow. An attacker could possibly use this issue to cause GeographicLib to crash, resulting in a denial of service.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:48:35 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9296-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9295-1: Apache Commons VFS vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9295-1-apache-commons-vfs-vulnerability-a42cbeff</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9295-1-apache-commons-vfs-vulnerability-a42cbeff</guid>
+      <description><![CDATA[Arnout Engelen discovered that Apache Commons VFS incorrectly handled encoded parent directory references in paths when resolving files within a base directory. An attacker could possibly use this issue to access files outside of the intended directory.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:47:26 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9295-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9301-1: OpenEXR vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9301-1-openexr-vulnerabilities-d9a8b937</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9301-1-openexr-vulnerabilities-d9a8b937</guid>
+      <description><![CDATA[This issue only affected Ubuntu 22.04 LTS. (CVE-2021-45942) It was discovered that OpenEXR did not properly validate the number of samples in deep scan line image files, leading to a heap-based buffer overflow. This issue only affected Ubuntu 24.04 LTS. (CVE-2023-5841) It was discovered that OpenEXR incorrectly handled certain uncompressed tiled image files, leading to a heap-based buffer overflow.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:45:07 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9301-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms</title>
@@ -393,69 +456,6 @@
       <pubDate>Tue, 01 Dec 2026 09:01:01 GMT</pubDate>
       <source url="https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/">SecurityWeek</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Azerbaijani Civil Society Targeted by Spyware Attack</title>
-      <link>https://secubuzz.com/news/azerbaijani-civil-society-targeted-by-spyware-atta-c33ba68f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/azerbaijani-civil-society-targeted-by-spyware-atta-c33ba68f</guid>
-      <description><![CDATA[Digital freedom groups reported that two spouses of Azerbaijani political prisoners were spearphished, deploying Windows spyware. The social engineering attack delivered malicious payloads that can exfiltrate credentials and monitor activity, though no data loss has been confirmed. Affected parties should enforce MFA, scrutinize email attachments, and apply the latest Windows updates to mitigate future threats.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
-      <source url="https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Microsoft Revamps Azure and Entra ID Bounty Programs</title>
-      <link>https://secubuzz.com/news/microsoft-revamps-azure-and-entra-id-bounty-progra-fa31a5a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-revamps-azure-and-entra-id-bounty-progra-fa31a5a6</guid>
-      <description><![CDATA[Microsoft revamped its Azure and Identity bug bounty programs, moving Entra ID into the Identity program and revising reward criteria for cloud and sign-in flaws. The Microsoft Identity Bounty Program lists awards up to $100,000 for select critical findings, not a guaranteed Azure payout. Security researchers should review the updated scope and submission requirements before reporting vulnerabilities.]]></description>
-      <pubDate>Tue, 01 Dec 2026 08:58:52 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-revamps-entra-id-bug-bounty/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105858: Important: json-glib security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105858-important-json-glib-security-upda-69fa734e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105858-important-json-glib-security-upda-69fa734e</guid>
-      <description><![CDATA[An update for json-glib is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 08:58:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105858">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FBI Initiates 90-Day Countershift Campaign Against AI Cyberattacks</title>
-      <link>https://secubuzz.com/news/fbi-initiates-90-day-countershift-campaign-against-5fecd750</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-initiates-90-day-countershift-campaign-against-5fecd750</guid>
-      <description><![CDATA[The FBI launched Countershift, a 90-day campaign targeting AI-driven cyberattacks, credential theft, and identity fraud across businesses, utilities, and local governments. The initiative tackles the rapid rise of AI-assisted phishing and credential harvesting that exploit social engineering and automated credential stuffing. Organizations should adopt the campaign’s guidance, including multi-factor authentication, AI-based threat detection, and rapid incident response planning.]]></description>
-      <pubDate>Tue, 01 Dec 2026 08:54:52 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105859: Important: json-glib security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105859-important-json-glib-security-upda-25c642ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105859-important-json-glib-security-upda-25c642ae</guid>
-      <description><![CDATA[An update for json-glib is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 08:47:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105859">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cryptographic Weaknesses Not Always Critical</title>
-      <link>https://secubuzz.com/news/cryptographic-weaknesses-not-always-critical-7a4cd8aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cryptographic-weaknesses-not-always-critical-7a4cd8aa</guid>
-      <description><![CDATA[An analysis argues that a significant cryptographic weakness does not automatically become critical, citing AI-driven discoveries of Linux kernel and PHP flaws. Automated research uncovered unknown bugs, but impact ranges from academic proofs to practical vulnerabilities. Teams should evaluate each weakness, patching only when exploitation potential or exposure is evident.]]></description>
-      <pubDate>Tue, 01 Dec 2026 08:46:04 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33562">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105857: Important: json-glib security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105857-important-json-glib-security-upda-115beb12</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105857-important-json-glib-security-upda-115beb12</guid>
-      <description><![CDATA[An update for json-glib is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 08:44:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105857">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
