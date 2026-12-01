@@ -5,8 +5,80 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:48:45 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chromium V8 Type Confusion CVE-2026-87564</title>
+      <link>https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87564-6accc3a9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87564-6accc3a9</guid>
+      <description><![CDATA[A type confusion flaw in Chromium’s V8 JavaScript engine lets attackers manipulate memory via crafted scripts. Identified as CVE-2026-87564, the bug can enable arbitrary code execution when untrusted content is processed, though no public exploit exists. Microsoft and Chromium teams have issued a patch in the latest update; users should apply it immediately to mitigate the risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:30:30 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>New USB2shell Attack Lets Hackers Gain Root Access with a Malicious USB</title>
+      <link>https://secubuzz.com/news/new-usb2shell-attack-lets-hackers-gain-root-access-c2ec365c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-usb2shell-attack-lets-hackers-gain-root-access-c2ec365c</guid>
+      <description><![CDATA[A malicious USB device can make an unpatched Linux system run commands as root, the operating system’s highest level of access. The flaw, dubbed usb2shell and tracked as CVE-2026-98232, kicks in when the Linux kernel automatically checks a newly connected USB storage device.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:22:06 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/new-usb2shell-attack/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Mono Authenticode Spoofing CVE-2023-35373</title>
+      <link>https://secubuzz.com/news/mono-authenticode-spoofing-cve-2023-35373-28cf220b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mono-authenticode-spoofing-cve-2023-35373-28cf220b</guid>
+      <description><![CDATA[Mono’s Authenticode validation can be spoofed, letting attackers trick the runtime into accepting unsigned or malicious assemblies. Identified as CVE-2023-35373, the flaw permits code execution when a crafted assembly bypasses signature checks, though no public exploit exists. Mono maintainers released a patch in the latest release; developers should update to the newest version to eliminate the vulnerability.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:12:07 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>JERA Data Breach: 400 Records Stolen</title>
+      <link>https://secubuzz.com/news/jera-data-breach-400-records-stolen-598f3918</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/jera-data-breach-400-records-stolen-598f3918</guid>
+      <description><![CDATA[Hackers accessed JERA’s systems and exfiltrated 400 records, including email addresses and business partner details. The breach involved credential theft and unauthorized data extraction, but no evidence of financial loss or system compromise has been reported. JERA has notified affected parties and is conducting a forensic investigation; organizations should review access controls and monitor for suspicious activity.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:01:01 GMT</pubDate>
+      <source url="https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Azerbaijani Civil Society Targeted by Spyware Attack</title>
+      <link>https://secubuzz.com/news/azerbaijani-civil-society-targeted-by-spyware-atta-c33ba68f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/azerbaijani-civil-society-targeted-by-spyware-atta-c33ba68f</guid>
+      <description><![CDATA[Digital freedom groups reported that two spouses of Azerbaijani political prisoners were spearphished, deploying Windows spyware. The social engineering attack delivered malicious payloads that can exfiltrate credentials and monitor activity, though no data loss has been confirmed. Affected parties should enforce MFA, scrutinize email attachments, and apply the latest Windows updates to mitigate future threats.]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+      <source url="https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Microsoft Revamps Azure and Entra ID Bounty Programs</title>
+      <link>https://secubuzz.com/news/microsoft-revamps-azure-and-entra-id-bounty-progra-fa31a5a6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-revamps-azure-and-entra-id-bounty-progra-fa31a5a6</guid>
+      <description><![CDATA[Microsoft revamped its Azure and Identity bug bounty programs, moving Entra ID into the Identity program and revising reward criteria for cloud and sign-in flaws. The Microsoft Identity Bounty Program lists awards up to $100,000 for select critical findings, not a guaranteed Azure payout. Security researchers should review the updated scope and submission requirements before reporting vulnerabilities.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:58:52 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-revamps-entra-id-bug-bounty/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:105859: Important: json-glib security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105859-important-json-glib-security-upda-25c642ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105859-important-json-glib-security-upda-25c642ae</guid>
+      <description><![CDATA[An update for json-glib is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:47:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105859">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:105857: Important: json-glib security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105857-important-json-glib-security-upda-115beb12</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105857-important-json-glib-security-upda-115beb12</guid>
+      <description><![CDATA[An update for json-glib is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:44:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105857">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:105861: Important: nodejs-nodemon security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-105861-important-nodejs-nodemon-security-3c019f98</link>
@@ -24,6 +96,24 @@
       <pubDate>Tue, 01 Dec 2026 08:33:45 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:105855">Red Hat Security Advisories</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>CISA Warns AI Tools Used Against Federal Agencies</title>
+      <link>https://secubuzz.com/news/cisa-warns-ai-tools-used-against-federal-agencies-4489401a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-warns-ai-tools-used-against-federal-agencies-4489401a</guid>
+      <description><![CDATA[CISA warned that attackers are using AI tools ARTEX, PentAGI, and HexStrike against federal civilian agencies and state and local organizations. A November 30 alert said the agency observed and responded to numerous incidents involving these tools, which accelerate attack execution and scale. Security teams should review CISA guidance and monitor for related activity across exposed systems.]]></description>
+      <pubDate>Tue, 01 Dec 2026 07:44:38 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</title>
+      <link>https://secubuzz.com/news/usb2shell-linux-kernel-flaw-lets-malicious-usb-dev-36106482</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usb2shell-linux-kernel-flaw-lets-malicious-usb-dev-36106482</guid>
+      <description><![CDATA[A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed "USB2Shell," is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. The vulnerability is tracked as CVE-2026-98232.]]></description>
+      <pubDate>Tue, 01 Dec 2026 07:38:25 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Issuerd Earns OpenID Certification as Keycloak Alternative</title>
@@ -278,6 +368,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Important frr10 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-frr10-security-update-5237f5d3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-frr10-security-update-5237f5d3</guid>
+      <description><![CDATA[Red Hat released an Important frr10 security update for RHEL 9.8 Extended Update Support. The advisory provides CVSS severity ratings through referenced CVE links but does not name a specific vulnerability or confirm active exploitation. Administrators should apply the updated frr10 packages through Red Hat channels and review the referenced CVE details for exposure assessment.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:32:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104797">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Moderate Clevis Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-moderate-clevis-security-update-9211f3ca</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-clevis-security-update-9211f3ca</guid>
+      <description><![CDATA[Red Hat released a security update for the clevis component in Red Hat Enterprise Linux 8.6 Extended Update Support. The update addresses a moderate-severity vulnerability, rated by Red Hat Product Security as Moderate; CVSS base scores are provided via CVE links in the references. Administrators should apply the clevis update through the standard RHEL update channels to mitigate the vulnerability.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:27:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104729">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Patches json-glib for High-Severity Flaw</title>
       <link>https://secubuzz.com/news/red-hat-patches-json-glib-for-high-severity-flaw-2e909c8d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-json-glib-for-high-severity-flaw-2e909c8d</guid>
@@ -347,114 +455,6 @@
       <description><![CDATA[A flaw in Ubuntu's zip utility lets attackers execute arbitrary commands by exploiting improper quoting of archive names during the -T test. The issue occurs when a user or automated system processes a specially crafted archive name, potentially enabling remote code execution. Update to the latest zip package; no workarounds are available.]]></description>
       <pubDate>Tue, 01 Dec 2026 00:38:57 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9289-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>XMLBeans Vulnerability Enables XML Entity Expansion</title>
-      <link>https://secubuzz.com/news/xmlbeans-vulnerability-enables-xml-entity-expansio-2153f413</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/xmlbeans-vulnerability-enables-xml-entity-expansio-2153f413</guid>
-      <description><![CDATA[An Ubuntu security notice reports a flaw in XMLBeans that fails to configure XML parsers against malicious input. The vulnerability permits XML entity expansion attacks, potentially exhausting system resources and causing a denial-of-service condition. Users should update to the latest XMLBeans package or apply the provided patch to mitigate the resource-exhaustion risk.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:37:51 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9287-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>phpPgAdmin Deserialization Flaw Enables Arbitrary Code Execution</title>
-      <link>https://secubuzz.com/news/phppgadmin-deserialization-flaw-enables-arbitrary-c7e5cbbb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/phppgadmin-deserialization-flaw-enables-arbitrary-c7e5cbbb</guid>
-      <description><![CDATA[A deserialization flaw in phpPgAdmin permits attackers to execute arbitrary code by feeding untrusted data into the application. The vulnerability arises from improper handling of serialized input, which can be exploited remotely without authentication to gain full control of the server. Security teams should update phpPgAdmin to the latest version and enforce strict input validation to mitigate the risk.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:37:43 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9286-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Pgpool-II Exposes Credentials, Bypasses Authentication - CVE-2023-2025</title>
-      <link>https://secubuzz.com/news/pgpool-ii-exposes-credentials-bypasses-authenticat-eac427d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pgpool-ii-exposes-credentials-bypasses-authenticat-eac427d2</guid>
-      <description><![CDATA[Three CVEs (CVE-2023-22332, CVE-2024-45624, CVE-2025-46801) in Pgpool-II allow authenticated attackers to read other users’ credentials or bypass authentication on Ubuntu 16.04, 20.04, 22.04, and 24.04. The flaws stem from improper table-access enforcement and faulty client-authentication handling, enabling credential leakage or unauthorized login. Ubuntu has issued patches for all affected releases; administrators should apply them immediately to eliminate the risk.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:37:22 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9285-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>OpenRazer Driver Buffer Overflows Expose Privilege Escalation</title>
-      <link>https://secubuzz.com/news/openrazer-driver-buffer-overflows-expose-privilege-4e266de2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openrazer-driver-buffer-overflows-expose-privilege-4e266de2</guid>
-      <description><![CDATA[OpenRazer drivers for keyboards, mice, and accessories on Ubuntu 20.04 and 22.04 LTS have buffer overflow flaws that let attackers read stack addresses. The flaws (CVE-2022-23467, CVE-2022-29021-23) stem from improper USB data size validation, enabling denial of service or privilege escalation. Canonical and Red Hat released patches; users should update OpenRazer to the latest package.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:36:46 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9283-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Mbed TLS CVEs Cause Buffer Overflows and Key Exposure</title>
-      <link>https://secubuzz.com/news/mbed-tls-cves-cause-buffer-overflows-and-key-expos-f78a10ac</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mbed-tls-cves-cause-buffer-overflows-and-key-expos-f78a10ac</guid>
-      <description><![CDATA[Ubuntu 22.04 LTS users face Mbed TLS flaws CVE-2022-35409, CVE-2022-46392, and a DTLS ID overflow that can cause crashes, data exposure, or RSA key leakage. They arise from improper ClientHello handling, weak RSA key protection, and unchecked DTLS IDs, each with moderate-to-high CVSS. Ubuntu released patched Mbed TLS packages; administrators should update immediately to mitigate over-read, overflow, and side-channel risks.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:36:34 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9281-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>mat2 Path Validation Flaw Enables Sensitive Data Exposure</title>
-      <link>https://secubuzz.com/news/mat2-path-validation-flaw-enables-sensitive-data-e-379ae514</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mat2-path-validation-flaw-enables-sensitive-data-e-379ae514</guid>
-      <description><![CDATA[Ubuntu 22.04 users face a flaw in the mat2 library that fails to validate file paths during ZIP archive cleaning, potentially allowing path traversal. An attacker could craft a malicious archive to trick the system into accessing sensitive files, leading to possible data exposure. Ubuntu has released a patched mat2 package; administrators should update immediately to prevent exploitation.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:36:03 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9280-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Firebird XDR Handling Bug Causes Crash</title>
-      <link>https://secubuzz.com/news/firebird-xdr-handling-bug-causes-crash-059c542e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/firebird-xdr-handling-bug-causes-crash-059c542e</guid>
-      <description><![CDATA[Firebird’s XDR message handling incorrectly processes certain client packets, leading to a NULL pointer dereference that can crash the database server. The flaw is a denial-of-service vulnerability; it requires an attacker to send malformed XDR data. Ubuntu recommends applying the provided patch that fixes XDR parsing, and suggests restarting Firebird to clear any corrupted state.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:35:53 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9277-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9274-1: Apache Log4j 2 vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9274-1-apache-log4j-2-vulnerabilities-9eafb858</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9274-1-apache-log4j-2-vulnerabilities-9eafb858</guid>
-      <description><![CDATA[It was discovered that Apache Log4j 2 was vulnerable to a remote code execution attack when configured to use a JDBC Appender with a JNDI LDAP data source URI. This issue only affected Ubuntu 16.04 LTS. (CVE-2021-44832) Hideki Okamoto and Guy Lederfein discovered that Apache Log4j 2 did not protect against infinite recursion in lookup evaluation.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:35:08 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9274-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat releases python-pyasn1 security update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-python-pyasn1-security-update-e7cc8e25</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-python-pyasn1-security-update-e7cc8e25</guid>
-      <description><![CDATA[Red Hat issued a security update for python-pyasn1 on Red Hat Enterprise Linux 9.8 Extended Update Support. The advisory indicates an Important impact per CVSS, but no specific CVE identifiers are listed. Administrators should install the updated python-pyasn1 package promptly and consult the advisory for CVE references to mitigate potential exploitation.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:30:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104730">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>XMLTooling SSRF Vulnerability Discovered</title>
-      <link>https://secubuzz.com/news/xmltooling-ssrf-vulnerability-discovered-681b4e68</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/xmltooling-ssrf-vulnerability-discovered-681b4e68</guid>
-      <description><![CDATA[XMLTooling accepts malformed KeyInfo elements, enabling attackers to craft XML signatures that may trigger server-side request forgery. The flaw stems from inadequate validation of KeyInfo content, exposing internal services without authentication; no public exploit exists yet. Ubuntu advises installing the latest patch that corrects XMLTooling’s signature parsing, and recommends limiting outbound traffic from affected services.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:29:41 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9288-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat releases json-glib security update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-json-glib-security-update-323bfb53</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-json-glib-security-update-323bfb53</guid>
-      <description><![CDATA[Red Hat released a security update for json-glib on Red Hat Enterprise Linux 10. The update addresses multiple vulnerabilities with a CVSS base score indicating an Important impact, though specific CVE identifiers are not listed in the advisory. Users should apply the json-glib update immediately to mitigate potential exploitation and consult the advisory for detailed CVE references.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:29:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104770">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104709: Critical: edk2 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104709-critical-edk2-security-update-0e390d53</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104709-critical-edk2-security-update-0e390d53</guid>
-      <description><![CDATA[An update for edk2 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:29:18 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104709">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
