@@ -1,5 +1,194 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-140252",
+    "cveID": "CVE-2026-140252",
+    "slug": "cve-2026-140252",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-667",
+    "ransomware": false,
+    "description": "When node-tar's synchronous stream extraction (tar.x({ sync: true }) without the file option, or a directly-constructed UnpackSync stream) processes any archive entry that fails, the stream never emits end, finish, or close. A single failing entry, for example a hardlink whose target does not exist (one 512-byte entry), emits a TAR_ENTRY_ERROR warning and then hangs the stream.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-25mm-r35j-6hgm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140252"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140015",
+    "cveID": "CVE-2026-140015",
+    "slug": "cve-2026-140015",
+    "vendor": "RubyGems",
+    "product": "websocket-driver",
+    "name": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "A WebSocket server implemented using websocket-driver can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.",
+    "requiredAction": "Upgrade websocket-driver to version 0.9.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7c6x-34q5-4g2j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140015"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140001",
+    "cveID": "CVE-2026-140001",
+    "slug": "cve-2026-140001",
+    "vendor": "npm",
+    "product": "websocket-driver",
+    "name": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "A server accepting WebSocket connections using websocket-driver can be made to run out of memory by a client sending an indefinite stream of zero-length fragmented message frames.",
+    "requiredAction": "Upgrade websocket-driver to version 0.8.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7487-9gcw-9w8w"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140001"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140002",
+    "cveID": "CVE-2026-140002",
+    "slug": "cve-2026-140002",
+    "vendor": "npm",
+    "product": "websocket-driver",
+    "name": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "A WebSocket server implemented using websocket-driver can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.",
+    "requiredAction": "Upgrade websocket-driver to version 0.8.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v674-7268-hvqh"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140002"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140095",
+    "cveID": "CVE-2026-140095",
+    "slug": "cve-2026-140095",
+    "vendor": "Pip",
+    "product": "semver",
+    "name": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "python-semver/python-semver is the Python Semantic Versioning library published on PyPI as semver. At src/semver/version.py:95 it defines: The pattern is used by bump_build() to find and increment the last numeric component of a version string's build metadata.",
+    "requiredAction": "Upgrade semver to version 3.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140095"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140098",
+    "cveID": "CVE-2026-140098",
+    "slug": "cve-2026-140098",
+    "vendor": "npm",
+    "product": "vite",
+    "name": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "With 8.4.0-beta.1, the contents of files that are outside server.fs.allow and not included in server.fs.deny can be returned to the browser.",
+    "requiredAction": "Upgrade vite to version 8.4.0-beta.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qppr-rxr4-jjq2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140098"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140014",
+    "cveID": "CVE-2026-140014",
+    "slug": "cve-2026-140014",
+    "vendor": "Rust (Cargo)",
+    "product": "cookie",
+    "name": "cookie: Private cookie nonces can repeat in processes that fork",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-323",
+    "ransomware": false,
+    "description": "Only applications that call fork() and then add private (encrypted) cookies on the thread that forked, in more than one of the resulting processes. This is an uncommon way to deploy a Rust web application. In particular: Rocket is not affected. axum is not affected as normally run. It is affected only when an application forks worker processes itself and runs each on a current-thread runtime.",
+    "requiredAction": "Upgrade cookie to version 0.18.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8wcq-xq25-7fhm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140014"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-140099",
     "cveID": "CVE-2026-140099",
     "slug": "cve-2026-140099",
@@ -1128,187 +1317,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114494"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-hrpp-p4fc-wwf8",
-    "cveID": "GHSA-hrpp-p4fc-wwf8",
-    "slug": "ghsa-hrpp-p4fc-wwf8",
-    "vendor": "Go",
-    "product": "traefik (v2) · traefik",
-    "name": "Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 7,
-    "severity": "High",
-    "cwe": "CWE-488",
-    "ransomware": false,
-    "description": "There is a high severity authentication vulnerability in Traefik's ForwardAuth middleware when the authentication server uses a connection-bound scheme such as NTLM or SPNEGO/Kerberos \"Negotiate\" (for example IIS Windows Authentication).",
-    "requiredAction": "Upgrade traefik (v2) · traefik to version 2.11.60 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hrpp-p4fc-wwf8"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-135388",
-    "cveID": "CVE-2026-135388",
-    "slug": "cve-2026-135388",
-    "vendor": "Go",
-    "product": "dtls (v3) · pion",
-    "name": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 9.1,
-    "severity": "Critical",
-    "cwe": "CWE-347",
-    "ransomware": false,
-    "description": "Pion DTLS did not consistently validate that a handshake signature scheme matched the certificate's public key type and required hash algorithm. An attacker could exploit this mismatch to bypass proof of possession of a certificate's private key and impersonate that certificate's owner. Discovered by Anthropic's OSS Scanner, tracking ID 0Q4PYECH.",
-    "requiredAction": "Upgrade dtls (v3) · pion to version 3.1.13 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135388"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-r73q-gwx2-fpxm",
-    "cveID": "GHSA-r73q-gwx2-fpxm",
-    "slug": "ghsa-r73q-gwx2-fpxm",
-    "vendor": "Go",
-    "product": "hugo · gohugoio",
-    "name": "Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 6.7,
-    "severity": "Medium",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "A theme or module could define its own module.replacements and mount directories anywhere on the host.",
-    "requiredAction": "Upgrade hugo · gohugoio to version 0.168.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r73q-gwx2-fpxm"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-134019",
-    "cveID": "CVE-2026-134019",
-    "slug": "cve-2026-134019",
-    "vendor": "Pip",
-    "product": "tables",
-    "name": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 9.8,
-    "severity": "Critical",
-    "cwe": "CWE-502",
-    "ransomware": false,
-    "description": "PyTables stores non-primitive Python objects as pickled HDF5 attributes and, on read, auto-unpickles them using a heuristic (a numpy.bytes_ scalar whose value ends in b'.' is treated as a pickle) with no allowlist and no safe unpickler. As a result, merely opening a malicious .h5 file and reading a metadata attribute can execute attacker-controlled code.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134019"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94599",
-    "cveID": "CVE-2026-94599",
-    "slug": "cve-2026-94599",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 6.1,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "This is a reflected Cross-Site Scripting (XSS) vulnerability in the search function of the news module. It is caused by the search keyword being URL-decoded after it has already been sanitized (CWE-174: Double Decoding of the Same Data). The q parameter is read with $nv_Request->get_title(), which neutralizes ', \", < and >.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.5.13 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3q6c-wfxw-7hj6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94599"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94598",
-    "cveID": "CVE-2026-94598",
-    "slug": "cve-2026-94598",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "A stored cross-site scripting (XSS) vulnerability exists in the HTML sanitizer of NukeViet\\Core\\Request (filterTags() and filterAttr()). When an attribute contains HTML content (the srcdoc attribute of <iframe>), the sanitizer decodes its value and filters it again with filterTags().",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.5.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-p7cw-whjw-crcm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94598"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94597",
-    "cveID": "CVE-2026-94597",
-    "slug": "cve-2026-94597",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-184",
-    "ransomware": false,
-    "description": "This is a Remote Code Execution (RCE) vulnerability (CWE-434) reachable through NukeViet's file-upload pipeline (NukeViet\\Files\\Upload::save_file()). The pipeline is used by the admin uploader and by user-facing endpoints: avatar, banner, and comment attachments (when enabled).",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.5.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2cvj-x8hg-6wcq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94597"
       }
     ],
     "source": "GITHUB"

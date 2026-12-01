@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "illinois-alabama-systems-down-after-cyber-incident-573ae28d",
+    "title": "Illinois, Alabama Systems Down After Cyber Incidents",
+    "summary": "Cook County Circuit Court in Illinois and Alabama’s state pension system experienced cyberattacks that disrupted services during Thanksgiving and forced the pension site offline. Investigations indicate the attacks leveraged known vulnerabilities in web applications, but no evidence of data exfiltration has surfaced. Security teams should apply vendor patches, upgrade to supported platforms, and conduct forensic analysis to prevent recurrence.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+    "publishedAt": "2026-12-01T18:39:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "illinois-alabama-systems-down-after-cyber-incident",
+      "article-573ae28d",
+      "573ae28d",
+      "illinois-alabama-systems-down-after-cyber-incident-29d816",
+      "illinois-alabama-systems-down-after-cyber-incidents"
+    ]
+  },
+  {
+    "slug": "usn-9347-1-xmedcon-vulnerability-e01a3d76",
+    "title": "USN-9347-1: XMedCon vulnerability",
+    "summary": "It was discovered that XMedCon incorrectly handled certain DICOM files, leading to an integer underflow. If a user or automated system were tricked into opening a specially crafted DICOM file, an attacker could possibly use this issue to cause XMedCon to crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9347-1",
+    "publishedAt": "2026-12-01T18:21:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9347-1-xmedcon-vulnerability",
+      "article-e01a3d76",
+      "e01a3d76",
+      "usn-9347-1-xmedcon-vulnerability-7e5d89"
+    ]
+  },
+  {
+    "slug": "fbi-warns-founders-of-new-crypto-theft-scam-018b0ce6",
+    "title": "FBI Warns Founders of New Crypto Theft Scam",
+    "summary": "FBI warns tech startup founders about a new crypto theft scam that exploits publicly available personal data to gain trust before arranging in-person meetings. The scheme relies on social engineering and credential harvesting, but no confirmed exploitation of software vulnerabilities has been reported. Founders should verify identities, use multi-factor authentication, and avoid sharing sensitive information before meeting.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+    "publishedAt": "2026-12-01T18:09:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-warns-founders-of-new-crypto-theft-scam",
+      "article-018b0ce6",
+      "018b0ce6",
+      "fbi-warns-founders-of-new-crypto-theft-scam-4bddae"
+    ]
+  },
+  {
     "slug": "canada-export-system-breached-by-ai-attack-2cd18821",
     "title": "Canada Export System Breached by AI Attack",
     "summary": "Attackers exploited weaknesses in Canada’s New Export Controls Online (NEXCOL) system using AI-powered tools, breaching the platform and forcing a shutdown. The exploit leveraged undisclosed vulnerabilities that allowed unauthorized access to export permit data, though no exfiltration has been confirmed. The Canadian government has taken NEXCOL offline and is working to apply security fixes and restore service.",
@@ -29,6 +84,61 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "anthropic-criticized-over-rsa-2048-research-disclo-2c54a38a",
+    "title": "Anthropic Criticized Over RSA-2048 Research Disclosure",
+    "summary": "Anthropic faced backlash after its cryptography study sparked speculation that a frontier model could break RSA-2048 encryption. The claim, lacking peer review, raised concerns about the model’s ability to solve mathematical problems, yet no concrete vulnerability was shown. Anthropic clarified its methodology and urged the community to await formal validation before drawing conclusions, advising security teams to monitor future disclosures.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+    "publishedAt": "2026-12-01T17:50:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-criticized-over-rsa-2048-research-disclo",
+      "article-2c54a38a",
+      "2c54a38a",
+      "anthropic-criticized-over-rsa-2048-research-disclo-323f70",
+      "anthropic-criticized-over-rsa-2048-research-disclosure"
+    ]
+  },
+  {
+    "slug": "usn-9345-1-xtrlock-vulnerability-ba484b5f",
+    "title": "USN-9345-1: xtrlock vulnerability",
+    "summary": "It was discovered that xtrlock did not block multitouch events. A local attacker could possibly use this issue to send input to and control applications while the screen was locked.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9345-1",
+    "publishedAt": "2026-12-01T17:22:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9345-1-xtrlock-vulnerability",
+      "article-ba484b5f",
+      "ba484b5f",
+      "usn-9345-1-xtrlock-vulnerability-7e5d90"
+    ]
+  },
+  {
+    "slug": "usn-9338-1-haml-vulnerability-203484a6",
+    "title": "USN-9338-1: Haml vulnerability",
+    "summary": "It was discovered that Haml did not properly escape the single quote character. If Haml were made to process specially crafted input, an attacker could possibly use this issue to inject arbitrary HTML attributes and perform cross-site scripting attacks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9338-1",
+    "publishedAt": "2026-12-01T17:21:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9338-1-haml-vulnerability",
+      "article-203484a6",
+      "203484a6",
+      "usn-9338-1-haml-vulnerability-7e5dfa"
+    ]
+  },
+  {
     "slug": "red-hat-issues-maven-3-9-security-update-348f4d8c",
     "title": "Red Hat Issues Maven 3.9 Security Update",
     "summary": "Red Hat released a security update for the maven:3.9 module on RHEL 9, addressing multiple vulnerabilities that could allow remote code execution. The update carries an Important impact rating, with CVSS base scores available via the CVE links in the advisory, but no specific CVE identifiers are listed. Users should apply the update immediately to mitigate the risk.",
@@ -44,6 +154,24 @@ export const news: NewsBrief[] = [
       "article-348f4d8c",
       "348f4d8c",
       "red-hat-issues-maven-3-9-security-update-2ee32b"
+    ]
+  },
+  {
+    "slug": "microsoft-adds-captcha-before-sms-voice-mfa-codes-98126bff",
+    "title": "Microsoft Adds CAPTCHA Before SMS/Voice MFA Codes",
+    "summary": "Microsoft rolled out an additional verification step for Entra ID users relying on SMS or voice calls for multifactor authentication. The change addresses potential man-in-the-middle attacks that could intercept or spoof verification codes, mitigating credential theft risk. The update is available globally, and administrators should enable the new CAPTCHA step to strengthen MFA security.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/entra-id-mfa-verification/",
+    "publishedAt": "2026-12-01T17:13:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-adds-captcha-before-sms-voice-mfa-codes",
+      "article-98126bff",
+      "98126bff",
+      "microsoft-adds-captcha-before-sms-voice-mfa-codes-265aa5"
     ]
   },
   {
@@ -120,6 +248,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "meta-claims-glasses-hide-faces-privacy-groups-disp-434250f0",
+    "title": "Meta Claims Glasses Hide Faces; Privacy Groups Dispute",
+    "summary": "Meta asserted that its new glasses conceal users’ faces before transmitting images, a claim contested by privacy advocacy groups. The dispute centers on whether the device’s on-device processing effectively masks facial data, raising concerns about potential privacy violations. Until independent verification is available, users should review Meta’s privacy policy and consider disabling image transmission features.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
+    "publishedAt": "2026-12-01T17:02:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "meta-claims-glasses-hide-faces-privacy-groups-disp",
+      "article-434250f0",
+      "434250f0",
+      "meta-claims-glasses-hide-faces-privacy-groups-disp-1b78f4",
+      "meta-claims-glasses-hide-faces-privacy-groups-dispute"
+    ]
+  },
+  {
     "slug": "cisa-responding-to-numerous-ai-attacks-on-federal-309cabce",
     "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
     "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
@@ -158,6 +305,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-105999-important-xorg-x11-server-xwaylan-b8716939",
+    "title": "RHSA-2026:105999: Important: xorg-x11-server-Xwayland security update",
+    "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105999",
+    "publishedAt": "2026-12-01T16:53:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105999-important-xorg-x11-server-xwaylan",
+      "article-b8716939",
+      "b8716939",
+      "rhsa-2026-105999-important-xorg-x11-server-xwaylan-2ee2d6",
+      "rhsa-2026-105999-important-xorg-x11-server-xwayland-security"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105997-important-libfontenc-security-upd-ae0a0fd8",
+    "title": "RHSA-2026:105997: Important: libfontenc security update",
+    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105997",
+    "publishedAt": "2026-12-01T16:51:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105997-important-libfontenc-security-upd",
+      "article-ae0a0fd8",
+      "ae0a0fd8",
+      "rhsa-2026-105997-important-libfontenc-security-upd-2ee2d6",
+      "rhsa-2026-105997-important-libfontenc-security-update"
+    ]
+  },
+  {
     "slug": "codesys-control-rte-vulnerabilities-exposed-97452bad",
     "title": "Codesys Control RTE Vulnerabilities Exposed",
     "summary": "Canadian Cyber Centre issued an advisory for multiple vulnerabilities in Codesys Control RTE (SL) and related products, affecting versions before 3.5.22.50 across several platforms. The flaws allow attackers to compromise the runtime environment, potentially enabling unauthorized code execution or denial of service. Users should review the PDFs and apply the latest firmware or software patches promptly.",
@@ -173,6 +358,25 @@ export const news: NewsBrief[] = [
       "article-97452bad",
       "97452bad",
       "codesys-control-rte-vulnerabilities-exposed-3684da"
+    ]
+  },
+  {
+    "slug": "central-banks-warn-ai-attacks-could-disrupt-paymen-21bd2b29",
+    "title": "Central Banks Warn AI Attacks Could Disrupt Payments",
+    "summary": "Central banks surveyed by OMFIF and Giesecke+Devrient warned that AI-driven cyberattacks could cripple global payment systems. The report noted that a 24-hour outage of key payment infrastructure would pose a critical threat to financial stability, with 70% of banks concerned. Banks should strengthen AI resilience, conduct scenario testing, and coordinate with regulators to mitigate systemic risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/central-banks-warn-ai-enabled-cyberattacks/",
+    "publishedAt": "2026-12-01T16:50:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "central-banks-warn-ai-attacks-could-disrupt-paymen",
+      "article-21bd2b29",
+      "21bd2b29",
+      "central-banks-warn-ai-attacks-could-disrupt-paymen-70cc8e",
+      "central-banks-warn-ai-attacks-could-disrupt-payments"
     ]
   },
   {
@@ -1965,6 +2169,44 @@ export const news: NewsBrief[] = [
       "df97bcf6",
       "anthropic-finds-theoretical-quantum-attack-on-nist-7bfbe4",
       "anthropic-finds-theoretical-quantum-attack-on-nist-pqc-stand"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105342-critical-389-ds-base-security-upd-4fa83237",
+    "title": "RHSA-2026:105342: Critical: 389-ds-base security update",
+    "summary": "An update for 389-ds-base is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105342",
+    "publishedAt": "2026-12-01T03:50:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105342-critical-389-ds-base-security-upd",
+      "article-4fa83237",
+      "4fa83237",
+      "rhsa-2026-105342-critical-389-ds-base-security-upd-2ee2bf",
+      "rhsa-2026-105342-critical-389-ds-base-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104723-important-mariadb-10-11-security-2e9da445",
+    "title": "RHSA-2026:104723: Important: mariadb:10.11 security update",
+    "summary": "An update for the mariadb:10.11 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104723",
+    "publishedAt": "2026-12-01T03:44:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104723-important-mariadb-10-11-security",
+      "article-2e9da445",
+      "2e9da445",
+      "rhsa-2026-104723-important-mariadb-10-11-security-2ee259",
+      "rhsa-2026-104723-important-mariadb-10-11-security-update"
     ]
   },
   {
@@ -9190,287 +9432,6 @@ export const news: NewsBrief[] = [
       "article-8b2c5762",
       "8b2c5762",
       "gitlab-issues-patches-for-multiple-vulnerabilities-4ddfa6"
-    ]
-  },
-  {
-    "slug": "fifa-breach-exposes-personal-and-business-data-2e2f7c66",
-    "title": "FIFA Breach Exposes Personal and Business Data",
-    "summary": "In a recent cyberattack, FIFA’s systems were compromised, exposing personal and business information of members and staff. The breach involved limited data, with no financial records or large-scale credential theft reported, and the attack vector remains unknown. FIFA is working with authorities to assess the scope, enforce multi-factor authentication, and monitor for credential leaks while no patch has been released.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/fifa-data-breach-limited",
-    "publishedAt": "2026-11-25T20:40:00.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/"
-      }
-    ],
-    "aliases": [
-      "fifa-breach-exposes-personal-and-business-data",
-      "article-2e2f7c66",
-      "2e2f7c66",
-      "fifa-breach-exposes-personal-and-business-data-5379de"
-    ]
-  },
-  {
-    "slug": "usn-9202-1-kerberos-vulnerabilities-631610e3",
-    "title": "USN-9202-1: Kerberos vulnerabilities",
-    "summary": "A remote attacker could possibly use this issue to cause the KDC to crash, resulting in a denial of service. (CVE-2026-107364) It was discovered that the Kerberos KDC incorrectly handled malformed client names in PAC data during S4U2Proxy requests. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-107708) It was discovered that Kerberos incorrectly handled certain KRB-CRED messages.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9202-1",
-    "publishedAt": "2026-11-25T20:37:30.000Z",
-    "cves": [
-      "CVE-2026-107364",
-      "CVE-2026-107708",
-      "CVE-2026-107778",
-      "CVE-2026-107884",
-      "CVE-2026-111423",
-      "CVE-2026-112314",
-      "CVE-2026-112315",
-      "CVE-2026-112316",
-      "CVE-2026-112320",
-      "CVE-2026-112321",
-      "CVE-2026-112317",
-      "CVE-2026-112318",
-      "CVE-2026-112319",
-      "CVE-2026-112322",
-      "CVE-2026-112323",
-      "CVE-2026-118380",
-      "CVE-2026-119079",
-      "CVE-2026-71199",
-      "CVE-2026-71200"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9202-1-kerberos-vulnerabilities",
-      "article-631610e3",
-      "631610e3",
-      "usn-9202-1-kerberos-vulnerabilities-7e6d85"
-    ]
-  },
-  {
-    "slug": "cve-2026-134070-improper-input-sanitization-in-the-45dcbcad",
-    "title": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",
-    "summary": "We identified CVE-2026-134070, where improper input validation in the AWS-managed AWS Systems Manager Automation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3 might allow an authenticated remote user who is permitted to run the runbook to set unintended configuration in the account's Regional Session Manager preferences document (SSM-SessionManagerRunShell) via a crafted S3KeyPrefix parameter value.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-203-aws/",
-    "publishedAt": "2026-11-25T19:41:20.000Z",
-    "cves": [
-      "CVE-2026-134070"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-134070-improper-input-sanitization-in-the",
-      "article-45dcbcad",
-      "45dcbcad",
-      "cve-2026-134070-improper-input-sanitization-in-the-510fd7",
-      "cve-2026-134070-improper-input-sanitization-in-the-aws-confi"
-    ]
-  },
-  {
-    "slug": "italy-switzerland-warn-of-ai-powered-autonomous-cy-ae3f11f0",
-    "title": "Italy, Switzerland Warn of AI-Powered Autonomous Cyberattacks",
-    "summary": "Italian and Swiss cybersecurity agencies issued a warning about autonomous cyberattacks driven by AI agents targeting critical infrastructure organizations. The advisory highlights the increasing capability of automated threat actors to launch coordinated attacks without human intervention. Security teams should monitor for anomalous activity, enforce strict access controls, and update AI detection systems to mitigate potential threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-    "publishedAt": "2026-11-25T19:39:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "italy-switzerland-warn-of-ai-powered-autonomous-cy",
-      "article-ae3f11f0",
-      "ae3f11f0",
-      "italy-switzerland-warn-of-ai-powered-autonomous-cy-7462ef",
-      "italy-switzerland-warn-of-ai-powered-autonomous-cyberattacks"
-    ]
-  },
-  {
-    "slug": "networkmanager-d-bus-privilege-escalation-exploite-f6bc7047",
-    "title": "NetworkManager D-Bus Privilege Escalation Exploited",
-    "summary": "A flaw in Ubuntu's NetworkManager grants the whoopsie user unrestricted D-Bus access to root-only methods, enabling local privilege escalation. The vulnerability could allow an attacker to disrupt networking, modify logging, or alter connection configurations, potentially impacting system stability. Ubuntu has released an update that restricts whoopsie D-Bus permissions; administrators should apply the patch or disable whoopsie to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9201-1",
-    "publishedAt": "2026-11-25T19:31:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "networkmanager-d-bus-privilege-escalation-exploite",
-      "article-f6bc7047",
-      "f6bc7047",
-      "networkmanager-d-bus-privilege-escalation-exploite-7e6d88",
-      "networkmanager-d-bus-privilege-escalation-exploited"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103537-critical-satellite-6-16-eus-secur-e643795d",
-    "title": "RHSA-2026:103537: Critical: Satellite 6.16 EUS security update",
-    "summary": "A security update for Red Hat Satellite 6.16 EUS is now available. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103537",
-    "publishedAt": "2026-11-25T19:24:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103537-critical-satellite-6-16-eus-secur",
-      "article-e643795d",
-      "e643795d",
-      "rhsa-2026-103537-critical-satellite-6-16-eus-secur-2ee1de",
-      "rhsa-2026-103537-critical-satellite-6-16-eus-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103534-critical-satellite-6-19-security-4456e306",
-    "title": "RHSA-2026:103534: Critical: Satellite 6.19 security update",
-    "summary": "A security update for Red Hat Satellite 6.19 is now available. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE links in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103534",
-    "publishedAt": "2026-11-25T19:22:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103534-critical-satellite-6-19-security",
-      "article-4456e306",
-      "4456e306",
-      "rhsa-2026-103534-critical-satellite-6-19-security-2ee1de",
-      "rhsa-2026-103534-critical-satellite-6-19-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103536-critical-satellite-6-17-security-bbacc4fc",
-    "title": "RHSA-2026:103536: Critical: Satellite 6.17 security update",
-    "summary": "A security update for Red Hat Satellite 6.17 is now available. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE links in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103536",
-    "publishedAt": "2026-11-25T19:22:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103536-critical-satellite-6-17-security",
-      "article-bbacc4fc",
-      "bbacc4fc",
-      "rhsa-2026-103536-critical-satellite-6-17-security-2ee1de",
-      "rhsa-2026-103536-critical-satellite-6-17-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-satellite-6-19-critical-update-released-19a12c89",
-    "title": "Red Hat Satellite 6.19 Critical Update Released",
-    "summary": "A critical update for Red Hat Satellite 6.19 patches multiple vulnerabilities that could allow unauthenticated remote code execution. The update includes patches for undisclosed flaws, each with a CVSS base score via CVE links, rated Critical by Red Hat Product Security. Red Hat recommends applying the Satellite 6.19 update immediately to mitigate the risk, with no additional workarounds required.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103535",
-    "publishedAt": "2026-11-25T19:22:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-satellite-6-19-critical-update-released",
-      "article-19a12c89",
-      "19a12c89",
-      "red-hat-satellite-6-19-critical-update-released-2ee1de"
-    ]
-  },
-  {
-    "slug": "drupal-core-vulnerability-cve-2026-136716-exploite-b1dc9d75",
-    "title": "Drupal Core Vulnerability CVE-2026-136716 Exploited in Wild",
-    "summary": "Drupal core versions before 10.6.23, 11.3.23, and 11.4.14 were compromised by attackers exploiting CVE-2026-136716, a critical access-bypass flaw that allowed unauthenticated takeover of site administration. The vulnerability bypasses authentication, enabling attackers to gain control, exfiltrate data, and disrupt services across affected websites. Drupal administrators must immediately apply the latest patch releases and review vendor guidance to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1209",
-    "publishedAt": "2026-11-25T19:21:44.000Z",
-    "cves": [
-      "CVE-2026-136716",
-      "CVE-2026-132165"
-    ],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-      },
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/drupal-website-takeover-flaw/"
-      }
-    ],
-    "aliases": [
-      "drupal-core-vulnerability-cve-2026-136716-exploite",
-      "article-b1dc9d75",
-      "b1dc9d75",
-      "drupal-core-vulnerability-cve-2026-136716-exploite-1fb708",
-      "drupal-core-vulnerability-cve-2026-136716-exploited-in-wild"
-    ]
-  },
-  {
-    "slug": "hitachi-energy-rtu500-firmware-vulnerabilities-dis-e71c0a24",
-    "title": "Hitachi Energy RTU500 Firmware Vulnerabilities Disclosed",
-    "summary": "Hitachi Energy disclosed vulnerabilities in RTU500 CMU firmware versions up to 13.9.1, 12.7.8, 13.5.4, 13.6.3, 13.7.8, and 13.8.2 via the Cosminexus component. The flaws may allow attackers to gain unauthorized control or disrupt industrial control system operations, posing safety risks. Hitachi urges users to apply the latest firmware patches promptly and review vendor documentation for update instructions.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1208",
-    "publishedAt": "2026-11-25T19:11:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hitachi-energy-rtu500-firmware-vulnerabilities-dis",
-      "article-e71c0a24",
-      "e71c0a24",
-      "hitachi-energy-rtu500-firmware-vulnerabilities-dis-5c7d5d",
-      "hitachi-energy-rtu500-firmware-vulnerabilities-disclosed"
-    ]
-  },
-  {
-    "slug": "thanksgiving-thanks-and-critiques-from-david-71beab41",
-    "title": "Thanksgiving Thanks and Critiques from David",
-    "summary": "On November 25, 2026, David posted a Thanksgiving-themed note thanking the cybersecurity community and addressing threat actors. The brief message acknowledges community efforts, offers gratitude, and delivers a few pointed remarks toward malicious actors. No technical vulnerabilities or incidents are reported, making it a general commentary on community resilience today.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
-    "publishedAt": "2026-11-25T19:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "thanksgiving-thanks-and-critiques-from-david",
-      "article-71beab41",
-      "71beab41",
-      "thanksgiving-thanks-and-critiques-from-david-7fab34"
-    ]
-  },
-  {
-    "slug": "socket-calm-theme-launches-for-vs-code-vim-neovim-42ce8e5d",
-    "title": "Socket Calm Theme Launches for VS Code, Vim, Neovim",
-    "summary": "Socket Calm, a free open-source syntax highlighting theme, has been released for VS Code, Vim, and Neovim. The theme draws inspiration from Socket's design system, offering consistent color palettes and readability enhancements across editors. Users can install the theme via the respective extension repositories or package managers, with no licensing restrictions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/socket-syntax-highlighting-theme",
-    "publishedAt": "2026-11-25T18:52:26.336Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-calm-theme-launches-for-vs-code-vim-neovim",
-      "article-42ce8e5d",
-      "42ce8e5d",
-      "socket-calm-theme-launches-for-vs-code-vim-neovim-60b5db"
     ]
   }
 ];
