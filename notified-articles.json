@@ -7122,5 +7122,19 @@
   "https://access.redhat.com/errata/RHSA-2026:104758",
   "https://access.redhat.com/errata/RHSA-2026:104739",
   "https://ubuntu.com/security/notices/USN-9301-1",
-  "https://ubuntu.com/security/notices/USN-9295-1"
+  "https://ubuntu.com/security/notices/USN-9295-1",
+  "https://access.redhat.com/errata/RHSA-2026:106115",
+  "https://socket.dev/blog/socket-firewall-editor-extensions",
+  "https://access.redhat.com/errata/RHSA-2026:106112",
+  "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217",
+  "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+  "https://ubuntu.com/security/notices/USN-9304-1",
+  "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
+  "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+  "https://www.wiz.io/blog/wiz-green-agent-generally-available",
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+  "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+  "https://access.redhat.com/errata/RHSA-2026:105493",
+  "https://access.redhat.com/errata/RHSA-2026:105491",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
 ]

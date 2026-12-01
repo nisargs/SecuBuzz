@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-maven-3-9-security-update-348f4d8c",
+    "title": "Red Hat Issues Maven 3.9 Security Update",
+    "summary": "Red Hat released a security update for the maven:3.9 module on RHEL 9, addressing multiple vulnerabilities that could allow remote code execution. The update carries an Important impact rating, with CVSS base scores available via the CVE links in the advisory, but no specific CVE identifiers are listed. Users should apply the update immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106115",
+    "publishedAt": "2026-12-01T17:13:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-maven-3-9-security-update",
+      "article-348f4d8c",
+      "348f4d8c",
+      "red-hat-issues-maven-3-9-security-update-2ee32b"
+    ]
+  },
+  {
+    "slug": "socket-firewall-enterprise-now-available-for-vs-co-0d5829d1",
+    "title": "Socket Firewall Enterprise Now Available for VS Code",
+    "summary": "Socket.dev announced the general availability of Socket Firewall Enterprise for VS Code and Open VSX extensions, adding granular security policies and malware blocking to the development environment. The solution introduces cooldown periods and enforcement telemetry to monitor policy violations and mitigate malicious code execution. Developers should integrate the firewall into their IDE workflows to enforce extension security controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/socket-firewall-editor-extensions",
+    "publishedAt": "2026-12-01T17:10:26.321Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "socket-firewall-enterprise-now-available-for-vs-co",
+      "article-0d5829d1",
+      "0d5829d1",
+      "socket-firewall-enterprise-now-available-for-vs-co-29412e",
+      "socket-firewall-enterprise-now-available-for-vs-code"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-tomcat-security-update-for-rhel-10-53760218",
+    "title": "Red Hat Issues Tomcat Security Update for RHEL 10",
+    "summary": "Red Hat released an important update for Tomcat on RHEL 10, addressing multiple security bugs that could enable remote code execution or privilege escalation. The advisory rates the update as Important, with CVSS base scores provided via CVE links, though specific CVE identifiers are not listed. Apply the update promptly to secure the application server.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106112",
+    "publishedAt": "2026-12-01T17:09:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-tomcat-security-update-for-rhel-10",
+      "article-53760218",
+      "53760218",
+      "red-hat-issues-tomcat-security-update-for-rhel-10-2ee32b"
+    ]
+  },
+  {
+    "slug": "cisa-responding-to-numerous-ai-attacks-on-federal-309cabce",
+    "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+    "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+    "publishedAt": "2026-12-01T16:59:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-responding-to-numerous-ai-attacks-on-federal",
+      "article-309cabce",
+      "309cabce",
+      "cisa-responding-to-numerous-ai-attacks-on-federal-3f7d6c",
+      "cisa-responding-to-numerous-ai-attacks-on-federal-state-agen"
+    ]
+  },
+  {
+    "slug": "zyxel-advises-firmware-update-for-gs1200v3-switche-e49a9a26",
+    "title": "Zyxel Advises Firmware Update for GS1200v3 Switches",
+    "summary": "Zyxel issued advisory AV26-1217, warning that firmware versions 1.00(ACPW.4)C0 or earlier on GS1200-10v3, GS1200-5HPv3, GS1200-5v3, GS1200-8HPv3, GS1200-8v3, and GS1200-5v3 series switches contain multiple vulnerabilities that could allow unauthorized configuration changes or denial of service. The advisory does not list CVE identifiers but recommends reviewing the provided links and applying firmware updates as soon as they become available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217",
+    "publishedAt": "2026-12-01T16:58:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zyxel-advises-firmware-update-for-gs1200v3-switche",
+      "article-e49a9a26",
+      "e49a9a26",
+      "zyxel-advises-firmware-update-for-gs1200v3-switche-5bfe2a",
+      "zyxel-advises-firmware-update-for-gs1200v3-switches"
+    ]
+  },
+  {
     "slug": "google-anthropic-discover-18-year-old-uefi-secure-72baf050",
     "title": "Google, Anthropic Discover 18-Year-Old UEFI Secure Boot Flaw",
     "summary": "An 18-year-old flaw in EDK II’s network-boot code, identified as CVE-2026-97631, was independently discovered by AI models at Google and Anthropic. The vulnerability permits a network-reachable attacker to execute code during pre-OS boot, bypassing Secure Boot protections and enabling arbitrary firmware-level compromise before the operating system loads. Affected firmware vendors should release updates; until then, disabling network boot mitigates risk.",
@@ -66,6 +159,45 @@ export const news: NewsBrief[] = [
       "article-2f6da2b8",
       "2f6da2b8",
       "red-hat-releases-openshift-4-19-57-security-update-2ee178"
+    ]
+  },
+  {
+    "slug": "docker-sandboxes-flaw-lets-malicious-ai-agent-kit-3b5d3be1",
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. The vulnerability is tracked as CVE-2026-136998.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "publishedAt": "2026-12-01T15:40:23.000Z",
+    "cves": [
+      "CVE-2026-136998"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "docker-sandboxes-flaw-lets-malicious-ai-agent-kit",
+      "article-3b5d3be1",
+      "3b5d3be1",
+      "docker-sandboxes-flaw-lets-malicious-ai-agent-kit-49370c",
+      "docker-sandboxes-flaw-lets-malicious-ai-agent-kit-updates-st"
+    ]
+  },
+  {
+    "slug": "burp-yajl-heap-corruption-vulnerability-e699e893",
+    "title": "Burp YAJL Heap Corruption Vulnerability",
+    "summary": "A YAJL memory allocation flaw in Burp corrupts heap memory when processing oversized inputs, potentially causing denial of service. The flaw lacks remote code execution but can be triggered by attackers who force Burp to handle specially crafted large payloads, leading to crashes. Apply the USN-9304-1 patch or upgrade to the latest Burp version to mitigate the heap corruption risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9304-1",
+    "publishedAt": "2026-12-01T15:07:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "burp-yajl-heap-corruption-vulnerability",
+      "article-e699e893",
+      "e699e893",
+      "burp-yajl-heap-corruption-vulnerability-7e5f66"
     ]
   },
   {
@@ -183,6 +315,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cobalt-launches-continuous-pentest-with-ai-and-hum-9c9d2270",
+    "title": "Cobalt Launches Continuous Pentest with AI and Human Validation",
+    "summary": "Cobalt launched Continuous Pentest, combining AI scanning with expert validation for ongoing security testing between scheduled engagements. In early access, the service automatically triggers scans as the attack surface changes, delivering real-time coverage and narrowing exploitation windows. Organizations should enable the early-access program and embed the tool into CI/CD pipelines to sustain continuous vulnerability visibility.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
+    "publishedAt": "2026-12-01T13:29:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cobalt-launches-continuous-pentest-with-ai-and-hum",
+      "article-9c9d2270",
+      "9c9d2270",
+      "cobalt-launches-continuous-pentest-with-ai-and-hum-103d3b",
+      "cobalt-launches-continuous-pentest-with-ai-and-human-validat"
+    ]
+  },
+  {
+    "slug": "typo3-path-disclosure-enables-potential-xss-attack-108ff1fe",
+    "title": "Typo3 Path Disclosure Enables Potential XSS Attacks",
+    "summary": "A Typo3 CMS flaw discloses the storage path of files uploaded through forms, exposing server file locations. Attackers can use this data to embed malicious scripts that execute in users’ browsers, enabling stored or reflected XSS. Administrators should apply the latest Typo3 patch or vendor fix to block path disclosure and XSS attacks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+    "publishedAt": "2026-12-01T13:27:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "typo3-path-disclosure-enables-potential-xss-attack",
+      "article-108ff1fe",
+      "108ff1fe",
+      "typo3-path-disclosure-enables-potential-xss-attack-529736",
+      "typo3-path-disclosure-enables-potential-xss-attacks"
+    ]
+  },
+  {
     "slug": "isc-director-ullrich-to-step-down-end-2026-cccc1c9e",
     "title": "ISC Director Ullrich to Step Down End-2026",
     "summary": "Dr. Johannes Ullrich will step down as ISC director at the end of 2026, concluding his tenure. The ISC will release a December diary series featuring reflections from current and former handlers on its history, community, and Ullrich’s impact. These posts aim to preserve ISC heritage and guide the community through the leadership transition.",
@@ -238,6 +408,24 @@ export const news: NewsBrief[] = [
       "66bdb76e",
       "hackers-trick-gta-vi-players-into-installing-fake-3e4d3f",
       "hackers-trick-gta-vi-players-into-installing-fake-game-app-t"
+    ]
+  },
+  {
+    "slug": "wiz-green-agent-ga-enables-rapid-risk-remediation-ef1fe53a",
+    "title": "Wiz Green Agent GA Enables Rapid Risk Remediation",
+    "summary": "Wiz announced the general availability of Green Agent, an autonomous tool that accelerates the remediation cycle from detection to verified fix. The agent reduces the time to remediate vulnerabilities by automating investigation, patching, and validation, allowing teams to maintain continuous security posture. Users should deploy Green Agent within their infrastructure and configure desired autonomy levels to achieve rapid, verified fixes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/wiz-green-agent-generally-available",
+    "publishedAt": "2026-12-01T13:00:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-green-agent-ga-enables-rapid-risk-remediation",
+      "article-ef1fe53a",
+      "ef1fe53a",
+      "wiz-green-agent-ga-enables-rapid-risk-remediation-49c878"
     ]
   },
   {
@@ -567,6 +755,47 @@ export const news: NewsBrief[] = [
       "49d71897",
       "docker-sandboxes-flaw-could-let-malicious-ai-agent-3fafb5",
       "docker-sandboxes-flaw-could-let-malicious-ai-agents-steal-op"
+    ]
+  },
+  {
+    "slug": "cve-2026-128050-enables-mitm-via-default-passwords-caaf4557",
+    "title": "CVE-2026-128050 Enables MITM via Default Passwords",
+    "summary": "CVE-2026-128050 in Nextgen Healthcare Mirth Connect and BridgeLink permits arbitrary script execution, credential theft, and server impersonation for MITM attacks. The vulnerability stems from default and weak passwords, granting unauthenticated access with a CVSS score of 9.8 and is actively exploitable. Administrators should apply vendor patches immediately and enforce strong password policies to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-128050"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-128050-enables-mitm-via-default-passwords",
+      "article-caaf4557",
+      "caaf4557",
+      "cve-2026-128050-enables-mitm-via-default-passwords-4b2d5f"
+    ]
+  },
+  {
+    "slug": "wago-os-linux-1f625001",
+    "title": "WAGO OS Linux",
+    "summary": "The following versions of WAGO OS Linux are affected: custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux CVSS Vendor Equipment v3 8.8 WAGO custom wago_os_linux 2 . Expand All + CVE-2026-80466 A vulnerability in the Web-Based Management (WBM) routing configuration allows a low-privileged remote attacker to inject shell commands into routing parameters.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-80466",
+      "CVE-2026-88850"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "wago-os-linux",
+      "article-1f625001",
+      "1f625001",
+      "wago-os-linux-419efe"
     ]
   },
   {
@@ -1716,6 +1945,44 @@ export const news: NewsBrief[] = [
       "2e9982f6",
       "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
       "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105491-important-openvswitch3-3-security-1f980001",
+    "title": "RHSA-2026:105491: Important: openvswitch3.3 security update",
+    "summary": "An update for openvswitch3.3 is now available for Fast Datapath for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105491",
+    "publishedAt": "2026-12-01T03:08:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105491-important-openvswitch3-3-security",
+      "article-1f980001",
+      "1f980001",
+      "rhsa-2026-105491-important-openvswitch3-3-security-2ee2c3",
+      "rhsa-2026-105491-important-openvswitch3-3-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105493-important-openvswitch3-1-security-72ecb0f3",
+    "title": "RHSA-2026:105493: Important: openvswitch3.1 security update",
+    "summary": "An update for openvswitch3.1 is now available for Fast Datapath for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105493",
+    "publishedAt": "2026-12-01T03:07:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105493-important-openvswitch3-1-security",
+      "article-72ecb0f3",
+      "72ecb0f3",
+      "rhsa-2026-105493-important-openvswitch3-1-security-2ee2c3",
+      "rhsa-2026-105493-important-openvswitch3-1-security-update"
     ]
   },
   {
@@ -9221,289 +9488,6 @@ export const news: NewsBrief[] = [
       "article-cc2c43dc",
       "cc2c43dc",
       "rhsa-2026-103528-moderate-cockpit-security-update-2ee1de"
-    ]
-  },
-  {
-    "slug": "usn-9199-1-authd-vulnerability-282818bc",
-    "title": "USN-9199-1: authd vulnerability",
-    "summary": "Adrian Dombeck discovered that authd incorrectly assigned user and group identifiers during first-time SSH logins. A remote authenticated user could possibly use this issue to access or modify files belonging to another user, potentially leading to account takeover or privilege escalation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9199-1",
-    "publishedAt": "2026-11-25T17:32:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9199-1-authd-vulnerability",
-      "article-282818bc",
-      "282818bc",
-      "usn-9199-1-authd-vulnerability-7e776b"
-    ]
-  },
-  {
-    "slug": "florida-ransomware-recovery-ceo-indicted-b6e2f558",
-    "title": "Florida Ransomware Recovery CEO Indicted",
-    "summary": "A federal grand jury indicted the CEO of a Florida-based ransomware recovery firm for allegedly lying about services and paying ransoms to cybercriminals. The indictment alleges the executive engaged in deceptive practices and facilitated financial transactions that supported ransomware operators. The case underscores the legal risks for recovery providers and signals increased scrutiny of the industry by law enforcement.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/ransomware-doj-indictment-recovery",
-    "publishedAt": "2026-11-25T17:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "florida-ransomware-recovery-ceo-indicted",
-      "article-b6e2f558",
-      "b6e2f558",
-      "florida-ransomware-recovery-ceo-indicted-79e429"
-    ]
-  },
-  {
-    "slug": "cve-2026-136267-improper-neutralization-of-special-8d7cb035",
-    "title": "CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web",
-    "summary": "We are aware of CVE-2026-136267, an issue in Kiro Web where tool-call markup inside content an agent session read, such as a repository file or a web page, could be repeated by certain models and run as a command in the subscriber's hosted development environment without a consent prompt.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-202-aws/",
-    "publishedAt": "2026-11-25T17:08:36.000Z",
-    "cves": [
-      "CVE-2026-136267"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-136267-improper-neutralization-of-special",
-      "article-8d7cb035",
-      "8d7cb035",
-      "cve-2026-136267-improper-neutralization-of-special-52c4af",
-      "cve-2026-136267-improper-neutralization-of-special-elements-"
-    ]
-  },
-  {
-    "slug": "australia-enacts-digital-duty-of-care-law-72e9056e",
-    "title": "Australia Enacts Digital Duty of Care Law",
-    "summary": "Australia's Digital Duty of Care Act mandates online providers to establish protocols that shield users from violence, rape, and other harms. The law obligates tech companies to identify and mitigate foreseeable risks, extending oversight to content moderation and user safety measures. Compliance will require new policy frameworks, risk assessments, and reporting mechanisms, with enforcement provisions pending parliamentary approval.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/australia-passes-online-safety-legislation-preempt-harms",
-    "publishedAt": "2026-11-25T17:07:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australia-enacts-digital-duty-of-care-law",
-      "article-72e9056e",
-      "72e9056e",
-      "australia-enacts-digital-duty-of-care-law-379941"
-    ]
-  },
-  {
-    "slug": "u-s-treasury-s-fincen-confirms-cyberattack-takes-s-25ba4cac",
-    "title": "U.S. Treasury’s FinCEN Confirms Cyberattack, Takes Systems Offline After Unauthorized Access",
-    "summary": "The U.S. Treasury Department’s Financial Crimes Enforcement Network (FinCEN) has taken some systems offline after confirming unauthorized access to a limited part of its network. The bureau said the shutdown was a precaution while it investigates the cyberattack.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fincen-confirms-cyberattack/",
-    "publishedAt": "2026-11-25T17:01:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "u-s-treasury-s-fincen-confirms-cyberattack-takes-s",
-      "article-25ba4cac",
-      "25ba4cac",
-      "u-s-treasury-s-fincen-confirms-cyberattack-takes-s-5999a5",
-      "u-s-treasury-s-fincen-confirms-cyberattack-takes-systems-off"
-    ]
-  },
-  {
-    "slug": "drupal-vulnerability-cve-2026-132165-exploited-cis-6790a457",
-    "title": "Drupal Vulnerability CVE-2026-132165 Exploited, CISA Issues Alert",
-    "summary": "Drupal sites are under attack as attackers exploit CVE-2026-132165, a flaw in the installer that bypasses authentication and grants full control. The vulnerability allows arbitrary code execution, and documented attacks have already compromised multiple websites worldwide. Site owners must apply the latest patch, disable the installer, verify file integrity, and monitor for exploitation indicators.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/drupal-idunno-anticsrf-optimizely-flaws-exploited/",
-    "publishedAt": "2026-11-25T16:57:24.000Z",
-    "cves": [
-      "CVE-2026-132165"
-    ],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
-      }
-    ],
-    "aliases": [
-      "drupal-vulnerability-cve-2026-132165-exploited-cis",
-      "article-6790a457",
-      "6790a457",
-      "drupal-vulnerability-cve-2026-132165-exploited-cis-1f476b",
-      "drupal-vulnerability-cve-2026-132165-exploited-cisa-issues-a"
-    ]
-  },
-  {
-    "slug": "five-holiday-themed-attacks-target-users-and-busin-5ccf07cd",
-    "title": "Five Holiday-Themed Attacks Target Users and Businesses",
-    "summary": "ANY.RUN researchers uncovered five holiday-themed attacks that used credential-phishing emails, unauthorized remote-access tools, and malicious scripts to target users and businesses. The attacks harvested credentials, installed remote-access backdoors, and executed scripts that could exfiltrate sensitive data, exposing endpoints to lateral movement. Teams should enforce MFA, scrutinize email attachments, and deploy endpoint detection to block unauthorized remote-access activity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/beyond-holiday-scams-5-thankssgiving-and-black-friday-cyberattacks-targeting-users-and-businesses/",
-    "publishedAt": "2026-11-25T16:42:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "five-holiday-themed-attacks-target-users-and-busin",
-      "article-5ccf07cd",
-      "5ccf07cd",
-      "five-holiday-themed-attacks-target-users-and-busin-2e2bc7",
-      "five-holiday-themed-attacks-target-users-and-businesses"
-    ]
-  },
-  {
-    "slug": "task-management-app-todoist-hacked-attackers-breac-869dcc71",
-    "title": "Task Management App Todoist Hacked, Attackers Breach Production Systems",
-    "summary": "Task management app Todoist said an attacker breached its production systems on November 23, 2026, and downloaded account records for about 6% of its users. The attacker also obtained integration tokens and accessed some data from connected Outlook mailboxes.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/todoist-production-system-breach/",
-    "publishedAt": "2026-11-25T16:39:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "task-management-app-todoist-hacked-attackers-breac",
-      "article-869dcc71",
-      "869dcc71",
-      "task-management-app-todoist-hacked-attackers-breac-170928",
-      "task-management-app-todoist-hacked-attackers-breach-producti"
-    ]
-  },
-  {
-    "slug": "cisa-issues-advisory-on-critical-danfoss-controlle-932ccd6a",
-    "title": "CISA Issues Advisory on Critical Danfoss Controller Vulnerability (CVE-2026-129713)",
-    "summary": "CISA has issued an advisory on a critical flaw affecting Danfoss AK-SM 8xxA refrigeration controllers used in food retail facilities. The vulnerability, CVE-2026-129713, allows unauthenticated remote code execution, enabling attackers to alter temperature settings and potentially disrupt refrigeration operations. Operators are urged to apply the vendor’s patch or upgrade to firmware 5.4.1 immediately and monitor for anomalous activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
-    "publishedAt": "2026-11-25T16:13:40.000Z",
-    "cves": [
-      "CVE-2026-129713"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/danfoss-refrigeration-controller-flaw/"
-      }
-    ],
-    "aliases": [
-      "cisa-issues-advisory-on-critical-danfoss-controlle",
-      "article-932ccd6a",
-      "932ccd6a",
-      "cisa-issues-advisory-on-critical-danfoss-controlle-1a00d0",
-      "cisa-issues-advisory-on-critical-danfoss-controller-vulnerab"
-    ]
-  },
-  {
-    "slug": "switzerland-reports-first-ai-assisted-cyberattacks-a8957c99",
-    "title": "Switzerland Reports First AI-Assisted Cyberattacks",
-    "summary": "Switzerland’s NCSC confirmed the first AI-agent cyberattacks that breached IT systems of companies and critical infrastructure operators in two sectors. Attackers leveraged generative AI to automate reconnaissance, credential harvesting, and exploit delivery, enabling rapid compromise without human intervention. Security teams should monitor for anomalous AI-driven activity, enforce strict access controls, and apply timely patches to mitigate future incidents.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/switzerland-ai-agent-cyberattacks/",
-    "publishedAt": "2026-11-25T16:02:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "switzerland-reports-first-ai-assisted-cyberattacks",
-      "article-a8957c99",
-      "a8957c99",
-      "switzerland-reports-first-ai-assisted-cyberattacks-5115ee"
-    ]
-  },
-  {
-    "slug": "ubuntu-reports-speex-oversize-input-vulnerability-7db7cf94",
-    "title": "Ubuntu Reports Speex Oversize Input Vulnerability",
-    "summary": "Ubuntu identified a Speex library flaw that mishandles oversized input when appending data to an external bit buffer. The defect could crash the decoder or allow an attacker to execute arbitrary code if a crafted file is processed. A patch has been released; users should update Speex to the latest version to eliminate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9197-1",
-    "publishedAt": "2026-11-25T15:48:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-reports-speex-oversize-input-vulnerability",
-      "article-7db7cf94",
-      "7db7cf94",
-      "ubuntu-reports-speex-oversize-input-vulnerability-7e7772"
-    ]
-  },
-  {
-    "slug": "13-malicious-nuget-packages-target-net-developers-5054f44d",
-    "title": "13 Malicious NuGet Packages Target .NET Developers via Fake Recruitment Campaign",
-    "summary": "13 malicious NuGet packages masquerading as fake .NET job assessment tools infected Windows .NET developers by delivering malware when built or executed. The payload grants attackers remote access, enabling credential theft and lateral movement within development environments. Developers should verify package sources, use signed packages, and apply the latest security updates to mitigate exploitation.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-    "publishedAt": "2026-11-25T15:48:04.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html"
-      }
-    ],
-    "aliases": [
-      "13-malicious-nuget-packages-target-net-developers",
-      "article-5054f44d",
-      "5054f44d",
-      "13-malicious-nuget-packages-target-net-developers-5bc2e4",
-      "13-malicious-nuget-packages-target-net-developers-via-fake-r"
-    ]
-  },
-  {
-    "slug": "microsoft-365-bug-causes-blank-screens-in-office-a-5a5d675b",
-    "title": "Microsoft 365 Bug Causes Blank Screens in Office Apps",
-    "summary": "A startup issue in Microsoft 365 prevented users from opening Word, Excel, and Outlook, displaying a blank white screen. The bug, identified in a November 23, 2026 support notice, caused the applications to stall without visible controls, blocking access to document functionality. Microsoft released a patch addressing the issue; users should update to the latest version to restore normal operation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-365-white-screen-bug/",
-    "publishedAt": "2026-11-25T15:37:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-365-bug-causes-blank-screens-in-office-a",
-      "article-5a5d675b",
-      "5a5d675b",
-      "microsoft-365-bug-causes-blank-screens-in-office-a-3d2829",
-      "microsoft-365-bug-causes-blank-screens-in-office-apps"
-    ]
-  },
-  {
-    "slug": "juniper-adds-cve-2026-103406-to-kev-catalog-27a80b9e",
-    "title": "Juniper Adds CVE-2026-103406 to KEV Catalog",
-    "summary": "Juniper Networks disclosed multiple vulnerabilities in Session Smart Conductor and Session Smart Router prior to 7.0.5, 7.1.7, and 7.2.3 that allow attackers to execute code. CISA listed CVE-2026-103406 as a known exploited vulnerability, indicating active exploitation in the wild, though specific CVSS is not disclosed. Administrators should review Juniper’s advisory links and apply firmware updates to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/juniper-networks-security-advisory-av26-1101",
-    "publishedAt": "2026-11-25T15:32:26.000Z",
-    "cves": [
-      "CVE-2026-103406"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "juniper-adds-cve-2026-103406-to-kev-catalog",
-      "article-27a80b9e",
-      "27a80b9e",
-      "juniper-adds-cve-2026-103406-to-kev-catalog-68f6ca"
     ]
   }
 ];

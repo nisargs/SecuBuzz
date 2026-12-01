@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:44:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:44:22 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Maven 3.9 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-maven-3-9-security-update-348f4d8c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-maven-3-9-security-update-348f4d8c</guid>
+      <description><![CDATA[Red Hat released a security update for the maven:3.9 module on RHEL 9, addressing multiple vulnerabilities that could allow remote code execution. The update carries an Important impact rating, with CVSS base scores available via the CVE links in the advisory, but no specific CVE identifiers are listed. Users should apply the update immediately to mitigate the risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 17:13:42 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106115">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Socket Firewall Enterprise Now Available for VS Code</title>
+      <link>https://secubuzz.com/news/socket-firewall-enterprise-now-available-for-vs-co-0d5829d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/socket-firewall-enterprise-now-available-for-vs-co-0d5829d1</guid>
+      <description><![CDATA[Socket.dev announced the general availability of Socket Firewall Enterprise for VS Code and Open VSX extensions, adding granular security policies and malware blocking to the development environment. The solution introduces cooldown periods and enforcement telemetry to monitor policy violations and mitigate malicious code execution. Developers should integrate the firewall into their IDE workflows to enforce extension security controls.]]></description>
+      <pubDate>Tue, 01 Dec 2026 17:10:26 GMT</pubDate>
+      <source url="https://socket.dev/blog/socket-firewall-editor-extensions">Socket.dev</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Tomcat Security Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-issues-tomcat-security-update-for-rhel-10-53760218</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tomcat-security-update-for-rhel-10-53760218</guid>
+      <description><![CDATA[Red Hat released an important update for Tomcat on RHEL 10, addressing multiple security bugs that could enable remote code execution or privilege escalation. The advisory rates the update as Important, with CVSS base scores provided via CVE links, though specific CVE identifiers are not listed. Apply the update promptly to secure the application server.]]></description>
+      <pubDate>Tue, 01 Dec 2026 17:09:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106112">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CISA responding to ‘numerous’ AI attacks on federal, state agencies</title>
+      <link>https://secubuzz.com/news/cisa-responding-to-numerous-ai-attacks-on-federal-309cabce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-responding-to-numerous-ai-attacks-on-federal-309cabce</guid>
+      <description><![CDATA[The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.]]></description>
+      <pubDate>Tue, 01 Dec 2026 16:59:00 GMT</pubDate>
+      <source url="https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Zyxel Advises Firmware Update for GS1200v3 Switches</title>
+      <link>https://secubuzz.com/news/zyxel-advises-firmware-update-for-gs1200v3-switche-e49a9a26</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zyxel-advises-firmware-update-for-gs1200v3-switche-e49a9a26</guid>
+      <description><![CDATA[Zyxel issued advisory AV26-1217, warning that firmware versions 1.00(ACPW.4)C0 or earlier on GS1200-10v3, GS1200-5HPv3, GS1200-5v3, GS1200-8HPv3, GS1200-8v3, and GS1200-5v3 series switches contain multiple vulnerabilities that could allow unauthorized configuration changes or denial of service. The advisory does not list CVE identifiers but recommends reviewing the provided links and applying firmware updates as soon as they become available.]]></description>
+      <pubDate>Tue, 01 Dec 2026 16:58:56 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Google, Anthropic Discover 18-Year-Old UEFI Secure Boot Flaw</title>
       <link>https://secubuzz.com/news/google-anthropic-discover-18-year-old-uefi-secure-72baf050</link>
@@ -32,6 +77,24 @@
       <description><![CDATA[Red Hat has issued OpenShift Container Platform 4.19.57, which includes bug fixes and a security update for the 4.19 series. The update addresses multiple vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Administrators should upgrade to 4.19.57 or apply the relevant patches to mitigate the identified security issues.]]></description>
       <pubDate>Tue, 01 Dec 2026 16:15:00 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:102913">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&apos; API Keys</title>
+      <link>https://secubuzz.com/news/docker-sandboxes-flaw-lets-malicious-ai-agent-kit-3b5d3be1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/docker-sandboxes-flaw-lets-malicious-ai-agent-kit-3b5d3be1</guid>
+      <description><![CDATA[A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. The vulnerability is tracked as CVE-2026-136998.]]></description>
+      <pubDate>Tue, 01 Dec 2026 15:40:23 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Burp YAJL Heap Corruption Vulnerability</title>
+      <link>https://secubuzz.com/news/burp-yajl-heap-corruption-vulnerability-e699e893</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/burp-yajl-heap-corruption-vulnerability-e699e893</guid>
+      <description><![CDATA[A YAJL memory allocation flaw in Burp corrupts heap memory when processing oversized inputs, potentially causing denial of service. The flaw lacks remote code execution but can be triggered by attackers who force Burp to handle specially crafted large payloads, leading to crashes. Apply the USN-9304-1 patch or upgrade to the latest Burp version to mitigate the heap corruption risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 15:07:28 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9304-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -89,6 +152,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Cobalt Launches Continuous Pentest with AI and Human Validation</title>
+      <link>https://secubuzz.com/news/cobalt-launches-continuous-pentest-with-ai-and-hum-9c9d2270</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cobalt-launches-continuous-pentest-with-ai-and-hum-9c9d2270</guid>
+      <description><![CDATA[Cobalt launched Continuous Pentest, combining AI scanning with expert validation for ongoing security testing between scheduled engagements. In early access, the service automatically triggers scans as the attack surface changes, delivering real-time coverage and narrowing exploitation windows. Organizations should enable the early-access program and embed the tool into CI/CD pipelines to sustain continuous vulnerability visibility.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:29:12 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Typo3 Path Disclosure Enables Potential XSS Attacks</title>
+      <link>https://secubuzz.com/news/typo3-path-disclosure-enables-potential-xss-attack-108ff1fe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/typo3-path-disclosure-enables-potential-xss-attack-108ff1fe</guid>
+      <description><![CDATA[A Typo3 CMS flaw discloses the storage path of files uploaded through forms, exposing server file locations. Attackers can use this data to embed malicious scripts that execute in users’ browsers, enabling stored or reflected XSS. Administrators should apply the latest Typo3 patch or vendor fix to block path disclosure and XSS attacks.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:27:50 GMT</pubDate>
+      <source url="https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>ISC Director Ullrich to Step Down End-2026</title>
       <link>https://secubuzz.com/news/isc-director-ullrich-to-step-down-end-2026-cccc1c9e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/isc-director-ullrich-to-step-down-end-2026-cccc1c9e</guid>
@@ -113,6 +194,15 @@
       <description><![CDATA[A fake Grand Theft Auto VI streaming app is targeting Windows users looking for a way to play Rockstar Games’ title on a PC. The app, marketed as GTA6Cloud, claims to stream the game from an Xbox or PlayStation console.]]></description>
       <pubDate>Tue, 01 Dec 2026 13:07:41 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hackers-trick-gta-vi-players/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Wiz Green Agent GA Enables Rapid Risk Remediation</title>
+      <link>https://secubuzz.com/news/wiz-green-agent-ga-enables-rapid-risk-remediation-ef1fe53a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-green-agent-ga-enables-rapid-risk-remediation-ef1fe53a</guid>
+      <description><![CDATA[Wiz announced the general availability of Green Agent, an autonomous tool that accelerates the remediation cycle from detection to verified fix. The agent reduces the time to remediate vulnerabilities by automating investigation, patching, and validation, allowing teams to maintain continuous security posture. Users should deploy Green Agent within their infrastructure and configure desired autonomy levels to achieve rapid, verified fixes.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:00:05 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/wiz-green-agent-generally-available">Wiz Research</source>
       <category>General</category>
     </item>
     <item>
@@ -260,6 +350,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>CVE-2026-128050 Enables MITM via Default Passwords</title>
+      <link>https://secubuzz.com/news/cve-2026-128050-enables-mitm-via-default-passwords-caaf4557</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-128050-enables-mitm-via-default-passwords-caaf4557</guid>
+      <description><![CDATA[CVE-2026-128050 in Nextgen Healthcare Mirth Connect and BridgeLink permits arbitrary script execution, credential theft, and server impersonation for MITM attacks. The vulnerability stems from default and weak passwords, granting unauthenticated access with a CVSS score of 9.8 and is actively exploitable. Administrators should apply vendor patches immediately and enforce strong password policies to mitigate the risk.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>WAGO OS Linux</title>
+      <link>https://secubuzz.com/news/wago-os-linux-1f625001</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wago-os-linux-1f625001</guid>
+      <description><![CDATA[The following versions of WAGO OS Linux are affected: custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux CVSS Vendor Equipment v3 8.8 WAGO custom wago_os_linux 2 . Expand All + CVE-2026-80466 A vulnerability in the Web-Based Management (WBM) routing configuration allows a low-privileged remote attacker to inject shell commands into routing parameters.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Microsoft Enhances Entra ID MFA to Block Automated Fraud</title>
       <link>https://secubuzz.com/news/microsoft-enhances-entra-id-mfa-to-block-automated-49e6db08</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-enhances-entra-id-mfa-to-block-automated-49e6db08</guid>
@@ -347,114 +455,6 @@
       <description><![CDATA[Turnitin said attackers exploited software flaws to access systems supporting four academic integrity products from Oct 1 to Nov 23, 2026. The breach may have exposed user names and email addresses, but no data exfiltration beyond the affected systems has been confirmed. Turnitin has applied remediation and advises users to monitor activity and change credentials as a precaution.]]></description>
       <pubDate>Tue, 01 Dec 2026 10:50:12 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hackers-exploit-turnitin-flaws/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CISA Warns of AI-Powered Attacks on Federal Agencies</title>
-      <link>https://secubuzz.com/news/cisa-warns-of-ai-powered-attacks-on-federal-agenci-19302884</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-warns-of-ai-powered-attacks-on-federal-agenci-19302884</guid>
-      <description><![CDATA[CISA warned that attackers are using AI tools to target federal agencies' networks. AI-driven techniques accelerate reconnaissance, exploit vulnerabilities, and facilitate credential theft, expanding the attack surface for critical infrastructure. CISA recommends implementing AI-aware monitoring, enforcing strict access controls, and updating security configurations to mitigate emerging threats in the near term.]]></description>
-      <pubDate>Tue, 01 Dec 2026 10:47:28 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Canada Warns Sites May Go Offline After AI Attack</title>
-      <link>https://secubuzz.com/news/canada-warns-sites-may-go-offline-after-ai-attack-d281bdcf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/canada-warns-sites-may-go-offline-after-ai-attack-d281bdcf</guid>
-      <description><![CDATA[Canadian officials detected unauthorized activity within federal networks over weeks, attributing it to AI-enabled threat actors. The intrusion could force temporary shutdowns of public-facing government sites as a precaution while patches are applied, though no data exfiltration has been confirmed. Agencies should apply pending patches, monitor traffic, and enforce stricter access controls to mitigate disruptions.]]></description>
-      <pubDate>Tue, 01 Dec 2026 10:29:55 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
-      <link>https://secubuzz.com/news/artex-ai-hacking-tool-used-by-cybercriminals-can-b-e04d3d76</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artex-ai-hacking-tool-used-by-cybercriminals-can-b-e04d3d76</guid>
-      <description><![CDATA[ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.]]></description>
-      <pubDate>Tue, 01 Dec 2026 10:23:27 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>TZRat Android malware turns on developer mode to spy on screens</title>
-      <link>https://secubuzz.com/news/tzrat-android-malware-turns-on-developer-mode-to-s-a3b8c88d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/tzrat-android-malware-turns-on-developer-mode-to-s-a3b8c88d</guid>
-      <description><![CDATA[ESET researchers have found new Android malware, TZRat, that switches on a phone’s wireless debugging, pairs the phone with itself, and streams the victim’s screen to its operators. ESET spotted the malware on devices in Romania and the United Arab Emirates in late September and early October 2026, disguised as the Chrome browser.]]></description>
-      <pubDate>Tue, 01 Dec 2026 10:00:28 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105880: Important: gimp security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105880-important-gimp-security-update-a8f4a043</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105880-important-gimp-security-update-a8f4a043</guid>
-      <description><![CDATA[An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:54:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105880">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Protopterus Spyware Targets Azerbaijani Political Prisoner Families</title>
-      <link>https://secubuzz.com/news/protopterus-spyware-targets-azerbaijani-political-ebd1ed00</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/protopterus-spyware-targets-azerbaijani-political-ebd1ed00</guid>
-      <description><![CDATA[A new Windows spyware family, Protopterus, targets families of Azerbaijani political prisoners via spear-phishing emails. Access Now, Citizen Lab, and Qurium’s DIE Project traced the campaign to social-engineering delivery of persistent monitoring tools. Defenders should block malicious domains, enforce email filtering, and train users to avoid unknown attachments and links.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:37:01 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chromium V8 Type Confusion CVE-2026-87564</title>
-      <link>https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87564-6accc3a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87564-6accc3a9</guid>
-      <description><![CDATA[A type confusion flaw in Chromium’s V8 JavaScript engine lets attackers manipulate memory via crafted scripts. Identified as CVE-2026-87564, the bug can enable arbitrary code execution when untrusted content is processed, though no public exploit exists. Microsoft and Chromium teams have issued a patch in the latest update; users should apply it immediately to mitigate the risk.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:30:30 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>easyDNS Breach Exposes AWS Keys and Password Hashes</title>
-      <link>https://secubuzz.com/news/easydns-breach-exposes-aws-keys-and-password-hashe-d6969373</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/easydns-breach-exposes-aws-keys-and-password-hashe-d6969373</guid>
-      <description><![CDATA[easyDNS disclosed a breach exposing AWS access keys, contact data, and password hashes for 28,941 easyMail mailboxes across 14,780 domains. The keys came from customers who supplied credentials for easyRoute53, allowing attackers to potentially access AWS resources and compromise services. Affected users should rotate keys, review IAM permissions, and monitor for suspicious activity, underscoring secure credential management in third-party integrations.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:23:44 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/easydns-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>New USB2shell Attack Lets Hackers Gain Root Access with a Malicious USB</title>
-      <link>https://secubuzz.com/news/new-usb2shell-attack-lets-hackers-gain-root-access-c2ec365c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-usb2shell-attack-lets-hackers-gain-root-access-c2ec365c</guid>
-      <description><![CDATA[A malicious USB device can make an unpatched Linux system run commands as root, the operating system’s highest level of access. The flaw, dubbed usb2shell and tracked as CVE-2026-98232, kicks in when the Linux kernel automatically checks a newly connected USB storage device.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:22:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/new-usb2shell-attack/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Mono Authenticode Spoofing CVE-2023-35373</title>
-      <link>https://secubuzz.com/news/mono-authenticode-spoofing-cve-2023-35373-28cf220b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mono-authenticode-spoofing-cve-2023-35373-28cf220b</guid>
-      <description><![CDATA[Mono’s Authenticode validation can be spoofed, letting attackers trick the runtime into accepting unsigned or malicious assemblies. Identified as CVE-2023-35373, the flaw permits code execution when a crafted assembly bypasses signature checks, though no public exploit exists. Mono maintainers released a patch in the latest release; developers should update to the newest version to eliminate the vulnerability.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:12:07 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Canada Detects Hackers Inside Government Networks, Warns Public Websites Could Go Offline</title>
-      <link>https://secubuzz.com/news/canada-detects-hackers-inside-government-networks-8768eb94</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/canada-detects-hackers-inside-government-networks-8768eb94</guid>
-      <description><![CDATA[Canada says it detected unauthorized activity inside federal government networks over several weeks and may temporarily take some public websites and online services offline to install security patches. The Office of the Chief Information Officer said on November 30 that hackers appear to have used AI-powered tools.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:04:26 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/canada-government-network-breach/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>JERA Data Breach: 400 Records Stolen</title>
-      <link>https://secubuzz.com/news/jera-data-breach-400-records-stolen-598f3918</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jera-data-breach-400-records-stolen-598f3918</guid>
-      <description><![CDATA[Hackers accessed JERA’s systems and exfiltrated 400 records, including email addresses and business partner details. The breach involved credential theft and unauthorized data extraction, but no evidence of financial loss or system compromise has been reported. JERA has notified affected parties and is conducting a forensic investigation; organizations should review access controls and monitor for suspicious activity.]]></description>
-      <pubDate>Tue, 01 Dec 2026 09:01:01 GMT</pubDate>
-      <source url="https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/">SecurityWeek</source>
       <category>Breach</category>
     </item>
   </channel>
