@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:45:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:45:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Huntress Launches Managed ESPM to Detect Remote Access Tools</title>
+      <link>https://secubuzz.com/news/huntress-launches-managed-espm-to-detect-remote-ac-5d8b41db</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/huntress-launches-managed-espm-to-detect-remote-ac-5d8b41db</guid>
+      <description><![CDATA[Huntress introduced Managed Endpoint Security Posture Management (ESPM) that scans Windows endpoints for remote access tools. The solution identifies malicious RMM and ClickFix utilities, providing visibility into potential vulnerabilities and preventing unauthorized remote monitoring. Customers can deploy the fully managed ESPM to enforce endpoint hardening, apply patches, and block detected tools, enhancing overall Windows security posture.]]></description>
+      <pubDate>Tue, 01 Dec 2026 14:32:49 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>JERA Power Company Breach Leaves Operations Unaffected</title>
+      <link>https://secubuzz.com/news/jera-power-company-breach-leaves-operations-unaffe-0440dadc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/jera-power-company-breach-leaves-operations-unaffe-0440dadc</guid>
+      <description><![CDATA[Attackers breached JERA, Japan's largest power generation company, and exfiltrated data. The intrusion compromised internal systems but did not disrupt power plant operations, according to the company’s statement, which emphasized operational resilience. JERA has notified relevant authorities and is conducting a forensic investigation while reinforcing network segmentation, monitoring, and incident response readiness.]]></description>
+      <pubDate>Tue, 01 Dec 2026 14:18:36 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Malware Embedded in Four Microsoft Store Apps, Disable Defender</title>
+      <link>https://secubuzz.com/news/malware-embedded-in-four-microsoft-store-apps-disa-f5288e9b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malware-embedded-in-four-microsoft-store-apps-disa-f5288e9b</guid>
+      <description><![CDATA[Four Microsoft Store applications concealed malware that disabled Windows Defender before installing malicious payloads. The attackers leveraged legitimate app listings to deliver code that suppressed antivirus detection and persisted on infected PCs, enabling further exploitation. Microsoft has issued a security advisory and recommends users uninstall the compromised apps, update Defender, and apply the latest Windows patches.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:38:53 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-store-apps/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Salesforce Launches Sovereign AI Platform for Agencies</title>
       <link>https://secubuzz.com/news/salesforce-launches-sovereign-ai-platform-for-agen-f17e2795</link>
@@ -53,6 +80,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>USN-9300-1: NetworkManager-l2tp vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9300-1-networkmanager-l2tp-vulnerabilities-ea4c8f90</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9300-1-networkmanager-l2tp-vulnerabilities-ea4c8f90</guid>
+      <description><![CDATA[A local attacker could possibly use this issue to escalate privileges. (CVE-2026-19624) It was discovered that NetworkManager-l2tp did not properly escape the VPN username written to the pppd options file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-75131) It was discovered that NetworkManager-l2tp did not properly validate the MRU and MTU values written to the pppd options file.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:50:36 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9300-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Spreadsheet::XLSX Vulnerability Enables Arbitrary Code Execution</title>
+      <link>https://secubuzz.com/news/spreadsheet-xlsx-vulnerability-enables-arbitrary-c-2873e181</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/spreadsheet-xlsx-vulnerability-enables-arbitrary-c-2873e181</guid>
+      <description><![CDATA[Spreadsheet::XLSX parses number format expressions as Perl code, allowing malicious payloads in XLSX files. Opening a crafted workbook can trigger arbitrary code execution, posing a high-risk RCE vector without authentication, especially in enterprise environments. Apply the latest module update or vendor patch and avoid unknown XLSX files until remediation is confirmed.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:49:30 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9299-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms</title>
       <link>https://secubuzz.com/news/hackers-target-water-and-energy-systems-rewrite-sa-00190857</link>
       <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-water-and-energy-systems-rewrite-sa-00190857</guid>
@@ -60,6 +105,15 @@
       <pubDate>Tue, 01 Dec 2026 12:42:40 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hackers-target-water-and-energy-systems/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>USN-8907-2: libgit2 vulnerability</title>
+      <link>https://secubuzz.com/news/usn-8907-2-libgit2-vulnerability-ae23e293</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-8907-2-libgit2-vulnerability-ae23e293</guid>
+      <description><![CDATA[USN-8907-1 fixed a vulnerability in libgit2. This update provides the corresponding update for Ubuntu 14.04 LTS. Original advisory details: It was discovered that libgit2 incorrectly handled IP address SubjectAltName verification in TLS certificate validation.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:40:21 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-8907-2">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</title>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 01 Dec 2026 07:44:38 GMT</pubDate>
       <source url="https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</title>
-      <link>https://secubuzz.com/news/usb2shell-linux-kernel-flaw-lets-malicious-usb-dev-36106482</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usb2shell-linux-kernel-flaw-lets-malicious-usb-dev-36106482</guid>
-      <description><![CDATA[A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed "USB2Shell," is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. The vulnerability is tracked as CVE-2026-98232.]]></description>
-      <pubDate>Tue, 01 Dec 2026 07:38:25 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Issuerd Earns OpenID Certification as Keycloak Alternative</title>
-      <link>https://secubuzz.com/news/issuerd-earns-openid-certification-as-keycloak-alt-87d75b3a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/issuerd-earns-openid-certification-as-keycloak-alt-87d75b3a</guid>
-      <description><![CDATA[Issuerd, an open-source Rust identity server, has passed the OpenID Foundation’s certification tests, positioning it as a viable Keycloak replacement. The single-binary distribution eliminates Java dependencies, maintains Keycloak’s realm model and admin API, and is released under the Apache-2.0 license. Security teams can deploy Issuerd without additional runtime requirements, benefiting from open-source transparency and official conformance across 11 OpenID profiles.]]></description>
-      <pubDate>Tue, 01 Dec 2026 07:00:29 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Xerox Replaces QR Labels After Adult Content Issue</title>
-      <link>https://secubuzz.com/news/xerox-replaces-qr-labels-after-adult-content-issue-f1b319ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/xerox-replaces-qr-labels-after-adult-content-issue-f1b319ed</guid>
-      <description><![CDATA[Xerox is replacing UK printer QR labels after links to an expired domain began showing adult content. The QR codes, embedded in device labels, resolved to the domain, which now hosts pornographic material, exposing users to inappropriate content. Xerox advises customers to avoid scanning the current QR codes and to wait for replacement labels while investigating the domain misuse.]]></description>
-      <pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Anthropic Postpones New AI Model Training for Safety</title>
-      <link>https://secubuzz.com/news/anthropic-postpones-new-ai-model-training-for-safe-eefdb1b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-postpones-new-ai-model-training-for-safe-eefdb1b1</guid>
-      <description><![CDATA[Anthropic has postponed the training of its newest AI model by at least six weeks to ensure compliance with internal safety standards. The delay reflects the company’s focus on mitigating potential misuse risks and refining safety mitigations before public release. Security teams should monitor Anthropic’s updates and adjust model deployment timelines accordingly.]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:56:20 GMT</pubDate>
-      <source url="https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agent Exploits Leaked GitHub Secret in Minutes</title>
-      <link>https://secubuzz.com/news/ai-agent-exploits-leaked-github-secret-in-minutes-4623658b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-exploits-leaked-github-secret-in-minutes-4623658b</guid>
-      <description><![CDATA[Microsoft disclosed an intrusion in which an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault, according to Microsoft Threat Intelligence.]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:30:17 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Canada’s Export Permit System Breached in AI-Assisted Attack</title>
-      <link>https://secubuzz.com/news/canada-s-export-permit-system-breached-in-ai-assis-f637c29b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/canada-s-export-permit-system-breached-in-ai-assis-f637c29b</guid>
-      <description><![CDATA[Hackers accessed Canada’s New Export Controls Online (NEXCOL) system, breaching the export permit database during a suspected AI-assisted attack. The intrusion, detected amid weeks of unauthorized activity on federal networks, indicates attackers leveraged automated tools to compromise authentication mechanisms. Global Affairs Canada removed NEXCOL from service, applied security patches, and restored the platform after a thorough forensic review.]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:26:48 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html">The Hacker News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

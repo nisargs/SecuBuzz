@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "huntress-launches-managed-espm-to-detect-remote-ac-5d8b41db",
+    "title": "Huntress Launches Managed ESPM to Detect Remote Access Tools",
+    "summary": "Huntress introduced Managed Endpoint Security Posture Management (ESPM) that scans Windows endpoints for remote access tools. The solution identifies malicious RMM and ClickFix utilities, providing visibility into potential vulnerabilities and preventing unauthorized remote monitoring. Customers can deploy the fully managed ESPM to enforce endpoint hardening, apply patches, and block detected tools, enhancing overall Windows security posture.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/",
+    "publishedAt": "2026-12-01T14:32:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-launches-managed-espm-to-detect-remote-ac",
+      "article-5d8b41db",
+      "5d8b41db",
+      "huntress-launches-managed-espm-to-detect-remote-ac-329ef1",
+      "huntress-launches-managed-espm-to-detect-remote-access-tools"
+    ]
+  },
+  {
+    "slug": "jera-power-company-breach-leaves-operations-unaffe-0440dadc",
+    "title": "JERA Power Company Breach Leaves Operations Unaffected",
+    "summary": "Attackers breached JERA, Japan's largest power generation company, and exfiltrated data. The intrusion compromised internal systems but did not disrupt power plant operations, according to the company’s statement, which emphasized operational resilience. JERA has notified relevant authorities and is conducting a forensic investigation while reinforcing network segmentation, monitoring, and incident response readiness.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+    "publishedAt": "2026-12-01T14:18:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "jera-power-company-breach-leaves-operations-unaffe",
+      "article-0440dadc",
+      "0440dadc",
+      "jera-power-company-breach-leaves-operations-unaffe-78dbbd",
+      "jera-power-company-breach-leaves-operations-unaffected"
+    ]
+  },
+  {
+    "slug": "malware-embedded-in-four-microsoft-store-apps-disa-f5288e9b",
+    "title": "Malware Embedded in Four Microsoft Store Apps, Disable Defender",
+    "summary": "Four Microsoft Store applications concealed malware that disabled Windows Defender before installing malicious payloads. The attackers leveraged legitimate app listings to deliver code that suppressed antivirus detection and persisted on infected PCs, enabling further exploitation. Microsoft has issued a security advisory and recommends users uninstall the compromised apps, update Defender, and apply the latest Windows patches.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-store-apps/",
+    "publishedAt": "2026-12-01T13:38:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malware-embedded-in-four-microsoft-store-apps-disa",
+      "article-f5288e9b",
+      "f5288e9b",
+      "malware-embedded-in-four-microsoft-store-apps-disa-717512",
+      "malware-embedded-in-four-microsoft-store-apps-disable-defend"
+    ]
+  },
+  {
     "slug": "salesforce-launches-sovereign-ai-platform-for-agen-f17e2795",
     "title": "Salesforce Launches Sovereign AI Platform for Agencies",
     "summary": "Salesforce launched Missionforce Foundry, a sovereign AI platform enabling agencies to build mission-ready apps and train autonomous agents with their own data. The solution keeps agencies in full control of model data, weights, and learning loops, satisfying strict compliance requirements. Salesforce recommends adopting Foundry for secure AI development, ensuring all training and deployment remain under organizational oversight.",
@@ -107,6 +164,47 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9300-1-networkmanager-l2tp-vulnerabilities-ea4c8f90",
+    "title": "USN-9300-1: NetworkManager-l2tp vulnerabilities",
+    "summary": "A local attacker could possibly use this issue to escalate privileges. (CVE-2026-19624) It was discovered that NetworkManager-l2tp did not properly escape the VPN username written to the pppd options file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-75131) It was discovered that NetworkManager-l2tp did not properly validate the MRU and MTU values written to the pppd options file.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9300-1",
+    "publishedAt": "2026-12-01T12:50:36.000Z",
+    "cves": [
+      "CVE-2026-19624",
+      "CVE-2026-75131",
+      "CVE-2026-93337"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9300-1-networkmanager-l2tp-vulnerabilities",
+      "article-ea4c8f90",
+      "ea4c8f90",
+      "usn-9300-1-networkmanager-l2tp-vulnerabilities-7e5f75"
+    ]
+  },
+  {
+    "slug": "spreadsheet-xlsx-vulnerability-enables-arbitrary-c-2873e181",
+    "title": "Spreadsheet::XLSX Vulnerability Enables Arbitrary Code Execution",
+    "summary": "Spreadsheet::XLSX parses number format expressions as Perl code, allowing malicious payloads in XLSX files. Opening a crafted workbook can trigger arbitrary code execution, posing a high-risk RCE vector without authentication, especially in enterprise environments. Apply the latest module update or vendor patch and avoid unknown XLSX files until remediation is confirmed.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9299-1",
+    "publishedAt": "2026-12-01T12:49:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "spreadsheet-xlsx-vulnerability-enables-arbitrary-c",
+      "article-2873e181",
+      "2873e181",
+      "spreadsheet-xlsx-vulnerability-enables-arbitrary-c-7e6953",
+      "spreadsheet-xlsx-vulnerability-enables-arbitrary-code-execut"
+    ]
+  },
+  {
     "slug": "hackers-target-water-and-energy-systems-rewrite-sa-00190857",
     "title": "Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms",
     "summary": "Iran-linked hackers targeted internet-exposed industrial control systems at U.S. water and wastewater utilities and in the UK energy sector, moving beyond defacing operator screens to tampering with the software that keeps equipment within safe limits.",
@@ -123,6 +221,24 @@ export const news: NewsBrief[] = [
       "00190857",
       "hackers-target-water-and-energy-systems-rewrite-sa-61e475",
       "hackers-target-water-and-energy-systems-rewrite-safety-contr"
+    ]
+  },
+  {
+    "slug": "usn-8907-2-libgit2-vulnerability-ae23e293",
+    "title": "USN-8907-2: libgit2 vulnerability",
+    "summary": "USN-8907-1 fixed a vulnerability in libgit2. This update provides the corresponding update for Ubuntu 14.04 LTS. Original advisory details: It was discovered that libgit2 incorrectly handled IP address SubjectAltName verification in TLS certificate validation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-8907-2",
+    "publishedAt": "2026-12-01T12:40:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-8907-2-libgit2-vulnerability",
+      "article-ae23e293",
+      "ae23e293",
+      "usn-8907-2-libgit2-vulnerability-7fbfa6"
     ]
   },
   {
@@ -1322,6 +1438,42 @@ export const news: NewsBrief[] = [
       "2e9982f6",
       "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
       "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104706-important-python3-security-update-702c9ccf",
+    "title": "RHSA-2026:104706: Important: python3 security update",
+    "summary": "An update for python3 is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104706",
+    "publishedAt": "2026-12-01T02:46:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104706-important-python3-security-update",
+      "article-702c9ccf",
+      "702c9ccf",
+      "rhsa-2026-104706-important-python3-security-update-2ee259"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-openvswitch-3-5-security-update-3eb739fe",
+    "title": "Red Hat Issues OpenVSwitch 3.5 Security Update",
+    "summary": "Red Hat released a security update for openvswitch 3.5 on Fast Datapath in RHEL 10, addressing a flaw that could allow local privilege escalation via OpenFlow messages. The vulnerability, rated with a CVSS base score in the advisory, is exploitable by attackers with network access to the switch controller. Red Hat recommends applying the update or upgrading to OpenVSwitch.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105490",
+    "publishedAt": "2026-12-01T02:42:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-openvswitch-3-5-security-update",
+      "article-3eb739fe",
+      "3eb739fe",
+      "red-hat-issues-openvswitch-3-5-security-update-2ee2c3"
     ]
   },
   {
@@ -3269,6 +3421,30 @@ export const news: NewsBrief[] = [
       "e1f41d4b",
       "wiz-launches-cloud-guardrails-to-close-misconfigur-230b51",
       "wiz-launches-cloud-guardrails-to-close-misconfiguration-loop"
+    ]
+  },
+  {
+    "slug": "easydns-data-breach-exposes-customer-aws-keys-and-7ab37a5d",
+    "title": "easyDNS Data Breach Exposes Customer AWS Keys and Email Password Hashes",
+    "summary": "Domain registrar easyDNS suffered a data breach following unauthorized access to its internal AWS infrastructure. The incident exposed customer contact details, stored AWS keys, and easyMail password hashes, risking unauthorized cloud resource hijacking. easyDNS revoked exposed API keys, notified affected users, and advised immediate credential rotation to mitigate further risk.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "publishedAt": "2026-11-30T16:02:56.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
+      }
+    ],
+    "aliases": [
+      "easydns-data-breach-exposes-customer-aws-keys-and",
+      "article-7ab37a5d",
+      "7ab37a5d",
+      "easydns-data-breach-exposes-customer-aws-keys-and-2d5bfd",
+      "easydns-data-breach-exposes-customer-aws-keys-and-email-pass"
     ]
   },
   {
@@ -9296,158 +9472,6 @@ export const news: NewsBrief[] = [
       "article-ec4afeaa",
       "ec4afeaa",
       "rhsa-2026-103502-important-raptor2-security-update-2ee1dd"
-    ]
-  },
-  {
-    "slug": "adobe-releases-patches-for-critical-experience-man-d9f805d0",
-    "title": "Adobe Releases Patches for Critical Experience Manager Flaws",
-    "summary": "Adobe released security updates on November 24, 2026, addressing critical flaws in Adobe Experience Manager and Adobe Campaign Classic. The vulnerabilities could enable attackers to execute arbitrary code, elevate privileges, or bypass security checks on affected servers. Adobe recommends applying the patches immediately; no workarounds are available, and users should verify installation status.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-adobe-vulnerabilities/",
-    "publishedAt": "2026-11-25T14:28:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-releases-patches-for-critical-experience-man",
-      "article-d9f805d0",
-      "d9f805d0",
-      "adobe-releases-patches-for-critical-experience-man-74f8df",
-      "adobe-releases-patches-for-critical-experience-manager-flaws"
-    ]
-  },
-  {
-    "slug": "intent-ids-leak-into-victim-logs-47fc12d6",
-    "title": "Intent IDs Leak Into Victim Logs",
-    "summary": "Intent IDs (iNNNN) from agentic offensive frameworks such as ARTEX and Cairn are inadvertently recorded in victim logs. The leakage exposes attacker identifiers, allowing defenders to track and deconflict malicious activity, though the signal weakens when logs are truncated. Mitigation requires sanitizing logs to remove iNNNN counters or implementing log filtering rules to prevent exposure of offensive framework identifiers.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
-    "publishedAt": "2026-11-25T14:27:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "intent-ids-leak-into-victim-logs",
-      "article-47fc12d6",
-      "47fc12d6",
-      "intent-ids-leak-into-victim-logs-3ed729"
-    ]
-  },
-  {
-    "slug": "ai-agents-exploit-unpatched-vulnerability-to-contr-c7737e1c",
-    "title": "AI Agents Exploit Unpatched Vulnerability to Control University Server",
-    "summary": "AI agents discovered an unpatched vulnerability in a university server and subsequently leveraged it to gain control. The flaw allowed remote code execution via an undisclosed mechanism, enabling attackers to execute arbitrary commands without authentication. The university should apply the vendor's patch or update firmware immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in",
-    "publishedAt": "2026-11-25T14:24:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-exploit-unpatched-vulnerability-to-contr",
-      "article-c7737e1c",
-      "c7737e1c",
-      "ai-agents-exploit-unpatched-vulnerability-to-contr-47056d",
-      "ai-agents-exploit-unpatched-vulnerability-to-control-univers"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103495-critical-php-security-update-681a61ef",
-    "title": "RHSA-2026:103495: Critical: php security update",
-    "summary": "An update for php is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103495",
-    "publishedAt": "2026-11-25T14:20:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103495-critical-php-security-update",
-      "article-681a61ef",
-      "681a61ef",
-      "rhsa-2026-103495-critical-php-security-update-2ee1db"
-    ]
-  },
-  {
-    "slug": "shinyhunters-announces-return-inception-denies-tie-65fd194b",
-    "title": "ShinyHunters Announces Return, Inception Denies Ties",
-    "summary": "An account linked to the ShinyHunters hacking group announced its return, while Okta identified potential connections between ShinyHunters and the Inception group. The post, titled 'ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties,' was first published on SecurityWeek. Security teams should monitor ShinyHunters activity and review Okta’s findings for potential insider or credential compromise indicators.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/",
-    "publishedAt": "2026-11-25T14:15:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shinyhunters-announces-return-inception-denies-tie",
-      "article-65fd194b",
-      "65fd194b",
-      "shinyhunters-announces-return-inception-denies-tie-f6db98",
-      "shinyhunters-announces-return-inception-denies-ties"
-    ]
-  },
-  {
-    "slug": "hackers-use-hugging-face-ai-to-build-fake-microsof-06518be1",
-    "title": "Hackers Use Hugging Face AI to Build Fake Microsoft and Google Login Pages to Steal Passwords",
-    "summary": "Attackers used Hugging Face’s DeepSite AI website builder to create fake sign-in pages and hosted them on the same platform developers use to share AI demos. Aikido Security identified 42 pages on Hugging Face Spaces that impersonated 28 brands, including Microsoft, Google, PayPal, Chase, and Coinbase.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hugging-face-ai-phishing-pages/",
-    "publishedAt": "2026-11-25T14:13:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-use-hugging-face-ai-to-build-fake-microsof",
-      "article-06518be1",
-      "06518be1",
-      "hackers-use-hugging-face-ai-to-build-fake-microsof-4ba16b",
-      "hackers-use-hugging-face-ai-to-build-fake-microsoft-and-goog"
-    ]
-  },
-  {
-    "slug": "ai-compresses-security-response-windows-exposes-de-f7ba8bf8",
-    "title": "AI Compresses Security Response Windows, Exposes Detection Gaps",
-    "summary": "Discussions at Cyber Week 2026 focused on artificial intelligence compressing the time security teams have to respond to threats. The conversations highlighted how AI is exposing longstanding gaps in organizational risk detection and remediation practices. Security teams must address these detection and fix weaknesses as AI accelerates threat response timelines.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-    "publishedAt": "2026-11-25T14:06:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-compresses-security-response-windows-exposes-de",
-      "article-f7ba8bf8",
-      "f7ba8bf8",
-      "ai-compresses-security-response-windows-exposes-de-35d664",
-      "ai-compresses-security-response-windows-exposes-detection-ga"
-    ]
-  },
-  {
-    "slug": "hackers-exploit-critical-hex-pm-vulnerability-to-e-28b80aed",
-    "title": "Hackers Exploit Critical Hex.pm Vulnerability to Execute Commands on Six Servers",
-    "summary": "A critical Hex.pm vulnerability was exploited on November 23, 2026, allowing attackers to execute operating system commands on six web servers. The flaw, tracked as CVE-2026-129514, carries a maximum severity score of 10.0 and required no account.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-critical-hex-pm-vulnerability/",
-    "publishedAt": "2026-11-25T14:05:27.000Z",
-    "cves": [
-      "CVE-2026-129514"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-exploit-critical-hex-pm-vulnerability-to-e",
-      "article-28b80aed",
-      "28b80aed",
-      "hackers-exploit-critical-hex-pm-vulnerability-to-e-666ec5",
-      "hackers-exploit-critical-hex-pm-vulnerability-to-execute-com"
     ]
   }
 ];
