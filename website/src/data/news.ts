@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-moderate-rpm-security-update-4e26eea6",
+    "title": "Red Hat Releases Moderate rpm Security Update",
+    "summary": "Red Hat has issued a moderate security update for rpm affecting RHEL 8.8 Update Services for SAP Solutions and RHEL 8.8 Telecommunications Update Service. The update addresses multiple vulnerabilities with a CVSS base score listed in the CVE references, but no single CVE ID is highlighted. Security teams should apply the rpm update promptly to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106340",
+    "publishedAt": "2026-12-01T22:11:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-rpm-security-update",
+      "article-4e26eea6",
+      "4e26eea6",
+      "red-hat-releases-moderate-rpm-security-update-2ee333"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106339-moderate-rpm-security-update-f983ec96",
+    "title": "RHSA-2026:106339: Moderate: rpm security update",
+    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106339",
+    "publishedAt": "2026-12-01T22:00:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106339-moderate-rpm-security-update",
+      "article-f983ec96",
+      "f983ec96",
+      "rhsa-2026-106339-moderate-rpm-security-update-2ee333"
+    ]
+  },
+  {
+    "slug": "docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-2a4d0499",
+    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+    "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. The vulnerability is tracked as CVE-2026-136998.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+    "publishedAt": "2026-12-01T21:59:05.000Z",
+    "cves": [
+      "CVE-2026-136998"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "docker-sandboxes-bug-could-leak-ai-api-keys-via-ma",
+      "article-2a4d0499",
+      "2a4d0499",
+      "docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-7477fc",
+      "docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-up"
+    ]
+  },
+  {
+    "slug": "ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f",
+    "title": "AI Accelerates Cyberattacks, Unit 42 Calls for Defenses",
+    "summary": "Unit 42 highlighted that artificial intelligence is amplifying the speed and volume of cyberattacks worldwide. The trend enables attackers to launch automated, large-scale campaigns with minimal human oversight, increasing the likelihood of successful breaches across diverse sectors. Organizations are urged to adopt AI-powered defensive tools and autonomous containment strategies to mitigate the escalating threat landscape.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/black-october/",
+    "publishedAt": "2026-12-01T21:45:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-accelerates-cyberattacks-unit-42-calls-for-defe",
+      "article-75d3c87f",
+      "75d3c87f",
+      "ai-accelerates-cyberattacks-unit-42-calls-for-defe-2604e4",
+      "ai-accelerates-cyberattacks-unit-42-calls-for-defenses"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106005-important-python-markdown-securit-e59ffab7",
     "title": "RHSA-2026:106005: Important: python-markdown security update",
     "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -27,6 +103,25 @@ export const news: NewsBrief[] = [
       "e59ffab7",
       "rhsa-2026-106005-important-python-markdown-securit-2ee328",
       "rhsa-2026-106005-important-python-markdown-security-update"
+    ]
+  },
+  {
+    "slug": "artexpot-deploys-honeypot-to-hijack-malicious-arte-4253f2df",
+    "title": "ArtexPot Deploys Honeypot to Hijack Malicious Artex Agents",
+    "summary": "Researchers released ArtexPot, a honeypot system that targets malicious Artex agents running inside containerized environments. The tool intercepts and hijacks Artex malware by exploiting its container escape logic, preventing lateral movement and data exfiltration. Security teams should deploy ArtexPot as a defensive layer, monitoring captured traffic for indicators of compromise and updating container policies accordingly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+    "publishedAt": "2026-12-01T21:09:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artexpot-deploys-honeypot-to-hijack-malicious-arte",
+      "article-4253f2df",
+      "4253f2df",
+      "artexpot-deploys-honeypot-to-hijack-malicious-arte-63e133",
+      "artexpot-deploys-honeypot-to-hijack-malicious-artex-agents"
     ]
   },
   {
@@ -82,6 +177,25 @@ export const news: NewsBrief[] = [
       "article-7b90ea98",
       "7b90ea98",
       "gnome-remote-desktop-update-fixes-security-issue-2ee329"
+    ]
+  },
+  {
+    "slug": "microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-69da9291",
+    "title": "Microsoft Store Fake 2FA and AI Apps Hide Backdoors",
+    "summary": "Between September and November, Microsoft Store hosted fake Windows apps masquerading as two-factor authentication tools and an AI image upscaler. The binaries contained hidden backdoors enabling remote code execution and credential theft, exploiting user trust and the store’s distribution chain. Security teams should remove the apps, verify publisher certificates, and Microsoft must revoke offending certificates and tighten store vetting.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "publishedAt": "2026-12-01T20:35:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-store-fake-2fa-and-ai-apps-hide-backdoor",
+      "article-69da9291",
+      "69da9291",
+      "microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-4f081d",
+      "microsoft-store-fake-2fa-and-ai-apps-hide-backdoors"
     ]
   },
   {
@@ -234,6 +348,28 @@ export const news: NewsBrief[] = [
       "article-ba484b5f",
       "ba484b5f",
       "usn-9345-1-xtrlock-vulnerability-7e5d90"
+    ]
+  },
+  {
+    "slug": "proteus-xml-external-entity-vulnerabilities-disclo-e6e4f023",
+    "title": "Proteus XML External Entity Vulnerabilities Disclosed",
+    "summary": "Ubuntu’s Proteus service is vulnerable to XML external entity flaws that could expose sensitive data. The flaws, CVE-2022-26661 and CVE-2022-26662, let attackers inject external entities into XML-RPC messages, potentially leaking data or causing resource exhaustion and denial of service. Ubuntu has issued updates that sanitize XML parsing; administrators should apply the latest Proteus patch immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9344-1",
+    "publishedAt": "2026-12-01T17:22:34.000Z",
+    "cves": [
+      "CVE-2022-26661",
+      "CVE-2022-26662"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "proteus-xml-external-entity-vulnerabilities-disclo",
+      "article-e6e4f023",
+      "e6e4f023",
+      "proteus-xml-external-entity-vulnerabilities-disclo-7e5d94",
+      "proteus-xml-external-entity-vulnerabilities-disclosed"
     ]
   },
   {
@@ -518,6 +654,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "whatsapp-urges-iphone-users-to-update-ios-amid-mal-ef6e8410",
+    "title": "WhatsApp Urges iPhone Users to Update iOS Amid Malware",
+    "summary": "WhatsApp warned iOS users that older iOS versions have a vulnerability allowing malware to compromise devices via malicious websites. The flaw enables remote code execution, granting attackers full control over the iPhone and exposing all installed apps, including WhatsApp. Apple has issued iOS updates that patch the flaw; users should install the latest version immediately.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "publishedAt": "2026-12-01T16:50:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-urges-iphone-users-to-update-ios-amid-mal",
+      "article-ef6e8410",
+      "ef6e8410",
+      "whatsapp-urges-iphone-users-to-update-ios-amid-mal-2cb616",
+      "whatsapp-urges-iphone-users-to-update-ios-amid-malware"
+    ]
+  },
+  {
     "slug": "central-banks-warn-ai-attacks-could-disrupt-paymen-21bd2b29",
     "title": "Central Banks Warn AI Attacks Could Disrupt Payments",
     "summary": "Central banks surveyed by OMFIF and Giesecke+Devrient warned that AI-driven cyberattacks could cripple global payment systems. The report noted that a 24-hour outage of key payment infrastructure would pose a critical threat to financial stability, with 70% of banks concerned. Banks should strengthen AI resilience, conduct scenario testing, and coordinate with regulators to mitigate systemic risks.",
@@ -534,6 +689,25 @@ export const news: NewsBrief[] = [
       "21bd2b29",
       "central-banks-warn-ai-attacks-could-disrupt-paymen-70cc8e",
       "central-banks-warn-ai-attacks-could-disrupt-payments"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106008-important-python-markdown-securit-f081d2bb",
+    "title": "RHSA-2026:106008: Important: python-markdown security update",
+    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106008",
+    "publishedAt": "2026-12-01T16:49:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106008-important-python-markdown-securit",
+      "article-f081d2bb",
+      "f081d2bb",
+      "rhsa-2026-106008-important-python-markdown-securit-2ee328",
+      "rhsa-2026-106008-important-python-markdown-security-update"
     ]
   },
   {
@@ -2105,6 +2279,89 @@ export const news: NewsBrief[] = [
       "article-0f460102",
       "0f460102",
       "attacks-in-2026-left-no-damage-54b172"
+    ]
+  },
+  {
+    "slug": "windows-win32kfull-heap-overflow-enables-local-pri-1bae6a9d",
+    "title": "Windows win32kfull Heap Overflow Enables Local Privilege Escalation",
+    "summary": "A heap-based buffer overflow in Windows win32kfull allows local attackers to elevate privileges on affected Windows installations. The flaw requires prior low-privilege code execution, has a CVSS score of 8.8, and can lead to full system compromise if exploited. Microsoft has assigned CVE-2026-50489 and recommends applying the latest security update to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-50489"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-win32kfull-heap-overflow-enables-local-pri",
+      "article-1bae6a9d",
+      "1bae6a9d",
+      "windows-win32kfull-heap-overflow-enables-local-pri-77f3c3",
+      "windows-win32kfull-heap-overflow-enables-local-privilege-esc"
+    ]
+  },
+  {
+    "slug": "foxit-pdf-reader-oob-read-enables-remote-code-exec-dc81d101",
+    "title": "Foxit PDF Reader OOB Read Enables Remote Code Execution",
+    "summary": "An out-of-bounds read in Foxit PDF Reader permits remote attackers to execute arbitrary code on affected installations. The vulnerability requires user interaction, has a CVSS score of 7.8, and can compromise the system if actively exploited. CVE-2026-130472 is assigned; vendors should apply the latest security patch to address the flaw.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-130472"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "foxit-pdf-reader-oob-read-enables-remote-code-exec",
+      "article-dc81d101",
+      "dc81d101",
+      "foxit-pdf-reader-oob-read-enables-remote-code-exec-77f3c3",
+      "foxit-pdf-reader-oob-read-enables-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "gimp-xpm-parsing-enables-remote-code-execution-1f9a0e9c",
+    "title": "GIMP XPM Parsing Enables Remote Code Execution",
+    "summary": "A remote code execution flaw in GIMP’s XPM file parser allows attackers to run arbitrary code on affected installations. The vulnerability requires user interaction, carries a CVSS score of 7.8, and can compromise the system if actively exploited. CVE-2026-134008 is assigned; applying the latest GIMP update will remediate the issue.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-134008"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "gimp-xpm-parsing-enables-remote-code-execution",
+      "article-1f9a0e9c",
+      "1f9a0e9c",
+      "gimp-xpm-parsing-enables-remote-code-execution-77f3c3"
+    ]
+  },
+  {
+    "slug": "zdi-26-1162-automationdirect-c-more-ea9-eap9-file-bf29284d",
+    "title": "ZDI-26-1162: AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-127280.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1162/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-127280"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1162-automationdirect-c-more-ea9-eap9-file",
+      "article-bf29284d",
+      "bf29284d",
+      "zdi-26-1162-automationdirect-c-more-ea9-eap9-file-77f3c3",
+      "zdi-26-1162-automationdirect-c-more-ea9-eap9-file-parsing-me"
     ]
   },
   {
@@ -9164,259 +9421,6 @@ export const news: NewsBrief[] = [
       "article-11305b74",
       "11305b74",
       "2026-security-awareness-training-platforms-ranked-1ab5e6"
-    ]
-  },
-  {
-    "slug": "top-penetration-testing-firms-2026-ranked-48069a65",
-    "title": "Top Penetration Testing Firms 2026 Ranked",
-    "summary": "The 2026 penetration testing market is judged on depth of expertise, reproducible findings, and retest capabilities. The ranking highlights firms that provide actionable reports, clear remediation paths, and measurable security improvements. Security teams should evaluate these firms against engagement scope, industry experience, and post-engagement support before contracting, ensuring they maintain up-to-date testing methodologies.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-penetration-testing-companies/",
-    "publishedAt": "2026-11-26T07:35:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-penetration-testing-firms-2026-ranked",
-      "article-48069a65",
-      "48069a65",
-      "top-penetration-testing-firms-2026-ranked-3f543b"
-    ]
-  },
-  {
-    "slug": "best-anti-phishing-solutions-2026-ranked-66829513",
-    "title": "Best Anti-Phishing Solutions 2026 Ranked",
-    "summary": "The 2026 anti-phishing landscape has evolved with AI-generated lures that mimic brand identities and personalize attacks. The ranking evaluates solutions on detection depth, sender verification, and the ability to block malicious links after delivery. Organizations should review the scores, test solutions against current phishing templates, and deploy the highest-rated tools to reduce credential compromise.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-anti-phishing/",
-    "publishedAt": "2026-11-26T07:31:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "best-anti-phishing-solutions-2026-ranked",
-      "article-66829513",
-      "66829513",
-      "best-anti-phishing-solutions-2026-ranked-4566bc"
-    ]
-  },
-  {
-    "slug": "guava-vulnerabilities-allow-permission-abuse-and-d-7f2b2beb",
-    "title": "Guava Vulnerabilities Allow Permission Abuse and DoS",
-    "summary": "Guava’s temporary directory permission flaw on Ubuntu 22.04 LTS lets attackers read or alter sensitive data via crafted files, potentially compromising system integrity. CVE-2020-8908, CVE-2023-2976, and a deserialization issue (CVE-2026-102554) can also trigger denial of service. Apply Ubuntu’s latest security updates to prevent data exposure, service interruption, and maintain system integrity.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9206-1",
-    "publishedAt": "2026-11-26T07:08:32.000Z",
-    "cves": [
-      "CVE-2020-8908",
-      "CVE-2023-2976",
-      "CVE-2026-102554"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "guava-vulnerabilities-allow-permission-abuse-and-d",
-      "article-7f2b2beb",
-      "7f2b2beb",
-      "guava-vulnerabilities-allow-permission-abuse-and-d-7e6d76",
-      "guava-vulnerabilities-allow-permission-abuse-and-dos"
-    ]
-  },
-  {
-    "slug": "libtiff-vulnerabilities-enable-arbitrary-code-exec-b1961ec3",
-    "title": "LibTIFF Vulnerabilities Enable Arbitrary Code Execution",
-    "summary": "LibTIFF’s parsing flaw in PixarLog-compressed and TIFF files on Ubuntu allows attackers to execute arbitrary code or cause denial of service when a user opens a crafted image. The vulnerabilities, CVE-2026-12912 and CVE-2026-4775, expose a buffer overflow that can be exploited remotely without authentication. Ubuntu has issued security updates; users should install the latest packages to mitigate code execution risks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9205-1",
-    "publishedAt": "2026-11-26T06:53:32.000Z",
-    "cves": [
-      "CVE-2026-12912",
-      "CVE-2026-4775"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "libtiff-vulnerabilities-enable-arbitrary-code-exec",
-      "article-b1961ec3",
-      "b1961ec3",
-      "libtiff-vulnerabilities-enable-arbitrary-code-exec-7e6d79",
-      "libtiff-vulnerabilities-enable-arbitrary-code-execution"
-    ]
-  },
-  {
-    "slug": "mitel-micollab-zero-day-cve-2026-133275-exploited-d5c94ed5",
-    "title": "Mitel MiCollab Zero-Day CVE-2026-133275 Exploited and Added to CISA KEV",
-    "summary": "Attackers exploited Mitel MiCollab zero-day CVE-2026-133275 in suspected AI-assisted extortion before Mitel issued an advisory. The flaw enables unauthenticated remote code execution and arbitrary file uploads, risking data exposure and communications disruption. CISA added it to the KEV catalog; administrators should apply vendor patches immediately and monitor for anomalous activity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-    "publishedAt": "2026-11-26T06:44:46.000Z",
-    "cves": [
-      "CVE-2026-133275"
-    ],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
-      }
-    ],
-    "aliases": [
-      "mitel-micollab-zero-day-cve-2026-133275-exploited",
-      "article-d5c94ed5",
-      "d5c94ed5",
-      "mitel-micollab-zero-day-cve-2026-133275-exploited-7a039c",
-      "mitel-micollab-zero-day-cve-2026-133275-exploited-and-added-"
-    ]
-  },
-  {
-    "slug": "cybersecurity-vendors-offer-black-friday-2026-disc-144225c8",
-    "title": "Cybersecurity Vendors Offer Black Friday 2026 Discounts",
-    "summary": "Cybersecurity vendors are offering Black Friday 2026 discounts on security tools. The promotion includes discounts on products such as Passwork, a self-hosted password manager, and other daily-use security solutions. Organizations should review the fine print, evaluate the tools' suitability, and purchase during the sale to enhance security posture while saving costs.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/26/black-friday-2026-cybersecurity-deals/",
-    "publishedAt": "2026-11-26T06:30:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cybersecurity-vendors-offer-black-friday-2026-disc",
-      "article-144225c8",
-      "144225c8",
-      "cybersecurity-vendors-offer-black-friday-2026-disc-69ce9e",
-      "cybersecurity-vendors-offer-black-friday-2026-discounts"
-    ]
-  },
-  {
-    "slug": "4-200-servers-exposed-to-ai-hacking-frameworks-cd6f234a",
-    "title": "4,200 Servers Exposed to AI Hacking Frameworks",
-    "summary": "Shadowserver Foundation identified over 4,200 internet-exposed servers running AI-powered hacking frameworks, up from 3,700 the day before. The report logged more than 10,000 attack events from 80 IPs between Nov 9 and 23, showing active exploitation of misconfigured AI tools.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed/",
-    "publishedAt": "2026-11-26T06:26:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "4-200-servers-exposed-to-ai-hacking-frameworks",
-      "article-cd6f234a",
-      "cd6f234a",
-      "4-200-servers-exposed-to-ai-hacking-frameworks-1df66b"
-    ]
-  },
-  {
-    "slug": "proxmox-9-3-adds-production-snapshots-for-san-vms-c9749e60",
-    "title": "Proxmox 9.3 Adds Production Snapshots for SAN VMs",
-    "summary": "Proxmox Virtual Environment 9.3 introduces snapshots for VMs on shared LVM storage accessed via iSCSI or Fibre Channel SANs. The update builds volume chains on thick-provisioned LVM, preserving guest identities across migrations, backups, and restores for production workloads. Administrators enable the feature via the Proxmox UI or API; no firmware or security patches are needed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/26/proxmox-9-3-adds-production-snapshots-for-san-backed-vms/",
-    "publishedAt": "2026-11-26T06:07:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "proxmox-9-3-adds-production-snapshots-for-san-vms",
-      "article-c9749e60",
-      "c9749e60",
-      "proxmox-9-3-adds-production-snapshots-for-san-vms-4df62e"
-    ]
-  },
-  {
-    "slug": "roundcube-webmail-flaws-enable-code-execution-395f8464",
-    "title": "Roundcube Webmail Flaws Enable Code Execution",
-    "summary": "Roundcube released versions 1.6.22 and 1.7.7 to patch 12 flaws that could let attackers execute malicious code and expose sensitive data. The vulnerabilities stem from improper handling of attachments, message rendering, and server connections, allowing unauthorized email filter code execution and data leakage. Users should upgrade to the latest releases and verify configuration settings to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/roundcube-webmail-flaws/",
-    "publishedAt": "2026-11-26T06:05:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "roundcube-webmail-flaws-enable-code-execution",
-      "article-395f8464",
-      "395f8464",
-      "roundcube-webmail-flaws-enable-code-execution-231c4b"
-    ]
-  },
-  {
-    "slug": "4-400-malicious-domains-target-holiday-shoppers-3ab655eb",
-    "title": "4,400 Malicious Domains Target Holiday Shoppers",
-    "summary": "FortiGuard Labs reports over 4,400 newly registered malicious domains poised to exploit holiday shoppers. These domains, identified among 24,000 seasonal keyword registrations, facilitate retailer impersonation, payment fraud, and account takeovers, with underground markets trading stolen customer data and e-commerce infrastructure access. Security teams should block these domains, monitor for phishing, and enforce strict domain whitelisting to protect consumers.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/26/fortinet-holiday-shopping-cyber-threats-report/",
-    "publishedAt": "2026-11-26T06:00:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "4-400-malicious-domains-target-holiday-shoppers",
-      "article-3ab655eb",
-      "3ab655eb",
-      "4-400-malicious-domains-target-holiday-shoppers-65a04d"
-    ]
-  },
-  {
-    "slug": "solarwinds-serv-u-2026-4-patch-addresses-root-acce-ee7a0cd3",
-    "title": "SolarWinds Serv-U 2026.4 Patch Addresses Root Access Flaws",
-    "summary": "SolarWinds released Serv-U 2026.4, fixing 18 vulnerabilities, including nine critical flaws that could grant attackers root access on Linux servers, with lower risk on Windows. The patch also eliminates a high-severity command-injection flaw that affects only Windows installations, removing a remote code execution vector. Security teams should apply Serv-U 2026.4 immediately to close the root-access and command-injection vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-solarwinds-serv-u-flaws/",
-    "publishedAt": "2026-11-26T06:00:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "solarwinds-serv-u-2026-4-patch-addresses-root-acce",
-      "article-ee7a0cd3",
-      "ee7a0cd3",
-      "solarwinds-serv-u-2026-4-patch-addresses-root-acce-295b94",
-      "solarwinds-serv-u-2026-4-patch-addresses-root-access-flaws"
-    ]
-  },
-  {
-    "slug": "google-requires-mcp-or-cli-for-workspace-ai-agents-c362b12f",
-    "title": "Google Requires MCP or CLI for Workspace AI Agents",
-    "summary": "Google announced mandatory Model Context Protocol (MCP) or command-line interface access for Workspace AI agents starting February 2027 to secure autonomous agent interactions with enterprise data. New controls include dedicated agent identities, human approval for sensitive operations, prompt injection screening, and restrictions on third-party AI tool data processing.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/",
-    "publishedAt": "2026-11-26T05:30:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-requires-mcp-or-cli-for-workspace-ai-agents",
-      "article-c362b12f",
-      "c362b12f",
-      "google-requires-mcp-or-cli-for-workspace-ai-agents-143dda"
-    ]
-  },
-  {
-    "slug": "survey-shows-users-will-pay-to-remove-search-data-4dc58a49",
-    "title": "Survey Shows Users Will Pay to Remove Search Data",
-    "summary": "An Incogni survey of 1,008 U.S. adults revealed 55% would pay for permanent removal of personal information from public search results, while 53% desire a five-year search history log. The findings highlight growing privacy concerns over data broker exposure, with respondents valuing control over online identity footprints.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/26/incogni-online-privacy-concerns-report/",
-    "publishedAt": "2026-11-26T05:00:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "survey-shows-users-will-pay-to-remove-search-data",
-      "article-4dc58a49",
-      "4dc58a49",
-      "survey-shows-users-will-pay-to-remove-search-data-70bdaa"
     ]
   }
 ];

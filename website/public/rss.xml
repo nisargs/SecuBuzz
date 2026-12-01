@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:27:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:46:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Moderate rpm Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-4e26eea6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-4e26eea6</guid>
+      <description><![CDATA[Red Hat has issued a moderate security update for rpm affecting RHEL 8.8 Update Services for SAP Solutions and RHEL 8.8 Telecommunications Update Service. The update addresses multiple vulnerabilities with a CVSS base score listed in the CVE references, but no single CVE ID is highlighted. Security teams should apply the rpm update promptly to mitigate the identified weaknesses.]]></description>
+      <pubDate>Tue, 01 Dec 2026 22:11:44 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106340">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106339: Moderate: rpm security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106339-moderate-rpm-security-update-f983ec96</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106339-moderate-rpm-security-update-f983ec96</guid>
+      <description><![CDATA[An update for rpm is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
+      <pubDate>Tue, 01 Dec 2026 22:00:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106339">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Docker Sandboxes bug could leak AI API keys via malicious updates</title>
+      <link>https://secubuzz.com/news/docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-2a4d0499</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-2a4d0499</guid>
+      <description><![CDATA[A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. The vulnerability is tracked as CVE-2026-136998.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:59:05 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>AI Accelerates Cyberattacks, Unit 42 Calls for Defenses</title>
+      <link>https://secubuzz.com/news/ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f</guid>
+      <description><![CDATA[Unit 42 highlighted that artificial intelligence is amplifying the speed and volume of cyberattacks worldwide. The trend enables attackers to launch automated, large-scale campaigns with minimal human oversight, increasing the likelihood of successful breaches across diverse sectors. Organizations are urged to adopt AI-powered defensive tools and autonomous containment strategies to mitigate the escalating threat landscape.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:45:59 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/black-october/">Unit 42</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:106005: Important: python-markdown security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-106005-important-python-markdown-securit-e59ffab7</link>
@@ -15,6 +51,15 @@
       <pubDate>Tue, 01 Dec 2026 21:11:02 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106005">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ArtexPot Deploys Honeypot to Hijack Malicious Artex Agents</title>
+      <link>https://secubuzz.com/news/artexpot-deploys-honeypot-to-hijack-malicious-arte-4253f2df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artexpot-deploys-honeypot-to-hijack-malicious-arte-4253f2df</guid>
+      <description><![CDATA[Researchers released ArtexPot, a honeypot system that targets malicious Artex agents running inside containerized environments. The tool intercepts and hijacks Artex malware by exploiting its container escape logic, preventing lateral movement and data exfiltration. Security teams should deploy ArtexPot as a defensive layer, monitoring captured traffic for indicators of compromise and updating container policies accordingly.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:09:18 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool">Dark Reading</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:106103: Important: python-markdown security update</title>
@@ -42,6 +87,15 @@
       <pubDate>Tue, 01 Dec 2026 20:41:33 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106098">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Store Fake 2FA and AI Apps Hide Backdoors</title>
+      <link>https://secubuzz.com/news/microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-69da9291</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-69da9291</guid>
+      <description><![CDATA[Between September and November, Microsoft Store hosted fake Windows apps masquerading as two-factor authentication tools and an AI image upscaler. The binaries contained hidden backdoors enabling remote code execution and credential theft, exploiting user trust and the store’s distribution chain. Security teams should remove the apps, verify publisher certificates, and Microsoft must revoke offending certificates and tighten store vetting.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:35:25 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/">BleepingComputer</source>
+      <category>General</category>
     </item>
     <item>
       <title>AWS Postgresql-Logfdw Path Traversal CVE-2026-139820</title>
@@ -114,6 +168,15 @@
       <pubDate>Tue, 01 Dec 2026 17:22:53 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9345-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Proteus XML External Entity Vulnerabilities Disclosed</title>
+      <link>https://secubuzz.com/news/proteus-xml-external-entity-vulnerabilities-disclo-e6e4f023</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/proteus-xml-external-entity-vulnerabilities-disclo-e6e4f023</guid>
+      <description><![CDATA[Ubuntu’s Proteus service is vulnerable to XML external entity flaws that could expose sensitive data. The flaws, CVE-2022-26661 and CVE-2022-26662, let attackers inject external entities into XML-RPC messages, potentially leaking data or causing resource exhaustion and denial of service. Ubuntu has issued updates that sanitize XML parsing; administrators should apply the latest Proteus patch immediately.]]></description>
+      <pubDate>Tue, 01 Dec 2026 17:22:34 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9344-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>USN-9343-1: TNEF vulnerabilities</title>
@@ -251,6 +314,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>WhatsApp Urges iPhone Users to Update iOS Amid Malware</title>
+      <link>https://secubuzz.com/news/whatsapp-urges-iphone-users-to-update-ios-amid-mal-ef6e8410</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-urges-iphone-users-to-update-ios-amid-mal-ef6e8410</guid>
+      <description><![CDATA[WhatsApp warned iOS users that older iOS versions have a vulnerability allowing malware to compromise devices via malicious websites. The flaw enables remote code execution, granting attackers full control over the iPhone and exposing all installed apps, including WhatsApp. Apple has issued iOS updates that patch the flaw; users should install the latest version immediately.]]></description>
+      <pubDate>Tue, 01 Dec 2026 16:50:26 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Central Banks Warn AI Attacks Could Disrupt Payments</title>
       <link>https://secubuzz.com/news/central-banks-warn-ai-attacks-could-disrupt-paymen-21bd2b29</link>
       <guid isPermaLink="true">https://secubuzz.com/news/central-banks-warn-ai-attacks-could-disrupt-paymen-21bd2b29</guid>
@@ -258,6 +330,15 @@
       <pubDate>Tue, 01 Dec 2026 16:50:02 GMT</pubDate>
       <source url="https://cybersecuritynews.com/central-banks-warn-ai-enabled-cyberattacks/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106008: Important: python-markdown security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106008-important-python-markdown-securit-f081d2bb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106008-important-python-markdown-securit-f081d2bb</guid>
+      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 16:49:59 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106008">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Google, Anthropic Discover 18-Year-Old UEFI Secure Boot Flaw</title>
@@ -374,87 +455,6 @@
       <description><![CDATA[A Typo3 CMS flaw discloses the storage path of files uploaded through forms, exposing server file locations. Attackers can use this data to embed malicious scripts that execute in users’ browsers, enabling stored or reflected XSS. Administrators should apply the latest Typo3 patch or vendor fix to block path disclosure and XSS attacks.]]></description>
       <pubDate>Tue, 01 Dec 2026 13:27:50 GMT</pubDate>
       <source url="https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ISC Director Ullrich to Step Down End-2026</title>
-      <link>https://secubuzz.com/news/isc-director-ullrich-to-step-down-end-2026-cccc1c9e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-director-ullrich-to-step-down-end-2026-cccc1c9e</guid>
-      <description><![CDATA[Dr. Johannes Ullrich will step down as ISC director at the end of 2026, concluding his tenure. The ISC will release a December diary series featuring reflections from current and former handlers on its history, community, and Ullrich’s impact. These posts aim to preserve ISC heritage and guide the community through the leadership transition.]]></description>
-      <pubDate>Tue, 01 Dec 2026 13:13:06 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33564">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CISA orders federal agencies to patch HFS servers by Thursday</title>
-      <link>https://secubuzz.com/news/cisa-orders-federal-agencies-to-patch-hfs-servers-8198b44d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-orders-federal-agencies-to-patch-hfs-servers-8198b44d</guid>
-      <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. The vulnerability is tracked as CVE-2026-61500.]]></description>
-      <pubDate>Tue, 01 Dec 2026 13:08:08 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords and Crypto Data</title>
-      <link>https://secubuzz.com/news/hackers-trick-gta-vi-players-into-installing-fake-66bdb76e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-trick-gta-vi-players-into-installing-fake-66bdb76e</guid>
-      <description><![CDATA[A fake Grand Theft Auto VI streaming app is targeting Windows users looking for a way to play Rockstar Games’ title on a PC. The app, marketed as GTA6Cloud, claims to stream the game from an Xbox or PlayStation console.]]></description>
-      <pubDate>Tue, 01 Dec 2026 13:07:41 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-trick-gta-vi-players/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Wiz Green Agent GA Enables Rapid Risk Remediation</title>
-      <link>https://secubuzz.com/news/wiz-green-agent-ga-enables-rapid-risk-remediation-ef1fe53a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-green-agent-ga-enables-rapid-risk-remediation-ef1fe53a</guid>
-      <description><![CDATA[Wiz announced the general availability of Green Agent, an autonomous tool that accelerates the remediation cycle from detection to verified fix. The agent reduces the time to remediate vulnerabilities by automating investigation, patching, and validation, allowing teams to maintain continuous security posture. Users should deploy Green Agent within their infrastructure and configure desired autonomy levels to achieve rapid, verified fixes.]]></description>
-      <pubDate>Tue, 01 Dec 2026 13:00:05 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/wiz-green-agent-generally-available">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Anthropic AI Finds Potential Weakness in Post-Quantum Encryption</title>
-      <link>https://secubuzz.com/news/anthropic-ai-finds-potential-weakness-in-post-quan-3b6316cf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-ai-finds-potential-weakness-in-post-quan-3b6316cf</guid>
-      <description><![CDATA[Anthropic researchers claim that an AI model discovered a potential weakness in post-quantum encryption schemes, raising questions about future-proof cryptography. The study suggests that certain lattice-based algorithms may be vulnerable to novel quantum-aware attacks, though the practical feasibility remains unverified. Security teams should monitor emerging research and assess the resilience of their post-quantum key management before widespread deployment.]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:51:20 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9300-1: NetworkManager-l2tp vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9300-1-networkmanager-l2tp-vulnerabilities-ea4c8f90</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9300-1-networkmanager-l2tp-vulnerabilities-ea4c8f90</guid>
-      <description><![CDATA[A local attacker could possibly use this issue to escalate privileges. (CVE-2026-19624) It was discovered that NetworkManager-l2tp did not properly escape the VPN username written to the pppd options file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-75131) It was discovered that NetworkManager-l2tp did not properly validate the MRU and MTU values written to the pppd options file.]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:50:36 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9300-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Spreadsheet::XLSX Vulnerability Enables Arbitrary Code Execution</title>
-      <link>https://secubuzz.com/news/spreadsheet-xlsx-vulnerability-enables-arbitrary-c-2873e181</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/spreadsheet-xlsx-vulnerability-enables-arbitrary-c-2873e181</guid>
-      <description><![CDATA[Spreadsheet::XLSX parses number format expressions as Perl code, allowing malicious payloads in XLSX files. Opening a crafted workbook can trigger arbitrary code execution, posing a high-risk RCE vector without authentication, especially in enterprise environments. Apply the latest module update or vendor patch and avoid unknown XLSX files until remediation is confirmed.]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:49:30 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9299-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>HyperSQL SQL Injection Enables Arbitrary Code Execution</title>
-      <link>https://secubuzz.com/news/hypersql-sql-injection-enables-arbitrary-code-exec-f7dabc68</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hypersql-sql-injection-enables-arbitrary-code-exec-f7dabc68</guid>
-      <description><![CDATA[HyperSQL permits SQL statements to invoke any static Java class method on the classpath, enabling arbitrary code execution with untrusted input. The permissive default allows any method call, exposing the database to SQL injection or logic attacks that could compromise the host. Red Hat recommends installing the patched HyperSQL, which limits callable methods to java.lang.]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:49:05 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9298-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9297-1: Gorilla CSRF vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9297-1-gorilla-csrf-vulnerability-e4da260d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9297-1-gorilla-csrf-vulnerability-e4da260d</guid>
-      <description><![CDATA[It was discovered that Gorilla CSRF did not properly validate the Origin and Referer headers of cross-origin requests. After this update, Gorilla CSRF treats all requests as HTTPS requests unless the application marks them as plaintext HTTP requests.]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:48:46 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9297-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
   </channel>

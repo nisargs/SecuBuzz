@@ -7981,5 +7981,18 @@
   "https://access.redhat.com/errata/RHSA-2026:106103",
   "https://access.redhat.com/errata/RHSA-2026:104711",
   "https://access.redhat.com/errata/RHSA-2026:104780",
-  "https://ubuntu.com/security/notices/USN-9340-1"
+  "https://ubuntu.com/security/notices/USN-9340-1",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
+  "https://access.redhat.com/errata/RHSA-2026:106340",
+  "https://access.redhat.com/errata/RHSA-2026:106339",
+  "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+  "https://ubuntu.com/security/notices/USN-9344-1",
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+  "https://unit42.paloaltonetworks.com/black-october/",
+  "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+  "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1162/",
+  "https://access.redhat.com/errata/RHSA-2026:106008"
 ]
