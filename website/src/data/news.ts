@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "canada-export-system-breached-by-ai-attack-2cd18821",
+    "title": "Canada Export System Breached by AI Attack",
+    "summary": "Attackers exploited weaknesses in Canada’s New Export Controls Online (NEXCOL) system using AI-powered tools, breaching the platform and forcing a shutdown. The exploit leveraged undisclosed vulnerabilities that allowed unauthorized access to export permit data, though no exfiltration has been confirmed. The Canadian government has taken NEXCOL offline and is working to apply security fixes and restore service.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "publishedAt": "2026-12-01T18:07:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "canada-export-system-breached-by-ai-attack",
+      "article-2cd18821",
+      "2cd18821",
+      "canada-export-system-breached-by-ai-attack-3be787"
+    ]
+  },
+  {
     "slug": "red-hat-issues-maven-3-9-security-update-348f4d8c",
     "title": "Red Hat Issues Maven 3.9 Security Update",
     "summary": "Red Hat released a security update for the maven:3.9 module on RHEL 9, addressing multiple vulnerabilities that could allow remote code execution. The update carries an Important impact rating, with CVSS base scores available via the CVE links in the advisory, but no specific CVE identifiers are listed. Users should apply the update immediately to mitigate the risk.",
@@ -66,6 +84,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-updates-libmodulemd-on-rhel-9-d8c3cd5e",
+    "title": "Red Hat Updates libmodulemd on RHEL 9",
+    "summary": "Red Hat issued a security update for the libmodulemd library on Red Enterprise Linux 9, addressing multiple moderate-severity vulnerabilities. The flaws, detailed in the advisory, carry CVSS scores that indicate potential exploitation risk but lack public proof-of-concepts. Users should apply the RHSA-2026:106120 update immediately to mitigate the identified weaknesses today.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106120",
+    "publishedAt": "2026-12-01T17:06:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-libmodulemd-on-rhel-9",
+      "article-d8c3cd5e",
+      "d8c3cd5e",
+      "red-hat-updates-libmodulemd-on-rhel-9-2ee32c"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-libmodulemd-on-rhel-10-3c5381d2",
+    "title": "Red Hat Updates libmodulemd on RHEL 10",
+    "summary": "Red Hat released a security update for the libmodulemd component on Red Enterprise Linux 10, correcting several moderate-severity vulnerabilities. The advisory lists CVSS scores that reflect the potential impact, though no active exploitation has been reported. System administrators should install RHSA-2026:106119 to close the identified security gaps in the near term today.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106119",
+    "publishedAt": "2026-12-01T17:03:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-libmodulemd-on-rhel-10",
+      "article-3c5381d2",
+      "3c5381d2",
+      "red-hat-updates-libmodulemd-on-rhel-10-2ee32c"
+    ]
+  },
+  {
     "slug": "cisa-responding-to-numerous-ai-attacks-on-federal-309cabce",
     "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
     "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
@@ -101,6 +155,24 @@ export const news: NewsBrief[] = [
       "e49a9a26",
       "zyxel-advises-firmware-update-for-gs1200v3-switche-5bfe2a",
       "zyxel-advises-firmware-update-for-gs1200v3-switches"
+    ]
+  },
+  {
+    "slug": "codesys-control-rte-vulnerabilities-exposed-97452bad",
+    "title": "Codesys Control RTE Vulnerabilities Exposed",
+    "summary": "Canadian Cyber Centre issued an advisory for multiple vulnerabilities in Codesys Control RTE (SL) and related products, affecting versions before 3.5.22.50 across several platforms. The flaws allow attackers to compromise the runtime environment, potentially enabling unauthorized code execution or denial of service. Users should review the PDFs and apply the latest firmware or software patches promptly.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216",
+    "publishedAt": "2026-12-01T16:51:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "codesys-control-rte-vulnerabilities-exposed",
+      "article-97452bad",
+      "97452bad",
+      "codesys-control-rte-vulnerabilities-exposed-3684da"
     ]
   },
   {
@@ -755,6 +827,27 @@ export const news: NewsBrief[] = [
       "49d71897",
       "docker-sandboxes-flaw-could-let-malicious-ai-agent-3fafb5",
       "docker-sandboxes-flaw-could-let-malicious-ai-agents-steal-op"
+    ]
+  },
+  {
+    "slug": "offis-dcmtk-dicom-toolkit-d62b5372",
+    "title": "OFFIS DCMTK (DICOM Toolkit)",
+    "summary": "The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4| CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 . Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-125130",
+      "CVE-2026-126500"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "offis-dcmtk-dicom-toolkit",
+      "article-d62b5372",
+      "d62b5372",
+      "offis-dcmtk-dicom-toolkit-4b2d5f"
     ]
   },
   {
@@ -1945,6 +2038,44 @@ export const news: NewsBrief[] = [
       "2e9982f6",
       "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
       "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104719-important-mariadb11-8-security-up-83476193",
+    "title": "RHSA-2026:104719: Important: mariadb11.8 security update",
+    "summary": "An update for mariadb11.8 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104719",
+    "publishedAt": "2026-12-01T03:19:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104719-important-mariadb11-8-security-up",
+      "article-83476193",
+      "83476193",
+      "rhsa-2026-104719-important-mariadb11-8-security-up-2ee259",
+      "rhsa-2026-104719-important-mariadb11-8-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105492-important-openvswitch3-5-security-50d3b22f",
+    "title": "RHSA-2026:105492: Important: openvswitch3.5 security update",
+    "summary": "An update for openvswitch3.5 is now available for Fast Datapath for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105492",
+    "publishedAt": "2026-12-01T03:08:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105492-important-openvswitch3-5-security",
+      "article-50d3b22f",
+      "50d3b22f",
+      "rhsa-2026-105492-important-openvswitch3-5-security-2ee2c3",
+      "rhsa-2026-105492-important-openvswitch3-5-security-update"
     ]
   },
   {
@@ -4087,6 +4218,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "private-vulnerability-reporting-is-reshaping-open-3a62ee1f",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "summary": "More repositories are opening a private channel for vulnerability reports-and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "publishedAt": "2026-11-30T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "private-vulnerability-reporting-is-reshaping-open",
+      "article-3a62ee1f",
+      "3a62ee1f",
+      "private-vulnerability-reporting-is-reshaping-open-6e64b5",
+      "private-vulnerability-reporting-is-reshaping-open-source-sec"
+    ]
+  },
+  {
     "slug": "arctic-wolf-announces-managed-detection-and-respon-269d0b42",
     "title": "Arctic Wolf Announces Managed Detection and Response Solution",
     "summary": "Arctic Wolf detailed its Managed Detection and Response service designed to protect organizational networks, endpoint devices, and cloud infrastructure environments. The platform provides continuous threat monitoring capabilities to detect active adversary activity, mitigate operational risks, and accelerate incident response timelines.",
@@ -4103,25 +4253,6 @@ export const news: NewsBrief[] = [
       "269d0b42",
       "arctic-wolf-announces-managed-detection-and-respon-59c86c",
       "arctic-wolf-announces-managed-detection-and-response-solutio"
-    ]
-  },
-  {
-    "slug": "private-vulnerability-reporting-is-reshaping-open-8f9f5604",
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "summary": "More repositories are opening a private channel for vulnerability reports-and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-    "publishedAt": "2026-11-30T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "private-vulnerability-reporting-is-reshaping-open",
-      "article-8f9f5604",
-      "8f9f5604",
-      "private-vulnerability-reporting-is-reshaping-open-30aa87",
-      "private-vulnerability-reporting-is-reshaping-open-source-sec"
     ]
   },
   {
@@ -9340,154 +9471,6 @@ export const news: NewsBrief[] = [
       "article-42ce8e5d",
       "42ce8e5d",
       "socket-calm-theme-launches-for-vs-code-vim-neovim-60b5db"
-    ]
-  },
-  {
-    "slug": "ubuntu-discloses-elfutils-readelf-and-strip-cves-9cf5c27f",
-    "title": "Ubuntu Discloses elfutils Readelf and Strip CVEs",
-    "summary": "Ubuntu reported two elfutils CVEs that affect readelf and strip when handling malformed DWARF data or empty sections. The flaws (CVE-2025-1352 and CVE-2025-1376) could crash the utilities or enable arbitrary code execution if an attacker tricks a user or automated system into processing crafted files. Ubuntu has issued patches; updating elfutils to the latest release will mitigate the vulnerabilities.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9200-1",
-    "publishedAt": "2026-11-25T18:52:08.000Z",
-    "cves": [
-      "CVE-2025-1352",
-      "CVE-2025-1376"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-discloses-elfutils-readelf-and-strip-cves",
-      "article-9cf5c27f",
-      "9cf5c27f",
-      "ubuntu-discloses-elfutils-readelf-and-strip-cves-7e6d8c"
-    ]
-  },
-  {
-    "slug": "ghostscript-vulnerability-updated-on-rhel-9-693eac98",
-    "title": "Ghostscript Vulnerability Updated on RHEL 9",
-    "summary": "Ghostscript on Red Hat Enterprise Linux 9 is affected by a security flaw. The vulnerability, rated Important by Red Hat Product Security, has a CVSS base score detailed in the CVE references; it permits potential exploitation of the Ghostscript interpreter. Red Hat has released an update; administrators should apply the Ghostscript patch immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103523",
-    "publishedAt": "2026-11-25T18:10:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ghostscript-vulnerability-updated-on-rhel-9",
-      "article-693eac98",
-      "693eac98",
-      "ghostscript-vulnerability-updated-on-rhel-9-2ee1de"
-    ]
-  },
-  {
-    "slug": "ghostscript-vulnerability-updated-on-rhel-8-07f53266",
-    "title": "Ghostscript Vulnerability Updated on RHEL 8",
-    "summary": "Ghostscript on Red Hat Enterprise Linux 8 is affected by a security flaw. The vulnerability, rated Important by Red Hat Product Security, has a CVSS base score detailed in the CVE references; it permits potential exploitation of the Ghostscript interpreter. Red Hat has released an update; administrators should apply the Ghostscript patch immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103524",
-    "publishedAt": "2026-11-25T18:09:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ghostscript-vulnerability-updated-on-rhel-8",
-      "article-07f53266",
-      "07f53266",
-      "ghostscript-vulnerability-updated-on-rhel-8-2ee1de"
-    ]
-  },
-  {
-    "slug": "what-defenders-need-to-know-about-artex-the-agenti-2a2ad827",
-    "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-    "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-    "publishedAt": "2026-11-25T18:09:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "what-defenders-need-to-know-about-artex-the-agenti",
-      "article-2a2ad827",
-      "2a2ad827",
-      "what-defenders-need-to-know-about-artex-the-agenti-1976b7",
-      "what-defenders-need-to-know-about-artex-the-agentic-ai-frame"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103525-critical-php-security-update-be5c353f",
-    "title": "RHSA-2026:103525: Critical: php security update",
-    "summary": "An update for php is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103525",
-    "publishedAt": "2026-11-25T18:07:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103525-critical-php-security-update",
-      "article-be5c353f",
-      "be5c353f",
-      "rhsa-2026-103525-critical-php-security-update-2ee1de"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103527-moderate-cockpit-security-update-498fab66",
-    "title": "RHSA-2026:103527: Moderate: cockpit security update",
-    "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103527",
-    "publishedAt": "2026-11-25T18:06:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103527-moderate-cockpit-security-update",
-      "article-498fab66",
-      "498fab66",
-      "rhsa-2026-103527-moderate-cockpit-security-update-2ee1de"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103526-moderate-cockpit-security-update-8089f5c8",
-    "title": "RHSA-2026:103526: Moderate: cockpit security update",
-    "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103526",
-    "publishedAt": "2026-11-25T18:05:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103526-moderate-cockpit-security-update",
-      "article-8089f5c8",
-      "8089f5c8",
-      "rhsa-2026-103526-moderate-cockpit-security-update-2ee1de"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103528-moderate-cockpit-security-update-cc2c43dc",
-    "title": "RHSA-2026:103528: Moderate: cockpit security update",
-    "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103528",
-    "publishedAt": "2026-11-25T18:04:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103528-moderate-cockpit-security-update",
-      "article-cc2c43dc",
-      "cc2c43dc",
-      "rhsa-2026-103528-moderate-cockpit-security-update-2ee1de"
     ]
   }
 ];

@@ -2,6 +2,515 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-140099",
+    "cveID": "CVE-2026-140099",
+    "slug": "cve-2026-140099",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "pki.privateKeyFromPem() and pki.privateKeyFromAsn1() ignore the RSAPrivateKey version and the otherPrimeInfos field, so a multi-prime RSA key is read with only its first two primes. Signatures made with such a key are invalid, and each one reveals a factor of the modulus to anyone who sees it. Fixed in node-forge 1.4.4.",
+    "requiredAction": "Upgrade node-forge to version 1.4.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w73w-hhm4-q25p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140099"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140102",
+    "cveID": "CVE-2026-140102",
+    "slug": "cve-2026-140102",
+    "vendor": "npm",
+    "product": "http-proxy-middleware",
+    "name": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "1. run gateway.js 2. run client.js 3. gateway process crash A remote unauthenticated attacker can crash the whole gateway process with a single Upgrade request and a TCP RST, even when on.error and the server's error and clientError events are all handled.",
+    "requiredAction": "Upgrade http-proxy-middleware to version 2.0.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140102"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-955h-xwp6-26x3",
+    "cveID": "GHSA-955h-xwp6-26x3",
+    "slug": "ghsa-955h-xwp6-26x3",
+    "vendor": "Go",
+    "product": "siyuan (kernel) · siyuan-note",
+    "name": "SiYuan Publish service exposes block memos to Readers",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "The SiYuan Publish service could include editor-authored block memos in rendered block responses sent to Readers. Visitors could also receive those memos when Publish authentication was disabled. This exposed private memo text associated with blocks the visitor could already read. Stable releases through 3.8.11 are affected.",
+    "requiredAction": "Upgrade siyuan (kernel) · siyuan-note to version 0.0.0-20261122171300-b54e69e74e63 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-955h-xwp6-26x3"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140012",
+    "cveID": "CVE-2026-140012",
+    "slug": "cve-2026-140012",
+    "vendor": "npm",
+    "product": "terser",
+    "name": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-540",
+    "ransomware": false,
+    "description": "Leakage of user source code, which may include comments, constants with secret tokens, etc. When using Terser with an input sourcemap (sourceMap.content), and this input sourcemap has original source information (sourcesContent), Terser leaks this sourcesContent into the output, even when the user specified includeSources: false to opt-out.",
+    "requiredAction": "Upgrade terser to version 4.8.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140012"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-139998",
+    "cveID": "CVE-2026-139998",
+    "slug": "cve-2026-139998",
+    "vendor": "npm",
+    "product": "react-router",
+    "name": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "A vulnerability in React Router’s route matching may cause excessive CPU consumption when processing specially crafted paths, potentially resulting in denial of service. Affected Modes: Declarative, Data, Framework, RSC Data (unstable), and RSC Framework (unstable). Impact may occur in the browser or on the server, depending on where route matching runs.",
+    "requiredAction": "Upgrade react-router to version 7.18.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139998"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-139999",
+    "cveID": "CVE-2026-139999",
+    "slug": "cve-2026-139999",
+    "vendor": "npm",
+    "product": "react-router",
+    "name": "React Router: Cross-scheme CSRF bypass in Origin validation",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 6,
+    "severity": "Medium",
+    "cwe": "CWE-352",
+    "ransomware": false,
+    "description": "A flaw in React Router’s server-side origin validation may allow cross-site request forgery under certain deployment and session configurations, potentially enabling unauthorized actions on behalf of authenticated users. Affected Modes: Framework, RSC Data (unstable), and RSC Framework (unstable).",
+    "requiredAction": "Upgrade react-router to version 7.18.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8wpx-2pj4-ggvx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139999"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-139997",
+    "cveID": "CVE-2026-139997",
+    "slug": "cve-2026-139997",
+    "vendor": "npm",
+    "product": "react-router",
+    "name": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-601",
+    "ransomware": false,
+    "description": "Improper redirect URL handling in React Router may allow applications using untrusted redirect destinations to send users to attacker-controlled websites, potentially facilitating phishing attacks. Affected Modes: Data, Framework, RSC Data (unstable), and RSC Framework (unstable). Exploitation requires an application to use attacker-controlled input as a redirect destination.",
+    "requiredAction": "Upgrade react-router to version 7.18.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139997"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140003",
+    "cveID": "CVE-2026-140003",
+    "slug": "cve-2026-140003",
+    "vendor": "npm",
+    "product": "websocket-driver",
+    "name": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "An unauthenticated remote client can trigger an instant crash and denial of service by sending a WebSocket draft76 handshake with specially crafted headers.",
+    "requiredAction": "Upgrade websocket-driver to version 0.8.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140003"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140016",
+    "cveID": "CVE-2026-140016",
+    "slug": "cve-2026-140016",
+    "vendor": "RubyGems",
+    "product": "websocket-driver",
+    "name": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "An unauthenticated remote client can trigger message corruption and denial of service by starting a draft75 or draft76 WebSocket connection and sending a brief sequence of bytes. The byte sequence is parsed incorrectly and can lead to duplicate messages or server crash.",
+    "requiredAction": "Upgrade websocket-driver to version 0.9.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140016"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140004",
+    "cveID": "CVE-2026-140004",
+    "slug": "cve-2026-140004",
+    "vendor": "npm",
+    "product": "websocket-driver",
+    "name": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "An unauthenticated remote client can trigger message corruption and denial of service by starting a draft75 or draft76 WebSocket connection and sending a brief sequence of bytes. The byte sequence is parsed incorrectly and can lead to duplicate messages or server crash.",
+    "requiredAction": "Upgrade websocket-driver to version 0.8.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140004"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140005",
+    "cveID": "CVE-2026-140005",
+    "slug": "cve-2026-140005",
+    "vendor": "npm",
+    "product": "websocket-driver",
+    "name": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "An unauthenticated remote client can trigger an instant crash and denial of service by sending a WebSocket pong frame with specific content.",
+    "requiredAction": "Upgrade websocket-driver to version 0.8.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9g4r-f5gq-qjrr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140005"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140011",
+    "cveID": "CVE-2026-140011",
+    "slug": "cve-2026-140011",
+    "vendor": "RubyGems",
+    "product": "permessage_deflate",
+    "name": "permessage-deflate-ruby: Memory exhaustion triggered by message decompression",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-409",
+    "ransomware": false,
+    "description": "An unauthenticated remote client can cause a server to allocate memory with a much larger size than the message sent over the wire, potentially bypassing configured message size limits. This may cause the server to run out of memory and crash.",
+    "requiredAction": "Upgrade permessage_deflate to version 0.2.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5qm2-87xf-x3ff"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140011"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140103",
+    "cveID": "CVE-2026-140103",
+    "slug": "cve-2026-140103",
+    "vendor": "npm",
+    "product": "http-proxy-middleware",
+    "name": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-444",
+    "ransomware": false,
+    "description": "fixRequestBody treats req.readableLength === 0 as proof that a body parser consumed the request body. The same value is observed before any body byte has arrived. An unauthenticated client can therefore send the request headers first, wait one event-loop turn, and then send a body containing a complete second HTTP request.",
+    "requiredAction": "Upgrade http-proxy-middleware to version 4.2.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vp89-2qrg-8fwc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140103"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140009",
+    "cveID": "CVE-2026-140009",
+    "slug": "cve-2026-140009",
+    "vendor": "npm",
+    "product": "ws",
+    "name": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "A malicious peer can flood the other peer with Ping frames while stopping reads, forcing it to buffer Pong frames that are automatically sent in response until memory is exhausted, leading to process termination due to OOM.",
+    "requiredAction": "Upgrade ws to version 5.2.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140009"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140006",
+    "cveID": "CVE-2026-140006",
+    "slug": "cve-2026-140006",
+    "vendor": "npm",
+    "product": "minimatch",
+    "name": "minimatch: minimatch.escape() output matches more or less than the literal input",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-116",
+    "ransomware": false,
+    "description": "minimatch.escape() is documented to \"Escape all magic characters in a glob pattern, so that it will only ever match literal strings.\" (README, section minimatch.escape(pattern, options = {})). In minimatch 11.0.5 (latest release; main is at the v11.0.5 tag, commit ea0a4a6) four classes of input break that contract: 1. A leading ! is left unescaped.",
+    "requiredAction": "Upgrade minimatch to version 11.0.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140006"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140007",
+    "cveID": "CVE-2026-140007",
+    "slug": "cve-2026-140007",
+    "vendor": "npm",
+    "product": "minimatch",
+    "name": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "minimatch 11.0.3 through 11.0.7 retain the 256 most recent compiled Minimatch objects in a module-level cache. The cache is bounded only by entry count; each object can retain up to 100,000 expanded pattern rows. An application that passes untrusted, unique patterns to the top-level minimatch() function can therefore be terminated with a few very small inputs.",
+    "requiredAction": "Upgrade minimatch to version 11.0.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hqmv-qgp3-jx75"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140007"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140008",
+    "cveID": "CVE-2026-140008",
+    "slug": "cve-2026-140008",
+    "vendor": "npm",
+    "product": "minimatch",
+    "name": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Summary. mergeRows() (src/index.ts ~813-852, introduced in 2e1d896) iterates every part position and, for each row with a wildcard there, copies and joins the whole row to build a Map key. For a pattern made of many wildcard-only path parts this is quadratic in the number of parts, even with a single row. It runs in new Minimatch, so any uncached pattern pays it.",
+    "requiredAction": "Upgrade minimatch to version 11.0.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140008"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140010",
+    "cveID": "CVE-2026-140010",
+    "slug": "cve-2026-140010",
+    "vendor": "npm",
+    "product": "html-minifier-next",
+    "name": "HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "html-minifier-next finds the last HTML tag inside htmlmin:ignore blocks with the expression /[\\s\\S]<(\\/?[a-zA-Z][\\w:-])/. A large ignore block without a matching tag makes the greedy prefix rescan the content, so the public minify() API takes about 89 seconds for 256 KB. A second expression with the same flaw, /^(\\s*)[\\s\\S]?(\\s)$/, splits whitespace off matches of ignoreCustomFragments.",
+    "requiredAction": "Upgrade html-minifier-next to version 9.1.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9wmg-23wv-h297"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140010"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85393",
+    "cveID": "CVE-2026-85393",
+    "slug": "cve-2026-85393",
+    "vendor": "npm",
+    "product": "node-forge",
+    "name": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-347",
+    "ransomware": false,
+    "description": "RSASSA-PKCS1-v1_5 signature verification (publicKey.verify() with the default scheme, also used by X.509 certificate and PKCS#7 verification) ignored extra elements inside the nested DigestAlgorithm SEQUENCE of the DigestInfo. For RSA keys with a low public exponent (e=3) this allows signatures to be forged for an arbitrary message without the private key.",
+    "requiredAction": "Upgrade node-forge to version 1.4.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2g46-22mc-6gwp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85393"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-f858-585q-v7xp",
     "cveID": "GHSA-f858-585q-v7xp",
     "slug": "ghsa-f858-585q-v7xp",
@@ -852,519 +1361,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94597"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94567",
-    "cveID": "CVE-2026-94567",
-    "slug": "cve-2026-94567",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 9.3,
-    "severity": "Critical",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "This is a stored cross-site scripting (XSS) vulnerability. An uploaded SVG can carry a <script> element hidden inside an internal DTD entity; the server-side sanitizer never sees it, stores the file byte-for-byte, and serves it as image/svg+xml, so the script executes in the site's own origin when the file URL is opened in a browser.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.5.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94567"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-134024",
-    "cveID": "CVE-2026-134024",
-    "slug": "cve-2026-134024",
-    "vendor": "Composer",
-    "product": "tastyigniter/core",
-    "name": "TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 6.8,
-    "severity": "Medium",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "The framework-level media-attachment helper Media::addFromUrl() performs an outbound HTTP GET against a caller-supplied URL with no host/scheme validation — no protection against loopback, link-local/cloud-metadata, or private-network targets.",
-    "requiredAction": "Upgrade tastyigniter/core to version 4.4.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rfq9-vxwf-vmg8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134024"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-134023",
-    "cveID": "CVE-2026-134023",
-    "slug": "cve-2026-134023",
-    "vendor": "Composer",
-    "product": "tastyigniter/ti-ext-user",
-    "name": "TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-208",
-    "ransomware": false,
-    "description": "The password-reset code verification compares the submitted code to the stored value using PHP's != operator instead of a constant-time comparison function, creating a theoretical timing side-channel on a security-sensitive token comparison.",
-    "requiredAction": "Upgrade tastyigniter/ti-ext-user to version 4.2.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134023"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-134022",
-    "cveID": "CVE-2026-134022",
-    "slug": "cve-2026-134022",
-    "vendor": "Composer",
-    "product": "tastyigniter/ti-ext-user",
-    "name": "TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-204",
-    "ransomware": false,
-    "description": "While the \"forgot password\" endpoint returns an identical response body regardless of whether an account exists, it performs measurably more work (a database write plus sending an email) on the \"account exists\" path than on the \"no such account\" path, allowing account enumeration via response timing under a real mail configuration.",
-    "requiredAction": "Upgrade tastyigniter/ti-ext-user to version 4.2.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-w5x6-r6v9-m8mg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134022"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-134021",
-    "cveID": "CVE-2026-134021",
-    "slug": "cve-2026-134021",
-    "vendor": "Composer",
-    "product": "tastyigniter/ti-ext-payregister",
-    "name": "TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-345",
-    "ransomware": false,
-    "description": "The Mollie payment gateway's server-to-server payment confirmation endpoint marks an order as paid based solely on whether a Mollie payment ID is \"paid,\" without verifying that the payment actually belongs to that order or that its amount matches the order total. This allows a customer to mark an order as fully paid without paying its actual price.",
-    "requiredAction": "Upgrade tastyigniter/ti-ext-payregister to version 4.3.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-whc7-2g23-hfwj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134021"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137184",
-    "cveID": "CVE-2026-137184",
-    "slug": "cve-2026-137184",
-    "vendor": "npm",
-    "product": "@imrrd/powershell-mcp",
-    "name": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 7.8,
-    "severity": "High",
-    "cwe": "CWE-214",
-    "ransomware": false,
-    "description": "The winrm_exec tool constructed a PowerShell script containing the caller-supplied WinRM username and plaintext password, then passed that full script as the literal value of the PowerShell -Command process argument.",
-    "requiredAction": "Upgrade @imrrd/powershell-mcp to version 0.5.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137184"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137189",
-    "cveID": "CVE-2026-137189",
-    "slug": "cve-2026-137189",
-    "vendor": "Pip",
-    "product": "jupyter-mcp-server",
-    "name": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 9.3,
-    "severity": "Critical",
-    "cwe": "CWE-346",
-    "ransomware": false,
-    "description": "The fix for CVE-2026-77359/CVE-2026-77318 (GHSA-9x8x-crjq-g64h) added a middleware that checks whether request.url.hostname is localhost/127.0.0.1/::1 before allowing access to the /api/connect, /api/stop, and /api/healthz management routes. That check reads Starlette's parsed URL, which is built from the client-supplied Host header whenever one is present - not from the actual TCP peer address.",
-    "requiredAction": "Upgrade jupyter-mcp-server to version 2.1.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137189"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94564",
-    "cveID": "CVE-2026-94564",
-    "slug": "cve-2026-94564",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "An unauthenticated stored Cross-Site Scripting (XSS) vulnerability exists in the Contact module of NukeViet CMS. An anonymous visitor can submit crafted HTML through the message content (fcon) field.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7pv3-g7fw-7xhq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94564"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94565",
-    "cveID": "CVE-2026-94565",
-    "slug": "cve-2026-94565",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 9.3,
-    "severity": "Critical",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "A stored-XSS vulnerability in the Contact module allows any unauthenticated user to inject malicious Javascript.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94565"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94562",
-    "cveID": "CVE-2026-94562",
-    "slug": "cve-2026-94562",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-94",
-    "ransomware": false,
-    "description": "_What kind of vulnerability is it? Who is impacted?_ The users module lets an administrator define custom profile fields. When a field uses the callback validation type, the supplied function name (func_callback) was accepted after only a function_exists() check — with no allow-list and no restriction on which functions may be used.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hjxg-4v29-j33c"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94562"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94566",
-    "cveID": "CVE-2026-94566",
-    "slug": "cve-2026-94566",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet: Login Lockout Bypass via Untrusted Forwarded-IP Headers",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-307",
-    "ransomware": false,
-    "description": "NukeViet 4.6.00 unconditionally trusts client-controlled proxy headers, including X-Forwarded-For, when determining the client IP. It does not verify that the request came from a trusted reverse proxy. An unauthenticated attacker can therefore rotate the header to bypass the built-in login-attempt blocker.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-ccf2-6mf6-j78j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94566"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94561",
-    "cveID": "CVE-2026-94561",
-    "slug": "cve-2026-94561",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "NukeViet 4.6.00 remains vulnerable to pre-authentication SSRF despite the fix for CVE-2026-55372 / GHSA-4chg-4752-w88r. The fix validates the host derived from X-Forwarded-Host, but NukeViet separately retains the ordinary Host header as NV_SERVER_NAME.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8xch-674f-grqr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94561"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-94563",
-    "cveID": "CVE-2026-94563",
-    "slug": "cve-2026-94563",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: Authenticated path traversal to arbitrary file write via S/MIME certificate CN in SMTP settings",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 5.5,
-    "severity": "Medium",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "When an authenticated non-super administrator (settings-module admin) adds an S/MIME signing certificate via the smimeadd handler (admin/settings/smtp.php:220-296), the on-disk output filename is derived entirely from the certificate's X.509 Subject CN with only str_replace('@','__') applied.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.01 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-j79f-jrwm-2f2h"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94563"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-129995",
-    "cveID": "CVE-2026-129995",
-    "slug": "cve-2026-129995",
-    "vendor": "npm",
-    "product": "mcp-ssh-manager",
-    "name": "mcp-ssh-manager: Remote code execution (RCE) via command injection in the backup subsystem",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "src/backup-manager.js builds shell command strings for the ssh_backup_ tools by concatenating caller-controlled tool arguments (database, dbUser, dbPassword, dbHost, backupDir, paths, exclude, …) directly into the string with no shell escaping. The resulting string is passed to ssh.execCommand(), which runs it through the remote server's login shell.",
-    "requiredAction": "Upgrade mcp-ssh-manager to version 3.8.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qwwm-vrm9-4mw8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129995"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-86017",
-    "cveID": "CVE-2026-86017",
-    "slug": "cve-2026-86017",
-    "vendor": "npm",
-    "product": "isomorphic-git",
-    "name": "isomorphic-git: Arbitrary File Write via Symlink",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 8,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "There is an arbitrary file write vulnerability in isomorphic-git (verified on v1.38.7). When applying tree changes during git cherry-pick, the helper applyTreeChanges materializes files by joining the worktree root with the entry path and writing the blob contents, but it never checks whether any leading path component is a symbolic link.",
-    "requiredAction": "Upgrade isomorphic-git to version 1.38.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pvh8-4vwp-j58p"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86017"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-61832",
-    "cveID": "CVE-2026-61832",
-    "slug": "cve-2026-61832",
-    "vendor": "Composer",
-    "product": "nukeviet/nukeviet",
-    "name": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "PHP Object Injection leading to Remote Code Execution (RCE). The extension/store management handlers deserialize an HTTP response body with an unrestricted unserialize() (no allowed_classes restriction), while the bundled HTTP client disables TLS certificate verification by default.",
-    "requiredAction": "Upgrade nukeviet/nukeviet to version 4.6.00 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9xfw-vx6g-wpmm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61832"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77383",
-    "cveID": "CVE-2026-77383",
-    "slug": "cve-2026-77383",
-    "vendor": "npm",
-    "product": "mcp-ssh-manager",
-    "name": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "Every ssh_db_ tool argument — database, table, collection, output/input file paths, and the user / host / port / password connection fields — arrives from tool-call parameters and was interpolated directly into a shell-evaluated command string in src/database-manager.js.",
-    "requiredAction": "Upgrade mcp-ssh-manager to version 3.6.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4jx9-2fwj-pg4j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77383"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77355",
-    "cveID": "CVE-2026-77355",
-    "slug": "cve-2026-77355",
-    "vendor": "npm",
-    "product": "isomorphic-git",
-    "name": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "isomorphic-git@1.38.6 incompletely implements Git's reserved .git pathname validation. Its tree parser rejects literal and normalized .git names and selected NTFS 8.3 aliases, but it does not reject a colon after .git. On Windows NTFS, the directory name: aliases the real .git directory.",
-    "requiredAction": "Upgrade isomorphic-git to version 1.38.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6fxm-h49m-4fg3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77355"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69217",
-    "cveID": "CVE-2026-69217",
-    "slug": "cve-2026-69217",
-    "vendor": "Java (Maven)",
-    "product": "org.http4s:http4s-ember-core_2.12",
-    "name": "http4s: Ember Server Accepts Duplicate Content-Length Headers",
-    "dateAdded": "2026-11-30",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-444",
-    "ransomware": false,
-    "description": "Ember's HTTP/1.1 parser accepts a request that carries two Content-Length headers with differing values, accepting the latter value. RFC 9112 §6.3 requires a recipient to respond 400 (Bad Request) and close the connection. When an Ember server is deployed behind a intermediary that frames on a different occurrence of the header, HTTP request smuggling (CL.CL desync) is possible.",
-    "requiredAction": "Upgrade org.http4s:http4s-ember-core_2.12 to version 0.23.35 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-p83c-4wj9-p6w9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69217"
       }
     ],
     "source": "GITHUB"
