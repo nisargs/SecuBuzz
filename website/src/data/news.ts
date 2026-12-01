@@ -11,6 +11,84 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "python-markdown-update-addresses-security-flaw-608d3286",
+    "title": "Python-Markdown Update Addresses Security Flaw",
+    "summary": "Red Hat released a python-markdown update for RHEL 9.4 SAP that fixes a code-execution flaw triggered by malformed markdown. The vulnerability stems from inadequate sanitization of markdown input, allowing arbitrary code execution when rendered, though no public exploit exists. Apply the patch via yum or dnf; it is included in the RHEL 9.4 SAP update stream.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106102",
+    "publishedAt": "2026-12-01T20:42:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "python-markdown-update-addresses-security-flaw",
+      "article-608d3286",
+      "608d3286",
+      "python-markdown-update-addresses-security-flaw-2ee32b"
+    ]
+  },
+  {
+    "slug": "gnome-remote-desktop-update-fixes-security-issue-7b90ea98",
+    "title": "Gnome-Remote-Desktop Update Fixes Security Issue",
+    "summary": "Red Hat released a gnome-remote-desktop patch for RHEL 9.2 SAP that fixes a remote code execution flaw triggered by malformed session data. The issue arises from insufficient validation of remote desktop packets, allowing an attacker to execute arbitrary code on the host. Apply the update via yum or dnf; it is included in the RHEL 9.2 SAP update stream.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106098",
+    "publishedAt": "2026-12-01T20:41:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gnome-remote-desktop-update-fixes-security-issue",
+      "article-7b90ea98",
+      "7b90ea98",
+      "gnome-remote-desktop-update-fixes-security-issue-2ee329"
+    ]
+  },
+  {
+    "slug": "aws-postgresql-logfdw-path-traversal-cve-2026-1398-76023c1f",
+    "title": "AWS Postgresql-Logfdw Path Traversal CVE-2026-139820",
+    "summary": "AWS disclosed CVE-2026-139820, a relative path traversal flaw in postgresql-logfdw before 1.5 that lets non-superuser roles read files outside the log directory. The vulnerability stems from inadequate validation of foreign table file names, enabling access to any file readable by the database server process. Apply the latest postgresql-logfdw update or upgrade to 1.5+ to mitigate the flaw.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/",
+    "publishedAt": "2026-12-01T19:45:30.000Z",
+    "cves": [
+      "CVE-2026-139820"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aws-postgresql-logfdw-path-traversal-cve-2026-1398",
+      "article-76023c1f",
+      "76023c1f",
+      "aws-postgresql-logfdw-path-traversal-cve-2026-1398-4da626",
+      "aws-postgresql-logfdw-path-traversal-cve-2026-139820"
+    ]
+  },
+  {
+    "slug": "apache-struts-cve-2026-133637-enables-expression-e-91c5109a",
+    "title": "Apache Struts CVE-2026-133637 Enables Expression Evaluation",
+    "summary": "Apache Struts versions up to 2.5.33, 6.12.0, and 7.4.0 contain CVE-2026-133637, a validation message flaw that evaluates expressions in the Bean Validation plugin. The vulnerability arises from unsanitized user input in validation messages, potentially allowing remote code execution when an attacker crafts a malicious expression.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218",
+    "publishedAt": "2026-12-01T19:25:52.000Z",
+    "cves": [
+      "CVE-2026-133637"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apache-struts-cve-2026-133637-enables-expression-e",
+      "article-91c5109a",
+      "91c5109a",
+      "apache-struts-cve-2026-133637-enables-expression-e-63357f",
+      "apache-struts-cve-2026-133637-enables-expression-evaluation"
+    ]
+  },
+  {
     "slug": "illinois-alabama-systems-down-after-cyber-incident-573ae28d",
     "title": "Illinois, Alabama Systems Down After Cyber Incidents",
     "summary": "Cook County Circuit Court in Illinois and Alabama’s state pension system experienced cyberattacks that disrupted services during Thanksgiving and forced the pension site offline. Investigations indicate the attacks leveraged known vulnerabilities in web applications, but no evidence of data exfiltration has surfaced. Security teams should apply vendor patches, upgrade to supported platforms, and conduct forensic analysis to prevent recurrence.",
@@ -118,6 +196,29 @@ export const news: NewsBrief[] = [
       "article-ba484b5f",
       "ba484b5f",
       "usn-9345-1-xtrlock-vulnerability-7e5d90"
+    ]
+  },
+  {
+    "slug": "usn-9343-1-tnef-vulnerabilities-608e2457",
+    "title": "USN-9343-1: TNEF vulnerabilities",
+    "summary": "If a user were tricked into opening a specially crafted email attachment, an attacker could possibly use this issue to write arbitrary files to the file system or cause TNEF to crash, resulting in a denial of service. (CVE-2019-18849) It was discovered that TNEF did not properly validate buffer boundaries when processing uncompressed RTF data, leading to an out-of-bounds read.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9343-1",
+    "publishedAt": "2026-12-01T17:22:22.000Z",
+    "cves": [
+      "CVE-2019-18849",
+      "CVE-2026-103678",
+      "CVE-2026-103679",
+      "CVE-2026-103680"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9343-1-tnef-vulnerabilities",
+      "article-608e2457",
+      "608e2457",
+      "usn-9343-1-tnef-vulnerabilities-7e5d98"
     ]
   },
   {
@@ -2150,6 +2251,44 @@ export const news: NewsBrief[] = [
       "article-f654728f",
       "f654728f",
       "google-authenticator-crash-locks-iphone-users-bd2b64"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104734-important-nodejs-26-security-bug-17971215",
+    "title": "RHSA-2026:104734: Important: nodejs:26 security, bug fix, and enhancement update",
+    "summary": "An update for the nodejs:26 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104734",
+    "publishedAt": "2026-12-01T04:18:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104734-important-nodejs-26-security-bug",
+      "article-17971215",
+      "17971215",
+      "rhsa-2026-104734-important-nodejs-26-security-bug-2ee25a",
+      "rhsa-2026-104734-important-nodejs-26-security-bug-fix-and-en"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104754-important-libreoffice-security-up-a2b5dabe",
+    "title": "RHSA-2026:104754: Important: libreoffice security update",
+    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104754",
+    "publishedAt": "2026-12-01T04:09:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104754-important-libreoffice-security-up",
+      "article-a2b5dabe",
+      "a2b5dabe",
+      "rhsa-2026-104754-important-libreoffice-security-up-2ee25a",
+      "rhsa-2026-104754-important-libreoffice-security-update"
     ]
   },
   {
@@ -9281,157 +9420,6 @@ export const news: NewsBrief[] = [
       "d6ce5eaa",
       "black-friday-amplifies-existing-consumer-cyber-ris-601a63",
       "black-friday-amplifies-existing-consumer-cyber-risks"
-    ]
-  },
-  {
-    "slug": "socket-ceo-discusses-vulnerability-mitigation-with-15a827cf",
-    "title": "Socket CEO Discusses Vulnerability Mitigation Without Upgrades",
-    "summary": "Socket CEO Feross Aboukhadijeh appeared on the Risky Business Podcast to discuss strategies for eliminating open source vulnerabilities at scale. He emphasized that organizations can mitigate risk through runtime monitoring, automated patching, and dependency hygiene without frequent version upgrades. Listeners were encouraged to adopt continuous security practices and leverage tooling that detects vulnerable packages in real time.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/eliminating-vulnerabilities-without-upgrading-dependencies",
-    "publishedAt": "2026-11-25T22:50:32.756Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-ceo-discusses-vulnerability-mitigation-with",
-      "article-15a827cf",
-      "15a827cf",
-      "socket-ceo-discusses-vulnerability-mitigation-with-2555e7",
-      "socket-ceo-discusses-vulnerability-mitigation-without-upgrad"
-    ]
-  },
-  {
-    "slug": "ubuntu-libpcap-vulnerabilities-expose-arbitrary-co-0ac048e6",
-    "title": "Ubuntu libpcap Vulnerabilities Expose Arbitrary Code Execution",
-    "summary": "Ubuntu 22.04 LTS and 24.04 LTS suffer libpcap flaws that fail to validate MAC addresses in pcap_ether_aton(), causing out-of-bounds reads and writes. CVE-2025-11961 may enable arbitrary code execution or denial of service, while CVE-2026-18238 allows malicious rpcap servers to read sensitive data or crash clients.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9203-1",
-    "publishedAt": "2026-11-25T22:41:37.000Z",
-    "cves": [
-      "CVE-2025-11961",
-      "CVE-2026-18238"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-libpcap-vulnerabilities-expose-arbitrary-co",
-      "article-0ac048e6",
-      "0ac048e6",
-      "ubuntu-libpcap-vulnerabilities-expose-arbitrary-co-7e6d81",
-      "ubuntu-libpcap-vulnerabilities-expose-arbitrary-code-executi"
-    ]
-  },
-  {
-    "slug": "palo-alto-pan-os-targeted-by-fragnesia-exploit-cha-f23ba752",
-    "title": "Palo Alto PAN-OS Targeted by Fragnesia Exploit Chain",
-    "summary": "Threat actors are chaining PHP2Shell and Fragnesia vulnerabilities to compromise Palo Alto Networks PAN-OS devices with internet-exposed management interfaces. The Fragnesia flaw enables attackers to execute arbitrary code, while PHP2Shell facilitates lateral movement, resulting in full device takeover. Administrators should update PAN-OS to the latest release, disable exposed management interfaces, and monitor for suspicious activity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-    "publishedAt": "2026-11-25T22:05:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-pan-os-targeted-by-fragnesia-exploit-cha",
-      "article-f23ba752",
-      "f23ba752",
-      "palo-alto-pan-os-targeted-by-fragnesia-exploit-cha-442770",
-      "palo-alto-pan-os-targeted-by-fragnesia-exploit-chain"
-    ]
-  },
-  {
-    "slug": "1password-breach-github-account-compromise-exposes-155a479d",
-    "title": "1Password Breach: GitHub Account Compromise Exposes Customer Data and Source Code",
-    "summary": "1Password suffered a breach when an attacker compromised an employee’s GitHub account, gaining privileged access to private repositories. The intrusion exposed customer names, emails, and internal source code, but did not reach vaults or stored passwords. 1Password responded by issuing a security advisory, rotating credentials, engaging forensic investigators, and releasing a patch to block unauthorized pushes.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-    "publishedAt": "2026-11-25T21:33:33.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/1password-hacked-2/"
-      },
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
-      },
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
-      },
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/"
-      }
-    ],
-    "aliases": [
-      "1password-breach-github-account-compromise-exposes",
-      "article-155a479d",
-      "155a479d",
-      "1password-breach-github-account-compromise-exposes-533a01",
-      "1password-breach-github-account-compromise-exposes-customer-"
-    ]
-  },
-  {
-    "slug": "artex-tool-adopted-by-china-north-korea-hackers-62f1444a",
-    "title": "Artex Tool Adopted by China, North Korea Hackers",
-    "summary": "Microsoft reports that AI tool Artex, used in high-profile breaches, is being incorporated into hacking suites by Chinese and North Korean groups. The integration expands Artex’s credential harvesting and lateral movement capabilities, potentially enabling broader compromise, though no active exploitation has been confirmed. Security teams should monitor for Artex signatures, update detection rules, and apply defensive controls against credential theft.",
-    "category": "Nation State",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
-    "publishedAt": "2026-11-25T21:18:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-tool-adopted-by-china-north-korea-hackers",
-      "article-62f1444a",
-      "62f1444a",
-      "artex-tool-adopted-by-china-north-korea-hackers-6b4060"
-    ]
-  },
-  {
-    "slug": "http-tiny-header-forwarding-flaw-exposes-credentia-b5fe167c",
-    "title": "HTTP::Tiny Header Forwarding Flaw Exposes Credentials",
-    "summary": "The HTTP::Tiny library incorrectly forwards caller-supplied credential headers, such as Authorization, Cookie, and Proxy-Authorization, during cross-origin redirects, including HTTPS to HTTP transitions. This flaw could allow attackers to capture sensitive authentication information when following redirects, potentially compromising downstream services. Users should upgrade to the latest HTTP::Tiny release and review redirect handling to mitigate credential leakage.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9198-1",
-    "publishedAt": "2026-11-25T21:14:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "http-tiny-header-forwarding-flaw-exposes-credentia",
-      "article-b5fe167c",
-      "b5fe167c",
-      "http-tiny-header-forwarding-flaw-exposes-credentia-7e776e",
-      "http-tiny-header-forwarding-flaw-exposes-credentials"
-    ]
-  },
-  {
-    "slug": "gitlab-issues-patches-for-multiple-vulnerabilities-8b2c5762",
-    "title": "GitLab Issues Patches for Multiple Vulnerabilities",
-    "summary": "GitLab Community and Enterprise Editions before 19.6.2, 19.5.9, 19.4.11, 19.3.10, 19.2.11, 19.1.11, 19.0.12, and 18.11.15 contain undisclosed vulnerabilities. The advisory lacks CVE IDs, but the flaws could enable privilege escalation or arbitrary code execution within GitLab. GitLab recommends upgrading to the patched releases; administrators should apply updates promptly to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1210",
-    "publishedAt": "2026-11-25T21:06:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-issues-patches-for-multiple-vulnerabilities",
-      "article-8b2c5762",
-      "8b2c5762",
-      "gitlab-issues-patches-for-multiple-vulnerabilities-4ddfa6"
     ]
   }
 ];
