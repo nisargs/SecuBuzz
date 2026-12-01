@@ -11,6 +11,83 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "phishing-operator-exposed-via-malware-on-own-compu-143166b7",
+    "title": "Phishing Operator Exposed via Malware on Own Computers",
+    "summary": "A phishing operation used 818 domains to target customers of over 170 U.S. banks and credit unions, primarily regional institutions. The campaign’s infrastructure was traced to an operator whose own computers were infected with malware that harvested records, enabling attribution and evidence collection. The operator’s probable identity and supporting evidence were shared with law enforcement, facilitating potential legal action.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
+    "publishedAt": "2026-12-01T05:30:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishing-operator-exposed-via-malware-on-own-compu",
+      "article-143166b7",
+      "143166b7",
+      "phishing-operator-exposed-via-malware-on-own-compu-712921",
+      "phishing-operator-exposed-via-malware-on-own-computers"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-json-glib-security-update-902d94b4",
+    "title": "Red Hat Issues Important json-glib Security Update for RHEL 9",
+    "summary": "Red Hat released an important security update for the json-glib library on Red Hat Enterprise Linux 9. The update addresses multiple vulnerabilities that could lead to memory corruption or denial of service, with CVSS scores indicating significant risk; CVE identifiers are provided in the advisory references. Users should apply the json-glib update promptly to mitigate the identified security weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104787",
+    "publishedAt": "2026-12-01T05:21:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-json-glib-security-update",
+      "article-902d94b4",
+      "902d94b4",
+      "red-hat-issues-important-json-glib-security-update-2ee25a",
+      "red-hat-issues-important-json-glib-security-update-for-rhel-"
+    ]
+  },
+  {
+    "slug": "cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429",
+    "title": "CISA Flags Exploited Rejetto HFS Vulnerability",
+    "summary": "CISA identified active exploitation of a Rejetto HTTP File Server flaw, CVE-2026-61500, targeting Check Point servers. The vulnerability arises from a cryptographically weak pseudo-random number generator, rated CVSS 9.3, enabling attackers to bypass authentication and execute arbitrary code. Red Hat and Check Point should apply the available patches and disable the vulnerable HFS service immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "publishedAt": "2026-12-01T05:10:24.000Z",
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-flags-exploited-rejetto-hfs-vulnerability",
+      "article-6ca0d429",
+      "6ca0d429",
+      "cisa-flags-exploited-rejetto-hfs-vulnerability-6ab9c5"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-kernel-update-for-rhel-1-ebb60fff",
+    "title": "Red Hat Releases Critical Kernel Update for RHEL 10",
+    "summary": "A critical kernel update has been released for Red Hat Enterprise Linux 10, addressing multiple security vulnerabilities. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores indicating high severity; specific CVE identifiers are listed in the advisory references. Red Hat recommends applying the kernel update immediately to mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105695",
+    "publishedAt": "2026-12-01T04:48:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-update-for-rhel-1",
+      "article-ebb60fff",
+      "ebb60fff",
+      "red-hat-releases-critical-kernel-update-for-rhel-1-2ee2cb",
+      "red-hat-releases-critical-kernel-update-for-rhel-10"
+    ]
+  },
+  {
     "slug": "red-hat-issues-nodejs-24-security-update-6e45446b",
     "title": "Red Hat Issues nodejs:24 Security Update",
     "summary": "A security update for the nodejs:24 module on Red Hat Enterprise Linux 9 addresses multiple vulnerabilities. The update carries an Important impact rating, with CVSS base scores listed for each referenced CVE, indicating medium-to-high severity flaws. Red Hat recommends applying the nodejs:24 update immediately to mitigate the identified weaknesses and ensure system integrity.",
@@ -117,6 +194,25 @@ export const news: NewsBrief[] = [
       "article-18ed0d63",
       "18ed0d63",
       "red-hat-updates-json-glib-for-security-2ee25a"
+    ]
+  },
+  {
+    "slug": "apple-app-store-spyware-steals-whatsapp-chats-reco-2e9982f6",
+    "title": "Apple App Store Spyware Steals WhatsApp Chats, Records Audio",
+    "summary": "A malicious iPhone app named MySupport, listed in Apple’s App Store for six months, acted as spyware, recording audio, tracking location, and accessing contacts. It captured WhatsApp chats and communications, constituting a data-theft threat without exploiting a known vulnerability. Apple removed the app; security teams should verify permissions, enforce least-privilege policies, and monitor for unauthorized microphone or location use.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/",
+    "publishedAt": "2026-12-01T03:22:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-app-store-spyware-steals-whatsapp-chats-reco",
+      "article-2e9982f6",
+      "2e9982f6",
+      "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
+      "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
     ]
   },
   {
@@ -471,6 +567,43 @@ export const news: NewsBrief[] = [
       "article-681b4e68",
       "681b4e68",
       "xmltooling-ssrf-vulnerability-discovered-7e69cb"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104709-critical-edk2-security-update-0e390d53",
+    "title": "RHSA-2026:104709: Critical: edk2 security update",
+    "summary": "An update for edk2 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104709",
+    "publishedAt": "2026-12-01T00:29:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104709-critical-edk2-security-update",
+      "article-0e390d53",
+      "0e390d53",
+      "rhsa-2026-104709-critical-edk2-security-update-2ee259"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104732-important-python-pyasn1-security-5d729435",
+    "title": "RHSA-2026:104732: Important: python-pyasn1 security update",
+    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104732",
+    "publishedAt": "2026-12-01T00:27:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104732-important-python-pyasn1-security",
+      "article-5d729435",
+      "5d729435",
+      "rhsa-2026-104732-important-python-pyasn1-security-2ee259",
+      "rhsa-2026-104732-important-python-pyasn1-security-update"
     ]
   },
   {
@@ -9422,135 +9555,6 @@ export const news: NewsBrief[] = [
       "article-4d11bcbe",
       "4d11bcbe",
       "red-hat-releases-librabbitmq-security-update-2ee1d3"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-cjose-update-7d192425",
-    "title": "Red Hat Issues Critical cjose Update",
-    "summary": "Red Hat issued a critical security update for the cjose library on RHEL 9, addressing flaws that could allow remote code execution. The vulnerabilities arise from improper handling of JOSE tokens, with CVSS scores up to 9.1, and are publicly documented but not yet exploited. Red Hat recommends installing the latest cjose package immediately to secure affected systems.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103380",
-    "publishedAt": "2026-11-24T22:09:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-cjose-update",
-      "article-7d192425",
-      "7d192425",
-      "red-hat-issues-critical-cjose-update-2ee1d7"
-    ]
-  },
-  {
-    "slug": "satellite-ground-infrastructure-faces-cyber-threat-42753a39",
-    "title": "Satellite Ground Infrastructure Faces Cyber Threats",
-    "summary": "Satellite operators face growing cybersecurity risks from weaknesses in ground-based infrastructure that supports space services. These vulnerabilities, including outdated firmware and unsecured communication links, could enable attackers to disrupt satellite operations or intercept data. Operators should update firmware, enforce strict access controls, and conduct regular penetration testing to mitigate emerging threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
-    "publishedAt": "2026-11-24T22:05:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "satellite-ground-infrastructure-faces-cyber-threat",
-      "article-42753a39",
-      "42753a39",
-      "satellite-ground-infrastructure-faces-cyber-threat-501c3c",
-      "satellite-ground-infrastructure-faces-cyber-threats"
-    ]
-  },
-  {
-    "slug": "apt-webworm-customizes-softether-vpn-to-evade-dete-7db99672",
-    "title": "APT Webworm Customizes SoftEther VPN to Evade Detection",
-    "summary": "Webworm, a China-aligned espionage group, rebuilt SoftEther VPN from source, removing default artifacts that would normally alert defenders. By stripping telemetry and logging hooks, the modified VPN hides its presence, enabling stealthy lateral movement inside corporate networks without triggering security monitoring. Security teams should monitor anomalous SoftEther traffic, enforce strict VPN policies, and apply hardening updates that re-enable logging.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
-    "publishedAt": "2026-11-24T21:48:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apt-webworm-customizes-softether-vpn-to-evade-dete",
-      "article-7db99672",
-      "7db99672",
-      "apt-webworm-customizes-softether-vpn-to-evade-dete-331ab6",
-      "apt-webworm-customizes-softether-vpn-to-evade-detection"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-mariadb-10-11-for-security-df8bf358",
-    "title": "Red Hat updates MariaDB 10.11 for security",
-    "summary": "Red Hat released a security update for the MariaDB 10.11 module on RHEL 9.8 Extended Update Support. The update addresses multiple vulnerabilities with CVSS scores listed in the CVE references, rated as Important by Product Security, though no active exploitation has been reported. Administrators should apply the update immediately via the standard package manager to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103194",
-    "publishedAt": "2026-11-24T21:41:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-mariadb-10-11-for-security",
-      "article-df8bf358",
-      "df8bf358",
-      "red-hat-updates-mariadb-10-11-for-security-2ee1cf"
-    ]
-  },
-  {
-    "slug": "rackspace-spot-platform-shut-down-after-breach-a36ba24c",
-    "title": "Rackspace Spot Platform Shut Down After Breach",
-    "summary": "A security breach in Rackspace Spot cloud platform exposed customer Kubernetes clusters and secrets to attackers. The incident allowed unauthorized access to sensitive configuration data, compromising cluster integrity and potentially exposing customer workloads. Rackspace has shut down the platform and urged customers to migrate services and download data as soon as possible by December 8.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
-    "publishedAt": "2026-11-24T21:37:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rackspace-spot-platform-shut-down-after-breach",
-      "article-a36ba24c",
-      "a36ba24c",
-      "rackspace-spot-platform-shut-down-after-breach-3f03f1"
-    ]
-  },
-  {
-    "slug": "vulnerabilities-threaten-visa-systems-in-multiple-774b5d98",
-    "title": "Vulnerabilities Threaten Visa Systems in Multiple Countries",
-    "summary": "Vulnerabilities in online visa and immigration systems of Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana could disrupt traveler entry. The flaws allow attackers to manipulate border-control workflows, potentially bypassing authentication and authorization checks, though no confirmed exploitation has been reported. Affected agencies should apply vendor-issued patches, enforce multi-factor authentication, and monitor for anomalous access attempts.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-    "publishedAt": "2026-11-24T21:36:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vulnerabilities-threaten-visa-systems-in-multiple",
-      "article-774b5d98",
-      "774b5d98",
-      "vulnerabilities-threaten-visa-systems-in-multiple-9fd0ad",
-      "vulnerabilities-threaten-visa-systems-in-multiple-countries"
-    ]
-  },
-  {
-    "slug": "pcre-jit-exploit-may-leak-sensitive-data-0aaea4d3",
-    "title": "PCRE JIT Exploit May Leak Sensitive Data",
-    "summary": "Yunho Kim identified a PCRE memory flaw that lets JIT-compiled regexes expose sensitive data in applications. The bug stems from missing bounds checks during JIT compilation, potentially leaking stack or heap contents. Apply the latest PCRE update or disable JIT as a workaround; vendor patches are available for production systems.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9193-1",
-    "publishedAt": "2026-11-24T21:11:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pcre-jit-exploit-may-leak-sensitive-data",
-      "article-0aaea4d3",
-      "0aaea4d3",
-      "pcre-jit-exploit-may-leak-sensitive-data-7e7781"
     ]
   }
 ];

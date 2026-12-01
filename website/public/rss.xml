@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:45:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:45:59 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Phishing Operator Exposed via Malware on Own Computers</title>
+      <link>https://secubuzz.com/news/phishing-operator-exposed-via-malware-on-own-compu-143166b7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/phishing-operator-exposed-via-malware-on-own-compu-143166b7</guid>
+      <description><![CDATA[A phishing operation used 818 domains to target customers of over 170 U.S. banks and credit unions, primarily regional institutions. The campaign’s infrastructure was traced to an operator whose own computers were infected with malware that harvested records, enabling attribution and evidence collection. The operator’s probable identity and supporting evidence were shared with law enforcement, facilitating potential legal action.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:30:01 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important json-glib Security Update for RHEL 9</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-json-glib-security-update-902d94b4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-json-glib-security-update-902d94b4</guid>
+      <description><![CDATA[Red Hat released an important security update for the json-glib library on Red Hat Enterprise Linux 9. The update addresses multiple vulnerabilities that could lead to memory corruption or denial of service, with CVSS scores indicating significant risk; CVE identifiers are provided in the advisory references. Users should apply the json-glib update promptly to mitigate the identified security weaknesses.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:21:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104787">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CISA Flags Exploited Rejetto HFS Vulnerability</title>
+      <link>https://secubuzz.com/news/cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429</guid>
+      <description><![CDATA[CISA identified active exploitation of a Rejetto HTTP File Server flaw, CVE-2026-61500, targeting Check Point servers. The vulnerability arises from a cryptographically weak pseudo-random number generator, rated CVSS 9.3, enabling attackers to bypass authentication and execute arbitrary code. Red Hat and Check Point should apply the available patches and disable the vulnerable HFS service immediately.]]></description>
+      <pubDate>Tue, 01 Dec 2026 05:10:24 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Critical Kernel Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-1-ebb60fff</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-1-ebb60fff</guid>
+      <description><![CDATA[A critical kernel update has been released for Red Hat Enterprise Linux 10, addressing multiple security vulnerabilities. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores indicating high severity; specific CVE identifiers are listed in the advisory references. Red Hat recommends applying the kernel update immediately to mitigate the identified risks.]]></description>
+      <pubDate>Tue, 01 Dec 2026 04:48:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105695">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues nodejs:24 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-nodejs-24-security-update-6e45446b</link>
@@ -60,6 +96,15 @@
       <pubDate>Tue, 01 Dec 2026 03:23:05 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104790">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apple App Store Spyware Steals WhatsApp Chats, Records Audio</title>
+      <link>https://secubuzz.com/news/apple-app-store-spyware-steals-whatsapp-chats-reco-2e9982f6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-app-store-spyware-steals-whatsapp-chats-reco-2e9982f6</guid>
+      <description><![CDATA[A malicious iPhone app named MySupport, listed in Apple’s App Store for six months, acted as spyware, recording audio, tracking location, and accessing contacts. It captured WhatsApp chats and communications, constituting a data-theft threat without exploiting a known vulnerability. Apple removed the app; security teams should verify permissions, enforce least-privilege policies, and monitor for unauthorized microphone or location use.]]></description>
+      <pubDate>Tue, 01 Dec 2026 03:22:31 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/spyware-hid-in-apples-app-store/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Claude AI Discovers Theoretical Quantum Attack on ML-KEM, ML-DSA</title>
@@ -221,6 +266,24 @@
       <description><![CDATA[XMLTooling accepts malformed KeyInfo elements, enabling attackers to craft XML signatures that may trigger server-side request forgery. The flaw stems from inadequate validation of KeyInfo content, exposing internal services without authentication; no public exploit exists yet. Ubuntu advises installing the latest patch that corrects XMLTooling’s signature parsing, and recommends limiting outbound traffic from affected services.]]></description>
       <pubDate>Tue, 01 Dec 2026 00:29:41 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9288-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104709: Critical: edk2 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104709-critical-edk2-security-update-0e390d53</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104709-critical-edk2-security-update-0e390d53</guid>
+      <description><![CDATA[An update for edk2 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:29:18 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104709">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104732: Important: python-pyasn1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104732-important-python-pyasn1-security-5d729435</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104732-important-python-pyasn1-security-5d729435</guid>
+      <description><![CDATA[An update for python-pyasn1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:27:32 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104732">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -393,69 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 21:55:10 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104757">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues qt5-qtdeclarative Update for RHEL7 ELS</title>
-      <link>https://secubuzz.com/news/red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd</guid>
-      <description><![CDATA[Red Hat released a security update for qt5-qtdeclarative on RHEL7 ELS, addressing multiple vulnerabilities rated as Important to protect against potential exploitation. The update mitigates issues identified in the component, with CVSS base scores provided via CVE references and ensures compliance with security best practices. Red Hat recommends applying the update immediately to maintain system integrity and prevent unauthorized access.]]></description>
-      <pubDate>Mon, 30 Nov 2026 21:37:37 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104748">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues webkit2gtk3 Update for RHEL9.6 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-issues-webkit2gtk3-update-for-rhel9-6-eus-d1948261</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-webkit2gtk3-update-for-rhel9-6-eus-d1948261</guid>
-      <description><![CDATA[Red Hat released a security update for webkit2gtk3 on RHEL9.6 EUS, addressing multiple vulnerabilities rated as Important to mitigate exploitation risks. The update corrects identified flaws in the component, with CVSS base scores available through CVE references, ensuring compliance with security standards. Red Hat advises applying the update promptly to preserve system integrity and prevent potential unauthorized access.]]></description>
-      <pubDate>Mon, 30 Nov 2026 21:34:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104759">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Ends AI Training Search History Blocking</title>
-      <link>https://secubuzz.com/news/google-ends-ai-training-search-history-blocking-1c8948b7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-ends-ai-training-search-history-blocking-1c8948b7</guid>
-      <description><![CDATA[Google announced it will no longer block search history for users who opt out of AI training. The change follows user protests after the company removed non-shared search results from its training data, potentially affecting personalization and privacy. Google’s updated policy now retains opt-out search data, and users can manage preferences via the privacy settings dashboard.]]></description>
-      <pubDate>Mon, 30 Nov 2026 21:30:00 GMT</pubDate>
-      <source url="https://therecord.media/google-allows-search-history-users-opt-out-ai-training">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Turnitin Confirms Student Data Breach</title>
-      <link>https://secubuzz.com/news/turnitin-confirms-student-data-breach-cb967b7a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/turnitin-confirms-student-data-breach-cb967b7a</guid>
-      <description><![CDATA[Turnitin confirmed a breach exposing student data after threat actors accessed its systems between Oct 1 and Nov 23. The attackers exploited internal vulnerabilities to retrieve sensitive educational records, though the full extent of exfiltration is still under investigation. Turnitin advised users to monitor account activity, change credentials, and is conducting a forensic review to assess impact.]]></description>
-      <pubDate>Mon, 30 Nov 2026 21:26:26 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ghana Warns of Cyberattacks Disrupting National Banking System</title>
-      <link>https://secubuzz.com/news/ghana-warns-of-cyberattacks-disrupting-national-ba-817a3dab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ghana-warns-of-cyberattacks-disrupting-national-ba-817a3dab</guid>
-      <description><![CDATA[Ghana's central bank issued a warning regarding ongoing cybersecurity incidents impacting dozens of commercial banks across the national financial system. The cyberattacks caused operational disruptions to banking services, threatening the stability and integrity of the country's broader financial infrastructure. Financial institutions must implement heightened monitoring, incident response protocols, and defensive security controls to mitigate further sector-wide operational disruption.]]></description>
-      <pubDate>Mon, 30 Nov 2026 21:15:00 GMT</pubDate>
-      <source url="https://therecord.media/ghana-cyberattack-financial-system">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Former CISO Discusses Evolution of Security Program Management</title>
-      <link>https://secubuzz.com/news/former-ciso-discusses-evolution-of-security-progra-80fa1720</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/former-ciso-discusses-evolution-of-security-progra-80fa1720</guid>
-      <description><![CDATA[Longtime former Chief Information Security Officer Renee Guttmann shared historical insights regarding three decades of cybersecurity leadership across major enterprise environments. According to Guttmann, modern security leadership roles have shifted significantly from traditional risk management toward building operational resilience across enterprises.]]></description>
-      <pubDate>Mon, 30 Nov 2026 20:48:18 GMT</pubDate>
-      <source url="https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>dm Exposes Customer Data in Bazaarvoice Breach</title>
-      <link>https://secubuzz.com/news/dm-exposes-customer-data-in-bazaarvoice-breach-d3b84ccb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dm-exposes-customer-data-in-bazaarvoice-breach-d3b84ccb</guid>
-      <description><![CDATA[German retailer dm disclosed that customer data were exposed in a breach of Bazaarvoice, its third-party product-review platform. The incident exposed personal information such as names, addresses, and purchase histories, potentially enabling identity theft or targeted phishing. dm notified affected customers and advised them to monitor accounts, change passwords, and enable multi-factor authentication while Bazaarvoice investigates the breach.]]></description>
-      <pubDate>Mon, 30 Nov 2026 20:18:59 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
