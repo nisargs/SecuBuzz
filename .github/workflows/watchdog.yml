@@ -1,9 +1,9 @@
 name: SecuBuzz Feed Watchdog
 
 on:
-  # Check feed freshness every 3 hours (offset to :37) to catch dropped GitHub runs
+  # Check feed freshness every 12 hours (offset to :37) to catch dropped GitHub runs
   schedule:
-    - cron: "37 */3 * * *"
+    - cron: "37 */12 * * *"
 
   # Allow manual trigger from GitHub Actions tab
   workflow_dispatch:
