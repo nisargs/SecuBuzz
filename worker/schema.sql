@@ -160,3 +160,10 @@ CREATE TABLE IF NOT EXISTS digest_events (
 
 CREATE INDEX IF NOT EXISTS idx_digest_events_date ON digest_events(created_at);
 CREATE INDEX IF NOT EXISTS idx_digest_events_type ON digest_events(event_type);
+
+-- Indexed CVE-to-Article mapping (eliminates full table scans on /api/news/search?q=CVE-...)
+CREATE TABLE IF NOT EXISTS article_cves (
+  cve TEXT NOT NULL,
+  slug TEXT NOT NULL,
+  PRIMARY KEY (cve, slug)
+);

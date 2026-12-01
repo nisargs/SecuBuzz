@@ -2178,21 +2178,16 @@ export default {
         try {
           if (env.DB && activeMatches.length < 5) {
             if (cveMatch) {
-              const wildTerm = `%CVE_${cveMatch[1]}_${cveMatch[2]}%`;
+              const normalizedCve = `CVE-${cveMatch[1]}-${cveMatch[2]}`.toUpperCase();
               const { results } = await env.DB.prepare(
-                `SELECT slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json
-                 FROM articles
-                 WHERE title LIKE ? OR summary LIKE ? OR cves_json LIKE ?
-                 ORDER BY published_at DESC
-                 LIMIT 50;`
-              ).bind(wildTerm, wildTerm, wildTerm).all();
-
-              const exactRegex = new RegExp(`CVE-${cveMatch[1]}-${cveMatch[2]}(?!\\d)`, 'i');
-              rows = (results || [])
-                .filter((r: any) =>
-                  exactRegex.test(normalizeHyphens(`${r.title || ''} ${r.summary || ''} ${r.cves_json || ''}`))
-                )
-                .slice(0, 30);
+                `SELECT a.slug, a.title, a.summary, a.category, a.severity, a.source, a.source_url, a.published_at, a.cves_json, a.additional_sources_json, a.aliases_json
+                 FROM article_cves ac
+                 JOIN articles a ON a.slug = ac.slug
+                 WHERE ac.cve = ?
+                 ORDER BY a.published_at DESC
+                 LIMIT 30;`
+              ).bind(normalizedCve).all();
+              rows = results || [];
             } else {
               const lowerQ = q.toLowerCase();
               const queryTerms = lowerQ === 'switzerland'
@@ -2373,6 +2368,7 @@ export default {
           return jsonResponse({ success: true, count: 0, message: 'No articles provided' });
         }
 
+        const cveStatements: any[] = [];
         const statements = articles.map((a: any) => {
           const rawTitle = a.title || a.headline || '';
           const title = normalizeCveHyphens(rawTitle);
@@ -2390,14 +2386,23 @@ export default {
           const additionalSourcesJson = JSON.stringify(a.additionalSources || []);
           const aliasesJson = JSON.stringify(a.aliases || []);
 
+          for (const cve of mergedCves) {
+            if (cve) {
+              cveStatements.push(
+                env.DB.prepare('INSERT OR IGNORE INTO article_cves (cve, slug) VALUES (?, ?);').bind(cve, slug)
+              );
+            }
+          }
+
           return env.DB.prepare(
             `INSERT OR REPLACE INTO articles (slug, title, summary, category, severity, source, source_url, published_at, cves_json, additional_sources_json, aliases_json)
              VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`
           ).bind(slug, title, summary, category, severity, source, sourceUrl, publishedAt, cvesJson, additionalSourcesJson, aliasesJson);
         });
 
-        for (let i = 0; i < statements.length; i += 100) {
-          const chunk = statements.slice(i, i + 100);
+        const allStatements = [...statements, ...cveStatements];
+        for (let i = 0; i < allStatements.length; i += 100) {
+          const chunk = allStatements.slice(i, i + 100);
           await env.DB.batch(chunk);
         }
 
@@ -2457,11 +2462,24 @@ export default {
               }
             } else if (env.DB && reqClean.length >= 15) {
               try {
-                const row = await env.DB.prepare(
-                  'SELECT slug FROM articles WHERE slug LIKE ? LIMIT 1'
-                ).bind(`${reqClean}%`).first<{ slug: string }>();
-                if (row && row.slug && row.slug.toLowerCase() !== reqSlug) {
-                  return Response.redirect(`${url.origin}/news/${row.slug}`, 301);
+                const targetSlug = STATIC_ARCHIVE_ALIASES[reqSlug] || reqSlug;
+                if (targetSlug !== reqSlug) {
+                  return Response.redirect(`${url.origin}/news/${targetSlug}`, 301);
+                }
+
+                // 1. Exact primary key lookup (1 row read) - if found, already canonical
+                const exactRow = await env.DB.prepare(
+                  'SELECT slug FROM articles WHERE slug = ? LIMIT 1'
+                ).bind(reqSlug).first<{ slug: string }>();
+
+                if (!exactRow) {
+                  // 2. Indexed B-tree range lookup on primary key (1 row read, 0 table scan)
+                  const rangeRow = await env.DB.prepare(
+                    'SELECT slug FROM articles WHERE slug >= ? AND slug < ? LIMIT 1'
+                  ).bind(reqClean, reqClean + '\uffff').first<{ slug: string }>();
+                  if (rangeRow && rangeRow.slug && rangeRow.slug.toLowerCase() !== reqSlug) {
+                    return Response.redirect(`${url.origin}/news/${rangeRow.slug}`, 301);
+                  }
                 }
               } catch (e) {
                 console.error('Error querying D1 for 301 redirect:', e);
