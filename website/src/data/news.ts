@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "bazaarvoice-breach-exposes-dm-shoppers-personal-da-08c4fa10",
+    "title": "Bazaarvoice Breach Exposes dm Shoppers' Personal Data",
+    "summary": "Hackers accessed Bazaarvoice, a third-party review platform, exposing personal data of dm shoppers between Oct 15 and 22 2026. The breach revealed customer identifiers, contact details, and purchase histories, potentially enabling targeted phishing or identity theft. Bazaarvoice has issued a notice and recommends affected users review account activity, while dm advises customers to monitor for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
+    "publishedAt": "2026-12-01T12:31:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bazaarvoice-breach-exposes-dm-shoppers-personal-da",
+      "article-08c4fa10",
+      "08c4fa10",
+      "bazaarvoice-breach-exposes-dm-shoppers-personal-da-6ad08a",
+      "bazaarvoice-breach-exposes-dm-shoppers-personal-data"
+    ]
+  },
+  {
+    "slug": "red-hat-recommends-git-lfs-security-update-f47793ae",
+    "title": "Red Hat Recommends git-lfs Security Update",
+    "summary": "Red Hat released an important security update for git-lfs on RHEL 8, addressing undisclosed vulnerabilities that could allow unauthorized access to repository data. The update carries a CVSS base score, with details linked to CVE references in the advisory. Security teams should apply the patch promptly to mitigate potential exploitation risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105916",
+    "publishedAt": "2026-12-01T12:27:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-recommends-git-lfs-security-update",
+      "article-f47793ae",
+      "f47793ae",
+      "red-hat-recommends-git-lfs-security-update-2ee2d5"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-oci-seccomp-bpf-hook-update-f2d0f1c5",
+    "title": "Red Hat Issues oci-seccomp-bpf-hook Update",
+    "summary": "Red Hat issued an important security update for oci-seccomp-bpf-hook on RHEL 9, addressing undisclosed kernel-level vulnerabilities that could affect container isolation. The advisory references CVE identifiers and provides a CVSS base score for the affected flaw. Apply the patch immediately to prevent potential privilege escalation or denial of service within container environments.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105918",
+    "publishedAt": "2026-12-01T12:19:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-oci-seccomp-bpf-hook-update",
+      "article-f2d0f1c5",
+      "f2d0f1c5",
+      "red-hat-issues-oci-seccomp-bpf-hook-update-2ee2d5"
+    ]
+  },
+  {
+    "slug": "microsoft-enhances-entra-id-mfa-to-block-automated-49e6db08",
+    "title": "Microsoft Enhances Entra ID MFA to Block Automated Fraud",
+    "summary": "Microsoft is deploying Entra ID MFA checks to counter automated fraud against accounts using telephony-based multifactor authentication. The new checks detect and block credential-guessing attempts that bypass the phone-call verification step, reducing fraud success rates. Administrators should enable the updated MFA checks in Entra ID and monitor authentication logs for suspicious patterns.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+    "publishedAt": "2026-12-01T11:56:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-enhances-entra-id-mfa-to-block-automated",
+      "article-49e6db08",
+      "49e6db08",
+      "microsoft-enhances-entra-id-mfa-to-block-automated-3555df",
+      "microsoft-enhances-entra-id-mfa-to-block-automated-fraud"
+    ]
+  },
+  {
     "slug": "red-hat-issues-important-libgsf-security-update-43a1adfc",
     "title": "Red Hat Issues Important libgsf Security Update",
     "summary": "Red Hat released a security update for the libgsf library in RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update fixes multiple vulnerabilities in libgsf, each with a CVSS base score listed in the CVE references, potentially enabling memory corruption or privilege escalation. Apply the update immediately; no additional workarounds are required.",
@@ -64,6 +138,24 @@ export const news: NewsBrief[] = [
       "5180f5c7",
       "react2keys-steals-50-000-credentials-via-react2she-7366f3",
       "react2keys-steals-50-000-credentials-via-react2shell"
+    ]
+  },
+  {
+    "slug": "tzrat-steals-android-screens-without-prompt-9df5b641",
+    "title": "TZRat Steals Android Screens Without Prompt",
+    "summary": "TZRat, a new Android malware, secretly streams victims’ screens to remote operators without triggering the screen-sharing prompt. The trojan masquerades as Google Chrome, bypassing notifications, and harvests credentials and lock-screen PINs while providing a live video feed that exposes on-screen activity. No vendor patch is available; security teams should enforce app-store vetting, monitor suspicious Chrome-like processes, and apply device-level controls.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-android-malware-3/",
+    "publishedAt": "2026-12-01T11:20:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tzrat-steals-android-screens-without-prompt",
+      "article-9df5b641",
+      "9df5b641",
+      "tzrat-steals-android-screens-without-prompt-bf7e99"
     ]
   },
   {
@@ -157,6 +249,24 @@ export const news: NewsBrief[] = [
       "19302884",
       "cisa-warns-of-ai-powered-attacks-on-federal-agenci-41e55b",
       "cisa-warns-of-ai-powered-attacks-on-federal-agencies"
+    ]
+  },
+  {
+    "slug": "canada-warns-sites-may-go-offline-after-ai-attack-d281bdcf",
+    "title": "Canada Warns Sites May Go Offline After AI Attack",
+    "summary": "Canadian officials detected unauthorized activity within federal networks over weeks, attributing it to AI-enabled threat actors. The intrusion could force temporary shutdowns of public-facing government sites as a precaution while patches are applied, though no data exfiltration has been confirmed. Agencies should apply pending patches, monitor traffic, and enforce stricter access controls to mitigate disruptions.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
+    "publishedAt": "2026-12-01T10:29:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "canada-warns-sites-may-go-offline-after-ai-attack",
+      "article-d281bdcf",
+      "d281bdcf",
+      "canada-warns-sites-may-go-offline-after-ai-attack-29124c"
     ]
   },
   {
@@ -425,6 +535,24 @@ export const news: NewsBrief[] = [
       "25c642ae",
       "rhsa-2026-105859-important-json-glib-security-upda-2ee2d2",
       "rhsa-2026-105859-important-json-glib-security-update"
+    ]
+  },
+  {
+    "slug": "cryptographic-weaknesses-not-always-critical-7a4cd8aa",
+    "title": "Cryptographic Weaknesses Not Always Critical",
+    "summary": "An analysis argues that a significant cryptographic weakness does not automatically become critical, citing AI-driven discoveries of Linux kernel and PHP flaws. Automated research uncovered unknown bugs, but impact ranges from academic proofs to practical vulnerabilities. Teams should evaluate each weakness, patching only when exploitation potential or exposure is evident.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33562",
+    "publishedAt": "2026-12-01T08:46:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cryptographic-weaknesses-not-always-critical",
+      "article-7a4cd8aa",
+      "7a4cd8aa",
+      "cryptographic-weaknesses-not-always-critical-57dd81"
     ]
   },
   {
@@ -1002,6 +1130,42 @@ export const news: NewsBrief[] = [
       "2e9982f6",
       "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
       "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-moderate-update-for-grafana-pcp-6e0e98dc",
+    "title": "Red Hat Issues Moderate Update for Grafana-PCP",
+    "summary": "Red Hat released a security update for the grafana-pcp component on Red Enterprise Linux 8. The update addresses multiple vulnerabilities with a CVSS base score indicating moderate risk, and no active exploitation has been reported. Users should apply the RHSA-2026:104768 update immediately to mitigate potential remote code execution threats and ensure system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104768",
+    "publishedAt": "2026-12-01T02:32:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-update-for-grafana-pcp",
+      "article-6e0e98dc",
+      "6e0e98dc",
+      "red-hat-issues-moderate-update-for-grafana-pcp-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-moderate-update-for-grafana-3457691d",
+    "title": "Red Hat Issues Moderate Update for Grafana",
+    "summary": "Red Hat released a security update for the grafana component on Red Enterprise Linux 8. The update mitigates multiple vulnerabilities with a CVSS base score indicating moderate risk, and no active exploitation has been observed. Users should apply the RHSA-2026:104769 update immediately to prevent potential remote code execution and maintain system security.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104769",
+    "publishedAt": "2026-12-01T02:32:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-update-for-grafana",
+      "article-3457691d",
+      "3457691d",
+      "red-hat-issues-moderate-update-for-grafana-2ee25a"
     ]
   },
   {
@@ -1666,6 +1830,25 @@ export const news: NewsBrief[] = [
       "article-fa9a5420",
       "fa9a5420",
       "red-hat-issues-libgsf-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "ai-encryption-discovery-not-threatening-current-cr-c9f8b876",
+    "title": "AI Encryption Discovery Not Threatening Current Cryptography",
+    "summary": "A recent AI model claimed to break widely used cryptographic standards, but the claim was refuted. The mathematical analysis published Monday demonstrated that the purported vulnerability does not compromise existing encryption schemes, and no active exploitation is known. Cryptographers advise no immediate patching is required, but continued monitoring of AI research is recommended.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-encryption-discovery-not-threatening-current-cr",
+      "article-c9f8b876",
+      "c9f8b876",
+      "ai-encryption-discovery-not-threatening-current-cr-365c74",
+      "ai-encryption-discovery-not-threatening-current-cryptography"
     ]
   },
   {
@@ -9269,227 +9452,6 @@ export const news: NewsBrief[] = [
       "article-b5387553",
       "b5387553",
       "rhsa-2026-103499-moderate-grafana-security-update-2ee1db"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103506-moderate-glib2-security-update-4f673207",
-    "title": "RHSA-2026:103506: Moderate: glib2 security update",
-    "summary": "An update for glib2 is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103506",
-    "publishedAt": "2026-11-25T13:23:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103506-moderate-glib2-security-update",
-      "article-4f673207",
-      "4f673207",
-      "rhsa-2026-103506-moderate-glib2-security-update-2ee1dd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103517-important-ghostscript-security-up-a5ce88c0",
-    "title": "RHSA-2026:103517: Important: ghostscript security update",
-    "summary": "An update for ghostscript is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103517",
-    "publishedAt": "2026-11-25T13:22:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103517-important-ghostscript-security-up",
-      "article-a5ce88c0",
-      "a5ce88c0",
-      "rhsa-2026-103517-important-ghostscript-security-up-2ee1dd",
-      "rhsa-2026-103517-important-ghostscript-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103504-important-libreoffice-security-up-f540383e",
-    "title": "RHSA-2026:103504: Important: libreoffice security update",
-    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103504",
-    "publishedAt": "2026-11-25T13:22:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103504-important-libreoffice-security-up",
-      "article-f540383e",
-      "f540383e",
-      "rhsa-2026-103504-important-libreoffice-security-up-2ee1dd",
-      "rhsa-2026-103504-important-libreoffice-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103493-important-python-pyasn1-security-476fde4b",
-    "title": "RHSA-2026:103493: Important: python-pyasn1 security update",
-    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103493",
-    "publishedAt": "2026-11-25T13:20:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103493-important-python-pyasn1-security",
-      "article-476fde4b",
-      "476fde4b",
-      "rhsa-2026-103493-important-python-pyasn1-security-2ee1db",
-      "rhsa-2026-103493-important-python-pyasn1-security-update"
-    ]
-  },
-  {
-    "slug": "geoserver-flaws-exploited-via-unauthenticated-rce-89f45abd",
-    "title": "GeoServer Flaws Exploited via Unauthenticated RCE Chains",
-    "summary": "Threat actors exploit two patched GeoServer flaws via unauthenticated RCE chains. The flaws, CVE-2026-120705 (CVSS 8.6) and CVE-2026-129243, allow arbitrary file read and potential remote code execution by accessing files readable by the GeoServer process. Red Hat and GeoServer maintainers have released patches; security teams should apply updates immediately and verify configuration hardening.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-    "publishedAt": "2026-11-25T12:48:54.000Z",
-    "cves": [
-      "CVE-2026-120705",
-      "CVE-2026-129243"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "geoserver-flaws-exploited-via-unauthenticated-rce",
-      "article-89f45abd",
-      "89f45abd",
-      "geoserver-flaws-exploited-via-unauthenticated-rce-6a6bbf",
-      "geoserver-flaws-exploited-via-unauthenticated-rce-chains"
-    ]
-  },
-  {
-    "slug": "u-s-treasury-s-financial-crimes-agency-takes-some-dcce4df8",
-    "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-    "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-    "publishedAt": "2026-11-25T12:30:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "u-s-treasury-s-financial-crimes-agency-takes-some",
-      "article-dcce4df8",
-      "dcce4df8",
-      "u-s-treasury-s-financial-crimes-agency-takes-some-177ff1",
-      "u-s-treasury-s-financial-crimes-agency-takes-some-systems-of"
-    ]
-  },
-  {
-    "slug": "3-5-billion-records-exposed-in-two-public-database-50a29b2b",
-    "title": "3.5 Billion Records Exposed in Two Public Databases",
-    "summary": "Researchers uncovered two publicly exposed databases holding more than 3.5 billion records, including stolen passwords, session cookies, and children’s school data. The exposure stemmed from misconfigured access controls that left the databases unauthenticated, enabling credential-stealing attacks. Affected parties must revoke compromised credentials, enforce stricter access policies, and monitor for credential reuse.",
-    "category": "Breach",
-    "severity": "CRITICAL",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records",
-    "publishedAt": "2026-11-25T12:27:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "3-5-billion-records-exposed-in-two-public-database",
-      "article-50a29b2b",
-      "50a29b2b",
-      "3-5-billion-records-exposed-in-two-public-database-62cf0d",
-      "3-5-billion-records-exposed-in-two-public-databases"
-    ]
-  },
-  {
-    "slug": "fake-wordpress-plugin-bypasses-2fa-injects-malicio-4693aa8c",
-    "title": "Fake WordPress Plugin Bypasses 2FA, Injects Malicious Scripts",
-    "summary": "A counterfeit WordPress plugin enables attackers to bypass two-factor authentication and inject malicious JavaScript into visitor browsers. The hidden plugin exploits the WordPress authentication flow, allowing credential theft and cross-site scripting that can compromise user sessions and data. Security teams should remove the rogue plugin, audit the site for other hidden code, and enforce strict plugin vetting and two-factor enforcement.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-wordpress-plugin/",
-    "publishedAt": "2026-11-25T12:14:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-wordpress-plugin-bypasses-2fa-injects-malicio",
-      "article-4693aa8c",
-      "4693aa8c",
-      "fake-wordpress-plugin-bypasses-2fa-injects-malicio-6640d7",
-      "fake-wordpress-plugin-bypasses-2fa-injects-malicious-scripts"
-    ]
-  },
-  {
-    "slug": "ai-agents-steal-credentials-breach-corporate-netwo-40969248",
-    "title": "AI Agents Steal Credentials, Breach Corporate Networks",
-    "summary": "Hackers used autonomous AI agents to harvest credentials and infiltrate corporate networks across government, logistics, hospitality, manufacturing, agriculture, and education sectors. Agents exploited vulnerable web applications for initial footholds, installed web shells, and performed lateral movement, exposing sensitive data. Defenders should patch web app flaws, monitor for web shells, enforce least privilege, and deploy AI-driven threat detection.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-use-autonomous-ai-agents-2/",
-    "publishedAt": "2026-11-25T12:11:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-steal-credentials-breach-corporate-netwo",
-      "article-40969248",
-      "40969248",
-      "ai-agents-steal-credentials-breach-corporate-netwo-2eca83",
-      "ai-agents-steal-credentials-breach-corporate-networks"
-    ]
-  },
-  {
-    "slug": "tracking-ai-enhanced-hacking-incidents-858a5cbe",
-    "title": "Tracking AI-Enhanced Hacking Incidents",
-    "summary": "Daniel Meissler tracks incidents of hacking that leverage AI tools, documenting offensive tactics employed by attackers. The analysis highlights how AI accelerates reconnaissance, vulnerability exploitation, and automated attack orchestration, increasing campaign speed and scale. Security teams should adopt AI-aware monitoring, threat intelligence feeds, and defensive automation to detect and mitigate AI-driven attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-    "publishedAt": "2026-11-25T12:07:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tracking-ai-enhanced-hacking-incidents",
-      "article-858a5cbe",
-      "858a5cbe",
-      "tracking-ai-enhanced-hacking-incidents-651d66"
-    ]
-  },
-  {
-    "slug": "cisa-adds-10-known-exploited-vulnerabilities-to-ca-06ae9af1",
-    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2023-25914, CVE-2023-25915, CVE-2025-41450.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "cves": [
-      "CVE-2023-25914",
-      "CVE-2023-25915",
-      "CVE-2025-41450",
-      "CVE-2026-103406",
-      "CVE-2026-133275",
-      "CVE-2026-133303",
-      "CVE-2026-133311",
-      "CVE-2026-133323",
-      "CVE-2026-133324",
-      "CVE-2026-133469"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-10-known-exploited-vulnerabilities-to-ca",
-      "article-06ae9af1",
-      "06ae9af1",
-      "cisa-adds-10-known-exploited-vulnerabilities-to-ca-7f97ed",
-      "cisa-adds-10-known-exploited-vulnerabilities-to-catalog"
     ]
   }
 ];
