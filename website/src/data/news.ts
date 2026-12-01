@@ -49,6 +49,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "hackers-hide-password-stealing-malware-in-hugging-b532f272",
+    "title": "Hackers Hide Password-Stealing Malware in Hugging Face AI Models, Then Trick Users Into Running It",
+    "summary": "Hackers hid a Windows password stealer inside two AI models uploaded to Hugging Face, then changed the files so the models would tell users to run the malware. What gave them away was an unexpected PowerShell command at the start of a reply.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/malware-in-hugging-face-ai-models/",
+    "publishedAt": "2026-12-01T14:08:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-hide-password-stealing-malware-in-hugging",
+      "article-b532f272",
+      "b532f272",
+      "hackers-hide-password-stealing-malware-in-hugging-8295f3",
+      "hackers-hide-password-stealing-malware-in-hugging-face-ai-mo"
+    ]
+  },
+  {
+    "slug": "researchers-trick-artex-ai-tool-to-hack-itself-and-75cefea2",
+    "title": "Researchers Trick ARTEX AI Tool to Hack Itself and Gain Root Access to Its Container",
+    "summary": "Security researchers turned the ARTEX AI hacking tool against itself in controlled tests, showing that a website under review could steer the scanner into running code inside its own container. A separate test demonstrated root access inside the container.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/artex-ai-tool-hacks-itself/",
+    "publishedAt": "2026-12-01T13:58:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "researchers-trick-artex-ai-tool-to-hack-itself-and",
+      "article-75cefea2",
+      "75cefea2",
+      "researchers-trick-artex-ai-tool-to-hack-itself-and-214509",
+      "researchers-trick-artex-ai-tool-to-hack-itself-and-gain-root"
+    ]
+  },
+  {
     "slug": "malware-embedded-in-four-microsoft-store-apps-disa-f5288e9b",
     "title": "Malware Embedded in Four Microsoft Store Apps, Disable Defender",
     "summary": "Four Microsoft Store applications concealed malware that disabled Windows Defender before installing malicious payloads. The attackers leveraged legitimate app listings to deliver code that suppressed antivirus detection and persisted on infected PCs, enabling further exploitation. Microsoft has issued a security advisory and recommends users uninstall the compromised apps, update Defender, and apply the latest Windows patches.",
@@ -205,6 +243,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "hypersql-sql-injection-enables-arbitrary-code-exec-f7dabc68",
+    "title": "HyperSQL SQL Injection Enables Arbitrary Code Execution",
+    "summary": "HyperSQL permits SQL statements to invoke any static Java class method on the classpath, enabling arbitrary code execution with untrusted input. The permissive default allows any method call, exposing the database to SQL injection or logic attacks that could compromise the host. Red Hat recommends installing the patched HyperSQL, which limits callable methods to java.lang.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9298-1",
+    "publishedAt": "2026-12-01T12:49:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hypersql-sql-injection-enables-arbitrary-code-exec",
+      "article-f7dabc68",
+      "f7dabc68",
+      "hypersql-sql-injection-enables-arbitrary-code-exec-7e6957",
+      "hypersql-sql-injection-enables-arbitrary-code-execution"
+    ]
+  },
+  {
     "slug": "hackers-target-water-and-energy-systems-rewrite-sa-00190857",
     "title": "Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms",
     "summary": "Iran-linked hackers targeted internet-exposed industrial control systems at U.S. water and wastewater utilities and in the UK energy sector, moving beyond defacing operator screens to tampering with the software that keeps equipment within safe limits.",
@@ -298,6 +355,31 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9294-1-pip-vulnerabilities-18251bc9",
+    "title": "USN-9294-1: pip vulnerabilities",
+    "summary": "A remote attacker could possibly use this issue to cause pip to allocate unbounded amounts of memory, leading to a denial of service. (CVE-2026-97689) It was discovered that pip's bundled certifi library contained the emSign ECC Root CA - G3 certificate, to which the eight compromised eMudhra intermediate certificate authorities chain.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9294-1",
+    "publishedAt": "2026-12-01T12:25:35.000Z",
+    "cves": [
+      "CVE-2026-97689",
+      "CVE-2026-8643",
+      "CVE-2026-133949",
+      "CVE-2026-21441",
+      "CVE-2026-44431",
+      "CVE-2026-44432"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9294-1-pip-vulnerabilities",
+      "article-18251bc9",
+      "18251bc9",
+      "usn-9294-1-pip-vulnerabilities-7e6966"
+    ]
+  },
+  {
     "slug": "red-hat-issues-oci-seccomp-bpf-hook-update-f2d0f1c5",
     "title": "Red Hat Issues oci-seccomp-bpf-hook Update",
     "summary": "Red Hat issued an important security update for oci-seccomp-bpf-hook on RHEL 9, addressing undisclosed kernel-level vulnerabilities that could affect container isolation. The advisory references CVE identifiers and provides a CVSS base score for the affected flaw. Apply the patch immediately to prevent potential privilege escalation or denial of service within container environments.",
@@ -353,6 +435,32 @@ export const news: NewsBrief[] = [
       "49e6db08",
       "microsoft-enhances-entra-id-mfa-to-block-automated-3555df",
       "microsoft-enhances-entra-id-mfa-to-block-automated-fraud"
+    ]
+  },
+  {
+    "slug": "usn-9293-1-python-vulnerabilities-fe137a8e",
+    "title": "USN-9293-1: Python vulnerabilities",
+    "summary": "It was discovered that Python's ssl module did not reject certificate chains containing known compromised intermediate certificate authority keys. An attacker could possibly use this issue to expose sensitive information over the network. (CVE-2026-115557) It was discovered that Python's tarfile module did not correctly validate hard links that referenced symbolic links when extraction filters were used.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9293-1",
+    "publishedAt": "2026-12-01T11:36:45.000Z",
+    "cves": [
+      "CVE-2026-115557",
+      "CVE-2026-11940",
+      "CVE-2026-11972",
+      "CVE-2026-19445",
+      "CVE-2026-19553",
+      "CVE-2026-7210",
+      "CVE-2026-82049"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9293-1-python-vulnerabilities",
+      "article-fe137a8e",
+      "fe137a8e",
+      "usn-9293-1-python-vulnerabilities-7e696a"
     ]
   },
   {
@@ -1438,6 +1546,43 @@ export const news: NewsBrief[] = [
       "2e9982f6",
       "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
       "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104753-important-nodejs-22-security-bug-76d8cb93",
+    "title": "RHSA-2026:104753: Important: nodejs:22 security, bug fix, and enhancement update",
+    "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104753",
+    "publishedAt": "2026-12-01T02:50:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104753-important-nodejs-22-security-bug",
+      "article-76d8cb93",
+      "76d8cb93",
+      "rhsa-2026-104753-important-nodejs-22-security-bug-2ee25a",
+      "rhsa-2026-104753-important-nodejs-22-security-bug-fix-and-en"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104791-important-libgsf-security-update-548a2a57",
+    "title": "RHSA-2026:104791: Important: libgsf security update",
+    "summary": "An update for libgsf is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104791",
+    "publishedAt": "2026-12-01T02:50:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104791-important-libgsf-security-update",
+      "article-548a2a57",
+      "548a2a57",
+      "rhsa-2026-104791-important-libgsf-security-update-2ee25a"
     ]
   },
   {
@@ -9342,136 +9487,6 @@ export const news: NewsBrief[] = [
       "f86918ec",
       "infratrust-highlights-exploited-supply-chain-flaws-1c992c",
       "infratrust-highlights-exploited-supply-chain-flaws-in-networ"
-    ]
-  },
-  {
-    "slug": "drupal-core-exploit-cve-2026-132165-enables-passwo-34e73f87",
-    "title": "Drupal Core Exploit CVE-2026-132165 Enables Passwordless Takeover",
-    "summary": "Hackers are exploiting CVE-2026-132165, a critical flaw in Drupal core, to take over live websites without authentication. The flaw permits unauthenticated remote code execution via HTTP requests, granting full site control; attacks were reported on November 19, 2026, with a CVSS score of 10.0.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/drupal-critical-security-flaw/",
-    "publishedAt": "2026-11-25T14:51:54.000Z",
-    "cves": [
-      "CVE-2026-132165"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-core-exploit-cve-2026-132165-enables-passwo",
-      "article-34e73f87",
-      "34e73f87",
-      "drupal-core-exploit-cve-2026-132165-enables-passwo-191782",
-      "drupal-core-exploit-cve-2026-132165-enables-passwordless-tak"
-    ]
-  },
-  {
-    "slug": "shufti-fraud-hub-reveals-links-among-legitimate-ac-5b444c73",
-    "title": "Shufti Fraud Hub Reveals Links Among Legitimate Accounts",
-    "summary": "Shufti launched its Fraud Hub, linking identity, device, biometric, and behavioral signals to detect suspicious verification attempts. The platform identifies coordinated fraud networks and monitors emerging risks across the user lifecycle, revealing links between accounts that seem legitimate. Teams should use Fraud Hub’s context-aware analytics to supplement individual checks, enabling proactive decisions before fraud escalates and lowering onboarding risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/shufti-fraud-hub/",
-    "publishedAt": "2026-11-25T14:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shufti-fraud-hub-reveals-links-among-legitimate-ac",
-      "article-5b444c73",
-      "5b444c73",
-      "shufti-fraud-hub-reveals-links-among-legitimate-ac-73488e",
-      "shufti-fraud-hub-reveals-links-among-legitimate-accounts"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103501-important-raptor2-security-update-166b256a",
-    "title": "RHSA-2026:103501: Important: raptor2 security update",
-    "summary": "An update for raptor2 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103501",
-    "publishedAt": "2026-11-25T14:37:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103501-important-raptor2-security-update",
-      "article-166b256a",
-      "166b256a",
-      "rhsa-2026-103501-important-raptor2-security-update-2ee1dd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103498-important-grafana-security-update-cc131a44",
-    "title": "RHSA-2026:103498: Important: grafana security update",
-    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103498",
-    "publishedAt": "2026-11-25T14:37:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103498-important-grafana-security-update",
-      "article-cc131a44",
-      "cc131a44",
-      "rhsa-2026-103498-important-grafana-security-update-2ee1db"
-    ]
-  },
-  {
-    "slug": "flatpak-update-released-for-rhel7-els-397aa7dc",
-    "title": "Flatpak Update Released for RHEL7 ELS",
-    "summary": "Red Hat issued a flatpak security update for RHEL 7 Extended Lifecycle Support, addressing several vulnerabilities. The update carries an Important security impact rating, with CVSS base scores listed in the CVE references. Apply the patch immediately and to prevent exploitation of the disclosed critical flaws and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103503",
-    "publishedAt": "2026-11-25T14:34:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "flatpak-update-released-for-rhel7-els",
-      "article-397aa7dc",
-      "397aa7dc",
-      "flatpak-update-released-for-rhel7-els-2ee1dd"
-    ]
-  },
-  {
-    "slug": "grafana-update-released-for-rhel9-8-eus-b6824f8d",
-    "title": "Grafana Update Released for RHEL9.8 EUS",
-    "summary": "Red Hat issued a grafana security update for RHEL 9.8 Extended Update Support, fixing several vulnerabilities. The update carries an Important security impact rating, with CVSS base scores listed in the CVE references. Apply the patch immediately to prevent exploitation of the disclosed critical flaws, maintain system stability, and ensure compliance.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103497",
-    "publishedAt": "2026-11-25T14:33:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "grafana-update-released-for-rhel9-8-eus",
-      "article-b6824f8d",
-      "b6824f8d",
-      "grafana-update-released-for-rhel9-8-eus-2ee1db"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103502-important-raptor2-security-update-ec4afeaa",
-    "title": "RHSA-2026:103502: Important: raptor2 security update",
-    "summary": "An update for raptor2 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103502",
-    "publishedAt": "2026-11-25T14:32:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103502-important-raptor2-security-update",
-      "article-ec4afeaa",
-      "ec4afeaa",
-      "rhsa-2026-103502-important-raptor2-security-update-2ee1dd"
     ]
   }
 ];

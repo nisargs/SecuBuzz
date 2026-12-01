@@ -7105,5 +7105,12 @@
   "https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention",
   "https://access.redhat.com/errata/RHSA-2026:105490",
   "https://access.redhat.com/errata/RHSA-2026:104706",
-  "https://ubuntu.com/security/notices/USN-8907-2"
+  "https://ubuntu.com/security/notices/USN-8907-2",
+  "https://cybersecuritynews.com/malware-in-hugging-face-ai-models/",
+  "https://ubuntu.com/security/notices/USN-9298-1",
+  "https://cybersecuritynews.com/artex-ai-tool-hacks-itself/",
+  "https://access.redhat.com/errata/RHSA-2026:104791",
+  "https://access.redhat.com/errata/RHSA-2026:104753",
+  "https://ubuntu.com/security/notices/USN-9293-1",
+  "https://ubuntu.com/security/notices/USN-9294-1"
 ]
