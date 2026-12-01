@@ -1,5 +1,39 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:105861",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105861",
+    "title": "RHSA-2026:105861: Important: nodejs-nodemon security update",
+    "headline": "RHSA-2026:105861: Important: nodejs-nodemon security update",
+    "summary": "An update for nodejs-nodemon is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-01T08:33:56.000Z",
+    "ingestedAt": "2026-12-01T08:44:31.821Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:105855",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105855",
+    "title": "RHSA-2026:105855: Important: libgsf security update",
+    "headline": "RHSA-2026:105855: Important: libgsf security update",
+    "summary": "An update for libgsf is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-01T08:33:45.000Z",
+    "ingestedAt": "2026-12-01T08:45:30.978Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/",
     "title": "Issuerd Earns OpenID Certification as Keycloak Alternative",
@@ -109,6 +143,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "title": "Google Lets Users Opt-Out of AI Training, Keep History",
+    "headline": "Google Lets Users Opt-Out of AI Training, Keep History",
+    "summary": "Google introduced a setting that allows users to opt out of their data being used to train AI models while preserving search history. The setting applies to future activity in Search services, including Google Search, and does not affect existing search history data. Users can enable the opt-out through the Search Settings interface; no patch or firmware update is required.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-01T05:27:31.000Z",
+    "ingestedAt": "2026-12-01T08:45:41.426Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
     "additionalSources": []
   },
   {
@@ -432,6 +482,38 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104788",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104788",
+    "title": "Red Hat Patches json-glib for High-Severity Flaw",
+    "headline": "Red Hat Patches json-glib for High-Severity Flaw",
+    "summary": "Red Hat issued a security update for json-glib on RHEL 10.2 Extended Update Support, targeting an important-severity flaw. The flaw allows local privilege escalation via a buffer overflow in the JSON parsing routine, with a CVSS score in the high range. Red Hat advises installing the patched json-glib package immediately; no additional mitigations are required.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-01T01:23:25.000Z",
+    "ingestedAt": "2026-12-01T08:45:49.430Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104788",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:104767",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104767",
+    "title": "Red Hat Updates grafana-pcp for Moderate Flaw",
+    "headline": "Red Hat Updates grafana-pcp for Moderate Flaw",
+    "summary": "Red Hat released a security update for grafana-pcp on RHEL 10, addressing a moderate-severity flaw. The vulnerability, detailed in the advisory, permits unauthorized data exposure through insufficient input validation, with a CVSS base score indicating medium risk. Red Hat recommends applying the latest grafana-pcp package immediately to mitigate potential exploitation; no work-around is documented.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-01T01:20:19.000Z",
+    "ingestedAt": "2026-12-01T08:45:49.430Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:104767",
+    "additionalSources": []
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:104740",
@@ -890,6 +972,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+    "sourceUrl": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+    "title": "Proofpoint-Varonis Pairing Targets AI Agent Access",
+    "headline": "Proofpoint-Varonis Pairing Targets AI Agent Access",
+    "summary": "Proofpoint and Varonis have integrated their email and data security solutions to restrict AI agents' access to protected information. The intent-based approach aims to enforce policy rules on AI agents, but analysts warn it may struggle to keep pace with evolving AI capabilities. Security teams should evaluate the integration's policy controls and monitor AI agent activity for compliance.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "publishedAt": "2026-11-30T23:02:20.000Z",
+    "ingestedAt": "2026-12-01T08:45:41.426Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
     "additionalSources": []
   },
   {
@@ -8218,113 +8316,5 @@
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/11/25/idunno-anticsrf-rce-cve-2026-131914-exploited/",
     "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/best-ptaas-platforms/",
-    "sourceUrl": "https://cybersecuritynews.com/best-ptaas-platforms/",
-    "title": "Top 10 PTaaS Platforms Ranked for 2026",
-    "headline": "Top 10 PTaaS Platforms Ranked for 2026",
-    "summary": "The article ranks the top PTaaS platforms for 2026, emphasizing on-demand human testing and rapid fix retesting. It assesses platforms on tester quality, tool integration, and how quickly findings feed back into development pipelines. Organizations can use the rankings to choose a provider that matches their deployment cadence and security testing maturity.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-11-25T07:22:12.000Z",
-    "ingestedAt": "2026-11-25T07:44:46.780Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/best-ptaas-platforms/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-    "sourceUrl": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-    "title": "AI-Driven Attack Compromises 24 Check Point Management Servers",
-    "headline": "AI-Driven Attack Compromises 24 Check Point Management Servers",
-    "summary": "An unknown threat actor used AI-driven offensive tooling to compromise 24 Check Point Security Management servers across 22 organizations worldwide. The intrusion used automated reconnaissance and exploitation scripts, giving attackers privileged access to configuration data and potential exfiltration. Security teams should isolate affected servers, apply the latest Check Point patches, and monitor for anomalous configuration changes to mitigate further compromise.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "publishedAt": "2026-11-25T06:50:19.000Z",
-    "ingestedAt": "2026-11-25T13:43:39.047Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/remus-stealer/",
-    "sourceUrl": "https://cybersecuritynews.com/remus-stealer/",
-    "title": "Remus Stealer Uses Malicious Chrome Extension to Steal Gmail Data",
-    "headline": "Remus Stealer Uses Malicious Chrome Extension to Steal Gmail Data",
-    "summary": "Remus Stealer deployed a fake Google Sheets Chrome extension to harvest Gmail messages from users' accounts. The malware exploited a flaw in Gmail’s authentication flow, enabling credential-less exfiltration of email content without user interaction. Google issued a security advisory, pushed an extension update, and urged users to remove the malicious add-on.",
-    "category": "VULNERABILITY",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-11-25T06:48:13.000Z",
-    "ingestedAt": "2026-11-25T09:04:00.217Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/remus-stealer/",
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
-      }
-    ]
-  },
-  {
-    "id": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-    "sourceUrl": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-    "title": "Com-Affiliated Threat Actors Hijack Cloud Accounts via Vishing, Stealing Data and Demanding Ransom",
-    "headline": "Com-Affiliated Threat Actors Hijack Cloud Accounts via Vishing, Stealing Data and Demanding Ransom",
-    "summary": "In August 2026, Com-affiliated threat actors used vishing to compromise cloud accounts, stealing sensitive data and demanding ransom. The attacks exploited weak MFA and social engineering, allowing attackers to bypass authentication and exfiltrate credentials and confidential files. Security teams responded by enforcing MFA, monitoring for vishing, and tightening cloud access controls to prevent future breaches.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "publishedAt": "2026-11-25T06:37:06.000Z",
-    "ingestedAt": "2026-11-25T07:43:31.772Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SentinelOne",
-        "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8"
-      }
-    ],
-    "isFallback": true
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/11/25/vulncheck-credential-harvesting-exploitat-records/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/vulncheck-credential-harvesting-exploitat-records/",
-    "title": "Credential Harvesting Surges to 13% of Exploitation",
-    "headline": "Credential Harvesting Surges to 13% of Exploitation",
-    "summary": "Credential harvesting now accounts for 13% of all vulnerability exploitation from January to November 2026, up from 1% in January. VulnCheck’s canary network tracked 694 exploited CVEs, with 127 (18%) used to target database passwords, cloud keys, API tokens, or SSH keys. Security teams should prioritize monitoring credential-related exploits and enforce multi-factor authentication to mitigate this trend.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-11-25T06:30:47.000Z",
-    "ingestedAt": "2026-11-25T19:33:42.297Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/11/25/vulncheck-credential-harvesting-exploitat-records/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-    "sourceUrl": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-    "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-    "headline": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-    "summary": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer's account. The WordPress plugins team has independently detected and blocked the threat before it could be officially released.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "publishedAt": "2026-11-25T06:21:12.000Z",
-    "ingestedAt": "2026-11-25T06:44:02.103Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

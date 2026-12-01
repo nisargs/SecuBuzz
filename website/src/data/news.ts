@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-105861-important-nodejs-nodemon-security-3c019f98",
+    "title": "RHSA-2026:105861: Important: nodejs-nodemon security update",
+    "summary": "An update for nodejs-nodemon is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105861",
+    "publishedAt": "2026-12-01T08:33:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105861-important-nodejs-nodemon-security",
+      "article-3c019f98",
+      "3c019f98",
+      "rhsa-2026-105861-important-nodejs-nodemon-security-2ee2d2",
+      "rhsa-2026-105861-important-nodejs-nodemon-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105855-important-libgsf-security-update-ae4dc523",
+    "title": "RHSA-2026:105855: Important: libgsf security update",
+    "summary": "An update for libgsf is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105855",
+    "publishedAt": "2026-12-01T08:33:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105855-important-libgsf-security-update",
+      "article-ae4dc523",
+      "ae4dc523",
+      "rhsa-2026-105855-important-libgsf-security-update-2ee2d2"
+    ]
+  },
+  {
     "slug": "issuerd-earns-openid-certification-as-keycloak-alt-87d75b3a",
     "title": "Issuerd Earns OpenID Certification as Keycloak Alternative",
     "summary": "Issuerd, an open-source Rust identity server, has passed the OpenID Foundation’s certification tests, positioning it as a viable Keycloak replacement. The single-binary distribution eliminates Java dependencies, maintains Keycloak’s realm model and admin API, and is released under the Apache-2.0 license. Security teams can deploy Issuerd without additional runtime requirements, benefiting from open-source transparency and official conformance across 11 OpenID profiles.",
@@ -139,6 +176,25 @@ export const news: NewsBrief[] = [
       "143166b7",
       "phishing-operator-exposed-via-malware-on-own-compu-712921",
       "phishing-operator-exposed-via-malware-on-own-computers"
+    ]
+  },
+  {
+    "slug": "google-lets-users-opt-out-of-ai-training-keep-hist-32fb4fe2",
+    "title": "Google Lets Users Opt-Out of AI Training, Keep History",
+    "summary": "Google introduced a setting that allows users to opt out of their data being used to train AI models while preserving search history. The setting applies to future activity in Search services, including Google Search, and does not affect existing search history data. Users can enable the opt-out through the Search Settings interface; no patch or firmware update is required.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+    "publishedAt": "2026-12-01T05:27:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-lets-users-opt-out-of-ai-training-keep-hist",
+      "article-32fb4fe2",
+      "32fb4fe2",
+      "google-lets-users-opt-out-of-ai-training-keep-hist-9a5389",
+      "google-lets-users-opt-out-of-ai-training-keep-history"
     ]
   },
   {
@@ -507,6 +563,42 @@ export const news: NewsBrief[] = [
       "article-156dd0b2",
       "156dd0b2",
       "rhsa-2026-104781-important-frr-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-patches-json-glib-for-high-severity-flaw-2e909c8d",
+    "title": "Red Hat Patches json-glib for High-Severity Flaw",
+    "summary": "Red Hat issued a security update for json-glib on RHEL 10.2 Extended Update Support, targeting an important-severity flaw. The flaw allows local privilege escalation via a buffer overflow in the JSON parsing routine, with a CVSS score in the high range. Red Hat advises installing the patched json-glib package immediately; no additional mitigations are required.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104788",
+    "publishedAt": "2026-12-01T01:23:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-patches-json-glib-for-high-severity-flaw",
+      "article-2e909c8d",
+      "2e909c8d",
+      "red-hat-patches-json-glib-for-high-severity-flaw-2ee25a"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-grafana-pcp-for-moderate-flaw-d1ba63be",
+    "title": "Red Hat Updates grafana-pcp for Moderate Flaw",
+    "summary": "Red Hat released a security update for grafana-pcp on RHEL 10, addressing a moderate-severity flaw. The vulnerability, detailed in the advisory, permits unauthorized data exposure through insufficient input validation, with a CVSS base score indicating medium risk. Red Hat recommends applying the latest grafana-pcp package immediately to mitigate potential exploitation; no work-around is documented.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104767",
+    "publishedAt": "2026-12-01T01:20:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-grafana-pcp-for-moderate-flaw",
+      "article-d1ba63be",
+      "d1ba63be",
+      "red-hat-updates-grafana-pcp-for-moderate-flaw-2ee25a"
     ]
   },
   {
@@ -1043,6 +1135,24 @@ export const news: NewsBrief[] = [
       "article-e5afac6f",
       "e5afac6f",
       "google-authenticator-crash-locks-ios-27-users-67ec05"
+    ]
+  },
+  {
+    "slug": "proofpoint-varonis-pairing-targets-ai-agent-access-0f9d72aa",
+    "title": "Proofpoint-Varonis Pairing Targets AI Agent Access",
+    "summary": "Proofpoint and Varonis have integrated their email and data security solutions to restrict AI agents' access to protected information. The intent-based approach aims to enforce policy rules on AI agents, but analysts warn it may struggle to keep pace with evolving AI capabilities. Security teams should evaluate the integration's policy controls and monitor AI agent activity for compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+    "publishedAt": "2026-11-30T23:02:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "proofpoint-varonis-pairing-targets-ai-agent-access",
+      "article-0f9d72aa",
+      "0f9d72aa",
+      "proofpoint-varonis-pairing-targets-ai-agent-access-4d4c7f"
     ]
   },
   {
@@ -9410,128 +9520,6 @@ export const news: NewsBrief[] = [
       "article-f667fef7",
       "f667fef7",
       "idunno-anticsrf-library-exploited-for-asp-net-rce-72e924"
-    ]
-  },
-  {
-    "slug": "top-10-ptaas-platforms-ranked-for-2026-298a77a5",
-    "title": "Top 10 PTaaS Platforms Ranked for 2026",
-    "summary": "The article ranks the top PTaaS platforms for 2026, emphasizing on-demand human testing and rapid fix retesting. It assesses platforms on tester quality, tool integration, and how quickly findings feed back into development pipelines. Organizations can use the rankings to choose a provider that matches their deployment cadence and security testing maturity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-ptaas-platforms/",
-    "publishedAt": "2026-11-25T07:22:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-ptaas-platforms-ranked-for-2026",
-      "article-298a77a5",
-      "298a77a5",
-      "top-10-ptaas-platforms-ranked-for-2026-4b8a04"
-    ]
-  },
-  {
-    "slug": "ai-driven-attack-compromises-24-check-point-manage-87abdab5",
-    "title": "AI-Driven Attack Compromises 24 Check Point Management Servers",
-    "summary": "An unknown threat actor used AI-driven offensive tooling to compromise 24 Check Point Security Management servers across 22 organizations worldwide. The intrusion used automated reconnaissance and exploitation scripts, giving attackers privileged access to configuration data and potential exfiltration. Security teams should isolate affected servers, apply the latest Check Point patches, and monitor for anomalous configuration changes to mitigate further compromise.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-    "publishedAt": "2026-11-25T06:50:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-driven-attack-compromises-24-check-point-manage",
-      "article-87abdab5",
-      "87abdab5",
-      "ai-driven-attack-compromises-24-check-point-manage-636f4e",
-      "ai-driven-attack-compromises-24-check-point-management-serve"
-    ]
-  },
-  {
-    "slug": "remus-stealer-uses-malicious-chrome-extension-to-s-66134bac",
-    "title": "Remus Stealer Uses Malicious Chrome Extension to Steal Gmail Data",
-    "summary": "Remus Stealer deployed a fake Google Sheets Chrome extension to harvest Gmail messages from users' accounts. The malware exploited a flaw in Gmail’s authentication flow, enabling credential-less exfiltration of email content without user interaction. Google issued a security advisory, pushed an extension update, and urged users to remove the malicious add-on.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/remus-stealer/",
-    "publishedAt": "2026-11-25T06:48:13.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
-      }
-    ],
-    "aliases": [
-      "remus-stealer-uses-malicious-chrome-extension-to-s",
-      "article-66134bac",
-      "66134bac",
-      "remus-stealer-uses-malicious-chrome-extension-to-s-2b22df",
-      "remus-stealer-uses-malicious-chrome-extension-to-steal-gmail"
-    ]
-  },
-  {
-    "slug": "com-affiliated-threat-actors-hijack-cloud-accounts-62ac9cf0",
-    "title": "Com-Affiliated Threat Actors Hijack Cloud Accounts via Vishing, Stealing Data and Demanding Ransom",
-    "summary": "In August 2026, Com-affiliated threat actors used vishing to compromise cloud accounts, stealing sensitive data and demanding ransom. The attacks exploited weak MFA and social engineering, allowing attackers to bypass authentication and exfiltrate credentials and confidential files. Security teams responded by enforcing MFA, monitoring for vishing, and tightening cloud access controls to prevent future breaches.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-    "publishedAt": "2026-11-25T06:37:06.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SentinelOne",
-        "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8"
-      }
-    ],
-    "aliases": [
-      "com-affiliated-threat-actors-hijack-cloud-accounts",
-      "article-62ac9cf0",
-      "62ac9cf0",
-      "com-affiliated-threat-actors-hijack-cloud-accounts-5e8142",
-      "com-affiliated-threat-actors-hijack-cloud-accounts-via-vishi"
-    ]
-  },
-  {
-    "slug": "credential-harvesting-surges-to-13-of-exploitation-271d4e14",
-    "title": "Credential Harvesting Surges to 13% of Exploitation",
-    "summary": "Credential harvesting now accounts for 13% of all vulnerability exploitation from January to November 2026, up from 1% in January. VulnCheck’s canary network tracked 694 exploited CVEs, with 127 (18%) used to target database passwords, cloud keys, API tokens, or SSH keys. Security teams should prioritize monitoring credential-related exploits and enforce multi-factor authentication to mitigate this trend.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/vulncheck-credential-harvesting-exploitat-records/",
-    "publishedAt": "2026-11-25T06:30:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "credential-harvesting-surges-to-13-of-exploitation",
-      "article-271d4e14",
-      "271d4e14",
-      "credential-harvesting-surges-to-13-of-exploitation-6f1f30"
-    ]
-  },
-  {
-    "slug": "wordpress-blocks-six-backdoored-wp-connect-plugins-1903016d",
-    "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-    "summary": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer's account. The WordPress plugins team has independently detected and blocked the threat before it could be officially released.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-    "publishedAt": "2026-11-25T06:21:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wordpress-blocks-six-backdoored-wp-connect-plugins",
-      "article-1903016d",
-      "1903016d",
-      "wordpress-blocks-six-backdoored-wp-connect-plugins-d9e1bb",
-      "wordpress-blocks-six-backdoored-wp-connect-plugins-before-ma"
     ]
   }
 ];
