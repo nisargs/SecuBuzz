@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:47:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:45:11 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Salesforce Launches Sovereign AI Platform for Agencies</title>
+      <link>https://secubuzz.com/news/salesforce-launches-sovereign-ai-platform-for-agen-f17e2795</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/salesforce-launches-sovereign-ai-platform-for-agen-f17e2795</guid>
+      <description><![CDATA[Salesforce launched Missionforce Foundry, a sovereign AI platform enabling agencies to build mission-ready apps and train autonomous agents with their own data. The solution keeps agencies in full control of model data, weights, and learning loops, satisfying strict compliance requirements. Salesforce recommends adopting Foundry for secure AI development, ensuring all training and deployment remain under organizational oversight.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:36:50 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>ISC Director Ullrich to Step Down End-2026</title>
+      <link>https://secubuzz.com/news/isc-director-ullrich-to-step-down-end-2026-cccc1c9e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-director-ullrich-to-step-down-end-2026-cccc1c9e</guid>
+      <description><![CDATA[Dr. Johannes Ullrich will step down as ISC director at the end of 2026, concluding his tenure. The ISC will release a December diary series featuring reflections from current and former handlers on its history, community, and Ullrich’s impact. These posts aim to preserve ISC heritage and guide the community through the leadership transition.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:13:06 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33564">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>CISA orders federal agencies to patch HFS servers by Thursday</title>
+      <link>https://secubuzz.com/news/cisa-orders-federal-agencies-to-patch-hfs-servers-8198b44d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-orders-federal-agencies-to-patch-hfs-servers-8198b44d</guid>
+      <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. The vulnerability is tracked as CVE-2026-61500.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:08:08 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords and Crypto Data</title>
+      <link>https://secubuzz.com/news/hackers-trick-gta-vi-players-into-installing-fake-66bdb76e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-trick-gta-vi-players-into-installing-fake-66bdb76e</guid>
+      <description><![CDATA[A fake Grand Theft Auto VI streaming app is targeting Windows users looking for a way to play Rockstar Games’ title on a PC. The app, marketed as GTA6Cloud, claims to stream the game from an Xbox or PlayStation console.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:07:41 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-trick-gta-vi-players/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Anthropic AI Finds Potential Weakness in Post-Quantum Encryption</title>
+      <link>https://secubuzz.com/news/anthropic-ai-finds-potential-weakness-in-post-quan-3b6316cf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-ai-finds-potential-weakness-in-post-quan-3b6316cf</guid>
+      <description><![CDATA[Anthropic researchers claim that an AI model discovered a potential weakness in post-quantum encryption schemes, raising questions about future-proof cryptography. The study suggests that certain lattice-based algorithms may be vulnerable to novel quantum-aware attacks, though the practical feasibility remains unverified. Security teams should monitor emerging research and assess the resilience of their post-quantum key management before widespread deployment.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:51:20 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms</title>
+      <link>https://secubuzz.com/news/hackers-target-water-and-energy-systems-rewrite-sa-00190857</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-water-and-energy-systems-rewrite-sa-00190857</guid>
+      <description><![CDATA[Iran-linked hackers targeted internet-exposed industrial control systems at U.S. water and wastewater utilities and in the UK energy sector, moving beyond defacing operator screens to tampering with the software that keeps equipment within safe limits.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:42:40 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-target-water-and-energy-systems/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</title>
+      <link>https://secubuzz.com/news/hackers-flood-hugging-face-and-github-with-5-000-f-106be401</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-flood-hugging-face-and-github-with-5-000-f-106be401</guid>
+      <description><![CDATA[Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:36:27 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Bazaarvoice Breach Exposes dm Shoppers&apos; Personal Data</title>
       <link>https://secubuzz.com/news/bazaarvoice-breach-exposes-dm-shoppers-personal-da-08c4fa10</link>
@@ -33,6 +96,15 @@
       <pubDate>Tue, 01 Dec 2026 12:19:01 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:105918">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys</title>
+      <link>https://secubuzz.com/news/docker-sandboxes-flaw-could-let-malicious-ai-agent-49d71897</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/docker-sandboxes-flaw-could-let-malicious-ai-agent-49d71897</guid>
+      <description><![CDATA[Docker fixed a flaw in Docker Sandboxes that could let a malicious third-party AI agent kit steal a developer’s Anthropic API key for Claude, OpenAI API key, or GitHub token. The flaw, tracked as CVE-2026-136998, allowed a kit update to reuse an earlier credential approval without asking the developer again.]]></description>
+      <pubDate>Tue, 01 Dec 2026 12:09:13 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/docker-sandboxes-vulnerability/">Cyber Security News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Enhances Entra ID MFA to Block Automated Fraud</title>
@@ -242,6 +314,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:105858: Important: json-glib security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105858-important-json-glib-security-upda-69fa734e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105858-important-json-glib-security-upda-69fa734e</guid>
+      <description><![CDATA[An update for json-glib is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:58:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105858">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>FBI Initiates 90-Day Countershift Campaign Against AI Cyberattacks</title>
       <link>https://secubuzz.com/news/fbi-initiates-90-day-countershift-campaign-against-5fecd750</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fbi-initiates-90-day-countershift-campaign-against-5fecd750</guid>
@@ -305,6 +386,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Critical edk2 Firmware Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-edk2-firmware-update-349fed17</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-edk2-firmware-update-349fed17</guid>
+      <description><![CDATA[Red Hat released a critical update for the UEFI firmware component edk2 on RHEL 8, fixing multiple high-impact vulnerabilities. The fix addresses several CVE-identified flaws, each rated with a CVSS base score indicating potential remote code execution or privilege escalation. Red Hat urges immediate application of RHSA-2026:105069 and verification of CVSS scores in the advisory references to mitigate exploitation.]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:10:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105069">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>CISA Warns AI Tools Used Against Federal Agencies</title>
       <link>https://secubuzz.com/news/cisa-warns-ai-tools-used-against-federal-agencies-4489401a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cisa-warns-ai-tools-used-against-federal-agencies-4489401a</guid>
@@ -366,96 +456,6 @@
       <pubDate>Tue, 01 Dec 2026 06:26:48 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html">The Hacker News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>WP Rocket Plugin Exploited for Unauthenticated RCE</title>
-      <link>https://secubuzz.com/news/wp-rocket-plugin-exploited-for-unauthenticated-rce-029f8586</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wp-rocket-plugin-exploited-for-unauthenticated-rce-029f8586</guid>
-      <description><![CDATA[Threat actors are actively exploiting a critical flaw in the WP Rocket caching plugin for WordPress, enabling unauthenticated remote code execution. The vulnerability, CVE-2026-125812, scores 9.8 on CVSS and affects all plugin versions before 3.24.2, allowing attackers to run arbitrary code. WP Rocket released version 3.24.2 on November 19, 2026; administrators must upgrade immediately to eliminate the risk.]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:20:22 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Attacks in 2026 left no damage</title>
-      <link>https://secubuzz.com/news/attacks-in-2026-left-no-damage-0f460102</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/attacks-in-2026-left-no-damage-0f460102</guid>
-      <description><![CDATA[In 2026, numerous application attacks, such as SQL injection and buffer overflows, were observed but did not cause system failures. The lack of observable impact highlights that many exploits fail silently, leaving performance degradations like increased error rates and latency spikes. Security teams should focus on observability metrics to detect silent failures and implement defensive controls before attacks can succeed.]]></description>
-      <pubDate>Tue, 01 Dec 2026 06:00:20 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/01/sweet-security-application-security-threats/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Raspberry Pi Drops Browsers, Daily OS Image Patches</title>
-      <link>https://secubuzz.com/news/raspberry-pi-drops-browsers-daily-os-image-patches-d87de3d5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/raspberry-pi-drops-browsers-daily-os-image-patches-d87de3d5</guid>
-      <description><![CDATA[Raspberry Pi now rebuilds its OS images daily, removing Chromium and Firefox to curb known browser vulnerabilities. The update targets the high volume of security holes that historically appear in web browsers, shrinking the attack surface for users. Users should download the latest images and avoid legacy browser packages; Raspberry Pi recommends updating to current builds to maintain security.]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:58:43 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Phishing Operator Exposed via Malware on Own Computers</title>
-      <link>https://secubuzz.com/news/phishing-operator-exposed-via-malware-on-own-compu-143166b7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/phishing-operator-exposed-via-malware-on-own-compu-143166b7</guid>
-      <description><![CDATA[A phishing operation used 818 domains to target customers of over 170 U.S. banks and credit unions, primarily regional institutions. The campaign’s infrastructure was traced to an operator whose own computers were infected with malware that harvested records, enabling attribution and evidence collection. The operator’s probable identity and supporting evidence were shared with law enforcement, facilitating potential legal action.]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:30:01 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Google Lets Users Opt-Out of AI Training, Keep History</title>
-      <link>https://secubuzz.com/news/google-lets-users-opt-out-of-ai-training-keep-hist-32fb4fe2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-lets-users-opt-out-of-ai-training-keep-hist-32fb4fe2</guid>
-      <description><![CDATA[Google introduced a setting that allows users to opt out of their data being used to train AI models while preserving search history. The setting applies to future activity in Search services, including Google Search, and does not affect existing search history data. Users can enable the opt-out through the Search Settings interface; no patch or firmware update is required.]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:27:31 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important json-glib Security Update for RHEL 9</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-json-glib-security-update-902d94b4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-json-glib-security-update-902d94b4</guid>
-      <description><![CDATA[Red Hat released an important security update for the json-glib library on Red Hat Enterprise Linux 9. The update addresses multiple vulnerabilities that could lead to memory corruption or denial of service, with CVSS scores indicating significant risk; CVE identifiers are provided in the advisory references. Users should apply the json-glib update promptly to mitigate the identified security weaknesses.]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:21:43 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104787">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Node.js 26 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-node-js-26-security-update-08b0d294</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-node-js-26-security-update-08b0d294</guid>
-      <description><![CDATA[Red Hat has issued a security update for the nodejs:26 module on RHEL 9, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS scores available via referenced CVE links, indicating moderate to high risk. Administrators should apply the nodejs:26 update promptly to eliminate the identified weaknesses and maintain system integrity.]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:16:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104733">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Grafana Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-grafana-security-update-8bdad703</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-grafana-security-update-8bdad703</guid>
-      <description><![CDATA[Red Hat released a security update for Grafana on RHEL 9, addressing several vulnerabilities. The update is rated Moderate, with CVSS scores linked to CVE references, reflecting medium risk. Users should install the Grafana update to mitigate the identified weaknesses, preserve platform stability, and ensure compliance with security best practices.]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:16:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104779">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CISA Flags Exploited Rejetto HFS Vulnerability</title>
-      <link>https://secubuzz.com/news/cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429</guid>
-      <description><![CDATA[CISA identified active exploitation of a Rejetto HTTP File Server flaw, CVE-2026-61500, targeting Check Point servers. The vulnerability arises from a cryptographically weak pseudo-random number generator, rated CVSS 9.3, enabling attackers to bypass authentication and execute arbitrary code. Red Hat and Check Point should apply the available patches and disable the vulnerable HFS service immediately.]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:10:24 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Cybersecurity Jobs Open Dec 1, 2026</title>
-      <link>https://secubuzz.com/news/cybersecurity-jobs-open-dec-1-2026-93af1b75</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cybersecurity-jobs-open-dec-1-2026-93af1b75</guid>
-      <description><![CDATA[Help Net Security posted several cybersecurity roles for December 1, 2026, including analyst and technical specialist positions. The analyst role in Ireland focuses on incident investigations, detection use-case validation, and vulnerability management oversight. The UK technical specialist position emphasizes design, review, and support of security controls across IT environments globally.]]></description>
-      <pubDate>Tue, 01 Dec 2026 05:00:38 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/01/cybersecurity-jobs-available-right-now-december-1-2026/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

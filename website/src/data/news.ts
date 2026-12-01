@@ -11,6 +11,140 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "salesforce-launches-sovereign-ai-platform-for-agen-f17e2795",
+    "title": "Salesforce Launches Sovereign AI Platform for Agencies",
+    "summary": "Salesforce launched Missionforce Foundry, a sovereign AI platform enabling agencies to build mission-ready apps and train autonomous agents with their own data. The solution keeps agencies in full control of model data, weights, and learning loops, satisfying strict compliance requirements. Salesforce recommends adopting Foundry for secure AI development, ensuring all training and deployment remain under organizational oversight.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/",
+    "publishedAt": "2026-12-01T13:36:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "salesforce-launches-sovereign-ai-platform-for-agen",
+      "article-f17e2795",
+      "f17e2795",
+      "salesforce-launches-sovereign-ai-platform-for-agen-1f27ee",
+      "salesforce-launches-sovereign-ai-platform-for-agencies"
+    ]
+  },
+  {
+    "slug": "isc-director-ullrich-to-step-down-end-2026-cccc1c9e",
+    "title": "ISC Director Ullrich to Step Down End-2026",
+    "summary": "Dr. Johannes Ullrich will step down as ISC director at the end of 2026, concluding his tenure. The ISC will release a December diary series featuring reflections from current and former handlers on its history, community, and Ullrich’s impact. These posts aim to preserve ISC heritage and guide the community through the leadership transition.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33564",
+    "publishedAt": "2026-12-01T13:13:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-director-ullrich-to-step-down-end-2026",
+      "article-cccc1c9e",
+      "cccc1c9e",
+      "isc-director-ullrich-to-step-down-end-2026-57dd81"
+    ]
+  },
+  {
+    "slug": "cisa-orders-federal-agencies-to-patch-hfs-servers-8198b44d",
+    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. The vulnerability is tracked as CVE-2026-61500.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+    "publishedAt": "2026-12-01T13:08:08.000Z",
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-orders-federal-agencies-to-patch-hfs-servers",
+      "article-8198b44d",
+      "8198b44d",
+      "cisa-orders-federal-agencies-to-patch-hfs-servers-14630f",
+      "cisa-orders-federal-agencies-to-patch-hfs-servers-by-thursda"
+    ]
+  },
+  {
+    "slug": "hackers-trick-gta-vi-players-into-installing-fake-66bdb76e",
+    "title": "Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords and Crypto Data",
+    "summary": "A fake Grand Theft Auto VI streaming app is targeting Windows users looking for a way to play Rockstar Games’ title on a PC. The app, marketed as GTA6Cloud, claims to stream the game from an Xbox or PlayStation console.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-trick-gta-vi-players/",
+    "publishedAt": "2026-12-01T13:07:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-trick-gta-vi-players-into-installing-fake",
+      "article-66bdb76e",
+      "66bdb76e",
+      "hackers-trick-gta-vi-players-into-installing-fake-3e4d3f",
+      "hackers-trick-gta-vi-players-into-installing-fake-game-app-t"
+    ]
+  },
+  {
+    "slug": "anthropic-ai-finds-potential-weakness-in-post-quan-3b6316cf",
+    "title": "Anthropic AI Finds Potential Weakness in Post-Quantum Encryption",
+    "summary": "Anthropic researchers claim that an AI model discovered a potential weakness in post-quantum encryption schemes, raising questions about future-proof cryptography. The study suggests that certain lattice-based algorithms may be vulnerable to novel quantum-aware attacks, though the practical feasibility remains unverified. Security teams should monitor emerging research and assess the resilience of their post-quantum key management before widespread deployment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
+    "publishedAt": "2026-12-01T12:51:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-ai-finds-potential-weakness-in-post-quan",
+      "article-3b6316cf",
+      "3b6316cf",
+      "anthropic-ai-finds-potential-weakness-in-post-quan-193dc5",
+      "anthropic-ai-finds-potential-weakness-in-post-quantum-encryp"
+    ]
+  },
+  {
+    "slug": "hackers-target-water-and-energy-systems-rewrite-sa-00190857",
+    "title": "Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms",
+    "summary": "Iran-linked hackers targeted internet-exposed industrial control systems at U.S. water and wastewater utilities and in the UK energy sector, moving beyond defacing operator screens to tampering with the software that keeps equipment within safe limits.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-target-water-and-energy-systems/",
+    "publishedAt": "2026-12-01T12:42:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-target-water-and-energy-systems-rewrite-sa",
+      "article-00190857",
+      "00190857",
+      "hackers-target-water-and-energy-systems-rewrite-sa-61e475",
+      "hackers-target-water-and-energy-systems-rewrite-safety-contr"
+    ]
+  },
+  {
+    "slug": "hackers-flood-hugging-face-and-github-with-5-000-f-106be401",
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "publishedAt": "2026-12-01T12:36:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-flood-hugging-face-and-github-with-5-000-f",
+      "article-106be401",
+      "106be401",
+      "hackers-flood-hugging-face-and-github-with-5-000-f-2cba78",
+      "hackers-flood-hugging-face-and-github-with-5-000-fake-game-c"
+    ]
+  },
+  {
     "slug": "bazaarvoice-breach-exposes-dm-shoppers-personal-da-08c4fa10",
     "title": "Bazaarvoice Breach Exposes dm Shoppers' Personal Data",
     "summary": "Hackers accessed Bazaarvoice, a third-party review platform, exposing personal data of dm shoppers between Oct 15 and 22 2026. The breach revealed customer identifiers, contact details, and purchase histories, potentially enabling targeted phishing or identity theft. Bazaarvoice has issued a notice and recommends affected users review account activity, while dm advises customers to monitor for suspicious activity.",
@@ -63,6 +197,27 @@ export const news: NewsBrief[] = [
       "article-f2d0f1c5",
       "f2d0f1c5",
       "red-hat-issues-oci-seccomp-bpf-hook-update-2ee2d5"
+    ]
+  },
+  {
+    "slug": "docker-sandboxes-flaw-could-let-malicious-ai-agent-49d71897",
+    "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys",
+    "summary": "Docker fixed a flaw in Docker Sandboxes that could let a malicious third-party AI agent kit steal a developer’s Anthropic API key for Claude, OpenAI API key, or GitHub token. The flaw, tracked as CVE-2026-136998, allowed a kit update to reuse an earlier credential approval without asking the developer again.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/",
+    "publishedAt": "2026-12-01T12:09:13.000Z",
+    "cves": [
+      "CVE-2026-136998"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "docker-sandboxes-flaw-could-let-malicious-ai-agent",
+      "article-49d71897",
+      "49d71897",
+      "docker-sandboxes-flaw-could-let-malicious-ai-agent-3fafb5",
+      "docker-sandboxes-flaw-could-let-malicious-ai-agents-steal-op"
     ]
   },
   {
@@ -500,6 +655,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-105858-important-json-glib-security-upda-69fa734e",
+    "title": "RHSA-2026:105858: Important: json-glib security update",
+    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105858",
+    "publishedAt": "2026-12-01T08:58:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105858-important-json-glib-security-upda",
+      "article-69fa734e",
+      "69fa734e",
+      "rhsa-2026-105858-important-json-glib-security-upda-2ee2d2",
+      "rhsa-2026-105858-important-json-glib-security-update"
+    ]
+  },
+  {
     "slug": "fbi-initiates-90-day-countershift-campaign-against-5fecd750",
     "title": "FBI Initiates 90-Day Countershift Campaign Against AI Cyberattacks",
     "summary": "The FBI launched Countershift, a 90-day campaign targeting AI-driven cyberattacks, credential theft, and identity fraud across businesses, utilities, and local governments. The initiative tackles the rapid rise of AI-assisted phishing and credential harvesting that exploit social engineering and automated credential stuffing. Organizations should adopt the campaign’s guidance, including multi-factor authentication, AI-based threat detection, and rapid incident response planning.",
@@ -628,6 +802,24 @@ export const news: NewsBrief[] = [
       "article-ae4dc523",
       "ae4dc523",
       "rhsa-2026-105855-important-libgsf-security-update-2ee2d2"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-edk2-firmware-update-349fed17",
+    "title": "Red Hat Issues Critical edk2 Firmware Update",
+    "summary": "Red Hat released a critical update for the UEFI firmware component edk2 on RHEL 8, fixing multiple high-impact vulnerabilities. The fix addresses several CVE-identified flaws, each rated with a CVSS base score indicating potential remote code execution or privilege escalation. Red Hat urges immediate application of RHSA-2026:105069 and verification of CVSS scores in the advisory references to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105069",
+    "publishedAt": "2026-12-01T08:10:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-edk2-firmware-update",
+      "article-349fed17",
+      "349fed17",
+      "red-hat-issues-critical-edk2-firmware-update-2ee2b4"
     ]
   },
   {
@@ -1130,6 +1322,43 @@ export const news: NewsBrief[] = [
       "2e9982f6",
       "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
       "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104745-important-fltk-security-update-f82f2b8b",
+    "title": "RHSA-2026:104745: Important: fltk security update",
+    "summary": "An update for fltk is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104745",
+    "publishedAt": "2026-12-01T02:35:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104745-important-fltk-security-update",
+      "article-f82f2b8b",
+      "f82f2b8b",
+      "rhsa-2026-104745-important-fltk-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104760-important-mariadb-10-11-security-3ffcb5a7",
+    "title": "RHSA-2026:104760: Important: mariadb:10.11 security update",
+    "summary": "An update for the mariadb:10.11 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104760",
+    "publishedAt": "2026-12-01T02:34:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104760-important-mariadb-10-11-security",
+      "article-3ffcb5a7",
+      "3ffcb5a7",
+      "rhsa-2026-104760-important-mariadb-10-11-security-2ee25a",
+      "rhsa-2026-104760-important-mariadb-10-11-security-update"
     ]
   },
   {
@@ -9219,239 +9448,6 @@ export const news: NewsBrief[] = [
       "28b80aed",
       "hackers-exploit-critical-hex-pm-vulnerability-to-e-666ec5",
       "hackers-exploit-critical-hex-pm-vulnerability-to-execute-com"
-    ]
-  },
-  {
-    "slug": "latin-america-faces-industrial-cyberattacks-11344ec4",
-    "title": "Latin America Faces Industrial Cyberattacks",
-    "summary": "Cyberattacks targeting ports, pipelines, and manufacturing facilities have increased across Latin America, affecting critical infrastructure. Attackers exploit known vulnerabilities in industrial control systems, leveraging remote code execution and credential theft to disrupt operations. Operators should apply vendor patches, enforce network segmentation, and monitor for anomalous traffic to mitigate future incidents.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-    "publishedAt": "2026-11-25T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "latin-america-faces-industrial-cyberattacks",
-      "article-11344ec4",
-      "11344ec4",
-      "latin-america-faces-industrial-cyberattacks-dcc81d"
-    ]
-  },
-  {
-    "slug": "cloudflare-adds-ai-agent-search-toggle-67f13254",
-    "title": "Cloudflare Adds AI Agent Search Toggle",
-    "summary": "Cloudflare introduces a toggle that makes sites searchable by AI agents, adding automatic content indexing and a discoverable search API. The feature also supports native HTTP QUERY support, allowing agents to retrieve structured data directly from web pages. Deploying the toggle requires no code changes, but operators should review privacy settings to prevent sensitive content exposure to AI agents.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/search-for-agents/",
-    "publishedAt": "2026-11-25T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-adds-ai-agent-search-toggle",
-      "article-67f13254",
-      "67f13254",
-      "cloudflare-adds-ai-agent-search-toggle-202fb7"
-    ]
-  },
-  {
-    "slug": "usn-9196-1-expat-vulnerabilities-552ff82a",
-    "title": "USN-9196-1: Expat vulnerabilities",
-    "summary": "This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-102633) It was discovered that Expat did not properly validate buffer lengths under certain circumstances, leading to a heap buffer over-read. This update also changes xmlwf to create these output files with 0600 permissions. (CVE-2026-128241) It was discovered that Expat could split UTF-16 surrogate pairs when converting UTF-16 input in non-native byte order.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9196-1",
-    "publishedAt": "2026-11-25T13:48:17.000Z",
-    "cves": [
-      "CVE-2026-102633",
-      "CVE-2026-128241",
-      "CVE-2026-93990",
-      "CVE-2026-77214",
-      "CVE-2026-115506",
-      "CVE-2026-113351",
-      "CVE-2026-118370",
-      "CVE-2026-117610",
-      "CVE-2026-124317",
-      "CVE-2026-134703"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9196-1-expat-vulnerabilities",
-      "article-552ff82a",
-      "552ff82a",
-      "usn-9196-1-expat-vulnerabilities-7e7776"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103496-important-grafana-security-update-ed28371c",
-    "title": "RHSA-2026:103496: Important: grafana security update",
-    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103496",
-    "publishedAt": "2026-11-25T13:42:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103496-important-grafana-security-update",
-      "article-ed28371c",
-      "ed28371c",
-      "rhsa-2026-103496-important-grafana-security-update-2ee1db"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103500-important-raptor2-security-update-643fa3da",
-    "title": "RHSA-2026:103500: Important: raptor2 security update",
-    "summary": "An update for raptor2 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103500",
-    "publishedAt": "2026-11-25T13:41:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103500-important-raptor2-security-update",
-      "article-643fa3da",
-      "643fa3da",
-      "rhsa-2026-103500-important-raptor2-security-update-2ee1dd"
-    ]
-  },
-  {
-    "slug": "fincen-disconnected-systems-after-cyber-incident-6c23fabf",
-    "title": "FinCEN Disconnected Systems After Cyber Incident",
-    "summary": "FinCEN experienced a cyber incident that caused system disconnections, disrupting filers. The root cause remains under investigation, with no public details on exploitation or vulnerability. FinCEN extended deadlines for affected filers and is conducting a full investigation, urging stakeholders to monitor updates. The incident has prompted a review of security controls and incident response procedures.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
-    "publishedAt": "2026-11-25T13:39:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fincen-disconnected-systems-after-cyber-incident",
-      "article-6c23fabf",
-      "6c23fabf",
-      "fincen-disconnected-systems-after-cyber-incident-15ecf3"
-    ]
-  },
-  {
-    "slug": "drupal-installer-exploit-cve-2026-132165-active-92cc0291",
-    "title": "Drupal Installer Exploit CVE-2026-132165 Active",
-    "summary": "Attackers exploit CVE-2026-132165 to take over unpatched Drupal sites without authentication. The flaw allows remote code execution via the installer, rated CVSS 9.8, and is actively used in the wild since November 19, affecting government, university, media, and enterprise sites. Drupal releases patch 10.0.12; administrators should update immediately or disable the installer to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/25/drupal-installer-rce-cve-2026-132165-exploited/",
-    "publishedAt": "2026-11-25T13:37:28.000Z",
-    "cves": [
-      "CVE-2026-132165"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-installer-exploit-cve-2026-132165-active",
-      "article-92cc0291",
-      "92cc0291",
-      "drupal-installer-exploit-cve-2026-132165-active-9ee127"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103494-important-kernel-security-bug-fix-902e912e",
-    "title": "RHSA-2026:103494: Important: kernel security, bug fix, and enhancement update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103494",
-    "publishedAt": "2026-11-25T13:31:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103494-important-kernel-security-bug-fix",
-      "article-902e912e",
-      "902e912e",
-      "rhsa-2026-103494-important-kernel-security-bug-fix-2ee1db",
-      "rhsa-2026-103494-important-kernel-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "ciso-matt-martin-discusses-budget-free-security-pr-5c5b28d7",
-    "title": "CISO Matt Martin Discusses Budget-Free Security Program",
-    "summary": "Matt Martin, CISO at Western Carolina University, outlines strategies for building a security program without a large budget. He emphasizes leveraging open-source tools, prioritizing risk-based controls, and fostering a security-aware culture to compensate for limited resources. The article offers actionable guidance for small institutions seeking to strengthen defenses while maintaining fiscal discipline.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/ground-truth-ciso-matt-martin-on-building-a-real-security-program-without-an-enterprise-budget/",
-    "publishedAt": "2026-11-25T13:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ciso-matt-martin-discusses-budget-free-security-pr",
-      "article-5c5b28d7",
-      "5c5b28d7",
-      "ciso-matt-martin-discusses-budget-free-security-pr-4630eb",
-      "ciso-matt-martin-discusses-budget-free-security-program"
-    ]
-  },
-  {
-    "slug": "ransomware-attack-disrupts-guadeloupe-hospital-ope-026b05b4",
-    "title": "Ransomware Attack Disrupts Guadeloupe Hospital Operations",
-    "summary": "A suspected ransomware attack disrupted the University Hospital of Guadeloupe’s systems, forcing doctors to postpone surgeries and suspend cancer treatments. The malware was delivered via a phishing vector, encrypting patient data and disabling critical medical software. Investigators urge immediate isolation of affected servers, restoration from backups, and application of vendor security updates to prevent recurrence.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
-    "publishedAt": "2026-11-25T13:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ransomware-attack-disrupts-guadeloupe-hospital-ope",
-      "article-026b05b4",
-      "026b05b4",
-      "ransomware-attack-disrupts-guadeloupe-hospital-ope-77a600",
-      "ransomware-attack-disrupts-guadeloupe-hospital-operations"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103505-important-rsync-security-bug-fix-c1c1f48c",
-    "title": "RHSA-2026:103505: Important: rsync security, bug fix, and enhancement update",
-    "summary": "An update for rsync is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103505",
-    "publishedAt": "2026-11-25T13:28:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103505-important-rsync-security-bug-fix",
-      "article-c1c1f48c",
-      "c1c1f48c",
-      "rhsa-2026-103505-important-rsync-security-bug-fix-2ee1dd",
-      "rhsa-2026-103505-important-rsync-security-bug-fix-and-enhanc"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103499-moderate-grafana-security-update-b5387553",
-    "title": "RHSA-2026:103499: Moderate: grafana security update",
-    "summary": "An update for grafana is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103499",
-    "publishedAt": "2026-11-25T13:23:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103499-moderate-grafana-security-update",
-      "article-b5387553",
-      "b5387553",
-      "rhsa-2026-103499-moderate-grafana-security-update-2ee1db"
     ]
   }
 ];
