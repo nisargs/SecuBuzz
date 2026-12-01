@@ -1,5 +1,74 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-4whp-jx7j-xvrm",
+    "cveID": "GHSA-4whp-jx7j-xvrm",
+    "slug": "ghsa-4whp-jx7j-xvrm",
+    "vendor": "Go",
+    "product": "hugo · gohugoio",
+    "name": "Hugo highlight wrapperClass option allows stored cross-site scripting",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 4.6,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "The wrapperClass option of the built-in highlight shortcode (and the transform.Highlight template function) was written unescaped into the wrapping , allowing a content author to inject arbitrary HTML/JavaScript into the rendered page.",
+    "requiredAction": "Upgrade hugo · gohugoio to version 0.170.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4whp-jx7j-xvrm"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-r48v-r4vw-h9v8",
+    "cveID": "GHSA-r48v-r4vw-h9v8",
+    "slug": "ghsa-r48v-r4vw-h9v8",
+    "vendor": "Go",
+    "product": "hugo · gohugoio",
+    "name": "Hugo: Build-host file disclosure through path traversal in vendored module metadata",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 6.7,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "A theme or module can ship a _vendor/modules.txt with an import path containing .. segments. Hugo used this path as the module's root directory without checking that it stays inside _vendor, so a malicious theme can make Hugo treat any directory on the build host (up to /) as its module root and read files from it.",
+    "requiredAction": "Upgrade hugo · gohugoio to version 0.170.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r48v-r4vw-h9v8"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-cx3c-rmcx-ff35",
+    "cveID": "GHSA-cx3c-rmcx-ff35",
+    "slug": "ghsa-cx3c-rmcx-ff35",
+    "vendor": "Go",
+    "product": "go.opentelemetry.io/collector/exporter/exporterhelper",
+    "name": "OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-172",
+    "ransomware": false,
+    "description": "The exporter queue-batching code builds its per-tenant partition key without clear boundaries between values. Two different sets of client metadata can therefore produce the same key. Their telemetry is then batched together and exported under the first request's metadata. This can misattribute telemetry data across tenants.",
+    "requiredAction": "Upgrade go.opentelemetry.io/collector/exporter/exporterhelper to version 0.164.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cx3c-rmcx-ff35"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-137196",
     "cveID": "CVE-2026-137196",
     "slug": "cve-2026-137196",
@@ -1248,87 +1317,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69177"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-68539",
-    "cveID": "CVE-2026-68539",
-    "slug": "cve-2026-68539",
-    "vendor": "Rust (Cargo)",
-    "product": "fulgur",
-    "name": "fulgur allows Unbounded string-set value accumulation causes memory/CPU exhaustion (denial of service)",
-    "dateAdded": "2026-11-25",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "fulgur converts untrusted HTML/CSS into PDF, commonly on a server that processes input supplied by many tenants. In versions from 0.4.4 up to (but not including) the patched release, the CSS string-set named-string values resolved from a document were accumulated per element with no memory budget, letting a small crafted document amplify into large retained memory (and the CPU to copy it) — a...",
-    "requiredAction": "Upgrade fulgur to version 0.28.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vw2v-g4x7-xcqg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68539"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-65971",
-    "cveID": "CVE-2026-65971",
-    "slug": "cve-2026-65971",
-    "vendor": "Composer",
-    "product": "power-components/livewire-powergrid",
-    "name": "livewire-powergrid: SQL injection via sortDirection in naturalSort queries",
-    "dateAdded": "2026-11-25",
-    "dueDate": "",
-    "cvss": 7.6,
-    "severity": "High",
-    "cwe": "CWE-89",
-    "ransomware": false,
-    "description": "The public Livewire property sortDirection is interpolated verbatim into a raw SQL ORDER BY clause and is not restricted to asc/desc, allowing arbitrary SQL injection through POST /livewire/update.",
-    "requiredAction": "Upgrade power-components/livewire-powergrid to version 6.10.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7fgc-3h6c-698r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65971"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-65973",
-    "cveID": "CVE-2026-65973",
-    "slug": "cve-2026-65973",
-    "vendor": "Composer",
-    "product": "petebishwhip/laradocs",
-    "name": "laradocs  Command injection via unescaped Node.js binary path in KaTeX SSR",
-    "dateAdded": "2026-11-25",
-    "dueDate": "",
-    "cvss": 6.4,
-    "severity": "Medium",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "Local command injection (CWE-78) in server-side KaTeX rendering via an unescaped Node.js binary path in a proc_open() command string.",
-    "requiredAction": "Upgrade petebishwhip/laradocs to version 1.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h746-qpxh-ph7g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65973"
       }
     ],
     "source": "GITHUB"

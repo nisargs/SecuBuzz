@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "anthropic-adds-claude-security-scans-to-github-prs-2d6d0a01",
+    "title": "Anthropic Adds Claude Security Scans to GitHub PRs",
+    "summary": "Anthropic expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before merge. The GitHub Actions integration reviews proposed code changes, posts findings with fixes, and can block merges when severity thresholds are met. Developers can use the tool to detect issues early, but no patch or vulnerability is disclosed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/claude-security-scans-to-github/",
+    "publishedAt": "2026-12-01T01:57:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-adds-claude-security-scans-to-github-prs",
+      "article-2d6d0a01",
+      "2d6d0a01",
+      "anthropic-adds-claude-security-scans-to-github-prs-4adebe"
+    ]
+  },
+  {
     "slug": "rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3",
     "title": "RHSA-2026:104736: Moderate: python3.9 security update",
     "summary": "An update for python3.9 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -45,6 +63,108 @@ export const news: NewsBrief[] = [
       "article-156dd0b2",
       "156dd0b2",
       "rhsa-2026-104781-important-frr-security-update-2ee25a"
+    ]
+  },
+  {
+    "slug": "post-quantum-cryptography-remains-secure-970fa084",
+    "title": "Post-Quantum Cryptography Remains Secure",
+    "summary": "Anthropic researchers released proofs that lattice-based post-quantum schemes resist attacks even with future quantum computers. The study shows quantum resources required far exceed practical limits, with runtimes longer than the universe’s age, confirming current encrypted data remains safe. Practitioners should adopt post-quantum algorithms in long-term roadmaps, though no immediate action is necessary.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "publishedAt": "2026-12-01T01:04:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "post-quantum-cryptography-remains-secure",
+      "article-970fa084",
+      "970fa084",
+      "post-quantum-cryptography-remains-secure-3d6ffe"
+    ]
+  },
+  {
+    "slug": "gnu-c-library-iconv-denial-of-service-vulnerabilit-acc557a2",
+    "title": "GNU C Library iconv Denial-of-Service Vulnerability",
+    "summary": "A flaw in GNU C Library’s iconv function on Ubuntu 14.04-20.04 lets attackers trigger a denial of service. The bug, CVE-2026-4046, mishandles IBM character sets, potentially exhausting resources but not enabling code execution. Ubuntu’s USN-8611-2 patch addresses the issue across all supported releases; apply it promptly to prevent service disruption.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-8611-2",
+    "publishedAt": "2026-12-01T00:49:23.000Z",
+    "cves": [
+      "CVE-2026-4046"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "gnu-c-library-iconv-denial-of-service-vulnerabilit",
+      "article-acc557a2",
+      "acc557a2",
+      "gnu-c-library-iconv-denial-of-service-vulnerabilit-7fe98f",
+      "gnu-c-library-iconv-denial-of-service-vulnerability"
+    ]
+  },
+  {
+    "slug": "openrazer-driver-buffer-overflows-expose-privilege-4e266de2",
+    "title": "OpenRazer Driver Buffer Overflows Expose Privilege Escalation",
+    "summary": "OpenRazer drivers for keyboards, mice, and accessories on Ubuntu 20.04 and 22.04 LTS have buffer overflow flaws that let attackers read stack addresses. The flaws (CVE-2022-23467, CVE-2022-29021-23) stem from improper USB data size validation, enabling denial of service or privilege escalation. Canonical and Red Hat released patches; users should update OpenRazer to the latest package.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9283-1",
+    "publishedAt": "2026-12-01T00:36:46.000Z",
+    "cves": [
+      "CVE-2022-23467",
+      "CVE-2022-29021"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "openrazer-driver-buffer-overflows-expose-privilege",
+      "article-4e266de2",
+      "4e266de2",
+      "openrazer-driver-buffer-overflows-expose-privilege-7e69de",
+      "openrazer-driver-buffer-overflows-expose-privilege-escalatio"
+    ]
+  },
+  {
+    "slug": "mbed-tls-cves-cause-buffer-overflows-and-key-expos-f78a10ac",
+    "title": "Mbed TLS CVEs Cause Buffer Overflows and Key Exposure",
+    "summary": "Ubuntu 22.04 LTS users face Mbed TLS flaws CVE-2022-35409, CVE-2022-46392, and a DTLS ID overflow that can cause crashes, data exposure, or RSA key leakage. They arise from improper ClientHello handling, weak RSA key protection, and unchecked DTLS IDs, each with moderate-to-high CVSS. Ubuntu released patched Mbed TLS packages; administrators should update immediately to mitigate over-read, overflow, and side-channel risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9281-1",
+    "publishedAt": "2026-12-01T00:36:34.000Z",
+    "cves": [
+      "CVE-2022-35409",
+      "CVE-2022-46392"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mbed-tls-cves-cause-buffer-overflows-and-key-expos",
+      "article-f78a10ac",
+      "f78a10ac",
+      "mbed-tls-cves-cause-buffer-overflows-and-key-expos-7e69e5",
+      "mbed-tls-cves-cause-buffer-overflows-and-key-exposure"
+    ]
+  },
+  {
+    "slug": "mat2-path-validation-flaw-enables-sensitive-data-e-379ae514",
+    "title": "mat2 Path Validation Flaw Enables Sensitive Data Exposure",
+    "summary": "Ubuntu 22.04 users face a flaw in the mat2 library that fails to validate file paths during ZIP archive cleaning, potentially allowing path traversal. An attacker could craft a malicious archive to trick the system into accessing sensitive files, leading to possible data exposure. Ubuntu has released a patched mat2 package; administrators should update immediately to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9280-1",
+    "publishedAt": "2026-12-01T00:36:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mat2-path-validation-flaw-enables-sensitive-data-e",
+      "article-379ae514",
+      "379ae514",
+      "mat2-path-validation-flaw-enables-sensitive-data-e-7e69e9",
+      "mat2-path-validation-flaw-enables-sensitive-data-exposure"
     ]
   },
   {
@@ -266,6 +386,60 @@ export const news: NewsBrief[] = [
       "article-60d76ebf",
       "60d76ebf",
       "arctic-wolf-itdr-enhances-identity-threat-response-649397"
+    ]
+  },
+  {
+    "slug": "android-fraud-toolkit-targets-182-banks-2156d6a2",
+    "title": "Android Fraud Toolkit Targets 182 Banks",
+    "summary": "Godfather Tech released an Android malware toolkit that targets 182 banks by leveraging AI to evaluate victims' financial profiles. The tool collects banking credentials and transaction data, enabling fraudsters to siphon funds without triggering typical security alerts. Security teams should enforce app vetting, monitor anomalous banking app behavior, and apply the latest Android security patches to mitigate exploitation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+    "publishedAt": "2026-11-30T22:09:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-fraud-toolkit-targets-182-banks",
+      "article-2156d6a2",
+      "2156d6a2",
+      "android-fraud-toolkit-targets-182-banks-17c821"
+    ]
+  },
+  {
+    "slug": "libmodulemd-vulnerability-affects-rhel-8-a41388bd",
+    "title": "libmodulemd Vulnerability Affects RHEL 8",
+    "summary": "Red Enterprise Linux 8 users encounter a security flaw in the libmodulemd library that could allow unauthorized manipulation of module metadata. The advisory rates the issue as Moderate and provides a CVSS base score in its references, suggesting a moderate impact. A patched libmodulemd package is now available; administrators should update to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104763",
+    "publishedAt": "2026-11-30T22:04:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "libmodulemd-vulnerability-affects-rhel-8",
+      "article-a41388bd",
+      "a41388bd",
+      "libmodulemd-vulnerability-affects-rhel-8-2ee25a"
+    ]
+  },
+  {
+    "slug": "crun-runtime-vulnerability-affects-rhel-9-4-sap-a0583d81",
+    "title": "Crun Runtime Vulnerability Affects RHEL 9.4 SAP",
+    "summary": "Red Enterprise Linux 9.4 Update Services for SAP Solutions users face a security flaw in the crun container runtime that could enable privilege escalation. Red Hat rates it Important and lists a CVSS base score, indicating moderate to high impact. A patched crun version is now available; administrators should apply the update immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104718",
+    "publishedAt": "2026-11-30T22:03:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crun-runtime-vulnerability-affects-rhel-9-4-sap",
+      "article-a0583d81",
+      "a0583d81",
+      "crun-runtime-vulnerability-affects-rhel-9-4-sap-2ee259"
     ]
   },
   {
@@ -9374,172 +9548,6 @@ export const news: NewsBrief[] = [
       "7e51e9f4",
       "red-hat-issues-important-grafana-pcp-security-upda-2ee1d3",
       "red-hat-issues-important-grafana-pcp-security-update"
-    ]
-  },
-  {
-    "slug": "pan-alto-issues-precautionary-fixes-for-oss-cves-460f4aba",
-    "title": "Pan-Alto Issues Precautionary Fixes for OSS CVEs",
-    "summary": "Palo Alto Networks released PAN-SA-2026-0005, announcing precautionary fixes for non-exploitable open-source software CVEs in PAN-OS. The advisory does not provide CVE identifiers or exploit details, and it is classified as informational. Users should apply the latest PAN-OS update to incorporate the fixes, with no additional workarounds needed to maintain security posture.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/PAN-SA-2026-0005",
-    "publishedAt": "2026-11-24T19:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pan-alto-issues-precautionary-fixes-for-oss-cves",
-      "article-460f4aba",
-      "460f4aba",
-      "pan-alto-issues-precautionary-fixes-for-oss-cves-101918"
-    ]
-  },
-  {
-    "slug": "turnitin-reports-unauthorized-activity-on-customer-09876e6f",
-    "title": "Turnitin Reports Unauthorized Activity on Customer Systems",
-    "summary": "Turnitin announced that it detected unauthorized activity involving certain customer-facing systems, according to a statement from CEO Chris Caren. The company did not disclose specific details or evidence of data compromise, but the incident indicates potential exploitation of exposed interfaces. Turnitin urged customers to review access controls, monitor logs, and apply any available security updates to mitigate the threat.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-    "publishedAt": "2026-11-24T18:59:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "turnitin-reports-unauthorized-activity-on-customer",
-      "article-09876e6f",
-      "09876e6f",
-      "turnitin-reports-unauthorized-activity-on-customer-2283e3",
-      "turnitin-reports-unauthorized-activity-on-customer-systems"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-low-impact-dhcp-update-e6090222",
-    "title": "Red Hat Issues Low-Impact DHCP Update",
-    "summary": "Red Hat released a low-impact DHCP security update for Enterprise Linux 9, fixing a flaw that could allow unauthorized lease manipulation. The vulnerability, rated CVSS low, does not require authentication and could disrupt network services by altering DHCP assignments. Administrators should apply the patch via standard update channels to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "LOW",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103290",
-    "publishedAt": "2026-11-24T18:58:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-low-impact-dhcp-update",
-      "article-e6090222",
-      "e6090222",
-      "red-hat-issues-low-impact-dhcp-update-2ee1d3"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-grafana-pcp-update-0163b84d",
-    "title": "Red Hat Issues Important Grafana-PCP Update",
-    "summary": "Red Hat issued an important update for grafana-pcp on Enterprise Linux 9.4 for SAP, fixing a flaw that could allow unauthorized data manipulation. The vulnerability, rated CVSS high, does not require authentication and could enable attackers to read or alter Grafana dashboards, exposing sensitive metrics. Apply the patch through standard update channels to secure Grafana deployments.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103291",
-    "publishedAt": "2026-11-24T18:49:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-grafana-pcp-update",
-      "article-0163b84d",
-      "0163b84d",
-      "red-hat-issues-important-grafana-pcp-update-2ee1d3"
-    ]
-  },
-  {
-    "slug": "cve-2026-134066-query-injection-via-schema-derived-19cdd93a",
-    "title": "CVE-2026-134066 - Query injection via schema-derived identifiers in Graph Explorer",
-    "summary": "Bulletin ID: 2026-199-AWS Publication Date: 11/24/2026 10:30 AM PST Description: Graph Explorer is an open-source tool for browsing and searching graph data, which customers self-host against Amazon Neptune or other graph databases. We identified CVE-2026-134066, an issue in the query construction of Graph Explorer before version 3.2.1.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-199-aws/",
-    "publishedAt": "2026-11-24T18:44:47.000Z",
-    "cves": [
-      "CVE-2026-134066"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-134066-query-injection-via-schema-derived",
-      "article-19cdd93a",
-      "19cdd93a",
-      "cve-2026-134066-query-injection-via-schema-derived-2d6424",
-      "cve-2026-134066-query-injection-via-schema-derived-identifie"
-    ]
-  },
-  {
-    "slug": "vmware-vcenter-vulnerabilities-require-patch-ec14cfd4",
-    "title": "VMware vCenter Vulnerabilities Require Patch",
-    "summary": "VMware vCenter and Cloud Foundation versions before 9.1.2 and 9.0.2 contain vulnerabilities that could enable remote code execution. The advisory, issued by the Canadian Centre for Cyber Security, references a CVSS base score but does not provide a CVE identifier, indicating moderate risk. VMware has released patches for affected products; administrators should apply the updates promptly to prevent potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203",
-    "publishedAt": "2026-11-24T18:43:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vmware-vcenter-vulnerabilities-require-patch",
-      "article-ec14cfd4",
-      "ec14cfd4",
-      "vmware-vcenter-vulnerabilities-require-patch-7852ff"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-grafana-pcp-security-patch-65b9c955",
-    "title": "Red Hat Issues grafana-pcp Security Patch",
-    "summary": "An update for grafana-pcp on Red Hat Enterprise Linux 9.2 for SAP Solutions addresses multiple security vulnerabilities. The vulnerabilities, referenced by CVE identifiers, have CVSS scores indicating significant risk, though no active exploitation has been reported. Red Hat advises applying the update promptly to prevent potential authentication bypass or privilege escalation attacks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103289",
-    "publishedAt": "2026-11-24T18:38:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-grafana-pcp-security-patch",
-      "article-65b9c955",
-      "65b9c955",
-      "red-hat-issues-grafana-pcp-security-patch-2ee1d3"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-mariadb-10-11-security-update-8c63d656",
-    "title": "Red Hat Issues MariaDB 10.11 Security Update",
-    "summary": "An update for MariaDB 10.11 on Red Hat Enterprise Linux 10 addresses multiple security vulnerabilities. The vulnerabilities, identified by CVE references, carry a CVSS base score indicating significant risk, but no active exploitation reported. Red Hat recommends applying the update immediately to mitigate potential exploitation of authentication bypass or privilege escalation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103237",
-    "publishedAt": "2026-11-24T18:37:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-mariadb-10-11-security-update",
-      "article-8c63d656",
-      "8c63d656",
-      "red-hat-issues-mariadb-10-11-security-update-2ee1d2"
-    ]
-  },
-  {
-    "slug": "chrome-early-stable-update-released-for-desktop-03c1f428",
-    "title": "Chrome Early Stable Update Released for Desktop",
-    "summary": "Google Chrome released an early stable update (version 159.0.8154.33/34) for Windows and Mac desktop clients. The update includes minor bug fixes and performance improvements, with no publicly disclosed security flaws or CVEs. Users should install the update via the Chrome browser's auto-update mechanism or manually download the installer to maintain up-to-date security posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/11/early-stable-update-for-desktop_027920431.html",
-    "publishedAt": "2026-11-24T18:36:59.123Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-early-stable-update-released-for-desktop",
-      "article-03c1f428",
-      "03c1f428",
-      "chrome-early-stable-update-released-for-desktop-223215"
     ]
   }
 ];

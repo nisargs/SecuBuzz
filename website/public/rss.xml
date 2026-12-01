@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:46:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:29:06 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic Adds Claude Security Scans to GitHub PRs</title>
+      <link>https://secubuzz.com/news/anthropic-adds-claude-security-scans-to-github-prs-2d6d0a01</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-adds-claude-security-scans-to-github-prs-2d6d0a01</guid>
+      <description><![CDATA[Anthropic expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before merge. The GitHub Actions integration reviews proposed code changes, posts findings with fixes, and can block merges when severity thresholds are met. Developers can use the tool to detect issues early, but no patch or vulnerability is disclosed.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:57:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/claude-security-scans-to-github/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:104736: Moderate: python3.9 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3</link>
@@ -23,6 +32,51 @@
       <description><![CDATA[An update for frr is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Tue, 01 Dec 2026 01:36:42 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104781">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Post-Quantum Cryptography Remains Secure</title>
+      <link>https://secubuzz.com/news/post-quantum-cryptography-remains-secure-970fa084</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/post-quantum-cryptography-remains-secure-970fa084</guid>
+      <description><![CDATA[Anthropic researchers released proofs that lattice-based post-quantum schemes resist attacks even with future quantum computers. The study shows quantum resources required far exceed practical limits, with runtimes longer than the universe’s age, confirming current encrypted data remains safe. Practitioners should adopt post-quantum algorithms in long-term roadmaps, though no immediate action is necessary.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:04:14 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/pq-is-still-safe/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>GNU C Library iconv Denial-of-Service Vulnerability</title>
+      <link>https://secubuzz.com/news/gnu-c-library-iconv-denial-of-service-vulnerabilit-acc557a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gnu-c-library-iconv-denial-of-service-vulnerabilit-acc557a2</guid>
+      <description><![CDATA[A flaw in GNU C Library’s iconv function on Ubuntu 14.04-20.04 lets attackers trigger a denial of service. The bug, CVE-2026-4046, mishandles IBM character sets, potentially exhausting resources but not enabling code execution. Ubuntu’s USN-8611-2 patch addresses the issue across all supported releases; apply it promptly to prevent service disruption.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:49:23 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-8611-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>OpenRazer Driver Buffer Overflows Expose Privilege Escalation</title>
+      <link>https://secubuzz.com/news/openrazer-driver-buffer-overflows-expose-privilege-4e266de2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openrazer-driver-buffer-overflows-expose-privilege-4e266de2</guid>
+      <description><![CDATA[OpenRazer drivers for keyboards, mice, and accessories on Ubuntu 20.04 and 22.04 LTS have buffer overflow flaws that let attackers read stack addresses. The flaws (CVE-2022-23467, CVE-2022-29021-23) stem from improper USB data size validation, enabling denial of service or privilege escalation. Canonical and Red Hat released patches; users should update OpenRazer to the latest package.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:36:46 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9283-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Mbed TLS CVEs Cause Buffer Overflows and Key Exposure</title>
+      <link>https://secubuzz.com/news/mbed-tls-cves-cause-buffer-overflows-and-key-expos-f78a10ac</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mbed-tls-cves-cause-buffer-overflows-and-key-expos-f78a10ac</guid>
+      <description><![CDATA[Ubuntu 22.04 LTS users face Mbed TLS flaws CVE-2022-35409, CVE-2022-46392, and a DTLS ID overflow that can cause crashes, data exposure, or RSA key leakage. They arise from improper ClientHello handling, weak RSA key protection, and unchecked DTLS IDs, each with moderate-to-high CVSS. Ubuntu released patched Mbed TLS packages; administrators should update immediately to mitigate over-read, overflow, and side-channel risks.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:36:34 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9281-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>mat2 Path Validation Flaw Enables Sensitive Data Exposure</title>
+      <link>https://secubuzz.com/news/mat2-path-validation-flaw-enables-sensitive-data-e-379ae514</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mat2-path-validation-flaw-enables-sensitive-data-e-379ae514</guid>
+      <description><![CDATA[Ubuntu 22.04 users face a flaw in the mat2 library that fails to validate file paths during ZIP archive cleaning, potentially allowing path traversal. An attacker could craft a malicious archive to trick the system into accessing sensitive files, leading to possible data exposure. Ubuntu has released a patched mat2 package; administrators should update immediately to prevent exploitation.]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:36:03 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9280-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -132,6 +186,33 @@
       <pubDate>Mon, 30 Nov 2026 22:25:34 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/datasheet/identity-threat-detection-and-response-itdr/">Arctic Wolf</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Android Fraud Toolkit Targets 182 Banks</title>
+      <link>https://secubuzz.com/news/android-fraud-toolkit-targets-182-banks-2156d6a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/android-fraud-toolkit-targets-182-banks-2156d6a2</guid>
+      <description><![CDATA[Godfather Tech released an Android malware toolkit that targets 182 banks by leveraging AI to evaluate victims' financial profiles. The tool collects banking credentials and transaction data, enabling fraudsters to siphon funds without triggering typical security alerts. Security teams should enforce app vetting, monitor anomalous banking app behavior, and apply the latest Android security patches to mitigate exploitation.]]></description>
+      <pubDate>Mon, 30 Nov 2026 22:09:52 GMT</pubDate>
+      <source url="https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>libmodulemd Vulnerability Affects RHEL 8</title>
+      <link>https://secubuzz.com/news/libmodulemd-vulnerability-affects-rhel-8-a41388bd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/libmodulemd-vulnerability-affects-rhel-8-a41388bd</guid>
+      <description><![CDATA[Red Enterprise Linux 8 users encounter a security flaw in the libmodulemd library that could allow unauthorized manipulation of module metadata. The advisory rates the issue as Moderate and provides a CVSS base score in its references, suggesting a moderate impact. A patched libmodulemd package is now available; administrators should update to mitigate the vulnerability.]]></description>
+      <pubDate>Mon, 30 Nov 2026 22:04:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104763">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Crun Runtime Vulnerability Affects RHEL 9.4 SAP</title>
+      <link>https://secubuzz.com/news/crun-runtime-vulnerability-affects-rhel-9-4-sap-a0583d81</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/crun-runtime-vulnerability-affects-rhel-9-4-sap-a0583d81</guid>
+      <description><![CDATA[Red Enterprise Linux 9.4 Update Services for SAP Solutions users face a security flaw in the crun container runtime that could enable privilege escalation. Red Hat rates it Important and lists a CVSS base score, indicating moderate to high impact. A patched crun version is now available; administrators should apply the update immediately to mitigate the risk.]]></description>
+      <pubDate>Mon, 30 Nov 2026 22:03:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104718">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>CyberAv3ngers Target Water and Wastewater Systems</title>
@@ -375,87 +456,6 @@
       <pubDate>Mon, 30 Nov 2026 17:19:56 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9223-1">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Issues OpenShift 4.21.44 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-openshift-4-21-44-security-update-34fa30e9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-openshift-4-21-44-security-update-34fa30e9</guid>
-      <description><![CDATA[Red Hat released OpenShift Container Platform 4.21.44, which includes bug fixes and a security update for the 4.21 release. The advisory does not specify CVE identifiers, but CVSS base scores indicate an Important impact, suggesting potential for significant exploitation. Apply the latest OpenShift 4.21.44 packages and images from RHSA-2026:102911 to address the identified vulnerabilities.]]></description>
-      <pubDate>Mon, 30 Nov 2026 17:18:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:102911">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OpenShift 5.0.3 Releases Critical Bug Fix Update</title>
-      <link>https://secubuzz.com/news/openshift-5-0-3-releases-critical-bug-fix-update-263385ef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openshift-5-0-3-releases-critical-bug-fix-update-263385ef</guid>
-      <description><![CDATA[Red Hat released OpenShift Container Platform 5.0.3, addressing multiple bugs and adding security fixes for the 5.0 product line. Product Security rated the update as Critical, with CVSS base scores linked to individual CVE references, indicating high-severity vulnerabilities. Administrators should apply the 5.0.3 release immediately, ensuring all affected packages and images are updated to mitigate the identified risks.]]></description>
-      <pubDate>Mon, 30 Nov 2026 17:12:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:102895">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OpenShift 4.22.24 Releases Bug Fixes and Security Update</title>
-      <link>https://secubuzz.com/news/openshift-4-22-24-releases-bug-fixes-and-security-6788bd9e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openshift-4-22-24-releases-bug-fixes-and-security-6788bd9e</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform 4.22.24 introduces bug fixes and a security update addressing multiple vulnerabilities in the platform. The update carries an Important security impact rating, with CVSS base scores linked to each CVE, indicating moderate to high severity. Administrators should apply the 4.22.24 release promptly, updating container images and packages to comply with vendor security recommendations.]]></description>
-      <pubDate>Mon, 30 Nov 2026 17:10:23 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:103452">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Wiz Workstation Sensor Public Preview Launches</title>
-      <link>https://secubuzz.com/news/wiz-workstation-sensor-public-preview-launches-22f1e817</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-workstation-sensor-public-preview-launches-22f1e817</guid>
-      <description><![CDATA[Wiz has released its Workstation Sensor in public preview, aiming to map the blast radius from local workstations to the cloud. The sensor monitors rogue coding agents and malicious packages that could drift from user intent, preventing potential cloud breaches. Security teams should integrate the sensor into their endpoint detection and response workflows and monitor alerts for anomalous code execution.]]></description>
-      <pubDate>Mon, 30 Nov 2026 17:08:00 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/wiz-workstation-sensor-public-preview">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104963: Important: xorg-x11-server security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104963-important-xorg-x11-server-securit-13f71b6c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104963-important-xorg-x11-server-securit-13f71b6c</guid>
-      <description><![CDATA[An update for xorg-x11-server is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 17:07:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104963">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105053: Important: awscli2 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105053-important-awscli2-security-bug-fi-5fceb0e4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105053-important-awscli2-security-bug-fi-5fceb0e4</guid>
-      <description><![CDATA[An update for awscli2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 17:02:47 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105053">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>College Board Breach: AI-Powered Credential Theft Exposes Student Data</title>
-      <link>https://secubuzz.com/news/college-board-breach-ai-powered-credential-theft-e-ed338c06</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/college-board-breach-ai-powered-credential-theft-e-ed338c06</guid>
-      <description><![CDATA[College Board suffered a breach when attackers used AI-powered techniques to compromise user accounts and access sensitive data. The intrusion enabled attackers to reset passwords, steal personal information, and exfiltrate exam registration details, exposing thousands of students. College Board has issued a security advisory, reset affected passwords, and is working with law enforcement to investigate the attack.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:45:00 GMT</pubDate>
-      <source url="https://therecord.media/cyberattack-college-board-ai">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105009: Important: xorg-x11-server security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188</guid>
-      <description><![CDATA[An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:40:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105009">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GreedyRat Hijacks Android TV Boxes for Bandwidth Monetization</title>
-      <link>https://secubuzz.com/news/greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-233fc776</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-233fc776</guid>
-      <description><![CDATA[GreedyRat has infected inexpensive Android TV boxes, covertly running multiple legitimate bandwidth-sharing apps to monetize owners’ internet traffic. Infected devices run six to eight programs from Pawns.app, Honeygain, and Repocket, routing traffic through home networks without user awareness. Security teams should monitor outbound traffic for anomalies and restrict bandwidth-sharing apps on IoT devices.]]></description>
-      <pubDate>Mon, 30 Nov 2026 16:38:52 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html">The Hacker News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
