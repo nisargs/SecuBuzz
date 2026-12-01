@@ -7976,5 +7976,10 @@
   "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218",
   "https://ubuntu.com/security/notices/USN-9343-1",
   "https://access.redhat.com/errata/RHSA-2026:104754",
-  "https://access.redhat.com/errata/RHSA-2026:104734"
+  "https://access.redhat.com/errata/RHSA-2026:104734",
+  "https://access.redhat.com/errata/RHSA-2026:106005",
+  "https://access.redhat.com/errata/RHSA-2026:106103",
+  "https://access.redhat.com/errata/RHSA-2026:104711",
+  "https://access.redhat.com/errata/RHSA-2026:104780",
+  "https://ubuntu.com/security/notices/USN-9340-1"
 ]

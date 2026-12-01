@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-106005-important-python-markdown-securit-e59ffab7",
+    "title": "RHSA-2026:106005: Important: python-markdown security update",
+    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106005",
+    "publishedAt": "2026-12-01T21:11:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106005-important-python-markdown-securit",
+      "article-e59ffab7",
+      "e59ffab7",
+      "rhsa-2026-106005-important-python-markdown-securit-2ee328",
+      "rhsa-2026-106005-important-python-markdown-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106103-important-python-markdown-securit-d88f9b17",
+    "title": "RHSA-2026:106103: Important: python-markdown security update",
+    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106103",
+    "publishedAt": "2026-12-01T21:04:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106103-important-python-markdown-securit",
+      "article-d88f9b17",
+      "d88f9b17",
+      "rhsa-2026-106103-important-python-markdown-securit-2ee32b",
+      "rhsa-2026-106103-important-python-markdown-security-update"
+    ]
+  },
+  {
     "slug": "python-markdown-update-addresses-security-flaw-608d3286",
     "title": "Python-Markdown Update Addresses Security Flaw",
     "summary": "Red Hat released a python-markdown update for RHEL 9.4 SAP that fixes a code-execution flaw triggered by malformed markdown. The vulnerability stems from inadequate sanitization of markdown input, allowing arbitrary code execution when rendered, though no public exploit exists. Apply the patch via yum or dnf; it is included in the RHEL 9.4 SAP update stream.",
@@ -219,6 +257,24 @@ export const news: NewsBrief[] = [
       "article-608e2457",
       "608e2457",
       "usn-9343-1-tnef-vulnerabilities-7e5d98"
+    ]
+  },
+  {
+    "slug": "usn-9340-1-kaminari-vulnerability-a84e9dca",
+    "title": "USN-9340-1: Kaminari vulnerability",
+    "summary": "It was discovered that Kaminari incorrectly handled certain request parameters when generating pagination links. A remote attacker could possibly use this issue to inject arbitrary code into pages that contained pagination links.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9340-1",
+    "publishedAt": "2026-12-01T17:21:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9340-1-kaminari-vulnerability",
+      "article-a84e9dca",
+      "a84e9dca",
+      "usn-9340-1-kaminari-vulnerability-7e5da3"
     ]
   },
   {
@@ -1936,6 +1992,44 @@ export const news: NewsBrief[] = [
       "eefdb1b1",
       "anthropic-postpones-new-ai-model-training-for-safe-427328",
       "anthropic-postpones-new-ai-model-training-for-safety"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104711-important-fence-agents-security-u-2c7030b0",
+    "title": "RHSA-2026:104711: Important: fence-agents security update",
+    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104711",
+    "publishedAt": "2026-12-01T06:39:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104711-important-fence-agents-security-u",
+      "article-2c7030b0",
+      "2c7030b0",
+      "rhsa-2026-104711-important-fence-agents-security-u-2ee259",
+      "rhsa-2026-104711-important-fence-agents-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104780-important-fence-agents-security-u-c37c71f8",
+    "title": "RHSA-2026:104780: Important: fence-agents security update",
+    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104780",
+    "publishedAt": "2026-12-01T06:39:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104780-important-fence-agents-security-u",
+      "article-c37c71f8",
+      "c37c71f8",
+      "rhsa-2026-104780-important-fence-agents-security-u-2ee25a",
+      "rhsa-2026-104780-important-fence-agents-security-update"
     ]
   },
   {
@@ -9323,103 +9417,6 @@ export const news: NewsBrief[] = [
       "article-4dc58a49",
       "4dc58a49",
       "survey-shows-users-will-pay-to-remove-search-data-70bdaa"
-    ]
-  },
-  {
-    "slug": "dav1d-flaw-may-enable-code-via-large-av1-frames-659c5d3e",
-    "title": "dav1d Flaw May Enable Code via Large AV1 Frames",
-    "summary": "The dav1d AV1 decoder incorrectly processes streams containing extremely large frame sizes, violating expected bounds. The vulnerability can cause a crash, and in certain configurations may allow attackers to execute arbitrary code. Ubuntu recommends applying the updated dav1d package that corrects the frame-size validation to mitigate the issue for all users.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9204-1",
-    "publishedAt": "2026-11-26T04:26:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dav1d-flaw-may-enable-code-via-large-av1-frames",
-      "article-659c5d3e",
-      "659c5d3e",
-      "dav1d-flaw-may-enable-code-via-large-av1-frames-7e6d7d"
-    ]
-  },
-  {
-    "slug": "wiz-adr-enhances-cloud-ai-detection-with-applicati-ddb95e4c",
-    "title": "Wiz ADR Enhances Cloud AI Detection with Application Context",
-    "summary": "Wiz introduced ADR, a tool that maps runtime alerts to specific code functions in cloud environments. ADR uses agentic investigation to reduce false positives and provides precise file and line-level context for detected anomalies. Security teams can automate remediation actions directly to the affected code, improving response speed and accuracy.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/introducing-wiz-adr",
-    "publishedAt": "2026-11-26T02:26:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-adr-enhances-cloud-ai-detection-with-applicati",
-      "article-ddb95e4c",
-      "ddb95e4c",
-      "wiz-adr-enhances-cloud-ai-detection-with-applicati-4b4062",
-      "wiz-adr-enhances-cloud-ai-detection-with-application-context"
-    ]
-  },
-  {
-    "slug": "wiz-agents-celebrate-smarter-security-season-e367a667",
-    "title": "Wiz Agents Celebrate Smarter Security Season",
-    "summary": "Wiz’s Red, Green, and Blue Agents highlight a quieter, smarter security season by sharing insights and achievements. The announcement showcases how the agents use data analytics to reduce noise and improve detection accuracy across cloud workloads. Users can view the agents’ performance metrics in the Wiz console, fostering a more efficient security posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/what-wiz-agents-are-thankful-for",
-    "publishedAt": "2026-11-26T02:10:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-agents-celebrate-smarter-security-season",
-      "article-e367a667",
-      "e367a667",
-      "wiz-agents-celebrate-smarter-security-season-30c761"
-    ]
-  },
-  {
-    "slug": "uk-delays-national-cyber-action-plan-to-december-8996f237",
-    "title": "UK Delays National Cyber Action Plan to December",
-    "summary": "The UK government postponed the release of its National Cyber Action Plan, originally slated for mid-November, to December 9. The plan aims to strengthen defenses against state-backed and criminal hacking across the wider economy, but the delay may impact preparedness timelines. Stakeholders should monitor the December 9 release for updated strategies and compliance requirements.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-    "publishedAt": "2026-11-26T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-delays-national-cyber-action-plan-to-december",
-      "article-8996f237",
-      "8996f237",
-      "uk-delays-national-cyber-action-plan-to-december-3fa28f"
-    ]
-  },
-  {
-    "slug": "black-friday-amplifies-existing-consumer-cyber-ris-d6ce5eaa",
-    "title": "Black Friday Amplifies Existing Consumer Cyber Risks",
-    "summary": "During Black Friday, cybercriminals intensify fraud, phishing, malware, and credential theft attacks against consumers and retailers. The surge is driven by high transaction volume, increased link clicking, and bot activity exploiting business logic and AI-driven commerce. Security teams should enforce stricter authentication, monitor bot traffic, audit business logic, and prepare AI-aware defenses to mitigate damage.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/black-friday-cyber-threats-part-two-retailers/",
-    "publishedAt": "2026-11-25T23:02:23.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Arctic Wolf",
-        "sourceUrl": "https://arcticwolf.com/resources/blog/black-friday-cyber-threats-part-one-consumers/"
-      }
-    ],
-    "aliases": [
-      "black-friday-amplifies-existing-consumer-cyber-ris",
-      "article-d6ce5eaa",
-      "d6ce5eaa",
-      "black-friday-amplifies-existing-consumer-cyber-ris-601a63",
-      "black-friday-amplifies-existing-consumer-cyber-risks"
     ]
   }
 ];

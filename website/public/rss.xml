@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:45:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:27:57 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:106005: Important: python-markdown security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106005-important-python-markdown-securit-e59ffab7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106005-important-python-markdown-securit-e59ffab7</guid>
+      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:11:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106005">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106103: Important: python-markdown security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106103-important-python-markdown-securit-d88f9b17</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106103-important-python-markdown-securit-d88f9b17</guid>
+      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:04:07 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106103">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Python-Markdown Update Addresses Security Flaw</title>
       <link>https://secubuzz.com/news/python-markdown-update-addresses-security-flaw-608d3286</link>
@@ -105,6 +123,15 @@
       <pubDate>Tue, 01 Dec 2026 17:22:22 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9343-1">Ubuntu Security Notices</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9340-1: Kaminari vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9340-1-kaminari-vulnerability-a84e9dca</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9340-1-kaminari-vulnerability-a84e9dca</guid>
+      <description><![CDATA[It was discovered that Kaminari incorrectly handled certain request parameters when generating pagination links. A remote attacker could possibly use this issue to inject arbitrary code into pages that contained pagination links.]]></description>
+      <pubDate>Tue, 01 Dec 2026 17:21:57 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9340-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>USN-9338-1: Haml vulnerability</title>
@@ -429,33 +456,6 @@
       <pubDate>Tue, 01 Dec 2026 12:48:46 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9297-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9296-1: GeographicLib vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9296-1-geographiclib-vulnerability-44635838</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9296-1-geographiclib-vulnerability-44635838</guid>
-      <description><![CDATA[It was discovered that GeographicLib incorrectly handled parsing certain angles in degrees, minutes, and seconds format, leading to a buffer overflow. An attacker could possibly use this issue to cause GeographicLib to crash, resulting in a denial of service.]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:48:35 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9296-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9295-1: Apache Commons VFS vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9295-1-apache-commons-vfs-vulnerability-a42cbeff</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9295-1-apache-commons-vfs-vulnerability-a42cbeff</guid>
-      <description><![CDATA[Arnout Engelen discovered that Apache Commons VFS incorrectly handled encoded parent directory references in paths when resolving files within a base directory. An attacker could possibly use this issue to access files outside of the intended directory.]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:47:26 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9295-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9301-1: OpenEXR vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9301-1-openexr-vulnerabilities-d9a8b937</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9301-1-openexr-vulnerabilities-d9a8b937</guid>
-      <description><![CDATA[This issue only affected Ubuntu 22.04 LTS. (CVE-2021-45942) It was discovered that OpenEXR did not properly validate the number of samples in deep scan line image files, leading to a heap-based buffer overflow. This issue only affected Ubuntu 24.04 LTS. (CVE-2023-5841) It was discovered that OpenEXR incorrectly handled certain uncompressed tiled image files, leading to a heap-based buffer overflow.]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:45:07 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9301-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
