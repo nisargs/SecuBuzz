@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:48:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:45:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UK Institute Finds AI Models Solve Cyber Challenges</title>
+      <link>https://secubuzz.com/news/uk-institute-finds-ai-models-solve-cyber-challenge-8b1dda10</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-institute-finds-ai-models-solve-cyber-challenge-8b1dda10</guid>
+      <description><![CDATA[Britain’s AI Security Institute evaluated OpenAI's GPT-6 Astra and GPT-6.2 Astra models within its cyber range. Both models successfully solved the challenge in every completed run, indicating increased capability of AI in adversarial scenarios. The findings suggest that AI systems can now consistently navigate complex security exercises, raising concerns for defensive preparedness.]]></description>
+      <pubDate>Wed, 02 Dec 2026 14:02:00 GMT</pubDate>
+      <source url="https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Varlock Joins Cloudflare to Secure Environment Variables</title>
+      <link>https://secubuzz.com/news/varlock-joins-cloudflare-to-secure-environment-var-986cb7f8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/varlock-joins-cloudflare-to-secure-environment-var-986cb7f8</guid>
+      <description><![CDATA[Varlock has joined Cloudflare to introduce structured schema validation and security guardrails for environment variables. The collaboration aims to develop open standards that protect secrets across local development, production, and AI workflows. Organizations should adopt Varlock’s validation tools to enforce consistent secret handling and reduce exposure risks across all environments.]]></description>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/varlock-joins-cloudflare/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chrome 158 Patches 229 Vulnerabilities, 14 Critical</title>
+      <link>https://secubuzz.com/news/chrome-158-patches-229-vulnerabilities-14-critical-65225e34</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-158-patches-229-vulnerabilities-14-critical-65225e34</guid>
+      <description><![CDATA[Google Chrome version 158 addresses 229 vulnerabilities, fixing 101 use-after-free bugs, including 14 rated critical. The update mitigates remote code execution and privilege escalation risks that could arise from these memory-corruption flaws. Security teams should apply the patch immediately to eliminate the exposed vulnerabilities and protect user data in enterprise environments.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:59:24 GMT</pubDate>
+      <source url="https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/">SecurityWeek</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Chrome Update Fixes 21 Critical Vulnerabilities</title>
       <link>https://secubuzz.com/news/chrome-update-fixes-21-critical-vulnerabilities-16269a97</link>
@@ -15,6 +42,33 @@
       <pubDate>Wed, 02 Dec 2026 13:30:46 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update">Malwarebytes Labs</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Django GeoDjango RCE Flaw CVE-2026-124827 Fixed</title>
+      <link>https://secubuzz.com/news/django-geodjango-rce-flaw-cve-2026-124827-fixed-c0467d0c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/django-geodjango-rce-flaw-cve-2026-124827-fixed-c0467d0c</guid>
+      <description><![CDATA[A critical remote code execution flaw in Django's GeoDjango form validation, CVE-2026-124827, permits arbitrary code execution. The flaw, rated CVSS 9.0, results from improper input handling and the initial patch was incomplete, leaving some releases exposed. Django released versions 6.1.4, 6.0.11, and 5.2.20 to fix the issue; users should upgrade immediately.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:30:23 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>PavokwiLoader Hijacks Browsers to Steal Credentials</title>
+      <link>https://secubuzz.com/news/pavokwiloader-hijacks-browsers-to-steal-credential-b521d13f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pavokwiloader-hijacks-browsers-to-steal-credential-b521d13f</guid>
+      <description><![CDATA[PavokwiLoader, a Windows malware loader, enables attackers to control browsers on a hidden desktop, facilitating remote manipulation. The loader also deploys an infostealer that harvests saved passwords, session cookies, and cryptocurrency wallet data. Security teams should detect and remove PavokwiLoader, apply endpoint protection, and monitor browser activity for anomalous behavior.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:16:03 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/pavokwiloader-malware/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Proliance Surgeons, Omni Insurance Breaches Exceed 3 Million</title>
+      <link>https://secubuzz.com/news/proliance-surgeons-omni-insurance-breaches-exceed-9d59a872</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/proliance-surgeons-omni-insurance-breaches-exceed-9d59a872</guid>
+      <description><![CDATA[Proliance Surgeons and Omni Insurance suffered separate data breaches, compromising 1.69 million and 1.49 million records respectively. The Proliance breach was claimed by Payouts King, while the Omni incident remains unassigned to a known threat actor. Affected organizations should conduct forensic investigations, notify impacted individuals, and enforce multi-factor authentication to mitigate further exposure.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:11:38 GMT</pubDate>
+      <source url="https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/">SecurityWeek</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Novee infrastructure pentesting maps whether an attacker can reach your crown jewels</title>
@@ -60,6 +114,15 @@
       <pubDate>Wed, 02 Dec 2026 12:04:37 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html">Schneier on Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>18-Year-Old Firmware Flaw Could Let Hackers Take Over Servers Before Windows or Linux Starts</title>
+      <link>https://secubuzz.com/news/18-year-old-firmware-flaw-could-let-hackers-take-o-4e7380ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/18-year-old-firmware-flaw-could-let-hackers-take-o-4e7380ab</guid>
+      <description><![CDATA[A critical flaw in TianoCore EDK II, an open-source codebase used to build UEFI firmware, could let a remote attacker take control of a vulnerable server before Windows or Linux starts. The flaw, dubbed PXECUTE and tracked as CVE-2026-97631, carries a severity score of 9.5 out of 10.]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:02:57 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/18-year-old-firmware-vulnerability/">Cyber Security News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Issues frr10 Security Patch</title>
@@ -392,69 +455,6 @@
       <description><![CDATA[A botnet called GreedyRat is turning infected Android TV boxes and projectors into a source of income for hackers. Instead of asking owners to pay a ransom, the malware quietly sells access to their internet connections.]]></description>
       <pubDate>Wed, 02 Dec 2026 06:47:36 GMT</pubDate>
       <source url="https://cybersecuritynews.com/android-tv-boxes-into-money-making-machines/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>If you can’t patch a medical device, change everything around it</title>
-      <link>https://secubuzz.com/news/if-you-can-t-patch-a-medical-device-change-everyth-07921b0d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/if-you-can-t-patch-a-medical-device-change-everyth-07921b0d</guid>
-      <description><![CDATA[In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records.]]></description>
-      <pubDate>Wed, 02 Dec 2026 06:30:11 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106603: Important: libgsf security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106603-important-libgsf-security-update-9bfdc207</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106603-important-libgsf-security-update-9bfdc207</guid>
-      <description><![CDATA[An update for libgsf is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 05:44:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106603">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>2026 Automotive Cybersecurity Companies Ranked</title>
-      <link>https://secubuzz.com/news/2026-automotive-cybersecurity-companies-ranked-a12f9f87</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/2026-automotive-cybersecurity-companies-ranked-a12f9f87</guid>
-      <description><![CDATA[The article ranks ten automotive cybersecurity firms for 2026, evaluating how they secure the vehicle’s network of ECUs, cellular, Bluetooth, and OTA update pipelines under UNECE WP.29 R155 and ISO/SAE 21434 standards. It assesses vendors on silicon protection, fleet-backend security, compliance with type-approval, and integration with vehicle-on-board diagnostics and threat detection capabilities.]]></description>
-      <pubDate>Wed, 02 Dec 2026 05:35:30 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-automotive-cybersecurity/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>2026 IoMT Security Solutions Ranked</title>
-      <link>https://secubuzz.com/news/2026-iomt-security-solutions-ranked-ab205bac</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/2026-iomt-security-solutions-ranked-ab205bac</guid>
-      <description><![CDATA[The article ranks ten medical device security solutions for 2026, focusing on risk scoring and continuous monitoring of legacy IoMT devices that cannot be taken offline. It highlights the challenge of protecting life-supporting equipment that runs unpatched operating systems and must remain operational. The ranking evaluates vendors based on detection capabilities, integration ease, and compliance with healthcare regulations.]]></description>
-      <pubDate>Wed, 02 Dec 2026 05:33:09 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-iomt-security/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Gnome-Remote-Desktop Update for RHEL 8.6</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8</guid>
-      <description><![CDATA[Red Hat released a security update for gnome-remote-desktop on Red Hat Enterprise Linux 8.6. The update mitigates vulnerabilities rated Important by Red Hat Product Security; specific CVE identifiers and CVSS scores are not provided in the advisory. Red Hat advises installing the critical update promptly; no additional workarounds are specified.]]></description>
-      <pubDate>Wed, 02 Dec 2026 05:29:30 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-iot-security/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>2026 OT/ICS Security Firm Rankings Revealed</title>
-      <link>https://secubuzz.com/news/2026-ot-ics-security-firm-rankings-revealed-4ec428cb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/2026-ot-ics-security-firm-rankings-revealed-4ec428cb</guid>
-      <description><![CDATA[The article ranks the top ten OT and industrial control system security firms for 2026, judging them on passive, non-disruptive detection and deep protocol coverage. Criteria focus on passive discovery that avoids shutdowns, extensive protocol support, and robust threat detection across critical infrastructure. Teams should use the rankings to choose vendors offering low-impact monitoring and comprehensive protocol visibility.]]></description>
-      <pubDate>Wed, 02 Dec 2026 05:18:00 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-ot-ics-security/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Two device types account for more than 93% of targeted IoT attacks</title>
-      <link>https://secubuzz.com/news/two-device-types-account-for-more-than-93-of-targe-beb024d0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/two-device-types-account-for-more-than-93-of-targe-beb024d0</guid>
-      <description><![CDATA[Zscaler blocked more than 7.4 million malware transactions involving Internet of Things (IoT) devices from September 2025 through August 2026, according to its 2026 ThreatLabz report. Mirai accounted for 92.9% of the unique malware payloads observed. The malware first appeared a decade ago and remains active despite repeated takedown efforts.]]></description>
-      <pubDate>Wed, 02 Dec 2026 05:00:11 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>

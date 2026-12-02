@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "uk-institute-finds-ai-models-solve-cyber-challenge-8b1dda10",
+    "title": "UK Institute Finds AI Models Solve Cyber Challenges",
+    "summary": "Britain’s AI Security Institute evaluated OpenAI's GPT-6 Astra and GPT-6.2 Astra models within its cyber range. Both models successfully solved the challenge in every completed run, indicating increased capability of AI in adversarial scenarios. The findings suggest that AI systems can now consistently navigate complex security exercises, raising concerns for defensive preparedness.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+    "publishedAt": "2026-12-02T14:02:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-institute-finds-ai-models-solve-cyber-challenge",
+      "article-8b1dda10",
+      "8b1dda10",
+      "uk-institute-finds-ai-models-solve-cyber-challenge-743b6f",
+      "uk-institute-finds-ai-models-solve-cyber-challenges"
+    ]
+  },
+  {
+    "slug": "varlock-joins-cloudflare-to-secure-environment-var-986cb7f8",
+    "title": "Varlock Joins Cloudflare to Secure Environment Variables",
+    "summary": "Varlock has joined Cloudflare to introduce structured schema validation and security guardrails for environment variables. The collaboration aims to develop open standards that protect secrets across local development, production, and AI workflows. Organizations should adopt Varlock’s validation tools to enforce consistent secret handling and reduce exposure risks across all environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+    "publishedAt": "2026-12-02T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "varlock-joins-cloudflare-to-secure-environment-var",
+      "article-986cb7f8",
+      "986cb7f8",
+      "varlock-joins-cloudflare-to-secure-environment-var-1e49a0",
+      "varlock-joins-cloudflare-to-secure-environment-variables"
+    ]
+  },
+  {
+    "slug": "chrome-158-patches-229-vulnerabilities-14-critical-65225e34",
+    "title": "Chrome 158 Patches 229 Vulnerabilities, 14 Critical",
+    "summary": "Google Chrome version 158 addresses 229 vulnerabilities, fixing 101 use-after-free bugs, including 14 rated critical. The update mitigates remote code execution and privilege escalation risks that could arise from these memory-corruption flaws. Security teams should apply the patch immediately to eliminate the exposed vulnerabilities and protect user data in enterprise environments.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+    "publishedAt": "2026-12-02T13:59:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-158-patches-229-vulnerabilities-14-critical",
+      "article-65225e34",
+      "65225e34",
+      "chrome-158-patches-229-vulnerabilities-14-critical-69696e"
+    ]
+  },
+  {
     "slug": "chrome-update-fixes-21-critical-vulnerabilities-16269a97",
     "title": "Chrome Update Fixes 21 Critical Vulnerabilities",
     "summary": "Google Chrome’s latest update addresses 229 security flaws, including 21 rated critical vulnerabilities. These critical issues span multiple components, potentially allowing attackers to execute arbitrary code or elevate privileges across affected browsers. Users should install the Chrome update immediately; Google recommends verifying the update version and monitoring for any anomalous behavior.",
@@ -26,6 +82,64 @@ export const news: NewsBrief[] = [
       "article-16269a97",
       "16269a97",
       "chrome-update-fixes-21-critical-vulnerabilities-2cffd4"
+    ]
+  },
+  {
+    "slug": "django-geodjango-rce-flaw-cve-2026-124827-fixed-c0467d0c",
+    "title": "Django GeoDjango RCE Flaw CVE-2026-124827 Fixed",
+    "summary": "A critical remote code execution flaw in Django's GeoDjango form validation, CVE-2026-124827, permits arbitrary code execution. The flaw, rated CVSS 9.0, results from improper input handling and the initial patch was incomplete, leaving some releases exposed. Django released versions 6.1.4, 6.0.11, and 5.2.20 to fix the issue; users should upgrade immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "publishedAt": "2026-12-02T13:30:23.000Z",
+    "cves": [
+      "CVE-2026-124827"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "django-geodjango-rce-flaw-cve-2026-124827-fixed",
+      "article-c0467d0c",
+      "c0467d0c",
+      "django-geodjango-rce-flaw-cve-2026-124827-fixed-25c4cc"
+    ]
+  },
+  {
+    "slug": "pavokwiloader-hijacks-browsers-to-steal-credential-b521d13f",
+    "title": "PavokwiLoader Hijacks Browsers to Steal Credentials",
+    "summary": "PavokwiLoader, a Windows malware loader, enables attackers to control browsers on a hidden desktop, facilitating remote manipulation. The loader also deploys an infostealer that harvests saved passwords, session cookies, and cryptocurrency wallet data. Security teams should detect and remove PavokwiLoader, apply endpoint protection, and monitor browser activity for anomalous behavior.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/pavokwiloader-malware/",
+    "publishedAt": "2026-12-02T13:16:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pavokwiloader-hijacks-browsers-to-steal-credential",
+      "article-b521d13f",
+      "b521d13f",
+      "pavokwiloader-hijacks-browsers-to-steal-credential-7619fd",
+      "pavokwiloader-hijacks-browsers-to-steal-credentials"
+    ]
+  },
+  {
+    "slug": "proliance-surgeons-omni-insurance-breaches-exceed-9d59a872",
+    "title": "Proliance Surgeons, Omni Insurance Breaches Exceed 3 Million",
+    "summary": "Proliance Surgeons and Omni Insurance suffered separate data breaches, compromising 1.69 million and 1.49 million records respectively. The Proliance breach was claimed by Payouts King, while the Omni incident remains unassigned to a known threat actor. Affected organizations should conduct forensic investigations, notify impacted individuals, and enforce multi-factor authentication to mitigate further exposure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+    "publishedAt": "2026-12-02T13:11:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "proliance-surgeons-omni-insurance-breaches-exceed",
+      "article-9d59a872",
+      "9d59a872",
+      "proliance-surgeons-omni-insurance-breaches-exceed-492b3f",
+      "proliance-surgeons-omni-insurance-breaches-exceed-3-million"
     ]
   },
   {
@@ -122,6 +236,27 @@ export const news: NewsBrief[] = [
       "article-deed6b19",
       "deed6b19",
       "quantum-protocol-for-verifying-caller-location-53618f"
+    ]
+  },
+  {
+    "slug": "18-year-old-firmware-flaw-could-let-hackers-take-o-4e7380ab",
+    "title": "18-Year-Old Firmware Flaw Could Let Hackers Take Over Servers Before Windows or Linux Starts",
+    "summary": "A critical flaw in TianoCore EDK II, an open-source codebase used to build UEFI firmware, could let a remote attacker take control of a vulnerable server before Windows or Linux starts. The flaw, dubbed PXECUTE and tracked as CVE-2026-97631, carries a severity score of 9.5 out of 10.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/18-year-old-firmware-vulnerability/",
+    "publishedAt": "2026-12-02T12:02:57.000Z",
+    "cves": [
+      "CVE-2026-97631"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "18-year-old-firmware-flaw-could-let-hackers-take-o",
+      "article-4e7380ab",
+      "4e7380ab",
+      "18-year-old-firmware-flaw-could-let-hackers-take-o-163cb0",
+      "18-year-old-firmware-flaw-could-let-hackers-take-over-server"
     ]
   },
   {
@@ -937,6 +1072,67 @@ export const news: NewsBrief[] = [
       "beb024d0",
       "two-device-types-account-for-more-than-93-of-targe-4966cb",
       "two-device-types-account-for-more-than-93-of-targeted-iot-at"
+    ]
+  },
+  {
+    "slug": "opendkim-vulnerabilities-enable-privilege-escalati-de572ac1",
+    "title": "OpenDKIM Vulnerabilities Enable Privilege Escalation",
+    "summary": "OpenDKIM test suite uses predictable temporary file names, letting local attackers perform symlink attacks that could elevate privileges. The library also fails to strip forged Authentication-Results headers, allowing remote attackers to forge sender addresses that appear DKIM-signed and bypass email authentication. Both CVE-2020-35766 and CVE-2022-48521 are fixed in the latest OpenDKIM release; administrators should apply the patch immediately.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9389-1",
+    "publishedAt": "2026-12-02T04:26:14.000Z",
+    "cves": [
+      "CVE-2020-35766",
+      "CVE-2022-48521"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "opendkim-vulnerabilities-enable-privilege-escalati",
+      "article-de572ac1",
+      "de572ac1",
+      "opendkim-vulnerabilities-enable-privilege-escalati-7e5bb0",
+      "opendkim-vulnerabilities-enable-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "xfig-buffer-overflow-via-lang-variable-d0a3ce82",
+    "title": "Xfig Buffer Overflow via LANG Variable",
+    "summary": "Xfig does not validate the LANG environment variable, creating a buffer overflow that can be triggered by inputs. An attacker could exploit this flaw to crash Xfig, causing a denial of service, or execute arbitrary code if the overflow is leveraged. The issue is fixed in Xfig release; users should upgrade immediately to prevent crashes and possible code execution.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9405-1",
+    "publishedAt": "2026-12-02T04:24:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "xfig-buffer-overflow-via-lang-variable",
+      "article-d0a3ce82",
+      "d0a3ce82",
+      "xfig-buffer-overflow-via-lang-variable-7e514a"
+    ]
+  },
+  {
+    "slug": "usn-9397-1-yajl-ruby-vulnerabilities-9efcd357",
+    "title": "USN-9397-1: yajl-ruby vulnerabilities",
+    "summary": "If a user or automated system using yajl-ruby were tricked into processing specially crafted input, an attacker could possibly use this issue to cause a denial of service (application abort). (CVE-2017-16516) It was discovered that YAJL, vendored in yajl-ruby, was not properly handling memory allocation when dealing with large inputs, which could lead to heap memory corruption.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9397-1",
+    "publishedAt": "2026-12-02T04:21:44.000Z",
+    "cves": [
+      "CVE-2017-16516",
+      "CVE-2022-24795"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9397-1-yajl-ruby-vulnerabilities",
+      "article-9efcd357",
+      "9efcd357",
+      "usn-9397-1-yajl-ruby-vulnerabilities-7e5b43"
     ]
   },
   {
@@ -9240,198 +9436,6 @@ export const news: NewsBrief[] = [
       "ede1a75c",
       "air-force-sap-and-1password-report-security-disclo-7cc0e6",
       "air-force-sap-and-1password-report-security-disclosures"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-podcast-november-30-2026-d7ccdac3",
-    "title": "ISC Stormcast Podcast November 30, 2026",
-    "summary": "The ISC Stormcast podcast released its Monday episode on November 30, 2026, covering current threat landscape trends. The episode likely discusses emerging malware, APT activity, and defensive strategies, though specific topics are not detailed in the provided description. Listeners can access the full episode via the ISC website for in-depth analysis and threat intelligence updates.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33558",
-    "publishedAt": "2026-11-30T02:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-podcast-november-30-2026",
-      "article-d7ccdac3",
-      "d7ccdac3",
-      "isc-stormcast-podcast-november-30-2026-57dd81"
-    ]
-  },
-  {
-    "slug": "rsyslog-vulnerabilities-enable-remote-dos-via-log-768759bc",
-    "title": "rsyslog Vulnerabilities Enable Remote DoS via Log Parsing",
-    "summary": "rsyslog failed to handle certain log messages, exposing attackers to potential denial-of-service on Ubuntu systems. The flaw, CVE-2026-129833 and CVE-2026-129837, stems from improper parsing of log entries with unusual timestamps, enabling attackers to trigger resource exhaustion without authentication. Ubuntu released security updates patching the parsing logic; administrators should apply the latest rsyslog packages immediately to mitigate the DoS risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9217-1",
-    "publishedAt": "2026-11-30T00:37:20.000Z",
-    "cves": [
-      "CVE-2026-129833",
-      "CVE-2026-129837"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "rsyslog-vulnerabilities-enable-remote-dos-via-log",
-      "article-768759bc",
-      "768759bc",
-      "rsyslog-vulnerabilities-enable-remote-dos-via-log-7e6cfe",
-      "rsyslog-vulnerabilities-enable-remote-dos-via-log-parsing"
-    ]
-  },
-  {
-    "slug": "usn-9216-1-gdcm-vulnerabilities-679a5625",
-    "title": "USN-9216-1: GDCM vulnerabilities",
-    "summary": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to execute arbitrary code.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9216-1",
-    "publishedAt": "2026-11-29T23:44:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9216-1-gdcm-vulnerabilities",
-      "article-679a5625",
-      "679a5625",
-      "usn-9216-1-gdcm-vulnerabilities-7e6d01"
-    ]
-  },
-  {
-    "slug": "php-obfuscator-tool-contains-backdoor-6b853b40",
-    "title": "PHP Obfuscator Tool Contains Backdoor",
-    "summary": "A web-based PHP obfuscator, obfuscator.tools, was found to embed a backdoor enabling remote code execution. The injected payload permits unauthenticated attackers to run arbitrary PHP code, threatening any site that uses the tool. Security teams should stop using obfuscator.tools, scan for the backdoor signature, and switch to a trusted obfuscator; no patch exists.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33556",
-    "publishedAt": "2026-11-29T21:02:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "php-obfuscator-tool-contains-backdoor",
-      "article-6b853b40",
-      "6b853b40",
-      "php-obfuscator-tool-contains-backdoor-57dd81"
-    ]
-  },
-  {
-    "slug": "microsoft-perception-counters-artex-attacks-3921886f",
-    "title": "Microsoft Perception Counters ARTEX Attacks",
-    "summary": "Microsoft Perception addresses ARTEX attacks that execute at machine speed. The tool converts a single threat article into automated exposure checks, detections, and prioritized fixes, enabling rapid response to the fast-moving ARTEX vector. Security teams should deploy Microsoft Perception to automate exposure assessments, detect ARTEX activity, and apply prioritized mitigations without manual intervention.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-    "publishedAt": "2026-11-29T18:15:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-perception-counters-artex-attacks",
-      "article-3921886f",
-      "3921886f",
-      "microsoft-perception-counters-artex-attacks-5cb792"
-    ]
-  },
-  {
-    "slug": "new-balance-japan-exposes-3-74m-customer-records-v-6ed1aeff",
-    "title": "New Balance Japan Exposes 3.74M Customer Records via Third-Party Vendor Breach",
-    "summary": "New Balance Japan exposed 3.74 million customer records, including personal identifiers and purchase histories, in a data breach. The breach resulted from compromised credentials of a third-party vendor, granting unauthorized access to KARTE’s data store without a disclosed CVE. New Balance issued a breach notice on November 26, urged customers to monitor accounts, and called for tighter third-party access controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-    "publishedAt": "2026-11-29T15:16:42.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/new-balance-japan-data-breach/"
-      }
-    ],
-    "aliases": [
-      "new-balance-japan-exposes-3-74m-customer-records-v",
-      "article-6ed1aeff",
-      "6ed1aeff",
-      "new-balance-japan-exposes-3-74m-customer-records-v-70a1f4",
-      "new-balance-japan-exposes-3-74m-customer-records-via-third-p"
-    ]
-  },
-  {
-    "slug": "webz-io-offers-self-service-dark-web-apis-with-fre-8f88abc9",
-    "title": "Webz.io Offers Self-Service Dark Web APIs with Free Credits",
-    "summary": "Webz.io launched five self-service dark-web APIs that let teams search for breached accounts, stolen cookies, exposed keys, and underground discussions. The platform offers $5 free monthly credits and a pay-as-you-go model, allowing testing without upfront costs. Teams should integrate the APIs into threat-intelligence workflows, monitor returned data for credential exposure, and enforce data-classification controls.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-    "publishedAt": "2026-11-29T14:20:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "webz-io-offers-self-service-dark-web-apis-with-fre",
-      "article-8f88abc9",
-      "8f88abc9",
-      "webz-io-offers-self-service-dark-web-apis-with-fre-190bd5",
-      "webz-io-offers-self-service-dark-web-apis-with-free-credits"
-    ]
-  },
-  {
-    "slug": "college-board-sat-system-breached-exposes-data-tri-172c5bd6",
-    "title": "College Board SAT System Breached, Exposes Data, Triggers Resets",
-    "summary": "College Board’s SAT platform was breached, exposing user names and emails and enabling attackers to trigger password resets. The breach exploited unauthorized access to the account-creation subsystem, allowing unauthenticated reset requests; no exfiltration was reported. College Board temporarily suspended SAT registration and CSS Profile services over Thanksgiving weekend, applied a patch, and advised users to change passwords and monitor accounts.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
-    "publishedAt": "2026-11-29T11:07:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "college-board-sat-system-breached-exposes-data-tri",
-      "article-172c5bd6",
-      "172c5bd6",
-      "college-board-sat-system-breached-exposes-data-tri-674f37",
-      "college-board-sat-system-breached-exposes-data-triggers-rese"
-    ]
-  },
-  {
-    "slug": "sans-2026-holiday-hack-challenge-opens-624591f6",
-    "title": "SANS 2026 Holiday Hack Challenge Opens",
-    "summary": "SANS has launched the 2026 Holiday Hack Challenge titled 'The Pyramid on the Ice', inviting participants to solve themed security puzzles. The competition focuses on defensive and offensive techniques, encouraging teams to apply real-world skills in a holiday-themed environment. Registrations are open via the SANS website; participants should review the rules and submit solutions before the deadline.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33544",
-    "publishedAt": "2026-11-29T09:24:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sans-2026-holiday-hack-challenge-opens",
-      "article-624591f6",
-      "624591f6",
-      "sans-2026-holiday-hack-challenge-opens-57dd81"
-    ]
-  },
-  {
-    "slug": "yara-x-releases-1-24-0-and-1-25-0-updates-e6412b20",
-    "title": "YARA-X Releases 1.24.0 and 1.25.0 Updates",
-    "summary": "YARA-X has released versions 1.24.0 and 1.25.0, incorporating eight enhancements and fifteen bug fixes that improve rule parsing and performance. The updates address memory safety issues and resolve false-positive detections, but no new vulnerabilities were introduced. Users should upgrade to the latest releases via the YARA-X repository or package manager to benefit from the stability improvements.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33542",
-    "publishedAt": "2026-11-29T09:23:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "yara-x-releases-1-24-0-and-1-25-0-updates",
-      "article-e6412b20",
-      "e6412b20",
-      "yara-x-releases-1-24-0-and-1-25-0-updates-57dd81"
     ]
   }
 ];
