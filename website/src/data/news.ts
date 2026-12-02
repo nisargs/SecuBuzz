@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "advantech-wise-6610-vulnerability-affects-pre-1-2-9e41ec2b",
+    "title": "Advantech WISE-6610 Vulnerability Affects Pre-1.2.6 Models",
+    "summary": "A vulnerability in Advantech WISE-6610 devices running firmware earlier than 1.2.6 permits potential exploitation. The flaw allows unauthorized configuration changes and could cause denial of service or data exposure; no public exploit yet. Advantech advises updating to firmware 1.2.6 or later and reviewing advisory links for patch guidance in the advisory.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221",
+    "publishedAt": "2026-12-02T16:37:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "advantech-wise-6610-vulnerability-affects-pre-1-2",
+      "article-9e41ec2b",
+      "9e41ec2b",
+      "advantech-wise-6610-vulnerability-affects-pre-1-2-d5e8ec",
+      "advantech-wise-6610-vulnerability-affects-pre-1-2-6-models"
+    ]
+  },
+  {
+    "slug": "pcloud-password-vaults-exposed-to-hackers-2c00f6a4",
+    "title": "pCloud Password Vaults Exposed to Hackers",
+    "summary": "pCloud Pass users discovered that encrypted copies of their password vaults were exfiltrated during a recent cyberattack. The breach involved unauthorized access to encrypted data stored in cloud vaults; the encryption keys remained uncompromised. pCloud advises users to change passwords, enable two-factor authentication, and monitor account activity for suspicious behavior.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+    "publishedAt": "2026-12-02T16:06:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pcloud-password-vaults-exposed-to-hackers",
+      "article-2c00f6a4",
+      "2c00f6a4",
+      "pcloud-password-vaults-exposed-to-hackers-5b2ec9"
+    ]
+  },
+  {
+    "slug": "russian-hackers-target-kyiv-power-utility-site-03ab58f0",
+    "title": "Russian Hackers Target Kyiv Power Utility Site",
+    "summary": "Russian threat actors launched a cyberattack against the website of Kyiv’s electricity distribution company during ongoing power outages. The attack aimed to disrupt online services used by residents to navigate outages, potentially compromising service availability and user trust. Security teams should monitor web traffic, apply web application firewall rules, and coordinate with local authorities to mitigate further disruptions.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+    "publishedAt": "2026-12-02T15:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russian-hackers-target-kyiv-power-utility-site",
+      "article-03ab58f0",
+      "03ab58f0",
+      "russian-hackers-target-kyiv-power-utility-site-1f2a28"
+    ]
+  },
+  {
     "slug": "django-advises-patch-for-multiple-vulnerabilities-1bf4cdb8",
     "title": "Django Advises Patch for Multiple Vulnerabilities",
     "summary": "Django has disclosed multiple vulnerabilities affecting versions before 5.2.20, 6.0.11, and 6.1.4, exploitable through crafted HTTP requests. The flaws lack public CVE IDs but could enable unauthorized code execution or data leakage, though no active exploitation has been observed. Security releases 5.2.20, 6.0.11, and 6.1.4 are available; administrators should apply them promptly to mitigate the risk.",
@@ -66,23 +121,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "hpe-issues-patches-for-two-critical-cop-flaws-ddfc540d",
-    "title": "HPE Issues Patches for Two Critical COP Flaws",
-    "summary": "Hewlett Packard Enterprise released patches for two maximum-severity vulnerabilities in Networking Central On-Premises, including CVE-2026-137285 with a CVSS score of 10.0. The flaws include a hard-coded credentials issue that could enable full appliance takeover and unauthorized data access if exploited. Administrators should apply the released updates immediately and verify firmware integrity to mitigate the risk of remote code execution.",
-    "category": "CVE",
+    "slug": "hpe-cop-vulnerabilities-expose-remote-code-executi-912eee3d",
+    "title": "HPE COP Vulnerabilities Expose Remote Code Execution Risk",
+    "summary": "Hewlett Packard Enterprise's Central On-Premises (COP) appliance is affected by critical vulnerabilities that allow attackers to gain full control of the device. The flaws, including a hard-coded credential flaw and malformed packet handling, enable remote code execution and unauthorized data access. Administrators should immediately apply the released patches, verify firmware integrity, and review HPE's security bulletin for detailed remediation steps.",
+    "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
     "publishedAt": "2026-12-02T14:57:04.000Z",
-    "cves": [
-      "CVE-2026-137285"
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Canadian Centre for Cyber Security",
+        "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220"
+      }
     ],
+    "aliases": [
+      "hpe-cop-vulnerabilities-expose-remote-code-executi",
+      "article-912eee3d",
+      "912eee3d",
+      "hpe-cop-vulnerabilities-expose-remote-code-executi-17caae",
+      "hpe-cop-vulnerabilities-expose-remote-code-execution-risk"
+    ]
+  },
+  {
+    "slug": "mcp-oauth-flaws-could-let-hackers-hijack-ai-connec-df4c2fe4",
+    "title": "MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click",
+    "summary": "Security flaws in three major online services could have let attackers gain access to AI-connected accounts after a signed-in user clicked a single malicious link. The findings cover a cloud collaboration platform, a social network’s advertising tools, and an online payments provider’s merchant tools.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/mcp-oauth-flaws/",
+    "publishedAt": "2026-12-02T14:52:59.000Z",
+    "cves": [],
     "additionalSources": [],
     "aliases": [
-      "hpe-issues-patches-for-two-critical-cop-flaws",
-      "article-ddfc540d",
-      "ddfc540d",
-      "hpe-issues-patches-for-two-critical-cop-flaws-17caae"
+      "mcp-oauth-flaws-could-let-hackers-hijack-ai-connec",
+      "article-df4c2fe4",
+      "df4c2fe4",
+      "mcp-oauth-flaws-could-let-hackers-hijack-ai-connec-1798a0",
+      "mcp-oauth-flaws-could-let-hackers-hijack-ai-connected-accoun"
     ]
   },
   {
@@ -178,6 +256,25 @@ export const news: NewsBrief[] = [
       "article-0d511eb0",
       "0d511eb0",
       "wardenstealer-steals-chatgpt-and-claude-tokens-5ac1bc"
+    ]
+  },
+  {
+    "slug": "google-introduces-new-android-protection-to-stop-h-1a18f69b",
+    "title": "Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls",
+    "summary": "Google is adding a new safeguard to Android 17 that blocks access to Developer options during calls with unknown contacts. Announced on December 1 as part of the December 2026 Android update. The change targets phone scams in which callers pressure people to change sensitive settings.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/google-introduces-new-android-protection/",
+    "publishedAt": "2026-12-02T13:45:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-introduces-new-android-protection-to-stop-h",
+      "article-1a18f69b",
+      "1a18f69b",
+      "google-introduces-new-android-protection-to-stop-h-298619",
+      "google-introduces-new-android-protection-to-stop-hackers-fro"
     ]
   },
   {
@@ -414,6 +511,25 @@ export const news: NewsBrief[] = [
       "4e7380ab",
       "18-year-old-firmware-flaw-could-let-hackers-take-o-163cb0",
       "18-year-old-firmware-flaw-could-let-hackers-take-over-server"
+    ]
+  },
+  {
+    "slug": "defense-critical-infrastructure-community-coordina-d9cce223",
+    "title": "Defense Critical Infrastructure Community Coordination Guide",
+    "summary": "This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "defense-critical-infrastructure-community-coordina",
+      "article-d9cce223",
+      "d9cce223",
+      "defense-critical-infrastructure-community-coordina-157dc1",
+      "defense-critical-infrastructure-community-coordination-guide"
     ]
   },
   {
@@ -1269,6 +1385,24 @@ export const news: NewsBrief[] = [
       "de572ac1",
       "opendkim-vulnerabilities-enable-privilege-escalati-7e5bb0",
       "opendkim-vulnerabilities-enable-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "usn-9406-1-xfpt-vulnerability-b4ec791a",
+    "title": "USN-9406-1: xfpt vulnerability",
+    "summary": "It was discovered that xfpt did not properly manage memory under certain circumstances. If a user were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause the application to crash or execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9406-1",
+    "publishedAt": "2026-12-02T04:25:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9406-1-xfpt-vulnerability",
+      "article-b4ec791a",
+      "b4ec791a",
+      "usn-9406-1-xfpt-vulnerability-7e5147"
     ]
   },
   {
@@ -9311,137 +9445,6 @@ export const news: NewsBrief[] = [
       "ad141031",
       "report-evaluates-top-zero-trust-network-access-sol-5e2d11",
       "report-evaluates-top-zero-trust-network-access-solutions"
-    ]
-  },
-  {
-    "slug": "dwp-systems-offline-after-deliberate-cyberattack-ca7cadd8",
-    "title": "DWP Systems Offline After Deliberate Cyberattack",
-    "summary": "The UK Department for Work and Pensions experienced a deliberate cyberattack that forced its systems offline. The attack likely involved unauthorized access to internal networks, disrupting service availability and potentially exposing sensitive employee data; however, no data exfiltration was reported. Security teams should conduct a full forensic investigation, patch vulnerable systems, and reinforce network segmentation to prevent future incidents.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-    "publishedAt": "2026-11-30T08:22:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dwp-systems-offline-after-deliberate-cyberattack",
-      "article-ca7cadd8",
-      "ca7cadd8",
-      "dwp-systems-offline-after-deliberate-cyberattack-6ed412"
-    ]
-  },
-  {
-    "slug": "runescape-systems-breached-prompting-shutdown-and-53ab006c",
-    "title": "RuneScape Systems Breached, Prompting Shutdown and Token Reset",
-    "summary": "Hackers breached Jagex's RuneScape login servers, forcing a temporary shutdown of both RuneScape and Old School RuneScape services. The unauthorized access exploited an undisclosed vulnerability in the authentication subsystem, allowing attackers to compromise session tokens and potentially hijack user accounts. Jagex contained the breach, restored service, and reset all authentication tokens, requiring players to verify via email before re-logging.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/runescape-data-breach/",
-    "publishedAt": "2026-11-30T08:07:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "runescape-systems-breached-prompting-shutdown-and",
-      "article-53ab006c",
-      "53ab006c",
-      "runescape-systems-breached-prompting-shutdown-and-32d03d",
-      "runescape-systems-breached-prompting-shutdown-and-token-rese"
-    ]
-  },
-  {
-    "slug": "malwarebytes-labs-weekly-security-overview-nov-23-5355e58c",
-    "title": "Malwarebytes Labs Weekly Security Overview: Nov 23-29",
-    "summary": "Malwarebytes Labs released a comprehensive weekly security roundup covering topics from November 23 to November 29, 2026. The overview includes trends in malware, threat intelligence, defensive tooling, and emerging attack vectors observed during that period daily. The report serves as a concise reference for security professionals monitoring current threats and best practices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
-    "publishedAt": "2026-11-30T08:01:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malwarebytes-labs-weekly-security-overview-nov-23",
-      "article-5355e58c",
-      "5355e58c",
-      "malwarebytes-labs-weekly-security-overview-nov-23-472d07",
-      "malwarebytes-labs-weekly-security-overview-nov-23-29"
-    ]
-  },
-  {
-    "slug": "crowdstrike-links-build-to-runtime-for-cloud-ai-se-82f510c7",
-    "title": "CrowdStrike Links Build to Runtime for Cloud AI Security",
-    "summary": "CrowdStrike unveiled a solution at AWS re:Invent that links build artifacts to runtime environments, aiming to secure cloud AI infrastructure. The approach integrates build metadata with runtime telemetry, enabling teams to detect anomalies and enforce policies across AI services. CrowdStrike recommends adopting the solution as part of a continuous security pipeline, available via AWS Marketplace and SDKs.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-    "publishedAt": "2026-11-30T08:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-links-build-to-runtime-for-cloud-ai-se",
-      "article-82f510c7",
-      "82f510c7",
-      "crowdstrike-links-build-to-runtime-for-cloud-ai-se-48f233",
-      "crowdstrike-links-build-to-runtime-for-cloud-ai-security"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-update-for-mysql-8-4-on-rh-ea95e86c",
-    "title": "Red Hat Issues Critical Update for MySQL 8.4 on RHEL 8",
-    "summary": "Red Hat released a critical update for mysql:8.4 on RHEL 8, fixing remote code execution risks. The patch addresses input-validation flaws that could trigger buffer overflows and privilege escalation; CVSS scores are high, but CVE IDs are not listed. Administrators must install the mysql:8.4 update immediately to eliminate the critical vulnerability.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104053",
-    "publishedAt": "2026-11-30T07:48:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-update-for-mysql-8-4-on-rh",
-      "article-ea95e86c",
-      "ea95e86c",
-      "red-hat-issues-critical-update-for-mysql-8-4-on-rh-2ee23f",
-      "red-hat-issues-critical-update-for-mysql-8-4-on-rhel-8"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-update-for-mysql-8-4-on-rh-eb95e9ff",
-    "title": "Red Hat Issues Critical Update for MySQL 8.4 on RHEL 9",
-    "summary": "Red Hat released a critical update for mysql:8.4 on RHEL 9, fixing remote code execution risks. The patch addresses input-validation flaws that could trigger buffer overflows and privilege escalation; CVSS scores are high, but CVE IDs are not listed. Administrators must install the mysql:8.4 update immediately to eliminate the critical vulnerability.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104052",
-    "publishedAt": "2026-11-30T07:46:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-update-for-mysql-8-4-on-rh",
-      "article-eb95e9ff",
-      "eb95e9ff",
-      "red-hat-issues-critical-update-for-mysql-8-4-on-rh-2ee23f",
-      "red-hat-issues-critical-update-for-mysql-8-4-on-rhel-9"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-ruby-update-for-rhel-10-2-fd7e7069",
-    "title": "Red Hat Issues Critical Ruby Update for RHEL 10.2",
-    "summary": "Red Hat issued a critical Ruby update for RHEL 10.2 EUS, fixing vulnerabilities that could enable remote code execution. The patch addresses multiple CVEs with high CVSS scores, caused by improper input validation in Ruby’s core libraries, though no public exploit is known. Red Hat advises immediate application via standard update channels; no workaround is available.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104034",
-    "publishedAt": "2026-11-30T07:39:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-ruby-update-for-rhel-10-2",
-      "article-fd7e7069",
-      "fd7e7069",
-      "red-hat-issues-critical-ruby-update-for-rhel-10-2-2ee23f"
     ]
   }
 ];

@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:44:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:44:40 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Advantech WISE-6610 Vulnerability Affects Pre-1.2.6 Models</title>
+      <link>https://secubuzz.com/news/advantech-wise-6610-vulnerability-affects-pre-1-2-9e41ec2b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/advantech-wise-6610-vulnerability-affects-pre-1-2-9e41ec2b</guid>
+      <description><![CDATA[A vulnerability in Advantech WISE-6610 devices running firmware earlier than 1.2.6 permits potential exploitation. The flaw allows unauthorized configuration changes and could cause denial of service or data exposure; no public exploit yet. Advantech advises updating to firmware 1.2.6 or later and reviewing advisory links for patch guidance in the advisory.]]></description>
+      <pubDate>Wed, 02 Dec 2026 16:37:15 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>pCloud Password Vaults Exposed to Hackers</title>
+      <link>https://secubuzz.com/news/pcloud-password-vaults-exposed-to-hackers-2c00f6a4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pcloud-password-vaults-exposed-to-hackers-2c00f6a4</guid>
+      <description><![CDATA[pCloud Pass users discovered that encrypted copies of their password vaults were exfiltrated during a recent cyberattack. The breach involved unauthorized access to encrypted data stored in cloud vaults; the encryption keys remained uncompromised. pCloud advises users to change passwords, enable two-factor authentication, and monitor account activity for suspicious behavior.]]></description>
+      <pubDate>Wed, 02 Dec 2026 16:06:23 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Russian Hackers Target Kyiv Power Utility Site</title>
+      <link>https://secubuzz.com/news/russian-hackers-target-kyiv-power-utility-site-03ab58f0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/russian-hackers-target-kyiv-power-utility-site-03ab58f0</guid>
+      <description><![CDATA[Russian threat actors launched a cyberattack against the website of Kyiv’s electricity distribution company during ongoing power outages. The attack aimed to disrupt online services used by residents to navigate outages, potentially compromising service availability and user trust. Security teams should monitor web traffic, apply web application firewall rules, and coordinate with local authorities to mitigate further disruptions.]]></description>
+      <pubDate>Wed, 02 Dec 2026 15:45:00 GMT</pubDate>
+      <source url="https://therecord.media/russia-kyiv-cyberattack-electricity">The Record</source>
+      <category>Nation State</category>
+    </item>
     <item>
       <title>Django Advises Patch for Multiple Vulnerabilities</title>
       <link>https://secubuzz.com/news/django-advises-patch-for-multiple-vulnerabilities-1bf4cdb8</link>
@@ -35,13 +62,22 @@
       <category>Ransomware</category>
     </item>
     <item>
-      <title>HPE Issues Patches for Two Critical COP Flaws</title>
-      <link>https://secubuzz.com/news/hpe-issues-patches-for-two-critical-cop-flaws-ddfc540d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hpe-issues-patches-for-two-critical-cop-flaws-ddfc540d</guid>
-      <description><![CDATA[Hewlett Packard Enterprise released patches for two maximum-severity vulnerabilities in Networking Central On-Premises, including CVE-2026-137285 with a CVSS score of 10.0. The flaws include a hard-coded credentials issue that could enable full appliance takeover and unauthorized data access if exploited. Administrators should apply the released updates immediately and verify firmware integrity to mitigate the risk of remote code execution.]]></description>
+      <title>HPE COP Vulnerabilities Expose Remote Code Execution Risk</title>
+      <link>https://secubuzz.com/news/hpe-cop-vulnerabilities-expose-remote-code-executi-912eee3d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hpe-cop-vulnerabilities-expose-remote-code-executi-912eee3d</guid>
+      <description><![CDATA[Hewlett Packard Enterprise's Central On-Premises (COP) appliance is affected by critical vulnerabilities that allow attackers to gain full control of the device. The flaws, including a hard-coded credential flaw and malformed packet handling, enable remote code execution and unauthorized data access. Administrators should immediately apply the released patches, verify firmware integrity, and review HPE's security bulletin for detailed remediation steps.]]></description>
       <pubDate>Wed, 02 Dec 2026 14:57:04 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html">The Hacker News</source>
-      <category>CVE</category>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click</title>
+      <link>https://secubuzz.com/news/mcp-oauth-flaws-could-let-hackers-hijack-ai-connec-df4c2fe4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mcp-oauth-flaws-could-let-hackers-hijack-ai-connec-df4c2fe4</guid>
+      <description><![CDATA[Security flaws in three major online services could have let attackers gain access to AI-connected accounts after a signed-in user clicked a single malicious link. The findings cover a cloud collaboration platform, a social network’s advertising tools, and an online payments provider’s merchant tools.]]></description>
+      <pubDate>Wed, 02 Dec 2026 14:52:59 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/mcp-oauth-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Google Gemini CLI Vulnerability Enables Remote Command Execution</title>
@@ -87,6 +123,15 @@
       <pubDate>Wed, 02 Dec 2026 13:48:26 GMT</pubDate>
       <source url="https://cybersecuritynews.com/wardenstealer-malware/">Cyber Security News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls</title>
+      <link>https://secubuzz.com/news/google-introduces-new-android-protection-to-stop-h-1a18f69b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-introduces-new-android-protection-to-stop-h-1a18f69b</guid>
+      <description><![CDATA[Google is adding a new safeguard to Android 17 that blocks access to Developer options during calls with unknown contacts. Announced on December 1 as part of the December 2026 Android update. The change targets phone scams in which callers pressure people to change sensitive settings.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:45:27 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/google-introduces-new-android-protection/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Chrome Update Fixes 21 Critical Vulnerabilities</title>
@@ -195,6 +240,15 @@
       <pubDate>Wed, 02 Dec 2026 12:02:57 GMT</pubDate>
       <source url="https://cybersecuritynews.com/18-year-old-firmware-vulnerability/">Cyber Security News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Defense Critical Infrastructure Community Coordination Guide</title>
+      <link>https://secubuzz.com/news/defense-critical-infrastructure-community-coordina-d9cce223</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/defense-critical-infrastructure-community-coordina-d9cce223</guid>
+      <description><![CDATA[This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners.]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide">CISA</source>
+      <category>General</category>
     </item>
     <item>
       <title>USN-9413-1: Evolution vulnerability</title>
@@ -402,60 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 08:55:47 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/02/android-advanced-protection-features-update/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Google Enhances Android Scam Protection Features</title>
-      <link>https://secubuzz.com/news/google-enhances-android-scam-protection-features-d9776e3e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-enhances-android-scam-protection-features-d9776e3e</guid>
-      <description><![CDATA[Google announced new Android security and privacy enhancements to guard users against online scams, suspicious calls, and social engineering. The updates introduce advanced call-screening, scam-detection algorithms, and tighter privacy controls, aiming to reduce phishing and fraud attempts. These features roll out with the December Android 17 release and are available to all users via system updates.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:54:02 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106281: Important: xfsprogs security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106281-important-xfsprogs-security-updat-bcddc5c3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106281-important-xfsprogs-security-updat-bcddc5c3</guid>
-      <description><![CDATA[An update for xfsprogs is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:20:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106281">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Osaic Wealth Breach Exposes 3.3 Million Records</title>
-      <link>https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-records-23dffb94</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-records-23dffb94</guid>
-      <description><![CDATA[A data breach at Osaic Wealth exposed personal data of 3.3 million individuals. Attackers accessed names, SSNs, account numbers, and other sensitive information, indicating a successful compromise of the company’s data storage systems. Osaic has notified affected customers and is conducting a forensic investigation while urging users to monitor accounts for suspicious activity.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:15:56 GMT</pubDate>
-      <source url="https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases xfsprogs Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-xfsprogs-security-update-6250657c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-xfsprogs-security-update-6250657c</guid>
-      <description><![CDATA[Red Hat issued a security update for the xfsprogs package on RHEL 8.6 and RHEL 8.6 Extended Update Support. The update addresses multiple vulnerabilities rated as Important, with CVSS scores available via referenced CVE links, mitigating potential exploitation of the XFS filesystem utilities. Administrators should apply the RHSA-2026:106280 update promptly to ensure protection against the identified flaws.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:14:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106280">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues xfsprogs Update for RHEL 10.0</title>
-      <link>https://secubuzz.com/news/red-hat-issues-xfsprogs-update-for-rhel-10-0-0ee68df3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-xfsprogs-update-for-rhel-10-0-0ee68df3</guid>
-      <description><![CDATA[Red Hat released an xfsprogs security update for RHEL 10.0 Extended Update Support. The patch addresses several Important-rated vulnerabilities, with CVSS scores linked to CVE references, protecting the XFS filesystem tools from exploitation. Systems should install RHSA-2026:106285 promptly to close the identified security gaps and maintain compliance with RHEL 10.0 security baselines.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:14:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106285">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106277: Important: xfsprogs security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106277-important-xfsprogs-security-updat-b3cee2ff</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106277-important-xfsprogs-security-updat-b3cee2ff</guid>
-      <description><![CDATA[An update for xfsprogs is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:13:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106277">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
