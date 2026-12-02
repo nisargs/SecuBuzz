@@ -11,6 +11,118 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-106705-important-libreoffice-security-up-ab3d53ee",
+    "title": "RHSA-2026:106705: Important: libreoffice security update",
+    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106705",
+    "publishedAt": "2026-12-02T10:34:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106705-important-libreoffice-security-up",
+      "article-ab3d53ee",
+      "ab3d53ee",
+      "rhsa-2026-106705-important-libreoffice-security-up-2ee342",
+      "rhsa-2026-106705-important-libreoffice-security-update"
+    ]
+  },
+  {
+    "slug": "fbi-warns-of-scammers-posing-as-european-vcs-34197150",
+    "title": "FBI warns of scammers posing as European VCs",
+    "summary": "FBI warns of scammers impersonating European venture capitalists targeting U.S. technology startups via email. Scammers exploit publicly available investment data to craft convincing messages, potentially leading to cryptocurrency theft. Startups should verify contact authenticity, avoid sharing sensitive data before independent verification, and implement email filtering and multi-factor authentication today immediately.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+    "publishedAt": "2026-12-02T10:16:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-warns-of-scammers-posing-as-european-vcs",
+      "article-34197150",
+      "34197150",
+      "fbi-warns-of-scammers-posing-as-european-vcs-4ae7ab"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106697-important-libfontenc-security-upd-48bf7f7c",
+    "title": "RHSA-2026:106697: Important: libfontenc security update",
+    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106697",
+    "publishedAt": "2026-12-02T10:15:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106697-important-libfontenc-security-upd",
+      "article-48bf7f7c",
+      "48bf7f7c",
+      "rhsa-2026-106697-important-libfontenc-security-upd-2ee33f",
+      "rhsa-2026-106697-important-libfontenc-security-update"
+    ]
+  },
+  {
+    "slug": "us-startups-lured-by-fake-european-vcs-lose-crypto-fc753cd0",
+    "title": "US startups lured by fake European VCs, lose crypto",
+    "summary": "Criminals posing as European venture capitalists target U.S. tech startups, luring them into months-long investment negotiations. The scheme culminates in the theft of cryptocurrency after signing nondisclosure agreements and other contractual documents. Startups should verify identities through independent channels, avoid sharing wallet details before due diligence, and employ email authentication protocols.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/",
+    "publishedAt": "2026-12-02T09:56:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-startups-lured-by-fake-european-vcs-lose-crypto",
+      "article-fc753cd0",
+      "fc753cd0",
+      "us-startups-lured-by-fake-european-vcs-lose-crypto-7fc355"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106691-important-opentelemetry-collector-228c5a30",
+    "title": "RHSA-2026:106691: Important: opentelemetry-collector security update",
+    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106691",
+    "publishedAt": "2026-12-02T09:50:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106691-important-opentelemetry-collector",
+      "article-228c5a30",
+      "228c5a30",
+      "rhsa-2026-106691-important-opentelemetry-collector-2ee33f",
+      "rhsa-2026-106691-important-opentelemetry-collector-security-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106694-important-gstreamer1-plugins-base-2d06306b",
+    "title": "RHSA-2026:106694: Important: gstreamer1-plugins-base security update",
+    "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106694",
+    "publishedAt": "2026-12-02T09:45:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106694-important-gstreamer1-plugins-base",
+      "article-2d06306b",
+      "2d06306b",
+      "rhsa-2026-106694-important-gstreamer1-plugins-base-2ee33f",
+      "rhsa-2026-106694-important-gstreamer1-plugins-base-security-"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106699-moderate-clevis-security-update-3605c643",
     "title": "RHSA-2026:106699: Moderate: clevis security update",
     "summary": "An update for clevis is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -26,6 +138,25 @@ export const news: NewsBrief[] = [
       "article-3605c643",
       "3605c643",
       "rhsa-2026-106699-moderate-clevis-security-update-2ee33f"
+    ]
+  },
+  {
+    "slug": "google-allows-history-retention-while-opting-out-o-642491a3",
+    "title": "Google allows history retention while opting out of AI training",
+    "summary": "Google announced a new setting that permits users to keep their search history while opting out of AI training data usage. The change addresses privacy concerns by separating search history retention from the data used to train machine-learning models. Users can enable the setting in account preferences, and Google will continue to collect anonymized data for other services.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training",
+    "publishedAt": "2026-12-02T09:30:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-allows-history-retention-while-opting-out-o",
+      "article-642491a3",
+      "642491a3",
+      "google-allows-history-retention-while-opting-out-o-5cb6fb",
+      "google-allows-history-retention-while-opting-out-of-ai-train"
     ]
   },
   {
@@ -286,6 +417,25 @@ export const news: NewsBrief[] = [
       "8243ee48",
       "microsoft-warns-cyberstrikeai-is-being-used-to-att-5c5ccd",
       "microsoft-warns-cyberstrikeai-is-being-used-to-attack-linux-"
+    ]
+  },
+  {
+    "slug": "api-flaws-enable-massive-south-african-welfare-fra-8ed910a3",
+    "title": "API flaws enable massive South African welfare fraud",
+    "summary": "South African social security APIs were exploited to create accounts for young adults, claiming nearly half of all eligible benefits. The vulnerability arose from missing input validation and absent authentication checks, permitting unauthorized account creation. A patch enforcing strict authentication, rate limiting, and user activity monitoring has been released to mitigate the fraud.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+    "publishedAt": "2026-12-02T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "api-flaws-enable-massive-south-african-welfare-fra",
+      "article-8ed910a3",
+      "8ed910a3",
+      "api-flaws-enable-massive-south-african-welfare-fra-1a3626",
+      "api-flaws-enable-massive-south-african-welfare-fraud"
     ]
   },
   {
@@ -9315,158 +9465,6 @@ export const news: NewsBrief[] = [
       "article-2e4ce2bb",
       "2e4ce2bb",
       "drupal-sites-hijacked-via-second-critical-flaw-58f73f"
-    ]
-  },
-  {
-    "slug": "hackers-raise-freezer-to-100-c-lock-technicians-ou-c1744f43",
-    "title": "Hackers Raise Freezer to 100°C, Lock Technicians Out",
-    "summary": "Hackers set a freezer chamber’s temperature to 100°C at Salamerija Alpija in Slovenia and blocked technician login to the cooling control system. The attackers replaced the login screen with a photo of Italian minister Matteo Salvini, denying legitimate operators and risking food safety. Operators should verify firmware integrity, apply vendor patches, and enforce multi-factor authentication to prevent unauthorized control changes.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/freezer-control-cyberattack/",
-    "publishedAt": "2026-11-27T14:52:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-raise-freezer-to-100-c-lock-technicians-ou",
-      "article-c1744f43",
-      "c1744f43",
-      "hackers-raise-freezer-to-100-c-lock-technicians-ou-13f004",
-      "hackers-raise-freezer-to-100-c-lock-technicians-out"
-    ]
-  },
-  {
-    "slug": "nfs2root-cve-enables-full-control-of-unpatched-ser-4953ca47",
-    "title": "NFS2ROOT CVE Enables Full Control of Unpatched Servers",
-    "summary": "A critical Linux kernel flaw, CVE-2026-99362, lets attackers gain full control of unpatched NFS servers without authentication. The vulnerability affects the NFS server when NFSv4.1 or NFSv4.2 is enabled and the attacker can reach TCP port 2049, enabling remote code execution. Kernel maintainers have released a patch; administrators should update the kernel immediately and disable NFSv4 if possible.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nfs2root-linux-vulnerability/",
-    "publishedAt": "2026-11-27T14:48:39.000Z",
-    "cves": [
-      "CVE-2026-99362"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nfs2root-cve-enables-full-control-of-unpatched-ser",
-      "article-4953ca47",
-      "4953ca47",
-      "nfs2root-cve-enables-full-control-of-unpatched-ser-13fceb",
-      "nfs2root-cve-enables-full-control-of-unpatched-servers"
-    ]
-  },
-  {
-    "slug": "malwarebytes-offers-50-discount-on-security-subscr-f4ccff5a",
-    "title": "Malwarebytes Offers 50% Discount on Security Subscriptions",
-    "summary": "Malwarebytes offers a 50% discount on security subscriptions during its 2026 Black Friday and Cyber Monday promotion. The bundle covers antivirus, VPN, identity theft protection, and personal data removal services for individuals, families, and small businesses. Customers should review license terms, confirm activation dates, and monitor renewal schedules to maintain protection after the promotion ends.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-    "publishedAt": "2026-11-27T14:22:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malwarebytes-offers-50-discount-on-security-subscr",
-      "article-f4ccff5a",
-      "f4ccff5a",
-      "malwarebytes-offers-50-discount-on-security-subscr-17788e",
-      "malwarebytes-offers-50-discount-on-security-subscriptions"
-    ]
-  },
-  {
-    "slug": "japan-education-ministry-exposes-procurement-syste-98eb9007",
-    "title": "Japan Education Ministry Exposes Procurement System Breach",
-    "summary": "Hackers breached Japan’s education ministry procurement system, accessing business records and email addresses. The breach exploited an unspecified vulnerability in the ministry’s procurement platform, exposing sensitive corporate data and potentially enabling credential compromise. The ministry has disclosed the incident and is investigating; affected parties should monitor for phishing and consider credential rotation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/japan-education-ministry-cyberattack",
-    "publishedAt": "2026-11-27T14:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "japan-education-ministry-exposes-procurement-syste",
-      "article-98eb9007",
-      "98eb9007",
-      "japan-education-ministry-exposes-procurement-syste-7aea12",
-      "japan-education-ministry-exposes-procurement-system-breach"
-    ]
-  },
-  {
-    "slug": "mitel-advises-update-for-openscape-4000-vulnerabil-d2404ffb",
-    "title": "Mitel Advises Update for OpenScape 4000 Vulnerability",
-    "summary": "Mitel issued an advisory for a vulnerability affecting OpenScape 4000 and its Manager before version 11 R2.14. The flaw allows unauthorized access to configuration data, potentially enabling attackers to modify system settings; no public exploit is reported. Administrators should review the Mitel links and apply the available patch to secure the affected components.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1212",
-    "publishedAt": "2026-11-27T13:36:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mitel-advises-update-for-openscape-4000-vulnerabil",
-      "article-d2404ffb",
-      "d2404ffb",
-      "mitel-advises-update-for-openscape-4000-vulnerabil-69662a",
-      "mitel-advises-update-for-openscape-4000-vulnerability"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-ruby-4-0-update-for-rhel-9-a3a0ff11",
-    "title": "Red Hat Issues Critical Ruby 4.0 Update for RHEL 9.8",
-    "summary": "Red Hat released a critical security update for the ruby:4.0 module on RHEL 9.8 Extended Update Support. The patch addresses multiple high-severity vulnerabilities with CVSS scores, though specific CVE identifiers are not disclosed; the impact is classified as Critical. System administrators should apply the ruby:4.0 update immediately and verify the CVSS details linked in the advisory.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104035",
-    "publishedAt": "2026-11-27T13:26:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-ruby-4-0-update-for-rhel-9",
-      "article-a3a0ff11",
-      "a3a0ff11",
-      "red-hat-issues-critical-ruby-4-0-update-for-rhel-9-2ee23f",
-      "red-hat-issues-critical-ruby-4-0-update-for-rhel-9-8"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-ruby-3-3-security-update-1935c625",
-    "title": "Red Hat Releases Critical Ruby 3.3 Security Update",
-    "summary": "Red Hat issued a critical update for ruby:3.3 on RHEL 9.4 for SAP Solutions, fixing multiple high-impact flaws. The patch addresses several CVE-linked vulnerabilities, each with a high CVSS base score, though the advisory does not list specific CVE IDs. System administrators should apply the ruby:3.3 update promptly and verify application compatibility per Red Hat’s deployment guidance.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104036",
-    "publishedAt": "2026-11-27T13:25:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-ruby-3-3-security-update",
-      "article-1935c625",
-      "1935c625",
-      "red-hat-releases-critical-ruby-3-3-security-update-2ee23f"
-    ]
-  },
-  {
-    "slug": "fifa-systems-breached-personal-data-exposed-d9a1938a",
-    "title": "FIFA Systems Breached, Personal Data Exposed",
-    "summary": "FIFA’s internal systems were compromised, exposing a limited set of personal and business data to attackers. The intrusion involved unauthorized access to protected databases, but the attack vector and exact timing remain undisclosed. FIFA is coordinating with law enforcement and has initiated an internal investigation, urging affected parties to monitor for potential data misuse.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/",
-    "publishedAt": "2026-11-27T13:21:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fifa-systems-breached-personal-data-exposed",
-      "article-d9a1938a",
-      "d9a1938a",
-      "fifa-systems-breached-personal-data-exposed-63d470"
     ]
   }
 ];
