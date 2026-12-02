@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-critical-kernel-security-update-aebba143",
+    "title": "Red Hat Issues Critical Kernel Security Update",
+    "summary": "Red Hat released a kernel update for Red Enterprise Linux 9 addressing critical security flaws. The update fixes multiple kernel vulnerabilities with CVSS base scores indicating critical severity, though specific CVE identifiers are not listed in the advisory. Administrators should apply the RHSA-2026-105696 update immediately to mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105696",
+    "publishedAt": "2026-12-02T00:44:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-security-update",
+      "article-aebba143",
+      "aebba143",
+      "red-hat-issues-critical-kernel-security-update-2ee2cb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-container-networking-upda-62ff7c27",
+    "title": "Red Hat Issues Important Container Networking Update",
+    "summary": "Red Hat released a security update for containernetworking-plugins on Red Enterprise Linux 9.4 for SAP Solutions. The update addresses multiple vulnerabilities with CVSS base scores indicating important severity, as listed in the advisory references, though specific CVE identifiers are not disclosed. Systems should install the RHSA-2026-106336 update promptly to secure container networking components.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106336",
+    "publishedAt": "2026-12-02T00:41:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-container-networking-upda",
+      "article-62ff7c27",
+      "62ff7c27",
+      "red-hat-issues-important-container-networking-upda-2ee333",
+      "red-hat-issues-important-container-networking-update"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106406-moderate-rpm-security-update-9a51b0e4",
     "title": "RHSA-2026:106406: Moderate: rpm security update",
     "summary": "An update for rpm is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -348,6 +385,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9360-1-pgpdump-vulnerability-42e9f009",
+    "title": "USN-9360-1: pgpdump vulnerability",
+    "summary": "It was discovered that pgpdump incorrectly handled certain inputs, which could result in an infinite loop. An attacker could possibly use this issue to cause pgpdump to use excessive resources, leading to a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9360-1",
+    "publishedAt": "2026-12-01T21:10:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9360-1-pgpdump-vulnerability",
+      "article-42e9f009",
+      "42e9f009",
+      "usn-9360-1-pgpdump-vulnerability-7e5cba"
+    ]
+  },
+  {
     "slug": "usn-9359-1-pgagent-vulnerability-7b26ebb4",
     "title": "USN-9359-1: pgAgent vulnerability",
     "summary": "It was discovered that pgAgent used an insufficiently seeded random number generator when creating the temporary directory for batch job scripts. A local attacker could possibly use this issue to pre-create the directory and prevent pgAgent from running jobs, resulting in a denial of service.",
@@ -459,6 +514,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-106282-important-xfsprogs-security-updat-1c5c4077",
+    "title": "RHSA-2026:106282: Important: xfsprogs security update",
+    "summary": "An update for xfsprogs is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106282",
+    "publishedAt": "2026-12-01T20:34:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106282-important-xfsprogs-security-updat",
+      "article-1c5c4077",
+      "1c5c4077",
+      "rhsa-2026-106282-important-xfsprogs-security-updat-2ee330",
+      "rhsa-2026-106282-important-xfsprogs-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106002-important-gnome-remote-desktop-se-ffcb096e",
+    "title": "RHSA-2026:106002: Important: gnome-remote-desktop security update",
+    "summary": "An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106002",
+    "publishedAt": "2026-12-01T20:34:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106002-important-gnome-remote-desktop-se",
+      "article-ffcb096e",
+      "ffcb096e",
+      "rhsa-2026-106002-important-gnome-remote-desktop-se-2ee328",
+      "rhsa-2026-106002-important-gnome-remote-desktop-security-upd"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106286-important-rsyslog-security-update-26935dff",
     "title": "RHSA-2026:106286: Important: rsyslog security update",
     "summary": "An update for rsyslog is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -548,6 +641,27 @@ export const news: NewsBrief[] = [
       "da74d5fd",
       "chrome-updates-extended-stable-channel-to-156-0-80-2802de",
       "chrome-updates-extended-stable-channel-to-156-0-8078-129"
+    ]
+  },
+  {
+    "slug": "chrome-stable-update-adds-two-critical-cves-b7082539",
+    "title": "Chrome Stable Update Adds Two Critical CVEs",
+    "summary": "Google Chrome’s stable channel update for Windows, macOS, and Linux adds 229 fixes, including two critical bugs. CVE-2026-141751 is a use-after-free in writing assistance, while CVE-2026-141729 is a buffer overflow in ANGLE. The patch is released via the stable channel; users should update to 158.0.8127.107/108 immediately to mitigate the flaws.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+    "publishedAt": "2026-12-01T20:13:50.179Z",
+    "cves": [
+      "CVE-2026-141751",
+      "CVE-2026-141729"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-stable-update-adds-two-critical-cves",
+      "article-b7082539",
+      "b7082539",
+      "chrome-stable-update-adds-two-critical-cves-4b30e1"
     ]
   },
   {
@@ -645,6 +759,24 @@ export const news: NewsBrief[] = [
       "76023c1f",
       "aws-postgresql-logfdw-path-traversal-cve-2026-1398-4da626",
       "aws-postgresql-logfdw-path-traversal-cve-2026-139820"
+    ]
+  },
+  {
+    "slug": "chromeos-beta-update-to-os-16883-23-0-eecad14e",
+    "title": "ChromeOS Beta Update to OS 16883.23.0",
+    "summary": "Google updated the ChromeOS and ChromeOS Flex beta channel to OS 16883.23.0 and browser 159.0.8154.54 for most devices. The release adds new features and bug fixes, with no security issues disclosed. Beta users should apply the update via system settings in the next few days to receive the latest improvements.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos.html",
+    "publishedAt": "2026-12-01T19:44:01.208Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chromeos-beta-update-to-os-16883-23-0",
+      "article-eecad14e",
+      "eecad14e",
+      "chromeos-beta-update-to-os-16883-23-0-d146d9"
     ]
   },
   {
@@ -1330,6 +1462,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "arctic-wolf-launches-ai-focused-security-portal-ac266bc0",
+    "title": "Arctic Wolf Launches AI-Focused Security Portal",
+    "summary": "Arctic Wolf launched a new portal for the AI era, helping security teams manage AI risks and benefits. It provides governance, monitoring, and rapid deployment tools for AI agents, addressing operational complexity. Teams should adopt the portal to streamline AI use and enforce controls across cloud and on-premises environments globally.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/meet-the-new-arctic-wolf-portal-built-for-the-ai-era/",
+    "publishedAt": "2026-12-01T15:00:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-launches-ai-focused-security-portal",
+      "article-ac266bc0",
+      "ac266bc0",
+      "arctic-wolf-launches-ai-focused-security-portal-3461d7"
+    ]
+  },
+  {
     "slug": "huntress-launches-managed-espm-to-detect-remote-ac-5d8b41db",
     "title": "Huntress Launches Managed ESPM to Detect Remote Access Tools",
     "summary": "Huntress introduced Managed Endpoint Security Posture Management (ESPM) that scans Windows endpoints for remote access tools. The solution identifies malicious RMM and ClickFix utilities, providing visibility into potential vulnerabilities and preventing unauthorized remote monitoring. Customers can deploy the fully managed ESPM to enforce endpoint hardening, apply patches, and block detected tools, enhancing overall Windows security posture.",
@@ -1517,6 +1667,24 @@ export const news: NewsBrief[] = [
       "108ff1fe",
       "typo3-path-disclosure-enables-potential-xss-attack-529736",
       "typo3-path-disclosure-enables-potential-xss-attacks"
+    ]
+  },
+  {
+    "slug": "spectro-cloud-launches-paletteai-agent-launchpad-6628ec41",
+    "title": "Spectro Cloud Launches PaletteAI Agent Launchpad",
+    "summary": "Spectro Cloud introduced PaletteAI Agent Launchpad, a preview tool for deploying and governing AI agents in disconnected, air-gapped, and sovereign environments. The early preview enables faster production rollout of agents, but governance controls lag behind, raising concerns for regulated organizations. Federal agencies and regulated enterprises should evaluate the Launchpad to balance rapid AI deployment with compliance controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/",
+    "publishedAt": "2026-12-01T13:20:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "spectro-cloud-launches-paletteai-agent-launchpad",
+      "article-6628ec41",
+      "6628ec41",
+      "spectro-cloud-launches-paletteai-agent-launchpad-4ae05e"
     ]
   },
   {
@@ -9284,173 +9452,6 @@ export const news: NewsBrief[] = [
       "eac9e01b",
       "zero-leakage-consent-management-replaces-static-co-1d950e",
       "zero-leakage-consent-management-replaces-static-cookie-banne"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103848-moderate-ruby-3-3-security-bug-fi-2463b666",
-    "title": "RHSA-2026:103848: Moderate: ruby:3.3 security, bug fix, and enhancement update",
-    "summary": "An update for the ruby:3.3 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103848",
-    "publishedAt": "2026-11-26T15:20:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103848-moderate-ruby-3-3-security-bug-fi",
-      "article-2463b666",
-      "2463b666",
-      "rhsa-2026-103848-moderate-ruby-3-3-security-bug-fi-2ee1e9",
-      "rhsa-2026-103848-moderate-ruby-3-3-security-bug-fix-and-enha"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-ruby-update-for-rhel-9-6-8a9648c8",
-    "title": "Red Hat Issues Critical Ruby Update for RHEL 9.6",
-    "summary": "Red Hat released a critical security update for the ruby module on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses multiple high-severity vulnerabilities, each with a CVSS base score, that could allow attackers to execute arbitrary code or compromise system integrity. Users should apply the ruby update immediately to mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103850",
-    "publishedAt": "2026-11-26T15:20:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-ruby-update-for-rhel-9-6",
-      "article-8a9648c8",
-      "8a9648c8",
-      "red-hat-issues-critical-ruby-update-for-rhel-9-6-2ee1e9"
-    ]
-  },
-  {
-    "slug": "polinrider-poisoned-7-600-github-repositories-49f55d40",
-    "title": "PolinRider Poisoned 7,600 GitHub Repositories",
-    "summary": "North Korea-linked PolinRider actors have planted a Python loader in more than 7,600 GitHub repositories, targeting open-source projects. The loader resides in small utils packages or conftest.py files, executing when Python imports the module and reading the latest transaction data. Security teams should scan repositories for suspicious imports, remove malicious code, and apply the SafeDep advisory to mitigate the spread.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-    "publishedAt": "2026-11-26T15:13:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "polinrider-poisoned-7-600-github-repositories",
-      "article-49f55d40",
-      "49f55d40",
-      "polinrider-poisoned-7-600-github-repositories-31308e"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103843-critical-ruby-2-5-security-update-f210d6ea",
-    "title": "RHSA-2026:103843: Critical: ruby:2.5 security update",
-    "summary": "An update for the ruby:2.5 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103843",
-    "publishedAt": "2026-11-26T14:57:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103843-critical-ruby-2-5-security-update",
-      "article-f210d6ea",
-      "f210d6ea",
-      "rhsa-2026-103843-critical-ruby-2-5-security-update-2ee1e9"
-    ]
-  },
-  {
-    "slug": "github-pull-requests-harbor-password-stealing-malw-aa95ae73",
-    "title": "GitHub Pull Requests Harbor Password-Stealing Malware",
-    "summary": "Hackers embedded password-stealing malware in pull requests for AsyncAPI Generator, CircuitVerse, and Open Food Facts, compromising software builds. The malicious code executed during automated release workflows, allowing attackers to harvest credentials from build environments without user interaction. Maintainers removed 40 installers from GitHub Actions and should audit code reviews, apply the latest security patches, and enforce strict dependency checks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/password-stealing-malware/",
-    "publishedAt": "2026-11-26T14:50:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-pull-requests-harbor-password-stealing-malw",
-      "article-aa95ae73",
-      "aa95ae73",
-      "github-pull-requests-harbor-password-stealing-malw-1f6554",
-      "github-pull-requests-harbor-password-stealing-malware"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-ruby-2-5-security-update-3230324c",
-    "title": "Red Hat Releases Critical Ruby 2.5 Security Update",
-    "summary": "Red Hat issues a critical security update for the ruby:2.5 module on RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update fixes multiple high-risk vulnerabilities; CVE identifiers and CVSS scores are listed in the advisory references. Administrators should apply the ruby:2.5 update via yum or dnf immediately to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103842",
-    "publishedAt": "2026-11-26T14:48:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-ruby-2-5-security-update",
-      "article-3230324c",
-      "3230324c",
-      "red-hat-releases-critical-ruby-2-5-security-update-2ee1e9"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-ruby-update-for-rhel-10-8756c79c",
-    "title": "Red Hat Issues Critical Ruby Update for RHEL 10",
-    "summary": "Red Hat released a critical security update for the ruby package on RHEL 10.0 Extended Update Support. The patch fixes multiple high-severity vulnerabilities, such as integer overflows and buffer overflows, that could enable local privilege escalation or remote code execution. System administrators should apply the update immediately and confirm that the ruby package is at the latest version.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103851",
-    "publishedAt": "2026-11-26T14:48:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-ruby-update-for-rhel-10",
-      "article-8756c79c",
-      "8756c79c",
-      "red-hat-issues-critical-ruby-update-for-rhel-10-2ee1e9"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-ruby-2-5-security-update-9f40644a",
-    "title": "Red Hat Issues Critical Ruby 2.5 Security Update",
-    "summary": "Red Hat released a critical security update for the ruby:2.5 module on RHEL 8.4 and Extended Update Support platforms. The update addresses high-severity integer and buffer overflows that could allow local privilege escalation or remote code execution. Administrators should apply the patch immediately and ensure the ruby:2.5 package is updated.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103846",
-    "publishedAt": "2026-11-26T14:46:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-ruby-2-5-security-update",
-      "article-9f40644a",
-      "9f40644a",
-      "red-hat-issues-critical-ruby-2-5-security-update-2ee1e9"
-    ]
-  },
-  {
-    "slug": "pyjwt-vulnerabilities-enable-dos-and-token-bypass-8a613118",
-    "title": "PyJWT Vulnerabilities Enable DoS and Token Bypass",
-    "summary": "PyJWT in Ubuntu 22.04 LTS has two vulnerabilities that can trigger denial of service or bypass token claim checks. CVE-2026-102265 exploits improper error handling in nested token headers; CVE-2026-103001 alters options mapping when signature verification is disabled, enabling reuse to bypass expiration. Ubuntu advises installing the patched PyJWT package via apt to mitigate both denial-of-service and authentication-bypass risks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9212-1",
-    "publishedAt": "2026-11-26T14:45:08.000Z",
-    "cves": [
-      "CVE-2026-102265",
-      "CVE-2026-103001"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "pyjwt-vulnerabilities-enable-dos-and-token-bypass",
-      "article-8a613118",
-      "8a613118",
-      "pyjwt-vulnerabilities-enable-dos-and-token-bypass-7e6d10"
     ]
   }
 ];

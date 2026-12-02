@@ -1,5 +1,464 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-140234",
+    "cveID": "CVE-2026-140234",
+    "slug": "cve-2026-140234",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-158",
+    "ransomware": false,
+    "description": "Names are cut at the first NUL with .replace(/\\0.*/, ''). Without the s flag, . doesn't match \\n, \\r, U+2028 or U+2029. If one of these follows the NUL, only part of the name is removed, and the NUL remains. The GHSA-gvwx-54wh-qm9j fix (7.5.17, commit 7a635c2) added this regex for PAX values on the assumption that PAX lines can't contain line terminators.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140234"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140235",
+    "cveID": "CVE-2026-140235",
+    "slug": "cve-2026-140235",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "node-tar parses POSIX pax extended headers by splitting the header body on every newline and validating each resulting line's length prefix, instead of consuming length-delimited records as the format specifies.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140235"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140236",
+    "cveID": "CVE-2026-140236",
+    "slug": "cve-2026-140236",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "The GHSA-vmf3 fix (7.5.16, commit 21a8220) stopped Header.decode from applying extended-header values to non-file blocks. ReadEntry, however, still copies the PAX size onto meta entries (GNU long-name/long-link and PAX headers), and the parser uses that value to decide how many bytes belong to the meta entry. node-tar can therefore frame an archive differently from other tar implementations.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140236"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140237",
+    "cveID": "CVE-2026-140237",
+    "slug": "cve-2026-140237",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "A crafted tar archive containing consecutive PAX headers can make node-tar interpret a block inside a PAX metadata body as a real filesystem entry. Under default options, both tar.list() and tar.extract() expose the hidden entry, and extraction can truncate an existing file inside the destination directory.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140237"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140238",
+    "cveID": "CVE-2026-140238",
+    "slug": "cve-2026-140238",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "node-tar's PAX extended-header record framing is not enforced by byte length, so a newline embedded in any PAX value is reinterpreted on extraction as a record boundary. This lets an attacker forge arbitrary PAX records (path, linkpath, size, uid, ...) for an entry, overriding its real header-derived attributes.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140238"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140239",
+    "cveID": "CVE-2026-140239",
+    "slug": "cve-2026-140239",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "A tar archive with a Global Extended Header (PAX type g) with a linkpath field injects that value into every entry returned by tar.Parser , including plain File and Directory entries, with zero warnings under strict: true. This happens because header.js's #slurp() correctly excludes linkpath from global headers, but read-entry.js's #slurp() does not apply the same filter.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140239"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140240",
+    "cveID": "CVE-2026-140240",
+    "slug": "cve-2026-140240",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-401",
+    "ransomware": false,
+    "description": "The GHSA-f5x3-32g6-xq36 fix bounded the depth (component count) of entry.path with maxDepth. The path-reservation code still computes every ancestor prefix of each reserved path, and its cost grows with the number of components multiplied by the path length. That bound doesn't apply to linkpath, nor to long components within the depth limit.",
+    "requiredAction": "Upgrade tar to version 8.0.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140240"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140241",
+    "cveID": "CVE-2026-140241",
+    "slug": "cve-2026-140241",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "An unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd support (Node 18.x, 20.x, 21.x, 22.0-22.14, 23.0-23.7, all of which satisfy the package's declared engines: node >= 18).",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-72fp-85cc-g945"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140241"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140242",
+    "cveID": "CVE-2026-140242",
+    "slug": "cve-2026-140242",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-1284",
+    "ransomware": false,
+    "description": "tar (node-tar) does not validate that a numeric size value supplied through a PAX extended header (typeflag x) is finite before it is applied to the following archive entry. A PAX record such as 17 size=Infinity\\n is coerced to the JavaScript number Infinity and accepted, because the only guard on the value is a >= 0 check and Infinity >= 0 is true.",
+    "requiredAction": "Upgrade tar to version 7.5.24 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140242"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140244",
+    "cveID": "CVE-2026-140244",
+    "slug": "cve-2026-140244",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "node-tar checks that a symlink's target stays inside cwd, but the check is lexical. It runs path.resolve(dirname, linkpath), which collapses .. without following symlinks. Entry 1 s1 -> . is accepted because its target is cwd. Entry 2 s2 -> s1/../secret.txt resolves lexically to <cwd>/secret.txt and is accepted too.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140244"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140245",
+    "cveID": "CVE-2026-140245",
+    "slug": "cve-2026-140245",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "A relative symlink linkpath is validated against path.posix.dirname(entry.path) but created at path.resolve(cwd, entry.path). An entry named 'x/.' shifts the check's base one level shallower, so one '..' is absorbed by the check and the link still escapes the extraction directory, with default options and no warning. Regression in 7.5.5-7.5.22 (introduced by the #450 fix).",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140245"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140246",
+    "cveID": "CVE-2026-140246",
+    "slug": "cve-2026-140246",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "On a non-Windows host, extracting a crafted tar with default options makes node-tar (<= 7.5.22, current latest) create a SymbolicLink whose target resolves OUTSIDE the extraction directory, breaking the documented guarantee that \"Link and SymbolicLink entries are not allowed to target locations outside of the extraction folder\".",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140246"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140247",
+    "cveID": "CVE-2026-140247",
+    "slug": "cve-2026-140247",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "With default options, tar.x() / Unpack / UnpackSync can be made to create SymbolicLink entries whose targets resolve outside the extraction directory, although the README states that \"Link and SymbolicLink entries are not allowed to target locations outside of the extraction folder\". The trick is a .. segment that follows a symlink created earlier by the same archive: l1 SymbolicLink -> .",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140247"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140248",
+    "cveID": "CVE-2026-140248",
+    "slug": "cve-2026-140248",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Nested symlink target can escape node-tar extraction root",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-59",
+    "ransomware": false,
+    "description": "With default preservePaths: false, tar 7.5.22 can extract a symbolic link whose effective target is outside the extraction directory. A crafted archive first creates one in-root symlink and then a second symlink whose target contains that symlink followed by ...",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140248"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140249",
+    "cveID": "CVE-2026-140249",
+    "slug": "cve-2026-140249",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "Summary With default options, tar.x() in tar 7.5.5 through 7.5.23 (the latest release) creates a symbolic link that points outside the extraction directory, and raises no warning. The archive needs only a directory and two symlinks.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140249"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140250",
+    "cveID": "CVE-2026-140250",
+    "slug": "cve-2026-140250",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "With default options, tar.x() in tar@7.5.22 (and every release since 7.5.5) extracts a symbolic link that resolves outside the extraction directory when the link target passes through another symlink from the same archive and then uses .. — for example sub/up -> .. followed by esc -> sub/up/... Both symlink-target checks collapse ..",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140250"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140251",
+    "cveID": "CVE-2026-140251",
+    "slug": "cve-2026-140251",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-667",
+    "ransomware": false,
+    "description": "An unauthenticated remote-input denial of service allows a crafted tar archive of about 1.5 KB to permanently and silently hang node-tar's default asynchronous extraction. When a Link or SymbolicLink entry has a linkpath that is an ancestor (or descendant) directory of the entry's own path, the internal path-reservation queue enters an unsatisfiable state.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140251"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-141468",
     "cveID": "CVE-2026-141468",
     "slug": "cve-2026-141468",
@@ -878,461 +1337,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141523"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-118516",
-    "cveID": "CVE-2026-118516",
-    "slug": "cve-2026-118516",
-    "vendor": "Composer",
-    "product": "symfony/routing",
-    "name": "Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "For routes that have a host, CompiledUrlMatcher matches the string $host.'.'.$pathinfo against the host regexp followed by the path regexp. A host placeholder could match /, so it could eat the start of the path, while UrlMatcher matches the host and the path separately and finds no route.",
-    "requiredAction": "Upgrade symfony/routing to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xqw3-x93m-887x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118516"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140252",
-    "cveID": "CVE-2026-140252",
-    "slug": "cve-2026-140252",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-667",
-    "ransomware": false,
-    "description": "When node-tar's synchronous stream extraction (tar.x({ sync: true }) without the file option, or a directly-constructed UnpackSync stream) processes any archive entry that fails, the stream never emits end, finish, or close. A single failing entry, for example a hardlink whose target does not exist (one 512-byte entry), emits a TAR_ENTRY_ERROR warning and then hangs the stream.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-25mm-r35j-6hgm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140252"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140015",
-    "cveID": "CVE-2026-140015",
-    "slug": "cve-2026-140015",
-    "vendor": "RubyGems",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "A WebSocket server implemented using websocket-driver can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.",
-    "requiredAction": "Upgrade websocket-driver to version 0.9.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7c6x-34q5-4g2j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140015"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140001",
-    "cveID": "CVE-2026-140001",
-    "slug": "cve-2026-140001",
-    "vendor": "npm",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "A server accepting WebSocket connections using websocket-driver can be made to run out of memory by a client sending an indefinite stream of zero-length fragmented message frames.",
-    "requiredAction": "Upgrade websocket-driver to version 0.8.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7487-9gcw-9w8w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140001"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140002",
-    "cveID": "CVE-2026-140002",
-    "slug": "cve-2026-140002",
-    "vendor": "npm",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "A WebSocket server implemented using websocket-driver can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.",
-    "requiredAction": "Upgrade websocket-driver to version 0.8.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v674-7268-hvqh"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140002"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140095",
-    "cveID": "CVE-2026-140095",
-    "slug": "cve-2026-140095",
-    "vendor": "Pip",
-    "product": "semver",
-    "name": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "python-semver/python-semver is the Python Semantic Versioning library published on PyPI as semver. At src/semver/version.py:95 it defines: The pattern is used by bump_build() to find and increment the last numeric component of a version string's build metadata.",
-    "requiredAction": "Upgrade semver to version 3.1.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140095"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140098",
-    "cveID": "CVE-2026-140098",
-    "slug": "cve-2026-140098",
-    "vendor": "npm",
-    "product": "vite",
-    "name": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "With 8.4.0-beta.1, the contents of files that are outside server.fs.allow and not included in server.fs.deny can be returned to the browser.",
-    "requiredAction": "Upgrade vite to version 8.4.0-beta.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qppr-rxr4-jjq2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140098"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140014",
-    "cveID": "CVE-2026-140014",
-    "slug": "cve-2026-140014",
-    "vendor": "Rust (Cargo)",
-    "product": "cookie",
-    "name": "cookie: Private cookie nonces can repeat in processes that fork",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-323",
-    "ransomware": false,
-    "description": "Only applications that call fork() and then add private (encrypted) cookies on the thread that forked, in more than one of the resulting processes. This is an uncommon way to deploy a Rust web application. In particular: Rocket is not affected. axum is not affected as normally run. It is affected only when an application forks worker processes itself and runs each on a current-thread runtime.",
-    "requiredAction": "Upgrade cookie to version 0.18.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8wcq-xq25-7fhm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140014"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140099",
-    "cveID": "CVE-2026-140099",
-    "slug": "cve-2026-140099",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "pki.privateKeyFromPem() and pki.privateKeyFromAsn1() ignore the RSAPrivateKey version and the otherPrimeInfos field, so a multi-prime RSA key is read with only its first two primes. Signatures made with such a key are invalid, and each one reveals a factor of the modulus to anyone who sees it. Fixed in node-forge 1.4.4.",
-    "requiredAction": "Upgrade node-forge to version 1.4.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-w73w-hhm4-q25p"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140099"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140102",
-    "cveID": "CVE-2026-140102",
-    "slug": "cve-2026-140102",
-    "vendor": "npm",
-    "product": "http-proxy-middleware",
-    "name": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "1. run gateway.js 2. run client.js 3. gateway process crash A remote unauthenticated attacker can crash the whole gateway process with a single Upgrade request and a TCP RST, even when on.error and the server's error and clientError events are all handled.",
-    "requiredAction": "Upgrade http-proxy-middleware to version 2.0.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140102"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-955h-xwp6-26x3",
-    "cveID": "GHSA-955h-xwp6-26x3",
-    "slug": "ghsa-955h-xwp6-26x3",
-    "vendor": "Go",
-    "product": "siyuan (kernel) · siyuan-note",
-    "name": "SiYuan Publish service exposes block memos to Readers",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "The SiYuan Publish service could include editor-authored block memos in rendered block responses sent to Readers. Visitors could also receive those memos when Publish authentication was disabled. This exposed private memo text associated with blocks the visitor could already read. Stable releases through 3.8.11 are affected.",
-    "requiredAction": "Upgrade siyuan (kernel) · siyuan-note to version 0.0.0-20261122171300-b54e69e74e63 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-955h-xwp6-26x3"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140012",
-    "cveID": "CVE-2026-140012",
-    "slug": "cve-2026-140012",
-    "vendor": "npm",
-    "product": "terser",
-    "name": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-540",
-    "ransomware": false,
-    "description": "Leakage of user source code, which may include comments, constants with secret tokens, etc. When using Terser with an input sourcemap (sourceMap.content), and this input sourcemap has original source information (sourcesContent), Terser leaks this sourcesContent into the output, even when the user specified includeSources: false to opt-out.",
-    "requiredAction": "Upgrade terser to version 4.8.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140012"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139998",
-    "cveID": "CVE-2026-139998",
-    "slug": "cve-2026-139998",
-    "vendor": "npm",
-    "product": "react-router",
-    "name": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "A vulnerability in React Router’s route matching may cause excessive CPU consumption when processing specially crafted paths, potentially resulting in denial of service. Affected Modes: Declarative, Data, Framework, RSC Data (unstable), and RSC Framework (unstable). Impact may occur in the browser or on the server, depending on where route matching runs.",
-    "requiredAction": "Upgrade react-router to version 7.18.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139998"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139999",
-    "cveID": "CVE-2026-139999",
-    "slug": "cve-2026-139999",
-    "vendor": "npm",
-    "product": "react-router",
-    "name": "React Router: Cross-scheme CSRF bypass in Origin validation",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 6,
-    "severity": "Medium",
-    "cwe": "CWE-352",
-    "ransomware": false,
-    "description": "A flaw in React Router’s server-side origin validation may allow cross-site request forgery under certain deployment and session configurations, potentially enabling unauthorized actions on behalf of authenticated users. Affected Modes: Framework, RSC Data (unstable), and RSC Framework (unstable).",
-    "requiredAction": "Upgrade react-router to version 7.18.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8wpx-2pj4-ggvx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139999"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-139997",
-    "cveID": "CVE-2026-139997",
-    "slug": "cve-2026-139997",
-    "vendor": "npm",
-    "product": "react-router",
-    "name": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-601",
-    "ransomware": false,
-    "description": "Improper redirect URL handling in React Router may allow applications using untrusted redirect destinations to send users to attacker-controlled websites, potentially facilitating phishing attacks. Affected Modes: Data, Framework, RSC Data (unstable), and RSC Framework (unstable). Exploitation requires an application to use attacker-controlled input as a redirect destination.",
-    "requiredAction": "Upgrade react-router to version 7.18.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139997"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140003",
-    "cveID": "CVE-2026-140003",
-    "slug": "cve-2026-140003",
-    "vendor": "npm",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "An unauthenticated remote client can trigger an instant crash and denial of service by sending a WebSocket draft76 handshake with specially crafted headers.",
-    "requiredAction": "Upgrade websocket-driver to version 0.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140003"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140016",
-    "cveID": "CVE-2026-140016",
-    "slug": "cve-2026-140016",
-    "vendor": "RubyGems",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 9.1,
-    "severity": "Critical",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "An unauthenticated remote client can trigger message corruption and denial of service by starting a draft75 or draft76 WebSocket connection and sending a brief sequence of bytes. The byte sequence is parsed incorrectly and can lead to duplicate messages or server crash.",
-    "requiredAction": "Upgrade websocket-driver to version 0.9.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140016"
       }
     ],
     "source": "GITHUB"

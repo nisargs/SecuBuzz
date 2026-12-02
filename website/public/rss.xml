@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:49:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:47:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Critical Kernel Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-security-update-aebba143</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-security-update-aebba143</guid>
+      <description><![CDATA[Red Hat released a kernel update for Red Enterprise Linux 9 addressing critical security flaws. The update fixes multiple kernel vulnerabilities with CVSS base scores indicating critical severity, though specific CVE identifiers are not listed in the advisory. Administrators should apply the RHSA-2026-105696 update immediately to mitigate the identified risks.]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:44:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105696">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Container Networking Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-container-networking-upda-62ff7c27</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-container-networking-upda-62ff7c27</guid>
+      <description><![CDATA[Red Hat released a security update for containernetworking-plugins on Red Enterprise Linux 9.4 for SAP Solutions. The update addresses multiple vulnerabilities with CVSS base scores indicating important severity, as listed in the advisory references, though specific CVE identifiers are not disclosed. Systems should install the RHSA-2026-106336 update promptly to secure container networking components.]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:41:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106336">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:106406: Moderate: rpm security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-106406-moderate-rpm-security-update-9a51b0e4</link>
@@ -161,6 +179,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>USN-9360-1: pgpdump vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9360-1-pgpdump-vulnerability-42e9f009</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9360-1-pgpdump-vulnerability-42e9f009</guid>
+      <description><![CDATA[It was discovered that pgpdump incorrectly handled certain inputs, which could result in an infinite loop. An attacker could possibly use this issue to cause pgpdump to use excessive resources, leading to a denial of service.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:10:59 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9360-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>USN-9359-1: pgAgent vulnerability</title>
       <link>https://secubuzz.com/news/usn-9359-1-pgagent-vulnerability-7b26ebb4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/usn-9359-1-pgagent-vulnerability-7b26ebb4</guid>
@@ -215,6 +242,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:106282: Important: xfsprogs security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106282-important-xfsprogs-security-updat-1c5c4077</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106282-important-xfsprogs-security-updat-1c5c4077</guid>
+      <description><![CDATA[An update for xfsprogs is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:34:48 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106282">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106002: Important: gnome-remote-desktop security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106002-important-gnome-remote-desktop-se-ffcb096e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106002-important-gnome-remote-desktop-se-ffcb096e</guid>
+      <description><![CDATA[An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:34:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106002">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RHSA-2026:106286: Important: rsyslog security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-106286-important-rsyslog-security-update-26935dff</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106286-important-rsyslog-security-update-26935dff</guid>
@@ -260,6 +305,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Chrome Stable Update Adds Two Critical CVEs</title>
+      <link>https://secubuzz.com/news/chrome-stable-update-adds-two-critical-cves-b7082539</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-stable-update-adds-two-critical-cves-b7082539</guid>
+      <description><![CDATA[Google Chrome’s stable channel update for Windows, macOS, and Linux adds 229 fixes, including two critical bugs. CVE-2026-141751 is a use-after-free in writing assistance, while CVE-2026-141729 is a buffer overflow in ANGLE. The patch is released via the stable channel; users should update to 158.0.8127.107/108 immediately to mitigate the flaws.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:13:50 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html">Google Chrome Releases</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Arctic Wolf Demonstrates Shadow AI Discovery Report</title>
       <link>https://secubuzz.com/news/arctic-wolf-demonstrates-shadow-ai-discovery-repor-5404fde9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-demonstrates-shadow-ai-discovery-repor-5404fde9</guid>
@@ -303,6 +357,15 @@
       <pubDate>Tue, 01 Dec 2026 19:45:30 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>ChromeOS Beta Update to OS 16883.23.0</title>
+      <link>https://secubuzz.com/news/chromeos-beta-update-to-os-16883-23-0-eecad14e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-beta-update-to-os-16883-23-0-eecad14e</guid>
+      <description><![CDATA[Google updated the ChromeOS and ChromeOS Flex beta channel to OS 16883.23.0 and browser 159.0.8154.54 for most devices. The release adds new features and bug fixes, with no security issues disclosed. Beta users should apply the update via system settings in the next few days to receive the latest improvements.]]></description>
+      <pubDate>Tue, 01 Dec 2026 19:44:01 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos.html">Google Chrome Releases</source>
+      <category>General</category>
     </item>
     <item>
       <title>VK App Returns to App Store as Dog-Owner Utility</title>
@@ -393,69 +456,6 @@
       <pubDate>Tue, 01 Dec 2026 17:22:34 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9344-1">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9343-1: TNEF vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9343-1-tnef-vulnerabilities-608e2457</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9343-1-tnef-vulnerabilities-608e2457</guid>
-      <description><![CDATA[If a user were tricked into opening a specially crafted email attachment, an attacker could possibly use this issue to write arbitrary files to the file system or cause TNEF to crash, resulting in a denial of service. (CVE-2019-18849) It was discovered that TNEF did not properly validate buffer boundaries when processing uncompressed RTF data, leading to an out-of-bounds read.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:22:22 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9343-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9340-1: Kaminari vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9340-1-kaminari-vulnerability-a84e9dca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9340-1-kaminari-vulnerability-a84e9dca</guid>
-      <description><![CDATA[It was discovered that Kaminari incorrectly handled certain request parameters when generating pagination links. A remote attacker could possibly use this issue to inject arbitrary code into pages that contained pagination links.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:21:57 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9340-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9338-1: Haml vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9338-1-haml-vulnerability-203484a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9338-1-haml-vulnerability-203484a6</guid>
-      <description><![CDATA[It was discovered that Haml did not properly escape the single quote character. If Haml were made to process specially crafted input, an attacker could possibly use this issue to inject arbitrary HTML attributes and perform cross-site scripting attacks.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:21:42 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9338-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Maven 3.9 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-maven-3-9-security-update-348f4d8c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-maven-3-9-security-update-348f4d8c</guid>
-      <description><![CDATA[Red Hat released a security update for the maven:3.9 module on RHEL 9, addressing multiple vulnerabilities that could allow remote code execution. The update carries an Important impact rating, with CVSS base scores available via the CVE links in the advisory, but no specific CVE identifiers are listed. Users should apply the update immediately to mitigate the risk.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:13:42 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106115">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Adds CAPTCHA Before SMS/Voice MFA Codes</title>
-      <link>https://secubuzz.com/news/microsoft-adds-captcha-before-sms-voice-mfa-codes-98126bff</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-adds-captcha-before-sms-voice-mfa-codes-98126bff</guid>
-      <description><![CDATA[Microsoft rolled out an additional verification step for Entra ID users relying on SMS or voice calls for multifactor authentication. The change addresses potential man-in-the-middle attacks that could intercept or spoof verification codes, mitigating credential theft risk. The update is available globally, and administrators should enable the new CAPTCHA step to strengthen MFA security.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:13:28 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/entra-id-mfa-verification/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Socket Firewall Enterprise Now Available for VS Code</title>
-      <link>https://secubuzz.com/news/socket-firewall-enterprise-now-available-for-vs-co-0d5829d1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/socket-firewall-enterprise-now-available-for-vs-co-0d5829d1</guid>
-      <description><![CDATA[Socket.dev announced the general availability of Socket Firewall Enterprise for VS Code and Open VSX extensions, adding granular security policies and malware blocking to the development environment. The solution introduces cooldown periods and enforcement telemetry to monitor policy violations and mitigate malicious code execution. Developers should integrate the firewall into their IDE workflows to enforce extension security controls.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:10:26 GMT</pubDate>
-      <source url="https://socket.dev/blog/socket-firewall-editor-extensions">Socket.dev</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Tomcat Security Update for RHEL 10</title>
-      <link>https://secubuzz.com/news/red-hat-issues-tomcat-security-update-for-rhel-10-53760218</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-tomcat-security-update-for-rhel-10-53760218</guid>
-      <description><![CDATA[Red Hat released an important update for Tomcat on RHEL 10, addressing multiple security bugs that could enable remote code execution or privilege escalation. The advisory rates the update as Important, with CVSS base scores provided via CVE links, though specific CVE identifiers are not listed. Apply the update promptly to secure the application server.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:09:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106112">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
