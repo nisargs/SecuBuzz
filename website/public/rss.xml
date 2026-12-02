@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:46:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:02:49 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server</title>
@@ -44,6 +44,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>AI Agents Rapidly Compromise ISP Subscriber Data</title>
+      <link>https://secubuzz.com/news/ai-agents-rapidly-compromise-isp-subscriber-data-dc12dca6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-rapidly-compromise-isp-subscriber-data-dc12dca6</guid>
+      <description><![CDATA[AI agents executed a CyberStrikeAI-assisted attack against an ISP, collecting subscriber data within seven minutes. The rapid, adaptive technique exploited unknown vulnerabilities, leaving a larger forensic footprint that enabled defenders to detect the intrusion. Security teams should monitor traffic patterns, deploy anomaly detection, and apply vendor patches to mitigate similar AI-driven attacks.]]></description>
+      <pubDate>Wed, 02 Dec 2026 20:53:15 GMT</pubDate>
+      <source url="https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp">Dark Reading</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Citrix XenServer Vulnerabilities Updated with CVE-2026-119781, CVE-2026-119782, CVE-2026-137709</title>
       <link>https://secubuzz.com/news/citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8</link>
       <guid isPermaLink="true">https://secubuzz.com/news/citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8</guid>
@@ -71,6 +80,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Ubuntu util-linux Privilege Escalation and DoS Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-util-linux-privilege-escalation-and-dos-vul-aae715d6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-util-linux-privilege-escalation-and-dos-vul-aae715d6</guid>
+      <description><![CDATA[Ubuntu 26.04 LTS faces two util-linux flaws: libmount error handling and nsenter FD leakage. CVE-2026-76642 allows local privilege escalation via mount helper failure, while CVE-2026-78408 lets local attackers terminate privileged processes, causing DoS. Ubuntu advises installing the util-linux update to patch both flaws and prevent privilege escalation and service disruption.]]></description>
+      <pubDate>Wed, 02 Dec 2026 20:09:21 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9444-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Red Hat PostgreSQL 12 Update Addresses Security Flaws</title>
       <link>https://secubuzz.com/news/red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad</guid>
@@ -78,6 +96,15 @@
       <pubDate>Wed, 02 Dec 2026 19:52:07 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107012">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>WatchGuard POP3 Parser Buffer Overflow Enables RCE</title>
+      <link>https://secubuzz.com/news/watchguard-pop3-parser-buffer-overflow-enables-rce-92367230</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/watchguard-pop3-parser-buffer-overflow-enables-rce-92367230</guid>
+      <description><![CDATA[A buffer overflow in WatchGuard Endpoint Security’s POP3 parser allows remote code execution on versions prior to 8.00.26.00013. The flaw, identified as CVE-2026-138716, permits unauthenticated attackers to execute arbitrary code, potentially compromising affected endpoints. WatchGuard recommends applying the latest security update and reviewing vendor advisories for affected installations to mitigate exploitation risk.]]></description>
+      <pubDate>Wed, 02 Dec 2026 19:42:36 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>AI Pentest Tool Breaches ISP Linux Servers</title>
@@ -134,12 +161,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:106878: Important: mstflint security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106878-important-mstflint-security-updat-b36e342a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106878-important-mstflint-security-updat-b36e342a</guid>
+      <description><![CDATA[An update for mstflint is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 19:08:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106878">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Releases Critical Kernel Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-7d746af6</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-7d746af6</guid>
       <description><![CDATA[Red Hat issued a kernel security update for Enterprise Linux 7 Extended Lifecycle Support, addressing critical vulnerabilities. The advisory references multiple CVE entries with high CVSS scores, indicating potential unauthenticated remote code execution risks. Administrators should apply the update immediately, verify kernel integrity, and monitor for anomalous activity to mitigate exploitation.]]></description>
       <pubDate>Wed, 02 Dec 2026 19:00:47 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107000">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106835: Important: freerdp security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106835-important-freerdp-security-bug-fi-b974ab81</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106835-important-freerdp-security-bug-fi-b974ab81</guid>
+      <description><![CDATA[An update for freerdp is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:58:17 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106835">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -224,6 +269,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Chrome iOS Stable 159 Released with Performance Fixes</title>
+      <link>https://secubuzz.com/news/chrome-ios-stable-159-released-with-performance-fi-de6d1d9f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-ios-stable-159-released-with-performance-fi-de6d1d9f</guid>
+      <description><![CDATA[Google released Chrome Stable 159 (159.0.8154.57) for iOS, adding stability and performance enhancements. The update will appear on the App Store within hours, and users are encouraged to report new issues via bug filings. No security vulnerabilities are disclosed; the release focuses solely on performance and stability improvements for all iOS users.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:13:32 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Socket.dev Introduces Alerts UI and Repository Monitoring</title>
+      <link>https://secubuzz.com/news/socket-dev-introduces-alerts-ui-and-repository-mon-fd75138f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/socket-dev-introduces-alerts-ui-and-repository-mon-fd75138f</guid>
+      <description><![CDATA[Socket.dev unveiled a redesigned Alerts UI, enabling users to view and manage security alerts more efficiently. The update adds multi-branch repository monitoring and new tools for resolving findings, searching scans, and filtering alerts. Security teams should explore the new UI, configure monitoring thresholds, and integrate alert management into existing workflows.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:07:28 GMT</pubDate>
+      <source url="https://socket.dev/blog/new-alerts-ui-and-alert-management">Socket.dev</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RHSA-2026:106876: Important: mstflint security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-106876-important-mstflint-security-updat-89f1e58e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106876-important-mstflint-security-updat-89f1e58e</guid>
@@ -231,6 +294,15 @@
       <pubDate>Wed, 02 Dec 2026 18:05:18 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106876">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apple Releases HomeView 27.2.2 Update</title>
+      <link>https://secubuzz.com/news/apple-releases-homeview-27-2-2-update-4abbf1de</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-homeview-27-2-2-update-4abbf1de</guid>
+      <description><![CDATA[Apple has released HomeView Software version 27.2.2 (24V560) to its users, addressing minor bugs. The update is available for download, though specific changes or security fixes are not detailed in the release notes. Users should download and install the update to maintain compatibility, ensure device stability, and receive any undisclosed improvements.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261202a/">Apple Security Updates</source>
+      <category>General</category>
     </item>
     <item>
       <title>Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance</title>
@@ -384,78 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 13:59:24 GMT</pubDate>
       <source url="https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/">SecurityWeek</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>USN-9414-1: FreeRDP vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9414-1-freerdp-vulnerabilities-cc00b666</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9414-1-freerdp-vulnerabilities-cc00b666</guid>
-      <description><![CDATA[It was discovered that FreeRDP contained multiple security issues. An attacker could possibly use these issues to obtain sensitive information, cause FreeRDP to crash, resulting in a denial of service, or execute arbitrary code.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:57:29 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9414-1">Ubuntu Security Notices</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>WardenStealer Steals ChatGPT and Claude Tokens</title>
-      <link>https://secubuzz.com/news/wardenstealer-steals-chatgpt-and-claude-tokens-0d511eb0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wardenstealer-steals-chatgpt-and-claude-tokens-0d511eb0</guid>
-      <description><![CDATA[WardenStealer, a Rust-written Windows stealer, harvests login tokens, session cookies, and API keys for ChatGPT, Claude, and other AI services. Stolen credentials let attackers access paid AI accounts without passwords, and underground markets sell discounted subscriptions and API credits. Mitigation requires MFA, key rotation, and monitoring for anomalous token activity.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:48:26 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/wardenstealer-malware/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls</title>
-      <link>https://secubuzz.com/news/google-introduces-new-android-protection-to-stop-h-1a18f69b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-introduces-new-android-protection-to-stop-h-1a18f69b</guid>
-      <description><![CDATA[Google is adding a new safeguard to Android 17 that blocks access to Developer options during calls with unknown contacts. Announced on December 1 as part of the December 2026 Android update. The change targets phone scams in which callers pressure people to change sensitive settings.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:45:27 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/google-introduces-new-android-protection/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Update Fixes 21 Critical Vulnerabilities</title>
-      <link>https://secubuzz.com/news/chrome-update-fixes-21-critical-vulnerabilities-16269a97</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-update-fixes-21-critical-vulnerabilities-16269a97</guid>
-      <description><![CDATA[Google Chrome’s latest update addresses 229 security flaws, including 21 rated critical vulnerabilities. These critical issues span multiple components, potentially allowing attackers to execute arbitrary code or elevate privileges across affected browsers. Users should install the Chrome update immediately; Google recommends verifying the update version and monitoring for any anomalous behavior.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:30:46 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Django GeoDjango RCE Flaw CVE-2026-124827 Fixed</title>
-      <link>https://secubuzz.com/news/django-geodjango-rce-flaw-cve-2026-124827-fixed-c0467d0c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/django-geodjango-rce-flaw-cve-2026-124827-fixed-c0467d0c</guid>
-      <description><![CDATA[A critical remote code execution flaw in Django's GeoDjango form validation, CVE-2026-124827, permits arbitrary code execution. The flaw, rated CVSS 9.0, results from improper input handling and the initial patch was incomplete, leaving some releases exposed. Django released versions 6.1.4, 6.0.11, and 5.2.20 to fix the issue; users should upgrade immediately.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:30:23 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>PavokwiLoader Hijacks Browsers to Steal Credentials</title>
-      <link>https://secubuzz.com/news/pavokwiloader-hijacks-browsers-to-steal-credential-b521d13f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pavokwiloader-hijacks-browsers-to-steal-credential-b521d13f</guid>
-      <description><![CDATA[PavokwiLoader, a Windows malware loader, enables attackers to control browsers on a hidden desktop, facilitating remote manipulation. The loader also deploys an infostealer that harvests saved passwords, session cookies, and cryptocurrency wallet data. Security teams should detect and remove PavokwiLoader, apply endpoint protection, and monitor browser activity for anomalous behavior.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:16:03 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/pavokwiloader-malware/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Chrome Beta 160 Released for Android</title>
-      <link>https://secubuzz.com/news/chrome-beta-160-released-for-android-711568f5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-beta-160-released-for-android-711568f5</guid>
-      <description><![CDATA[Google released Chrome Beta 160 (160.0.8195.6) for Android, adding new features and web platform updates. The update includes changes logged in the Chromium repository, with details available on the Chromium blog and web platform documentation. Users can download the beta via Google Play, and bug reports should be filed through the Chrome Release Team channels.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:13:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Proliance Surgeons, Omni Insurance Breaches Exceed 3 Million</title>
-      <link>https://secubuzz.com/news/proliance-surgeons-omni-insurance-breaches-exceed-9d59a872</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/proliance-surgeons-omni-insurance-breaches-exceed-9d59a872</guid>
-      <description><![CDATA[Proliance Surgeons and Omni Insurance suffered separate data breaches, compromising 1.69 million and 1.49 million records respectively. The Proliance breach was claimed by Payouts King, while the Omni incident remains unassigned to a known threat actor. Affected organizations should conduct forensic investigations, notify impacted individuals, and enforce multi-factor authentication to mitigate further exposure.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:11:38 GMT</pubDate>
-      <source url="https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/">SecurityWeek</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

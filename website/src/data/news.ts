@@ -91,6 +91,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-agents-rapidly-compromise-isp-subscriber-data-dc12dca6",
+    "title": "AI Agents Rapidly Compromise ISP Subscriber Data",
+    "summary": "AI agents executed a CyberStrikeAI-assisted attack against an ISP, collecting subscriber data within seven minutes. The rapid, adaptive technique exploited unknown vulnerabilities, leaving a larger forensic footprint that enabled defenders to detect the intrusion. Security teams should monitor traffic patterns, deploy anomaly detection, and apply vendor patches to mitigate similar AI-driven attacks.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+    "publishedAt": "2026-12-02T20:53:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-rapidly-compromise-isp-subscriber-data",
+      "article-dc12dca6",
+      "dc12dca6",
+      "ai-agents-rapidly-compromise-isp-subscriber-data-2b32fe"
+    ]
+  },
+  {
     "slug": "citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8",
     "title": "Citrix XenServer Vulnerabilities Updated with CVE-2026-119781, CVE-2026-119782, CVE-2026-137709",
     "summary": "Citrix XenServer 8.4 and 9 received patches for three CVE-identified vulnerabilities that could enable remote code execution through the management interface. The flaws involve improper handling of privileged API calls, letting authenticated users gain elevated privileges or run arbitrary commands. Citrix urges immediate application of the XenServer update; no work-arounds exist, and administrators should confirm patch deployment on all hosts.",
@@ -151,6 +169,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-util-linux-privilege-escalation-and-dos-vul-aae715d6",
+    "title": "Ubuntu util-linux Privilege Escalation and DoS Vulnerabilities",
+    "summary": "Ubuntu 26.04 LTS faces two util-linux flaws: libmount error handling and nsenter FD leakage. CVE-2026-76642 allows local privilege escalation via mount helper failure, while CVE-2026-78408 lets local attackers terminate privileged processes, causing DoS. Ubuntu advises installing the util-linux update to patch both flaws and prevent privilege escalation and service disruption.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9444-1",
+    "publishedAt": "2026-12-02T20:09:21.000Z",
+    "cves": [
+      "CVE-2026-76642",
+      "CVE-2026-78408"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-util-linux-privilege-escalation-and-dos-vul",
+      "article-aae715d6",
+      "aae715d6",
+      "ubuntu-util-linux-privilege-escalation-and-dos-vul-7e4f7d",
+      "ubuntu-util-linux-privilege-escalation-and-dos-vulnerabiliti"
+    ]
+  },
+  {
     "slug": "red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad",
     "title": "Red Hat PostgreSQL 12 Update Addresses Security Flaws",
     "summary": "A security update for the PostgreSQL 12 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities. The update mitigates several vulnerabilities rated as Important by Red Hat Product Security, potentially allowing unauthorized access or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are provided to protect against exploitation.",
@@ -167,6 +207,26 @@ export const news: NewsBrief[] = [
       "2ffde2ad",
       "red-hat-postgresql-12-update-addresses-security-fl-2ee39c",
       "red-hat-postgresql-12-update-addresses-security-flaws"
+    ]
+  },
+  {
+    "slug": "watchguard-pop3-parser-buffer-overflow-enables-rce-92367230",
+    "title": "WatchGuard POP3 Parser Buffer Overflow Enables RCE",
+    "summary": "A buffer overflow in WatchGuard Endpoint Security’s POP3 parser allows remote code execution on versions prior to 8.00.26.00013. The flaw, identified as CVE-2026-138716, permits unauthenticated attackers to execute arbitrary code, potentially compromising affected endpoints. WatchGuard recommends applying the latest security update and reviewing vendor advisories for affected installations to mitigate exploitation risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222",
+    "publishedAt": "2026-12-02T19:42:36.000Z",
+    "cves": [
+      "CVE-2026-138716"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "watchguard-pop3-parser-buffer-overflow-enables-rce",
+      "article-92367230",
+      "92367230",
+      "watchguard-pop3-parser-buffer-overflow-enables-rce-3353bc"
     ]
   },
   {
@@ -281,6 +341,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-106878-important-mstflint-security-updat-b36e342a",
+    "title": "RHSA-2026:106878: Important: mstflint security update",
+    "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106878",
+    "publishedAt": "2026-12-02T19:08:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106878-important-mstflint-security-updat",
+      "article-b36e342a",
+      "b36e342a",
+      "rhsa-2026-106878-important-mstflint-security-updat-2ee347",
+      "rhsa-2026-106878-important-mstflint-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-releases-critical-kernel-security-update-7d746af6",
     "title": "Red Hat Releases Critical Kernel Security Update",
     "summary": "Red Hat issued a kernel security update for Enterprise Linux 7 Extended Lifecycle Support, addressing critical vulnerabilities. The advisory references multiple CVE entries with high CVSS scores, indicating potential unauthenticated remote code execution risks. Administrators should apply the update immediately, verify kernel integrity, and monitor for anomalous activity to mitigate exploitation.",
@@ -296,6 +375,25 @@ export const news: NewsBrief[] = [
       "article-7d746af6",
       "7d746af6",
       "red-hat-releases-critical-kernel-security-update-2ee39c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106835-important-freerdp-security-bug-fi-b974ab81",
+    "title": "RHSA-2026:106835: Important: freerdp security, bug fix, and enhancement update",
+    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106835",
+    "publishedAt": "2026-12-02T18:58:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106835-important-freerdp-security-bug-fi",
+      "article-b974ab81",
+      "b974ab81",
+      "rhsa-2026-106835-important-freerdp-security-bug-fi-2ee346",
+      "rhsa-2026-106835-important-freerdp-security-bug-fix-and-enha"
     ]
   },
   {
@@ -471,6 +569,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-ios-stable-159-released-with-performance-fi-de6d1d9f",
+    "title": "Chrome iOS Stable 159 Released with Performance Fixes",
+    "summary": "Google released Chrome Stable 159 (159.0.8154.57) for iOS, adding stability and performance enhancements. The update will appear on the App Store within hours, and users are encouraged to report new issues via bug filings. No security vulnerabilities are disclosed; the release focuses solely on performance and stability improvements for all iOS users.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update.html",
+    "publishedAt": "2026-12-02T18:13:32.082Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-ios-stable-159-released-with-performance-fi",
+      "article-de6d1d9f",
+      "de6d1d9f",
+      "chrome-ios-stable-159-released-with-performance-fi-6373ec",
+      "chrome-ios-stable-159-released-with-performance-fixes"
+    ]
+  },
+  {
+    "slug": "socket-dev-introduces-alerts-ui-and-repository-mon-fd75138f",
+    "title": "Socket.dev Introduces Alerts UI and Repository Monitoring",
+    "summary": "Socket.dev unveiled a redesigned Alerts UI, enabling users to view and manage security alerts more efficiently. The update adds multi-branch repository monitoring and new tools for resolving findings, searching scans, and filtering alerts. Security teams should explore the new UI, configure monitoring thresholds, and integrate alert management into existing workflows.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/new-alerts-ui-and-alert-management",
+    "publishedAt": "2026-12-02T18:07:28.246Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "socket-dev-introduces-alerts-ui-and-repository-mon",
+      "article-fd75138f",
+      "fd75138f",
+      "socket-dev-introduces-alerts-ui-and-repository-mon-930469",
+      "socket-dev-introduces-alerts-ui-and-repository-monitoring"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106876-important-mstflint-security-updat-89f1e58e",
     "title": "RHSA-2026:106876: Important: mstflint security update",
     "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -487,6 +623,24 @@ export const news: NewsBrief[] = [
       "89f1e58e",
       "rhsa-2026-106876-important-mstflint-security-updat-2ee346",
       "rhsa-2026-106876-important-mstflint-security-update"
+    ]
+  },
+  {
+    "slug": "apple-releases-homeview-27-2-2-update-4abbf1de",
+    "title": "Apple Releases HomeView 27.2.2 Update",
+    "summary": "Apple has released HomeView Software version 27.2.2 (24V560) to its users, addressing minor bugs. The update is available for download, though specific changes or security fixes are not detailed in the release notes. Users should download and install the update to maintain compatibility, ensure device stability, and receive any undisclosed improvements.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261202a/",
+    "publishedAt": "2026-12-02T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-homeview-27-2-2-update",
+      "article-4abbf1de",
+      "4abbf1de",
+      "apple-releases-homeview-27-2-2-update-288ab0"
     ]
   },
   {
@@ -9295,154 +9449,6 @@ export const news: NewsBrief[] = [
       "article-a6113ad1",
       "a6113ad1",
       "red-hat-updates-qt5-qtbase-on-rhel-9-2-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-mysql-8-4-on-rhel-10-2-eus-6c9d3480",
-    "title": "Red Hat Updates MySQL 8.4 on RHEL 10.2 EUS",
-    "summary": "Red Hat released an update for MySQL 8.4 on RHEL 10.2 EUS, addressing vulnerabilities that could impact database servers. The update covers flaws, each with a CVSS base score listed in the CVE references, indicating remote code execution. Red Hat recommends applying the patch immediately to mitigate the risk; the update is available through the standard RHEL update channels.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104822",
-    "publishedAt": "2026-11-30T12:11:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-mysql-8-4-on-rhel-10-2-eus",
-      "article-6c9d3480",
-      "6c9d3480",
-      "red-hat-updates-mysql-8-4-on-rhel-10-2-eus-2ee25d"
-    ]
-  },
-  {
-    "slug": "threatbook-removes-cyberstrikeai-after-abuse-9e35c685",
-    "title": "ThreatBook Removes CyberStrikeAI After Abuse",
-    "summary": "ThreatBook discontinued its open-source AI penetration-testing platform CyberStrikeAI after threat actors abused it to automate attacks. The platform’s automated exploitation features enabled attackers to scale credential-guessing and vulnerability scanning. ThreatBook removed CyberStrikeAI from GitHub and other open-source communities, advising users to avoid the deprecated version and monitor for related malicious activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-    "publishedAt": "2026-11-30T12:04:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "threatbook-removes-cyberstrikeai-after-abuse",
-      "article-9e35c685",
-      "9e35c685",
-      "threatbook-removes-cyberstrikeai-after-abuse-618efd"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-qt5-qtbase-security-updat-a581dea7",
-    "title": "Red Hat Issues Important Qt5-Qtbase Security Update",
-    "summary": "Red Hat released an important security update for qt5-qtbase on RHEL 8.6 Advanced Mission Critical Update Support, addressing multiple vulnerabilities. The update patches several CVEs, each with a CVSS base score indicating high risk, with identifiers listed in the advisory references. Users should apply the update via the standard package manager to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104813",
-    "publishedAt": "2026-11-30T12:04:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-qt5-qtbase-security-updat",
-      "article-a581dea7",
-      "a581dea7",
-      "red-hat-issues-important-qt5-qtbase-security-updat-2ee25d",
-      "red-hat-issues-important-qt5-qtbase-security-update"
-    ]
-  },
-  {
-    "slug": "ai-reclaimed-for-public-good-e4d181ad",
-    "title": "AI Reclaimed for Public Good",
-    "summary": "The essay, part of a MIT Press round table, argues that AI should be harnessed to strengthen human agency and democracy, not undermine them. It cites Melvin Kranzberg's 1985 assertion that technology is neither good nor bad, emphasizing that outcomes depend on economic systems embedding AI. The author calls for designing AI affordances that promote democratic values and human agency.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-    "publishedAt": "2026-11-30T12:03:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-reclaimed-for-public-good",
-      "article-e4d181ad",
-      "e4d181ad",
-      "ai-reclaimed-for-public-good-2ac806"
-    ]
-  },
-  {
-    "slug": "ukrainian-officials-targeted-by-phishing-spy-malwa-720d8de6",
-    "title": "Ukrainian Officials Targeted by Phishing Spy Malware",
-    "summary": "Hackers sent a forged military funding letter to Ukrainian officials, embedding a disguised Windows shortcut masquerading as an official document. The shortcut, lacking a PDF, tricked users into executing malicious code that installs spy malware on Windows, potentially exfiltrating data. Teams should block shortcut files, enforce email filtering for suspicious attachments, and train staff to verify documents before opening.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-target-ukrainian-government/",
-    "publishedAt": "2026-11-30T12:03:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ukrainian-officials-targeted-by-phishing-spy-malwa",
-      "article-720d8de6",
-      "720d8de6",
-      "ukrainian-officials-targeted-by-phishing-spy-malwa-4af8dd",
-      "ukrainian-officials-targeted-by-phishing-spy-malware"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-launches-ai-driven-aurora-agentic-soc-5c7cfb79",
-    "title": "Arctic Wolf Launches AI-Driven Aurora Agentic SOC Platform",
-    "summary": "Arctic Wolf introduced its Aurora Agentic SOC platform, designed to automate security operations using artificial intelligence combined with expert analyst validation. The architecture pairs AI-driven threat triage with human analyst verification to streamline security investigations and reduce operational response latency immediately upon deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/datasheet/arctic-wolf-aurora-agentic-soc/",
-    "publishedAt": "2026-11-30T12:00:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-launches-ai-driven-aurora-agentic-soc",
-      "article-5c7cfb79",
-      "5c7cfb79",
-      "arctic-wolf-launches-ai-driven-aurora-agentic-soc-667586",
-      "arctic-wolf-launches-ai-driven-aurora-agentic-soc-platform"
-    ]
-  },
-  {
-    "slug": "boston-scientific-data-breach-affects-177-789-user-083a1347",
-    "title": "Boston Scientific Data Breach Affects 177,789 Users",
-    "summary": "Boston Scientific suffered a vishing-driven breach that exposed personal and medical data from its cloud business applications, affecting 177,789 individuals. Attackers exploited social-engineering phone calls to gain credentials and accessed sensitive records, resulting in widespread data compromise. The company activated incident response protocols, is investigating, and should enforce stricter authentication controls and employee training.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
-    "publishedAt": "2026-11-30T12:00:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "boston-scientific-data-breach-affects-177-789-user",
-      "article-083a1347",
-      "083a1347",
-      "boston-scientific-data-breach-affects-177-789-user-33a0e1",
-      "boston-scientific-data-breach-affects-177-789-users"
-    ]
-  },
-  {
-    "slug": "cisa-warns-of-agentic-offensive-frameworks-8aa0866b",
-    "title": "CISA Warns of Agentic Offensive Frameworks",
-    "summary": "CISA reports threat actors use agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to accelerate intrusions. These AOFs automate stages with large-language-model agents, increasing attack speed and scale while maintaining existing tactics and vulnerabilities. CISA urges stronger detection, monitoring, and threat-intelligence sharing to mitigate the amplified risk of AOF-driven attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-    "publishedAt": "2026-11-30T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-warns-of-agentic-offensive-frameworks",
-      "article-8aa0866b",
-      "8aa0866b",
-      "cisa-warns-of-agentic-offensive-frameworks-a4fd6a"
     ]
   }
 ];
