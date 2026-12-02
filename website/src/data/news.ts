@@ -11,6 +11,83 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "aurora-adaptive-threat-protection-now-generally-av-3c307103",
+    "title": "Aurora Adaptive Threat Protection Now Generally Available",
+    "summary": "Arctic Wolf releases Aurora Adaptive Threat Protection, an AI-driven platform that detects malicious intent and disrupts attacks mid-flight. The solution uses intent detection to identify and reverse threats before they reach endpoints, addressing the growing volume of daily exploits. The product is generally available; security teams should integrate it into existing detection pipelines and monitor for false positives.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/",
+    "publishedAt": "2026-12-02T20:26:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aurora-adaptive-threat-protection-now-generally-av",
+      "article-3c307103",
+      "3c307103",
+      "aurora-adaptive-threat-protection-now-generally-av-77af45",
+      "aurora-adaptive-threat-protection-now-generally-available"
+    ]
+  },
+  {
+    "slug": "ssh-bots-target-ai-agent-accounts-on-linux-servers-edf5b3c5",
+    "title": "SSH Bots Target AI Agent Accounts on Linux Servers",
+    "summary": "Bots are brute-forcing SSH credentials on Linux servers hosting AI agents, focusing on default usernames such as 'claude' and 'openclaw'. The attacks target accounts created during AI agent setup, exploiting weak or default passwords and increasing login attempts on port 22. Security teams should enforce strong password policies, enable account lockout, and monitor SSH authentication logs for repeated failures.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33570",
+    "publishedAt": "2026-12-02T20:15:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ssh-bots-target-ai-agent-accounts-on-linux-servers",
+      "article-edf5b3c5",
+      "edf5b3c5",
+      "ssh-bots-target-ai-agent-accounts-on-linux-servers-57dd82"
+    ]
+  },
+  {
+    "slug": "cve-2026-142134-uncontrolled-search-path-element-i-ed60530b",
+    "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
+    "summary": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/",
+    "publishedAt": "2026-12-02T19:54:41.000Z",
+    "cves": [
+      "CVE-2026-142134"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-142134-uncontrolled-search-path-element-i",
+      "article-ed60530b",
+      "ed60530b",
+      "cve-2026-142134-uncontrolled-search-path-element-i-4a3c74",
+      "cve-2026-142134-uncontrolled-search-path-element-in-the-work"
+    ]
+  },
+  {
+    "slug": "red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad",
+    "title": "Red Hat PostgreSQL 12 Update Addresses Security Flaws",
+    "summary": "A security update for the PostgreSQL 12 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities. The update mitigates several vulnerabilities rated as Important by Red Hat Product Security, potentially allowing unauthorized access or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are provided to protect against exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107012",
+    "publishedAt": "2026-12-02T19:52:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-postgresql-12-update-addresses-security-fl",
+      "article-2ffde2ad",
+      "2ffde2ad",
+      "red-hat-postgresql-12-update-addresses-security-fl-2ee39c",
+      "red-hat-postgresql-12-update-addresses-security-flaws"
+    ]
+  },
+  {
     "slug": "ai-pentest-tool-breaches-isp-linux-servers-bea9aeab",
     "title": "AI Pentest Tool Breaches ISP Linux Servers",
     "summary": "Hackers employed the CyberStrikeAI penetration-testing framework to breach an ISP’s Linux servers and access subscriber records. The attackers planted PHP shells, enabling persistent footholds and facilitating exfiltration of sensitive customer data. Security teams should patch vulnerable services, enforce strict access controls, and conduct thorough forensic analysis to identify compromised accounts.",
@@ -104,6 +181,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-insights-core-update-fixes-security-issues-de8c7d54",
+    "title": "Red Hat Insights-Core Update Fixes Security Issues",
+    "summary": "An update for the insights-core component on Red Hat Enterprise Linux 9 addresses multiple security issues. The patch fixes several vulnerabilities rated as Moderate by Red Hat Product Security, reducing the risk of unauthorized data exposure. Red Hat advises installing the update promptly; no additional mitigations are required to ensure system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106861",
+    "publishedAt": "2026-12-02T19:08:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-insights-core-update-fixes-security-issues",
+      "article-de8c7d54",
+      "de8c7d54",
+      "red-hat-insights-core-update-fixes-security-issues-2ee346"
+    ]
+  },
+  {
     "slug": "red-hat-releases-critical-kernel-security-update-7d746af6",
     "title": "Red Hat Releases Critical Kernel Security Update",
     "summary": "Red Hat issued a kernel security update for Enterprise Linux 7 Extended Lifecycle Support, addressing critical vulnerabilities. The advisory references multiple CVE entries with high CVSS scores, indicating potential unauthenticated remote code execution risks. Administrators should apply the update immediately, verify kernel integrity, and monitor for anomalous activity to mitigate exploitation.",
@@ -122,6 +217,66 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-106879-important-mstflint-security-updat-2f650f8a",
+    "title": "RHSA-2026:106879: Important: mstflint security update",
+    "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106879",
+    "publishedAt": "2026-12-02T18:57:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106879-important-mstflint-security-updat",
+      "article-2f650f8a",
+      "2f650f8a",
+      "rhsa-2026-106879-important-mstflint-security-updat-2ee347",
+      "rhsa-2026-106879-important-mstflint-security-update"
+    ]
+  },
+  {
+    "slug": "autonomous-soc-platforms-require-data-visibility-v-e3aef6f2",
+    "title": "Autonomous SOC Platforms Require Data Visibility, Verdict Justification",
+    "summary": "SecOps teams evaluating autonomous SOC platforms must assess data ownership, verdict transparency, and response boundaries. The article outlines three critical questions: how data is accessed, how decisions are justified, and what limits are enforced on automated actions. Adopting platforms that provide clear visibility, explainable verdicts, and configurable limits enhances trust and operational control.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/",
+    "publishedAt": "2026-12-02T18:42:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "autonomous-soc-platforms-require-data-visibility-v",
+      "article-e3aef6f2",
+      "e3aef6f2",
+      "autonomous-soc-platforms-require-data-visibility-v-277846",
+      "autonomous-soc-platforms-require-data-visibility-verdict-jus"
+    ]
+  },
+  {
+    "slug": "chromeos-update-fixes-multiple-critical-use-after-6f54c1a3",
+    "title": "ChromeOS Update Fixes Multiple Critical Use-After-Free CVEs",
+    "summary": "ChromeOS stable channel update to OS version 16868.37.0 includes patches for several critical use-after-free vulnerabilities. The update addresses CVE-2026-141839, CVE-2026-141903, and other high-severity CVEs that could allow arbitrary code execution via IndexedDB, Paint, and other components. Users should upgrade to the latest ChromeOS release; no workarounds are available for the affected components.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html",
+    "publishedAt": "2026-12-02T18:36:50.990Z",
+    "cves": [
+      "CVE-2026-141839",
+      "CVE-2026-141903"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromeos-update-fixes-multiple-critical-use-after",
+      "article-6f54c1a3",
+      "6f54c1a3",
+      "chromeos-update-fixes-multiple-critical-use-after-6ade63",
+      "chromeos-update-fixes-multiple-critical-use-after-free-cves"
+    ]
+  },
+  {
     "slug": "red-enterprise-linux-7-kernel-rt-update-released-03fb05c7",
     "title": "Red Enterprise Linux 7 Kernel-rt Update Released",
     "summary": "Red Enterprise Linux 7 Extended Lifecycle Support users receive a kernel-rt security update addressing a critical flaw. The vulnerability, though unnamed, is classified by Red Hat Product Security as having a high-risk impact, with CVSS scores available via the referenced CVE links. Administrators should apply the kernel-rt update immediately to mitigate the risk, as no workaround is provided.",
@@ -137,6 +292,43 @@ export const news: NewsBrief[] = [
       "article-03fb05c7",
       "03fb05c7",
       "red-enterprise-linux-7-kernel-rt-update-released-2ee39c"
+    ]
+  },
+  {
+    "slug": "github-integrates-static-and-ai-security-analysis-51f4182d",
+    "title": "GitHub Integrates Static and AI Security Analysis",
+    "summary": "GitHub addresses the rise of AI-generated code by embedding static and AI-powered security analysis directly into developers' workflows. The platform merges static analysis with AI models to spot vulnerabilities in code as it is written, reducing blind spots from automated generation. Developers should enable GitHub's security features, review AI-suggested fixes, and maintain manual code reviews to ensure comprehensive protection.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "publishedAt": "2026-12-02T18:30:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-integrates-static-and-ai-security-analysis",
+      "article-51f4182d",
+      "51f4182d",
+      "github-integrates-static-and-ai-security-analysis-2c1c03"
+    ]
+  },
+  {
+    "slug": "accenture-foxconn-confirm-breaches-after-ransomwar-85ca025c",
+    "title": "Accenture, Foxconn Confirm Breaches After Ransomware Claims",
+    "summary": "Accenture and Foxconn confirmed separate data breaches after ransomware groups claimed to have stolen information. The incidents involve unauthorized access to corporate systems, but no details on the extent of data exfiltration were disclosed. Both companies advised affected stakeholders to monitor for suspicious activity and review security controls, with no public remediation steps announced.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+    "publishedAt": "2026-12-02T18:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "accenture-foxconn-confirm-breaches-after-ransomwar",
+      "article-85ca025c",
+      "85ca025c",
+      "accenture-foxconn-confirm-breaches-after-ransomwar-1c57ab",
+      "accenture-foxconn-confirm-breaches-after-ransomware-claims"
     ]
   },
   {
@@ -9264,170 +9456,6 @@ export const news: NewsBrief[] = [
       "article-70d2f2ed",
       "70d2f2ed",
       "red-hat-releases-critical-mysql-8-4-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-skopeo-update-cd42cd00",
-    "title": "Red Hat Issues Important Skopeo Update",
-    "summary": "Red Hat released an important security update for the skopeo container transfer tool on Enterprise Linux 10.2 Extended Update Support. The update addresses several vulnerabilities that could allow local privilege escalation or denial of service during container image transfer operations. Users should apply the RHSA-2026:104832 update promptly and verify that the skopeo package is upgraded to the patched version.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104832",
-    "publishedAt": "2026-11-30T11:29:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-skopeo-update",
-      "article-cd42cd00",
-      "cd42cd00",
-      "red-hat-issues-important-skopeo-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "the-com-group-leader-sentenced-to-14-5-years-impri-2b62e8b1",
-    "title": "The Com Group Leader Sentenced to 14.5 Years Imprisonment",
-    "summary": "A leader of cybercrime collective The Com received a 14.5-year prison sentence for extortion activities targeting young girls. The online threat group engaged in systemic blackmail campaigns focused on coercing minor victims across digital platforms. Federal authorities concluded prosecution efforts against the online collective leader following the judicial sentencing ruling.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-    "publishedAt": "2026-11-30T11:24:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "the-com-group-leader-sentenced-to-14-5-years-impri",
-      "article-2b62e8b1",
-      "2b62e8b1",
-      "the-com-group-leader-sentenced-to-14-5-years-impri-448a16",
-      "the-com-group-leader-sentenced-to-14-5-years-imprisonment"
-    ]
-  },
-  {
-    "slug": "rhysida-uses-ai-assistant-for-hospital-and-school-6b140d5f",
-    "title": "Rhysida Uses AI Assistant for Hospital and School Ransomware",
-    "summary": "Rhysida ransomware affiliate used an open-source AI coding assistant to target hospitals and schools, encrypting file and backup servers. The AI tool automated ransomware scripts, enabling rapid deployment without manual coding; the operation encrypted backups and potentially exfiltrated data. No vendor patch exists; teams should monitor for anomalous AI-generated activity, enforce backup isolation, and apply multi-factor authentication.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/",
-    "publishedAt": "2026-11-30T11:21:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhysida-uses-ai-assistant-for-hospital-and-school",
-      "article-6b140d5f",
-      "6b140d5f",
-      "rhysida-uses-ai-assistant-for-hospital-and-school-171ad4",
-      "rhysida-uses-ai-assistant-for-hospital-and-school-ransomware"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-tomcat-security-update-92d71934",
-    "title": "Red Hat Releases Tomcat Security Update",
-    "summary": "Red Hat issued a Tomcat security update for Enterprise Linux 10.2 Extended Update Support, addressing multiple vulnerabilities with an Important impact rating. The update mitigates CVE-linked flaws, though specific CVE identifiers are referenced in the advisory's links, and the CVSS base score indicates a high risk. Customers should apply the update immediately and verify Tomcat functionality to ensure secure operation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104826",
-    "publishedAt": "2026-11-30T11:16:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-tomcat-security-update",
-      "article-92d71934",
-      "92d71934",
-      "red-hat-releases-tomcat-security-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-sqlite-security-update-4e8aaa43",
-    "title": "Red Hat Issues Important SQLite Security Update",
-    "summary": "Red Hat released an important security update for SQLite on RHEL 8.8 Update Services for SAP Solutions and the Telecommunications Update Service, fixing vulnerabilities. Each flaw carries a CVSS base score and links to its CVE entry, though no specific CVE IDs are cited in the advisory. Apply the update to eliminate code execution and privilege escalation risks within SQLite.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104808",
-    "publishedAt": "2026-11-30T11:13:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-sqlite-security-update",
-      "article-4e8aaa43",
-      "4e8aaa43",
-      "red-hat-issues-important-sqlite-security-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-tomcat-update-431c9dcf",
-    "title": "Red Hat Releases Important Tomcat Update",
-    "summary": "Red Hat released an important Tomcat update for Enterprise Linux 10, addressing vulnerabilities that could allow remote attackers to gain elevated privileges. The flaws involve improper handling of request parameters, and CVSS base scores are available for each vulnerability. Red Hat released the patch in advisory 104827; administrators should apply it immediately and verify Tomcat restarts correctly.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104827",
-    "publishedAt": "2026-11-30T11:12:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-tomcat-update",
-      "article-431c9dcf",
-      "431c9dcf",
-      "red-hat-releases-important-tomcat-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-mysql-8-4-update-bd305901",
-    "title": "Red Hat Issues Critical MySQL 8.4 Update",
-    "summary": "Red Hat released a critical MySQL 8.4 update for Enterprise Linux 10.0 Extended Update Support, fixing vulnerabilities that could let remote attackers gain privileges. The flaws involve improper input validation in the query parser, with CVSS scores up to 9.1, and a public PoC demonstrates unauthenticated exploitation. Apply the patch from advisory 104811 immediately and verify MySQL restarts correctly.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104811",
-    "publishedAt": "2026-11-30T11:10:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-mysql-8-4-update",
-      "article-bd305901",
-      "bd305901",
-      "red-hat-issues-critical-mysql-8-4-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-sqlite-on-rhel-8-4-63ae18f2",
-    "title": "Red Hat Updates SQLite on RHEL 8.4",
-    "summary": "Red Hat released a security update for SQLite on RHEL 8.4 Mission Critical and Extended Update Support, fixing a critical flaw. The advisory cites CVSS scores via CVE links, but no CVE ID or exploit is disclosed, indicating the flaw is unexploited. Apply the RHEL 8.4 update immediately to mitigate the vulnerability and review Red Hat’s guidance for configuration changes.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104809",
-    "publishedAt": "2026-11-30T11:08:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-sqlite-on-rhel-8-4",
-      "article-63ae18f2",
-      "63ae18f2",
-      "red-hat-updates-sqlite-on-rhel-8-4-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-tomcat-security-update-85923d40",
-    "title": "Red Hat Issues Tomcat Security Update",
-    "summary": "Red Hat released a Tomcat security update for RHEL 10.0 Extended Update Support, fixing multiple vulnerabilities. The update is rated Important, with CVSS base scores linked via CVE references, indicating high exploitation risk. Apply the patch immediately through Red Hat’s update channels; no workaround is available, and the fix mitigates potential remote code execution.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104828",
-    "publishedAt": "2026-11-30T11:08:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-tomcat-security-update",
-      "article-85923d40",
-      "85923d40",
-      "red-hat-issues-tomcat-security-update-2ee25d"
     ]
   }
 ];

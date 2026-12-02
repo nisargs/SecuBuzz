@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:45:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:45:01 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Aurora Adaptive Threat Protection Now Generally Available</title>
+      <link>https://secubuzz.com/news/aurora-adaptive-threat-protection-now-generally-av-3c307103</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aurora-adaptive-threat-protection-now-generally-av-3c307103</guid>
+      <description><![CDATA[Arctic Wolf releases Aurora Adaptive Threat Protection, an AI-driven platform that detects malicious intent and disrupts attacks mid-flight. The solution uses intent detection to identify and reverse threats before they reach endpoints, addressing the growing volume of daily exploits. The product is generally available; security teams should integrate it into existing detection pipelines and monitor for false positives.]]></description>
+      <pubDate>Wed, 02 Dec 2026 20:26:38 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>SSH Bots Target AI Agent Accounts on Linux Servers</title>
+      <link>https://secubuzz.com/news/ssh-bots-target-ai-agent-accounts-on-linux-servers-edf5b3c5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ssh-bots-target-ai-agent-accounts-on-linux-servers-edf5b3c5</guid>
+      <description><![CDATA[Bots are brute-forcing SSH credentials on Linux servers hosting AI agents, focusing on default usernames such as 'claude' and 'openclaw'. The attacks target accounts created during AI agent setup, exploiting weak or default passwords and increasing login attempts on port 22. Security teams should enforce strong password policies, enable account lockout, and monitor SSH authentication logs for repeated failures.]]></description>
+      <pubDate>Wed, 02 Dec 2026 20:15:39 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33570">SANS Internet Storm Center</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server</title>
+      <link>https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-ed60530b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-ed60530b</guid>
+      <description><![CDATA[Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.]]></description>
+      <pubDate>Wed, 02 Dec 2026 19:54:41 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat PostgreSQL 12 Update Addresses Security Flaws</title>
+      <link>https://secubuzz.com/news/red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad</guid>
+      <description><![CDATA[A security update for the PostgreSQL 12 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities. The update mitigates several vulnerabilities rated as Important by Red Hat Product Security, potentially allowing unauthorized access or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are provided to protect against exploitation.]]></description>
+      <pubDate>Wed, 02 Dec 2026 19:52:07 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107012">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>AI Pentest Tool Breaches ISP Linux Servers</title>
       <link>https://secubuzz.com/news/ai-pentest-tool-breaches-isp-linux-servers-bea9aeab</link>
@@ -53,6 +89,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Insights-Core Update Fixes Security Issues</title>
+      <link>https://secubuzz.com/news/red-hat-insights-core-update-fixes-security-issues-de8c7d54</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-insights-core-update-fixes-security-issues-de8c7d54</guid>
+      <description><![CDATA[An update for the insights-core component on Red Hat Enterprise Linux 9 addresses multiple security issues. The patch fixes several vulnerabilities rated as Moderate by Red Hat Product Security, reducing the risk of unauthorized data exposure. Red Hat advises installing the update promptly; no additional mitigations are required to ensure system integrity.]]></description>
+      <pubDate>Wed, 02 Dec 2026 19:08:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106861">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Releases Critical Kernel Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-7d746af6</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-7d746af6</guid>
@@ -62,6 +107,33 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:106879: Important: mstflint security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106879-important-mstflint-security-updat-2f650f8a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106879-important-mstflint-security-updat-2f650f8a</guid>
+      <description><![CDATA[An update for mstflint is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:57:52 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106879">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Autonomous SOC Platforms Require Data Visibility, Verdict Justification</title>
+      <link>https://secubuzz.com/news/autonomous-soc-platforms-require-data-visibility-v-e3aef6f2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/autonomous-soc-platforms-require-data-visibility-v-e3aef6f2</guid>
+      <description><![CDATA[SecOps teams evaluating autonomous SOC platforms must assess data ownership, verdict transparency, and response boundaries. The article outlines three critical questions: how data is accessed, how decisions are justified, and what limits are enforced on automated actions. Adopting platforms that provide clear visibility, explainable verdicts, and configurable limits enhances trust and operational control.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:42:14 GMT</pubDate>
+      <source url="https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/">SentinelOne</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>ChromeOS Update Fixes Multiple Critical Use-After-Free CVEs</title>
+      <link>https://secubuzz.com/news/chromeos-update-fixes-multiple-critical-use-after-6f54c1a3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-update-fixes-multiple-critical-use-after-6f54c1a3</guid>
+      <description><![CDATA[ChromeOS stable channel update to OS version 16868.37.0 includes patches for several critical use-after-free vulnerabilities. The update addresses CVE-2026-141839, CVE-2026-141903, and other high-severity CVEs that could allow arbitrary code execution via IndexedDB, Paint, and other components. Users should upgrade to the latest ChromeOS release; no workarounds are available for the affected components.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:36:50 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html">Google Chrome Releases</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Red Enterprise Linux 7 Kernel-rt Update Released</title>
       <link>https://secubuzz.com/news/red-enterprise-linux-7-kernel-rt-update-released-03fb05c7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-enterprise-linux-7-kernel-rt-update-released-03fb05c7</guid>
@@ -69,6 +141,24 @@
       <pubDate>Wed, 02 Dec 2026 18:35:57 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107001">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitHub Integrates Static and AI Security Analysis</title>
+      <link>https://secubuzz.com/news/github-integrates-static-and-ai-security-analysis-51f4182d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-integrates-static-and-ai-security-analysis-51f4182d</guid>
+      <description><![CDATA[GitHub addresses the rise of AI-generated code by embedding static and AI-powered security analysis directly into developers' workflows. The platform merges static analysis with AI models to spot vulnerabilities in code as it is written, reducing blind spots from automated generation. Developers should enable GitHub's security features, review AI-suggested fixes, and maintain manual code reviews to ensure comprehensive protection.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:30:34 GMT</pubDate>
+      <source url="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Accenture, Foxconn Confirm Breaches After Ransomware Claims</title>
+      <link>https://secubuzz.com/news/accenture-foxconn-confirm-breaches-after-ransomwar-85ca025c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/accenture-foxconn-confirm-breaches-after-ransomwar-85ca025c</guid>
+      <description><![CDATA[Accenture and Foxconn confirmed separate data breaches after ransomware groups claimed to have stolen information. The incidents involve unauthorized access to corporate systems, but no details on the extent of data exfiltration were disclosed. Both companies advised affected stakeholders to monitor for suspicious activity and review security controls, with no public remediation steps announced.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:30:00 GMT</pubDate>
+      <source url="https://therecord.media/accenture-foxconn-ransomware-cyber">The Record</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Veeam Vulnerabilities Exploited in Wild</title>
@@ -366,96 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 12:31:17 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Anaconda Vulnerability Remediation tests Python security fixes in customer environments</title>
-      <link>https://secubuzz.com/news/anaconda-vulnerability-remediation-tests-python-se-e003bfae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anaconda-vulnerability-remediation-tests-python-se-e003bfae</guid>
-      <description><![CDATA[Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, including dependencies and non-Python code they contain. Combining expert human review with AI-powered automation, Anaconda delivers fixes tested against the customer’s own environment and compatibility requirements, so teams can close security gaps while keeping production workloads running.]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:17:37 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Comet AI Browser Shares Private Searches</title>
-      <link>https://secubuzz.com/news/comet-ai-browser-shares-private-searches-fb3669ff</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/comet-ai-browser-shares-private-searches-fb3669ff</guid>
-      <description><![CDATA[A lawsuit claims the Comet AI browser sent users' private searches to Perplexity, including adult, medical, and legal content, even with history disabled. The allegation indicates the browser failed to isolate user data, potentially exposing sensitive information to a third-party service without consent. Comet has not yet responded, underscoring the importance of privacy-by-design controls in AI-powered browsers.]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:08:00 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Windows Server LDAP Signing Bypass Enables AD Takeover</title>
-      <link>https://secubuzz.com/news/windows-server-ldap-signing-bypass-enables-ad-take-63fbe947</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-server-ldap-signing-bypass-enables-ad-take-63fbe947</guid>
-      <description><![CDATA[A Windows Server LDAP signing bypass flaw allows unauthorized Active Directory changes even when domain controllers enforce signing. CVE-2026-70229 is a remote code execution vulnerability with a CVSS 8.1 score, enabling attackers to alter AD objects and seize control. Microsoft patched the flaw on October 13, 2026; apply the update immediately and verify LDAP signing enforcement.]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:05:21 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/windows-server-ldap-signing-bypass-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Quantum Protocol for Verifying Caller Location</title>
-      <link>https://secubuzz.com/news/quantum-protocol-for-verifying-caller-location-deed6b19</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/quantum-protocol-for-verifying-caller-location-deed6b19</guid>
-      <description><![CDATA[A new quantum protocol lets verifiers confirm a caller’s location by sending random bits and entangled photons. The method uses non-duplicable quantum data that can only be fully recovered when both entangled particles are measured, blocking phishing impersonations. Implementing the scheme requires quantum hardware and secure photon links; no public patch is needed, but organizations should assess infrastructure readiness.]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:04:37 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>18-Year-Old Firmware Flaw Could Let Hackers Take Over Servers Before Windows or Linux Starts</title>
-      <link>https://secubuzz.com/news/18-year-old-firmware-flaw-could-let-hackers-take-o-4e7380ab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/18-year-old-firmware-flaw-could-let-hackers-take-o-4e7380ab</guid>
-      <description><![CDATA[A critical flaw in TianoCore EDK II, an open-source codebase used to build UEFI firmware, could let a remote attacker take control of a vulnerable server before Windows or Linux starts. The flaw, dubbed PXECUTE and tracked as CVE-2026-97631, carries a severity score of 9.5 out of 10.]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:02:57 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/18-year-old-firmware-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Defense Critical Infrastructure Community Coordination Guide</title>
-      <link>https://secubuzz.com/news/defense-critical-infrastructure-community-coordina-d9cce223</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/defense-critical-infrastructure-community-coordina-d9cce223</guid>
-      <description><![CDATA[This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners.]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide">CISA</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9413-1: Evolution vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9413-1-evolution-vulnerability-adfa0f13</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9413-1-evolution-vulnerability-adfa0f13</guid>
-      <description><![CDATA[Hanno Böck and Marcus Brinkmann discovered that Evolution did not properly indicate the OpenPGP signature and encryption status of email messages that contained signed or encrypted parts or attachments. A remote attacker could possibly use this issue to spoof OpenPGP signatures, or make unencrypted email content appear to be encrypted.]]></description>
-      <pubDate>Wed, 02 Dec 2026 11:49:13 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9413-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues frr10 Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-issues-frr10-security-patch-e6c6a672</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-frr10-security-patch-e6c6a672</guid>
-      <description><![CDATA[Red Hat released a security update for the frr10 routing daemon on RHEL9, fixing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL9 repositories; administrators should apply it immediately to mitigate exploitation risk.]]></description>
-      <pubDate>Wed, 02 Dec 2026 11:35:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106714">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Canada Confirms 125,000 Documents Stolen in Breach</title>
-      <link>https://secubuzz.com/news/canada-confirms-125-000-documents-stolen-in-breach-fe870f0e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/canada-confirms-125-000-documents-stolen-in-breach-fe870f0e</guid>
-      <description><![CDATA[The Canadian government confirmed a breach that compromised approximately 125,000 documents, according to Foreign Affairs Minister Anita Anand. The leak exposed sensitive policy files and internal communications, potentially revealing strategic information and undermining national security. Authorities are investigating the source, and affected agencies should review access controls and conduct forensic analysis to assess damage.]]></description>
-      <pubDate>Wed, 02 Dec 2026 11:33:56 GMT</pubDate>
-      <source url="https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>HPE Issues Patch for Hardcoded Credentials in COP</title>
-      <link>https://secubuzz.com/news/hpe-issues-patch-for-hardcoded-credentials-in-cop-609e22c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hpe-issues-patch-for-hardcoded-credentials-in-cop-609e22c8</guid>
-      <description><![CDATA[Hewlett Packard Enterprise released updates for its Networking Central On-Premises (COP) platform, addressing 21 vulnerabilities, including two maximum-severity hardcoded credential flaws. The hardcoded credentials could allow attackers to gain privileged access without authentication, posing a significant risk to network management infrastructure. Administrators should apply the available COP updates immediately and review credential management policies to mitigate potential exploitation.]]></description>
-      <pubDate>Wed, 02 Dec 2026 11:31:04 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/">BleepingComputer</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
