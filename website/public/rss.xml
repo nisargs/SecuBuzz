@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:43:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:43:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>If you can’t patch a medical device, change everything around it</title>
+      <link>https://secubuzz.com/news/if-you-can-t-patch-a-medical-device-change-everyth-07921b0d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/if-you-can-t-patch-a-medical-device-change-everyth-07921b0d</guid>
+      <description><![CDATA[In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records.]]></description>
+      <pubDate>Wed, 02 Dec 2026 06:30:11 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106603: Important: libgsf security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106603-important-libgsf-security-update-9bfdc207</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106603-important-libgsf-security-update-9bfdc207</guid>
+      <description><![CDATA[An update for libgsf is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 05:44:17 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106603">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Gnome-Remote-Desktop Update for RHEL 8.6</title>
       <link>https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8</link>
@@ -350,6 +368,33 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:106000: Important: libreoffice security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106000-important-libreoffice-security-up-beba4f0a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106000-important-libreoffice-security-up-beba4f0a</guid>
+      <description><![CDATA[An update for libreoffice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:03:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106000">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106290: Important: gdb security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106290-important-gdb-security-update-050419af</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106290-important-gdb-security-update-050419af</guid>
+      <description><![CDATA[An update for gdb is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:51:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106290">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106104: Important: python-markdown security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106104-important-python-markdown-securit-c3e12047</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106104-important-python-markdown-securit-c3e12047</guid>
+      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:51:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106104">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues Python-Markdown Update for RHEL 10.0</title>
       <link>https://secubuzz.com/news/red-hat-issues-python-markdown-update-for-rhel-10-abc27642</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-python-markdown-update-for-rhel-10-abc27642</guid>
@@ -410,51 +455,6 @@
       <description><![CDATA[Red Hat issued an Important security update for the xfsprogs package in Linux 9.6 Update Support on December 1, 2026. The update addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, with CVSS scores available via referenced CVE links.]]></description>
       <pubDate>Tue, 01 Dec 2026 20:36:16 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106284">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Store Fake 2FA and AI Apps Hide Backdoors</title>
-      <link>https://secubuzz.com/news/microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-69da9291</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-69da9291</guid>
-      <description><![CDATA[Between September and November, Microsoft Store hosted fake Windows apps masquerading as two-factor authentication tools and an AI image upscaler. The binaries contained hidden backdoors enabling remote code execution and credential theft, exploiting user trust and the store’s distribution chain. Security teams should remove the apps, verify publisher certificates, and Microsoft must revoke offending certificates and tighten store vetting.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:35:25 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106282: Important: xfsprogs security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106282-important-xfsprogs-security-updat-1c5c4077</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106282-important-xfsprogs-security-updat-1c5c4077</guid>
-      <description><![CDATA[An update for xfsprogs is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:34:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106282">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106002: Important: gnome-remote-desktop security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106002-important-gnome-remote-desktop-se-ffcb096e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106002-important-gnome-remote-desktop-se-ffcb096e</guid>
-      <description><![CDATA[An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:34:15 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106002">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106286: Important: rsyslog security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106286-important-rsyslog-security-update-26935dff</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106286-important-rsyslog-security-update-26935dff</guid>
-      <description><![CDATA[An update for rsyslog is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:32:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106286">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106276: Important: postgresql security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106276-important-postgresql-security-upd-0a1590c4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106276-important-postgresql-security-upd-0a1590c4</guid>
-      <description><![CDATA[An update for postgresql is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:32:10 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106276">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

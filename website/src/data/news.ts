@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "if-you-can-t-patch-a-medical-device-change-everyth-07921b0d",
+    "title": "If you can’t patch a medical device, change everything around it",
+    "summary": "In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/",
+    "publishedAt": "2026-12-02T06:30:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "if-you-can-t-patch-a-medical-device-change-everyth",
+      "article-07921b0d",
+      "07921b0d",
+      "if-you-can-t-patch-a-medical-device-change-everyth-2e8a86",
+      "if-you-can-t-patch-a-medical-device-change-everything-around"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106603-important-libgsf-security-update-9bfdc207",
+    "title": "RHSA-2026:106603: Important: libgsf security update",
+    "summary": "An update for libgsf is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106603",
+    "publishedAt": "2026-12-02T05:44:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106603-important-libgsf-security-update",
+      "article-9bfdc207",
+      "9bfdc207",
+      "rhsa-2026-106603-important-libgsf-security-update-2ee33e"
+    ]
+  },
+  {
     "slug": "red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8",
     "title": "Red Hat Issues Gnome-Remote-Desktop Update for RHEL 8.6",
     "summary": "Red Hat released a security update for gnome-remote-desktop on Red Hat Enterprise Linux 8.6. The update mitigates vulnerabilities rated Important by Red Hat Product Security; specific CVE identifiers and CVSS scores are not provided in the advisory. Red Hat advises installing the critical update promptly; no additional workarounds are specified.",
@@ -744,6 +781,62 @@ export const news: NewsBrief[] = [
       "article-0cbe1323",
       "0cbe1323",
       "red-hat-issues-emacs-update-for-rhel-10-2-2ee329"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106000-important-libreoffice-security-up-beba4f0a",
+    "title": "RHSA-2026:106000: Important: libreoffice security update",
+    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106000",
+    "publishedAt": "2026-12-01T21:03:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106000-important-libreoffice-security-up",
+      "article-beba4f0a",
+      "beba4f0a",
+      "rhsa-2026-106000-important-libreoffice-security-up-2ee328",
+      "rhsa-2026-106000-important-libreoffice-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106290-important-gdb-security-update-050419af",
+    "title": "RHSA-2026:106290: Important: gdb security update",
+    "summary": "An update for gdb is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106290",
+    "publishedAt": "2026-12-01T20:51:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106290-important-gdb-security-update",
+      "article-050419af",
+      "050419af",
+      "rhsa-2026-106290-important-gdb-security-update-2ee330"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106104-important-python-markdown-securit-c3e12047",
+    "title": "RHSA-2026:106104: Important: python-markdown security update",
+    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106104",
+    "publishedAt": "2026-12-01T20:51:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106104-important-python-markdown-securit",
+      "article-c3e12047",
+      "c3e12047",
+      "rhsa-2026-106104-important-python-markdown-securit-2ee32b",
+      "rhsa-2026-106104-important-python-markdown-security-update"
     ]
   },
   {
@@ -9349,102 +9442,6 @@ export const news: NewsBrief[] = [
       "f6f27228",
       "q-dir-and-desktopok-downloads-hijacked-for-remote-6ac75d",
       "q-dir-and-desktopok-downloads-hijacked-for-remote-access-mal"
-    ]
-  },
-  {
-    "slug": "black-friday-brings-ai-driven-phishing-and-fraud-t-838899e4",
-    "title": "Black Friday Brings AI-Driven Phishing and Fraud Traps",
-    "summary": "Black Friday 2026 offers massive discounts, but cybercriminals are exploiting the event with AI-driven phishing, brand impersonation, and malicious advertising. Attackers combine social engineering, sophisticated phishing techniques, and AI to craft convincing scams targeting consumers across e-commerce platforms. Security teams should educate users, verify vendor authenticity, and employ multi-factor authentication to mitigate fraud risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/black-friday-or-black-fraud-day/",
-    "publishedAt": "2026-11-27T09:28:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "black-friday-brings-ai-driven-phishing-and-fraud-t",
-      "article-838899e4",
-      "838899e4",
-      "black-friday-brings-ai-driven-phishing-and-fraud-t-644683",
-      "black-friday-brings-ai-driven-phishing-and-fraud-traps"
-    ]
-  },
-  {
-    "slug": "telegram-job-ads-linked-to-spy-recruitment-campaig-fae8daff",
-    "title": "Telegram Job Ads Linked to Spy Recruitment Campaigns",
-    "summary": "Researchers uncovered 3,089 Telegram job posts linked to suspected spy recruitment efforts. The posts repeatedly offered paid gigs, including a 1,500 shekel one-night job, and promoted a U.S. environmental consultancy, enabling attackers to identify and target potential recruits through social engineering. Security teams should monitor Telegram for similar recruitment patterns, block malicious accounts, and educate employees about deceptive job offers.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/telegram-job-posts/",
-    "publishedAt": "2026-11-27T09:22:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "telegram-job-ads-linked-to-spy-recruitment-campaig",
-      "article-fae8daff",
-      "fae8daff",
-      "telegram-job-ads-linked-to-spy-recruitment-campaig-39cb94",
-      "telegram-job-ads-linked-to-spy-recruitment-campaigns"
-    ]
-  },
-  {
-    "slug": "microsoft-discloses-linux-kernel-privilege-elevati-3c462fdd",
-    "title": "Microsoft Discloses Linux Kernel Privilege-Elevation Vulnerability",
-    "summary": "Microsoft disclosed CVE-2026-62840, a Linux kernel privilege-elevation flaw affecting kernel versions in the 5.x series. The vulnerability permits local attackers to gain root privileges without authentication, potentially enabling full system compromise; no public exploit is currently available. Microsoft recommends applying the latest kernel patch or upgrading to the fixed kernel release to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
-    "publishedAt": "2026-11-27T09:10:39.000Z",
-    "cves": [
-      "CVE-2026-62840"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-discloses-linux-kernel-privilege-elevati",
-      "article-3c462fdd",
-      "3c462fdd",
-      "microsoft-discloses-linux-kernel-privilege-elevati-745d82",
-      "microsoft-discloses-linux-kernel-privilege-elevation-vulnera"
-    ]
-  },
-  {
-    "slug": "tor-browser-flaw-exposes-real-ips-with-one-click-31b0cfbc",
-    "title": "Tor Browser Flaw Exposes Real IPs With One Click",
-    "summary": "A flaw in Tor Browser 15.0.22 lets a malicious site reveal a user’s real IP with one click. The vulnerability exploits a default configuration that fails to isolate the browser’s network context, allowing a DNS request to leak the IP. The Tor Project released version 15.0.23 to disable the leak; users should upgrade immediately.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/tor-browser-flaw/",
-    "publishedAt": "2026-11-27T09:09:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tor-browser-flaw-exposes-real-ips-with-one-click",
-      "article-31b0cfbc",
-      "31b0cfbc",
-      "tor-browser-flaw-exposes-real-ips-with-one-click-3adca9"
-    ]
-  },
-  {
-    "slug": "microsoft-issues-hotpatch-for-windows-server-2025-a6463b79",
-    "title": "Microsoft Issues Hotpatch for Windows Server 2025 Crashes",
-    "summary": "Windows Server 2025 experiences kernel crashes after installing KB5131077 hotpatch, disrupting services. The flaw stems from improper memory handling in the patch, leading to stack corruption and system instability. Microsoft released an emergency hotpatch to resolve the issue; administrators should apply the update immediately to prevent downtime and maintain availability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-    "publishedAt": "2026-11-27T09:08:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-issues-hotpatch-for-windows-server-2025",
-      "article-a6463b79",
-      "a6463b79",
-      "microsoft-issues-hotpatch-for-windows-server-2025-47956d",
-      "microsoft-issues-hotpatch-for-windows-server-2025-crashes"
     ]
   }
 ];
