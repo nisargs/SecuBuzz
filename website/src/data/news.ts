@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "django4shell-high-severity-flaw-could-let-hackers-542be62a",
+    "title": "Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers",
+    "summary": "Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Django4Shell and tracked as CVE-2026-124827, affects GeoDjango, the part of Django that handles geographic data.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/django4shell-vulnerability/",
+    "publishedAt": "2026-12-02T16:52:03.000Z",
+    "cves": [
+      "CVE-2026-124827"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "django4shell-high-severity-flaw-could-let-hackers",
+      "article-542be62a",
+      "542be62a",
+      "django4shell-high-severity-flaw-could-let-hackers-15340a",
+      "django4shell-high-severity-flaw-could-let-hackers-execute-ma"
+    ]
+  },
+  {
     "slug": "advantech-wise-6610-vulnerability-affects-pre-1-2-9e41ec2b",
     "title": "Advantech WISE-6610 Vulnerability Affects Pre-1.2.6 Models",
     "summary": "A vulnerability in Advantech WISE-6610 devices running firmware earlier than 1.2.6 permits potential exploitation. The flaw allows unauthorized configuration changes and could cause denial of service or data exposure; no public exploit yet. Advantech advises updating to firmware 1.2.6 or later and reviewing advisory links for patch guidance in the advisory.",
@@ -48,6 +69,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "node-js-issues-security-alert-over-high-severity-f-9a12d9a2",
+    "title": "Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions",
+    "summary": "The Node.js project has issued a security alert for its 26.x, 24.x, and 22.x release lines. Maintainers plan to publish updates on or shortly after Wednesday, December 9, 2026. The advance security notice, updated December 2, says the highest severity rating is High for each of the three lines.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/node-js-issues-security-alert/",
+    "publishedAt": "2026-12-02T15:56:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "node-js-issues-security-alert-over-high-severity-f",
+      "article-9a12d9a2",
+      "9a12d9a2",
+      "node-js-issues-security-alert-over-high-severity-f-5c46ae",
+      "node-js-issues-security-alert-over-high-severity-flaws-affec"
+    ]
+  },
+  {
     "slug": "russian-hackers-target-kyiv-power-utility-site-03ab58f0",
     "title": "Russian Hackers Target Kyiv Power Utility Site",
     "summary": "Russian threat actors launched a cyberattack against the website of Kyiv’s electricity distribution company during ongoing power outages. The attack aimed to disrupt online services used by residents to navigate outages, potentially compromising service availability and user trust. Security teams should monitor web traffic, apply web application firewall rules, and coordinate with local authorities to mitigate further disruptions.",
@@ -81,6 +121,25 @@ export const news: NewsBrief[] = [
       "article-1bf4cdb8",
       "1bf4cdb8",
       "django-advises-patch-for-multiple-vulnerabilities-5c0fc3"
+    ]
+  },
+  {
+    "slug": "google-fixes-android-video-decoder-and-ims-flaws-t-20224f0f",
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "publishedAt": "2026-12-02T15:30:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-fixes-android-video-decoder-and-ims-flaws-t",
+      "article-20224f0f",
+      "20224f0f",
+      "google-fixes-android-video-decoder-and-ims-flaws-t-31cd49",
+      "google-fixes-android-video-decoder-and-ims-flaws-that-could-"
     ]
   },
   {
@@ -238,6 +297,24 @@ export const news: NewsBrief[] = [
       "article-65225e34",
       "65225e34",
       "chrome-158-patches-229-vulnerabilities-14-critical-69696e"
+    ]
+  },
+  {
+    "slug": "usn-9414-1-freerdp-vulnerabilities-cc00b666",
+    "title": "USN-9414-1: FreeRDP vulnerabilities",
+    "summary": "It was discovered that FreeRDP contained multiple security issues. An attacker could possibly use these issues to obtain sensitive information, cause FreeRDP to crash, resulting in a denial of service, or execute arbitrary code.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9414-1",
+    "publishedAt": "2026-12-02T13:57:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9414-1-freerdp-vulnerabilities",
+      "article-cc00b666",
+      "cc00b666",
+      "usn-9414-1-freerdp-vulnerabilities-7e50da"
     ]
   },
   {
@@ -1421,6 +1498,25 @@ export const news: NewsBrief[] = [
       "article-d0a3ce82",
       "d0a3ce82",
       "xfig-buffer-overflow-via-lang-variable-7e514a"
+    ]
+  },
+  {
+    "slug": "usn-9403-1-trapperkeeper-authorization-vulnerabili-c8790233",
+    "title": "USN-9403-1: trapperkeeper-authorization vulnerability",
+    "summary": "It was discovered that trapperkeeper-authorization incorrectly matched certificate names against authorization rules, allowing a certificate whose name extended or shortened an authorized hostname to be treated as that host. A remote attacker with such a certificate signed by the certificate authority could possibly use this issue to impersonate other hosts and bypass authorization checks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9403-1",
+    "publishedAt": "2026-12-02T04:24:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9403-1-trapperkeeper-authorization-vulnerabili",
+      "article-c8790233",
+      "c8790233",
+      "usn-9403-1-trapperkeeper-authorization-vulnerabili-7e5152",
+      "usn-9403-1-trapperkeeper-authorization-vulnerability"
     ]
   },
   {
@@ -9345,106 +9441,6 @@ export const news: NewsBrief[] = [
       "article-7399ac5a",
       "7399ac5a",
       "easydns-breach-exposes-customer-data-and-aws-keys-2ee726"
-    ]
-  },
-  {
-    "slug": "android-banking-malware-godfather-tech-targets-182-36c9c9e0",
-    "title": "Android Banking Malware Godfather Tech Targets 182 Banks",
-    "summary": "Researchers uncovered Android banking malware, Godfather Tech, that impersonates 182 banks across 56 countries and 38 crypto platforms. The malware leverages AI to identify high-value victims, harvesting credentials and facilitating unauthorized financial transfers. Security teams should update Android OS, install reputable security apps, and monitor for suspicious banking app behavior.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-    "publishedAt": "2026-11-30T08:51:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-banking-malware-godfather-tech-targets-182",
-      "article-36c9c9e0",
-      "36c9c9e0",
-      "android-banking-malware-godfather-tech-targets-182-1f6159",
-      "android-banking-malware-godfather-tech-targets-182-banks"
-    ]
-  },
-  {
-    "slug": "wp-rocket-cve-2026-125812-enables-unauthenticated-d27362d2",
-    "title": "WP Rocket CVE-2026-125812 Enables Unauthenticated PHP Code Execution",
-    "summary": "WP Rocket plugin suffers critical flaw CVE-2026-125812 that allows unauthenticated attackers to execute arbitrary PHP code on WordPress sites. The vulnerability, affecting versions 3.15 through 3.24.1, is actively exploitable, enabling site-wide code injection and compromising site integrity. Administrators must immediately upgrade to WP Rocket 3.24.2 or later, or disable the plugin, to block exploitation and protect their sites.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/",
-    "publishedAt": "2026-11-30T08:50:23.000Z",
-    "cves": [
-      "CVE-2026-125812"
-    ],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
-      }
-    ],
-    "aliases": [
-      "wp-rocket-cve-2026-125812-enables-unauthenticated",
-      "article-d27362d2",
-      "d27362d2",
-      "wp-rocket-cve-2026-125812-enables-unauthenticated-4d5874",
-      "wp-rocket-cve-2026-125812-enables-unauthenticated-php-code-e"
-    ]
-  },
-  {
-    "slug": "top-10-ai-security-tools-ranked-2026-c4dacb09",
-    "title": "Top 10 AI Security Tools Ranked 2026",
-    "summary": "The article presents a 2026 ranking of AI security solutions, covering LLM runtime protection, AI-SPM, supply-chain hardening, and model red-teaming. Each vendor is scored within its lane, and the list highlights leaders in prompt-injection shielding, asset governance, and model hardening. Security teams can use the rankings to prioritize investments in AI-centric defensive tooling and align procurement with industry best practices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-ai-security-tools/",
-    "publishedAt": "2026-11-30T08:36:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-ai-security-tools-ranked-2026",
-      "article-c4dacb09",
-      "c4dacb09",
-      "top-10-ai-security-tools-ranked-2026-669134"
-    ]
-  },
-  {
-    "slug": "ranking-2026-zero-trust-security-platforms-41aac27d",
-    "title": "Ranking 2026 Zero Trust Security Platforms",
-    "summary": "The article evaluates zero trust security platforms for 2026, highlighting vendors that anchor identity, network, device, or data pillars. It explains that no single platform delivers a complete architecture, encouraging organizations to combine a lead pillar with integrations for continuous verification. Readers can use the ranking to select a foundational solution and layer tools, aligning with security posture and compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-zero-trust-platforms/",
-    "publishedAt": "2026-11-30T08:34:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ranking-2026-zero-trust-security-platforms",
-      "article-41aac27d",
-      "41aac27d",
-      "ranking-2026-zero-trust-security-platforms-7c8fb9"
-    ]
-  },
-  {
-    "slug": "report-evaluates-top-zero-trust-network-access-sol-ad141031",
-    "title": "Report Evaluates Top Zero Trust Network Access Solutions",
-    "summary": "A cybersecurity market report evaluated zero trust network access solutions designed to replace legacy enterprise virtual private networks. The analysis scored products ranging from lightweight software implementations to broad secure access service edge architectures based on identity verification. Organizations evaluating per-session access controls must review identity verification capabilities and device posture requirements across candidate platforms.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-ztna-solutions-2/",
-    "publishedAt": "2026-11-30T08:31:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "report-evaluates-top-zero-trust-network-access-sol",
-      "article-ad141031",
-      "ad141031",
-      "report-evaluates-top-zero-trust-network-access-sol-5e2d11",
-      "report-evaluates-top-zero-trust-network-access-solutions"
     ]
   }
 ];

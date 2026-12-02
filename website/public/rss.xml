@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:44:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:34:54 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers</title>
+      <link>https://secubuzz.com/news/django4shell-high-severity-flaw-could-let-hackers-542be62a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/django4shell-high-severity-flaw-could-let-hackers-542be62a</guid>
+      <description><![CDATA[Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Django4Shell and tracked as CVE-2026-124827, affects GeoDjango, the part of Django that handles geographic data.]]></description>
+      <pubDate>Wed, 02 Dec 2026 16:52:03 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/django4shell-vulnerability/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Advantech WISE-6610 Vulnerability Affects Pre-1.2.6 Models</title>
       <link>https://secubuzz.com/news/advantech-wise-6610-vulnerability-affects-pre-1-2-9e41ec2b</link>
@@ -26,6 +35,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions</title>
+      <link>https://secubuzz.com/news/node-js-issues-security-alert-over-high-severity-f-9a12d9a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/node-js-issues-security-alert-over-high-severity-f-9a12d9a2</guid>
+      <description><![CDATA[The Node.js project has issued a security alert for its 26.x, 24.x, and 22.x release lines. Maintainers plan to publish updates on or shortly after Wednesday, December 9, 2026. The advance security notice, updated December 2, says the highest severity rating is High for each of the three lines.]]></description>
+      <pubDate>Wed, 02 Dec 2026 15:56:29 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/node-js-issues-security-alert/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Russian Hackers Target Kyiv Power Utility Site</title>
       <link>https://secubuzz.com/news/russian-hackers-target-kyiv-power-utility-site-03ab58f0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/russian-hackers-target-kyiv-power-utility-site-03ab58f0</guid>
@@ -41,6 +59,15 @@
       <description><![CDATA[Django has disclosed multiple vulnerabilities affecting versions before 5.2.20, 6.0.11, and 6.1.4, exploitable through crafted HTTP requests. The flaws lack public CVE IDs but could enable unauthorized code execution or data leakage, though no active exploitation has been observed. Security releases 5.2.20, 6.0.11, and 6.1.4 are available; administrators should apply them promptly to mitigate the risk.]]></description>
       <pubDate>Wed, 02 Dec 2026 15:36:41 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction</title>
+      <link>https://secubuzz.com/news/google-fixes-android-video-decoder-and-ims-flaws-t-20224f0f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-fixes-android-video-decoder-and-ims-flaws-t-20224f0f</guid>
+      <description><![CDATA[Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.]]></description>
+      <pubDate>Wed, 02 Dec 2026 15:30:43 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -113,6 +140,15 @@
       <description><![CDATA[Google Chrome version 158 addresses 229 vulnerabilities, fixing 101 use-after-free bugs, including 14 rated critical. The update mitigates remote code execution and privilege escalation risks that could arise from these memory-corruption flaws. Security teams should apply the patch immediately to eliminate the exposed vulnerabilities and protect user data in enterprise environments.]]></description>
       <pubDate>Wed, 02 Dec 2026 13:59:24 GMT</pubDate>
       <source url="https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9414-1: FreeRDP vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9414-1-freerdp-vulnerabilities-cc00b666</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9414-1-freerdp-vulnerabilities-cc00b666</guid>
+      <description><![CDATA[It was discovered that FreeRDP contained multiple security issues. An attacker could possibly use these issues to obtain sensitive information, cause FreeRDP to crash, resulting in a denial of service, or execute arbitrary code.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:57:29 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9414-1">Ubuntu Security Notices</source>
       <category>General</category>
     </item>
     <item>
@@ -420,42 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 09:50:27 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106691">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106694: Important: gstreamer1-plugins-base security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106694-important-gstreamer1-plugins-base-2d06306b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106694-important-gstreamer1-plugins-base-2d06306b</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 02 Dec 2026 09:45:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106694">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106699: Moderate: clevis security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106699-moderate-clevis-security-update-3605c643</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106699-moderate-clevis-security-update-3605c643</guid>
-      <description><![CDATA[An update for clevis is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 09:30:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106699">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google allows history retention while opting out of AI training</title>
-      <link>https://secubuzz.com/news/google-allows-history-retention-while-opting-out-o-642491a3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-allows-history-retention-while-opting-out-o-642491a3</guid>
-      <description><![CDATA[Google announced a new setting that permits users to keep their search history while opting out of AI training data usage. The change addresses privacy concerns by separating search history retention from the data used to train machine-learning models. Users can enable the setting in account preferences, and Google will continue to collect anonymized data for other services.]]></description>
-      <pubDate>Wed, 02 Dec 2026 09:30:12 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Android Advanced Protection Adds Three-Hour Pause</title>
-      <link>https://secubuzz.com/news/android-advanced-protection-adds-three-hour-pause-ef3ac2c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-advanced-protection-adds-three-hour-pause-ef3ac2c8</guid>
-      <description><![CDATA[Google updated Android's Advanced Protection mode, adding a three-hour pause and managed-device support. The change allows the mode to be temporarily disabled, after which it automatically re-engages, and extends policy control to enterprise devices via Android Enterprise. The update is rolling out with the December Android 17 release; administrators can enable standard protections through Android Enterprise policies.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:55:47 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/02/android-advanced-protection-features-update/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
