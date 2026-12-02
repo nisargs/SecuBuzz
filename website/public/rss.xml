@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:45:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:49:44 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:106406: Moderate: rpm security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106406-moderate-rpm-security-update-9a51b0e4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106406-moderate-rpm-security-update-9a51b0e4</guid>
+      <description><![CDATA[An update for rpm is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 23:42:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106406">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>PPLhost PoC Enables EDR Bypass After Admin Compromise</title>
       <link>https://secubuzz.com/news/pplhost-poc-enables-edr-bypass-after-admin-comprom-17fa13ca</link>
@@ -14,6 +23,15 @@
       <description><![CDATA[Unit 42 demonstrated PPLhost, a proof-of-concept that uses BYOVSDLL and custom service routines to bypass Windows Protected Process Light after admin compromise. The technique exploits a flaw in PPL’s enforcement of process isolation, allowing tampering with security monitoring components and evading detection. Security teams should harden PPL settings, restrict DLL loading, and monitor for service creation to mitigate this bypass.]]></description>
       <pubDate>Tue, 01 Dec 2026 23:00:43 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/">Unit 42</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI-Assisted Attacks Target Linux Servers</title>
+      <link>https://secubuzz.com/news/ai-assisted-attacks-target-linux-servers-de43b1b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-assisted-attacks-target-linux-servers-de43b1b1</guid>
+      <description><![CDATA[AI-assisted attacks accelerated intrusions into Linux servers, exploiting automated reconnaissance and exploitation scripts. The framework leverages machine-learning models to identify vulnerable services and generate payloads, enabling attackers to bypass manual checks and increase attack speed. Defenders should monitor for anomalous scanning patterns, apply timely security updates, and deploy intrusion detection systems tuned to AI-generated signatures.]]></description>
+      <pubDate>Tue, 01 Dec 2026 22:34:57 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/">Microsoft Security</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -62,6 +80,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:106334: Important: container-tools:rhel8 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106334-important-container-tools-rhel8-s-1f0f326c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106334-important-container-tools-rhel8-s-1f0f326c</guid>
+      <description><![CDATA[An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:50:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106334">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>AI Accelerates Cyberattacks, Unit 42 Calls for Defenses</title>
       <link>https://secubuzz.com/news/ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f</guid>
@@ -69,6 +96,15 @@
       <pubDate>Tue, 01 Dec 2026 21:45:59 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/black-october/">Unit 42</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Canada Detects AI-Enabled Attacks on Government Systems</title>
+      <link>https://secubuzz.com/news/canada-detects-ai-enabled-attacks-on-government-sy-ecc0805b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/canada-detects-ai-enabled-attacks-on-government-sy-ecc0805b</guid>
+      <description><![CDATA[Canadian officials have identified AI-enabled attacks targeting government networks, prompting precautionary website shutdowns. The attacks employ automated phishing and credential-guessing scripts, exploiting publicly available login portals to gain unauthorized access. Governments should enforce multi-factor authentication, monitor anomalous login attempts, and temporarily suspend exposed services until mitigations are applied in the near term.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:33:10 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks">Dark Reading</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>zvbi Memory Flaws Could Enable Denial or Code Execution</title>
@@ -89,6 +125,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>USN-9365-1: The Sleuth Kit vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9365-1-the-sleuth-kit-vulnerabilities-a3ff27fe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9365-1-the-sleuth-kit-vulnerabilities-a3ff27fe</guid>
+      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2017-13756) It was discovered that The Sleuth Kit incorrectly handled certain exFAT file system images. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-13760) It was discovered that The Sleuth Kit incorrectly handled reading certain raw disk images, leading to an out-of-bounds read.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:13:17 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9365-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9364-1: rubyzip vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9364-1-rubyzip-vulnerabilities-97b7be4b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9364-1-rubyzip-vulnerabilities-97b7be4b</guid>
+      <description><![CDATA[If a user or automated system were tricked into extracting a specially crafted ZIP archive, an attacker could possibly use this issue to write arbitrary files outside the destination directory. (CVE-2017-5946) It was discovered that rubyzip did not properly handle symbolic links and absolute paths in ZIP archives.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:12:30 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9364-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>AWS Language Servers Patch Consent and Boundary Flaws</title>
       <link>https://secubuzz.com/news/aws-language-servers-patch-consent-and-boundary-fl-5ba6960e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/aws-language-servers-patch-consent-and-boundary-fl-5ba6960e</guid>
@@ -104,6 +158,15 @@
       <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Tue, 01 Dec 2026 21:11:02 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106005">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9359-1: pgAgent vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9359-1-pgagent-vulnerability-7b26ebb4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9359-1-pgagent-vulnerability-7b26ebb4</guid>
+      <description><![CDATA[It was discovered that pgAgent used an insufficiently seeded random number generator when creating the temporary directory for batch job scripts. A local attacker could possibly use this issue to pre-create the directory and prevent pgAgent from running jobs, resulting in a denial of service.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:10:47 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9359-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -152,6 +215,60 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:106286: Important: rsyslog security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106286-important-rsyslog-security-update-26935dff</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106286-important-rsyslog-security-update-26935dff</guid>
+      <description><![CDATA[An update for rsyslog is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:32:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106286">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106276: Important: postgresql security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106276-important-postgresql-security-upd-0a1590c4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106276-important-postgresql-security-upd-0a1590c4</guid>
+      <description><![CDATA[An update for postgresql is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:32:10 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106276">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Honeypot Decoy Systems Attract Attackers</title>
+      <link>https://secubuzz.com/news/honeypot-decoy-systems-attract-attackers-72291607</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/honeypot-decoy-systems-attract-attackers-72291607</guid>
+      <description><![CDATA[A honeypot is a decoy system or service designed to attract attackers by mimicking legitimate targets. Interactions with a honeypot indicate malicious activity, allowing defenders to study attacker tactics, techniques, and procedures. Deploying honeypots early in the network perimeter enhances intrusion detection, provides threat intelligence, and informs security policy adjustments.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:29:43 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/glossary/honeypot/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chrome 158 Released for Android</title>
+      <link>https://secubuzz.com/news/chrome-158-released-for-android-09517bd6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-158-released-for-android-09517bd6</guid>
+      <description><![CDATA[Google released Chrome 158 for Android, version 158.0.8127.107, which will appear on Google Play within days. The update focuses on stability and performance enhancements, and it incorporates the same security fixes applied to the desktop releases for Windows, Mac, and Linux. Users should install the new package promptly and report any regressions via the bug-reporting channel to maintain platform security.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:15:49 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chrome Updates Extended Stable Channel to 156.0.8078.129</title>
+      <link>https://secubuzz.com/news/chrome-updates-extended-stable-channel-to-156-0-80-da74d5fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-updates-extended-stable-channel-to-156-0-80-da74d5fd</guid>
+      <description><![CDATA[Google Chrome released a Stable channel update to 156.0.8078.129 for Windows and Mac, rolling out over the coming days and weeks. The update includes pending security changes that will be applied shortly, addressing identified vulnerabilities and improving browser resilience. Security teams should install the new build via Chrome’s update mechanism or download the installer to ensure protection against known exploits.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:13:53 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Arctic Wolf Demonstrates Shadow AI Discovery Report</title>
+      <link>https://secubuzz.com/news/arctic-wolf-demonstrates-shadow-ai-discovery-repor-5404fde9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-demonstrates-shadow-ai-discovery-repor-5404fde9</guid>
+      <description><![CDATA[Arctic Wolf showcased its Shadow AI Discovery Report, an inventory tool that catalogs AI services deployed within an organization. The report uses telemetry from the MDR solution to assess usage patterns and highlight risk vectors of third-party AI platforms. Security teams can use the insights to enforce usage policies, monitor for anomalous activity, and apply mitigations before vulnerabilities are exploited.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:10:30 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/technical-videos/how-arctic-wolfs-shadow-ai-discovery-reports-your-organizations-ai-service-usage/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RHSA-2026:102912: Important: OpenShift Container Platform 4.19.57 packages and security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-102912-important-openshift-container-pla-efe8e345</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-102912-important-openshift-container-pla-efe8e345</guid>
@@ -170,6 +287,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>UK Investigates AI-Driven Attack on Pensions Department</title>
+      <link>https://secubuzz.com/news/uk-investigates-ai-driven-attack-on-pensions-depar-51bfda9f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-investigates-ai-driven-attack-on-pensions-depar-51bfda9f</guid>
+      <description><![CDATA[The UK Department for Work and Pensions was compromised last week in a cyberattack that likely leveraged artificial intelligence tools. The incident exposed sensitive employee data and payroll information, potentially enabling credential theft and unauthorized access to financial systems. Authorities are conducting forensic analysis, and the DWP has applied temporary access controls while awaiting a full incident response plan.]]></description>
+      <pubDate>Tue, 01 Dec 2026 19:59:41 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>AWS Postgresql-Logfdw Path Traversal CVE-2026-139820</title>
       <link>https://secubuzz.com/news/aws-postgresql-logfdw-path-traversal-cve-2026-1398-76023c1f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/aws-postgresql-logfdw-path-traversal-cve-2026-1398-76023c1f</guid>
@@ -179,6 +305,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>VK App Returns to App Store as Dog-Owner Utility</title>
+      <link>https://secubuzz.com/news/vk-app-returns-to-app-store-as-dog-owner-utility-808d453a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vk-app-returns-to-app-store-as-dog-owner-utility-808d453a</guid>
+      <description><![CDATA[VKontakte re-appeared on the Apple App Store disguised as a dog-owner utility, bypassing standard review. The deceptive packaging enables users to unknowingly download a VK client, potentially exposing personal data and facilitating credential theft. App Store reviewers should flag the app for policy violations, and security teams should monitor for unauthorized VK traffic and enforce device-level restrictions.]]></description>
+      <pubDate>Tue, 01 Dec 2026 19:30:00 GMT</pubDate>
+      <source url="https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Apache Struts CVE-2026-133637 Enables Expression Evaluation</title>
       <link>https://secubuzz.com/news/apache-struts-cve-2026-133637-enables-expression-e-91c5109a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/apache-struts-cve-2026-133637-enables-expression-e-91c5109a</guid>
@@ -186,6 +321,15 @@
       <pubDate>Tue, 01 Dec 2026 19:25:52 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Sicuritalia Fined for Undisclosed Worker Geolocation Tracking</title>
+      <link>https://secubuzz.com/news/sicuritalia-fined-for-undisclosed-worker-geolocati-0da21455</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sicuritalia-fined-for-undisclosed-worker-geolocati-0da21455</guid>
+      <description><![CDATA[Sicuritalia automatically detected employee geographic location every two minutes without disclosure, violating Italy’s privacy laws. The practice breached worker protection regulations, exposing personal data to potential misuse, though no data exfiltration was reported. The Privacy Guarantor imposed a fine and requires the firm to implement disclosure controls and cease unauthorized tracking.]]></description>
+      <pubDate>Tue, 01 Dec 2026 19:25:00 GMT</pubDate>
+      <source url="https://therecord.media/securitalia-italy-security-company-fined-tracking-workers">The Record</source>
+      <category>General</category>
     </item>
     <item>
       <title>Illinois, Alabama Systems Down After Cyber Incidents</title>
@@ -312,150 +456,6 @@
       <pubDate>Tue, 01 Dec 2026 17:09:05 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106112">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates libmodulemd on RHEL 9</title>
-      <link>https://secubuzz.com/news/red-hat-updates-libmodulemd-on-rhel-9-d8c3cd5e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-libmodulemd-on-rhel-9-d8c3cd5e</guid>
-      <description><![CDATA[Red Hat issued a security update for the libmodulemd library on Red Enterprise Linux 9, addressing multiple moderate-severity vulnerabilities. The flaws, detailed in the advisory, carry CVSS scores that indicate potential exploitation risk but lack public proof-of-concepts. Users should apply the RHSA-2026:106120 update immediately to mitigate the identified weaknesses today.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:06:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106120">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates libmodulemd on RHEL 10</title>
-      <link>https://secubuzz.com/news/red-hat-updates-libmodulemd-on-rhel-10-3c5381d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-libmodulemd-on-rhel-10-3c5381d2</guid>
-      <description><![CDATA[Red Hat released a security update for the libmodulemd component on Red Enterprise Linux 10, correcting several moderate-severity vulnerabilities. The advisory lists CVSS scores that reflect the potential impact, though no active exploitation has been reported. System administrators should install RHSA-2026:106119 to close the identified security gaps in the near term today.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:03:04 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106119">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Meta Claims Glasses Hide Faces; Privacy Groups Dispute</title>
-      <link>https://secubuzz.com/news/meta-claims-glasses-hide-faces-privacy-groups-disp-434250f0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/meta-claims-glasses-hide-faces-privacy-groups-disp-434250f0</guid>
-      <description><![CDATA[Meta asserted that its new glasses conceal users’ faces before transmitting images, a claim contested by privacy advocacy groups. The dispute centers on whether the device’s on-device processing effectively masks facial data, raising concerns about potential privacy violations. Until independent verification is available, users should review Meta’s privacy policy and consider disabling image transmission features.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:02:44 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CISA responding to ‘numerous’ AI attacks on federal, state agencies</title>
-      <link>https://secubuzz.com/news/cisa-responding-to-numerous-ai-attacks-on-federal-309cabce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-responding-to-numerous-ai-attacks-on-federal-309cabce</guid>
-      <description><![CDATA[The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:59:00 GMT</pubDate>
-      <source url="https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Zyxel Advises Firmware Update for GS1200v3 Switches</title>
-      <link>https://secubuzz.com/news/zyxel-advises-firmware-update-for-gs1200v3-switche-e49a9a26</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zyxel-advises-firmware-update-for-gs1200v3-switche-e49a9a26</guid>
-      <description><![CDATA[Zyxel issued advisory AV26-1217, warning that firmware versions 1.00(ACPW.4)C0 or earlier on GS1200-10v3, GS1200-5HPv3, GS1200-5v3, GS1200-8HPv3, GS1200-8v3, and GS1200-5v3 series switches contain multiple vulnerabilities that could allow unauthorized configuration changes or denial of service. The advisory does not list CVE identifiers but recommends reviewing the provided links and applying firmware updates as soon as they become available.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:58:56 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105999: Important: xorg-x11-server-Xwayland security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105999-important-xorg-x11-server-xwaylan-b8716939</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105999-important-xorg-x11-server-xwaylan-b8716939</guid>
-      <description><![CDATA[An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:53:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105999">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105997: Important: libfontenc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105997-important-libfontenc-security-upd-ae0a0fd8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105997-important-libfontenc-security-upd-ae0a0fd8</guid>
-      <description><![CDATA[An update for libfontenc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:51:07 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105997">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Codesys Control RTE Vulnerabilities Exposed</title>
-      <link>https://secubuzz.com/news/codesys-control-rte-vulnerabilities-exposed-97452bad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/codesys-control-rte-vulnerabilities-exposed-97452bad</guid>
-      <description><![CDATA[Canadian Cyber Centre issued an advisory for multiple vulnerabilities in Codesys Control RTE (SL) and related products, affecting versions before 3.5.22.50 across several platforms. The flaws allow attackers to compromise the runtime environment, potentially enabling unauthorized code execution or denial of service. Users should review the PDFs and apply the latest firmware or software patches promptly.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:51:00 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>WhatsApp Urges iPhone Users to Update iOS Amid Malware</title>
-      <link>https://secubuzz.com/news/whatsapp-urges-iphone-users-to-update-ios-amid-mal-ef6e8410</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-urges-iphone-users-to-update-ios-amid-mal-ef6e8410</guid>
-      <description><![CDATA[WhatsApp warned iOS users that older iOS versions have a vulnerability allowing malware to compromise devices via malicious websites. The flaw enables remote code execution, granting attackers full control over the iPhone and exposing all installed apps, including WhatsApp. Apple has issued iOS updates that patch the flaw; users should install the latest version immediately.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:50:26 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Central Banks Warn AI Attacks Could Disrupt Payments</title>
-      <link>https://secubuzz.com/news/central-banks-warn-ai-attacks-could-disrupt-paymen-21bd2b29</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/central-banks-warn-ai-attacks-could-disrupt-paymen-21bd2b29</guid>
-      <description><![CDATA[Central banks surveyed by OMFIF and Giesecke+Devrient warned that AI-driven cyberattacks could cripple global payment systems. The report noted that a 24-hour outage of key payment infrastructure would pose a critical threat to financial stability, with 70% of banks concerned. Banks should strengthen AI resilience, conduct scenario testing, and coordinate with regulators to mitigate systemic risks.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:50:02 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/central-banks-warn-ai-enabled-cyberattacks/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106008: Important: python-markdown security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106008-important-python-markdown-securit-f081d2bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106008-important-python-markdown-securit-f081d2bb</guid>
-      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:49:59 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106008">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google, Anthropic Discover 18-Year-Old UEFI Secure Boot Flaw</title>
-      <link>https://secubuzz.com/news/google-anthropic-discover-18-year-old-uefi-secure-72baf050</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-anthropic-discover-18-year-old-uefi-secure-72baf050</guid>
-      <description><![CDATA[An 18-year-old flaw in EDK II’s network-boot code, identified as CVE-2026-97631, was independently discovered by AI models at Google and Anthropic. The vulnerability permits a network-reachable attacker to execute code during pre-OS boot, bypassing Secure Boot protections and enabling arbitrary firmware-level compromise before the operating system loads. Affected firmware vendors should release updates; until then, disabling network boot mitigates risk.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:31:45 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chinese-speaking Hackers Target Android Phones in Romania, UAE</title>
-      <link>https://secubuzz.com/news/chinese-speaking-hackers-target-android-phones-in-99d0d855</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chinese-speaking-hackers-target-android-phones-in-99d0d855</guid>
-      <description><![CDATA[ESET researchers identified a group of Chinese-language hackers targeting Android devices in Romania and the UAE. The attackers have deployed new malware with broad capabilities, including data exfiltration and remote control, though no confirmed compromise has been reported. Security teams should monitor for suspicious app installations, enforce device-level encryption, and apply the latest OS patches to mitigate potential threats.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:28:00 GMT</pubDate>
-      <source url="https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation">The Record</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Red Hat Releases OpenShift 4.19.57 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-openshift-4-19-57-security-update-2f6da2b8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openshift-4-19-57-security-update-2f6da2b8</guid>
-      <description><![CDATA[Red Hat has issued OpenShift Container Platform 4.19.57, which includes bug fixes and a security update for the 4.19 series. The update addresses multiple vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Administrators should upgrade to 4.19.57 or apply the relevant patches to mitigate the identified security issues.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:15:00 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:102913">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Enables Opt-Out for AI Training on Search History</title>
-      <link>https://secubuzz.com/news/google-enables-opt-out-for-ai-training-on-search-h-097ddb7e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-enables-opt-out-for-ai-training-on-search-h-097ddb7e</guid>
-      <description><![CDATA[Google introduced a new privacy configuration allowing account holders to exclude personal Search activity from generative AI training datasets. The update prevents search interaction data from being ingested into model development pipelines while maintaining active user Search histories. Administrators and individual users can apply the selective privacy setting directly within Google account preferences to restrict data exposure.]]></description>
-      <pubDate>Tue, 01 Dec 2026 16:10:33 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Iranian Group Targets US Water Systems Across Multiple Vendors</title>
-      <link>https://secubuzz.com/news/iranian-group-targets-us-water-systems-across-mult-48ed22b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/iranian-group-targets-us-water-systems-across-mult-48ed22b1</guid>
-      <description><![CDATA[Iranian-aligned threat group CyberAv3ngers developed an attack platform specifically targeting operational technology deployments across United States water utility systems. The adversary escalated operations beyond external website and display defacements to directly compromise programmable logic controllers from multiple equipment vendors. Operators running industrial control networks must enforce strict network segmentation and isolate programmable logic controllers from public-facing access vectors.]]></description>
-      <pubDate>Tue, 01 Dec 2026 15:42:30 GMT</pubDate>
-      <source url="https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems">Dark Reading</source>
-      <category>Nation State</category>
     </item>
   </channel>
 </rss>

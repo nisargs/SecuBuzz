@@ -1,5 +1,302 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-141468",
+    "cveID": "CVE-2026-141468",
+    "slug": "cve-2026-141468",
+    "vendor": "npm",
+    "product": "bootstrap",
+    "name": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Bootstrap's new Toggler plugin (Bootstrap 6) rejects only the attribute name id and then calls setAttribute(attribute, value) for any other attribute named by data-bs-attribute, with the value taken from data-bs-value.",
+    "requiredAction": "Upgrade bootstrap to version 6.0.0-alpha.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-pj28-6c95-2682"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141468"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141416",
+    "cveID": "CVE-2026-141416",
+    "slug": "cve-2026-141416",
+    "vendor": "npm",
+    "product": "bootstrap",
+    "name": "Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Bootstrap's new Datepicker plugin (Bootstrap 6) is documented to take any Vanilla Calendar Pro setting through the data attribute data-bs-vcp-options, holding a JSON object. Bootstrap's data API JSON-decodes that attribute, and the Datepicker spreads the decoded object straight into Vanilla Calendar Pro, which renders its layouts option with innerHTML under an identity default sanitizer.",
+    "requiredAction": "Upgrade bootstrap to version 6.0.0-alpha.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141416"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141532",
+    "cveID": "CVE-2026-141532",
+    "slug": "cve-2026-141532",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable URI#origin= takes the host from the userinfo",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "Addressable::URI#origin= extracts the host from the assigned origin with a pattern that stops at the first :. When the assigned value contains userinfo with a colon, the host is taken from the userinfo instead of the authority.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cwmp-x65r-27fv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141532"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141536",
+    "cveID": "CVE-2026-141536",
+    "slug": "cve-2026-141536",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable URI#request_uri returns control characters unencoded with possible HTTP request splitting",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-93",
+    "ransomware": false,
+    "description": "Addressable::URI#request_uri returns the path and query as stored, including carriage returns, line feeds, other control characters and spaces. #request_uri was designed to be written into an HTTP request line, so a client that does that with a URI built from untrusted input could have the request line ended early and extra headers, or a second request, added after it.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qg8x-qm93-fw27"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141536"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141535",
+    "cveID": "CVE-2026-141535",
+    "slug": "cve-2026-141535",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable URI#hostname strips brackets from hosts that aren't IP literals",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "Addressable::URI.parse accepts a host in brackets even when the text inside isn't an IPv6 address or an IPvFuture literal, such as or #host keeps the brackets, but #hostname strips them, so code that checks host and connects to hostname checks one name and connects to another. Net::HTTP connects to hostname when given an Addressable URI.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c7j3-jq7p-v3pr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141535"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141537",
+    "cveID": "CVE-2026-141537",
+    "slug": "cve-2026-141537",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable URI normalization takes quadratic time on long runs of combining marks",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Normalizing a URI that contains a long run of combining marks takes time quadratic in the length of the run. A 16 kB path takes about 2 seconds of CPU time. The marks can also be pct-encoded, so a URI with only ASCII characters triggers it.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v6hg-69pc-4f3f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141537"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141538",
+    "cveID": "CVE-2026-141538",
+    "slug": "cve-2026-141538",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable URI userinfo setters store delimiters raw, so the serialized URI names a different host",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-74",
+    "ransomware": false,
+    "description": "Addressable::URI#user=, #password=, #userinfo= and the matching Addressable::URI.new options store the value they are given without encoding or rejecting delimiters. A value containing /, ? or # ends the userinfo early when the URI is serialized, so #to_s names a different host than #host and #origin report.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qrq6-rcpx-pmm6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141538"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141539",
+    "cveID": "CVE-2026-141539",
+    "slug": "cve-2026-141539",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable native IDNA backend truncates a host at a pct-encoded NUL when normalizing",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-158",
+    "ransomware": false,
+    "description": "With the native IDNA backend, which Addressable uses when the idn-ruby gem is installed, a host with a pct-encoded NUL is cut short when it is normalized. Addressable::URI#normalized_host decodes the host and passes each label to libidn, which reads the NUL as the end of the string and drops the rest of the label.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mrrj-5mhw-rcf2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141539"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141531",
+    "cveID": "CVE-2026-141531",
+    "slug": "cve-2026-141531",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable display_uri shows a deceptive label boundary for a host label that decodes to U+3002",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 3.1,
+    "severity": "Low",
+    "cwe": "CWE-451",
+    "ransomware": false,
+    "description": "IDNA2003 requires U+3002 IDEOGRAPHIC FULL STOP, U+FF0E FULLWIDTH FULL STOP and U+FF61 HALFWIDTH IDEOGRAPHIC FULL STOP to be recognized as dots, and treats two domain names as the same whichever of these separators they use (Section 3.1 of RFC 3490).",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x378-rg7m-2c49"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141531"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141529",
+    "cveID": "CVE-2026-141529",
+    "slug": "cve-2026-141529",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable::Template builds its regexp in quadratic time for patterns with non-ASCII characters or many adjacent expressions",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Addressable::Template builds a regular expression from its pattern the first time it's needed, by #match, #extract, #to_regexp, #variables (and its aliases #keys and #names), #variable_defaults or #freeze. When the pattern has non-ASCII characters, or a long run of expressions with no literal text between them (such as {a}{b}{c}), building it takes time quadratic in the pattern's length.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h78h-gj97-g737"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141529"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141528",
+    "cveID": "CVE-2026-141528",
+    "slug": "cve-2026-141528",
+    "vendor": "RubyGems",
+    "product": "addressable",
+    "name": "Addressable: Regular Expression Denial of Service in templates with several variables",
+    "dateAdded": "2026-12-01",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "Within the URI template implementation in Addressable, some templates with several variables still generate regular expressions vulnerable to excessive backtracking. GHSA-9f42-57jx-vpp3 reported these templates and listed 2.9.1 as patched, but its fix didn't cover these shapes: 1.",
+    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xj9m-f88p-5j38"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141528"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-141526",
     "cveID": "CVE-2026-141526",
     "slug": "cve-2026-141526",
@@ -1036,299 +1333,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140016"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140004",
-    "cveID": "CVE-2026-140004",
-    "slug": "cve-2026-140004",
-    "vendor": "npm",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 9.1,
-    "severity": "Critical",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "An unauthenticated remote client can trigger message corruption and denial of service by starting a draft75 or draft76 WebSocket connection and sending a brief sequence of bytes. The byte sequence is parsed incorrectly and can lead to duplicate messages or server crash.",
-    "requiredAction": "Upgrade websocket-driver to version 0.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140004"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140005",
-    "cveID": "CVE-2026-140005",
-    "slug": "cve-2026-140005",
-    "vendor": "npm",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Denial of service triggered by client sending a single pong frame",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "An unauthenticated remote client can trigger an instant crash and denial of service by sending a WebSocket pong frame with specific content.",
-    "requiredAction": "Upgrade websocket-driver to version 0.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9g4r-f5gq-qjrr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140005"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140011",
-    "cveID": "CVE-2026-140011",
-    "slug": "cve-2026-140011",
-    "vendor": "RubyGems",
-    "product": "permessage_deflate",
-    "name": "permessage-deflate-ruby: Memory exhaustion triggered by message decompression",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-409",
-    "ransomware": false,
-    "description": "An unauthenticated remote client can cause a server to allocate memory with a much larger size than the message sent over the wire, potentially bypassing configured message size limits. This may cause the server to run out of memory and crash.",
-    "requiredAction": "Upgrade permessage_deflate to version 0.2.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5qm2-87xf-x3ff"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140011"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140103",
-    "cveID": "CVE-2026-140103",
-    "slug": "cve-2026-140103",
-    "vendor": "npm",
-    "product": "http-proxy-middleware",
-    "name": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-444",
-    "ransomware": false,
-    "description": "fixRequestBody treats req.readableLength === 0 as proof that a body parser consumed the request body. The same value is observed before any body byte has arrived. An unauthenticated client can therefore send the request headers first, wait one event-loop turn, and then send a body containing a complete second HTTP request.",
-    "requiredAction": "Upgrade http-proxy-middleware to version 4.2.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vp89-2qrg-8fwc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140103"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140009",
-    "cveID": "CVE-2026-140009",
-    "slug": "cve-2026-140009",
-    "vendor": "npm",
-    "product": "ws",
-    "name": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "A malicious peer can flood the other peer with Ping frames while stopping reads, forcing it to buffer Pong frames that are automatically sent in response until memory is exhausted, leading to process termination due to OOM.",
-    "requiredAction": "Upgrade ws to version 5.2.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140009"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140006",
-    "cveID": "CVE-2026-140006",
-    "slug": "cve-2026-140006",
-    "vendor": "npm",
-    "product": "minimatch",
-    "name": "minimatch: minimatch.escape() output matches more or less than the literal input",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-116",
-    "ransomware": false,
-    "description": "minimatch.escape() is documented to \"Escape all magic characters in a glob pattern, so that it will only ever match literal strings.\" (README, section minimatch.escape(pattern, options = {})). In minimatch 11.0.5 (latest release; main is at the v11.0.5 tag, commit ea0a4a6) four classes of input break that contract: 1. A leading ! is left unescaped.",
-    "requiredAction": "Upgrade minimatch to version 11.0.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140006"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140007",
-    "cveID": "CVE-2026-140007",
-    "slug": "cve-2026-140007",
-    "vendor": "npm",
-    "product": "minimatch",
-    "name": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "minimatch 11.0.3 through 11.0.7 retain the 256 most recent compiled Minimatch objects in a module-level cache. The cache is bounded only by entry count; each object can retain up to 100,000 expanded pattern rows. An application that passes untrusted, unique patterns to the top-level minimatch() function can therefore be terminated with a few very small inputs.",
-    "requiredAction": "Upgrade minimatch to version 11.0.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hqmv-qgp3-jx75"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140007"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140008",
-    "cveID": "CVE-2026-140008",
-    "slug": "cve-2026-140008",
-    "vendor": "npm",
-    "product": "minimatch",
-    "name": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Summary. mergeRows() (src/index.ts ~813-852, introduced in 2e1d896) iterates every part position and, for each row with a wildcard there, copies and joins the whole row to build a Map key. For a pattern made of many wildcard-only path parts this is quadratic in the number of parts, even with a single row. It runs in new Minimatch, so any uncached pattern pays it.",
-    "requiredAction": "Upgrade minimatch to version 11.0.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140008"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140010",
-    "cveID": "CVE-2026-140010",
-    "slug": "cve-2026-140010",
-    "vendor": "npm",
-    "product": "html-minifier-next",
-    "name": "HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "html-minifier-next finds the last HTML tag inside htmlmin:ignore blocks with the expression /[\\s\\S]<(\\/?[a-zA-Z][\\w:-])/. A large ignore block without a matching tag makes the greedy prefix rescan the content, so the public minify() API takes about 89 seconds for 256 KB. A second expression with the same flaw, /^(\\s*)[\\s\\S]?(\\s)$/, splits whitespace off matches of ignoreCustomFragments.",
-    "requiredAction": "Upgrade html-minifier-next to version 9.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9wmg-23wv-h297"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140010"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85393",
-    "cveID": "CVE-2026-85393",
-    "slug": "cve-2026-85393",
-    "vendor": "npm",
-    "product": "node-forge",
-    "name": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-347",
-    "ransomware": false,
-    "description": "RSASSA-PKCS1-v1_5 signature verification (publicKey.verify() with the default scheme, also used by X.509 certificate and PKCS#7 verification) ignored extra elements inside the nested DigestAlgorithm SEQUENCE of the DigestInfo. For RSA keys with a low public exponent (e=3) this allows signatures to be forged for an arbitrary message without the private key.",
-    "requiredAction": "Upgrade node-forge to version 1.4.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2g46-22mc-6gwp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85393"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-f858-585q-v7xp",
-    "cveID": "GHSA-f858-585q-v7xp",
-    "slug": "ghsa-f858-585q-v7xp",
-    "vendor": "Pip",
-    "product": "flexviz",
-    "name": "FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "FlexViz 0.1.0b1 to 0.1.0b4 load plotly.js 3.0.0, which bundles maplibre-gl 4.7.1. This maplibre-gl version has CVE-2026-85061: its attribution sanitizer can let an HTML event handler through. FlexViz passes the layout of each figure in a spec to Plotly unchanged. A crafted spec with a map figure can set an inline map style whose source attribution holds HTML.",
-    "requiredAction": "Upgrade flexviz to version 0.1.0b5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f858-585q-v7xp"
       }
     ],
     "source": "GITHUB"
