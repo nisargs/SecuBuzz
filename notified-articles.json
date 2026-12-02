@@ -7388,5 +7388,8 @@
   "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214",
   "https://access.redhat.com/errata/RHSA-2026:107019",
   "https://access.redhat.com/errata/RHSA-2026:106834",
-  "https://access.redhat.com/errata/RHSA-2026:107020"
+  "https://access.redhat.com/errata/RHSA-2026:107020",
+  "https://ubuntu.com/security/notices/USN-9450-1",
+  "https://ubuntu.com/security/notices/USN-9457-1",
+  "https://ubuntu.com/security/notices/USN-9458-1"
 ]

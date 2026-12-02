@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:44:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:44:27 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>USN-9450-1: matio vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9450-1-matio-vulnerabilities-fdc84804</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9450-1-matio-vulnerabilities-fdc84804</guid>
+      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. (CVE-2022-1515) It was discovered that matio did not properly handle certain MAT files. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-2337) It was discovered that matio did not properly handle certain MAT files.]]></description>
+      <pubDate>Wed, 02 Dec 2026 22:37:57 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9450-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Osaic Wealth Breach Exposes 3.3 Million Personal Records</title>
       <link>https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-personal-r-d51cd60c</link>
@@ -33,6 +42,24 @@
       <pubDate>Wed, 02 Dec 2026 21:36:14 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9458-1: PyMongo vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9458-1-pymongo-vulnerabilities-f0fb27d5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9458-1-pymongo-vulnerabilities-f0fb27d5</guid>
+      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS. (CVE-2024-5629) It was discovered that PyMongo incorrectly handled file identifiers in GridFS, which could cause them to be interpreted as query conditions. This issue only affected Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-96747) It was discovered that PyMongo incorrectly parsed connection strings.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:16:04 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9458-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9457-1: Pidgin vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9457-1-pidgin-vulnerability-b48f57a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9457-1-pidgin-vulnerability-b48f57a7</guid>
+      <description><![CDATA[It was discovered that Pidgin incorrectly verified TLS certificates when connecting to XMPP services. A remote attacker who could spoof DNS responses could possibly use this issue to take over an XMPP connection and obtain user credentials and communication content.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:14:57 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9457-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS</title>
@@ -428,33 +455,6 @@
       <description><![CDATA[Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.]]></description>
       <pubDate>Wed, 02 Dec 2026 15:30:43 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>IDScan.net Breach Spurs Legislative Scrutiny</title>
-      <link>https://secubuzz.com/news/idscan-net-breach-spurs-legislative-scrutiny-1c9cce4e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/idscan-net-breach-spurs-legislative-scrutiny-1c9cce4e</guid>
-      <description><![CDATA[IDScan.net exposed digital scans of over 153 million U.S. and Canadian driver licenses, prompting congressional scrutiny of ID verification firms. The breach reveals industry gaps in image handling and retention, with many vendors lacking public disclosures and delegating policy decisions to customers. Regulators urge mandatory security controls and transparent data practices; firms must strengthen privacy safeguards to prevent similar exposures.]]></description>
-      <pubDate>Wed, 02 Dec 2026 15:17:48 GMT</pubDate>
-      <source url="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">Krebs on Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI-Powered RAT Targets SCADA Systems with Ransomware</title>
-      <link>https://secubuzz.com/news/ai-powered-rat-targets-scada-systems-with-ransomwa-871037a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-rat-targets-scada-systems-with-ransomwa-871037a7</guid>
-      <description><![CDATA[Neural Override is an AI-driven Windows RAT that uses Telegram to launch ransomware, DDoS, credential theft, and SCADA commands. It employs machine-learning models to autonomously plan attacks, allowing it to adapt tactics and target industrial control systems. Defenders should block Telegram command channels, monitor for anomalous traffic, and use endpoint detection to isolate Neural Override activity.]]></description>
-      <pubDate>Wed, 02 Dec 2026 15:00:42 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/">Unit 42</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>HPE COP Vulnerabilities Expose Remote Code Execution Risk</title>
-      <link>https://secubuzz.com/news/hpe-cop-vulnerabilities-expose-remote-code-executi-912eee3d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hpe-cop-vulnerabilities-expose-remote-code-executi-912eee3d</guid>
-      <description><![CDATA[Hewlett Packard Enterprise's Central On-Premises (COP) appliance is affected by critical vulnerabilities that allow attackers to gain full control of the device. The flaws, including a hard-coded credential flaw and malformed packet handling, enable remote code execution and unauthorized data access. Administrators should immediately apply the released patches, verify firmware integrity, and review HPE's security bulletin for detailed remediation steps.]]></description>
-      <pubDate>Wed, 02 Dec 2026 14:57:04 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
   </channel>

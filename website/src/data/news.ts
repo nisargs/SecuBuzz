@@ -11,6 +11,28 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "usn-9450-1-matio-vulnerabilities-fdc84804",
+    "title": "USN-9450-1: matio vulnerabilities",
+    "summary": "This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. (CVE-2022-1515) It was discovered that matio did not properly handle certain MAT files. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-2337) It was discovered that matio did not properly handle certain MAT files.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9450-1",
+    "publishedAt": "2026-12-02T22:37:57.000Z",
+    "cves": [
+      "CVE-2022-1515",
+      "CVE-2025-2337",
+      "CVE-2025-2338"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9450-1-matio-vulnerabilities",
+      "article-fdc84804",
+      "fdc84804",
+      "usn-9450-1-matio-vulnerabilities-7e4f17"
+    ]
+  },
+  {
     "slug": "osaic-wealth-breach-exposes-3-3-million-personal-r-d51cd60c",
     "title": "Osaic Wealth Breach Exposes 3.3 Million Personal Records",
     "summary": "A data breach at Osaic Wealth exposed sensitive personal information of 3.3 million customers. The breach resulted from unauthorized access to the broker-dealer’s customer database, compromising names, addresses, SSNs, and account details, though no financial data was reported. Osaic Wealth notified affected clients, advised monitoring, and is working with security teams to investigate the intrusion and strengthen access controls.",
@@ -67,6 +89,53 @@ export const news: NewsBrief[] = [
       "f162cd54",
       "cve-2026-142134-uncontrolled-search-path-element-i-48879c",
       "cve-2026-142134-uncontrolled-search-path-element-in-the-work"
+    ]
+  },
+  {
+    "slug": "usn-9458-1-pymongo-vulnerabilities-f0fb27d5",
+    "title": "USN-9458-1: PyMongo vulnerabilities",
+    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2024-5629) It was discovered that PyMongo incorrectly handled file identifiers in GridFS, which could cause them to be interpreted as query conditions. This issue only affected Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-96747) It was discovered that PyMongo incorrectly parsed connection strings.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9458-1",
+    "publishedAt": "2026-12-02T21:16:04.000Z",
+    "cves": [
+      "CVE-2024-5629",
+      "CVE-2026-96747",
+      "CVE-2026-88029",
+      "CVE-2026-96748",
+      "CVE-2026-96749",
+      "CVE-2026-106435",
+      "CVE-2026-129926",
+      "CVE-2026-129927",
+      "CVE-2026-135146",
+      "CVE-2026-135898"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9458-1-pymongo-vulnerabilities",
+      "article-f0fb27d5",
+      "f0fb27d5",
+      "usn-9458-1-pymongo-vulnerabilities-7e4ef9"
+    ]
+  },
+  {
+    "slug": "usn-9457-1-pidgin-vulnerability-b48f57a7",
+    "title": "USN-9457-1: Pidgin vulnerability",
+    "summary": "It was discovered that Pidgin incorrectly verified TLS certificates when connecting to XMPP services. A remote attacker who could spoof DNS responses could possibly use this issue to take over an XMPP connection and obtain user credentials and communication content.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9457-1",
+    "publishedAt": "2026-12-02T21:14:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9457-1-pidgin-vulnerability",
+      "article-b48f57a7",
+      "b48f57a7",
+      "usn-9457-1-pidgin-vulnerability-7e4efd"
     ]
   },
   {
@@ -9396,60 +9465,6 @@ export const news: NewsBrief[] = [
       "article-01997080",
       "01997080",
       "rhsa-2026-104860-important-tomcat-security-update-2ee25e"
-    ]
-  },
-  {
-    "slug": "wiz-unveils-ai-security-enhancements-at-re-invent-44a55ade",
-    "title": "Wiz Unveils AI Security Enhancements at Re:Invent",
-    "summary": "Wiz announced new AI security features at Re:Invent, aiming to protect teams from AI-powered attackers and agentic innovation. The enhancements provide deeper coverage and AI understanding from code to runtime, enabling faster detection and response. Teams should evaluate these capabilities for integration into existing security pipelines to maintain proactive AI defenses.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-at-reinvent-2026",
-    "publishedAt": "2026-11-30T13:01:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-unveils-ai-security-enhancements-at-re-invent",
-      "article-44a55ade",
-      "44a55ade",
-      "wiz-unveils-ai-security-enhancements-at-re-invent-5641fa"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104856-important-tomcat-security-update-0ad137d6",
-    "title": "RHSA-2026:104856: Important: tomcat security update",
-    "summary": "An update for tomcat is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104856",
-    "publishedAt": "2026-11-30T12:59:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104856-important-tomcat-security-update",
-      "article-0ad137d6",
-      "0ad137d6",
-      "rhsa-2026-104856-important-tomcat-security-update-2ee25e"
-    ]
-  },
-  {
-    "slug": "818-fake-bank-sites-steal-banking-credentials-4fedc8dc",
-    "title": "818 Fake Bank Sites Steal Banking Credentials",
-    "summary": "A phishing campaign created 818 counterfeit bank websites to harvest banking credentials from customers of more than 170 U.S. banks and credit unions. The sites mimicked regional lenders and predominantly used the .icu top-level domain, exploiting users’ trust during the holiday shopping season. Security teams should block .icu domains, enforce multi-factor authentication, and educate customers to verify official banking URLs.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-build-818-fake-bank-websites/",
-    "publishedAt": "2026-11-30T12:56:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "818-fake-bank-sites-steal-banking-credentials",
-      "article-4fedc8dc",
-      "4fedc8dc",
-      "818-fake-bank-sites-steal-banking-credentials-18969b"
     ]
   }
 ];

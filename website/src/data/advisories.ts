@@ -2,6 +2,60 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-142590",
+    "cveID": "CVE-2026-142590",
+    "slug": "cve-2026-142590",
+    "vendor": "RubyGems",
+    "product": "rack",
+    "name": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-93",
+    "ransomware": false,
+    "description": "The fix for CVE-2026-26962 was incomplete. Rack::Multipart::Parser can still place a raw carriage return or line feed from a multipart part header into a parameter name in the application's params hash: In Rack 3.1.16+ and 3.2, the parser unfolds folded (obs-fold) Content-Type and Content-Disposition values but not Content-ID.",
+    "requiredAction": "Upgrade rack to version 2.2.26 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-frgv-948x-h96g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142590"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-135393",
+    "cveID": "CVE-2026-135393",
+    "slug": "cve-2026-135393",
+    "vendor": "Go",
+    "product": "dtls · pion",
+    "name": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Pion DTLS could repeatedly process a client's certificate flight while waiting for the client's Finished message. A malicious client could withhold Finished and send additional handshake traffic, causing the server to repeat certificate processing and cryptographic verification for the same handshake.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qpgj-64qg-5m4r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135393"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-135391",
     "cveID": "CVE-2026-135391",
     "slug": "cve-2026-135391",
@@ -1277,56 +1331,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141524"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141469",
-    "cveID": "CVE-2026-141469",
-    "slug": "cve-2026-141469",
-    "vendor": "npm",
-    "product": "fast-xml-parser",
-    "name": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "Reported by Nikhil Agrawal, Mettle Labs; reproduced only against a clean local install of fast-xml-parser@5.11.2 on their own machine. scanAttributeTokens in src/validator.js rescans a leading-whitespace run on every loop iteration when it hits a stray =, giving Theta(n^2) time. A few-hundred-KB input stalls the event loop for tens of seconds.",
-    "requiredAction": "Upgrade fast-xml-parser to version 5.12.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141469"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-jwjq-c2gw-w78m",
-    "cveID": "GHSA-jwjq-c2gw-w78m",
-    "slug": "ghsa-jwjq-c2gw-w78m",
-    "vendor": "Pip",
-    "product": "executor-engine",
-    "name": "Malicious code in executor-engine (PyPI)",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.5,
-    "severity": "High",
-    "cwe": "CWE-506",
-    "ransomware": false,
-    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of executor-engine were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jwjq-c2gw-w78m"
       }
     ],
     "source": "GITHUB"
