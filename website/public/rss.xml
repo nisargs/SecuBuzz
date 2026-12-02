@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:47:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:47:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ISC Stormcast Podcast - Dec 2</title>
+      <link>https://secubuzz.com/news/isc-stormcast-podcast-dec-2-a4e77804</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-dec-2-a4e77804</guid>
+      <description><![CDATA[The SANS Internet Storm Center released its weekly Stormcast podcast for Wednesday, December 2, 2026. The episode, available under a Creative Commons Attribution-Noncommercial 3.0 United States License, provides a briefing on recent cyber threat activity and trends. Listeners can access the recording via the ISC website, where the content is archived for public consumption.]]></description>
+      <pubDate>Wed, 02 Dec 2026 02:00:02 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33566">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Issues Critical Kernel Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-security-update-aebba143</link>
@@ -107,6 +116,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Container-Tools RHEL8 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-container-tools-rhel8-security-upda-fd20e9d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-container-tools-rhel8-security-upda-fd20e9d1</guid>
+      <description><![CDATA[Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.6, addressing vulnerabilities that could affect container runtime security. The update cites multiple CVE identifiers with CVSS scores indicating moderate to high risk, though no active exploitation has been reported. Red Hat advises applying the patch immediately via standard RHEL update channels; no workarounds are available.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:47:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106333">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>AI Accelerates Cyberattacks, Unit 42 Calls for Defenses</title>
       <link>https://secubuzz.com/news/ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f</guid>
@@ -114,6 +132,15 @@
       <pubDate>Tue, 01 Dec 2026 21:45:59 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/black-october/">Unit 42</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Containernetworking-Plugins Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-containernetworking-plugins-securit-062afba8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-containernetworking-plugins-securit-062afba8</guid>
+      <description><![CDATA[Red Hat released a security update for the containernetworking-plugins package on RHEL 9.2, addressing vulnerabilities that could compromise network plugin integrity. The advisory references several CVE identifiers with CVSS scores indicating moderate to high risk, but no active exploitation has been observed. Red Hat recommends applying the update immediately via standard RHEL update channels; no workarounds are provided.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:45:17 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106337">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Canada Detects AI-Enabled Attacks on Government Systems</title>
@@ -161,12 +188,39 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Nokogiri Suffers Multiple CVE Vulnerabilities</title>
+      <link>https://secubuzz.com/news/nokogiri-suffers-multiple-cve-vulnerabilities-dad7ee8a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nokogiri-suffers-multiple-cve-vulnerabilities-dad7ee8a</guid>
+      <description><![CDATA[The Nokogiri Ruby library contains several vulnerabilities, including an inefficient regular expression that can trigger denial of service (CVE-2022-24836). Additional flaws involve out-of-bounds reads (CVE-2026-57235), use-after-free crashes that may expose sensitive data (CVE-2026-57236), and another use-after-free during XML attribute replacement. Red Hat and Ubuntu advise applying the latest Nokogiri patches via package managers; no workarounds are available.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:12:19 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9363-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>AWS Language Servers Patch Consent and Boundary Flaws</title>
       <link>https://secubuzz.com/news/aws-language-servers-patch-consent-and-boundary-fl-5ba6960e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/aws-language-servers-patch-consent-and-boundary-fl-5ba6960e</guid>
       <description><![CDATA[AWS disclosed five vulnerabilities in its Language Servers for AWS, affecting MCP consent checks, code review, and workspace boundary enforcement for symbolic links. The flaws, identified as CVE-2026-137931 through CVE-2026-137935, allow attackers to bypass consent or manipulate workspace boundaries, enabling code execution. AWS recommends upgrading to Language Servers 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130) and restarting the IDE; no workarounds exist.]]></description>
       <pubDate>Tue, 01 Dec 2026 21:12:05 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RTPengine Vulnerability Allows Remote Media Injection</title>
+      <link>https://secubuzz.com/news/rtpengine-vulnerability-allows-remote-media-inject-81fbf053</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rtpengine-vulnerability-allows-remote-media-inject-81fbf053</guid>
+      <description><![CDATA[The rtpengine media server fails to validate RTP packet sources during endpoint learning, enabling remote attackers to inject or intercept RTP and SRTP streams. This flaw permits unauthorized manipulation of real-time communications, potentially compromising confidentiality and integrity of voice and video traffic. Users should upgrade to the latest rtpengine release via package managers; no temporary mitigations are documented.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:11:29 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9362-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9361-1: qBittorrent vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9361-1-qbittorrent-vulnerabilities-b2823854</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9361-1-qbittorrent-vulnerabilities-b2823854</guid>
+      <description><![CDATA[This issue only affected Ubuntu 16.04 LTS. (CVE-2017-6503) It was discovered that the Web UI in qBittorrent did not set the X-Frame-Options header. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-6504) It was discovered that qBittorrent did not properly sanitize torrent names and tracker addresses passed to the external program run on torrent completion.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:11:18 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9361-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
     <item>
@@ -230,6 +284,24 @@
       <description><![CDATA[Red Hat released a gnome-remote-desktop patch for RHEL 9.2 SAP that fixes a remote code execution flaw triggered by malformed session data. The issue arises from insufficient validation of remote desktop packets, allowing an attacker to execute arbitrary code on the host. Apply the update via yum or dnf; it is included in the RHEL 9.2 SAP update stream.]]></description>
       <pubDate>Tue, 01 Dec 2026 20:41:33 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106098">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106006: Important: python-markdown security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106006-important-python-markdown-securit-96893e17</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106006-important-python-markdown-securit-96893e17</guid>
+      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:39:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106006">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Important xfsprogs Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-xfsprogs-security-updat-0ec55a80</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-xfsprogs-security-updat-0ec55a80</guid>
+      <description><![CDATA[Red Hat issued an Important security update for the xfsprogs package in Linux 9.6 Update Support on December 1, 2026. The update addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, with CVSS scores available via referenced CVE links.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:36:16 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106284">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -383,78 +455,6 @@
       <description><![CDATA[Apache Struts versions up to 2.5.33, 6.12.0, and 7.4.0 contain CVE-2026-133637, a validation message flaw that evaluates expressions in the Bean Validation plugin. The vulnerability arises from unsanitized user input in validation messages, potentially allowing remote code execution when an attacker crafts a malicious expression.]]></description>
       <pubDate>Tue, 01 Dec 2026 19:25:52 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Sicuritalia Fined for Undisclosed Worker Geolocation Tracking</title>
-      <link>https://secubuzz.com/news/sicuritalia-fined-for-undisclosed-worker-geolocati-0da21455</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sicuritalia-fined-for-undisclosed-worker-geolocati-0da21455</guid>
-      <description><![CDATA[Sicuritalia automatically detected employee geographic location every two minutes without disclosure, violating Italy’s privacy laws. The practice breached worker protection regulations, exposing personal data to potential misuse, though no data exfiltration was reported. The Privacy Guarantor imposed a fine and requires the firm to implement disclosure controls and cease unauthorized tracking.]]></description>
-      <pubDate>Tue, 01 Dec 2026 19:25:00 GMT</pubDate>
-      <source url="https://therecord.media/securitalia-italy-security-company-fined-tracking-workers">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Illinois, Alabama Systems Down After Cyber Incidents</title>
-      <link>https://secubuzz.com/news/illinois-alabama-systems-down-after-cyber-incident-573ae28d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/illinois-alabama-systems-down-after-cyber-incident-573ae28d</guid>
-      <description><![CDATA[Cook County Circuit Court in Illinois and Alabama’s state pension system experienced cyberattacks that disrupted services during Thanksgiving and forced the pension site offline. Investigations indicate the attacks leveraged known vulnerabilities in web applications, but no evidence of data exfiltration has surfaced. Security teams should apply vendor patches, upgrade to supported platforms, and conduct forensic analysis to prevent recurrence.]]></description>
-      <pubDate>Tue, 01 Dec 2026 18:39:00 GMT</pubDate>
-      <source url="https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site">The Record</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9347-1: XMedCon vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9347-1-xmedcon-vulnerability-e01a3d76</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9347-1-xmedcon-vulnerability-e01a3d76</guid>
-      <description><![CDATA[It was discovered that XMedCon incorrectly handled certain DICOM files, leading to an integer underflow. If a user or automated system were tricked into opening a specially crafted DICOM file, an attacker could possibly use this issue to cause XMedCon to crash, resulting in a denial of service.]]></description>
-      <pubDate>Tue, 01 Dec 2026 18:21:47 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9347-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FBI Warns Founders of New Crypto Theft Scam</title>
-      <link>https://secubuzz.com/news/fbi-warns-founders-of-new-crypto-theft-scam-018b0ce6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-warns-founders-of-new-crypto-theft-scam-018b0ce6</guid>
-      <description><![CDATA[FBI warns tech startup founders about a new crypto theft scam that exploits publicly available personal data to gain trust before arranging in-person meetings. The scheme relies on social engineering and credential harvesting, but no confirmed exploitation of software vulnerabilities has been reported. Founders should verify identities, use multi-factor authentication, and avoid sharing sensitive information before meeting.]]></description>
-      <pubDate>Tue, 01 Dec 2026 18:09:00 GMT</pubDate>
-      <source url="https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Canada Export System Breached by AI Attack</title>
-      <link>https://secubuzz.com/news/canada-export-system-breached-by-ai-attack-2cd18821</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/canada-export-system-breached-by-ai-attack-2cd18821</guid>
-      <description><![CDATA[Attackers exploited weaknesses in Canada’s New Export Controls Online (NEXCOL) system using AI-powered tools, breaching the platform and forcing a shutdown. The exploit leveraged undisclosed vulnerabilities that allowed unauthorized access to export permit data, though no exfiltration has been confirmed. The Canadian government has taken NEXCOL offline and is working to apply security fixes and restore service.]]></description>
-      <pubDate>Tue, 01 Dec 2026 18:07:57 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Anthropic Criticized Over RSA-2048 Research Disclosure</title>
-      <link>https://secubuzz.com/news/anthropic-criticized-over-rsa-2048-research-disclo-2c54a38a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-criticized-over-rsa-2048-research-disclo-2c54a38a</guid>
-      <description><![CDATA[Anthropic faced backlash after its cryptography study sparked speculation that a frontier model could break RSA-2048 encryption. The claim, lacking peer review, raised concerns about the model’s ability to solve mathematical problems, yet no concrete vulnerability was shown. Anthropic clarified its methodology and urged the community to await formal validation before drawing conclusions, advising security teams to monitor future disclosures.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:50:15 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9345-1: xtrlock vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9345-1-xtrlock-vulnerability-ba484b5f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9345-1-xtrlock-vulnerability-ba484b5f</guid>
-      <description><![CDATA[It was discovered that xtrlock did not block multitouch events. A local attacker could possibly use this issue to send input to and control applications while the screen was locked.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:22:53 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9345-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Proteus XML External Entity Vulnerabilities Disclosed</title>
-      <link>https://secubuzz.com/news/proteus-xml-external-entity-vulnerabilities-disclo-e6e4f023</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/proteus-xml-external-entity-vulnerabilities-disclo-e6e4f023</guid>
-      <description><![CDATA[Ubuntu’s Proteus service is vulnerable to XML external entity flaws that could expose sensitive data. The flaws, CVE-2022-26661 and CVE-2022-26662, let attackers inject external entities into XML-RPC messages, potentially leaking data or causing resource exhaustion and denial of service. Ubuntu has issued updates that sanitize XML parsing; administrators should apply the latest Proteus patch immediately.]]></description>
-      <pubDate>Tue, 01 Dec 2026 17:22:34 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9344-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
   </channel>

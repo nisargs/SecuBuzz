@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "isc-stormcast-podcast-dec-2-a4e77804",
+    "title": "ISC Stormcast Podcast - Dec 2",
+    "summary": "The SANS Internet Storm Center released its weekly Stormcast podcast for Wednesday, December 2, 2026. The episode, available under a Creative Commons Attribution-Noncommercial 3.0 United States License, provides a briefing on recent cyber threat activity and trends. Listeners can access the recording via the ISC website, where the content is archived for public consumption.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33566",
+    "publishedAt": "2026-12-02T02:00:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-podcast-dec-2",
+      "article-a4e77804",
+      "a4e77804",
+      "isc-stormcast-podcast-dec-2-57dd81"
+    ]
+  },
+  {
     "slug": "red-hat-issues-critical-kernel-security-update-aebba143",
     "title": "Red Hat Issues Critical Kernel Security Update",
     "summary": "Red Hat released a kernel update for Red Enterprise Linux 9 addressing critical security flaws. The update fixes multiple kernel vulnerabilities with CVSS base scores indicating critical severity, though specific CVE identifiers are not listed in the advisory. Administrators should apply the RHSA-2026-105696 update immediately to mitigate the identified risks.",
@@ -215,6 +233,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-container-tools-rhel8-security-upda-fd20e9d1",
+    "title": "Red Hat Issues Container-Tools RHEL8 Security Update",
+    "summary": "Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.6, addressing vulnerabilities that could affect container runtime security. The update cites multiple CVE identifiers with CVSS scores indicating moderate to high risk, though no active exploitation has been reported. Red Hat advises applying the patch immediately via standard RHEL update channels; no workarounds are available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106333",
+    "publishedAt": "2026-12-01T21:47:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-container-tools-rhel8-security-upda",
+      "article-fd20e9d1",
+      "fd20e9d1",
+      "red-hat-issues-container-tools-rhel8-security-upda-2ee333",
+      "red-hat-issues-container-tools-rhel8-security-update"
+    ]
+  },
+  {
     "slug": "ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f",
     "title": "AI Accelerates Cyberattacks, Unit 42 Calls for Defenses",
     "summary": "Unit 42 highlighted that artificial intelligence is amplifying the speed and volume of cyberattacks worldwide. The trend enables attackers to launch automated, large-scale campaigns with minimal human oversight, increasing the likelihood of successful breaches across diverse sectors. Organizations are urged to adopt AI-powered defensive tools and autonomous containment strategies to mitigate the escalating threat landscape.",
@@ -231,6 +268,25 @@ export const news: NewsBrief[] = [
       "75d3c87f",
       "ai-accelerates-cyberattacks-unit-42-calls-for-defe-2604e4",
       "ai-accelerates-cyberattacks-unit-42-calls-for-defenses"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-containernetworking-plugins-securit-062afba8",
+    "title": "Red Hat Issues Containernetworking-Plugins Security Update",
+    "summary": "Red Hat released a security update for the containernetworking-plugins package on RHEL 9.2, addressing vulnerabilities that could compromise network plugin integrity. The advisory references several CVE identifiers with CVSS scores indicating moderate to high risk, but no active exploitation has been observed. Red Hat recommends applying the update immediately via standard RHEL update channels; no workarounds are provided.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106337",
+    "publishedAt": "2026-12-01T21:45:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-containernetworking-plugins-securit",
+      "article-062afba8",
+      "062afba8",
+      "red-hat-issues-containernetworking-plugins-securit-2ee333",
+      "red-hat-issues-containernetworking-plugins-security-update"
     ]
   },
   {
@@ -344,6 +400,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "nokogiri-suffers-multiple-cve-vulnerabilities-dad7ee8a",
+    "title": "Nokogiri Suffers Multiple CVE Vulnerabilities",
+    "summary": "The Nokogiri Ruby library contains several vulnerabilities, including an inefficient regular expression that can trigger denial of service (CVE-2022-24836). Additional flaws involve out-of-bounds reads (CVE-2026-57235), use-after-free crashes that may expose sensitive data (CVE-2026-57236), and another use-after-free during XML attribute replacement. Red Hat and Ubuntu advise applying the latest Nokogiri patches via package managers; no workarounds are available.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9363-1",
+    "publishedAt": "2026-12-01T21:12:19.000Z",
+    "cves": [
+      "CVE-2022-24836",
+      "CVE-2026-57235",
+      "CVE-2026-57236"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nokogiri-suffers-multiple-cve-vulnerabilities",
+      "article-dad7ee8a",
+      "dad7ee8a",
+      "nokogiri-suffers-multiple-cve-vulnerabilities-7e5caf"
+    ]
+  },
+  {
     "slug": "aws-language-servers-patch-consent-and-boundary-fl-5ba6960e",
     "title": "AWS Language Servers Patch Consent and Boundary Flaws",
     "summary": "AWS disclosed five vulnerabilities in its Language Servers for AWS, affecting MCP consent checks, code review, and workspace boundary enforcement for symbolic links. The flaws, identified as CVE-2026-137931 through CVE-2026-137935, allow attackers to bypass consent or manipulate workspace boundaries, enabling code execution. AWS recommends upgrading to Language Servers 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130) and restarting the IDE; no workarounds exist.",
@@ -363,6 +441,49 @@ export const news: NewsBrief[] = [
       "5ba6960e",
       "aws-language-servers-patch-consent-and-boundary-fl-4bf14d",
       "aws-language-servers-patch-consent-and-boundary-flaws"
+    ]
+  },
+  {
+    "slug": "rtpengine-vulnerability-allows-remote-media-inject-81fbf053",
+    "title": "RTPengine Vulnerability Allows Remote Media Injection",
+    "summary": "The rtpengine media server fails to validate RTP packet sources during endpoint learning, enabling remote attackers to inject or intercept RTP and SRTP streams. This flaw permits unauthorized manipulation of real-time communications, potentially compromising confidentiality and integrity of voice and video traffic. Users should upgrade to the latest rtpengine release via package managers; no temporary mitigations are documented.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9362-1",
+    "publishedAt": "2026-12-01T21:11:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rtpengine-vulnerability-allows-remote-media-inject",
+      "article-81fbf053",
+      "81fbf053",
+      "rtpengine-vulnerability-allows-remote-media-inject-7e5cb3",
+      "rtpengine-vulnerability-allows-remote-media-injection"
+    ]
+  },
+  {
+    "slug": "usn-9361-1-qbittorrent-vulnerabilities-b2823854",
+    "title": "USN-9361-1: qBittorrent vulnerabilities",
+    "summary": "This issue only affected Ubuntu 16.04 LTS. (CVE-2017-6503) It was discovered that the Web UI in qBittorrent did not set the X-Frame-Options header. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-6504) It was discovered that qBittorrent did not properly sanitize torrent names and tracker addresses passed to the external program run on torrent completion.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9361-1",
+    "publishedAt": "2026-12-01T21:11:18.000Z",
+    "cves": [
+      "CVE-2017-6503",
+      "CVE-2017-6504",
+      "CVE-2019-13640",
+      "CVE-2024-51774",
+      "CVE-2025-54310"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9361-1-qbittorrent-vulnerabilities",
+      "article-b2823854",
+      "b2823854",
+      "usn-9361-1-qbittorrent-vulnerabilities-7e5cb7"
     ]
   },
   {
@@ -492,6 +613,44 @@ export const news: NewsBrief[] = [
       "article-7b90ea98",
       "7b90ea98",
       "gnome-remote-desktop-update-fixes-security-issue-2ee329"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106006-important-python-markdown-securit-96893e17",
+    "title": "RHSA-2026:106006: Important: python-markdown security update",
+    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106006",
+    "publishedAt": "2026-12-01T20:39:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106006-important-python-markdown-securit",
+      "article-96893e17",
+      "96893e17",
+      "rhsa-2026-106006-important-python-markdown-securit-2ee328",
+      "rhsa-2026-106006-important-python-markdown-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-xfsprogs-security-updat-0ec55a80",
+    "title": "Red Hat Releases Important xfsprogs Security Update",
+    "summary": "Red Hat issued an Important security update for the xfsprogs package in Linux 9.6 Update Support on December 1, 2026. The update addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, with CVSS scores available via referenced CVE links.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106284",
+    "publishedAt": "2026-12-01T20:36:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-xfsprogs-security-updat",
+      "article-0ec55a80",
+      "0ec55a80",
+      "red-hat-releases-important-xfsprogs-security-updat-2ee330",
+      "red-hat-releases-important-xfsprogs-security-update"
     ]
   },
   {
@@ -1575,6 +1734,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-advises-defenses-against-agentic-offensive-fr-8db88790",
+    "title": "CISA Advises Defenses Against Agentic Offensive Frameworks",
+    "summary": "CISA released a December 1, 2026 advisory warning federal, state, local, tribal, and territorial agencies about attacks using agentic offensive frameworks like ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. These frameworks autonomously generate and execute malicious code, increasing the risk of credential theft and system compromise. CISA recommends multi-factor authentication, continuous monitoring, and restricted privileged access to mitigate the threat.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
+    "publishedAt": "2026-12-01T13:51:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-advises-defenses-against-agentic-offensive-fr",
+      "article-8db88790",
+      "8db88790",
+      "cisa-advises-defenses-against-agentic-offensive-fr-194275",
+      "cisa-advises-defenses-against-agentic-offensive-frameworks"
+    ]
+  },
+  {
     "slug": "traefik-labs-introduces-policy-aware-ai-grid-failo-9108decb",
     "title": "Traefik Labs Introduces Policy-Aware AI Grid Failover",
     "summary": "Traefik Labs unveiled Distributed Intelligent Inference (DII), an architecture that governs AI inference grids with policy-aware failover and audit trails. DII assigns a policy to request sites, using NVIDIA NeMo Switchyard to recommend models based on power availability. Developed with Spectro Cloud, the architecture enables agencies and enterprises to secure AI workloads while ensuring consistent policy enforcement and operational resilience.",
@@ -1685,6 +1863,25 @@ export const news: NewsBrief[] = [
       "article-6628ec41",
       "6628ec41",
       "spectro-cloud-launches-paletteai-agent-launchpad-4ae05e"
+    ]
+  },
+  {
+    "slug": "anthropic-uncovers-ai-generated-attack-on-ml-kem-m-0be8646e",
+    "title": "Anthropic Uncovers AI-Generated Attack on ML-KEM/ML-DSA",
+    "summary": "Anthropic disclosed an AI-generated theoretical quantum attack targeting the mathematical foundations of NIST post-quantum schemes ML-KEM and ML-DSA. The attack exploits potential lattice-based weaknesses, but remains theoretical; cryptographers warn it signals a looming vulnerability that could undermine PQC deployments. No patch exists yet; teams should monitor NIST PQC updates and evaluate alternative schemes until the threat is validated.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+    "publishedAt": "2026-12-01T13:17:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-uncovers-ai-generated-attack-on-ml-kem-m",
+      "article-0be8646e",
+      "0be8646e",
+      "anthropic-uncovers-ai-generated-attack-on-ml-kem-m-7debfe",
+      "anthropic-uncovers-ai-generated-attack-on-ml-kem-ml-dsa"
     ]
   },
   {
@@ -2093,6 +2290,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "three-point-ai-regulation-blueprint-proposed-0dbd4662",
+    "title": "Three-Point AI Regulation Blueprint Proposed",
+    "summary": "Nathan E. Sanders co-authored an essay proposing a three-point AI regulation plan, noting the technology’s role in recent elections’ economic disruption and political corruption. The essay argues that without clear rules, AI will continue to shape policy debates and voter behavior, highlighting the need for legislative action. It does not prescribe enforcement mechanisms, leaving policymakers to craft detailed guidelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+    "publishedAt": "2026-12-01T12:02:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "three-point-ai-regulation-blueprint-proposed",
+      "article-0dbd4662",
+      "0dbd4662",
+      "three-point-ai-regulation-blueprint-proposed-7e3620"
+    ]
+  },
+  {
     "slug": "offis-dcmtk-dicom-toolkit-d62b5372",
     "title": "OFFIS DCMTK (DICOM Toolkit)",
     "summary": "The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4| CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 . Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place.",
@@ -2218,6 +2433,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "mssp-growth-strategies-to-control-soc-costs-c0a5c82f",
+    "title": "MSSP Growth Strategies to Control SOC Costs",
+    "summary": "The article presents three tactics for MSSPs to boost profits while controlling SOC costs. It stresses balancing new client growth with operational expenses, maintaining detection quality, meeting SLAs, retaining analysts, and preserving margins. The piece offers strategic hiring and process guidance but omits detailed financial data or specific tool recommendations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+    "publishedAt": "2026-12-01T11:33:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mssp-growth-strategies-to-control-soc-costs",
+      "article-c0a5c82f",
+      "c0a5c82f",
+      "mssp-growth-strategies-to-control-soc-costs-71adbd"
+    ]
+  },
+  {
     "slug": "red-hat-issues-important-libfontenc-security-updat-bb0c4c5c",
     "title": "Red Hat Issues Important libfontenc Security Update",
     "summary": "Red Hat released a security update for the libfontenc library in RHEL 10. The update addresses critical vulnerabilities identified in libfontenc, each with a CVSS base score available via the CVE references, which could allow memory corruption or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are needed.",
@@ -2292,6 +2525,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "canadian-government-detects-ai-assisted-cyberattac-7901712b",
+    "title": "Canadian Government Detects AI-Assisted Cyberattack, Warns Service Outages",
+    "summary": "The Canadian Office of the Chief Information Officer reported detecting a suspected AI-assisted cyberattack over several weeks, potentially targeting critical services. The attack’s nature remains unclear, but officials warn that some government services could become unavailable, indicating possible disruption of essential operations. No specific remediation steps are provided; stakeholders should monitor official advisories and prepare contingency plans for service continuity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+    "publishedAt": "2026-12-01T11:11:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "canadian-government-detects-ai-assisted-cyberattac",
+      "article-7901712b",
+      "7901712b",
+      "canadian-government-detects-ai-assisted-cyberattac-32156f",
+      "canadian-government-detects-ai-assisted-cyberattack-warns-se"
+    ]
+  },
+  {
     "slug": "github-copilot-adds-multiple-ai-reviewers-to-code-21c0f3f3",
     "title": "GitHub Copilot Adds Multiple AI Reviewers to Code",
     "summary": "GitHub Copilot now runs several AI reviewers on a single code change, aggregating their findings into one consolidated review. Each reviewer operates independently, allowing distinct models to detect bugs that others might miss, and supports multiple providers for broader coverage. The update introduces Lite, Balanced, and Max tiers, with the Max tier offering the most thorough analysis for enterprise teams.",
@@ -2307,6 +2559,25 @@ export const news: NewsBrief[] = [
       "article-21c0f3f3",
       "21c0f3f3",
       "github-copilot-adds-multiple-ai-reviewers-to-code-331ced"
+    ]
+  },
+  {
+    "slug": "talos-proposes-continuous-independent-assurance-fo-d2e1f36c",
+    "title": "Talos Proposes Continuous Independent Assurance for AI Era",
+    "summary": "Talos outlines a new continuous independent assurance model for third-party security products as AI capabilities expand. The approach addresses shrinking exploitation windows by recommending ongoing, automated testing cycles that detect vulnerabilities before they are exploited. Security teams should adopt the proposed framework, integrating regular third-party assessments and real-time monitoring to maintain robust defenses.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cisco Talos",
+    "sourceUrl": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+    "publishedAt": "2026-12-01T11:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "talos-proposes-continuous-independent-assurance-fo",
+      "article-d2e1f36c",
+      "d2e1f36c",
+      "talos-proposes-continuous-independent-assurance-fo-3d67ba",
+      "talos-proposes-continuous-independent-assurance-for-ai-era"
     ]
   },
   {
@@ -3007,6 +3278,62 @@ export const news: NewsBrief[] = [
       "article-0f460102",
       "0f460102",
       "attacks-in-2026-left-no-damage-54b172"
+    ]
+  },
+  {
+    "slug": "agents-of-chaos-challenge-highlights-winners-and-l-ea3c9aed",
+    "title": "Agents of Chaos Challenge Highlights Winners and Lessons",
+    "summary": "The Agents of Chaos Challenge concluded with a showcase of participants who successfully navigated complex adversarial scenarios. Insights revealed common attack vectors and defensive tactics, emphasizing the importance of rapid threat detection and response. Security teams can apply these lessons by refining playbooks and conducting regular red-team exercises to improve resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "agents-of-chaos-challenge-highlights-winners-and-l",
+      "article-ea3c9aed",
+      "ea3c9aed",
+      "agents-of-chaos-challenge-highlights-winners-and-l-7bdd58",
+      "agents-of-chaos-challenge-highlights-winners-and-lessons"
+    ]
+  },
+  {
+    "slug": "crowdstrike-explains-session-token-theft-preventio-fb022470",
+    "title": "CrowdStrike Explains Session Token Theft Prevention",
+    "summary": "CrowdStrike details how attackers hijack session tokens to impersonate users and gain unauthorized access. The technique relies on intercepting authentication cookies or exploiting insecure token storage, enabling credential-less lateral movement. The company recommends implementing token binding, short lifetimes, and monitoring for anomalous session activity in production to mitigate the threat.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-explains-session-token-theft-preventio",
+      "article-fb022470",
+      "fb022470",
+      "crowdstrike-explains-session-token-theft-preventio-2ff64e",
+      "crowdstrike-explains-session-token-theft-prevention"
+    ]
+  },
+  {
+    "slug": "crowdstrike-secures-ai-agents-and-aws-workloads-380b9d7b",
+    "title": "CrowdStrike Secures AI Agents and AWS Workloads",
+    "summary": "CrowdStrike announced a security enhancement for its AI agents and the associated AWS workloads on December 1, 2026. The update implements additional authentication controls and monitoring to protect the agents from unauthorized access and potential exploitation. Security teams should apply the new configuration settings and verify that AWS IAM roles are correctly scoped to limit agent privileges.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+    "publishedAt": "2026-12-01T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-secures-ai-agents-and-aws-workloads",
+      "article-380b9d7b",
+      "380b9d7b",
+      "crowdstrike-secures-ai-agents-and-aws-workloads-445176"
     ]
   },
   {
@@ -5375,6 +5702,25 @@ export const news: NewsBrief[] = [
       "article-7251b34e",
       "7251b34e",
       "red-hat-releases-squid-patch-for-rhel-9-2-2ee2b4"
+    ]
+  },
+  {
+    "slug": "github-copilot-enhances-code-review-with-multiple-26537b3c",
+    "title": "GitHub Copilot Enhances Code Review with Multiple AI Agents",
+    "summary": "GitHub Copilot now employs multiple independent AI reviewers to conduct code reviews, aiming to reduce blind spots. The approach aggregates findings from distinct models, filtering out noise and highlighting genuine defects across codebases. Developers should integrate Copilot’s review output into CI pipelines to improve bug detection before deployment in continuous integration.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "publishedAt": "2026-11-30T17:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-copilot-enhances-code-review-with-multiple",
+      "article-26537b3c",
+      "26537b3c",
+      "github-copilot-enhances-code-review-with-multiple-26dcd5",
+      "github-copilot-enhances-code-review-with-multiple-ai-agents"
     ]
   },
   {
@@ -9102,356 +9448,6 @@ export const news: NewsBrief[] = [
       "5b7cc222",
       "norton-integrates-scam-detection-tools-into-claude-51523c",
       "norton-integrates-scam-detection-tools-into-claude-ai-chatbo"
-    ]
-  },
-  {
-    "slug": "cacti-zero-day-enables-unauthenticated-remote-code-1e65c459",
-    "title": "Cacti Zero-Day Enables Unauthenticated Remote Code Execution via Guest Access",
-    "summary": "Cacti, a popular network monitoring tool, suffered a zero-day vulnerability that lets attackers execute arbitrary OS commands without authentication. The flaw, triggered by four HTTP requests, bypasses the web interface’s authentication, enabling remote code execution through guest access. Cacti developers released a patch; administrators should update to the latest version or disable guest access to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-    "publishedAt": "2026-11-27T05:48:20.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/cacti-4http2root-zero-day/"
-      }
-    ],
-    "aliases": [
-      "cacti-zero-day-enables-unauthenticated-remote-code",
-      "article-1e65c459",
-      "1e65c459",
-      "cacti-zero-day-enables-unauthenticated-remote-code-47f064",
-      "cacti-zero-day-enables-unauthenticated-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "hackers-hide-polinrider-malware-in-375-github-repo-a4f51842",
-    "title": "Hackers Hide PolinRider Malware in 375 GitHub Repositories to Execute Malicious Code",
-    "summary": "Hackers planted PolinRider malware in 375 GitHub repositories, hiding a Python loader in ordinary-looking project files. The loader retrieves JavaScript stored in an Ethereum transaction and runs it through Node.js. In some projects, running tests is enough to trigger the loader.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-hide-polinrider-malware/",
-    "publishedAt": "2026-11-27T05:39:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-hide-polinrider-malware-in-375-github-repo",
-      "article-a4f51842",
-      "a4f51842",
-      "hackers-hide-polinrider-malware-in-375-github-repo-309352",
-      "hackers-hide-polinrider-malware-in-375-github-repositories-t"
-    ]
-  },
-  {
-    "slug": "us-doj-seizes-17b-in-scam-ring-crackdown-72407af0",
-    "title": "US DOJ Seizes $17B in Scam Ring Crackdown",
-    "summary": "US DOJ seized nearly $17 billion in assets during its largest-ever crackdown on scam rings targeting Americans. The operation encompassed over 800 alleged scammers, 400 cases across 85 federal districts, and 30 extraditions, with coordinated raids in more than ten countries. The action demonstrates the federal government’s expanded enforcement capacity, but no vulnerability or breach is reported.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/27/doj-scam-crackdown-800-scammers/",
-    "publishedAt": "2026-11-27T05:30:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-doj-seizes-17b-in-scam-ring-crackdown",
-      "article-72407af0",
-      "72407af0",
-      "us-doj-seizes-17b-in-scam-ring-crackdown-fc722b"
-    ]
-  },
-  {
-    "slug": "ai-adoption-grows-in-threat-led-penetration-testin-e7da45c1",
-    "title": "AI Adoption Grows in Threat-Led Penetration Testing",
-    "summary": "A CREST study found that 81% of penetration testing providers now use AI beyond experimentation in threat-led testing. The research highlights AI’s expanded threat emulation capabilities, though it raises questions about the validity and assurance of test results. Providers should evaluate AI integration and establish controls to maintain credible assurance in future testing engagements.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/",
-    "publishedAt": "2026-11-27T05:00:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-adoption-grows-in-threat-led-penetration-testin",
-      "article-e7da45c1",
-      "e7da45c1",
-      "ai-adoption-grows-in-threat-led-penetration-testin-2465f1",
-      "ai-adoption-grows-in-threat-led-penetration-testing"
-    ]
-  },
-  {
-    "slug": "sap-reports-token-theft-and-github-code-alteration-075cdf2d",
-    "title": "SAP Reports Token Theft and GitHub Code Alteration",
-    "summary": "SAP detected a security incident where employee authentication tokens were stolen and used to alter GitHub source code. The breach leveraged credential reuse, enabling attackers to impersonate developers, copy code, and modify repositories without triggering audit logs. SAP revoked compromised tokens, notified customers, and is enforcing stricter token rotation and multi-factor authentication to prevent recurrence.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/sap-security-incident/",
-    "publishedAt": "2026-11-27T03:39:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sap-reports-token-theft-and-github-code-alteration",
-      "article-075cdf2d",
-      "075cdf2d",
-      "sap-reports-token-theft-and-github-code-alteration-13ea86"
-    ]
-  },
-  {
-    "slug": "bitcoin-core-flaw-enables-address-to-ip-mapping-de129ac7",
-    "title": "Bitcoin Core Flaw Enables Address-to-IP Mapping",
-    "summary": "Bitcoin Core contains a flaw that lets an observer map a public address to the IP of a tracking node. The weakness uses transaction metadata to perform a low-cost correlation, costing under 35 cents to link wallet addresses to network endpoints. Developers released a patch in the latest Bitcoin Core update; users should upgrade immediately to eliminate the mapping vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/bitcoin-privacy-flaw/",
-    "publishedAt": "2026-11-27T03:23:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bitcoin-core-flaw-enables-address-to-ip-mapping",
-      "article-de129ac7",
-      "de129ac7",
-      "bitcoin-core-flaw-enables-address-to-ip-mapping-87e7b8"
-    ]
-  },
-  {
-    "slug": "node-js-27-alpha-improves-http-security-deprecates-96fe0b06",
-    "title": "Node.js 27 Alpha Improves HTTP Security, Deprecates TLS 1.2",
-    "summary": "Node.js 27.0.0-alpha.0.2.0 adds fixes for reused HTTP connections and introduces TLS 1.2 renegotiation controls, targeting the Node.js runtime. The update limits HTTP/2 memory usage and caps HTTPS connection pooling, reducing denial-of-service risk while keeping TLS 1.2 enabled by default. Teams should upgrade to the alpha or wait for the stable 27.0.0 release, monitor advisories, and verify TLS renegotiation settings.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/node-js-27-alpha/",
-    "publishedAt": "2026-11-27T01:57:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "node-js-27-alpha-improves-http-security-deprecates",
-      "article-96fe0b06",
-      "96fe0b06",
-      "node-js-27-alpha-improves-http-security-deprecates-4bc16c",
-      "node-js-27-alpha-improves-http-security-deprecates-tls-1-2"
-    ]
-  },
-  {
-    "slug": "afp-platform-offline-after-cyberattack-59655a06",
-    "title": "AFP Platform Offline After Cyberattack",
-    "summary": "Agence France-Presse’s primary global news distribution platform was taken offline following a cyberattack. The attack disrupted content delivery to media partners worldwide, though no data exfiltration or credential compromise was reported. AFP is restoring services and conducting forensic analysis; organizations should monitor for related indicators and ensure backup distribution channels.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/france-afp-hit-by-cyberattack",
-    "publishedAt": "2026-11-27T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "afp-platform-offline-after-cyberattack",
-      "article-59655a06",
-      "59655a06",
-      "afp-platform-offline-after-cyberattack-74f344"
-    ]
-  },
-  {
-    "slug": "uk-dept-work-and-pensions-shuts-services-after-inc-2c246a42",
-    "title": "UK Dept. Work and Pensions Shuts Services After Incident",
-    "summary": "A cyber incident was reported by the UK Department for Work and Pensions, leading to the shutdown of multiple online services as a precautionary measure. The root cause remains undisclosed, but the disruption indicates potential unauthorized access or system compromise. The department has not released a patch, but recommends monitoring for further updates and applying standard security hardening practices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-    "publishedAt": "2026-11-27T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-dept-work-and-pensions-shuts-services-after-inc",
-      "article-2c246a42",
-      "2c246a42",
-      "uk-dept-work-and-pensions-shuts-services-after-inc-444f09",
-      "uk-dept-work-and-pensions-shuts-services-after-incident"
-    ]
-  },
-  {
-    "slug": "apache-http-server-regression-causes-dos-and-cooki-b192966f",
-    "title": "Apache HTTP Server Regression Causes DoS and Cookie Leak",
-    "summary": "A regression in Apache HTTP Server (CVE-2026-46729) broke cookie handling on Ubuntu LTS, letting attackers trigger DoS or leak session data. The bug stems from memory handling that corrupts cookie state, exposing a DoS vector and a channel for sensitive data, with no active exploitation yet. Ubuntu released USN-9016-2; admins should apply the patch or upgrade to Apache 2.4.60 immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9016-2",
-    "publishedAt": "2026-11-26T22:34:55.000Z",
-    "cves": [
-      "CVE-2026-46729"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apache-http-server-regression-causes-dos-and-cooki",
-      "article-b192966f",
-      "b192966f",
-      "apache-http-server-regression-causes-dos-and-cooki-7e8930",
-      "apache-http-server-regression-causes-dos-and-cookie-leak"
-    ]
-  },
-  {
-    "slug": "openai-fixes-bug-accelerating-gpt-6-2-usage-limits-bcca6676",
-    "title": "OpenAI Fixes Bug Accelerating GPT-6.2 Usage Limits",
-    "summary": "OpenAI announced that a bug fix in GPT-6.2 Astra will cause users to hit usage limits 40% faster. The fix corrected an internal calculation error that previously undercounted usage, thereby accelerating quota depletion without affecting model performance. Users should monitor usage metrics closely, adjust request pacing, and consider upgrading to higher quota plans to mitigate the faster limit hit.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-    "publishedAt": "2026-11-26T21:06:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-fixes-bug-accelerating-gpt-6-2-usage-limits",
-      "article-bcca6676",
-      "bcca6676",
-      "openai-fixes-bug-accelerating-gpt-6-2-usage-limits-627b31"
-    ]
-  },
-  {
-    "slug": "ubuntu-22-04-binutils-vulnerabilities-allow-local-70f9cfe4",
-    "title": "Ubuntu 22.04 Binutils Vulnerabilities Allow Local DoS",
-    "summary": "A local attacker could exploit multiple GNU binutils vulnerabilities in Ubuntu 22.04 LTS, causing crashes or denial of service. The CVE-2019-1010204, CVE-2022-27943, and CVE-2022-48064 flaws arise from improper handling of ELF, Rust symbols, and DWARF data, causing crashes. Ubuntu has released updates; users should install the latest binutils package to mitigate the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9214-1",
-    "publishedAt": "2026-11-26T19:39:59.000Z",
-    "cves": [
-      "CVE-2019-1010204",
-      "CVE-2022-27943",
-      "CVE-2022-48064"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-22-04-binutils-vulnerabilities-allow-local",
-      "article-70f9cfe4",
-      "70f9cfe4",
-      "ubuntu-22-04-binutils-vulnerabilities-allow-local-7e6d09",
-      "ubuntu-22-04-binutils-vulnerabilities-allow-local-dos"
-    ]
-  },
-  {
-    "slug": "threatsday-highlights-10m-nginx-services-malicious-1d37be7a",
-    "title": "ThreatsDay Highlights 10M NGINX Services, Malicious Extensions, AI Hijacking",
-    "summary": "ThreatsDay reports over 10 million NGINX services are vulnerable, with 250+ malicious browser extensions and rising AI server hijacking incidents. The report highlights misconfigured NGINX instances, compromised extensions, and unauthorized AI server access, posing widespread risk to web infrastructure. Security teams should patch NGINX, audit extension sources, and enforce strict AI server access controls to mitigate these threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-    "publishedAt": "2026-11-26T19:39:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "threatsday-highlights-10m-nginx-services-malicious",
-      "article-1d37be7a",
-      "1d37be7a",
-      "threatsday-highlights-10m-nginx-services-malicious-3fe622",
-      "threatsday-highlights-10m-nginx-services-malicious-extension"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-ruby-3-3-update-31d53972",
-    "title": "Red Hat Releases Critical Ruby 3.3 Update",
-    "summary": "Red Hat issued a critical security update for the ruby:3.3 module on Red Hat Enterprise Linux 9.8 Extended Update Support. The update addresses multiple high-severity vulnerabilities, each assigned a CVSS base score, that could allow local or remote attackers to execute arbitrary code or compromise system integrity. Users should apply the ruby:3.3 update immediately to mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103943",
-    "publishedAt": "2026-11-26T19:10:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-ruby-3-3-update",
-      "article-31d53972",
-      "31d53972",
-      "red-hat-releases-critical-ruby-3-3-update-2ee1ed"
-    ]
-  },
-  {
-    "slug": "nordvpn-offers-78-off-black-friday-vpn-plans-0489da05",
-    "title": "NordVPN Offers 78% Off Black Friday VPN Plans",
-    "summary": "NordVPN has launched a Black Friday promotion offering up to 78% off its VPN subscription plans for 2026. The discount includes an additional three months of protection, with plans ranging from basic to premium tiers. Customers can redeem the offer through NordVPN's website or app, and the promotion is valid until the end of the month.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-    "publishedAt": "2026-11-26T17:58:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nordvpn-offers-78-off-black-friday-vpn-plans",
-      "article-0489da05",
-      "0489da05",
-      "nordvpn-offers-78-off-black-friday-vpn-plans-26d85d"
-    ]
-  },
-  {
-    "slug": "fake-paid-expert-interviews-impersonate-brands-to-0b72c299",
-    "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-    "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-    "publishedAt": "2026-11-26T17:15:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-paid-expert-interviews-impersonate-brands-to",
-      "article-0b72c299",
-      "0b72c299",
-      "fake-paid-expert-interviews-impersonate-brands-to-72bf61",
-      "fake-paid-expert-interviews-impersonate-brands-to-steal-goog"
-    ]
-  },
-  {
-    "slug": "ubuntu-22-04-libxi-vulnerabilities-enable-remote-d-43717447",
-    "title": "Ubuntu 22.04 libXi Vulnerabilities Enable Remote DoS",
-    "summary": "Remote attackers can exploit multiple libXi vulnerabilities in Ubuntu 22.04 LTS, causing buffer overflows or crashes that lead to denial of service. The flaws, identified as CVE-2026-109089, CVE-2026-109090, and CVE-2026-93542, result from improper validation of DEVICE_RESOLUTION, DEVICE_ENABLE, and XI2 reply data, enabling memory corruption. Ubuntu has released patches; users should update libXi to the latest version to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9213-1",
-    "publishedAt": "2026-11-26T16:54:17.000Z",
-    "cves": [
-      "CVE-2026-109089",
-      "CVE-2026-109090",
-      "CVE-2026-93542"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-22-04-libxi-vulnerabilities-enable-remote-d",
-      "article-43717447",
-      "43717447",
-      "ubuntu-22-04-libxi-vulnerabilities-enable-remote-d-7e6d0d",
-      "ubuntu-22-04-libxi-vulnerabilities-enable-remote-dos"
-    ]
-  },
-  {
-    "slug": "zero-leakage-consent-management-replaces-static-co-eac9e01b",
-    "title": "Zero-Leakage Consent Management Replaces Static Cookie Banners",
-    "summary": "Static cookie banners allow data leakage because tag managers load analytics and advertising pixels before users consent. Zero-leakage real-time consent management ensures scripts run only after explicit user approval, cutting pre-settlement exposure. Adopting this robust comprehensive approach requires redesigning tag workflows and inserting consent gates to enforce preferences at runtime.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/moving-beyond-static-cookie-banners-implementing-zero-leakage-real-time-consent-management/",
-    "publishedAt": "2026-11-26T15:47:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zero-leakage-consent-management-replaces-static-co",
-      "article-eac9e01b",
-      "eac9e01b",
-      "zero-leakage-consent-management-replaces-static-co-1d950e",
-      "zero-leakage-consent-management-replaces-static-cookie-banne"
     ]
   }
 ];
