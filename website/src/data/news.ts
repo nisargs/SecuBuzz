@@ -48,6 +48,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "2026-automotive-cybersecurity-companies-ranked-a12f9f87",
+    "title": "2026 Automotive Cybersecurity Companies Ranked",
+    "summary": "The article ranks ten automotive cybersecurity firms for 2026, evaluating how they secure the vehicle’s network of ECUs, cellular, Bluetooth, and OTA update pipelines under UNECE WP.29 R155 and ISO/SAE 21434 standards. It assesses vendors on silicon protection, fleet-backend security, compliance with type-approval, and integration with vehicle-on-board diagnostics and threat detection capabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-automotive-cybersecurity/",
+    "publishedAt": "2026-12-02T05:35:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-automotive-cybersecurity-companies-ranked",
+      "article-a12f9f87",
+      "a12f9f87",
+      "2026-automotive-cybersecurity-companies-ranked-5f98ab"
+    ]
+  },
+  {
+    "slug": "2026-iomt-security-solutions-ranked-ab205bac",
+    "title": "2026 IoMT Security Solutions Ranked",
+    "summary": "The article ranks ten medical device security solutions for 2026, focusing on risk scoring and continuous monitoring of legacy IoMT devices that cannot be taken offline. It highlights the challenge of protecting life-supporting equipment that runs unpatched operating systems and must remain operational. The ranking evaluates vendors based on detection capabilities, integration ease, and compliance with healthcare regulations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-iomt-security/",
+    "publishedAt": "2026-12-02T05:33:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-iomt-security-solutions-ranked",
+      "article-ab205bac",
+      "ab205bac",
+      "2026-iomt-security-solutions-ranked-4174af"
+    ]
+  },
+  {
     "slug": "red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8",
     "title": "Red Hat Issues Gnome-Remote-Desktop Update for RHEL 8.6",
     "summary": "Red Hat released a security update for gnome-remote-desktop on Red Hat Enterprise Linux 8.6. The update mitigates vulnerabilities rated Important by Red Hat Product Security; specific CVE identifiers and CVSS scores are not provided in the advisory. Red Hat advises installing the critical update promptly; no additional workarounds are specified.",
@@ -800,6 +836,62 @@ export const news: NewsBrief[] = [
       "beba4f0a",
       "rhsa-2026-106000-important-libreoffice-security-up-2ee328",
       "rhsa-2026-106000-important-libreoffice-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106101-important-gnome-remote-desktop-se-7d35ca12",
+    "title": "RHSA-2026:106101: Important: gnome-remote-desktop security update",
+    "summary": "An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106101",
+    "publishedAt": "2026-12-01T21:01:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106101-important-gnome-remote-desktop-se",
+      "article-7d35ca12",
+      "7d35ca12",
+      "rhsa-2026-106101-important-gnome-remote-desktop-se-2ee32b",
+      "rhsa-2026-106101-important-gnome-remote-desktop-security-upd"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106007-important-python-markdown-securit-e6b6307b",
+    "title": "RHSA-2026:106007: Important: python-markdown security update",
+    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106007",
+    "publishedAt": "2026-12-01T21:00:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106007-important-python-markdown-securit",
+      "article-e6b6307b",
+      "e6b6307b",
+      "rhsa-2026-106007-important-python-markdown-securit-2ee328",
+      "rhsa-2026-106007-important-python-markdown-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106287-important-rsyslog-security-update-e41b594b",
+    "title": "RHSA-2026:106287: Important: rsyslog security update",
+    "summary": "An update for rsyslog is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106287",
+    "publishedAt": "2026-12-01T20:57:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106287-important-rsyslog-security-update",
+      "article-e41b594b",
+      "e41b594b",
+      "rhsa-2026-106287-important-rsyslog-security-update-2ee330"
     ]
   },
   {
@@ -9348,100 +9440,6 @@ export const news: NewsBrief[] = [
       "7db66afe",
       "drupal-reports-exploited-site-takeover-vulnerabili-1232bf",
       "drupal-reports-exploited-site-takeover-vulnerability"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-update-for-rhel-8-4d10dbc2",
-    "title": "Red Hat Releases Critical Kernel Update for RHEL 8.6",
-    "summary": "Red Hat released a critical kernel update for RHEL 8.6 Advanced Mission Critical Update Support and RHEL 8.6 Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities with a CVSS base score indicating critical impact; no public exploits are reported. Security teams should apply the patch immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104030",
-    "publishedAt": "2026-11-27T10:06:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-update-for-rhel-8",
-      "article-4d10dbc2",
-      "4d10dbc2",
-      "red-hat-releases-critical-kernel-update-for-rhel-8-2ee23f",
-      "red-hat-releases-critical-kernel-update-for-rhel-8-6"
-    ]
-  },
-  {
-    "slug": "sap-reports-security-incident-after-github-anomaly-93b187d0",
-    "title": "SAP Reports Security Incident After GitHub Anomaly",
-    "summary": "SAP detected suspicious activity originating from its GitHub repository, prompting an internal investigation. The incident involved unauthorized code commits and potential credential exposure, though no customer data was confirmed compromised. SAP issued an emergency patch, revoked compromised tokens, and advised customers to review access logs, enforce MFA, and monitor for anomalies.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-    "publishedAt": "2026-11-27T09:56:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sap-reports-security-incident-after-github-anomaly",
-      "article-93b187d0",
-      "93b187d0",
-      "sap-reports-security-incident-after-github-anomaly-63c23c"
-    ]
-  },
-  {
-    "slug": "flight-centre-travel-group-warns-of-customer-data-98b6cae9",
-    "title": "Flight Centre Travel Group warns of customer data breach involving some passport details",
-    "summary": "In a statement to the Australian Securities Exchange, the Brisbane-based travel company said it is investigating “unusual activity” in a third-party accommodation booking system used by the Flight Centre brand, Travel Associates, Cruiseabout and some independent agents.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/",
-    "publishedAt": "2026-11-27T09:31:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "flight-centre-travel-group-warns-of-customer-data",
-      "article-98b6cae9",
-      "98b6cae9",
-      "flight-centre-travel-group-warns-of-customer-data-4eb7ee",
-      "flight-centre-travel-group-warns-of-customer-data-breach-inv"
-    ]
-  },
-  {
-    "slug": "colorado-mycolorado-data-breach-exposes-100-000-us-77dade86",
-    "title": "Colorado myColorado Data Breach Exposes 100,000 Users",
-    "summary": "Hackers breached the myColorado digital identification and document storage application, accessing user-uploaded data. The breach exposed personal information of approximately 100,000 users, including documents and identification files, with no indication of credential theft. Security teams should verify account integrity, enforce multi-factor authentication, and monitor for suspicious activity following the incident.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-    "publishedAt": "2026-11-27T09:30:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "colorado-mycolorado-data-breach-exposes-100-000-us",
-      "article-77dade86",
-      "77dade86",
-      "colorado-mycolorado-data-breach-exposes-100-000-us-1b72ac",
-      "colorado-mycolorado-data-breach-exposes-100-000-users"
-    ]
-  },
-  {
-    "slug": "q-dir-and-desktopok-downloads-hijacked-for-remote-f6f27228",
-    "title": "Q-Dir and DesktopOK Downloads Hijacked for Remote Access Malware",
-    "summary": "Researchers discovered a supply-chain attack that tampered with Q-Dir and DesktopOK installers from SoftwareOK, delivering remote-access malware. Malicious code was injected during both initial downloads and update processes, bypassing integrity checks and granting attackers persistent remote control. Users should verify installer checksums, apply the latest patched versions, and monitor for unauthorized remote-access activity to mitigate the threat.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-    "publishedAt": "2026-11-27T09:29:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "q-dir-and-desktopok-downloads-hijacked-for-remote",
-      "article-f6f27228",
-      "f6f27228",
-      "q-dir-and-desktopok-downloads-hijacked-for-remote-6ac75d",
-      "q-dir-and-desktopok-downloads-hijacked-for-remote-access-mal"
     ]
   }
 ];

@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:43:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:43:57 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>If you can’t patch a medical device, change everything around it</title>
@@ -24,6 +24,24 @@
       <pubDate>Wed, 02 Dec 2026 05:44:17 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106603">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>2026 Automotive Cybersecurity Companies Ranked</title>
+      <link>https://secubuzz.com/news/2026-automotive-cybersecurity-companies-ranked-a12f9f87</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-automotive-cybersecurity-companies-ranked-a12f9f87</guid>
+      <description><![CDATA[The article ranks ten automotive cybersecurity firms for 2026, evaluating how they secure the vehicle’s network of ECUs, cellular, Bluetooth, and OTA update pipelines under UNECE WP.29 R155 and ISO/SAE 21434 standards. It assesses vendors on silicon protection, fleet-backend security, compliance with type-approval, and integration with vehicle-on-board diagnostics and threat detection capabilities.]]></description>
+      <pubDate>Wed, 02 Dec 2026 05:35:30 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-automotive-cybersecurity/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>2026 IoMT Security Solutions Ranked</title>
+      <link>https://secubuzz.com/news/2026-iomt-security-solutions-ranked-ab205bac</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-iomt-security-solutions-ranked-ab205bac</guid>
+      <description><![CDATA[The article ranks ten medical device security solutions for 2026, focusing on risk scoring and continuous monitoring of legacy IoMT devices that cannot be taken offline. It highlights the challenge of protecting life-supporting equipment that runs unpatched operating systems and must remain operational. The ranking evaluates vendors based on detection capabilities, integration ease, and compliance with healthcare regulations.]]></description>
+      <pubDate>Wed, 02 Dec 2026 05:33:09 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-iomt-security/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Issues Gnome-Remote-Desktop Update for RHEL 8.6</title>
@@ -377,6 +395,33 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:106101: Important: gnome-remote-desktop security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106101-important-gnome-remote-desktop-se-7d35ca12</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106101-important-gnome-remote-desktop-se-7d35ca12</guid>
+      <description><![CDATA[An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:01:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106101">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106007: Important: python-markdown security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106007-important-python-markdown-securit-e6b6307b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106007-important-python-markdown-securit-e6b6307b</guid>
+      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:00:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106007">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106287: Important: rsyslog security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106287-important-rsyslog-security-update-e41b594b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106287-important-rsyslog-security-update-e41b594b</guid>
+      <description><![CDATA[An update for rsyslog is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:57:10 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106287">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:106290: Important: gdb security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-106290-important-gdb-security-update-050419af</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106290-important-gdb-security-update-050419af</guid>
@@ -410,51 +455,6 @@
       <description><![CDATA[A security vulnerability in emacs on Red Hat Enterprise Linux 10 permits potential exploitation, leading Red Hat to issue an Important update. The advisory notes an Important impact and provides CVSS base scores via CVE links, signifying a high-severity risk. Administrators should apply the emacs patch immediately, verify RPM installation, and monitor for anomalous behavior.]]></description>
       <pubDate>Tue, 01 Dec 2026 20:48:00 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106100">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gnome-remote-desktop Patch for Remote Exploit</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-patch-for-remo-413b0253</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-patch-for-remo-413b0253</guid>
-      <description><![CDATA[A flaw in gnome-remote-desktop on Red Hat Enterprise Linux 8.8 allows remote desktop exploitation, prompting an urgent update for SAP and Telecommunications Update Services. Red Hat rates the issue Important, with a CVSS base score accessible via CVE links in the advisory, indicating high-severity risk. Apply the gnome-remote-desktop patch immediately; verify RPM installation and monitor remote sessions for anomalies.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:44:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106001">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Python-Markdown Update Addresses Security Flaw</title>
-      <link>https://secubuzz.com/news/python-markdown-update-addresses-security-flaw-608d3286</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/python-markdown-update-addresses-security-flaw-608d3286</guid>
-      <description><![CDATA[Red Hat released a python-markdown update for RHEL 9.4 SAP that fixes a code-execution flaw triggered by malformed markdown. The vulnerability stems from inadequate sanitization of markdown input, allowing arbitrary code execution when rendered, though no public exploit exists. Apply the patch via yum or dnf; it is included in the RHEL 9.4 SAP update stream.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:42:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106102">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Gnome-Remote-Desktop Update Fixes Security Issue</title>
-      <link>https://secubuzz.com/news/gnome-remote-desktop-update-fixes-security-issue-7b90ea98</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gnome-remote-desktop-update-fixes-security-issue-7b90ea98</guid>
-      <description><![CDATA[Red Hat released a gnome-remote-desktop patch for RHEL 9.2 SAP that fixes a remote code execution flaw triggered by malformed session data. The issue arises from insufficient validation of remote desktop packets, allowing an attacker to execute arbitrary code on the host. Apply the update via yum or dnf; it is included in the RHEL 9.2 SAP update stream.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:41:33 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106098">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106006: Important: python-markdown security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106006-important-python-markdown-securit-96893e17</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106006-important-python-markdown-securit-96893e17</guid>
-      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:39:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106006">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Important xfsprogs Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-important-xfsprogs-security-updat-0ec55a80</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-xfsprogs-security-updat-0ec55a80</guid>
-      <description><![CDATA[Red Hat issued an Important security update for the xfsprogs package in Linux 9.6 Update Support on December 1, 2026. The update addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, with CVSS scores available via referenced CVE links.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:36:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106284">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
