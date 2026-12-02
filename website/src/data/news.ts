@@ -328,6 +328,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-106330-important-crun-security-update-d82d2332",
+    "title": "RHSA-2026:106330: Important: crun security update",
+    "summary": "An update for crun is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106330",
+    "publishedAt": "2026-12-01T21:42:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106330-important-crun-security-update",
+      "article-d82d2332",
+      "d82d2332",
+      "rhsa-2026-106330-important-crun-security-update-2ee333"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106332-important-container-tools-rhel8-s-18d20e1c",
+    "title": "RHSA-2026:106332: Important: container-tools:rhel8 security update",
+    "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106332",
+    "publishedAt": "2026-12-01T21:34:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106332-important-container-tools-rhel8-s",
+      "article-18d20e1c",
+      "18d20e1c",
+      "rhsa-2026-106332-important-container-tools-rhel8-s-2ee333",
+      "rhsa-2026-106332-important-container-tools-rhel8-security-up"
+    ]
+  },
+  {
     "slug": "canada-detects-ai-enabled-attacks-on-government-sy-ecc0805b",
     "title": "Canada Detects AI-Enabled Attacks on Government Systems",
     "summary": "Canadian officials have identified AI-enabled attacks targeting government networks, prompting precautionary website shutdowns. The attacks employ automated phishing and credential-guessing scripts, exploiting publicly available login portals to gain unauthorized access. Governments should enforce multi-factor authentication, monitor anomalous login attempts, and temporarily suspend exposed services until mitigations are applied in the near term.",
@@ -615,6 +652,43 @@ export const news: NewsBrief[] = [
       "d88f9b17",
       "rhsa-2026-106103-important-python-markdown-securit-2ee32b",
       "rhsa-2026-106103-important-python-markdown-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-emacs-patch-for-security-flaw-74373094",
+    "title": "Red Hat Releases emacs Patch for Security Flaw",
+    "summary": "A security vulnerability in emacs on Red Hat Enterprise Linux 10 permits potential exploitation, leading Red Hat to issue an Important update. The advisory notes an Important impact and provides CVSS base scores via CVE links, signifying a high-severity risk. Administrators should apply the emacs patch immediately, verify RPM installation, and monitor for anomalous behavior.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106100",
+    "publishedAt": "2026-12-01T20:48:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-emacs-patch-for-security-flaw",
+      "article-74373094",
+      "74373094",
+      "red-hat-releases-emacs-patch-for-security-flaw-2ee32b"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gnome-remote-desktop-patch-for-remo-413b0253",
+    "title": "Red Hat Issues gnome-remote-desktop Patch for Remote Exploit",
+    "summary": "A flaw in gnome-remote-desktop on Red Hat Enterprise Linux 8.8 allows remote desktop exploitation, prompting an urgent update for SAP and Telecommunications Update Services. Red Hat rates the issue Important, with a CVSS base score accessible via CVE links in the advisory, indicating high-severity risk. Apply the gnome-remote-desktop patch immediately; verify RPM installation and monitor remote sessions for anomalies.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106001",
+    "publishedAt": "2026-12-01T20:44:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gnome-remote-desktop-patch-for-remo",
+      "article-413b0253",
+      "413b0253",
+      "red-hat-issues-gnome-remote-desktop-patch-for-remo-2ee328",
+      "red-hat-issues-gnome-remote-desktop-patch-for-remote-exploit"
     ]
   },
   {
@@ -9374,79 +9448,6 @@ export const news: NewsBrief[] = [
       "80d8ca43",
       "tampered-q-dir-installers-deliver-remote-access-tr-1f7dcf",
       "tampered-q-dir-installers-deliver-remote-access-trojans"
-    ]
-  },
-  {
-    "slug": "2026-dmarc-tool-rankings-and-features-60766950",
-    "title": "2026 DMARC Tool Rankings and Features",
-    "summary": "The article lists ten DMARC and email authentication tools for 2026, focusing on their ability to enforce p=reject policies without blocking legitimate mail. It evaluates tools based on aggregate report parsing, automation of SPF/DKIM/DMARC checks, detection of third-party sender sprawl, and pricing tiers. Security teams can use the comparison to choose solutions that streamline policy enforcement and reduce phishing risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-dmarc-tools/",
-    "publishedAt": "2026-11-27T07:25:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-dmarc-tool-rankings-and-features",
-      "article-60766950",
-      "60766950",
-      "2026-dmarc-tool-rankings-and-features-63c61e"
-    ]
-  },
-  {
-    "slug": "best-bec-protection-tools-ranked-2026-d682f9e6",
-    "title": "Best BEC Protection Tools Ranked 2026",
-    "summary": "Business email compromise attacks target finance teams through crafted phishing messages that appear legitimate. These attacks exploit social engineering rather than malware, requiring behavioral modeling of normal communication patterns to detect deviations. Security vendors provide ranked solutions that analyze sender relationships, transaction history, and contextual risk to mitigate BEC, with the top ten listed for 2026.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-bec-protection/",
-    "publishedAt": "2026-11-27T07:23:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "best-bec-protection-tools-ranked-2026",
-      "article-d682f9e6",
-      "d682f9e6",
-      "best-bec-protection-tools-ranked-2026-5b62f0"
-    ]
-  },
-  {
-    "slug": "2026-human-risk-management-platform-rankings-f79195d5",
-    "title": "2026 Human Risk Management Platform Rankings",
-    "summary": "The article ranks ten human risk management platforms for 2026, evaluating them on per-person risk scoring, adaptive intervention, and technical signal integration. It highlights how modern tools incorporate mailbox threat signals and adaptive training to reduce human risk, moving beyond annual compliance videos. Readers can compare platform features and pricing to select solutions that align with organizational risk appetite.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-human-risk-management/",
-    "publishedAt": "2026-11-27T07:20:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-human-risk-management-platform-rankings",
-      "article-f79195d5",
-      "f79195d5",
-      "2026-human-risk-management-platform-rankings-4c97b9"
-    ]
-  },
-  {
-    "slug": "russian-crew-bypasses-defender-with-revised-malwar-fca927c0",
-    "title": "Russian Crew Bypasses Defender with Revised Malware Build",
-    "summary": "Russian ransomware crew tested Windows malware against Microsoft Defender for Endpoint in a lab to evade detection. The build triggered Defender and isolated the machine, but a later version bypassed alerts, reaching the C&C server without appearing in the timeline, revealing a detection flaw. Microsoft should update heuristics, and teams must apply latest Defender patches and monitor evasion.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/malware-against-microsoft-defender/",
-    "publishedAt": "2026-11-27T06:55:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "russian-crew-bypasses-defender-with-revised-malwar",
-      "article-fca927c0",
-      "fca927c0",
-      "russian-crew-bypasses-defender-with-revised-malwar-6eb943",
-      "russian-crew-bypasses-defender-with-revised-malware-build"
     ]
   }
 ];

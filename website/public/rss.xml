@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:45:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:46:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>WhatsApp Alerts iPhone Users to Website-Based Hijack Risk</title>
@@ -161,6 +161,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:106330: Important: crun security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106330-important-crun-security-update-d82d2332</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106330-important-crun-security-update-d82d2332</guid>
+      <description><![CDATA[An update for crun is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:42:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106330">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106332: Important: container-tools:rhel8 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106332-important-container-tools-rhel8-s-18d20e1c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106332-important-container-tools-rhel8-s-18d20e1c</guid>
+      <description><![CDATA[An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:34:17 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106332">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Canada Detects AI-Enabled Attacks on Government Systems</title>
       <link>https://secubuzz.com/news/canada-detects-ai-enabled-attacks-on-government-sy-ecc0805b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/canada-detects-ai-enabled-attacks-on-government-sy-ecc0805b</guid>
@@ -284,6 +302,24 @@
       <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Tue, 01 Dec 2026 21:04:07 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106103">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases emacs Patch for Security Flaw</title>
+      <link>https://secubuzz.com/news/red-hat-releases-emacs-patch-for-security-flaw-74373094</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-emacs-patch-for-security-flaw-74373094</guid>
+      <description><![CDATA[A security vulnerability in emacs on Red Hat Enterprise Linux 10 permits potential exploitation, leading Red Hat to issue an Important update. The advisory notes an Important impact and provides CVSS base scores via CVE links, signifying a high-severity risk. Administrators should apply the emacs patch immediately, verify RPM installation, and monitor for anomalous behavior.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:48:00 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106100">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues gnome-remote-desktop Patch for Remote Exploit</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-patch-for-remo-413b0253</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-patch-for-remo-413b0253</guid>
+      <description><![CDATA[A flaw in gnome-remote-desktop on Red Hat Enterprise Linux 8.8 allows remote desktop exploitation, prompting an urgent update for SAP and Telecommunications Update Services. Red Hat rates the issue Important, with a CVSS base score accessible via CVE links in the advisory, indicating high-severity risk. Apply the gnome-remote-desktop patch immediately; verify RPM installation and monitor remote sessions for anomalies.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:44:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106001">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -419,42 +455,6 @@
       <description><![CDATA[Red Hat OpenShift Container Platform release 4.19.57 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
       <pubDate>Tue, 01 Dec 2026 20:08:51 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:102912">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:102893: Important: OpenShift Container Platform 4.20.48 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-102893-important-openshift-container-pla-bd2e72ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-102893-important-openshift-container-pla-bd2e72ed</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.20.48 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:01:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:102893">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>UK Investigates AI-Driven Attack on Pensions Department</title>
-      <link>https://secubuzz.com/news/uk-investigates-ai-driven-attack-on-pensions-depar-51bfda9f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-investigates-ai-driven-attack-on-pensions-depar-51bfda9f</guid>
-      <description><![CDATA[The UK Department for Work and Pensions was compromised last week in a cyberattack that likely leveraged artificial intelligence tools. The incident exposed sensitive employee data and payroll information, potentially enabling credential theft and unauthorized access to financial systems. Authorities are conducting forensic analysis, and the DWP has applied temporary access controls while awaiting a full incident response plan.]]></description>
-      <pubDate>Tue, 01 Dec 2026 19:59:41 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AWS Postgresql-Logfdw Path Traversal CVE-2026-139820</title>
-      <link>https://secubuzz.com/news/aws-postgresql-logfdw-path-traversal-cve-2026-1398-76023c1f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aws-postgresql-logfdw-path-traversal-cve-2026-1398-76023c1f</guid>
-      <description><![CDATA[AWS disclosed CVE-2026-139820, a relative path traversal flaw in postgresql-logfdw before 1.5 that lets non-superuser roles read files outside the log directory. The vulnerability stems from inadequate validation of foreign table file names, enabling access to any file readable by the database server process. Apply the latest postgresql-logfdw update or upgrade to 1.5+ to mitigate the flaw.]]></description>
-      <pubDate>Tue, 01 Dec 2026 19:45:30 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>ChromeOS Beta Update to OS 16883.23.0</title>
-      <link>https://secubuzz.com/news/chromeos-beta-update-to-os-16883-23-0-eecad14e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-beta-update-to-os-16883-23-0-eecad14e</guid>
-      <description><![CDATA[Google updated the ChromeOS and ChromeOS Flex beta channel to OS 16883.23.0 and browser 159.0.8154.54 for most devices. The release adds new features and bug fixes, with no security issues disclosed. Beta users should apply the update via system settings in the next few days to receive the latest improvements.]]></description>
-      <pubDate>Tue, 01 Dec 2026 19:44:01 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos.html">Google Chrome Releases</source>
       <category>General</category>
     </item>
   </channel>
