@@ -7368,5 +7368,11 @@
   "https://isc.sans.edu/diary/rss/33570",
   "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/",
   "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-  "https://access.redhat.com/errata/RHSA-2026:106879"
+  "https://access.redhat.com/errata/RHSA-2026:106879",
+  "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/",
+  "https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/",
+  "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+  "https://access.redhat.com/errata/RHSA-2026:107043",
+  "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
+  "https://access.redhat.com/errata/RHSA-2026:106875"
 ]

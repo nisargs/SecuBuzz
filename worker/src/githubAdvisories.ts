@@ -1,5 +1,209 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-135392",
+    "cveID": "CVE-2026-135392",
+    "slug": "cve-2026-135392",
+    "vendor": "Go",
+    "product": "dtls (v3) · pion",
+    "name": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "Pion DTLS retained handshake messages in an append-only cache without a limit on entry count or total memory consumption. The cache continued accepting entries after handshake completion. Discovered by Anthropic's OSS Scanner, tracking ID AMMUN4CQ.",
+    "requiredAction": "Upgrade dtls (v3) · pion to version 3.1.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jm57-r6vj-mwg9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135392"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85400",
+    "cveID": "CVE-2026-85400",
+    "slug": "cve-2026-85400",
+    "vendor": "Composer",
+    "product": "typo3/cms-lowlevel",
+    "name": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-266",
+    "ransomware": false,
+    "description": "Backend administrators without system maintainer privileges were able to schedule any of the configuration:remove, configuration:set, and configuration:show commands. This allowed them to modify arbitrary system configuration, which is normally limited to system maintainers. As a consequence, this allowed them, for example, to gain system maintainer privileges or cause a denial of service.",
+    "requiredAction": "Upgrade typo3/cms-lowlevel to version 14.3.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85400"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141544",
+    "cveID": "CVE-2026-141544",
+    "slug": "cve-2026-141544",
+    "vendor": "npm",
+    "product": "@convex-dev/auth",
+    "name": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-307",
+    "ransomware": false,
+    "description": "Apps using an Email or Phone OTP provider could allow an unauthenticated caller unlimited attempts at guessing a verification code. Exposure depends on the length of the code the provider generates. Short numeric codes (fewer than 8 digits) are reachable by brute force within their lifetime; longer ones are much less so.",
+    "requiredAction": "Upgrade @convex-dev/auth to version 0.0.95 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141544"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-14967",
+    "cveID": "CVE-2026-14967",
+    "slug": "cve-2026-14967",
+    "vendor": "Pip",
+    "product": "bbot",
+    "name": "BBOT workflow downloads can write outside of the configured output directory",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 3.1,
+    "severity": "Low",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "BBOT's github_workflows module could be induced to write a downloaded artifact outside its configured output directory: its path-containment check did not resolve .., so a crafted CODE_REPOSITORY URL could traverse out of the intended folder. The write is bounded to two directory levels above the output location and its target is determined by the operator's configuration, not the attacker.",
+    "requiredAction": "Upgrade bbot to version 3.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h359-45mw-f872"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14967"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-64858",
+    "cveID": "CVE-2026-64858",
+    "slug": "cve-2026-64858",
+    "vendor": "Go",
+    "product": "vulnerability-operator · ckotzbauer",
+    "name": "vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-306",
+    "ransomware": false,
+    "description": "An unauthenticated information-disclosure vulnerability exposes all vulnerability scan reports served by the operator. The /report/ HTTP endpoint mounts a raw http.FileServer over the reports directory (default /reports) with no authentication, authorization, or middleware.",
+    "requiredAction": "Upgrade vulnerability-operator · ckotzbauer to version 0.0.0-20260703063738-b083ab0146e7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6v6c-4cxg-cc93"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64858"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-m6xr-c2x3-g93f",
+    "cveID": "GHSA-m6xr-c2x3-g93f",
+    "slug": "ghsa-m6xr-c2x3-g93f",
+    "vendor": "Pip",
+    "product": "mrbios",
+    "name": "Malicious code in mrbios (PyPI)",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 8.5,
+    "severity": "High",
+    "cwe": "CWE-506",
+    "ransomware": false,
+    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of mrbios were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully characterized here.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m6xr-c2x3-g93f"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-298x-3jqf-3wvc",
+    "cveID": "GHSA-298x-3jqf-3wvc",
+    "slug": "ghsa-298x-3jqf-3wvc",
+    "vendor": "Pip",
+    "product": "magique-ai",
+    "name": "Malicious code in magique-ai (PyPI)",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 8.5,
+    "severity": "High",
+    "cwe": "CWE-506",
+    "ransomware": false,
+    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique-ai were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully characterized here.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-298x-3jqf-3wvc"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-qmjc-65wp-7v34",
+    "cveID": "GHSA-qmjc-65wp-7v34",
+    "slug": "ghsa-qmjc-65wp-7v34",
+    "vendor": "Pip",
+    "product": "magique",
+    "name": "Malicious code in magique (PyPI)",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 8.5,
+    "severity": "High",
+    "cwe": "CWE-506",
+    "ransomware": false,
+    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully characterized here.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qmjc-65wp-7v34"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-140230",
     "cveID": "CVE-2026-140230",
     "slug": "cve-2026-140230",
@@ -1121,222 +1325,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118517"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-121373",
-    "cveID": "CVE-2026-121373",
-    "slug": "cve-2026-121373",
-    "vendor": "Composer",
-    "product": "symfony/html-sanitizer",
-    "name": "Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-186",
-    "ransomware": false,
-    "description": "The MetaRefreshAttributeSanitizer introduced for CVE-2026-48761 sanitizes the refresh URL only when the content attribute matches: The browser grammar, the WHATWG shared declarative refresh steps, is broader: the separator after the time may be ASCII whitespace alone, with no ; or ,, and the url= keyword is optional.",
-    "requiredAction": "Upgrade symfony/html-sanitizer to version 6.4.50 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-wm2w-4mgj-vw33"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121373"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-118513",
-    "cveID": "CVE-2026-118513",
-    "slug": "cve-2026-118513",
-    "vendor": "Composer",
-    "product": "symfony/security-http",
-    "name": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-290",
-    "ransomware": false,
-    "description": "X509Authenticator extracts the user identifier from the Subject DN (Distinguished Name) that the web server passes in $_SERVER['SSL_CLIENT_S_DN']. The fix for CVE-2026-45063 anchored that extraction to an RDN (Relative Distinguished Name) boundary: (?:^|[,/]) is not escape-aware.",
-    "requiredAction": "Upgrade symfony/security-http to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5w3m-mfwg-9f8r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118513"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-123125",
-    "cveID": "CVE-2026-123125",
-    "slug": "cve-2026-123125",
-    "vendor": "Composer",
-    "product": "symfony/symfony",
-    "name": "Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-184",
-    "ransomware": false,
-    "description": "Symfony\\Component\\Validator\\Constraints\\IpValidator decides the public, private and reserved classification for the Ip constraint's filtered modes solely from PHP's FILTER_FLAG_NO_PRIV_RANGE and FILTER_FLAG_NO_RES_RANGE flags, with no second check. Those flags are an incomplete basis for this purpose, in two ways. Whole ranges are covered by neither flag.",
-    "requiredAction": "Upgrade symfony/symfony to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4qpf-57w4-m3wc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123125"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-121971",
-    "cveID": "CVE-2026-121971",
-    "slug": "cve-2026-121971",
-    "vendor": "Composer",
-    "product": "symfony/http-client",
-    "name": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "ScopingHttpClient applies the options of a scope, such as auth_bearer, auth_basic, headers or local_cert, to the URLs that match that scope only. A relative URL is resolved against the base_uri of the default scope, and the options of that scope were merged before the URL was resolved.",
-    "requiredAction": "Upgrade symfony/http-client to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gq53-v8w2-gjhj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121971"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-122053",
-    "cveID": "CVE-2026-122053",
-    "slug": "cve-2026-122053",
-    "vendor": "Composer",
-    "product": "symfony/serializer",
-    "name": "Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-915",
-    "ransomware": false,
-    "description": "ObjectNormalizer::isAllowedAttribute() treats any attribute name containing . (and, from 6.4, [) as writable, and setAttributeValue() hands the name straight to PropertyAccessor::setValue(), which parses it as a property path and traverses into the nested object. A payload key such as customer.admin therefore writes to $order->customer->admin, bypassing the #[Ignore] metadata of the nested class.",
-    "requiredAction": "Upgrade symfony/serializer to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hqp2-7rr8-hf26"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122053"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-123339",
-    "cveID": "CVE-2026-123339",
-    "slug": "cve-2026-123339",
-    "vendor": "Composer",
-    "product": "symfony/http-kernel",
-    "name": "Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-348",
-    "ransomware": false,
-    "description": "When a page renders an inline fragment, with render() in Twig or with an ESI tag rendered inline because no gateway cache is used, SubRequestHandler adds 127.0.0.1 to the trusted proxies while the sub-request runs, with the trusted header set of the application, so that the internal sub-request is trusted.",
-    "requiredAction": "Upgrade symfony/http-kernel to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-wg5q-m2ww-f3c9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123339"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-123119",
-    "cveID": "CVE-2026-123119",
-    "slug": "cve-2026-123119",
-    "vendor": "Composer",
-    "product": "symfony/http-client",
-    "name": "Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-367",
-    "ransomware": false,
-    "description": "NoPrivateNetworkHttpClient resolves the host of each request and checks the IP before connecting. To make the decorated client connect to that same IP, it passes the IP with the resolve option. It also caches the IP of each host. But it passed the IP with resolve only when it resolved a host for the first time.",
-    "requiredAction": "Upgrade symfony/http-client to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c7hm-wqwp-f9v8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123119"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-58250",
-    "cveID": "CVE-2026-58250",
-    "slug": "cve-2026-58250",
-    "vendor": "Go",
-    "product": "nats-server (v2) · nats-io",
-    "name": "NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-476",
-    "ransomware": false,
-    "description": "NATS.io is a high performance open source pub-sub distributed communication technology, built for the cloud, on-premise, IoT and edge computing. The NATS Server supports leafnode connections between servers. An unauthenticated peer with network access to a leafnode listener with compression enabled could crash the server during the pre-authentication leafnode handshake.",
-    "requiredAction": "Upgrade nats-server (v2) · nats-io to version 2.11.17 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3g5q-cfh2-cq67"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58250"
       }
     ],
     "source": "GITHUB"

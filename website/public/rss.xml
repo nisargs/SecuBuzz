@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:45:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:46:11 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server</title>
+      <link>https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-f162cd54</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-f162cd54</guid>
+      <description><![CDATA[Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:36:14 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS</title>
+      <link>https://secubuzz.com/news/correction-cve-2026-141517-improper-resolution-of-dcd80674</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/correction-cve-2026-141517-improper-resolution-of-dcd80674</guid>
+      <description><![CDATA[Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Impacted versions: Refer to the article for the most up-to-date and complete information.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:10:40 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>New TZRat Android malware silently livestreams victims’ screens</title>
+      <link>https://secubuzz.com/news/new-tzrat-android-malware-silently-livestreams-vic-c0384997</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-tzrat-android-malware-silently-livestreams-vic-c0384997</guid>
+      <description><![CDATA[A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.]]></description>
+      <pubDate>Wed, 02 Dec 2026 20:57:23 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Satellite 6.17 Update Addresses Moderate Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-satellite-6-17-update-addresses-moderate-v-0a2dd451</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-satellite-6-17-update-addresses-moderate-v-0a2dd451</guid>
+      <description><![CDATA[Red Hat Satellite 6.17 received a security update addressing moderate-impact vulnerabilities exploitable via its web interface. The flaws involve insufficient input validation and authentication checks, permitting credentialed attackers to elevate privileges or alter configurations. Red Hat urges immediate installation of the latest Satellite 6.17 patch; no work-arounds exist, and administrators should confirm deployment across all nodes.]]></description>
+      <pubDate>Wed, 02 Dec 2026 20:55:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107043">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Citrix XenServer Vulnerabilities Updated with CVE-2026-119781, CVE-2026-119782, CVE-2026-137709</title>
+      <link>https://secubuzz.com/news/citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8</guid>
+      <description><![CDATA[Citrix XenServer 8.4 and 9 received patches for three CVE-identified vulnerabilities that could enable remote code execution through the management interface. The flaws involve improper handling of privileged API calls, letting authenticated users gain elevated privileges or run arbitrary commands. Citrix urges immediate application of the XenServer update; no work-arounds exist, and administrators should confirm patch deployment on all hosts.]]></description>
+      <pubDate>Wed, 02 Dec 2026 20:37:46 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Aurora Adaptive Threat Protection Now Generally Available</title>
       <link>https://secubuzz.com/news/aurora-adaptive-threat-protection-now-generally-av-3c307103</link>
@@ -24,15 +69,6 @@
       <pubDate>Wed, 02 Dec 2026 20:15:39 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33570">SANS Internet Storm Center</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server</title>
-      <link>https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-ed60530b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-ed60530b</guid>
-      <description><![CDATA[Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:54:41 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat PostgreSQL 12 Update Addresses Security Flaws</title>
@@ -113,6 +149,15 @@
       <description><![CDATA[An update for mstflint is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Wed, 02 Dec 2026 18:57:52 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106879">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106875: Important: curl security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106875-important-curl-security-update-d2b4e8aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106875-important-curl-security-update-d2b4e8aa</guid>
+      <description><![CDATA[An update for curl is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:54:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106875">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -411,51 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 13:11:38 GMT</pubDate>
       <source url="https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/">SecurityWeek</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>WhatsApp Blocks Logins on Outdated iPhones to Counter Malware Exploiting Legacy iOS</title>
-      <link>https://secubuzz.com/news/whatsapp-blocks-logins-on-outdated-iphones-to-coun-d599d574</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-blocks-logins-on-outdated-iphones-to-coun-d599d574</guid>
-      <description><![CDATA[WhatsApp has blocked logins on iPhones running outdated iOS versions to protect users from malware that exploits legacy operating systems. The malware, which targets unpatched iOS vulnerabilities, could compromise device security and data integrity if left unchecked. Users must update to the latest iOS release to regain WhatsApp access and prevent service disruption.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:06:44 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Novee infrastructure pentesting maps whether an attacker can reach your crown jewels</title>
-      <link>https://secubuzz.com/news/novee-infrastructure-pentesting-maps-whether-an-at-4e883016</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/novee-infrastructure-pentesting-maps-whether-an-at-4e883016</guid>
-      <description><![CDATA[Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:00:23 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Wiz Launches SaaS Security Graph</title>
-      <link>https://secubuzz.com/news/wiz-launches-saas-security-graph-ccc862eb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-launches-saas-security-graph-ccc862eb</guid>
-      <description><![CDATA[Wiz introduced a Security Graph that integrates SaaS platforms with cloud environments to expose cross-domain risk. The graph maps AI agents and sensitive data flows, enabling teams to identify toxic combinations between SaaS services and on-prem or cloud infrastructure. Adoption requires connecting SaaS accounts to Wiz, after which the platform automatically discovers and visualizes inter-service dependencies.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/introducing-wiz-for-saas-security">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data</title>
-      <link>https://secubuzz.com/news/openssl-4-1-1-addresses-security-flaws-that-could-d924d795</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openssl-4-1-1-addresses-security-flaws-that-could-d924d795</guid>
-      <description><![CDATA[The OpenSSL Project released OpenSSL 4.1.1 on December 1, 2026, with fixes for 16 listed vulnerabilities. The release notes list Moderate as the highest severity. Several flaws can make servers run out of memory or cause applications to crash.]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:47:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/openssl-4-1-1-addresses-security-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments</title>
-      <link>https://secubuzz.com/news/ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-006a5d5f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-006a5d5f</guid>
-      <description><![CDATA[Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra - two general-purpose large language models - solved the range in every completed run, while the older GPT-5.6 Sol failed every time.]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:31:17 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

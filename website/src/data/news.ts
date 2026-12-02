@@ -11,6 +11,109 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cve-2026-142134-uncontrolled-search-path-element-i-f162cd54",
+    "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
+    "summary": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/",
+    "publishedAt": "2026-12-02T21:36:14.000Z",
+    "cves": [
+      "CVE-2026-142134"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-142134-uncontrolled-search-path-element-i",
+      "article-f162cd54",
+      "f162cd54",
+      "cve-2026-142134-uncontrolled-search-path-element-i-48879c",
+      "cve-2026-142134-uncontrolled-search-path-element-in-the-work"
+    ]
+  },
+  {
+    "slug": "correction-cve-2026-141517-improper-resolution-of-dcd80674",
+    "title": "CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
+    "summary": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Impacted versions: Refer to the article for the most up-to-date and complete information.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/",
+    "publishedAt": "2026-12-02T21:10:40.000Z",
+    "cves": [
+      "CVE-2026-141517"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "correction-cve-2026-141517-improper-resolution-of",
+      "article-dcd80674",
+      "dcd80674",
+      "correction-cve-2026-141517-improper-resolution-of-2f4d2e",
+      "correction-cve-2026-141517-improper-resolution-of-path-equiv"
+    ]
+  },
+  {
+    "slug": "new-tzrat-android-malware-silently-livestreams-vic-c0384997",
+    "title": "New TZRat Android malware silently livestreams victims’ screens",
+    "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+    "publishedAt": "2026-12-02T20:57:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-tzrat-android-malware-silently-livestreams-vic",
+      "article-c0384997",
+      "c0384997",
+      "new-tzrat-android-malware-silently-livestreams-vic-9d1610",
+      "new-tzrat-android-malware-silently-livestreams-victims-scree"
+    ]
+  },
+  {
+    "slug": "red-hat-satellite-6-17-update-addresses-moderate-v-0a2dd451",
+    "title": "Red Hat Satellite 6.17 Update Addresses Moderate Vulnerabilities",
+    "summary": "Red Hat Satellite 6.17 received a security update addressing moderate-impact vulnerabilities exploitable via its web interface. The flaws involve insufficient input validation and authentication checks, permitting credentialed attackers to elevate privileges or alter configurations. Red Hat urges immediate installation of the latest Satellite 6.17 patch; no work-arounds exist, and administrators should confirm deployment across all nodes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107043",
+    "publishedAt": "2026-12-02T20:55:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-satellite-6-17-update-addresses-moderate-v",
+      "article-0a2dd451",
+      "0a2dd451",
+      "red-hat-satellite-6-17-update-addresses-moderate-v-2ee39c",
+      "red-hat-satellite-6-17-update-addresses-moderate-vulnerabili"
+    ]
+  },
+  {
+    "slug": "citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8",
+    "title": "Citrix XenServer Vulnerabilities Updated with CVE-2026-119781, CVE-2026-119782, CVE-2026-137709",
+    "summary": "Citrix XenServer 8.4 and 9 received patches for three CVE-identified vulnerabilities that could enable remote code execution through the management interface. The flaws involve improper handling of privileged API calls, letting authenticated users gain elevated privileges or run arbitrary commands. Citrix urges immediate application of the XenServer update; no work-arounds exist, and administrators should confirm patch deployment on all hosts.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
+    "publishedAt": "2026-12-02T20:37:46.000Z",
+    "cves": [
+      "CVE-2026-119781",
+      "CVE-2026-119782",
+      "CVE-2026-137709"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-xenserver-vulnerabilities-updated-with-cve",
+      "article-ecbe01a8",
+      "ecbe01a8",
+      "citrix-xenserver-vulnerabilities-updated-with-cve-32a704",
+      "citrix-xenserver-vulnerabilities-updated-with-cve-2026-11978"
+    ]
+  },
+  {
     "slug": "aurora-adaptive-threat-protection-now-generally-av-3c307103",
     "title": "Aurora Adaptive Threat Protection Now Generally Available",
     "summary": "Arctic Wolf releases Aurora Adaptive Threat Protection, an AI-driven platform that detects malicious intent and disrupts attacks mid-flight. The solution uses intent detection to identify and reverse threats before they reach endpoints, addressing the growing volume of daily exploits. The product is generally available; security teams should integrate it into existing detection pipelines and monitor for false positives.",
@@ -45,27 +148,6 @@ export const news: NewsBrief[] = [
       "article-edf5b3c5",
       "edf5b3c5",
       "ssh-bots-target-ai-agent-accounts-on-linux-servers-57dd82"
-    ]
-  },
-  {
-    "slug": "cve-2026-142134-uncontrolled-search-path-element-i-ed60530b",
-    "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
-    "summary": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/",
-    "publishedAt": "2026-12-02T19:54:41.000Z",
-    "cves": [
-      "CVE-2026-142134"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-142134-uncontrolled-search-path-element-i",
-      "article-ed60530b",
-      "ed60530b",
-      "cve-2026-142134-uncontrolled-search-path-element-i-4a3c74",
-      "cve-2026-142134-uncontrolled-search-path-element-in-the-work"
     ]
   },
   {
@@ -233,6 +315,24 @@ export const news: NewsBrief[] = [
       "2f650f8a",
       "rhsa-2026-106879-important-mstflint-security-updat-2ee347",
       "rhsa-2026-106879-important-mstflint-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106875-important-curl-security-update-d2b4e8aa",
+    "title": "RHSA-2026:106875: Important: curl security update",
+    "summary": "An update for curl is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106875",
+    "publishedAt": "2026-12-02T18:54:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106875-important-curl-security-update",
+      "article-d2b4e8aa",
+      "d2b4e8aa",
+      "rhsa-2026-106875-important-curl-security-update-2ee346"
     ]
   },
   {
@@ -9343,119 +9443,6 @@ export const news: NewsBrief[] = [
       "article-8aa0866b",
       "8aa0866b",
       "cisa-warns-of-agentic-offensive-frameworks-a4fd6a"
-    ]
-  },
-  {
-    "slug": "cisa-adds-two-known-exploited-vulnerabilities-to-c-3eaba64c",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-11-30T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-61500",
-      "CVE-2026-125160"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-two-known-exploited-vulnerabilities-to-c",
-      "article-3eaba64c",
-      "3eaba64c",
-      "cisa-adds-two-known-exploited-vulnerabilities-to-c-d5b455",
-      "cisa-adds-two-known-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "quantum-computing-poses-encryption-risks-56899b27",
-    "title": "Quantum Computing Poses Encryption Risks",
-    "summary": "The article discusses how quantum computing, while offering significant benefits, also presents notable risks to current encryption schemes. It highlights the potential for quantum algorithms to break widely used cryptographic primitives, threatening data confidentiality and integrity. Security professionals should evaluate quantum-resistant algorithms and plan for a post-quantum transition, ensuring future resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-    "publishedAt": "2026-11-30T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "quantum-computing-poses-encryption-risks",
-      "article-56899b27",
-      "56899b27",
-      "quantum-computing-poses-encryption-risks-6a24ea"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-python3-12-security-upd-796221dd",
-    "title": "Red Hat Releases Important Python3.12 Security Update",
-    "summary": "Red Hat issued an important security update for python3.12 on RHEL 10.0 Extended Update Support, addressing vulnerabilities that could allow code execution. The update patches several CVEs, each with a CVSS base score indicating high risk, with identifiers listed in the advisory references. Customers should apply the update immediately via the standard package manager to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104834",
-    "publishedAt": "2026-11-30T11:50:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-python3-12-security-upd",
-      "article-796221dd",
-      "796221dd",
-      "red-hat-releases-important-python3-12-security-upd-2ee25d",
-      "red-hat-releases-important-python3-12-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-qt6-qtbase-security-update-19cebec9",
-    "title": "Red Hat Releases qt6-qtbase Security Update",
-    "summary": "Red Hat released a security update for qt6-qtbase on RHEL 10.0 EUS, addressing multiple vulnerabilities. The advisory cites several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104810",
-    "publishedAt": "2026-11-30T11:44:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-qt6-qtbase-security-update",
-      "article-19cebec9",
-      "19cebec9",
-      "red-hat-releases-qt6-qtbase-security-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-qt5-qtbase-security-update-6da41d16",
-    "title": "Red Hat Issues qt5-qtbase Security Update",
-    "summary": "Red Hat issued a security update for qt5-qtbase on RHEL 8.4 EUS, addressing multiple vulnerabilities. The advisory references several CVE entries with high CVSS scores, indicating potential local privilege escalation or denial of service. Red Hat recommends applying the patch immediately; it is available in the EUS repository and contains the fixes.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104812",
-    "publishedAt": "2026-11-30T11:42:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-qt5-qtbase-security-update",
-      "article-6da41d16",
-      "6da41d16",
-      "red-hat-issues-qt5-qtbase-security-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-mysql-8-4-update-70d2f2ed",
-    "title": "Red Hat Releases Critical MySQL 8.4 Update",
-    "summary": "Red Hat issued a critical security update for the mysql:8.4 module on Enterprise Linux 9.8 Extended Update Support. The update fixes multiple high-severity vulnerabilities with CVSS scores of 9.0 or higher that could enable unauthenticated remote code execution or privilege escalation. Administrators should apply the RHSA-2026:104804 update immediately and verify that the mysql:8.4 package is upgraded to the patched version.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104804",
-    "publishedAt": "2026-11-30T11:29:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-mysql-8-4-update",
-      "article-70d2f2ed",
-      "70d2f2ed",
-      "red-hat-releases-critical-mysql-8-4-update-2ee25d"
     ]
   }
 ];
