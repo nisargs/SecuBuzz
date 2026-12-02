@@ -11,6 +11,78 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-frr10-security-patch-e6c6a672",
+    "title": "Red Hat Issues frr10 Security Patch",
+    "summary": "Red Hat released a security update for the frr10 routing daemon on RHEL9, fixing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL9 repositories; administrators should apply it immediately to mitigate exploitation risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106714",
+    "publishedAt": "2026-12-02T11:35:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-frr10-security-patch",
+      "article-e6c6a672",
+      "e6c6a672",
+      "red-hat-issues-frr10-security-patch-2ee342"
+    ]
+  },
+  {
+    "slug": "canada-confirms-125-000-documents-stolen-in-breach-fe870f0e",
+    "title": "Canada Confirms 125,000 Documents Stolen in Breach",
+    "summary": "The Canadian government confirmed a breach that compromised approximately 125,000 documents, according to Foreign Affairs Minister Anita Anand. The leak exposed sensitive policy files and internal communications, potentially revealing strategic information and undermining national security. Authorities are investigating the source, and affected agencies should review access controls and conduct forensic analysis to assess damage.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+    "publishedAt": "2026-12-02T11:33:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "canada-confirms-125-000-documents-stolen-in-breach",
+      "article-fe870f0e",
+      "fe870f0e",
+      "canada-confirms-125-000-documents-stolen-in-breach-eca1b3"
+    ]
+  },
+  {
+    "slug": "hpe-issues-patch-for-hardcoded-credentials-in-cop-609e22c8",
+    "title": "HPE Issues Patch for Hardcoded Credentials in COP",
+    "summary": "Hewlett Packard Enterprise released updates for its Networking Central On-Premises (COP) platform, addressing 21 vulnerabilities, including two maximum-severity hardcoded credential flaws. The hardcoded credentials could allow attackers to gain privileged access without authentication, posing a significant risk to network management infrastructure. Administrators should apply the available COP updates immediately and review credential management policies to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+    "publishedAt": "2026-12-02T11:31:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hpe-issues-patch-for-hardcoded-credentials-in-cop",
+      "article-609e22c8",
+      "609e22c8",
+      "hpe-issues-patch-for-hardcoded-credentials-in-cop-34a109"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-python3-security-patch-3c404751",
+    "title": "Red Hat Issues python3 Security Patch",
+    "summary": "Red Hat released a security update for the python3 interpreter on Red Hat Enterprise Linux 8, addressing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL8 repositories; administrators should apply it promptly to mitigate exploitation risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106698",
+    "publishedAt": "2026-12-02T11:23:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-python3-security-patch",
+      "article-3c404751",
+      "3c404751",
+      "red-hat-issues-python3-security-patch-2ee33f"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106705-important-libreoffice-security-up-ab3d53ee",
     "title": "RHSA-2026:106705: Important: libreoffice security update",
     "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -82,6 +154,44 @@ export const news: NewsBrief[] = [
       "article-fc753cd0",
       "fc753cd0",
       "us-startups-lured-by-fake-european-vcs-lose-crypto-7fc355"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106693-important-opentelemetry-collector-d0a66068",
+    "title": "RHSA-2026:106693: Important: opentelemetry-collector security update",
+    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106693",
+    "publishedAt": "2026-12-02T09:51:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106693-important-opentelemetry-collector",
+      "article-d0a66068",
+      "d0a66068",
+      "rhsa-2026-106693-important-opentelemetry-collector-2ee33f",
+      "rhsa-2026-106693-important-opentelemetry-collector-security-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106692-important-opentelemetry-collector-45d2fba0",
+    "title": "RHSA-2026:106692: Important: opentelemetry-collector security update",
+    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106692",
+    "publishedAt": "2026-12-02T09:50:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106692-important-opentelemetry-collector",
+      "article-45d2fba0",
+      "45d2fba0",
+      "rhsa-2026-106692-important-opentelemetry-collector-2ee33f",
+      "rhsa-2026-106692-important-opentelemetry-collector-security-"
     ]
   },
   {
@@ -9348,123 +9458,6 @@ export const news: NewsBrief[] = [
       "article-d65db2da",
       "d65db2da",
       "red-hat-releases-kernel-update-for-rhel-9-2ee240"
-    ]
-  },
-  {
-    "slug": "cacti-zero-day-enables-unauthenticated-remote-code-f8e9c0eb",
-    "title": "Cacti Zero-Day Enables Unauthenticated Remote Code Execution",
-    "summary": "A zero-day flaw in the Cacti network monitoring platform permits unauthenticated attackers to execute arbitrary commands on vulnerable servers. The vulnerability, publicly disclosed with a proof-of-concept exploit, lacks a CVE identifier but demonstrates full remote code execution without authentication. Administrators should upgrade to the latest Cacti release or apply the vendor-issued patch immediately to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-    "publishedAt": "2026-11-27T17:06:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cacti-zero-day-enables-unauthenticated-remote-code",
-      "article-f8e9c0eb",
-      "f8e9c0eb",
-      "cacti-zero-day-enables-unauthenticated-remote-code-5914df",
-      "cacti-zero-day-enables-unauthenticated-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "vietnam-group-targets-southeast-asian-military-for-2fabab7d",
-    "title": "Vietnam Group Targets Southeast Asian Military for Espionage",
-    "summary": "Vietnam-sponsored group WeaveLotus carried out five intrusions into Southeast Asian military and government entities to gather South China Sea defense data. SOCRadar links the attacks to credential theft and lateral movement, but no exfiltration or system compromise has been confirmed. Teams should monitor anomalous activity, enforce strict access controls, and apply timely security updates to mitigate espionage risks.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-    "publishedAt": "2026-11-27T16:36:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vietnam-group-targets-southeast-asian-military-for",
-      "article-2fabab7d",
-      "2fabab7d",
-      "vietnam-group-targets-southeast-asian-military-for-1adbac",
-      "vietnam-group-targets-southeast-asian-military-for-espionage"
-    ]
-  },
-  {
-    "slug": "matters-ai-secures-largest-indian-cyber-pre-series-e660a747",
-    "title": "Matters.AI Secures Largest Indian Cyber Pre-Series A",
-    "summary": "Matters.AI raised India’s largest cybersecurity pre-Series A round, merging four legacy tools into an autonomous AI platform that traces data lineage, analyzes intent, and remediates threats. It fuses data-loss-prevention, identity-access-management, and threat-intelligence engines for continuous monitoring and automated policy enforcement. Funding will accelerate development, expand market reach, and enhance AI-driven remediation for mid-market enterprises.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-    "publishedAt": "2026-11-27T15:27:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "matters-ai-secures-largest-indian-cyber-pre-series",
-      "article-e660a747",
-      "e660a747",
-      "matters-ai-secures-largest-indian-cyber-pre-series-6a19ed",
-      "matters-ai-secures-largest-indian-cyber-pre-series-a"
-    ]
-  },
-  {
-    "slug": "u-s-air-force-cloud-one-platform-breached-by-hacke-3a62d6c0",
-    "title": "U.S. Air Force Cloud One Platform Breached by Hackers, Exposing Classified Data",
-    "summary": "In early 2024, hackers breached the U.S. Air Force’s Cloud One platform, compromising classified military, personnel, and logistics data. The intrusion exploited unpatched vulnerabilities and misconfigurations uncovered during recent upgrade work, allowing unauthorized access to sensitive information. Air Force security teams are conducting a comprehensive audit, applying pending patches, tightening access controls, and monitoring for further anomalous activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-    "publishedAt": "2026-11-27T15:09:40.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/"
-      }
-    ],
-    "aliases": [
-      "u-s-air-force-cloud-one-platform-breached-by-hacke",
-      "article-3a62d6c0",
-      "3a62d6c0",
-      "u-s-air-force-cloud-one-platform-breached-by-hacke-1b6580",
-      "u-s-air-force-cloud-one-platform-breached-by-hackers-exposin"
-    ]
-  },
-  {
-    "slug": "unmanaged-vms-pose-hidden-security-risks-fe89f965",
-    "title": "Unmanaged VMs Pose Hidden Security Risks",
-    "summary": "Unmanaged virtual machines, often left unpatched with excessive permissions, create security blind spots across IT infrastructures. The flaw arises from incomplete lifecycle management, letting dormant VMs keep open ports and privileged accounts that attackers can exploit for lateral movement. Organizations should adopt centralized management, enforce strict access controls, and automate lifecycle to eliminate orphaned VMs and shrink the attack surface.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-    "publishedAt": "2026-11-27T15:00:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "unmanaged-vms-pose-hidden-security-risks",
-      "article-fe89f965",
-      "fe89f965",
-      "unmanaged-vms-pose-hidden-security-risks-64a8bc"
-    ]
-  },
-  {
-    "slug": "drupal-sites-hijacked-via-second-critical-flaw-2e4ce2bb",
-    "title": "Drupal Sites Hijacked via Second Critical Flaw",
-    "summary": "Attackers hijack Drupal sites by exploiting a second critical flaw that remains vulnerable after the first patch. The flaw allows remote code execution via malicious module injection, giving attackers full control of the CMS. Drupal released an emergency patch for the second flaw; administrators must apply it immediately and audit installed modules.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
-    "publishedAt": "2026-11-27T14:53:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-sites-hijacked-via-second-critical-flaw",
-      "article-2e4ce2bb",
-      "2e4ce2bb",
-      "drupal-sites-hijacked-via-second-critical-flaw-58f73f"
     ]
   }
 ];

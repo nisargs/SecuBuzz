@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:45:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:45:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues frr10 Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-issues-frr10-security-patch-e6c6a672</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-frr10-security-patch-e6c6a672</guid>
+      <description><![CDATA[Red Hat released a security update for the frr10 routing daemon on RHEL9, fixing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL9 repositories; administrators should apply it immediately to mitigate exploitation risk.]]></description>
+      <pubDate>Wed, 02 Dec 2026 11:35:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106714">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Canada Confirms 125,000 Documents Stolen in Breach</title>
+      <link>https://secubuzz.com/news/canada-confirms-125-000-documents-stolen-in-breach-fe870f0e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/canada-confirms-125-000-documents-stolen-in-breach-fe870f0e</guid>
+      <description><![CDATA[The Canadian government confirmed a breach that compromised approximately 125,000 documents, according to Foreign Affairs Minister Anita Anand. The leak exposed sensitive policy files and internal communications, potentially revealing strategic information and undermining national security. Authorities are investigating the source, and affected agencies should review access controls and conduct forensic analysis to assess damage.]]></description>
+      <pubDate>Wed, 02 Dec 2026 11:33:56 GMT</pubDate>
+      <source url="https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>HPE Issues Patch for Hardcoded Credentials in COP</title>
+      <link>https://secubuzz.com/news/hpe-issues-patch-for-hardcoded-credentials-in-cop-609e22c8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hpe-issues-patch-for-hardcoded-credentials-in-cop-609e22c8</guid>
+      <description><![CDATA[Hewlett Packard Enterprise released updates for its Networking Central On-Premises (COP) platform, addressing 21 vulnerabilities, including two maximum-severity hardcoded credential flaws. The hardcoded credentials could allow attackers to gain privileged access without authentication, posing a significant risk to network management infrastructure. Administrators should apply the available COP updates immediately and review credential management policies to mitigate potential exploitation.]]></description>
+      <pubDate>Wed, 02 Dec 2026 11:31:04 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues python3 Security Patch</title>
+      <link>https://secubuzz.com/news/red-hat-issues-python3-security-patch-3c404751</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-python3-security-patch-3c404751</guid>
+      <description><![CDATA[Red Hat released a security update for the python3 interpreter on Red Hat Enterprise Linux 8, addressing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL8 repositories; administrators should apply it promptly to mitigate exploitation risk.]]></description>
+      <pubDate>Wed, 02 Dec 2026 11:23:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106698">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:106705: Important: libreoffice security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-106705-important-libreoffice-security-up-ab3d53ee</link>
@@ -42,6 +78,24 @@
       <pubDate>Wed, 02 Dec 2026 09:56:51 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106693: Important: opentelemetry-collector security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106693-important-opentelemetry-collector-d0a66068</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106693-important-opentelemetry-collector-d0a66068</guid>
+      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 09:51:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106693">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106692: Important: opentelemetry-collector security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106692-important-opentelemetry-collector-45d2fba0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106692-important-opentelemetry-collector-45d2fba0</guid>
+      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 09:50:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106692">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:106691: Important: opentelemetry-collector security update</title>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 01 Dec 2026 21:53:57 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106335">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106334: Important: container-tools:rhel8 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106334-important-container-tools-rhel8-s-1f0f326c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106334-important-container-tools-rhel8-s-1f0f326c</guid>
-      <description><![CDATA[An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:50:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106334">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Container-Tools RHEL8 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-container-tools-rhel8-security-upda-fd20e9d1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-container-tools-rhel8-security-upda-fd20e9d1</guid>
-      <description><![CDATA[Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.6, addressing vulnerabilities that could affect container runtime security. The update cites multiple CVE identifiers with CVSS scores indicating moderate to high risk, though no active exploitation has been reported. Red Hat advises applying the patch immediately via standard RHEL update channels; no workarounds are available.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:47:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106333">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Accelerates Cyberattacks, Unit 42 Calls for Defenses</title>
-      <link>https://secubuzz.com/news/ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f</guid>
-      <description><![CDATA[Unit 42 highlighted that artificial intelligence is amplifying the speed and volume of cyberattacks worldwide. The trend enables attackers to launch automated, large-scale campaigns with minimal human oversight, increasing the likelihood of successful breaches across diverse sectors. Organizations are urged to adopt AI-powered defensive tools and autonomous containment strategies to mitigate the escalating threat landscape.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:45:59 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/black-october/">Unit 42</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Containernetworking-Plugins Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-containernetworking-plugins-securit-062afba8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-containernetworking-plugins-securit-062afba8</guid>
-      <description><![CDATA[Red Hat released a security update for the containernetworking-plugins package on RHEL 9.2, addressing vulnerabilities that could compromise network plugin integrity. The advisory references several CVE identifiers with CVSS scores indicating moderate to high risk, but no active exploitation has been observed. Red Hat recommends applying the update immediately via standard RHEL update channels; no workarounds are provided.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:45:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106337">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106330: Important: crun security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106330-important-crun-security-update-d82d2332</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106330-important-crun-security-update-d82d2332</guid>
-      <description><![CDATA[An update for crun is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:42:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106330">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106332: Important: container-tools:rhel8 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106332-important-container-tools-rhel8-s-18d20e1c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106332-important-container-tools-rhel8-s-18d20e1c</guid>
-      <description><![CDATA[An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:34:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106332">Red Hat Security Advisories</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
