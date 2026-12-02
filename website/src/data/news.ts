@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "whatsapp-alerts-iphone-users-to-website-based-hija-21b0ec36",
+    "title": "WhatsApp Alerts iPhone Users to Website-Based Hijack Risk",
+    "summary": "WhatsApp warned that iPhones on vulnerable iOS versions can be hijacked by visiting malicious websites, without downloading apps. The advisory reveals a flaw that permits remote code execution when a user loads a malicious page, creating a high-risk attack vector. WhatsApp urges users to update to the latest iOS and avoid untrusted sites to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/whatsapp-iphone-warning/",
+    "publishedAt": "2026-12-02T03:25:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-alerts-iphone-users-to-website-based-hija",
+      "article-21b0ec36",
+      "21b0ec36",
+      "whatsapp-alerts-iphone-users-to-website-based-hija-4912b1",
+      "whatsapp-alerts-iphone-users-to-website-based-hijack-risk"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-security-update-for-rhel-8-d0728ef7",
+    "title": "Red Hat Releases Kernel Security Update for RHEL 8.8",
+    "summary": "Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services, fixing multiple vulnerabilities. The update is rated Important, with CVSS base scores for each CVE listed in the references, indicating moderate to high risk. Red Hat urges users to apply the kernel patch promptly to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106423",
+    "publishedAt": "2026-12-02T02:20:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-security-update-for-rhel-8",
+      "article-d0728ef7",
+      "d0728ef7",
+      "red-hat-releases-kernel-security-update-for-rhel-8-2ee337",
+      "red-hat-releases-kernel-security-update-for-rhel-8-8"
+    ]
+  },
+  {
     "slug": "isc-stormcast-podcast-dec-2-a4e77804",
     "title": "ISC Stormcast Podcast - Dec 2",
     "summary": "The SANS Internet Storm Center released its weekly Stormcast podcast for Wednesday, December 2, 2026. The episode, available under a Creative Commons Attribution-Noncommercial 3.0 United States License, provides a briefing on recent cyber threat activity and trends. Listeners can access the recording via the ISC website, where the content is archived for public consumption.",
@@ -1467,6 +1505,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-gnome-remotedesktop-security-update-21f19b07",
+    "title": "Red Hat Issues gnome-RemoteDesktop Security Update",
+    "summary": "Red Hat released a security update for gnome-remote-desktop on RHEL 9.6 EUS to fix an important-impact vulnerability. The flaw is referenced by CVE identifiers in the advisory, with a CVSS base score indicating high severity. Security teams should apply the update immediately to mitigate potential exploitation of the remote desktop component.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106004",
+    "publishedAt": "2026-12-01T16:46:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gnome-remotedesktop-security-update",
+      "article-21f19b07",
+      "21f19b07",
+      "red-hat-issues-gnome-remotedesktop-security-update-2ee328"
+    ]
+  },
+  {
     "slug": "google-anthropic-discover-18-year-old-uefi-secure-72baf050",
     "title": "Google, Anthropic Discover 18-Year-Old UEFI Secure Boot Flaw",
     "summary": "An 18-year-old flaw in EDK II’s network-boot code, identified as CVE-2026-97631, was independently discovered by AI models at Google and Anthropic. The vulnerability permits a network-reachable attacker to execute code during pre-OS boot, bypassing Secure Boot protections and enabling arbitrary firmware-level compromise before the operating system loads. Affected firmware vendors should release updates; until then, disabling network boot mitigates risk.",
@@ -2266,6 +2322,24 @@ export const news: NewsBrief[] = [
       "article-f2d0f1c5",
       "f2d0f1c5",
       "red-hat-issues-oci-seccomp-bpf-hook-update-2ee2d5"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-qt6-qt5compat-security-update-c8c95555",
+    "title": "Red Hat Releases Qt6-Qt5compat Security Update",
+    "summary": "Red Hat released a security update for qt6-qt5compat on RHEL 10 to address a moderate-impact vulnerability. The flaw is referenced by CVE identifiers in the advisory, with a CVSS base score indicating moderate severity. Security teams should apply the update promptly to prevent potential exploitation of the affected component immediately.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105914",
+    "publishedAt": "2026-12-01T12:15:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-qt6-qt5compat-security-update",
+      "article-c8c95555",
+      "c8c95555",
+      "red-hat-releases-qt6-qt5compat-security-update-2ee2d5"
     ]
   },
   {
@@ -9373,81 +9447,6 @@ export const news: NewsBrief[] = [
       "fca927c0",
       "russian-crew-bypasses-defender-with-revised-malwar-6eb943",
       "russian-crew-bypasses-defender-with-revised-malware-build"
-    ]
-  },
-  {
-    "slug": "redops-breaches-southeast-asian-military-networks-8e43d2f7",
-    "title": "RedOps Breaches Southeast Asian Military Networks",
-    "summary": "RedOps, a cyber-espionage campaign, breached military, government, and legislative networks in Thailand and the Philippines, exfiltrating gigabytes of sensitive documents and credentials. The intrusion spanned August-September 2026, involved five confirmed breaches, and included reconnaissance against over 30 Indonesian government entities. Security teams should enforce strict network segmentation, monitor for lateral movement, and apply timely patches to mitigate further exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/military-and-government-networks/",
-    "publishedAt": "2026-11-27T06:35:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "redops-breaches-southeast-asian-military-networks",
-      "article-8e43d2f7",
-      "8e43d2f7",
-      "redops-breaches-southeast-asian-military-networks-2a4e6a"
-    ]
-  },
-  {
-    "slug": "sailpoint-research-highlights-identity-security-ga-7425fe0e",
-    "title": "SailPoint Research Highlights Identity Security Gaps in AI Agents",
-    "summary": "According to research by SailPoint, 79 percent of enterprises have deployed autonomous AI agents into production environments. The report indicates that only 2 percent of organizations have implemented identity security controls specifically designed for these automated systems. Security teams must establish governance, manage access privileges, and prevent operational disruptions as regulators demand accountability.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/",
-    "publishedAt": "2026-11-27T06:30:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sailpoint-research-highlights-identity-security-ga",
-      "article-7425fe0e",
-      "7425fe0e",
-      "sailpoint-research-highlights-identity-security-ga-ecaf35",
-      "sailpoint-research-highlights-identity-security-gaps-in-ai-a"
-    ]
-  },
-  {
-    "slug": "ai-agents-breach-swiss-critical-infrastructure-ope-4b40ae3a",
-    "title": "AI Agents Breach Swiss Critical Infrastructure Operators",
-    "summary": "Attackers using AI agents breached computer systems at Swiss organizations, including three critical infrastructure operators, marking incidents in the country. The intrusion leveraged automated threat actors, achieving unauthorized access in two operators without causing major disruptions, though details remain undisclosed. Swiss cybersecurity agency urges operators to review AI threat detection and enforce stricter access controls, but no patch is applicable.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-    "publishedAt": "2026-11-27T06:04:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-breach-swiss-critical-infrastructure-ope",
-      "article-4b40ae3a",
-      "4b40ae3a",
-      "ai-agents-breach-swiss-critical-infrastructure-ope-478acc",
-      "ai-agents-breach-swiss-critical-infrastructure-operators"
-    ]
-  },
-  {
-    "slug": "norton-integrates-scam-detection-tools-into-claude-5b7cc222",
-    "title": "Norton Integrates Scam Detection Tools into Claude AI Chatbot",
-    "summary": "Gen Digital introduced the Norton connector for the Claude AI chatbot to provide embedded scam detection capabilities. The integration allows users to submit suspicious emails, text messages, screenshots, and web links for automated analysis without requiring a Norton account. Defensive teams and end users can utilize the free connector to evaluate potential fraud indicators and security questions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/",
-    "publishedAt": "2026-11-27T06:00:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "norton-integrates-scam-detection-tools-into-claude",
-      "article-5b7cc222",
-      "5b7cc222",
-      "norton-integrates-scam-detection-tools-into-claude-51523c",
-      "norton-integrates-scam-detection-tools-into-claude-ai-chatbo"
     ]
   }
 ];
