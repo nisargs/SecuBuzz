@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-106699-moderate-clevis-security-update-3605c643",
+    "title": "RHSA-2026:106699: Moderate: clevis security update",
+    "summary": "An update for clevis is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106699",
+    "publishedAt": "2026-12-02T09:30:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106699-moderate-clevis-security-update",
+      "article-3605c643",
+      "3605c643",
+      "rhsa-2026-106699-moderate-clevis-security-update-2ee33f"
+    ]
+  },
+  {
+    "slug": "android-advanced-protection-adds-three-hour-pause-ef3ac2c8",
+    "title": "Android Advanced Protection Adds Three-Hour Pause",
+    "summary": "Google updated Android's Advanced Protection mode, adding a three-hour pause and managed-device support. The change allows the mode to be temporarily disabled, after which it automatically re-engages, and extends policy control to enterprise devices via Android Enterprise. The update is rolling out with the December Android 17 release; administrators can enable standard protections through Android Enterprise policies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/android-advanced-protection-features-update/",
+    "publishedAt": "2026-12-02T08:55:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-advanced-protection-adds-three-hour-pause",
+      "article-ef3ac2c8",
+      "ef3ac2c8",
+      "android-advanced-protection-adds-three-hour-pause-3cf0ae"
+    ]
+  },
+  {
+    "slug": "google-enhances-android-scam-protection-features-d9776e3e",
+    "title": "Google Enhances Android Scam Protection Features",
+    "summary": "Google announced new Android security and privacy enhancements to guard users against online scams, suspicious calls, and social engineering. The updates introduce advanced call-screening, scam-detection algorithms, and tighter privacy controls, aiming to reduce phishing and fraud attempts. These features roll out with the December Android 17 release and are available to all users via system updates.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+    "publishedAt": "2026-12-02T08:54:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-enhances-android-scam-protection-features",
+      "article-d9776e3e",
+      "d9776e3e",
+      "google-enhances-android-scam-protection-features-177b88"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106281-important-xfsprogs-security-updat-bcddc5c3",
+    "title": "RHSA-2026:106281: Important: xfsprogs security update",
+    "summary": "An update for xfsprogs is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106281",
+    "publishedAt": "2026-12-02T08:20:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106281-important-xfsprogs-security-updat",
+      "article-bcddc5c3",
+      "bcddc5c3",
+      "rhsa-2026-106281-important-xfsprogs-security-updat-2ee330",
+      "rhsa-2026-106281-important-xfsprogs-security-update"
+    ]
+  },
+  {
     "slug": "osaic-wealth-breach-exposes-3-3-million-records-23dffb94",
     "title": "Osaic Wealth Breach Exposes 3.3 Million Records",
     "summary": "A data breach at Osaic Wealth exposed personal data of 3.3 million individuals. Attackers accessed names, SSNs, account numbers, and other sensitive information, indicating a successful compromise of the company’s data storage systems. Osaic has notified affected customers and is conducting a forensic investigation while urging users to monitor accounts for suspicious activity.",
@@ -65,6 +138,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-106277-important-xfsprogs-security-updat-b3cee2ff",
+    "title": "RHSA-2026:106277: Important: xfsprogs security update",
+    "summary": "An update for xfsprogs is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106277",
+    "publishedAt": "2026-12-02T08:13:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106277-important-xfsprogs-security-updat",
+      "article-b3cee2ff",
+      "b3cee2ff",
+      "rhsa-2026-106277-important-xfsprogs-security-updat-2ee330",
+      "rhsa-2026-106277-important-xfsprogs-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106279-important-xfsprogs-security-updat-86ca6a83",
+    "title": "RHSA-2026:106279: Important: xfsprogs security update",
+    "summary": "An update for xfsprogs is now available for Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On and Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106279",
+    "publishedAt": "2026-12-02T08:13:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106279-important-xfsprogs-security-updat",
+      "article-86ca6a83",
+      "86ca6a83",
+      "rhsa-2026-106279-important-xfsprogs-security-updat-2ee330",
+      "rhsa-2026-106279-important-xfsprogs-security-update"
+    ]
+  },
+  {
     "slug": "rhsa-2026-105998-important-gimp-security-update-9889212b",
     "title": "RHSA-2026:105998: Important: gimp security update",
     "summary": "An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -98,6 +209,43 @@ export const news: NewsBrief[] = [
       "article-6777d65f",
       "6777d65f",
       "rhsa-2026-106289-important-gdb-security-update-2ee330"
+    ]
+  },
+  {
+    "slug": "openai-unveils-gpt-6-2-cyber-for-security-tasks-c9294529",
+    "title": "OpenAI Unveils GPT-6.2 Cyber for Security Tasks",
+    "summary": "OpenAI announced GPT-6.2 Cyber, a new model optimized for cybersecurity tasks, on December 1, 2026. The model claims improved performance and token efficiency over its predecessor, though OpenAI did not disclose benchmark scores or a release date. It is available to eligible Amazon Bedrock customers, with no public release date announced yet.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+    "publishedAt": "2026-12-02T07:24:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openai-unveils-gpt-6-2-cyber-for-security-tasks",
+      "article-c9294529",
+      "c9294529",
+      "openai-unveils-gpt-6-2-cyber-for-security-tasks-1b87d0"
+    ]
+  },
+  {
+    "slug": "node-js-24-23-0-blocks-network-access-control-bypa-75319020",
+    "title": "Node.js 24.23.0 Blocks Network Access-Control Bypass",
+    "summary": "The Node.js project released version 24.23.0, tightening network access checks in its Krypton LTS branch. The update changes net.BlockList handling so that connections lacking a peer address are rejected instead of allowed, mitigating potential access-control bypasses. Users should upgrade to 24.23.0 or later to enforce stricter connection validation and prevent unauthorized server access.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/node-js-24-23-0-strengthens-server-security/",
+    "publishedAt": "2026-12-02T07:19:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "node-js-24-23-0-blocks-network-access-control-bypa",
+      "article-75319020",
+      "75319020",
+      "node-js-24-23-0-blocks-network-access-control-bypa-17c4e9",
+      "node-js-24-23-0-blocks-network-access-control-bypass"
     ]
   },
   {
@@ -9319,146 +9467,6 @@ export const news: NewsBrief[] = [
       "article-d9a1938a",
       "d9a1938a",
       "fifa-systems-breached-personal-data-exposed-63d470"
-    ]
-  },
-  {
-    "slug": "sap-confirms-source-code-breach-incident-416d8256",
-    "title": "SAP Confirms Source Code Breach Incident",
-    "summary": "SAP confirmed a cybersecurity incident after reports that attackers accessed its software development infrastructure, potentially compromising source code. The breach involved unauthorized intrusion into development environments, raising concerns about intellectual property theft and future product integrity. SAP is investigating the incident, reviewing access controls, and will disclose further remediation steps once the scope is fully understood.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/sap-germany-cyberattack-github",
-    "publishedAt": "2026-11-27T13:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sap-confirms-source-code-breach-incident",
-      "article-416d8256",
-      "416d8256",
-      "sap-confirms-source-code-breach-incident-284d6d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-update-for-rhel-10-da4c3b22",
-    "title": "Red Hat Issues Critical Kernel Update for RHEL 10.2",
-    "summary": "Red Hat released a kernel update for RHEL 10.2 EUS addressing critical security issues. The update mitigates several vulnerabilities with CVSS scores, though specific CVE identifiers are not listed; the severity rating is classified as Critical by Product Security. Administrators should apply the kernel patch immediately to eliminate the exposed flaws and review the CVSS details linked in the advisory.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104044",
-    "publishedAt": "2026-11-27T13:09:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-update-for-rhel-10",
-      "article-da4c3b22",
-      "da4c3b22",
-      "red-hat-issues-critical-kernel-update-for-rhel-10-2ee23f",
-      "red-hat-issues-critical-kernel-update-for-rhel-10-2"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-mysql-8-4-security-update-a32a6b44",
-    "title": "Red Hat Issues Critical MySQL 8.4 Security Update",
-    "summary": "Red Hat released a critical security update for MySQL 8.4 on RHEL 10, fixing multiple vulnerabilities that could enable remote code execution. Each flaw carries a CVSS base score listed in the references, indicating high severity, though specific CVE identifiers are not disclosed. Security teams should apply the patch immediately; Red Hat provides detailed guidance in the advisory.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104048",
-    "publishedAt": "2026-11-27T12:52:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-mysql-8-4-security-update",
-      "article-a32a6b44",
-      "a32a6b44",
-      "red-hat-issues-critical-mysql-8-4-security-update-2ee23f"
-    ]
-  },
-  {
-    "slug": "sys010-malware-steals-meta-business-accounts-via-f-7f849f4b",
-    "title": "SYS010 Malware Steals Meta Business Accounts via Fake Ads",
-    "summary": "Fake Facebook ads distribute SYS010, an information stealer that targets Meta Business accounts and Gmail. The malware installs a wallpaper app that runs background code, forces browsers to install cookie-stealing extensions, and harvests session cookies and advertising data. Users should avoid suspicious ads, uninstall the wallpaper app, and update browsers to block malicious extensions.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/new-sys010-malware/",
-    "publishedAt": "2026-11-27T12:29:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sys010-malware-steals-meta-business-accounts-via-f",
-      "article-7f849f4b",
-      "7f849f4b",
-      "sys010-malware-steals-meta-business-accounts-via-f-354284",
-      "sys010-malware-steals-meta-business-accounts-via-fake-ads"
-    ]
-  },
-  {
-    "slug": "remus-stealer-chrome-extension-compromises-gmail-d-a8cd6948",
-    "title": "Remus Stealer Chrome Extension Compromises Gmail Data",
-    "summary": "Remus Stealer’s malicious Chrome extension infiltrated Gmail accounts, reading unread messages without requiring password theft. The extension exploits the browser’s permission model, accessing Gmail data after re-authentication or during an open session, enabling covert data exfiltration. Users should immediately remove the extension, revoke its permissions, and monitor account activity for unauthorized access to mitigate the threat.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension",
-    "publishedAt": "2026-11-27T12:09:14.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/"
-      }
-    ],
-    "aliases": [
-      "remus-stealer-chrome-extension-compromises-gmail-d",
-      "article-a8cd6948",
-      "a8cd6948",
-      "remus-stealer-chrome-extension-compromises-gmail-d-458a5b",
-      "remus-stealer-chrome-extension-compromises-gmail-data"
-    ]
-  },
-  {
-    "slug": "outages-at-major-firms-attributed-to-economic-fact-2af56320",
-    "title": "Outages at Major Firms Attributed to Economic Factors",
-    "summary": "Outages at Microsoft, FAA, banks, United Airlines, NSA network, and Apple were reported. Investigations found no coordinated cyberattack or malicious activity; the disruptions stemmed from unrelated economic or operational failures. No security patches or mitigations are required; organizations should review internal resilience and contingency planning to address such economic disruptions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-    "publishedAt": "2026-11-27T12:02:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "outages-at-major-firms-attributed-to-economic-fact",
-      "article-2af56320",
-      "2af56320",
-      "outages-at-major-firms-attributed-to-economic-fact-6a678e",
-      "outages-at-major-firms-attributed-to-economic-factors"
-    ]
-  },
-  {
-    "slug": "cisa-adds-three-exploited-vulnerabilities-to-catal-a6e3e1ce",
-    "title": "CISA Adds Three Exploited Vulnerabilities to Catalog",
-    "summary": "CISA added three vulnerabilities to KEV catalog: OSGeo GeoServer XML injection (CVE-2026-120705), OSGeo GeoServer incorrect authorization (CVE-2026-129243), and Drupal Core improper condition check (CVE-2026-136716). These flaws enable remote code execution or privilege escalation via malformed XML or unauthorized access, confirmed in the wild.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-120705",
-      "CVE-2026-129243",
-      "CVE-2026-136716"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-three-exploited-vulnerabilities-to-catal",
-      "article-a6e3e1ce",
-      "a6e3e1ce",
-      "cisa-adds-three-exploited-vulnerabilities-to-catal-64c76d",
-      "cisa-adds-three-exploited-vulnerabilities-to-catalog"
     ]
   }
 ];
