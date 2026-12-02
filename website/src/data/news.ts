@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-006a5d5f",
+    "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
+    "summary": "Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra - two general-purpose large language models - solved the range in every completed run, while the older GPT-5.6 Sol failed every time.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
+    "publishedAt": "2026-12-02T12:31:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u",
+      "article-006a5d5f",
+      "006a5d5f",
+      "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-6b81b9",
+      "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-urges-orgs-"
+    ]
+  },
+  {
+    "slug": "anaconda-vulnerability-remediation-tests-python-se-e003bfae",
+    "title": "Anaconda Vulnerability Remediation tests Python security fixes in customer environments",
+    "summary": "Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, including dependencies and non-Python code they contain. Combining expert human review with AI-powered automation, Anaconda delivers fixes tested against the customer’s own environment and compatibility requirements, so teams can close security gaps while keeping production workloads running.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/",
+    "publishedAt": "2026-12-02T12:17:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anaconda-vulnerability-remediation-tests-python-se",
+      "article-e003bfae",
+      "e003bfae",
+      "anaconda-vulnerability-remediation-tests-python-se-379831",
+      "anaconda-vulnerability-remediation-tests-python-security-fix"
+    ]
+  },
+  {
+    "slug": "quantum-protocol-for-verifying-caller-location-deed6b19",
+    "title": "Quantum Protocol for Verifying Caller Location",
+    "summary": "A new quantum protocol lets verifiers confirm a caller’s location by sending random bits and entangled photons. The method uses non-duplicable quantum data that can only be fully recovered when both entangled particles are measured, blocking phishing impersonations. Implementing the scheme requires quantum hardware and secure photon links; no public patch is needed, but organizations should assess infrastructure readiness.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+    "publishedAt": "2026-12-02T12:04:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "quantum-protocol-for-verifying-caller-location",
+      "article-deed6b19",
+      "deed6b19",
+      "quantum-protocol-for-verifying-caller-location-53618f"
+    ]
+  },
+  {
     "slug": "red-hat-issues-frr10-security-patch-e6c6a672",
     "title": "Red Hat Issues frr10 Security Patch",
     "summary": "Red Hat released a security update for the frr10 routing daemon on RHEL9, fixing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL9 repositories; administrators should apply it immediately to mitigate exploitation risk.",
@@ -65,6 +121,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "business-leaders-need-ai-security-questions-653b3692",
+    "title": "Business Leaders Need AI Security Questions",
+    "summary": "Business leaders often mandate AI tools without bottom-up input, creating gaps that shape security perceptions. The article highlights that HR, finance, legal, and business development teams must ask foundational security questions to mitigate risks associated with complex AI deployments. Organizations should integrate security reviews early in AI procurement and enforce cross-departmental oversight to prevent misaligned risk assessments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "publishedAt": "2026-12-02T11:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "business-leaders-need-ai-security-questions",
+      "article-653b3692",
+      "653b3692",
+      "business-leaders-need-ai-security-questions-6c04e3"
+    ]
+  },
+  {
     "slug": "red-hat-issues-python3-security-patch-3c404751",
     "title": "Red Hat Issues python3 Security Patch",
     "summary": "Red Hat released a security update for the python3 interpreter on Red Hat Enterprise Linux 8, addressing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL8 repositories; administrators should apply it promptly to mitigate exploitation risk.",
@@ -80,6 +154,42 @@ export const news: NewsBrief[] = [
       "article-3c404751",
       "3c404751",
       "red-hat-issues-python3-security-patch-2ee33f"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106710-moderate-clevis-security-update-b641a94b",
+    "title": "RHSA-2026:106710: Moderate: clevis security update",
+    "summary": "An update for clevis is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106710",
+    "publishedAt": "2026-12-02T11:02:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106710-moderate-clevis-security-update",
+      "article-b641a94b",
+      "b641a94b",
+      "rhsa-2026-106710-moderate-clevis-security-update-2ee342"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106715-important-frr-security-update-8c5ba95a",
+    "title": "RHSA-2026:106715: Important: frr security update",
+    "summary": "An update for frr is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106715",
+    "publishedAt": "2026-12-02T10:59:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106715-important-frr-security-update",
+      "article-8c5ba95a",
+      "8c5ba95a",
+      "rhsa-2026-106715-important-frr-security-update-2ee342"
     ]
   },
   {
@@ -139,6 +249,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-106696-important-opentelemetry-collector-4d6c3f60",
+    "title": "RHSA-2026:106696: Important: opentelemetry-collector security update",
+    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106696",
+    "publishedAt": "2026-12-02T10:11:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106696-important-opentelemetry-collector",
+      "article-4d6c3f60",
+      "4d6c3f60",
+      "rhsa-2026-106696-important-opentelemetry-collector-2ee33f",
+      "rhsa-2026-106696-important-opentelemetry-collector-security-"
+    ]
+  },
+  {
     "slug": "us-startups-lured-by-fake-european-vcs-lose-crypto-fc753cd0",
     "title": "US startups lured by fake European VCs, lose crypto",
     "summary": "Criminals posing as European venture capitalists target U.S. tech startups, luring them into months-long investment negotiations. The scheme culminates in the theft of cryptocurrency after signing nondisclosure agreements and other contractual documents. Startups should verify identities through independent channels, avoid sharing wallet details before due diligence, and employ email authentication protocols.",
@@ -154,6 +283,25 @@ export const news: NewsBrief[] = [
       "article-fc753cd0",
       "fc753cd0",
       "us-startups-lured-by-fake-european-vcs-lose-crypto-7fc355"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106695-important-opentelemetry-collector-0291a560",
+    "title": "RHSA-2026:106695: Important: opentelemetry-collector security update",
+    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106695",
+    "publishedAt": "2026-12-02T09:53:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106695-important-opentelemetry-collector",
+      "article-0291a560",
+      "0291a560",
+      "rhsa-2026-106695-important-opentelemetry-collector-2ee33f",
+      "rhsa-2026-106695-important-opentelemetry-collector-security-"
     ]
   },
   {
@@ -9288,176 +9436,6 @@ export const news: NewsBrief[] = [
       "3b4b663a",
       "q-dir-desktopok-utilities-compromise-deploys-pytho-1bb69b",
       "q-dir-desktopok-utilities-compromise-deploys-python-rat"
-    ]
-  },
-  {
-    "slug": "erlang-otp-cve-2026-124286-enables-tls-server-impe-1b822ddf",
-    "title": "Erlang/OTP CVE-2026-124286 Enables TLS Server Impersonation",
-    "summary": "A critical flaw in Erlang/OTP’s SSH implementation (CVE-2026-124286) allows attackers to impersonate TLS servers and intercept traffic. The vulnerability bypasses server-certificate validation during the TLS handshake, enabling unauthenticated man-in-the-middle attacks without credentials. Erlang/OTP released an urgent patch on November 24, 2026; update immediately or disable TLS-1.2 until the fix is applied.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
-    "publishedAt": "2026-11-28T10:09:43.000Z",
-    "cves": [
-      "CVE-2026-124286"
-    ],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
-      }
-    ],
-    "aliases": [
-      "erlang-otp-cve-2026-124286-enables-tls-server-impe",
-      "article-1b822ddf",
-      "1b822ddf",
-      "erlang-otp-cve-2026-124286-enables-tls-server-impe-5c58e2",
-      "erlang-otp-cve-2026-124286-enables-tls-server-impersonation"
-    ]
-  },
-  {
-    "slug": "kenya-ecitizen-data-leak-exposes-32-million-identi-facef1aa",
-    "title": "Kenya eCitizen Data Leak Exposes 32 Million Identities",
-    "summary": "Hackers accessed Kenya’s eCitizen identity platform and began publishing personal records on the dark web. The breach exploited an undisclosed weakness allowing unauthorized extraction of 32,128,394 Kenyan citizen records, exposing sensitive personal information to identity theft. Kenyan authorities have not confirmed a fix; security teams should enforce strict access controls, monitor for credential misuse, and apply any forthcoming platform updates.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/kenya-ecitizen-data-breach/",
-    "publishedAt": "2026-11-28T09:14:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kenya-ecitizen-data-leak-exposes-32-million-identi",
-      "article-facef1aa",
-      "facef1aa",
-      "kenya-ecitizen-data-leak-exposes-32-million-identi-7a8def",
-      "kenya-ecitizen-data-leak-exposes-32-million-identities"
-    ]
-  },
-  {
-    "slug": "qes-signature-exposes-905k-characters-in-gdpr-expo-17601eda",
-    "title": "QES Signature Exposes 905k Characters in GDPR Export",
-    "summary": "A Qualified Electronic Signature (QES) validated an 830-page GDPR Article 15 export, yet 1,044 black bars failed to conceal plaintext, exposing 905,672 characters. The export contains usernames and complaint texts for over 1,800 third parties, exposing a plaintext leak. Teams should audit QES workflows, enforce proper redaction before signing, and tighten access controls on exported documents to stop similar exposures.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
-    "publishedAt": "2026-11-28T08:18:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "qes-signature-exposes-905k-characters-in-gdpr-expo",
-      "article-17601eda",
-      "17601eda",
-      "qes-signature-exposes-905k-characters-in-gdpr-expo-59098e",
-      "qes-signature-exposes-905k-characters-in-gdpr-export"
-    ]
-  },
-  {
-    "slug": "telegram-alerts-iphone-users-to-safari-vulnerabili-6a284e36",
-    "title": "Telegram Alerts iPhone Users to Safari Vulnerability Exploit",
-    "summary": "Telegram warns iPhone users on older iOS that a vulnerability lets attackers compromise devices by visiting a malicious website. The flaw exploits Safari’s rendering engine, enabling remote code execution without user interaction, observed in the wild. Apple released an iOS patch; Telegram urges users to update iOS or install the app update to mitigate.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
-    "publishedAt": "2026-11-28T04:48:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "telegram-alerts-iphone-users-to-safari-vulnerabili",
-      "article-6a284e36",
-      "6a284e36",
-      "telegram-alerts-iphone-users-to-safari-vulnerabili-70ba4e",
-      "telegram-alerts-iphone-users-to-safari-vulnerability-exploit"
-    ]
-  },
-  {
-    "slug": "pcloud-pass-breach-exposes-emails-bypasses-2fa-0b9ff3e2",
-    "title": "pCloud Pass Breach Exposes Emails, Bypasses 2FA",
-    "summary": "pCloud Pass, a password manager, suffered a breach that exposed user emails and allowed attackers to bypass two-factor authentication. The attack exploited a flaw in the authentication flow, enabling credential reuse or session hijacking and risking account compromise. pCloud responded by notifying affected users, resetting compromised credentials, and strengthening security controls, while urging users to review activity and change passwords.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-    "publishedAt": "2026-11-27T19:26:04.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
-      },
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/"
-      }
-    ],
-    "aliases": [
-      "pcloud-pass-breach-exposes-emails-bypasses-2fa",
-      "article-0b9ff3e2",
-      "0b9ff3e2",
-      "pcloud-pass-breach-exposes-emails-bypasses-2fa-38434c"
-    ]
-  },
-  {
-    "slug": "boston-scientific-breach-exposes-personal-medical-76c8944f",
-    "title": "Boston Scientific Breach Exposes Personal Medical Data",
-    "summary": "A cyberattack compromised Boston Scientific’s systems, exposing personal and medical data of customers. The breach involved unauthorized access to protected health information, though the specific vulnerability remains undisclosed. Boston Scientific has notified affected individuals, is investigating the incident, and is strengthening defenses, including patch management and monitoring, to mitigate future risk.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-    "publishedAt": "2026-11-27T18:57:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "boston-scientific-breach-exposes-personal-medical",
-      "article-76c8944f",
-      "76c8944f",
-      "boston-scientific-breach-exposes-personal-medical-60cb15",
-      "boston-scientific-breach-exposes-personal-medical-data"
-    ]
-  },
-  {
-    "slug": "chromeos-lts-update-addresses-critical-vulnerabili-ff14cb1a",
-    "title": "ChromeOS LTS Update Addresses Critical Vulnerabilities",
-    "summary": "Google Chrome’s LTS-150 update for ChromeOS addresses multiple critical vulnerabilities affecting device authentication and media handling. The release patches CVE-2026-131023, a race condition in Core, CVE-2026-126921, a use-after-free in Accessibility, and CVE-2026-126892, an out-of-bounds read in Media, among other high-severity flaws. ChromeOS users should install the LTS-150 update immediately to eliminate the vulnerabilities and ensure device integrity.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/11/long-term-support-channel-update-for_01009121915.html",
-    "publishedAt": "2026-11-27T18:52:47.009Z",
-    "cves": [
-      "CVE-2026-131023",
-      "CVE-2026-126921",
-      "CVE-2026-126892"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromeos-lts-update-addresses-critical-vulnerabili",
-      "article-ff14cb1a",
-      "ff14cb1a",
-      "chromeos-lts-update-addresses-critical-vulnerabili-6b6d67",
-      "chromeos-lts-update-addresses-critical-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-update-for-rhel-9-d65db2da",
-    "title": "Red Hat Releases Kernel Update for RHEL 9",
-    "summary": "Red Hat released a kernel update for RHEL 9, fixing several security flaws that could enable privilege escalation or denial of service. The patch addresses multiple vulnerabilities, each with a CVSS base score in the CVE references, though no active exploitation has been reported. Apply the RHSA-2026:104088 package immediately to mitigate potential kernel exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104088",
-    "publishedAt": "2026-11-27T17:31:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-update-for-rhel-9",
-      "article-d65db2da",
-      "d65db2da",
-      "red-hat-releases-kernel-update-for-rhel-9-2ee240"
     ]
   }
 ];

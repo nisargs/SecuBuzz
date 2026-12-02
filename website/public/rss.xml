@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:45:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:47:11 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments</title>
+      <link>https://secubuzz.com/news/ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-006a5d5f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-006a5d5f</guid>
+      <description><![CDATA[Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra - two general-purpose large language models - solved the range in every completed run, while the older GPT-5.6 Sol failed every time.]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:31:17 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Anaconda Vulnerability Remediation tests Python security fixes in customer environments</title>
+      <link>https://secubuzz.com/news/anaconda-vulnerability-remediation-tests-python-se-e003bfae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anaconda-vulnerability-remediation-tests-python-se-e003bfae</guid>
+      <description><![CDATA[Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, including dependencies and non-Python code they contain. Combining expert human review with AI-powered automation, Anaconda delivers fixes tested against the customer’s own environment and compatibility requirements, so teams can close security gaps while keeping production workloads running.]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:17:37 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Quantum Protocol for Verifying Caller Location</title>
+      <link>https://secubuzz.com/news/quantum-protocol-for-verifying-caller-location-deed6b19</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quantum-protocol-for-verifying-caller-location-deed6b19</guid>
+      <description><![CDATA[A new quantum protocol lets verifiers confirm a caller’s location by sending random bits and entangled photons. The method uses non-duplicable quantum data that can only be fully recovered when both entangled particles are measured, blocking phishing impersonations. Implementing the scheme requires quantum hardware and secure photon links; no public patch is needed, but organizations should assess infrastructure readiness.]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:04:37 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Issues frr10 Security Patch</title>
       <link>https://secubuzz.com/news/red-hat-issues-frr10-security-patch-e6c6a672</link>
@@ -35,12 +62,39 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Business Leaders Need AI Security Questions</title>
+      <link>https://secubuzz.com/news/business-leaders-need-ai-security-questions-653b3692</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/business-leaders-need-ai-security-questions-653b3692</guid>
+      <description><![CDATA[Business leaders often mandate AI tools without bottom-up input, creating gaps that shape security perceptions. The article highlights that HR, finance, legal, and business development teams must ask foundational security questions to mitigate risks associated with complex AI deployments. Organizations should integrate security reviews early in AI procurement and enforce cross-departmental oversight to prevent misaligned risk assessments.]]></description>
+      <pubDate>Wed, 02 Dec 2026 11:30:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Issues python3 Security Patch</title>
       <link>https://secubuzz.com/news/red-hat-issues-python3-security-patch-3c404751</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-python3-security-patch-3c404751</guid>
       <description><![CDATA[Red Hat released a security update for the python3 interpreter on Red Hat Enterprise Linux 8, addressing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL8 repositories; administrators should apply it promptly to mitigate exploitation risk.]]></description>
       <pubDate>Wed, 02 Dec 2026 11:23:01 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106698">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106710: Moderate: clevis security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106710-moderate-clevis-security-update-b641a94b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106710-moderate-clevis-security-update-b641a94b</guid>
+      <description><![CDATA[An update for clevis is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 11:02:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106710">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106715: Important: frr security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106715-important-frr-security-update-8c5ba95a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106715-important-frr-security-update-8c5ba95a</guid>
+      <description><![CDATA[An update for frr is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 10:59:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106715">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -71,6 +125,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:106696: Important: opentelemetry-collector security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106696-important-opentelemetry-collector-4d6c3f60</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106696-important-opentelemetry-collector-4d6c3f60</guid>
+      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 10:11:47 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106696">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>US startups lured by fake European VCs, lose crypto</title>
       <link>https://secubuzz.com/news/us-startups-lured-by-fake-european-vcs-lose-crypto-fc753cd0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/us-startups-lured-by-fake-european-vcs-lose-crypto-fc753cd0</guid>
@@ -78,6 +141,15 @@
       <pubDate>Wed, 02 Dec 2026 09:56:51 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106695: Important: opentelemetry-collector security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106695-important-opentelemetry-collector-0291a560</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106695-important-opentelemetry-collector-0291a560</guid>
+      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 09:53:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106695">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:106693: Important: opentelemetry-collector security update</title>
@@ -383,78 +455,6 @@
       <description><![CDATA[Red Hat released a security update for containernetworking-plugins on Red Enterprise Linux 9.4 for SAP Solutions. The update addresses multiple vulnerabilities with CVSS base scores indicating important severity, as listed in the advisory references, though specific CVE identifiers are not disclosed. Systems should install the RHSA-2026-106336 update promptly to secure container networking components.]]></description>
       <pubDate>Wed, 02 Dec 2026 00:41:15 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106336">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106406: Moderate: rpm security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106406-moderate-rpm-security-update-9a51b0e4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106406-moderate-rpm-security-update-9a51b0e4</guid>
-      <description><![CDATA[An update for rpm is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 23:42:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106406">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>PPLhost PoC Enables EDR Bypass After Admin Compromise</title>
-      <link>https://secubuzz.com/news/pplhost-poc-enables-edr-bypass-after-admin-comprom-17fa13ca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pplhost-poc-enables-edr-bypass-after-admin-comprom-17fa13ca</guid>
-      <description><![CDATA[Unit 42 demonstrated PPLhost, a proof-of-concept that uses BYOVSDLL and custom service routines to bypass Windows Protected Process Light after admin compromise. The technique exploits a flaw in PPL’s enforcement of process isolation, allowing tampering with security monitoring components and evading detection. Security teams should harden PPL settings, restrict DLL loading, and monitor for service creation to mitigate this bypass.]]></description>
-      <pubDate>Tue, 01 Dec 2026 23:00:43 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/">Unit 42</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI-Assisted Attacks Target Linux Servers</title>
-      <link>https://secubuzz.com/news/ai-assisted-attacks-target-linux-servers-de43b1b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-assisted-attacks-target-linux-servers-de43b1b1</guid>
-      <description><![CDATA[AI-assisted attacks accelerated intrusions into Linux servers, exploiting automated reconnaissance and exploitation scripts. The framework leverages machine-learning models to identify vulnerable services and generate payloads, enabling attackers to bypass manual checks and increase attack speed. Defenders should monitor for anomalous scanning patterns, apply timely security updates, and deploy intrusion detection systems tuned to AI-generated signatures.]]></description>
-      <pubDate>Tue, 01 Dec 2026 22:34:57 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/">Microsoft Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Moderate rpm Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-4e26eea6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-4e26eea6</guid>
-      <description><![CDATA[Red Hat has issued a moderate security update for rpm affecting RHEL 8.8 Update Services for SAP Solutions and RHEL 8.8 Telecommunications Update Service. The update addresses multiple vulnerabilities with a CVSS base score listed in the CVE references, but no single CVE ID is highlighted. Security teams should apply the rpm update promptly to mitigate the identified weaknesses.]]></description>
-      <pubDate>Tue, 01 Dec 2026 22:11:44 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106340">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106339: Moderate: rpm security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106339-moderate-rpm-security-update-f983ec96</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106339-moderate-rpm-security-update-f983ec96</guid>
-      <description><![CDATA[An update for rpm is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
-      <pubDate>Tue, 01 Dec 2026 22:00:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106339">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Docker Sandboxes bug could leak AI API keys via malicious updates</title>
-      <link>https://secubuzz.com/news/docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-2a4d0499</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-2a4d0499</guid>
-      <description><![CDATA[A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. The vulnerability is tracked as CVE-2026-136998.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:59:05 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHEL 8.4 Receives RPM Security Update</title>
-      <link>https://secubuzz.com/news/rhel-8-4-receives-rpm-security-update-2e9a3f4f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhel-8-4-receives-rpm-security-update-2e9a3f4f</guid>
-      <description><![CDATA[Red Hat released a security update for the rpm package on RHEL 8.4 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple vulnerabilities, each with a CVSS base score available via referenced CVE links, and is rated moderate. Users should install the rpm update to maintain system integrity.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:56:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106338">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHEL 9.6 Receives Container Networking Update</title>
-      <link>https://secubuzz.com/news/rhel-9-6-receives-container-networking-update-c423f005</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhel-9-6-receives-container-networking-update-c423f005</guid>
-      <description><![CDATA[Red Hat released a security update for containernetworking-plugins on RHEL 9.6 Extended Update Support. The update addresses several vulnerabilities, each with a CVSS base score available via referenced CVE links, and is rated as Important. Users should apply the containernetworking-plugins update to ensure secure container networking operations in production environments.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:53:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106335">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
