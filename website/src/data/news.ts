@@ -11,6 +11,117 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-pentest-tool-breaches-isp-linux-servers-bea9aeab",
+    "title": "AI Pentest Tool Breaches ISP Linux Servers",
+    "summary": "Hackers employed the CyberStrikeAI penetration-testing framework to breach an ISP’s Linux servers and access subscriber records. The attackers planted PHP shells, enabling persistent footholds and facilitating exfiltration of sensitive customer data. Security teams should patch vulnerable services, enforce strict access controls, and conduct thorough forensic analysis to identify compromised accounts.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "publishedAt": "2026-12-02T19:30:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-pentest-tool-breaches-isp-linux-servers",
+      "article-bea9aeab",
+      "bea9aeab",
+      "ai-pentest-tool-breaches-isp-linux-servers-6b4d7e"
+    ]
+  },
+  {
+    "slug": "foxconn-breach-whitearmor-demands-15m-ransom-c882431f",
+    "title": "Foxconn Breach: WhiteArmor Demands $15M Ransom",
+    "summary": "Foxconn confirmed a security breach after WhiteArmor claimed to have stolen 55 GB of company data and demanded a $15 million ransom. The theft likely involved sensitive intellectual property and internal documents, exposing Foxconn to significant operational and reputational risk. Foxconn should conduct a full incident response, notify affected stakeholders, and apply security hardening to prevent future intrusions.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "publishedAt": "2026-12-02T19:28:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "foxconn-breach-whitearmor-demands-15m-ransom",
+      "article-c882431f",
+      "c882431f",
+      "foxconn-breach-whitearmor-demands-15m-ransom-133948"
+    ]
+  },
+  {
+    "slug": "agentic-penetration-frameworks-accelerate-internet-86c42850",
+    "title": "Agentic Penetration Frameworks Accelerate Internet-Facing Attacks",
+    "summary": "Arctic Wolf observed threat actors deploying agentic penetration testing frameworks to probe and exploit internet-facing applications, achieving rapid initial access. The frameworks enabled lateral movement within compromised environments and facilitated access to sensitive data, though the tactics mirrored established methods. Security teams should monitor for anomalous scanning patterns, enforce least privilege, and apply network segmentation to mitigate rapid agentic intrusion.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/",
+    "publishedAt": "2026-12-02T19:17:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "agentic-penetration-frameworks-accelerate-internet",
+      "article-86c42850",
+      "86c42850",
+      "agentic-penetration-frameworks-accelerate-internet-1dee89",
+      "agentic-penetration-frameworks-accelerate-internet-facing-at"
+    ]
+  },
+  {
+    "slug": "nso-group-had-full-access-to-data-collected-throug-79fd1ee1",
+    "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+    "summary": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/spyware-pegasus-poland-israel",
+    "publishedAt": "2026-12-02T19:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nso-group-had-full-access-to-data-collected-throug",
+      "article-79fd1ee1",
+      "79fd1ee1",
+      "nso-group-had-full-access-to-data-collected-throug-2ae035",
+      "nso-group-had-full-access-to-data-collected-through-spyware-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106877-important-mstflint-security-updat-858ffe06",
+    "title": "RHSA-2026:106877: Important: mstflint security update",
+    "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106877",
+    "publishedAt": "2026-12-02T19:09:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106877-important-mstflint-security-updat",
+      "article-858ffe06",
+      "858ffe06",
+      "rhsa-2026-106877-important-mstflint-security-updat-2ee346",
+      "rhsa-2026-106877-important-mstflint-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-kernel-security-update-7d746af6",
+    "title": "Red Hat Releases Critical Kernel Security Update",
+    "summary": "Red Hat issued a kernel security update for Enterprise Linux 7 Extended Lifecycle Support, addressing critical vulnerabilities. The advisory references multiple CVE entries with high CVSS scores, indicating potential unauthenticated remote code execution risks. Administrators should apply the update immediately, verify kernel integrity, and monitor for anomalous activity to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107000",
+    "publishedAt": "2026-12-02T19:00:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-security-update",
+      "article-7d746af6",
+      "7d746af6",
+      "red-hat-releases-critical-kernel-security-update-2ee39c"
+    ]
+  },
+  {
     "slug": "red-enterprise-linux-7-kernel-rt-update-released-03fb05c7",
     "title": "Red Enterprise Linux 7 Kernel-rt Update Released",
     "summary": "Red Enterprise Linux 7 Extended Lifecycle Support users receive a kernel-rt security update addressing a critical flaw. The vulnerability, though unnamed, is classified by Red Hat Product Security as having a high-risk impact, with CVSS scores available via the referenced CVE links. Administrators should apply the kernel-rt update immediately to mitigate the risk, as no workaround is provided.",
@@ -47,6 +158,24 @@ export const news: NewsBrief[] = [
       "article-be312fb4",
       "be312fb4",
       "veeam-vulnerabilities-exploited-in-wild-36c7f8"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106934-important-curl-security-update-0e09e8da",
+    "title": "RHSA-2026:106934: Important: curl security update",
+    "summary": "An update for curl is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106934",
+    "publishedAt": "2026-12-02T18:13:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106934-important-curl-security-update",
+      "article-0e09e8da",
+      "0e09e8da",
+      "rhsa-2026-106934-important-curl-security-update-2ee34a"
     ]
   },
   {
@@ -7987,24 +8116,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-releases-critical-kernel-security-update-b99d869c",
-    "title": "Red Hat Releases Critical Kernel Security Update",
-    "summary": "Red Hat issued a kernel security update for RHEL 9.8 Extended Update Support, addressing multiple critical vulnerabilities. The update carries a CVSS base score of 9.0-10.0 for each CVE referenced, indicating high exploitability and potential for remote code execution. Red Hat recommends applying the patch immediately and reviewing affected kernel modules; no work-around is available until the update is installed.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104951",
-    "publishedAt": "2026-11-30T16:23:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-security-update",
-      "article-b99d869c",
-      "b99d869c",
-      "red-hat-releases-critical-kernel-security-update-2ee261"
-    ]
-  },
-  {
     "slug": "usn-9222-1-rsync-vulnerabilities-871cb067",
     "title": "USN-9222-1: rsync vulnerabilities",
     "summary": "An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.",
@@ -9317,133 +9428,6 @@ export const news: NewsBrief[] = [
       "article-85923d40",
       "85923d40",
       "red-hat-issues-tomcat-security-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "jagex-confirms-user-data-breach-resets-tokens-bf784c2d",
-    "title": "Jagex Confirms User Data Breach, Resets Tokens",
-    "summary": "Jagex recently confirmed attackers accessed user data, including email addresses, hashed passwords, and authenticator tokens for RuneScape titles. No game or payment data was exposed, but compromised credentials could enable credential stuffing or MFA bypass. Jagex reset authentication tokens and urged users to change passwords; no vendor patch is needed.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
-    "publishedAt": "2026-11-30T10:58:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "jagex-confirms-user-data-breach-resets-tokens",
-      "article-bf784c2d",
-      "bf784c2d",
-      "jagex-confirms-user-data-breach-resets-tokens-7ff8a2"
-    ]
-  },
-  {
-    "slug": "linux-kernel-updates-bug-reporting-guidelines-7f809f08",
-    "title": "Linux Kernel Updates Bug Reporting Guidelines",
-    "summary": "Linus Torvalds merged an update to the Linux kernel’s security bug-reporting guide ahead of Linux 7.4-rc5, redefining report submission and follow-up. The revision consolidates inconsistent instructions, clarifying AI-discovered bug handling and public fix procedures, but introduces no new flaw. The guide is now part of the kernel source; developers should reference it when reporting vulnerabilities to maintain consistency.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
-    "publishedAt": "2026-11-30T10:57:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-updates-bug-reporting-guidelines",
-      "article-7f809f08",
-      "7f809f08",
-      "linux-kernel-updates-bug-reporting-guidelines-186229"
-    ]
-  },
-  {
-    "slug": "rubygems-regex-injection-enables-authenticated-rce-4496fa67",
-    "title": "RubyGems Regex Injection Enables Authenticated RCE",
-    "summary": "RubyGems.org flaw let any push-capable API key inject attacker-controlled regexes into gem metadata, enabling code execution on the registry. The flaw chains regex injection with a memory-corruption bug in Ruby’s regexp compiler, yielding unauthenticated remote code execution in local tests. RubyGems patched regex handling and compiler; users should apply the fix immediately to stop exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-    "publishedAt": "2026-11-30T10:43:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rubygems-regex-injection-enables-authenticated-rce",
-      "article-4496fa67",
-      "4496fa67",
-      "rubygems-regex-injection-enables-authenticated-rce-65cc06"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-sqlite-on-rhel-8-6-9db381ee",
-    "title": "Red Hat Updates SQLite on RHEL 8.6",
-    "summary": "Red Hat released a security update for SQLite on RHEL 8.6 Mission Critical and Extended Update Support, fixing a critical flaw. The advisory cites CVSS scores via CVE links, but no CVE ID or exploit is disclosed, indicating the flaw is unexploited. Apply the RHEL 8.6 update immediately to mitigate the vulnerability and review Red Hat’s guidance for configuration changes.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104807",
-    "publishedAt": "2026-11-30T10:27:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-sqlite-on-rhel-8-6",
-      "article-9db381ee",
-      "9db381ee",
-      "red-hat-updates-sqlite-on-rhel-8-6-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-httpd-security-patch-28678ceb",
-    "title": "Red Hat Issues httpd Security Patch",
-    "summary": "A vulnerability in httpd on Red Hat Enterprise Linux 6 Extended Lifecycle Support has triggered a security update. The flaw, referenced by linked CVE entries, permits remote code execution through crafted HTTP requests, posing a significant threat to web services. Red Hat advises installing the RHSA-2026:104806 patch or updating httpd to the latest version to eliminate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104806",
-    "publishedAt": "2026-11-30T10:20:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-httpd-security-patch",
-      "article-28678ceb",
-      "28678ceb",
-      "red-hat-issues-httpd-security-patch-2ee25d"
-    ]
-  },
-  {
-    "slug": "runescape-dev-announces-breach-advises-password-ch-c7286e96",
-    "title": "RuneScape Dev Announces Breach, Advises Password Change",
-    "summary": "Jagex disclosed that attackers breached its systems and stole player data for RuneScape and Old School RuneScape. The compromised data includes email addresses, hashed passwords, and authenticator token information, potentially enabling credential stuffing or MFA bypass. Jagex has reset authentication tokens and urged players to change passwords; no vendor patch is required.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-    "publishedAt": "2026-11-30T10:10:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "runescape-dev-announces-breach-advises-password-ch",
-      "article-c7286e96",
-      "c7286e96",
-      "runescape-dev-announces-breach-advises-password-ch-47f2c2",
-      "runescape-dev-announces-breach-advises-password-change"
-    ]
-  },
-  {
-    "slug": "boston-scientific-breach-exposes-177k-users-948568b9",
-    "title": "Boston Scientific Breach Exposes 177K Users",
-    "summary": "A voice-phishing attack on Boston Scientific on May 12 exposed 177,000 individuals' personal data. The breach resulted from attackers successfully tricking employees into revealing credentials, enabling unauthorized access to sensitive records. Boston Scientific urged affected customers to monitor accounts, change passwords, review security practices, and seek assistance from cybersecurity experts while investigating the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-    "publishedAt": "2026-11-30T10:02:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "boston-scientific-breach-exposes-177k-users",
-      "article-948568b9",
-      "948568b9",
-      "boston-scientific-breach-exposes-177k-users-2a9b8d"
     ]
   }
 ];
