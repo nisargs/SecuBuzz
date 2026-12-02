@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:02:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:44:23 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Osaic Wealth Breach Exposes 3.3 Million Personal Records</title>
+      <link>https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-personal-r-d51cd60c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-personal-r-d51cd60c</guid>
+      <description><![CDATA[A data breach at Osaic Wealth exposed sensitive personal information of 3.3 million customers. The breach resulted from unauthorized access to the broker-dealer’s customer database, compromising names, addresses, SSNs, and account details, though no financial data was reported. Osaic Wealth notified affected clients, advised monitoring, and is working with security teams to investigate the intrusion and strengthen access controls.]]></description>
+      <pubDate>Wed, 02 Dec 2026 22:32:39 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Hugging Face Removes 3,500 Pages of Fake Game Cheats</title>
+      <link>https://secubuzz.com/news/hugging-face-removes-3-500-pages-of-fake-game-chea-49418da7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hugging-face-removes-3-500-pages-of-fake-game-chea-49418da7</guid>
+      <description><![CDATA[Hugging Face removed 3,500 pages that distributed fake game cheat tools. The pages contained links that redirected users to download information-stealing malware masquerading as game cheats, compromising personal data of unsuspecting gamers. The platform has purged the malicious content, issued a warning to users, and is monitoring for similar phishing attempts.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:57:23 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server</title>
       <link>https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-f162cd54</link>
@@ -98,6 +116,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Advisory for Multiple Product Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-b65d6819</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-b65d6819</guid>
+      <description><![CDATA[Red Hat released advisory AV26-1214 detailing vulnerabilities across Keycloak, RHEL, OpenShift, and hardened images. The flaws affect all versions of the listed products, potentially allowing attackers to gain unauthorized access or elevate privileges, though no public exploit has been reported. Administrators should review the advisory, apply available patches, and update affected systems promptly to mitigate risk.]]></description>
+      <pubDate>Wed, 02 Dec 2026 19:47:18 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>WatchGuard POP3 Parser Buffer Overflow Enables RCE</title>
       <link>https://secubuzz.com/news/watchguard-pop3-parser-buffer-overflow-enables-rce-92367230</link>
       <guid isPermaLink="true">https://secubuzz.com/news/watchguard-pop3-parser-buffer-overflow-enables-rce-92367230</guid>
@@ -105,6 +132,24 @@
       <pubDate>Wed, 02 Dec 2026 19:42:36 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:107020: Critical: Automation Dashboard Release 0.12</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107020-critical-automation-dashboard-rel-125f5fea</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107020-critical-automation-dashboard-rel-125f5fea</guid>
+      <description><![CDATA[Updated Ansible Automation Platform Automation Dashboard container images are now available in the Red Hat container registry. This release includes a security update for Ansible Automation Platform Automation Dashboard.]]></description>
+      <pubDate>Wed, 02 Dec 2026 19:36:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107020">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Critical Update for redhat-pki</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-update-for-redhat-pki-d674bbeb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-update-for-redhat-pki-d674bbeb</guid>
+      <description><![CDATA[Red Hat released a critical update for redhat-pki in the Certificate System 11.0 on RHEL 10. The patch fixes vulnerabilities that could let attackers compromise certificate issuance, with CVSS scores indicating high impact, though no public exploit is documented. Administrators should apply the update immediately and verify the certificate system runs the patched version to mitigate risk.]]></description>
+      <pubDate>Wed, 02 Dec 2026 19:35:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107019">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>AI Pentest Tool Breaches ISP Linux Servers</title>
@@ -176,6 +221,15 @@
       <description><![CDATA[Red Hat issued a kernel security update for Enterprise Linux 7 Extended Lifecycle Support, addressing critical vulnerabilities. The advisory references multiple CVE entries with high CVSS scores, indicating potential unauthenticated remote code execution risks. Administrators should apply the update immediately, verify kernel integrity, and monitor for anomalous activity to mitigate exploitation.]]></description>
       <pubDate>Wed, 02 Dec 2026 19:00:47 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107000">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases haproxy Update for RHEL 9.8 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-releases-haproxy-update-for-rhel-9-8-eus-886e0ea0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-haproxy-update-for-rhel-9-8-eus-886e0ea0</guid>
+      <description><![CDATA[A haproxy update for RHEL 9.8 EUS fixes vulnerabilities that could enable remote code execution or privilege escalation. Red Hat rates the update as Important and lists CVSS scores for each flaw via CVE links, indicating high exploitability. The patch is available through standard RHEL update channels; administrators should apply it promptly to mitigate the risks.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:58:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106834">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -402,60 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 14:57:04 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click</title>
-      <link>https://secubuzz.com/news/mcp-oauth-flaws-could-let-hackers-hijack-ai-connec-df4c2fe4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mcp-oauth-flaws-could-let-hackers-hijack-ai-connec-df4c2fe4</guid>
-      <description><![CDATA[Security flaws in three major online services could have let attackers gain access to AI-connected accounts after a signed-in user clicked a single malicious link. The findings cover a cloud collaboration platform, a social network’s advertising tools, and an online payments provider’s merchant tools.]]></description>
-      <pubDate>Wed, 02 Dec 2026 14:52:59 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/mcp-oauth-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9415-1: GPGME vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9415-1-gpgme-vulnerability-457c246e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9415-1-gpgme-vulnerability-457c246e</guid>
-      <description><![CDATA[Johan Carlsson discovered that GPGME incorrectly handled memory reallocation when reading status and colon-delimited lines. An attacker could possibly use this issue to cause applications using GPGME to crash, resulting in a denial of service, or execute arbitrary code.]]></description>
-      <pubDate>Wed, 02 Dec 2026 14:44:18 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9415-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Gemini CLI Vulnerability Enables Remote Command Execution</title>
-      <link>https://secubuzz.com/news/google-gemini-cli-vulnerability-enables-remote-com-4e3582a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-gemini-cli-vulnerability-enables-remote-com-4e3582a6</guid>
-      <description><![CDATA[A critical flaw in Google Gemini CLI’s legacy GitHub Actions workflows lets unauthenticated attackers run arbitrary commands and read files via crafted issue text. Tracked as CVE-2026-85259, the vulnerability bypasses validation in the run-gemini-cli action, enabling remote code execution without login.]]></description>
-      <pubDate>Wed, 02 Dec 2026 14:34:46 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/gemini-cli-security-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>UK Institute Finds AI Models Solve Cyber Challenges</title>
-      <link>https://secubuzz.com/news/uk-institute-finds-ai-models-solve-cyber-challenge-8b1dda10</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-institute-finds-ai-models-solve-cyber-challenge-8b1dda10</guid>
-      <description><![CDATA[Britain’s AI Security Institute evaluated OpenAI's GPT-6 Astra and GPT-6.2 Astra models within its cyber range. Both models successfully solved the challenge in every completed run, indicating increased capability of AI in adversarial scenarios. The findings suggest that AI systems can now consistently navigate complex security exercises, raising concerns for defensive preparedness.]]></description>
-      <pubDate>Wed, 02 Dec 2026 14:02:00 GMT</pubDate>
-      <source url="https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Varlock Joins Cloudflare to Secure Environment Variables</title>
-      <link>https://secubuzz.com/news/varlock-joins-cloudflare-to-secure-environment-var-986cb7f8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/varlock-joins-cloudflare-to-secure-environment-var-986cb7f8</guid>
-      <description><![CDATA[Varlock has joined Cloudflare to introduce structured schema validation and security guardrails for environment variables. The collaboration aims to develop open standards that protect secrets across local development, production, and AI workflows. Organizations should adopt Varlock’s validation tools to enforce consistent secret handling and reduce exposure risks across all environments.]]></description>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/varlock-joins-cloudflare/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome 158 Patches 229 Vulnerabilities, 14 Critical</title>
-      <link>https://secubuzz.com/news/chrome-158-patches-229-vulnerabilities-14-critical-65225e34</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-158-patches-229-vulnerabilities-14-critical-65225e34</guid>
-      <description><![CDATA[Google Chrome version 158 addresses 229 vulnerabilities, fixing 101 use-after-free bugs, including 14 rated critical. The update mitigates remote code execution and privilege escalation risks that could arise from these memory-corruption flaws. Security teams should apply the patch immediately to eliminate the exposed vulnerabilities and protect user data in enterprise environments.]]></description>
-      <pubDate>Wed, 02 Dec 2026 13:59:24 GMT</pubDate>
-      <source url="https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/">SecurityWeek</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

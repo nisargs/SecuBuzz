@@ -2,6 +2,137 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-135391",
+    "cveID": "CVE-2026-135391",
+    "slug": "cve-2026-135391",
+    "vendor": "Go",
+    "product": "dtls (v3) · pion",
+    "name": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Pion DTLS did not limit the size of RSA public keys in peer certificates before performing signature verification. A remote peer could provide a certificate containing an unusually large RSA modulus and trigger expensive cryptographic operations, causing excessive CPU consumption. Discovered by Anthropic's OSS Scanner, tracking ID 3X1BUF5Y.",
+    "requiredAction": "Upgrade dtls (v3) · pion to version 3.1.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jp25-wc3w-p9xp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135391"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-64671",
+    "cveID": "CVE-2026-64671",
+    "slug": "cve-2026-64671",
+    "vendor": "npm",
+    "product": "@waline/client",
+    "name": "Waline: UserList stored XSS via unescaped commenter fields",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "The @waline/client UserList widget builds its DOM by concatenating server-returned commenter fields directly into root.innerHTML with no HTML escaping. The commenter nick and link are stored and returned verbatim by the server (only the comment body is sanitized), and the link field is never sent to the spam filter.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64671"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-vf52-ppm4-c35w",
+    "cveID": "GHSA-vf52-ppm4-c35w",
+    "slug": "ghsa-vf52-ppm4-c35w",
+    "vendor": "Go",
+    "product": "go.opentelemetry.io/collector/config/confighttp",
+    "name": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-789",
+    "ransomware": false,
+    "description": "The OTLP/HTTP and OTLP/gRPC receive paths decode zstd-compressed requests without limiting the decoder's history window. A sender declares that window in a single header byte, and the decoder allocates it before producing any output. A tiny (about 10-byte) request can therefore make the collector allocate about 0.5 GiB of memory. Repeated requests can exhaust memory and crash the collector.",
+    "requiredAction": "Upgrade go.opentelemetry.io/collector/config/confighttp to version 1.71.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vf52-ppm4-c35w"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142550",
+    "cveID": "CVE-2026-142550",
+    "slug": "cve-2026-142550",
+    "vendor": "Swift",
+    "product": "jwt-kit · vapor",
+    "name": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-681",
+    "ransomware": false,
+    "description": "JWTKit can crash while parsing a JWT header containing an extremely large integer value. When decoding header fields, the library parses JSON numbers as Double and converts integral values to Int without checking whether the value fits into the valid Int range. A header containing a value such as 1e300 causes a Swift runtime trap.",
+    "requiredAction": "Upgrade jwt-kit · vapor to version 5.8.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hfm2-66rr-3mcf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142550"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142549",
+    "cveID": "CVE-2026-142549",
+    "slug": "cve-2026-142549",
+    "vendor": "Swift",
+    "product": "jwt-kit · vapor",
+    "name": "JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 4.9,
+    "severity": "Medium",
+    "cwe": "CWE-345",
+    "ransomware": false,
+    "description": "X5CVerifier.verifyJWS() decodes ValidationTimePayload.signedDate before verifying the JWS signature and uses it as fixedExpiryValidationTime during X.509 certificate validation. Since signedDate originates from an unauthenticated payload, an attacker can backdate certificate validation and bypass certificate expiration if they possess the private key of an expired, previously trusted certificate.",
+    "requiredAction": "Upgrade jwt-kit · vapor to version 5.8.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-pfgx-7g34-46fm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142549"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-142551",
     "cveID": "CVE-2026-142551",
     "slug": "cve-2026-142551",
@@ -1196,137 +1327,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-jwjq-c2gw-w78m"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-2cv2-jjxv-85fg",
-    "cveID": "GHSA-2cv2-jjxv-85fg",
-    "slug": "ghsa-2cv2-jjxv-85fg",
-    "vendor": "Pip",
-    "product": "funcdesc",
-    "name": "Malicious code in funcdesc (PyPI)",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.5,
-    "severity": "High",
-    "cwe": "CWE-506",
-    "ransomware": false,
-    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of funcdesc were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully characterized here.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2cv2-jjxv-85fg"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-123824",
-    "cveID": "CVE-2026-123824",
-    "slug": "cve-2026-123824",
-    "vendor": "Composer",
-    "product": "symfony/config",
-    "name": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-611",
-    "ransomware": false,
-    "description": "Symfony\\Component\\Config\\Util\\XmlUtils::parse() sets $dom->validateOnParse = true immediately before calling loadXML(), and only rejects documents carrying a doctype afterwards. Enabling DTD validation makes libxml load and process the doctype during loadXML(), which includes resolving external entities.",
-    "requiredAction": "Upgrade symfony/config to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5jff-8h8q-r5qx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123824"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-123746",
-    "cveID": "CVE-2026-123746",
-    "slug": "cve-2026-123746",
-    "vendor": "Composer",
-    "product": "symfony/security-http",
-    "name": "Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-287",
-    "ransomware": false,
-    "description": "Security::login() and UserAuthenticatorInterface::authenticateUser() log a user in programmatically, for example after a password reset or after an email verification link. The fix for CVE-2024-50341 made Security::login() call the checkPreAuth() method of the user checker of the firewall.",
-    "requiredAction": "Upgrade symfony/security-http to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8f57-m8wj-x65w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123746"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141530",
-    "cveID": "CVE-2026-141530",
-    "slug": "cve-2026-141530",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 3.1,
-    "severity": "Low",
-    "cwe": "CWE-451",
-    "ransomware": false,
-    "description": "Nameprep, part of IDNA2003, requires a label with a right-to-left character to have no left-to-right characters, and to start and end with a right-to-left character (Section 6 of RFC 3491 and Section 6 of RFC 3454). Without the rule, two strings with the same characters in a different order can display identically.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fccw-gx6q-mh6c"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141530"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-121949",
-    "cveID": "CVE-2026-121949",
-    "slug": "cve-2026-121949",
-    "vendor": "Composer",
-    "product": "symfony/html-sanitizer",
-    "name": "Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 2.3,
-    "severity": "Low",
-    "cwe": "CWE-184",
-    "ransomware": false,
-    "description": "W3CReference::ATTRIBUTES marks srcset and imagesrcset as allowed attributes, but UrlAttributeSanitizer::getSupportedAttributes() does not list them, so no URL sanitizer is registered for either.",
-    "requiredAction": "Upgrade symfony/html-sanitizer to version 6.4.50 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q8jq-xrf4-v5j8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121949"
       }
     ],
     "source": "GITHUB"

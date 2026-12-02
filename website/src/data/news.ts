@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "osaic-wealth-breach-exposes-3-3-million-personal-r-d51cd60c",
+    "title": "Osaic Wealth Breach Exposes 3.3 Million Personal Records",
+    "summary": "A data breach at Osaic Wealth exposed sensitive personal information of 3.3 million customers. The breach resulted from unauthorized access to the broker-dealer’s customer database, compromising names, addresses, SSNs, and account details, though no financial data was reported. Osaic Wealth notified affected clients, advised monitoring, and is working with security teams to investigate the intrusion and strengthen access controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "publishedAt": "2026-12-02T22:32:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "osaic-wealth-breach-exposes-3-3-million-personal-r",
+      "article-d51cd60c",
+      "d51cd60c",
+      "osaic-wealth-breach-exposes-3-3-million-personal-r-13fd65",
+      "osaic-wealth-breach-exposes-3-3-million-personal-records"
+    ]
+  },
+  {
+    "slug": "hugging-face-removes-3-500-pages-of-fake-game-chea-49418da7",
+    "title": "Hugging Face Removes 3,500 Pages of Fake Game Cheats",
+    "summary": "Hugging Face removed 3,500 pages that distributed fake game cheat tools. The pages contained links that redirected users to download information-stealing malware masquerading as game cheats, compromising personal data of unsuspecting gamers. The platform has purged the malicious content, issued a warning to users, and is monitoring for similar phishing attempts.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+    "publishedAt": "2026-12-02T21:57:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hugging-face-removes-3-500-pages-of-fake-game-chea",
+      "article-49418da7",
+      "49418da7",
+      "hugging-face-removes-3-500-pages-of-fake-game-chea-1ad77a",
+      "hugging-face-removes-3-500-pages-of-fake-game-cheats"
+    ]
+  },
+  {
     "slug": "cve-2026-142134-uncontrolled-search-path-element-i-f162cd54",
     "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
     "summary": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.",
@@ -210,6 +248,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-advisory-for-multiple-product-vulne-b65d6819",
+    "title": "Red Hat Issues Advisory for Multiple Product Vulnerabilities",
+    "summary": "Red Hat released advisory AV26-1214 detailing vulnerabilities across Keycloak, RHEL, OpenShift, and hardened images. The flaws affect all versions of the listed products, potentially allowing attackers to gain unauthorized access or elevate privileges, though no public exploit has been reported. Administrators should review the advisory, apply available patches, and update affected systems promptly to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214",
+    "publishedAt": "2026-12-02T19:47:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-advisory-for-multiple-product-vulne",
+      "article-b65d6819",
+      "b65d6819",
+      "red-hat-issues-advisory-for-multiple-product-vulne-cc2dda",
+      "red-hat-issues-advisory-for-multiple-product-vulnerabilities"
+    ]
+  },
+  {
     "slug": "watchguard-pop3-parser-buffer-overflow-enables-rce-92367230",
     "title": "WatchGuard POP3 Parser Buffer Overflow Enables RCE",
     "summary": "A buffer overflow in WatchGuard Endpoint Security’s POP3 parser allows remote code execution on versions prior to 8.00.26.00013. The flaw, identified as CVE-2026-138716, permits unauthenticated attackers to execute arbitrary code, potentially compromising affected endpoints. WatchGuard recommends applying the latest security update and reviewing vendor advisories for affected installations to mitigate exploitation risk.",
@@ -227,6 +284,43 @@ export const news: NewsBrief[] = [
       "article-92367230",
       "92367230",
       "watchguard-pop3-parser-buffer-overflow-enables-rce-3353bc"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107020-critical-automation-dashboard-rel-125f5fea",
+    "title": "RHSA-2026:107020: Critical: Automation Dashboard Release 0.12",
+    "summary": "Updated Ansible Automation Platform Automation Dashboard container images are now available in the Red Hat container registry. This release includes a security update for Ansible Automation Platform Automation Dashboard.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107020",
+    "publishedAt": "2026-12-02T19:36:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107020-critical-automation-dashboard-rel",
+      "article-125f5fea",
+      "125f5fea",
+      "rhsa-2026-107020-critical-automation-dashboard-rel-2ee39c",
+      "rhsa-2026-107020-critical-automation-dashboard-release-0-12"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-update-for-redhat-pki-d674bbeb",
+    "title": "Red Hat Releases Critical Update for redhat-pki",
+    "summary": "Red Hat released a critical update for redhat-pki in the Certificate System 11.0 on RHEL 10. The patch fixes vulnerabilities that could let attackers compromise certificate issuance, with CVSS scores indicating high impact, though no public exploit is documented. Administrators should apply the update immediately and verify the certificate system runs the patched version to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107019",
+    "publishedAt": "2026-12-02T19:35:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-update-for-redhat-pki",
+      "article-d674bbeb",
+      "d674bbeb",
+      "red-hat-releases-critical-update-for-redhat-pki-2ee39c"
     ]
   },
   {
@@ -375,6 +469,24 @@ export const news: NewsBrief[] = [
       "article-7d746af6",
       "7d746af6",
       "red-hat-releases-critical-kernel-security-update-2ee39c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-haproxy-update-for-rhel-9-8-eus-886e0ea0",
+    "title": "Red Hat Releases haproxy Update for RHEL 9.8 EUS",
+    "summary": "A haproxy update for RHEL 9.8 EUS fixes vulnerabilities that could enable remote code execution or privilege escalation. Red Hat rates the update as Important and lists CVSS scores for each flaw via CVE links, indicating high exploitability. The patch is available through standard RHEL update channels; administrators should apply it promptly to mitigate the risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106834",
+    "publishedAt": "2026-12-02T18:58:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-haproxy-update-for-rhel-9-8-eus",
+      "article-886e0ea0",
+      "886e0ea0",
+      "red-hat-releases-haproxy-update-for-rhel-9-8-eus-2ee346"
     ]
   },
   {
@@ -9338,117 +9450,6 @@ export const news: NewsBrief[] = [
       "article-4fedc8dc",
       "4fedc8dc",
       "818-fake-bank-sites-steal-banking-credentials-18969b"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-rt-update-for-rhel-8-276aaac6",
-    "title": "Red Hat Issues Kernel-RT Update for RHEL 8",
-    "summary": "Red Hat released a kernel-rt update for RHEL 8, fixing multiple security bugs and adding performance enhancements. The advisory references CVSS scores via CVE links, but no specific CVE ID or exploit is disclosed. Security teams should apply the patch promptly; no additional workarounds are necessary to secure the kernel-rt today.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104851",
-    "publishedAt": "2026-11-30T12:56:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-rt-update-for-rhel-8",
-      "article-276aaac6",
-      "276aaac6",
-      "red-hat-issues-kernel-rt-update-for-rhel-8-2ee25d"
-    ]
-  },
-  {
-    "slug": "sap-says-no-customer-data-breach-in-github-inciden-2acfb054",
-    "title": "SAP Says No Customer Data Breach in GitHub Incident",
-    "summary": "SAP confirmed suspicious activity in its GitHub environment last week but denied any unauthorized access to customer data. The company implemented protective measures promptly, citing no evidence of data exfiltration or credential compromise. Security teams should monitor GitHub activity and enforce strict access controls to mitigate potential future incidents today.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
-    "publishedAt": "2026-11-30T12:51:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sap-says-no-customer-data-breach-in-github-inciden",
-      "article-2acfb054",
-      "2acfb054",
-      "sap-says-no-customer-data-breach-in-github-inciden-4ec29a",
-      "sap-says-no-customer-data-breach-in-github-incident"
-    ]
-  },
-  {
-    "slug": "openai-unveils-daybreak-plugin-to-discover-complex-84ed21a0",
-    "title": "OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fix",
-    "summary": "OpenAI has unveiled its Daybreak plugin for Codex, giving security teams a single place to scan code, investigate complex vulnerabilities, and review proposed fixes. The plugin can bring findings from existing security tools into Codex, where teams can rank issues by impact and examine the evidence behind each report.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/openai-unveils-daybreak-plugin/",
-    "publishedAt": "2026-11-30T12:46:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-unveils-daybreak-plugin-to-discover-complex",
-      "article-84ed21a0",
-      "84ed21a0",
-      "openai-unveils-daybreak-plugin-to-discover-complex-5e473c",
-      "openai-unveils-daybreak-plugin-to-discover-complex-vulnerabi"
-    ]
-  },
-  {
-    "slug": "react2keys-ai-campaign-steals-50-000-credentials-af1c978e",
-    "title": "React2Keys AI Campaign Steals 50,000 Credentials",
-    "summary": "The React2Keys campaign, powered by AI, harvested over 50,000 credentials from 19,000 hosts across 400 organizations. Attackers leveraged automated credential harvesting techniques, exploiting weak or reused passwords and phishing vectors, resulting in widespread credential compromise. Security teams should enforce multi-factor authentication, conduct credential hygiene reviews, and monitor for suspicious login patterns.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-    "publishedAt": "2026-11-30T12:39:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "react2keys-ai-campaign-steals-50-000-credentials",
-      "article-af1c978e",
-      "af1c978e",
-      "react2keys-ai-campaign-steals-50-000-credentials-3375f4"
-    ]
-  },
-  {
-    "slug": "rabbitmq-oauth2-flaw-enables-credentialless-admin-24411e85",
-    "title": "RabbitMQ OAuth2 Flaw Enables Credentialless Admin Tokens",
-    "summary": "A flaw in RabbitMQ’s OAuth2 management plugin lets attackers reach the management port and generate privileged tokens without credentials. The vulnerability, tracked as GHSA-cfvg-5q96-8mhm, permits unauthenticated token minting, enabling full administrative control over broker instances. RabbitMQ released patched versions 4.4.1 and 4.3.8 on November 16; operators should upgrade immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-    "publishedAt": "2026-11-30T12:23:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rabbitmq-oauth2-flaw-enables-credentialless-admin",
-      "article-24411e85",
-      "24411e85",
-      "rabbitmq-oauth2-flaw-enables-credentialless-admin-200c24",
-      "rabbitmq-oauth2-flaw-enables-credentialless-admin-tokens"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-qt5-qtbase-on-rhel-9-2-a6113ad1",
-    "title": "Red Hat Updates qt5-qtbase on RHEL 9.2",
-    "summary": "Red Hat released an update for qt5-qtbase on RHEL 9.2 for SAP Solutions, addressing vulnerabilities that could affect Qt applications. The update includes fixes for multiple flaws, each with a CVSS base score available in the CVE references, potentially allowing remote code execution. Red Hat advises applying the patch promptly via the standard RHEL update channels to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104815",
-    "publishedAt": "2026-11-30T12:17:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-qt5-qtbase-on-rhel-9-2",
-      "article-a6113ad1",
-      "a6113ad1",
-      "red-hat-updates-qt5-qtbase-on-rhel-9-2-2ee25d"
     ]
   }
 ];
