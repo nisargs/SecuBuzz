@@ -11,6 +11,83 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-enterprise-linux-7-kernel-rt-update-released-03fb05c7",
+    "title": "Red Enterprise Linux 7 Kernel-rt Update Released",
+    "summary": "Red Enterprise Linux 7 Extended Lifecycle Support users receive a kernel-rt security update addressing a critical flaw. The vulnerability, though unnamed, is classified by Red Hat Product Security as having a high-risk impact, with CVSS scores available via the referenced CVE links. Administrators should apply the kernel-rt update immediately to mitigate the risk, as no workaround is provided.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107001",
+    "publishedAt": "2026-12-02T18:35:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-enterprise-linux-7-kernel-rt-update-released",
+      "article-03fb05c7",
+      "03fb05c7",
+      "red-enterprise-linux-7-kernel-rt-update-released-2ee39c"
+    ]
+  },
+  {
+    "slug": "veeam-vulnerabilities-exploited-in-wild-be312fb4",
+    "title": "Veeam Vulnerabilities Exploited in Wild",
+    "summary": "Veeam ONE 13.1.0.7034 and Service Provider Console 9.3.0.35057 are affected by CVE-2026-58072 and CVE-2026-58073, which are actively exploited. The flaws are actively exploited, indicating a high risk of compromise for systems lacking timely patches. Administrators should apply the latest Veeam updates KB4893 and KB4892 immediately to remediate the vulnerabilities today.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+    "publishedAt": "2026-12-02T18:28:52.000Z",
+    "cves": [
+      "CVE-2026-58072",
+      "CVE-2026-58073"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "veeam-vulnerabilities-exploited-in-wild",
+      "article-be312fb4",
+      "be312fb4",
+      "veeam-vulnerabilities-exploited-in-wild-36c7f8"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106876-important-mstflint-security-updat-89f1e58e",
+    "title": "RHSA-2026:106876: Important: mstflint security update",
+    "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106876",
+    "publishedAt": "2026-12-02T18:05:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106876-important-mstflint-security-updat",
+      "article-89f1e58e",
+      "89f1e58e",
+      "rhsa-2026-106876-important-mstflint-security-updat-2ee346",
+      "rhsa-2026-106876-important-mstflint-security-update"
+    ]
+  },
+  {
+    "slug": "feds-ai-firms-disclosed-recent-discoveries-on-cryp-f7427361",
+    "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+    "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+    "publishedAt": "2026-12-02T17:55:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "feds-ai-firms-disclosed-recent-discoveries-on-cryp",
+      "article-f7427361",
+      "f7427361",
+      "feds-ai-firms-disclosed-recent-discoveries-on-cryp-4406af",
+      "feds-ai-firms-disclosed-recent-discoveries-on-cryptography-n"
+    ]
+  },
+  {
     "slug": "django4shell-high-severity-flaw-could-let-hackers-542be62a",
     "title": "Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers",
     "summary": "Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Django4Shell and tracked as CVE-2026-124827, affects GeoDjango, the part of Django that handles geographic data.",
@@ -223,6 +300,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9415-1-gpgme-vulnerability-457c246e",
+    "title": "USN-9415-1: GPGME vulnerability",
+    "summary": "Johan Carlsson discovered that GPGME incorrectly handled memory reallocation when reading status and colon-delimited lines. An attacker could possibly use this issue to cause applications using GPGME to crash, resulting in a denial of service, or execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9415-1",
+    "publishedAt": "2026-12-02T14:44:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9415-1-gpgme-vulnerability",
+      "article-457c246e",
+      "457c246e",
+      "usn-9415-1-gpgme-vulnerability-7e50d6"
+    ]
+  },
+  {
     "slug": "google-gemini-cli-vulnerability-enables-remote-com-4e3582a6",
     "title": "Google Gemini CLI Vulnerability Enables Remote Command Execution",
     "summary": "A critical flaw in Google Gemini CLI’s legacy GitHub Actions workflows lets unauthenticated attackers run arbitrary commands and read files via crafted issue text. Tracked as CVE-2026-85259, the vulnerability bypasses validation in the run-gemini-cli action, enabling remote code execution without login.",
@@ -412,6 +507,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-beta-160-released-for-android-711568f5",
+    "title": "Chrome Beta 160 Released for Android",
+    "summary": "Google released Chrome Beta 160 (160.0.8195.6) for Android, adding new features and web platform updates. The update includes changes logged in the Chromium repository, with details available on the Chromium blog and web platform documentation. Users can download the beta via Google Play, and bug reports should be filed through the Chrome Release Team channels.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update.html",
+    "publishedAt": "2026-12-02T13:13:32.047Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-beta-160-released-for-android",
+      "article-711568f5",
+      "711568f5",
+      "chrome-beta-160-released-for-android-2d59b3"
+    ]
+  },
+  {
     "slug": "proliance-surgeons-omni-insurance-breaches-exceed-9d59a872",
     "title": "Proliance Surgeons, Omni Insurance Breaches Exceed 3 Million",
     "summary": "Proliance Surgeons and Omni Insurance suffered separate data breaches, compromising 1.69 million and 1.49 million records respectively. The Proliance breach was claimed by Payouts King, while the Omni incident remains unassigned to a known threat actor. Affected organizations should conduct forensic investigations, notify impacted individuals, and enforce multi-factor authentication to mitigate further exposure.",
@@ -474,6 +587,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "wiz-launches-saas-security-graph-ccc862eb",
+    "title": "Wiz Launches SaaS Security Graph",
+    "summary": "Wiz introduced a Security Graph that integrates SaaS platforms with cloud environments to expose cross-domain risk. The graph maps AI agents and sensitive data flows, enabling teams to identify toxic combinations between SaaS services and on-prem or cloud infrastructure. Adoption requires connecting SaaS accounts to Wiz, after which the platform automatically discovers and visualizes inter-service dependencies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/introducing-wiz-for-saas-security",
+    "publishedAt": "2026-12-02T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-launches-saas-security-graph",
+      "article-ccc862eb",
+      "ccc862eb",
+      "wiz-launches-saas-security-graph-2561fd"
+    ]
+  },
+  {
     "slug": "openssl-4-1-1-addresses-security-flaws-that-could-d924d795",
     "title": "OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data",
     "summary": "The OpenSSL Project released OpenSSL 4.1.1 on December 1, 2026, with fixes for 16 listed vulnerabilities. The release notes list Moderate as the highest severity. Several flaws can make servers run out of memory or cause applications to crash.",
@@ -528,6 +659,24 @@ export const news: NewsBrief[] = [
       "e003bfae",
       "anaconda-vulnerability-remediation-tests-python-se-379831",
       "anaconda-vulnerability-remediation-tests-python-security-fix"
+    ]
+  },
+  {
+    "slug": "comet-ai-browser-shares-private-searches-fb3669ff",
+    "title": "Comet AI Browser Shares Private Searches",
+    "summary": "A lawsuit claims the Comet AI browser sent users' private searches to Perplexity, including adult, medical, and legal content, even with history disabled. The allegation indicates the browser failed to isolate user data, potentially exposing sensitive information to a third-party service without consent. Comet has not yet responded, underscoring the importance of privacy-by-design controls in AI-powered browsers.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway",
+    "publishedAt": "2026-12-02T12:08:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "comet-ai-browser-shares-private-searches",
+      "article-fb3669ff",
+      "fb3669ff",
+      "comet-ai-browser-shares-private-searches-392fd2"
     ]
   },
   {
@@ -1330,6 +1479,25 @@ export const news: NewsBrief[] = [
       "07921b0d",
       "if-you-can-t-patch-a-medical-device-change-everyth-2e8a86",
       "if-you-can-t-patch-a-medical-device-change-everything-around"
+    ]
+  },
+  {
+    "slug": "microsoft-reports-ai-assisted-isp-server-compromis-577393d3",
+    "title": "Microsoft Reports AI-Assisted ISP Server Compromise",
+    "summary": "Microsoft revealed an AI-assisted intrusion at an unnamed ISP, where CyberStrikeAI deployed PHP shells on three peer servers in 13 minutes. The attackers repeatedly adjusted credentials, tools, and routes, showcasing the platform's adaptive capabilities and rapid persistence across hosts. Microsoft advised affected parties to inspect server logs, remove unauthorized PHP shells, and strengthen credential management practices.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "publishedAt": "2026-12-02T06:22:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-reports-ai-assisted-isp-server-compromis",
+      "article-577393d3",
+      "577393d3",
+      "microsoft-reports-ai-assisted-isp-server-compromis-132172",
+      "microsoft-reports-ai-assisted-isp-server-compromise"
     ]
   },
   {
@@ -9276,171 +9444,6 @@ export const news: NewsBrief[] = [
       "article-948568b9",
       "948568b9",
       "boston-scientific-breach-exposes-177k-users-2a9b8d"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104677-critical-kernel-security-bug-fix-0dadbe67",
-    "title": "RHSA-2026:104677: Critical: kernel security, bug fix, and enhancement update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104677",
-    "publishedAt": "2026-11-30T09:56:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104677-critical-kernel-security-bug-fix",
-      "article-0dadbe67",
-      "0dadbe67",
-      "rhsa-2026-104677-critical-kernel-security-bug-fix-2ee256",
-      "rhsa-2026-104677-critical-kernel-security-bug-fix-and-enhanc"
-    ]
-  },
-  {
-    "slug": "madape-phishing-kit-hijacks-microsoft-365-via-devi-9ee2392b",
-    "title": "MadApe Phishing Kit Hijacks Microsoft 365 via Device Code",
-    "summary": "MadApe phishing kit obtains Microsoft 365 access by exploiting Device Code authentication, bypassing password collection. When the sign-in completes, attackers receive an access token and a refresh token, granting read access to mailboxes and files. Security teams should enforce multi-factor authentication, monitor for anomalous device code usage, and apply Microsoft’s mitigations to protect tenant access.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
-    "publishedAt": "2026-11-30T09:52:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "madape-phishing-kit-hijacks-microsoft-365-via-devi",
-      "article-9ee2392b",
-      "9ee2392b",
-      "madape-phishing-kit-hijacks-microsoft-365-via-devi-75764f",
-      "madape-phishing-kit-hijacks-microsoft-365-via-device-code"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-python-urwid-security-patch-30857c19",
-    "title": "Red Hat Releases python-urwid Security Patch",
-    "summary": "A critical flaw in python-urwid used by Red Hat Enterprise Linux 9 has been identified, prompting a security update. The vulnerability, detailed in linked CVE references, allows attackers to execute arbitrary code via malformed UI data, potentially compromising system integrity. Red Hat recommends applying the RHSA-2026:104682 patch immediately, or upgrading to the latest python-urwid package to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104682",
-    "publishedAt": "2026-11-30T09:48:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-python-urwid-security-patch",
-      "article-30857c19",
-      "30857c19",
-      "red-hat-releases-python-urwid-security-patch-2ee256"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104679-important-kernel-security-update-75bf4101",
-    "title": "RHSA-2026:104679: Important: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104679",
-    "publishedAt": "2026-11-30T09:46:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104679-important-kernel-security-update",
-      "article-75bf4101",
-      "75bf4101",
-      "rhsa-2026-104679-important-kernel-security-update-2ee256"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-python-urwid-security-update-ef474e01",
-    "title": "Red Hat Releases Python-Urwid Security Update",
-    "summary": "Red Hat released a security update for the python-urwid library on RHEL 10, addressing a vulnerability that could allow unauthorized code execution. The flaw permits arbitrary code execution via malformed input, with a CVSS score classified as Important, indicating high severity. Red Hat recommends applying the RHSA-2026:104683 update immediately; no additional workarounds are required.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104683",
-    "publishedAt": "2026-11-30T09:38:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-python-urwid-security-update",
-      "article-ef474e01",
-      "ef474e01",
-      "red-hat-releases-python-urwid-security-update-2ee256"
-    ]
-  },
-  {
-    "slug": "grapheneos-delays-pixel-11-support-over-hardware-m-eb5e927d",
-    "title": "GrapheneOS Delays Pixel 11 Support Over Hardware Memory Tagging",
-    "summary": "GrapheneOS delayed official operating system builds for Google Pixel 11 devices despite Android restoring key security feature requirements. Google introduced post-quantum cryptography signatures for secure boot processes, though hardware memory tagging implementation concerns caused the deployment hold. GrapheneOS developers continue assessing hardware-level security mechanisms before extending support to the newly released smartphone platform.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/",
-    "publishedAt": "2026-11-30T09:26:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "grapheneos-delays-pixel-11-support-over-hardware-m",
-      "article-eb5e927d",
-      "eb5e927d",
-      "grapheneos-delays-pixel-11-support-over-hardware-m-127ec8",
-      "grapheneos-delays-pixel-11-support-over-hardware-memory-tagg"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-rt-security-update-8ff8ca49",
-    "title": "Red Hat Issues Kernel-RT Security Update",
-    "summary": "Red Hat released a kernel-rt security update for RHEL 7 ELS, addressing multiple kernel vulnerabilities. The update fixes several CVE-identified flaws, each with a CVSS base score listed in the advisory references, and is rated Important. Apply the kernel-rt patch promptly to prevent exploitation, preserve system stability, and maintain operational continuity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104678",
-    "publishedAt": "2026-11-30T09:15:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-rt-security-update",
-      "article-8ff8ca49",
-      "8ff8ca49",
-      "red-hat-issues-kernel-rt-security-update-2ee256"
-    ]
-  },
-  {
-    "slug": "rubygems-upload-flaw-enables-authenticated-rce-4d062611",
-    "title": "RubyGems Upload Flaw Enables Authenticated RCE",
-    "summary": "RubyGems.org disclosed a critical package upload flaw that allows authenticated attackers to execute code on registry servers by manipulating gem metadata processing. Maintainers demonstrated remote code execution in a local test using Ruby 4.0.9, but no evidence of public exploitation has been observed. Security teams should apply the RubyGems patch immediately and monitor registry logs for anomalous upload activity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-rubygems-vulnerability/",
-    "publishedAt": "2026-11-30T08:57:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rubygems-upload-flaw-enables-authenticated-rce",
-      "article-4d062611",
-      "4d062611",
-      "rubygems-upload-flaw-enables-authenticated-rce-78839f"
-    ]
-  },
-  {
-    "slug": "easydns-breach-exposes-customer-data-and-aws-keys-7399ac5a",
-    "title": "easyDNS Breach Exposes Customer Data and AWS Keys",
-    "summary": "Canadian registrar easyDNS confirmed attackers breached its AWS account, exfiltrating customer personal data and AWS access keys. The breach leveraged unauthorized access to the AWS environment, potentially enabling credential theft and further compromise of customer services. easyDNS has notified affected customers, reset compromised keys, and is conducting a full security review of its AWS infrastructure.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-    "publishedAt": "2026-11-30T08:53:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "easydns-breach-exposes-customer-data-and-aws-keys",
-      "article-7399ac5a",
-      "7399ac5a",
-      "easydns-breach-exposes-customer-data-and-aws-keys-2ee726"
     ]
   }
 ];

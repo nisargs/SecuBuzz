@@ -2,6 +2,60 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-140230",
+    "cveID": "CVE-2026-140230",
+    "slug": "cve-2026-140230",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "node-tar's PathReservations.getDirs() materializes every parent-directory prefix of a given path as individual strings — an O(N²) operation. The existing maxDepth guard applies only to entry.path, not to entry.linkpath. A crafted archive with a shallow entry.path and a deeply-nested linkpath bypasses the guard entirely, forcing a catastrophic heap allocation.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140230"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140231",
+    "cveID": "CVE-2026-140231",
+    "slug": "cve-2026-140231",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-409",
+    "ransomware": false,
+    "description": "The GHSA-23hp-3jrh-7fp fix (7.5.19, commit 2812e93) aborts when the total decompressed size exceeds maxDecompressionRatio times the compressed size. That limits total work, not how much is held in memory at once. When reading from a file, each read chunk is inflated synchronously and its output is buffered in a paused ReadEntry, so memory use isn't bounded while staying under the ratio.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9hmx-4f52-v64x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140231"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-140234",
     "cveID": "CVE-2026-140234",
     "slug": "cve-2026-140234",
@@ -1285,60 +1339,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58250"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-118515",
-    "cveID": "CVE-2026-118515",
-    "slug": "cve-2026-118515",
-    "vendor": "Composer",
-    "product": "symfony/serializer",
-    "name": "Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 8.4,
-    "severity": "High",
-    "cwe": "CWE-73",
-    "ransomware": false,
-    "description": "DataUriNormalizer builds \\SplFileInfo, \\SplFileObject and Symfony\\Component\\HttpFoundation\\File\\File objects from data URIs, for those exact types only. A property typed with a subclass of them, like UploadedFile, was left to ObjectNormalizer, which instantiated it through its constructor from the denormalized data, path, original name and test flag included.",
-    "requiredAction": "Upgrade symfony/serializer to version 5.4.56 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h38r-xrmh-cwhr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118515"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141523",
-    "cveID": "CVE-2026-141523",
-    "slug": "cve-2026-141523",
-    "vendor": "RubyGems",
-    "product": "json",
-    "name": "Ruby JSON: Out of Bound Write in parser when `allow_control_characters: true` is enabled",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-787",
-    "ransomware": false,
-    "description": "Parsing invalid JSON with the allow_control_characters: true option enabled can result in an out of bound write, potentially corrupting the heap, but more likely a VM crash.",
-    "requiredAction": "Upgrade json to version 2.18.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cjpr-jw2g-fw99"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141523"
       }
     ],
     "source": "GITHUB"

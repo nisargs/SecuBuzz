@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:34:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:44:17 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Enterprise Linux 7 Kernel-rt Update Released</title>
+      <link>https://secubuzz.com/news/red-enterprise-linux-7-kernel-rt-update-released-03fb05c7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-enterprise-linux-7-kernel-rt-update-released-03fb05c7</guid>
+      <description><![CDATA[Red Enterprise Linux 7 Extended Lifecycle Support users receive a kernel-rt security update addressing a critical flaw. The vulnerability, though unnamed, is classified by Red Hat Product Security as having a high-risk impact, with CVSS scores available via the referenced CVE links. Administrators should apply the kernel-rt update immediately to mitigate the risk, as no workaround is provided.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:35:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107001">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Veeam Vulnerabilities Exploited in Wild</title>
+      <link>https://secubuzz.com/news/veeam-vulnerabilities-exploited-in-wild-be312fb4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/veeam-vulnerabilities-exploited-in-wild-be312fb4</guid>
+      <description><![CDATA[Veeam ONE 13.1.0.7034 and Service Provider Console 9.3.0.35057 are affected by CVE-2026-58072 and CVE-2026-58073, which are actively exploited. The flaws are actively exploited, indicating a high risk of compromise for systems lacking timely patches. Administrators should apply the latest Veeam updates KB4893 and KB4892 immediately to remediate the vulnerabilities today.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:28:52 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106876: Important: mstflint security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106876-important-mstflint-security-updat-89f1e58e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106876-important-mstflint-security-updat-89f1e58e</guid>
+      <description><![CDATA[An update for mstflint is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 18:05:18 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106876">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance</title>
+      <link>https://secubuzz.com/news/feds-ai-firms-disclosed-recent-discoveries-on-cryp-f7427361</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/feds-ai-firms-disclosed-recent-discoveries-on-cryp-f7427361</guid>
+      <description><![CDATA[In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries "that impact the security of some cryptographic systems currently in use."]]></description>
+      <pubDate>Wed, 02 Dec 2026 17:55:00 GMT</pubDate>
+      <source url="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers</title>
       <link>https://secubuzz.com/news/django4shell-high-severity-flaw-could-let-hackers-542be62a</link>
@@ -107,6 +143,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>USN-9415-1: GPGME vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9415-1-gpgme-vulnerability-457c246e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9415-1-gpgme-vulnerability-457c246e</guid>
+      <description><![CDATA[Johan Carlsson discovered that GPGME incorrectly handled memory reallocation when reading status and colon-delimited lines. An attacker could possibly use this issue to cause applications using GPGME to crash, resulting in a denial of service, or execute arbitrary code.]]></description>
+      <pubDate>Wed, 02 Dec 2026 14:44:18 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9415-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Google Gemini CLI Vulnerability Enables Remote Command Execution</title>
       <link>https://secubuzz.com/news/google-gemini-cli-vulnerability-enables-remote-com-4e3582a6</link>
       <guid isPermaLink="true">https://secubuzz.com/news/google-gemini-cli-vulnerability-enables-remote-com-4e3582a6</guid>
@@ -197,6 +242,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Chrome Beta 160 Released for Android</title>
+      <link>https://secubuzz.com/news/chrome-beta-160-released-for-android-711568f5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-beta-160-released-for-android-711568f5</guid>
+      <description><![CDATA[Google released Chrome Beta 160 (160.0.8195.6) for Android, adding new features and web platform updates. The update includes changes logged in the Chromium repository, with details available on the Chromium blog and web platform documentation. Users can download the beta via Google Play, and bug reports should be filed through the Chrome Release Team channels.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:13:32 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Proliance Surgeons, Omni Insurance Breaches Exceed 3 Million</title>
       <link>https://secubuzz.com/news/proliance-surgeons-omni-insurance-breaches-exceed-9d59a872</link>
       <guid isPermaLink="true">https://secubuzz.com/news/proliance-surgeons-omni-insurance-breaches-exceed-9d59a872</guid>
@@ -224,6 +278,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Wiz Launches SaaS Security Graph</title>
+      <link>https://secubuzz.com/news/wiz-launches-saas-security-graph-ccc862eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-launches-saas-security-graph-ccc862eb</guid>
+      <description><![CDATA[Wiz introduced a Security Graph that integrates SaaS platforms with cloud environments to expose cross-domain risk. The graph maps AI agents and sensitive data flows, enabling teams to identify toxic combinations between SaaS services and on-prem or cloud infrastructure. Adoption requires connecting SaaS accounts to Wiz, after which the platform automatically discovers and visualizes inter-service dependencies.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/introducing-wiz-for-saas-security">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data</title>
       <link>https://secubuzz.com/news/openssl-4-1-1-addresses-security-flaws-that-could-d924d795</link>
       <guid isPermaLink="true">https://secubuzz.com/news/openssl-4-1-1-addresses-security-flaws-that-could-d924d795</guid>
@@ -249,6 +312,15 @@
       <pubDate>Wed, 02 Dec 2026 12:17:37 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/">Help Net Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Comet AI Browser Shares Private Searches</title>
+      <link>https://secubuzz.com/news/comet-ai-browser-shares-private-searches-fb3669ff</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/comet-ai-browser-shares-private-searches-fb3669ff</guid>
+      <description><![CDATA[A lawsuit claims the Comet AI browser sent users' private searches to Perplexity, including adult, medical, and legal content, even with history disabled. The allegation indicates the browser failed to isolate user data, potentially exposing sensitive information to a third-party service without consent. Comet has not yet responded, underscoring the importance of privacy-by-design controls in AI-powered browsers.]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:08:00 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway">Malwarebytes Labs</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Windows Server LDAP Signing Bypass Enables AD Takeover</title>
@@ -384,78 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 10:34:04 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106705">Red Hat Security Advisories</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>FBI warns of scammers posing as European VCs</title>
-      <link>https://secubuzz.com/news/fbi-warns-of-scammers-posing-as-european-vcs-34197150</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-warns-of-scammers-posing-as-european-vcs-34197150</guid>
-      <description><![CDATA[FBI warns of scammers impersonating European venture capitalists targeting U.S. technology startups via email. Scammers exploit publicly available investment data to craft convincing messages, potentially leading to cryptocurrency theft. Startups should verify contact authenticity, avoid sharing sensitive data before independent verification, and implement email filtering and multi-factor authentication today immediately.]]></description>
-      <pubDate>Wed, 02 Dec 2026 10:16:28 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106697: Important: libfontenc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106697-important-libfontenc-security-upd-48bf7f7c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106697-important-libfontenc-security-upd-48bf7f7c</guid>
-      <description><![CDATA[An update for libfontenc is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 10:15:07 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106697">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106696: Important: opentelemetry-collector security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106696-important-opentelemetry-collector-4d6c3f60</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106696-important-opentelemetry-collector-4d6c3f60</guid>
-      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 10:11:47 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106696">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>US startups lured by fake European VCs, lose crypto</title>
-      <link>https://secubuzz.com/news/us-startups-lured-by-fake-european-vcs-lose-crypto-fc753cd0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-startups-lured-by-fake-european-vcs-lose-crypto-fc753cd0</guid>
-      <description><![CDATA[Criminals posing as European venture capitalists target U.S. tech startups, luring them into months-long investment negotiations. The scheme culminates in the theft of cryptocurrency after signing nondisclosure agreements and other contractual documents. Startups should verify identities through independent channels, avoid sharing wallet details before due diligence, and employ email authentication protocols.]]></description>
-      <pubDate>Wed, 02 Dec 2026 09:56:51 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106695: Important: opentelemetry-collector security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106695-important-opentelemetry-collector-0291a560</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106695-important-opentelemetry-collector-0291a560</guid>
-      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 09:53:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106695">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106693: Important: opentelemetry-collector security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106693-important-opentelemetry-collector-d0a66068</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106693-important-opentelemetry-collector-d0a66068</guid>
-      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 09:51:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106693">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106692: Important: opentelemetry-collector security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106692-important-opentelemetry-collector-45d2fba0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106692-important-opentelemetry-collector-45d2fba0</guid>
-      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 09:50:43 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106692">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106691: Important: opentelemetry-collector security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106691-important-opentelemetry-collector-228c5a30</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106691-important-opentelemetry-collector-228c5a30</guid>
-      <description><![CDATA[An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 09:50:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106691">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
