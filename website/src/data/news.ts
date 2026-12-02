@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chrome-update-fixes-21-critical-vulnerabilities-16269a97",
+    "title": "Chrome Update Fixes 21 Critical Vulnerabilities",
+    "summary": "Google Chrome’s latest update addresses 229 security flaws, including 21 rated critical vulnerabilities. These critical issues span multiple components, potentially allowing attackers to execute arbitrary code or elevate privileges across affected browsers. Users should install the Chrome update immediately; Google recommends verifying the update version and monitoring for any anomalous behavior.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
+    "publishedAt": "2026-12-02T13:30:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-update-fixes-21-critical-vulnerabilities",
+      "article-16269a97",
+      "16269a97",
+      "chrome-update-fixes-21-critical-vulnerabilities-2cffd4"
+    ]
+  },
+  {
+    "slug": "novee-infrastructure-pentesting-maps-whether-an-at-4e883016",
+    "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
+    "summary": "Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/",
+    "publishedAt": "2026-12-02T13:00:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "novee-infrastructure-pentesting-maps-whether-an-at",
+      "article-4e883016",
+      "4e883016",
+      "novee-infrastructure-pentesting-maps-whether-an-at-689d34",
+      "novee-infrastructure-pentesting-maps-whether-an-attacker-can"
+    ]
+  },
+  {
     "slug": "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-006a5d5f",
     "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
     "summary": "Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra - two general-purpose large language models - solved the range in every completed run, while the older GPT-5.6 Sol failed every time.",
@@ -46,6 +83,27 @@ export const news: NewsBrief[] = [
       "e003bfae",
       "anaconda-vulnerability-remediation-tests-python-se-379831",
       "anaconda-vulnerability-remediation-tests-python-security-fix"
+    ]
+  },
+  {
+    "slug": "windows-server-ldap-signing-bypass-enables-ad-take-63fbe947",
+    "title": "Windows Server LDAP Signing Bypass Enables AD Takeover",
+    "summary": "A Windows Server LDAP signing bypass flaw allows unauthorized Active Directory changes even when domain controllers enforce signing. CVE-2026-70229 is a remote code execution vulnerability with a CVSS 8.1 score, enabling attackers to alter AD objects and seize control. Microsoft patched the flaw on October 13, 2026; apply the update immediately and verify LDAP signing enforcement.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/windows-server-ldap-signing-bypass-flaw/",
+    "publishedAt": "2026-12-02T12:05:21.000Z",
+    "cves": [
+      "CVE-2026-70229"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-server-ldap-signing-bypass-enables-ad-take",
+      "article-63fbe947",
+      "63fbe947",
+      "windows-server-ldap-signing-bypass-enables-ad-take-23ec1e",
+      "windows-server-ldap-signing-bypass-enables-ad-takeover"
     ]
   },
   {
@@ -139,6 +197,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "hackers-use-whatsapp-and-facebook-to-target-victim-78c78b5a",
+    "title": "Hackers Use WhatsApp and Facebook to Target Victims With Powerful Windows Spyware",
+    "summary": "Hackers used WhatsApp, Facebook Messenger, and email to target members of Azerbaijani civil society with custom Windows spyware. The operators sent links that appeared to lead to appeals about political prisoners or to project proposals.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-whatsapp-and-facebook/",
+    "publishedAt": "2026-12-02T11:29:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-use-whatsapp-and-facebook-to-target-victim",
+      "article-78c78b5a",
+      "78c78b5a",
+      "hackers-use-whatsapp-and-facebook-to-target-victim-2bd484",
+      "hackers-use-whatsapp-and-facebook-to-target-victims-with-pow"
+    ]
+  },
+  {
     "slug": "red-hat-issues-python3-security-patch-3c404751",
     "title": "Red Hat Issues python3 Security Patch",
     "summary": "Red Hat released a security update for the python3 interpreter on Red Hat Enterprise Linux 8, addressing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL8 repositories; administrators should apply it promptly to mitigate exploitation risk.",
@@ -190,6 +267,24 @@ export const news: NewsBrief[] = [
       "article-8c5ba95a",
       "8c5ba95a",
       "rhsa-2026-106715-important-frr-security-update-2ee342"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106708-important-qt-security-update-cc84dfbb",
+    "title": "RHSA-2026:106708: Important: qt security update",
+    "summary": "An update for qt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106708",
+    "publishedAt": "2026-12-02T10:55:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106708-important-qt-security-update",
+      "article-cc84dfbb",
+      "cc84dfbb",
+      "rhsa-2026-106708-important-qt-security-update-2ee342"
     ]
   },
   {
@@ -9337,105 +9432,6 @@ export const news: NewsBrief[] = [
       "article-e6412b20",
       "e6412b20",
       "yara-x-releases-1-24-0-and-1-25-0-updates-57dd81"
-    ]
-  },
-  {
-    "slug": "wireshark-4-6-10-patch-addresses-39-vulnerabilitie-dcdde5e8",
-    "title": "Wireshark 4.6.10 Patch Addresses 39 Vulnerabilities",
-    "summary": "Wireshark released version 4.6.10, fixing 39 security vulnerabilities and 14 bugs that could have enabled privilege escalation or application crashes. The patches address memory corruption and input validation flaws, none of which were publicly exploited before the release. Users should upgrade to 4.6.10 via the official Wireshark site or package manager to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33540",
-    "publishedAt": "2026-11-29T09:21:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wireshark-4-6-10-patch-addresses-39-vulnerabilitie",
-      "article-dcdde5e8",
-      "dcdde5e8",
-      "wireshark-4-6-10-patch-addresses-39-vulnerabilitie-57dd81",
-      "wireshark-4-6-10-patch-addresses-39-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "microsoft-entra-flaw-exploited-gl-inet-cloud-breac-3babe3dd",
-    "title": "Microsoft Entra Flaw Exploited, GL.iNet Cloud Breached",
-    "summary": "Attackers exploited a flaw in Microsoft Entra Connect Health, granting unauthorized access to tenant configuration data. GL.iNet’s cloud infrastructure was compromised, exposing customer credentials and internal management interfaces, though no exfiltration was reported. Microsoft urges applying the latest Connect Health patch immediately, promptly; GL.iNet recommends password changes and MFA enforcement.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
-    "publishedAt": "2026-11-29T09:00:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-entra-flaw-exploited-gl-inet-cloud-breac",
-      "article-3babe3dd",
-      "3babe3dd",
-      "microsoft-entra-flaw-exploited-gl-inet-cloud-breac-7087f5",
-      "microsoft-entra-flaw-exploited-gl-inet-cloud-breached"
-    ]
-  },
-  {
-    "slug": "air-force-cloud-compromised-critical-systems-safe-9474bde2",
-    "title": "Air Force Cloud Compromised, Critical Systems Safe",
-    "summary": "Hackers accessed the Air Force cloud environment, bypassing perimeter defenses while leaving critical mission systems untouched. The breach exploited a misconfigured access control, enabling unauthorized API calls without credential theft and risking lateral movement. Air Force teams patched IAM policies, and the incident is under joint investigation by the White House National Security Council and Homeland Security Council.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-    "publishedAt": "2026-11-29T08:30:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "air-force-cloud-compromised-critical-systems-safe",
-      "article-9474bde2",
-      "9474bde2",
-      "air-force-cloud-compromised-critical-systems-safe-1f29bf"
-    ]
-  },
-  {
-    "slug": "college-board-breach-enables-unauthorized-password-a04c7af5",
-    "title": "College Board Breach Enables Unauthorized Password Changes, Prompting Mass Resets",
-    "summary": "College Board suffered a breach that enabled attackers to alter student registration and financial aid passwords during Thanksgiving. The attack exploited weak authentication controls and AI-driven enumeration, risking exposure of student credentials and financial data without confirmed exfiltration. College Board responded by forcing password resets, notifying users, and implementing multi-factor authentication and forensic investigations.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-    "publishedAt": "2026-11-28T17:45:59.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Malwarebytes Labs",
-        "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach"
-      }
-    ],
-    "aliases": [
-      "college-board-breach-enables-unauthorized-password",
-      "article-a04c7af5",
-      "a04c7af5",
-      "college-board-breach-enables-unauthorized-password-9b8cb0",
-      "college-board-breach-enables-unauthorized-password-changes-p"
-    ]
-  },
-  {
-    "slug": "q-dir-desktopok-utilities-compromise-deploys-pytho-3b4b663a",
-    "title": "Q-Dir, DesktopOK Utilities Compromise Deploys Python RAT",
-    "summary": "Distributors of Q-Dir and DesktopOK Windows utilities were compromised, enabling attackers to deliver trojanized installers embedding a Python-based remote access trojan. The supply-chain breach injects malicious code during installation, giving the RAT credential-stealing, keystroke-logging, and persistence capabilities. Users should verify installer checksums, download only from official sites, apply vendor updates, and enforce application whitelisting to mitigate.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-    "publishedAt": "2026-11-28T15:32:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "q-dir-desktopok-utilities-compromise-deploys-pytho",
-      "article-3b4b663a",
-      "3b4b663a",
-      "q-dir-desktopok-utilities-compromise-deploys-pytho-1bb69b",
-      "q-dir-desktopok-utilities-compromise-deploys-python-rat"
     ]
   }
 ];
