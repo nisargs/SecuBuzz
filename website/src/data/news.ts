@@ -11,6 +11,102 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "django-advises-patch-for-multiple-vulnerabilities-1bf4cdb8",
+    "title": "Django Advises Patch for Multiple Vulnerabilities",
+    "summary": "Django has disclosed multiple vulnerabilities affecting versions before 5.2.20, 6.0.11, and 6.1.4, exploitable through crafted HTTP requests. The flaws lack public CVE IDs but could enable unauthorized code execution or data leakage, though no active exploitation has been observed. Security releases 5.2.20, 6.0.11, and 6.1.4 are available; administrators should apply them promptly to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219",
+    "publishedAt": "2026-12-02T15:36:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "django-advises-patch-for-multiple-vulnerabilities",
+      "article-1bf4cdb8",
+      "1bf4cdb8",
+      "django-advises-patch-for-multiple-vulnerabilities-5c0fc3"
+    ]
+  },
+  {
+    "slug": "idscan-net-breach-spurs-legislative-scrutiny-1c9cce4e",
+    "title": "IDScan.net Breach Spurs Legislative Scrutiny",
+    "summary": "IDScan.net exposed digital scans of over 153 million U.S. and Canadian driver licenses, prompting congressional scrutiny of ID verification firms. The breach reveals industry gaps in image handling and retention, with many vendors lacking public disclosures and delegating policy decisions to customers. Regulators urge mandatory security controls and transparent data practices; firms must strengthen privacy safeguards to prevent similar exposures.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Krebs on Security",
+    "sourceUrl": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "publishedAt": "2026-12-02T15:17:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "idscan-net-breach-spurs-legislative-scrutiny",
+      "article-1c9cce4e",
+      "1c9cce4e",
+      "idscan-net-breach-spurs-legislative-scrutiny-2a59a9"
+    ]
+  },
+  {
+    "slug": "ai-powered-rat-targets-scada-systems-with-ransomwa-871037a7",
+    "title": "AI-Powered RAT Targets SCADA Systems with Ransomware",
+    "summary": "Neural Override is an AI-driven Windows RAT that uses Telegram to launch ransomware, DDoS, credential theft, and SCADA commands. It employs machine-learning models to autonomously plan attacks, allowing it to adapt tactics and target industrial control systems. Defenders should block Telegram command channels, monitor for anomalous traffic, and use endpoint detection to isolate Neural Override activity.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+    "publishedAt": "2026-12-02T15:00:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-powered-rat-targets-scada-systems-with-ransomwa",
+      "article-871037a7",
+      "871037a7",
+      "ai-powered-rat-targets-scada-systems-with-ransomwa-50e46c",
+      "ai-powered-rat-targets-scada-systems-with-ransomware"
+    ]
+  },
+  {
+    "slug": "hpe-issues-patches-for-two-critical-cop-flaws-ddfc540d",
+    "title": "HPE Issues Patches for Two Critical COP Flaws",
+    "summary": "Hewlett Packard Enterprise released patches for two maximum-severity vulnerabilities in Networking Central On-Premises, including CVE-2026-137285 with a CVSS score of 10.0. The flaws include a hard-coded credentials issue that could enable full appliance takeover and unauthorized data access if exploited. Administrators should apply the released updates immediately and verify firmware integrity to mitigate the risk of remote code execution.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+    "publishedAt": "2026-12-02T14:57:04.000Z",
+    "cves": [
+      "CVE-2026-137285"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "hpe-issues-patches-for-two-critical-cop-flaws",
+      "article-ddfc540d",
+      "ddfc540d",
+      "hpe-issues-patches-for-two-critical-cop-flaws-17caae"
+    ]
+  },
+  {
+    "slug": "google-gemini-cli-vulnerability-enables-remote-com-4e3582a6",
+    "title": "Google Gemini CLI Vulnerability Enables Remote Command Execution",
+    "summary": "A critical flaw in Google Gemini CLI’s legacy GitHub Actions workflows lets unauthenticated attackers run arbitrary commands and read files via crafted issue text. Tracked as CVE-2026-85259, the vulnerability bypasses validation in the run-gemini-cli action, enabling remote code execution without login.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gemini-cli-security-flaw/",
+    "publishedAt": "2026-12-02T14:34:46.000Z",
+    "cves": [
+      "CVE-2026-85259"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "google-gemini-cli-vulnerability-enables-remote-com",
+      "article-4e3582a6",
+      "4e3582a6",
+      "google-gemini-cli-vulnerability-enables-remote-com-5f9d2b",
+      "google-gemini-cli-vulnerability-enables-remote-command-execu"
+    ]
+  },
+  {
     "slug": "uk-institute-finds-ai-models-solve-cyber-challenge-8b1dda10",
     "title": "UK Institute Finds AI Models Solve Cyber Challenges",
     "summary": "Britain’s AI Security Institute evaluated OpenAI's GPT-6 Astra and GPT-6.2 Astra models within its cyber range. Both models successfully solved the challenge in every completed run, indicating increased capability of AI in adversarial scenarios. The findings suggest that AI systems can now consistently navigate complex security exercises, raising concerns for defensive preparedness.",
@@ -64,6 +160,24 @@ export const news: NewsBrief[] = [
       "article-65225e34",
       "65225e34",
       "chrome-158-patches-229-vulnerabilities-14-critical-69696e"
+    ]
+  },
+  {
+    "slug": "wardenstealer-steals-chatgpt-and-claude-tokens-0d511eb0",
+    "title": "WardenStealer Steals ChatGPT and Claude Tokens",
+    "summary": "WardenStealer, a Rust-written Windows stealer, harvests login tokens, session cookies, and API keys for ChatGPT, Claude, and other AI services. Stolen credentials let attackers access paid AI accounts without passwords, and underground markets sell discounted subscriptions and API credits. Mitigation requires MFA, key rotation, and monitoring for anomalous token activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/wardenstealer-malware/",
+    "publishedAt": "2026-12-02T13:48:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wardenstealer-steals-chatgpt-and-claude-tokens",
+      "article-0d511eb0",
+      "0d511eb0",
+      "wardenstealer-steals-chatgpt-and-claude-tokens-5ac1bc"
     ]
   },
   {
@@ -143,6 +257,30 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "whatsapp-blocks-logins-on-outdated-iphones-to-coun-d599d574",
+    "title": "WhatsApp Blocks Logins on Outdated iPhones to Counter Malware Exploiting Legacy iOS",
+    "summary": "WhatsApp has blocked logins on iPhones running outdated iOS versions to protect users from malware that exploits legacy operating systems. The malware, which targets unpatched iOS vulnerabilities, could compromise device security and data integrity if left unchecked. Users must update to the latest iOS release to regain WhatsApp access and prevent service disruption.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios",
+    "publishedAt": "2026-12-02T13:06:44.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+      }
+    ],
+    "aliases": [
+      "whatsapp-blocks-logins-on-outdated-iphones-to-coun",
+      "article-d599d574",
+      "d599d574",
+      "whatsapp-blocks-logins-on-outdated-iphones-to-coun-1f5edb",
+      "whatsapp-blocks-logins-on-outdated-iphones-to-counter-malwar"
+    ]
+  },
+  {
     "slug": "novee-infrastructure-pentesting-maps-whether-an-at-4e883016",
     "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
     "summary": "Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw.",
@@ -159,6 +297,25 @@ export const news: NewsBrief[] = [
       "4e883016",
       "novee-infrastructure-pentesting-maps-whether-an-at-689d34",
       "novee-infrastructure-pentesting-maps-whether-an-attacker-can"
+    ]
+  },
+  {
+    "slug": "openssl-4-1-1-addresses-security-flaws-that-could-d924d795",
+    "title": "OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data",
+    "summary": "The OpenSSL Project released OpenSSL 4.1.1 on December 1, 2026, with fixes for 16 listed vulnerabilities. The release notes list Moderate as the highest severity. Several flaws can make servers run out of memory or cause applications to crash.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openssl-4-1-1-addresses-security-flaws/",
+    "publishedAt": "2026-12-02T12:47:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openssl-4-1-1-addresses-security-flaws-that-could",
+      "article-d924d795",
+      "d924d795",
+      "openssl-4-1-1-addresses-security-flaws-that-could-f150bc",
+      "openssl-4-1-1-addresses-security-flaws-that-could-crash-serv"
     ]
   },
   {
@@ -257,6 +414,24 @@ export const news: NewsBrief[] = [
       "4e7380ab",
       "18-year-old-firmware-flaw-could-let-hackers-take-o-163cb0",
       "18-year-old-firmware-flaw-could-let-hackers-take-over-server"
+    ]
+  },
+  {
+    "slug": "usn-9413-1-evolution-vulnerability-adfa0f13",
+    "title": "USN-9413-1: Evolution vulnerability",
+    "summary": "Hanno Böck and Marcus Brinkmann discovered that Evolution did not properly indicate the OpenPGP signature and encryption status of email messages that contained signed or encrypted parts or attachments. A remote attacker could possibly use this issue to spoof OpenPGP signatures, or make unencrypted email content appear to be encrypted.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9413-1",
+    "publishedAt": "2026-12-02T11:49:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9413-1-evolution-vulnerability",
+      "article-adfa0f13",
+      "adfa0f13",
+      "usn-9413-1-evolution-vulnerability-7e50de"
     ]
   },
   {
@@ -9267,175 +9442,6 @@ export const news: NewsBrief[] = [
       "article-fd7e7069",
       "fd7e7069",
       "red-hat-issues-critical-ruby-update-for-rhel-10-2-2ee23f"
-    ]
-  },
-  {
-    "slug": "zurich-ciso-discusses-budgeting-ai-and-incident-re-c1ef39f3",
-    "title": "Zurich CISO Discusses Budgeting, AI, and Incident Reporting",
-    "summary": "Zurich’s city CISO explained risk-based budgeting for security across police, hospitals, and public transport. He outlined plans to pilot an open-source office suite as a Microsoft 365 alternative and incentives that align AI projects with security goals. The interview also covered Switzerland’s 24-hour incident-reporting rule and coordination with law enforcement during late-night incidents.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
-    "publishedAt": "2026-11-30T07:31:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zurich-ciso-discusses-budgeting-ai-and-incident-re",
-      "article-c1ef39f3",
-      "c1ef39f3",
-      "zurich-ciso-discusses-budgeting-ai-and-incident-re-1aaa4a",
-      "zurich-ciso-discusses-budgeting-ai-and-incident-reporting"
-    ]
-  },
-  {
-    "slug": "cisos-face-opportunity-amid-security-turmoil-dd1243a9",
-    "title": "CISOs Face Opportunity Amid Security Turmoil",
-    "summary": "The article reviews the current surge of security incidents-breaches, supply-chain attacks, AI-driven tools, and critical vulnerabilities-that strain organizations. These overlapping threats increase pressure on CISOs, forcing a choice between resignation and using the crisis to accelerate security investments. The piece urges proactive strategy adoption, threat-intelligence enhancement, and robust defense building to convert turmoil into a strategic advantage.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
-    "publishedAt": "2026-11-30T06:00:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisos-face-opportunity-amid-security-turmoil",
-      "article-dd1243a9",
-      "dd1243a9",
-      "cisos-face-opportunity-amid-security-turmoil-2f4157"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-launches-data-explorer-3f886335",
-    "title": "Arctic Wolf Launches Data Explorer",
-    "summary": "Arctic Wolf introduces Data Explorer, a unified interface for querying the normalized, analyzed dataset used by its security teams. The tool consolidates data from multiple sources, enabling analysts to investigate without switching platforms and speeding response times. No patch is required; users should integrate the tool into workflows and enforce proper access controls for the underlying data.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/datasheet/arctic-wolf-data-exploration/",
-    "publishedAt": "2026-11-30T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-launches-data-explorer",
-      "article-3f886335",
-      "3f886335",
-      "arctic-wolf-launches-data-explorer-235e4b"
-    ]
-  },
-  {
-    "slug": "soc-retention-requires-clear-analyst-career-paths-5a2a3690",
-    "title": "SOC Retention Requires Clear Analyst Career Paths",
-    "summary": "The article examines SOC analyst attrition, noting that analysts depart when learning opportunities cease. It identifies lack of career progression, trust erosion, and skill stagnation as root causes, leading to 8-16% attrition rates. It recommends establishing clear career paths into threat hunting, detection engineering, DFIR, and consulting to reduce turnover.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
-    "publishedAt": "2026-11-30T05:30:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "soc-retention-requires-clear-analyst-career-paths",
-      "article-5a2a3690",
-      "5a2a3690",
-      "soc-retention-requires-clear-analyst-career-paths-72dfa0"
-    ]
-  },
-  {
-    "slug": "ubuntu-unpatched-noisytcp-kvm-flaws-persist-12076cb1",
-    "title": "Ubuntu Unpatched NoisyTCP, KVM Flaws Persist",
-    "summary": "Ubuntu has not released patches for NoisyTCP (CVE-2026-99288) and KVM nested-VM escape (CVE-2026-99312), exposing to remote crashes and VM escapes. Both flaws are high priority; NoisyTCP permits remote denial-of-service, while the KVM issue could allow a VM to escape to the host. Until official patches arrive, teams should apply workarounds, monitor kernel updates, and disable affected features to mitigate risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/",
-    "publishedAt": "2026-11-30T05:22:08.000Z",
-    "cves": [
-      "CVE-2026-99288",
-      "CVE-2026-99312"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-unpatched-noisytcp-kvm-flaws-persist",
-      "article-12076cb1",
-      "12076cb1",
-      "ubuntu-unpatched-noisytcp-kvm-flaws-persist-4f6ae9"
-    ]
-  },
-  {
-    "slug": "digit-platform-sql-injection-threatens-sensitive-r-2b0b6760",
-    "title": "DIGIT Platform SQL Injection Threatens Sensitive Records",
-    "summary": "CERT-In warned of a SQL injection flaw in DIGIT Core v2.9 that could let remote attackers read, modify, or delete sensitive database records. The advisory, CIVN-2026-0570, rates the vulnerability as high severity and recommends upgrading to DIGIT Core v2.9.3. Until the update, organizations should restrict database access, enforce input validation, and monitor for suspicious queries.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw/",
-    "publishedAt": "2026-11-30T05:20:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "digit-platform-sql-injection-threatens-sensitive-r",
-      "article-2b0b6760",
-      "2b0b6760",
-      "digit-platform-sql-injection-threatens-sensitive-r-418793",
-      "digit-platform-sql-injection-threatens-sensitive-records"
-    ]
-  },
-  {
-    "slug": "top-open-source-cybersecurity-tools-november-2026-c1dffbef",
-    "title": "Top Open-Source Cybersecurity Tools November 2026",
-    "summary": "The article curates November 2026’s most notable open-source cybersecurity solutions, highlighting their roles in strengthening security postures. It spotlights tools such as Fireperf, a utility for firewalls and routers, and the IPFire project’s measurement tool that opens fixed-rate connections to assess device behavior. Readers are encouraged to evaluate these free tools for network testing, performance monitoring, and security assessment purposes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
-    "publishedAt": "2026-11-30T05:00:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-open-source-cybersecurity-tools-november-2026",
-      "article-c1dffbef",
-      "c1dffbef",
-      "top-open-source-cybersecurity-tools-november-2026-5068c2"
-    ]
-  },
-  {
-    "slug": "decathlon-customer-data-breach-exposes-137-535-rec-0dd03d8b",
-    "title": "Decathlon Customer Data Breach Exposes 137,535 Records",
-    "summary": "Decathlon’s French website customers were breached on Nov. 22, 2026, when attackers accessed 137,535 records from an external provider, including names, emails, phones, addresses, orders, and deliveries. The breach exploited missing authentication in the provider’s storage, allowing unauthenticated data retrieval without credential theft. Decathlon notified affected customers, advised monitoring, and the provider applied a patch and is investigating.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/decathlon-data-breach/",
-    "publishedAt": "2026-11-30T04:54:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "decathlon-customer-data-breach-exposes-137-535-rec",
-      "article-0dd03d8b",
-      "0dd03d8b",
-      "decathlon-customer-data-breach-exposes-137-535-rec-7c949f",
-      "decathlon-customer-data-breach-exposes-137-535-records"
-    ]
-  },
-  {
-    "slug": "air-force-sap-and-1password-report-security-disclo-ede1a75c",
-    "title": "Air Force, SAP, and 1Password Report Security Disclosures",
-    "summary": "Disclosures revealed intrusions impacting the U.S. Air Force Cloud One platform, SAP repositories, and 1Password customer data. Attackers obtained access to cloud management layers, unauthorized GitHub activity, and customer account records while failing to breach encrypted vaults. Affected organizations require audits of cloud management layers, code repositories, and customer database logging to mitigate unauthorized access risks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/",
-    "publishedAt": "2026-11-30T02:43:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "air-force-sap-and-1password-report-security-disclo",
-      "article-ede1a75c",
-      "ede1a75c",
-      "air-force-sap-and-1password-report-security-disclo-7cc0e6",
-      "air-force-sap-and-1password-report-security-disclosures"
     ]
   }
 ];

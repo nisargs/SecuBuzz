@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:45:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:44:34 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Django Advises Patch for Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/django-advises-patch-for-multiple-vulnerabilities-1bf4cdb8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/django-advises-patch-for-multiple-vulnerabilities-1bf4cdb8</guid>
+      <description><![CDATA[Django has disclosed multiple vulnerabilities affecting versions before 5.2.20, 6.0.11, and 6.1.4, exploitable through crafted HTTP requests. The flaws lack public CVE IDs but could enable unauthorized code execution or data leakage, though no active exploitation has been observed. Security releases 5.2.20, 6.0.11, and 6.1.4 are available; administrators should apply them promptly to mitigate the risk.]]></description>
+      <pubDate>Wed, 02 Dec 2026 15:36:41 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>IDScan.net Breach Spurs Legislative Scrutiny</title>
+      <link>https://secubuzz.com/news/idscan-net-breach-spurs-legislative-scrutiny-1c9cce4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/idscan-net-breach-spurs-legislative-scrutiny-1c9cce4e</guid>
+      <description><![CDATA[IDScan.net exposed digital scans of over 153 million U.S. and Canadian driver licenses, prompting congressional scrutiny of ID verification firms. The breach reveals industry gaps in image handling and retention, with many vendors lacking public disclosures and delegating policy decisions to customers. Regulators urge mandatory security controls and transparent data practices; firms must strengthen privacy safeguards to prevent similar exposures.]]></description>
+      <pubDate>Wed, 02 Dec 2026 15:17:48 GMT</pubDate>
+      <source url="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">Krebs on Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>AI-Powered RAT Targets SCADA Systems with Ransomware</title>
+      <link>https://secubuzz.com/news/ai-powered-rat-targets-scada-systems-with-ransomwa-871037a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-rat-targets-scada-systems-with-ransomwa-871037a7</guid>
+      <description><![CDATA[Neural Override is an AI-driven Windows RAT that uses Telegram to launch ransomware, DDoS, credential theft, and SCADA commands. It employs machine-learning models to autonomously plan attacks, allowing it to adapt tactics and target industrial control systems. Defenders should block Telegram command channels, monitor for anomalous traffic, and use endpoint detection to isolate Neural Override activity.]]></description>
+      <pubDate>Wed, 02 Dec 2026 15:00:42 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/">Unit 42</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>HPE Issues Patches for Two Critical COP Flaws</title>
+      <link>https://secubuzz.com/news/hpe-issues-patches-for-two-critical-cop-flaws-ddfc540d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hpe-issues-patches-for-two-critical-cop-flaws-ddfc540d</guid>
+      <description><![CDATA[Hewlett Packard Enterprise released patches for two maximum-severity vulnerabilities in Networking Central On-Premises, including CVE-2026-137285 with a CVSS score of 10.0. The flaws include a hard-coded credentials issue that could enable full appliance takeover and unauthorized data access if exploited. Administrators should apply the released updates immediately and verify firmware integrity to mitigate the risk of remote code execution.]]></description>
+      <pubDate>Wed, 02 Dec 2026 14:57:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Google Gemini CLI Vulnerability Enables Remote Command Execution</title>
+      <link>https://secubuzz.com/news/google-gemini-cli-vulnerability-enables-remote-com-4e3582a6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-gemini-cli-vulnerability-enables-remote-com-4e3582a6</guid>
+      <description><![CDATA[A critical flaw in Google Gemini CLI’s legacy GitHub Actions workflows lets unauthenticated attackers run arbitrary commands and read files via crafted issue text. Tracked as CVE-2026-85259, the vulnerability bypasses validation in the run-gemini-cli action, enabling remote code execution without login.]]></description>
+      <pubDate>Wed, 02 Dec 2026 14:34:46 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/gemini-cli-security-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>UK Institute Finds AI Models Solve Cyber Challenges</title>
       <link>https://secubuzz.com/news/uk-institute-finds-ai-models-solve-cyber-challenge-8b1dda10</link>
@@ -33,6 +78,15 @@
       <pubDate>Wed, 02 Dec 2026 13:59:24 GMT</pubDate>
       <source url="https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>WardenStealer Steals ChatGPT and Claude Tokens</title>
+      <link>https://secubuzz.com/news/wardenstealer-steals-chatgpt-and-claude-tokens-0d511eb0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wardenstealer-steals-chatgpt-and-claude-tokens-0d511eb0</guid>
+      <description><![CDATA[WardenStealer, a Rust-written Windows stealer, harvests login tokens, session cookies, and API keys for ChatGPT, Claude, and other AI services. Stolen credentials let attackers access paid AI accounts without passwords, and underground markets sell discounted subscriptions and API credits. Mitigation requires MFA, key rotation, and monitoring for anomalous token activity.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:48:26 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/wardenstealer-malware/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Chrome Update Fixes 21 Critical Vulnerabilities</title>
@@ -71,6 +125,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>WhatsApp Blocks Logins on Outdated iPhones to Counter Malware Exploiting Legacy iOS</title>
+      <link>https://secubuzz.com/news/whatsapp-blocks-logins-on-outdated-iphones-to-coun-d599d574</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-blocks-logins-on-outdated-iphones-to-coun-d599d574</guid>
+      <description><![CDATA[WhatsApp has blocked logins on iPhones running outdated iOS versions to protect users from malware that exploits legacy operating systems. The malware, which targets unpatched iOS vulnerabilities, could compromise device security and data integrity if left unchecked. Users must update to the latest iOS release to regain WhatsApp access and prevent service disruption.]]></description>
+      <pubDate>Wed, 02 Dec 2026 13:06:44 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Novee infrastructure pentesting maps whether an attacker can reach your crown jewels</title>
       <link>https://secubuzz.com/news/novee-infrastructure-pentesting-maps-whether-an-at-4e883016</link>
       <guid isPermaLink="true">https://secubuzz.com/news/novee-infrastructure-pentesting-maps-whether-an-at-4e883016</guid>
@@ -78,6 +141,15 @@
       <pubDate>Wed, 02 Dec 2026 13:00:23 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/">Help Net Security</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data</title>
+      <link>https://secubuzz.com/news/openssl-4-1-1-addresses-security-flaws-that-could-d924d795</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openssl-4-1-1-addresses-security-flaws-that-could-d924d795</guid>
+      <description><![CDATA[The OpenSSL Project released OpenSSL 4.1.1 on December 1, 2026, with fixes for 16 listed vulnerabilities. The release notes list Moderate as the highest severity. Several flaws can make servers run out of memory or cause applications to crash.]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:47:06 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/openssl-4-1-1-addresses-security-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments</title>
@@ -123,6 +195,15 @@
       <pubDate>Wed, 02 Dec 2026 12:02:57 GMT</pubDate>
       <source url="https://cybersecuritynews.com/18-year-old-firmware-vulnerability/">Cyber Security News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9413-1: Evolution vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9413-1-evolution-vulnerability-adfa0f13</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9413-1-evolution-vulnerability-adfa0f13</guid>
+      <description><![CDATA[Hanno Böck and Marcus Brinkmann discovered that Evolution did not properly indicate the OpenPGP signature and encryption status of email messages that contained signed or encrypted parts or attachments. A remote attacker could possibly use this issue to spoof OpenPGP signatures, or make unencrypted email content appear to be encrypted.]]></description>
+      <pubDate>Wed, 02 Dec 2026 11:49:13 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9413-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues frr10 Security Patch</title>
@@ -375,87 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 08:13:50 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106277">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106279: Important: xfsprogs security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106279-important-xfsprogs-security-updat-86ca6a83</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106279-important-xfsprogs-security-updat-86ca6a83</guid>
-      <description><![CDATA[An update for xfsprogs is now available for Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On and Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:13:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106279">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:105998: Important: gimp security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-105998-important-gimp-security-update-9889212b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105998-important-gimp-security-update-9889212b</guid>
-      <description><![CDATA[An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:12:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:105998">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106289: Important: gdb security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106289-important-gdb-security-update-6777d65f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106289-important-gdb-security-update-6777d65f</guid>
-      <description><![CDATA[An update for gdb is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 08:11:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106289">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OpenAI Unveils GPT-6.2 Cyber for Security Tasks</title>
-      <link>https://secubuzz.com/news/openai-unveils-gpt-6-2-cyber-for-security-tasks-c9294529</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openai-unveils-gpt-6-2-cyber-for-security-tasks-c9294529</guid>
-      <description><![CDATA[OpenAI announced GPT-6.2 Cyber, a new model optimized for cybersecurity tasks, on December 1, 2026. The model claims improved performance and token efficiency over its predecessor, though OpenAI did not disclose benchmark scores or a release date. It is available to eligible Amazon Bedrock customers, with no public release date announced yet.]]></description>
-      <pubDate>Wed, 02 Dec 2026 07:24:05 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Node.js 24.23.0 Blocks Network Access-Control Bypass</title>
-      <link>https://secubuzz.com/news/node-js-24-23-0-blocks-network-access-control-bypa-75319020</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/node-js-24-23-0-blocks-network-access-control-bypa-75319020</guid>
-      <description><![CDATA[The Node.js project released version 24.23.0, tightening network access checks in its Krypton LTS branch. The update changes net.BlockList handling so that connections lacking a peer address are rejected instead of allowed, mitigating potential access-control bypasses. Users should upgrade to 24.23.0 or later to enforce stricter connection validation and prevent unauthorized server access.]]></description>
-      <pubDate>Wed, 02 Dec 2026 07:19:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/node-js-24-23-0-strengthens-server-security/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CISA Adds Rejetto HFS CVE-2026-61500 to Exploit List</title>
-      <link>https://secubuzz.com/news/cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li-8e7545c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li-8e7545c2</guid>
-      <description><![CDATA[CISA added CVE-2026-61500, a critical flaw in Rejetto HTTP File Server, after attackers used it to compromise Check Point Security Management Servers. The vulnerability permits remote code execution via crafted HTTP requests, enabling traffic relaying and data exfiltration, and is actively exploited. Administrators should apply the vendor patch for Rejetto HFS and enforce network segmentation to mitigate exploitation.]]></description>
-      <pubDate>Wed, 02 Dec 2026 07:14:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data</title>
-      <link>https://secubuzz.com/news/microsoft-warns-cyberstrikeai-is-being-used-to-att-8243ee48</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-warns-cyberstrikeai-is-being-used-to-att-8243ee48</guid>
-      <description><![CDATA[Microsoft has linked an intrusion at an internet service provider (ISP) to CyberStrikeAI, an AI-assisted security testing framework. The attackers queried customer records about seven minutes after the first command investigators recovered from a compromised Linux server. Within 13 minutes of that same command, they had planted malicious PHP scripts on three other servers.]]></description>
-      <pubDate>Wed, 02 Dec 2026 07:03:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>API flaws enable massive South African welfare fraud</title>
-      <link>https://secubuzz.com/news/api-flaws-enable-massive-south-african-welfare-fra-8ed910a3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/api-flaws-enable-massive-south-african-welfare-fra-8ed910a3</guid>
-      <description><![CDATA[South African social security APIs were exploited to create accounts for young adults, claiming nearly half of all eligible benefits. The vulnerability arose from missing input validation and absent authentication checks, permitting unauthorized account creation. A patch enforcing strict authentication, rate limiting, and user activity monitoring has been released to mitigate the fraud.]]></description>
-      <pubDate>Wed, 02 Dec 2026 07:00:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa">Dark Reading</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Turn 450,000 Android TV Boxes Into Money-Making Machines Using Owners’ Internet</title>
-      <link>https://secubuzz.com/news/hackers-turn-450-000-android-tv-boxes-into-money-m-7f24def5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-turn-450-000-android-tv-boxes-into-money-m-7f24def5</guid>
-      <description><![CDATA[A botnet called GreedyRat is turning infected Android TV boxes and projectors into a source of income for hackers. Instead of asking owners to pay a ransom, the malware quietly sells access to their internet connections.]]></description>
-      <pubDate>Wed, 02 Dec 2026 06:47:36 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/android-tv-boxes-into-money-making-machines/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
