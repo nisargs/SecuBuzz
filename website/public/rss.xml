@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:46:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:43:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Gnome-Remote-Desktop Update for RHEL 8.6</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8</guid>
+      <description><![CDATA[Red Hat released a security update for gnome-remote-desktop on Red Hat Enterprise Linux 8.6. The update mitigates vulnerabilities rated Important by Red Hat Product Security; specific CVE identifiers and CVSS scores are not provided in the advisory. Red Hat advises installing the critical update promptly; no additional workarounds are specified.]]></description>
+      <pubDate>Wed, 02 Dec 2026 05:29:30 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-iot-security/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>2026 OT/ICS Security Firm Rankings Revealed</title>
+      <link>https://secubuzz.com/news/2026-ot-ics-security-firm-rankings-revealed-4ec428cb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-ot-ics-security-firm-rankings-revealed-4ec428cb</guid>
+      <description><![CDATA[The article ranks the top ten OT and industrial control system security firms for 2026, judging them on passive, non-disruptive detection and deep protocol coverage. Criteria focus on passive discovery that avoids shutdowns, extensive protocol support, and robust threat detection across critical infrastructure. Teams should use the rankings to choose vendors offering low-impact monitoring and comprehensive protocol visibility.]]></description>
+      <pubDate>Wed, 02 Dec 2026 05:18:00 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-ot-ics-security/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Two device types account for more than 93% of targeted IoT attacks</title>
+      <link>https://secubuzz.com/news/two-device-types-account-for-more-than-93-of-targe-beb024d0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/two-device-types-account-for-more-than-93-of-targe-beb024d0</guid>
+      <description><![CDATA[Zscaler blocked more than 7.4 million malware transactions involving Internet of Things (IoT) devices from September 2025 through August 2026, according to its 2026 ThreatLabz report. Mirai accounted for 92.9% of the unique malware payloads observed. The malware first appeared a decade ago and remains active despite repeated takedown efforts.]]></description>
+      <pubDate>Wed, 02 Dec 2026 05:00:11 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>WhatsApp Alerts iPhone Users to Website-Based Hijack Risk</title>
       <link>https://secubuzz.com/news/whatsapp-alerts-iphone-users-to-website-based-hija-21b0ec36</link>
@@ -188,6 +215,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>RHSA-2026:106331: Important: crun security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106331-important-crun-security-update-68d04330</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106331-important-crun-security-update-68d04330</guid>
+      <description><![CDATA[An update for crun is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:27:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106331">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>zvbi Memory Flaws Could Enable Denial or Code Execution</title>
       <link>https://secubuzz.com/news/zvbi-memory-flaws-could-enable-denial-or-code-exec-c2157711</link>
       <guid isPermaLink="true">https://secubuzz.com/news/zvbi-memory-flaws-could-enable-denial-or-code-exec-c2157711</guid>
@@ -305,6 +341,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Emacs Update for RHEL 10.2</title>
+      <link>https://secubuzz.com/news/red-hat-issues-emacs-update-for-rhel-10-2-0cbe1323</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-emacs-update-for-rhel-10-2-0cbe1323</guid>
+      <description><![CDATA[Red Hat released a security update for the Emacs editor on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security, but specific CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately to mitigate potential exploitation; no additional workarounds are listed.]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:03:31 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106099">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Python-Markdown Update for RHEL 10.0</title>
+      <link>https://secubuzz.com/news/red-hat-issues-python-markdown-update-for-rhel-10-abc27642</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-python-markdown-update-for-rhel-10-abc27642</guid>
+      <description><![CDATA[Red Hat released a security update for the python-markdown package on Red Hat Enterprise Linux 10.0 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security; CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately; no additional workarounds are provided.]]></description>
+      <pubDate>Tue, 01 Dec 2026 20:48:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106003">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Releases emacs Patch for Security Flaw</title>
       <link>https://secubuzz.com/news/red-hat-releases-emacs-patch-for-security-flaw-74373094</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-emacs-patch-for-security-flaw-74373094</guid>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 01 Dec 2026 20:32:10 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106276">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Honeypot Decoy Systems Attract Attackers</title>
-      <link>https://secubuzz.com/news/honeypot-decoy-systems-attract-attackers-72291607</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/honeypot-decoy-systems-attract-attackers-72291607</guid>
-      <description><![CDATA[A honeypot is a decoy system or service designed to attract attackers by mimicking legitimate targets. Interactions with a honeypot indicate malicious activity, allowing defenders to study attacker tactics, techniques, and procedures. Deploying honeypots early in the network perimeter enhances intrusion detection, provides threat intelligence, and informs security policy adjustments.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:29:43 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/glossary/honeypot/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome 158 Released for Android</title>
-      <link>https://secubuzz.com/news/chrome-158-released-for-android-09517bd6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-158-released-for-android-09517bd6</guid>
-      <description><![CDATA[Google released Chrome 158 for Android, version 158.0.8127.107, which will appear on Google Play within days. The update focuses on stability and performance enhancements, and it incorporates the same security fixes applied to the desktop releases for Windows, Mac, and Linux. Users should install the new package promptly and report any regressions via the bug-reporting channel to maintain platform security.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:15:49 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Updates Extended Stable Channel to 156.0.8078.129</title>
-      <link>https://secubuzz.com/news/chrome-updates-extended-stable-channel-to-156-0-80-da74d5fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-updates-extended-stable-channel-to-156-0-80-da74d5fd</guid>
-      <description><![CDATA[Google Chrome released a Stable channel update to 156.0.8078.129 for Windows and Mac, rolling out over the coming days and weeks. The update includes pending security changes that will be applied shortly, addressing identified vulnerabilities and improving browser resilience. Security teams should install the new build via Chrome’s update mechanism or download the installer to ensure protection against known exploits.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:13:53 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Stable Update Adds Two Critical CVEs</title>
-      <link>https://secubuzz.com/news/chrome-stable-update-adds-two-critical-cves-b7082539</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-stable-update-adds-two-critical-cves-b7082539</guid>
-      <description><![CDATA[Google Chrome’s stable channel update for Windows, macOS, and Linux adds 229 fixes, including two critical bugs. CVE-2026-141751 is a use-after-free in writing assistance, while CVE-2026-141729 is a buffer overflow in ANGLE. The patch is released via the stable channel; users should update to 158.0.8127.107/108 immediately to mitigate the flaws.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:13:50 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Demonstrates Shadow AI Discovery Report</title>
-      <link>https://secubuzz.com/news/arctic-wolf-demonstrates-shadow-ai-discovery-repor-5404fde9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-demonstrates-shadow-ai-discovery-repor-5404fde9</guid>
-      <description><![CDATA[Arctic Wolf showcased its Shadow AI Discovery Report, an inventory tool that catalogs AI services deployed within an organization. The report uses telemetry from the MDR solution to assess usage patterns and highlight risk vectors of third-party AI platforms. Security teams can use the insights to enforce usage policies, monitor for anomalous activity, and apply mitigations before vulnerabilities are exploited.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:10:30 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/technical-videos/how-arctic-wolfs-shadow-ai-discovery-reports-your-organizations-ai-service-usage/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:102912: Important: OpenShift Container Platform 4.19.57 packages and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-102912-important-openshift-container-pla-efe8e345</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-102912-important-openshift-container-pla-efe8e345</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.19.57 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:08:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:102912">Red Hat Security Advisories</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

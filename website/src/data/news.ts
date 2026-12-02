@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8",
+    "title": "Red Hat Issues Gnome-Remote-Desktop Update for RHEL 8.6",
+    "summary": "Red Hat released a security update for gnome-remote-desktop on Red Hat Enterprise Linux 8.6. The update mitigates vulnerabilities rated Important by Red Hat Product Security; specific CVE identifiers and CVSS scores are not provided in the advisory. Red Hat advises installing the critical update promptly; no additional workarounds are specified.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-iot-security/",
+    "publishedAt": "2026-12-02T05:29:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gnome-remote-desktop-update-for-rhe",
+      "article-4f9841b8",
+      "4f9841b8",
+      "red-hat-issues-gnome-remote-desktop-update-for-rhe-5cc768",
+      "red-hat-issues-gnome-remote-desktop-update-for-rhel-8-6"
+    ]
+  },
+  {
+    "slug": "2026-ot-ics-security-firm-rankings-revealed-4ec428cb",
+    "title": "2026 OT/ICS Security Firm Rankings Revealed",
+    "summary": "The article ranks the top ten OT and industrial control system security firms for 2026, judging them on passive, non-disruptive detection and deep protocol coverage. Criteria focus on passive discovery that avoids shutdowns, extensive protocol support, and robust threat detection across critical infrastructure. Teams should use the rankings to choose vendors offering low-impact monitoring and comprehensive protocol visibility.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-ot-ics-security/",
+    "publishedAt": "2026-12-02T05:18:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-ot-ics-security-firm-rankings-revealed",
+      "article-4ec428cb",
+      "4ec428cb",
+      "2026-ot-ics-security-firm-rankings-revealed-72ede1"
+    ]
+  },
+  {
+    "slug": "two-device-types-account-for-more-than-93-of-targe-beb024d0",
+    "title": "Two device types account for more than 93% of targeted IoT attacks",
+    "summary": "Zscaler blocked more than 7.4 million malware transactions involving Internet of Things (IoT) devices from September 2025 through August 2026, according to its 2026 ThreatLabz report. Mirai accounted for 92.9% of the unique malware payloads observed. The malware first appeared a decade ago and remains active despite repeated takedown efforts.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/",
+    "publishedAt": "2026-12-02T05:00:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "two-device-types-account-for-more-than-93-of-targe",
+      "article-beb024d0",
+      "beb024d0",
+      "two-device-types-account-for-more-than-93-of-targe-4966cb",
+      "two-device-types-account-for-more-than-93-of-targeted-iot-at"
+    ]
+  },
+  {
     "slug": "whatsapp-alerts-iphone-users-to-website-based-hija-21b0ec36",
     "title": "WhatsApp Alerts iPhone Users to Website-Based Hijack Risk",
     "summary": "WhatsApp warned that iPhones on vulnerable iOS versions can be hijacked by visiting malicious websites, without downloading apps. The advisory reveals a flaw that permits remote code execution when a user loads a malicious page, creating a high-risk attack vector. WhatsApp urges users to update to the latest iOS and avoid untrusted sites to mitigate the vulnerability.",
@@ -384,6 +440,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-106331-important-crun-security-update-68d04330",
+    "title": "RHSA-2026:106331: Important: crun security update",
+    "summary": "An update for crun is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106331",
+    "publishedAt": "2026-12-01T21:27:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106331-important-crun-security-update",
+      "article-68d04330",
+      "68d04330",
+      "rhsa-2026-106331-important-crun-security-update-2ee333"
+    ]
+  },
+  {
     "slug": "zvbi-memory-flaws-could-enable-denial-or-code-exec-c2157711",
     "title": "zvbi Memory Flaws Could Enable Denial or Code Execution",
     "summary": "Memory handling flaws in the zvbi library could let attackers trigger denial of service or arbitrary code execution via crafted input. The issues, CVE-2025-2173 through CVE-2025-2177, arise from improper bounds checks during user data processing and have not been seen in the wild. Ubuntu advises installing the latest security updates that patch these CVEs; no interim workarounds exist.",
@@ -652,6 +726,43 @@ export const news: NewsBrief[] = [
       "d88f9b17",
       "rhsa-2026-106103-important-python-markdown-securit-2ee32b",
       "rhsa-2026-106103-important-python-markdown-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-emacs-update-for-rhel-10-2-0cbe1323",
+    "title": "Red Hat Issues Emacs Update for RHEL 10.2",
+    "summary": "Red Hat released a security update for the Emacs editor on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security, but specific CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately to mitigate potential exploitation; no additional workarounds are listed.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106099",
+    "publishedAt": "2026-12-01T21:03:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-emacs-update-for-rhel-10-2",
+      "article-0cbe1323",
+      "0cbe1323",
+      "red-hat-issues-emacs-update-for-rhel-10-2-2ee329"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-python-markdown-update-for-rhel-10-abc27642",
+    "title": "Red Hat Issues Python-Markdown Update for RHEL 10.0",
+    "summary": "Red Hat released a security update for the python-markdown package on Red Hat Enterprise Linux 10.0 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security; CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately; no additional workarounds are provided.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106003",
+    "publishedAt": "2026-12-01T20:48:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-python-markdown-update-for-rhel-10",
+      "article-abc27642",
+      "abc27642",
+      "red-hat-issues-python-markdown-update-for-rhel-10-2ee328",
+      "red-hat-issues-python-markdown-update-for-rhel-10-0"
     ]
   },
   {
@@ -9334,120 +9445,6 @@ export const news: NewsBrief[] = [
       "a6463b79",
       "microsoft-issues-hotpatch-for-windows-server-2025-47956d",
       "microsoft-issues-hotpatch-for-windows-server-2025-crashes"
-    ]
-  },
-  {
-    "slug": "nfs2root-linux-flaw-enables-remote-root-privilege-adaf3868",
-    "title": "NFS2ROOT Linux flaw enables remote root privilege escalation",
-    "summary": "A 12-year-old critical flaw in the Linux kernel’s NFS server, identified as CVE-2026-99362, permits remote attackers to gain root privileges. The flaw stems from improper validation of NFS mount options, allowing unauthenticated privilege escalation and system compromise. Kernel maintainers released an update patching the flaw; administrators should apply the latest kernel or backport the fix.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-    "publishedAt": "2026-11-27T08:06:58.000Z",
-    "cves": [
-      "CVE-2026-99362"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nfs2root-linux-flaw-enables-remote-root-privilege",
-      "article-adaf3868",
-      "adaf3868",
-      "nfs2root-linux-flaw-enables-remote-root-privilege-455bf6",
-      "nfs2root-linux-flaw-enables-remote-root-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "hex-pm-vulnerability-enables-remote-command-execut-abe0e557",
-    "title": "Hex.pm Vulnerability Enables Remote Command Execution",
-    "summary": "A flaw in hex.pm’s package handling permits attackers to execute arbitrary commands on hosted web servers. The vulnerability bypasses input validation, enabling remote code execution without authentication; no evidence of data alteration has been observed, though database reads remain unlogged. Hex.pm has issued an out-of-band patch and recommends all users upgrade to the latest release immediately to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-    "publishedAt": "2026-11-27T07:44:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hex-pm-vulnerability-enables-remote-command-execut",
-      "article-abe0e557",
-      "abe0e557",
-      "hex-pm-vulnerability-enables-remote-command-execut-1e3790",
-      "hex-pm-vulnerability-enables-remote-command-execution"
-    ]
-  },
-  {
-    "slug": "sap-source-code-compromised-via-stolen-github-toke-60a004c0",
-    "title": "SAP Source Code Compromised via Stolen GitHub Tokens",
-    "summary": "SAP detected unauthorized activity on its GitHub repositories, where attackers leveraged stolen employee tokens to duplicate and modify source code. The breach exposed internal codebases but did not yet result in external data exfiltration; the incident highlights token misuse risks. SAP has revoked compromised tokens, increased monitoring, and urged developers to enforce stricter access controls to prevent future intrusions.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-    "publishedAt": "2026-11-27T07:36:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sap-source-code-compromised-via-stolen-github-toke",
-      "article-60a004c0",
-      "60a004c0",
-      "sap-source-code-compromised-via-stolen-github-toke-6b525f",
-      "sap-source-code-compromised-via-stolen-github-tokens"
-    ]
-  },
-  {
-    "slug": "top-sse-solutions-ranked-2026-e38d4499",
-    "title": "Top SSE Solutions Ranked 2026",
-    "summary": "Security Service Edge solutions integrate SWG, CASB, ZTNA, and DLP to provide cloud-based protection. The 2026 ranking evaluates policy engine convergence, data-protection depth, and threat-prevention effectiveness across vendors. Zscaler tops the list, followed by leading providers, offering unified policy management, advanced threat analytics, and seamless integration with existing infrastructure globally.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-sse-solutions/",
-    "publishedAt": "2026-11-27T07:29:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-sse-solutions-ranked-2026",
-      "article-e38d4499",
-      "e38d4499",
-      "top-sse-solutions-ranked-2026-358ee5"
-    ]
-  },
-  {
-    "slug": "2026-ranking-of-top-ten-sase-solutions-0c5337e7",
-    "title": "2026 Ranking of Top Ten SASE Solutions",
-    "summary": "A 2026 ranking lists the top ten SASE solutions, evaluating how vendors integrate SD-WAN and cloud security. The report notes that some providers originated in networking, others in security, and a few built the architecture from the outset, affecting performance and feature parity. The article recommends reviewing vendor scores and aligning them with organizational requirements before procurement.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-sase-solutions-2/",
-    "publishedAt": "2026-11-27T07:27:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-ranking-of-top-ten-sase-solutions",
-      "article-0c5337e7",
-      "0c5337e7",
-      "2026-ranking-of-top-ten-sase-solutions-4b8b3e"
-    ]
-  },
-  {
-    "slug": "tampered-q-dir-installers-deliver-remote-access-tr-80d8ca43",
-    "title": "Tampered Q-Dir Installers Deliver Remote Access Trojans",
-    "summary": "Malicious Q-Dir and DesktopOK installers from SoftwareOK silently launched legitimate apps while injecting a Python-based RAT. The RAT grants remote command execution, letting attackers control PCs without user awareness and exploiting supply-chain trust. SoftwareOK issued a clean installer and urges users to verify checksums and update to the latest version to remove the backdoor.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-turn-trusted-windows-software/",
-    "publishedAt": "2026-11-27T07:27:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tampered-q-dir-installers-deliver-remote-access-tr",
-      "article-80d8ca43",
-      "80d8ca43",
-      "tampered-q-dir-installers-deliver-remote-access-tr-1f7dcf",
-      "tampered-q-dir-installers-deliver-remote-access-trojans"
     ]
   }
 ];
