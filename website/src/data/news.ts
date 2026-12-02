@@ -11,6 +11,155 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "osaic-wealth-breach-exposes-3-3-million-records-23dffb94",
+    "title": "Osaic Wealth Breach Exposes 3.3 Million Records",
+    "summary": "A data breach at Osaic Wealth exposed personal data of 3.3 million individuals. Attackers accessed names, SSNs, account numbers, and other sensitive information, indicating a successful compromise of the company’s data storage systems. Osaic has notified affected customers and is conducting a forensic investigation while urging users to monitor accounts for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+    "publishedAt": "2026-12-02T08:15:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "osaic-wealth-breach-exposes-3-3-million-records",
+      "article-23dffb94",
+      "23dffb94",
+      "osaic-wealth-breach-exposes-3-3-million-records-75ebd9"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-xfsprogs-security-update-6250657c",
+    "title": "Red Hat Releases xfsprogs Security Update",
+    "summary": "Red Hat issued a security update for the xfsprogs package on RHEL 8.6 and RHEL 8.6 Extended Update Support. The update addresses multiple vulnerabilities rated as Important, with CVSS scores available via referenced CVE links, mitigating potential exploitation of the XFS filesystem utilities. Administrators should apply the RHSA-2026:106280 update promptly to ensure protection against the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106280",
+    "publishedAt": "2026-12-02T08:14:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-xfsprogs-security-update",
+      "article-6250657c",
+      "6250657c",
+      "red-hat-releases-xfsprogs-security-update-2ee330"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-xfsprogs-update-for-rhel-10-0-0ee68df3",
+    "title": "Red Hat Issues xfsprogs Update for RHEL 10.0",
+    "summary": "Red Hat released an xfsprogs security update for RHEL 10.0 Extended Update Support. The patch addresses several Important-rated vulnerabilities, with CVSS scores linked to CVE references, protecting the XFS filesystem tools from exploitation. Systems should install RHSA-2026:106285 promptly to close the identified security gaps and maintain compliance with RHEL 10.0 security baselines.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106285",
+    "publishedAt": "2026-12-02T08:14:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-xfsprogs-update-for-rhel-10-0",
+      "article-0ee68df3",
+      "0ee68df3",
+      "red-hat-issues-xfsprogs-update-for-rhel-10-0-2ee330"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-105998-important-gimp-security-update-9889212b",
+    "title": "RHSA-2026:105998: Important: gimp security update",
+    "summary": "An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105998",
+    "publishedAt": "2026-12-02T08:12:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-105998-important-gimp-security-update",
+      "article-9889212b",
+      "9889212b",
+      "rhsa-2026-105998-important-gimp-security-update-2ee2d6"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106289-important-gdb-security-update-6777d65f",
+    "title": "RHSA-2026:106289: Important: gdb security update",
+    "summary": "An update for gdb is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106289",
+    "publishedAt": "2026-12-02T08:11:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106289-important-gdb-security-update",
+      "article-6777d65f",
+      "6777d65f",
+      "rhsa-2026-106289-important-gdb-security-update-2ee330"
+    ]
+  },
+  {
+    "slug": "cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li-8e7545c2",
+    "title": "CISA Adds Rejetto HFS CVE-2026-61500 to Exploit List",
+    "summary": "CISA added CVE-2026-61500, a critical flaw in Rejetto HTTP File Server, after attackers used it to compromise Check Point Security Management Servers. The vulnerability permits remote code execution via crafted HTTP requests, enabling traffic relaying and data exfiltration, and is actively exploited. Administrators should apply the vendor patch for Rejetto HFS and enforce network segmentation to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/",
+    "publishedAt": "2026-12-02T07:14:24.000Z",
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li",
+      "article-8e7545c2",
+      "8e7545c2",
+      "cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li-760509",
+      "cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-list"
+    ]
+  },
+  {
+    "slug": "microsoft-warns-cyberstrikeai-is-being-used-to-att-8243ee48",
+    "title": "Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data",
+    "summary": "Microsoft has linked an intrusion at an internet service provider (ISP) to CyberStrikeAI, an AI-assisted security testing framework. The attackers queried customer records about seven minutes after the first command investigators recovered from a compromised Linux server. Within 13 minutes of that same command, they had planted malicious PHP scripts on three other servers.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/",
+    "publishedAt": "2026-12-02T07:03:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-warns-cyberstrikeai-is-being-used-to-att",
+      "article-8243ee48",
+      "8243ee48",
+      "microsoft-warns-cyberstrikeai-is-being-used-to-att-5c5ccd",
+      "microsoft-warns-cyberstrikeai-is-being-used-to-attack-linux-"
+    ]
+  },
+  {
+    "slug": "hackers-turn-450-000-android-tv-boxes-into-money-m-7f24def5",
+    "title": "Hackers Turn 450,000 Android TV Boxes Into Money-Making Machines Using Owners’ Internet",
+    "summary": "A botnet called GreedyRat is turning infected Android TV boxes and projectors into a source of income for hackers. Instead of asking owners to pay a ransom, the malware quietly sells access to their internet connections.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/android-tv-boxes-into-money-making-machines/",
+    "publishedAt": "2026-12-02T06:47:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-turn-450-000-android-tv-boxes-into-money-m",
+      "article-7f24def5",
+      "7f24def5",
+      "hackers-turn-450-000-android-tv-boxes-into-money-m-42f9fd",
+      "hackers-turn-450-000-android-tv-boxes-into-money-making-mach"
+    ]
+  },
+  {
     "slug": "if-you-can-t-patch-a-medical-device-change-everyth-07921b0d",
     "title": "If you can’t patch a medical device, change everything around it",
     "summary": "In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records.",
@@ -9310,136 +9459,6 @@ export const news: NewsBrief[] = [
       "a6e3e1ce",
       "cisa-adds-three-exploited-vulnerabilities-to-catal-64c76d",
       "cisa-adds-three-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "microsoft-store-app-distributes-remote-control-rat-e30f06a2",
-    "title": "Microsoft Store App Distributes Remote Control RAT",
-    "summary": "A Microsoft Store app was hijacked to deliver Vinci RAT, granting attackers remote system control. The attack starts with a redirect to a fake snipping tool site, where a signed 'Snipping-Tool.exe' installer runs, installing the RAT silently. Defenders should block the malicious installer, remove the RAT, and monitor for persistence, while Microsoft reviews the store submission process.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-    "publishedAt": "2026-11-27T11:49:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-store-app-distributes-remote-control-rat",
-      "article-e30f06a2",
-      "e30f06a2",
-      "microsoft-store-app-distributes-remote-control-rat-7e245a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-ruby-security-update-2181aae0",
-    "title": "Red Hat Issues Critical Ruby Security Update",
-    "summary": "Red Hat released a critical Ruby security update for RHEL 9.2 Update Services for SAP Solutions, addressing multiple high-severity flaws. The advisory lists no CVE IDs but notes each flaw has a CVSS base score, indicating potential unauthenticated remote code execution. Red Hat urges immediate patching via the Customer Portal or automated tools to mitigate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104037",
-    "publishedAt": "2026-11-27T11:44:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-ruby-security-update",
-      "article-2181aae0",
-      "2181aae0",
-      "red-hat-issues-critical-ruby-security-update-2ee23f"
-    ]
-  },
-  {
-    "slug": "microsoft-eliminates-wsus-role-in-windows-server-2-bb4f54f6",
-    "title": "Microsoft Eliminates WSUS Role in Windows Server 2028",
-    "summary": "Microsoft announced the removal of the WSUS server role from its upcoming Windows Server 2028 release. The change eliminates the need for separate WSUS infrastructure, simplifying update management but requiring administrators to adopt alternative patch distribution methods. Administrators should plan migration to Windows Update Services for Business or third-party solutions and update documentation accordingly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-    "publishedAt": "2026-11-27T11:18:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-eliminates-wsus-role-in-windows-server-2",
-      "article-bb4f54f6",
-      "bb4f54f6",
-      "microsoft-eliminates-wsus-role-in-windows-server-2-5d58f2",
-      "microsoft-eliminates-wsus-role-in-windows-server-2028"
-    ]
-  },
-  {
-    "slug": "state-hackers-adopt-artex-ai-penetration-tool-52ce8d8a",
-    "title": "State Hackers Adopt ARTEX AI Penetration Tool",
-    "summary": "Chinese and North Korean state-sponsored groups have begun deploying the ARTEX AI-driven penetration framework in attacks, per Microsoft Threat Intelligence. ARTEX, released on GitHub by user Autumn-27 in July 2026, autonomously plans and executes attack steps based on operator-defined goals, leveraging large language models. Security teams should monitor for ARTEX-based activity and harden controls against automated AI-driven exploitation.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/",
-    "publishedAt": "2026-11-27T11:06:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "state-hackers-adopt-artex-ai-penetration-tool",
-      "article-52ce8d8a",
-      "52ce8d8a",
-      "state-hackers-adopt-artex-ai-penetration-tool-1736b5"
-    ]
-  },
-  {
-    "slug": "usda-radware-breaches-highlight-rising-cyber-threa-3d477fd6",
-    "title": "USDA, Radware Breaches Highlight Rising Cyber Threats",
-    "summary": "The advisory cites a USDA payment systems breach, a Radware hack, and claims RansomwareHelp profited from ransom payments. The USDA breach exposed payment data, while Radware’s compromise could affect its security services, highlighting the need for strong incident response. Teams should review incident reports, patch affected systems, and enhance monitoring to detect similar breaches.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-    "publishedAt": "2026-11-27T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usda-radware-breaches-highlight-rising-cyber-threa",
-      "article-3d477fd6",
-      "3d477fd6",
-      "usda-radware-breaches-highlight-rising-cyber-threa-402104",
-      "usda-radware-breaches-highlight-rising-cyber-threats"
-    ]
-  },
-  {
-    "slug": "metrics-designed-for-display-not-operational-insig-7df07811",
-    "title": "Metrics Designed for Display, Not Operational Insight",
-    "summary": "Security metrics are often curated for presentation rather than operational insight, creating a misleading view of an organization’s risk posture. Aggregating data between quarterly reviews and status updates can obscure real-time threats, leaving teams unaware of evolving attack vectors. Continuous, real-time monitoring and transparent reporting frameworks align metrics with actual security events, enabling timely response.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-    "publishedAt": "2026-11-27T10:32:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "metrics-designed-for-display-not-operational-insig",
-      "article-7df07811",
-      "7df07811",
-      "metrics-designed-for-display-not-operational-insig-192a7c",
-      "metrics-designed-for-display-not-operational-insight"
-    ]
-  },
-  {
-    "slug": "drupal-reports-exploited-site-takeover-vulnerabili-7db66afe",
-    "title": "Drupal Reports Exploited Site Takeover Vulnerability",
-    "summary": "Drupal security team reports a second critical flaw that lets attackers breach and hijack unpatched sites. The vulnerability enables remote code execution and full site takeover, and has already been used in active attacks; no patch is available. Drupal urges immediate application of the latest security release or patch to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-    "publishedAt": "2026-11-27T10:10:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-reports-exploited-site-takeover-vulnerabili",
-      "article-7db66afe",
-      "7db66afe",
-      "drupal-reports-exploited-site-takeover-vulnerabili-1232bf",
-      "drupal-reports-exploited-site-takeover-vulnerability"
     ]
   }
 ];

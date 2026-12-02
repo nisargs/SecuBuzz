@@ -5,8 +5,80 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:43:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:46:35 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Osaic Wealth Breach Exposes 3.3 Million Records</title>
+      <link>https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-records-23dffb94</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-records-23dffb94</guid>
+      <description><![CDATA[A data breach at Osaic Wealth exposed personal data of 3.3 million individuals. Attackers accessed names, SSNs, account numbers, and other sensitive information, indicating a successful compromise of the company’s data storage systems. Osaic has notified affected customers and is conducting a forensic investigation while urging users to monitor accounts for suspicious activity.]]></description>
+      <pubDate>Wed, 02 Dec 2026 08:15:56 GMT</pubDate>
+      <source url="https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases xfsprogs Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-xfsprogs-security-update-6250657c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-xfsprogs-security-update-6250657c</guid>
+      <description><![CDATA[Red Hat issued a security update for the xfsprogs package on RHEL 8.6 and RHEL 8.6 Extended Update Support. The update addresses multiple vulnerabilities rated as Important, with CVSS scores available via referenced CVE links, mitigating potential exploitation of the XFS filesystem utilities. Administrators should apply the RHSA-2026:106280 update promptly to ensure protection against the identified flaws.]]></description>
+      <pubDate>Wed, 02 Dec 2026 08:14:35 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106280">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues xfsprogs Update for RHEL 10.0</title>
+      <link>https://secubuzz.com/news/red-hat-issues-xfsprogs-update-for-rhel-10-0-0ee68df3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-xfsprogs-update-for-rhel-10-0-0ee68df3</guid>
+      <description><![CDATA[Red Hat released an xfsprogs security update for RHEL 10.0 Extended Update Support. The patch addresses several Important-rated vulnerabilities, with CVSS scores linked to CVE references, protecting the XFS filesystem tools from exploitation. Systems should install RHSA-2026:106285 promptly to close the identified security gaps and maintain compliance with RHEL 10.0 security baselines.]]></description>
+      <pubDate>Wed, 02 Dec 2026 08:14:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106285">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:105998: Important: gimp security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-105998-important-gimp-security-update-9889212b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-105998-important-gimp-security-update-9889212b</guid>
+      <description><![CDATA[An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 08:12:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105998">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106289: Important: gdb security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106289-important-gdb-security-update-6777d65f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106289-important-gdb-security-update-6777d65f</guid>
+      <description><![CDATA[An update for gdb is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 02 Dec 2026 08:11:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106289">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CISA Adds Rejetto HFS CVE-2026-61500 to Exploit List</title>
+      <link>https://secubuzz.com/news/cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li-8e7545c2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li-8e7545c2</guid>
+      <description><![CDATA[CISA added CVE-2026-61500, a critical flaw in Rejetto HTTP File Server, after attackers used it to compromise Check Point Security Management Servers. The vulnerability permits remote code execution via crafted HTTP requests, enabling traffic relaying and data exfiltration, and is actively exploited. Administrators should apply the vendor patch for Rejetto HFS and enforce network segmentation to mitigate exploitation.]]></description>
+      <pubDate>Wed, 02 Dec 2026 07:14:24 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data</title>
+      <link>https://secubuzz.com/news/microsoft-warns-cyberstrikeai-is-being-used-to-att-8243ee48</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-warns-cyberstrikeai-is-being-used-to-att-8243ee48</guid>
+      <description><![CDATA[Microsoft has linked an intrusion at an internet service provider (ISP) to CyberStrikeAI, an AI-assisted security testing framework. The attackers queried customer records about seven minutes after the first command investigators recovered from a compromised Linux server. Within 13 minutes of that same command, they had planted malicious PHP scripts on three other servers.]]></description>
+      <pubDate>Wed, 02 Dec 2026 07:03:20 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Turn 450,000 Android TV Boxes Into Money-Making Machines Using Owners’ Internet</title>
+      <link>https://secubuzz.com/news/hackers-turn-450-000-android-tv-boxes-into-money-m-7f24def5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-turn-450-000-android-tv-boxes-into-money-m-7f24def5</guid>
+      <description><![CDATA[A botnet called GreedyRat is turning infected Android TV boxes and projectors into a source of income for hackers. Instead of asking owners to pay a ransom, the malware quietly sells access to their internet connections.]]></description>
+      <pubDate>Wed, 02 Dec 2026 06:47:36 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/android-tv-boxes-into-money-making-machines/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>If you can’t patch a medical device, change everything around it</title>
       <link>https://secubuzz.com/news/if-you-can-t-patch-a-medical-device-change-everyth-07921b0d</link>
@@ -383,78 +455,6 @@
       <description><![CDATA[Red Hat released a security update for the Emacs editor on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security, but specific CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately to mitigate potential exploitation; no additional workarounds are listed.]]></description>
       <pubDate>Tue, 01 Dec 2026 21:03:31 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106099">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106000: Important: libreoffice security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106000-important-libreoffice-security-up-beba4f0a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106000-important-libreoffice-security-up-beba4f0a</guid>
-      <description><![CDATA[An update for libreoffice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:03:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106000">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106101: Important: gnome-remote-desktop security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106101-important-gnome-remote-desktop-se-7d35ca12</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106101-important-gnome-remote-desktop-se-7d35ca12</guid>
-      <description><![CDATA[An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:01:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106101">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106007: Important: python-markdown security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106007-important-python-markdown-securit-e6b6307b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106007-important-python-markdown-securit-e6b6307b</guid>
-      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 21:00:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106007">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106287: Important: rsyslog security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106287-important-rsyslog-security-update-e41b594b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106287-important-rsyslog-security-update-e41b594b</guid>
-      <description><![CDATA[An update for rsyslog is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:57:10 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106287">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106290: Important: gdb security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106290-important-gdb-security-update-050419af</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106290-important-gdb-security-update-050419af</guid>
-      <description><![CDATA[An update for gdb is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:51:15 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106290">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106104: Important: python-markdown security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106104-important-python-markdown-securit-c3e12047</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106104-important-python-markdown-securit-c3e12047</guid>
-      <description><![CDATA[An update for python-markdown is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:51:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106104">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Python-Markdown Update for RHEL 10.0</title>
-      <link>https://secubuzz.com/news/red-hat-issues-python-markdown-update-for-rhel-10-abc27642</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-python-markdown-update-for-rhel-10-abc27642</guid>
-      <description><![CDATA[Red Hat released a security update for the python-markdown package on Red Hat Enterprise Linux 10.0 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security; CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately; no additional workarounds are provided.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:48:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106003">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases emacs Patch for Security Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-releases-emacs-patch-for-security-flaw-74373094</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-emacs-patch-for-security-flaw-74373094</guid>
-      <description><![CDATA[A security vulnerability in emacs on Red Hat Enterprise Linux 10 permits potential exploitation, leading Red Hat to issue an Important update. The advisory notes an Important impact and provides CVSS base scores via CVE links, signifying a high-severity risk. Administrators should apply the emacs patch immediately, verify RPM installation, and monitor for anomalous behavior.]]></description>
-      <pubDate>Tue, 01 Dec 2026 20:48:00 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106100">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
