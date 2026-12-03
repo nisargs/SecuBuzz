@@ -2,6 +2,222 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-140000",
+    "cveID": "CVE-2026-140000",
+    "slug": "cve-2026-140000",
+    "vendor": "npm",
+    "product": "websocket-driver",
+    "name": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "With the default configuration options, an unauthenticated remote client is able to force the server to retain large Buffer objects in memory far longer than necessary, by sending it a series of small fragment frames embedded in larger chunks of TCP input. This can cause substantial memory inflation and lead to the server running out of memory and crashing.",
+    "requiredAction": "Upgrade websocket-driver to version 0.8.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140000"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141556",
+    "cveID": "CVE-2026-141556",
+    "slug": "cve-2026-141556",
+    "vendor": "Pip",
+    "product": "lxml-html-clean",
+    "name": "lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "When safe_attrs_only=False, the Cleaner still tries to remove JavaScript (javascript=True is the default): it deletes on* attributes (lxml_html_clean/clean.py:381-389 in 0.4.6) and blanks javascript: URLs through doc.rewrite_links(self._remove_javascript_link) (clean.py:390).",
+    "requiredAction": "Upgrade lxml-html-clean to version 0.4.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5gvf-7wqf-r4cv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141556"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141555",
+    "cveID": "CVE-2026-141555",
+    "slug": "cve-2026-141555",
+    "vendor": "Pip",
+    "product": "lxml-html-clean",
+    "name": "lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "With comments=False, the Cleaner removes only IE conditional comments (lxml_html_clean/clean.py:363-366, kill_conditional_comments at 599-607) and keeps every other comment (421-422, 511-513). libxml2 parses the content of <noscript> as markup, so <!--</noscript> --> is a single comment node and is returned unchanged.",
+    "requiredAction": "Upgrade lxml-html-clean to version 0.4.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vfhw-gfwp-vxfj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141555"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-14534",
+    "cveID": "CVE-2026-14534",
+    "slug": "cve-2026-14534",
+    "vendor": "Pip",
+    "product": "fickling",
+    "name": "Fickling safety checks can miss dangerous standard-library imports",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 8.4,
+    "severity": "High",
+    "cwe": "CWE-184",
+    "ransomware": false,
+    "description": "The fix adds _posixsubprocess, site and atexit to the blocklist ( _posixsubprocess, site, and atexit are missing from UNSAFE_IMPORTS in fickle.py. This shares the same root cause as CVE-2026-22607 and GHSA-5cxw-w2xg-2m8h. _posixsubprocess.fork_exec: C-level process spawner. check_safety() returns LIKELY_SAFE with 0 findings on 0.1.10.",
+    "requiredAction": "Upgrade fickling to version 0.1.11 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m6fh-58r7-x697"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14534"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141553",
+    "cveID": "CVE-2026-141553",
+    "slug": "cve-2026-141553",
+    "vendor": "Pip",
+    "product": "termux-sync",
+    "name": "termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.5,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "termux-sync restore extracts each archive into the parent of the directory that archive is supposed to hold. The containment check then compares members against that wider directory, so an archive declared as usr_etc or usr_lib can write anywhere under $PREFIX, including $PREFIX/bin. This is a residual gap in the fix for GHSA-259w-wmqg-fp76 / CVE-2026-86046.",
+    "requiredAction": "Upgrade termux-sync to version 1.3.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141553"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141546",
+    "cveID": "CVE-2026-141546",
+    "slug": "cve-2026-141546",
+    "vendor": "Pip",
+    "product": "kicad-mcp-pro",
+    "name": "KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "The three variant export tools build their output path by joining an unvalidated tool argument onto the output directory, so the write lands wherever that argument points. KICAD_MCP_WORKSPACE_ROOT does not contain it. Both variant and output_name work.",
+    "requiredAction": "Upgrade kicad-mcp-pro to version 4.20.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wfmg-598x-58c5"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141546"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-135390",
+    "cveID": "CVE-2026-135390",
+    "slug": "cve-2026-135390",
+    "vendor": "Go",
+    "product": "dtls (v2) · pion",
+    "name": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "Pion DTLS does not distinguish sessions created by a client from sessions created by a server. When an application shares a SessionStore between its outbound connections and its listener, a malicious server previously contacted by the application can reuse the outbound session to bypass the listener's authentication requirements. This doesn't affect webrtc users.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cqhp-ggp7-58qj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135390"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-135389",
+    "cveID": "CVE-2026-135389",
+    "slug": "cve-2026-135389",
+    "vendor": "Go",
+    "product": "dtls (v2) · pion",
+    "name": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "Pion DTLS saves resumable sessions before the original handshake has completed client authentication. An unauthenticated attacker can create an unfinished session and then resume it to bypass required client-certificate authentication. This doesn't affect webrtc users. Discovered by Anthropic's OSS Scanner ANT-2026-8ECSI13S",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135389"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-92542",
     "cveID": "CVE-2026-92542",
     "slug": "cve-2026-92542",
@@ -1111,222 +1327,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140246"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140247",
-    "cveID": "CVE-2026-140247",
-    "slug": "cve-2026-140247",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "With default options, tar.x() / Unpack / UnpackSync can be made to create SymbolicLink entries whose targets resolve outside the extraction directory, although the README states that \"Link and SymbolicLink entries are not allowed to target locations outside of the extraction folder\". The trick is a .. segment that follows a symlink created earlier by the same archive: l1 SymbolicLink -> .",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140247"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140248",
-    "cveID": "CVE-2026-140248",
-    "slug": "cve-2026-140248",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Nested symlink target can escape node-tar extraction root",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-59",
-    "ransomware": false,
-    "description": "With default preservePaths: false, tar 7.5.22 can extract a symbolic link whose effective target is outside the extraction directory. A crafted archive first creates one in-root symlink and then a second symlink whose target contains that symlink followed by ...",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140248"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140249",
-    "cveID": "CVE-2026-140249",
-    "slug": "cve-2026-140249",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "Summary With default options, tar.x() in tar 7.5.5 through 7.5.23 (the latest release) creates a symbolic link that points outside the extraction directory, and raises no warning. The archive needs only a directory and two symlinks.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140249"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140250",
-    "cveID": "CVE-2026-140250",
-    "slug": "cve-2026-140250",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "With default options, tar.x() in tar@7.5.22 (and every release since 7.5.5) extracts a symbolic link that resolves outside the extraction directory when the link target passes through another symlink from the same archive and then uses .. — for example sub/up -> .. followed by esc -> sub/up/... Both symlink-target checks collapse ..",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140250"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140251",
-    "cveID": "CVE-2026-140251",
-    "slug": "cve-2026-140251",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-667",
-    "ransomware": false,
-    "description": "An unauthenticated remote-input denial of service allows a crafted tar archive of about 1.5 KB to permanently and silently hang node-tar's default asynchronous extraction. When a Link or SymbolicLink entry has a linkpath that is an ancestor (or descendant) directory of the entry's own path, the internal path-reservation queue enters an unsatisfiable state.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140251"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141468",
-    "cveID": "CVE-2026-141468",
-    "slug": "cve-2026-141468",
-    "vendor": "npm",
-    "product": "bootstrap",
-    "name": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 6.1,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "Bootstrap's new Toggler plugin (Bootstrap 6) rejects only the attribute name id and then calls setAttribute(attribute, value) for any other attribute named by data-bs-attribute, with the value taken from data-bs-value.",
-    "requiredAction": "Upgrade bootstrap to version 6.0.0-alpha.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pj28-6c95-2682"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141468"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141416",
-    "cveID": "CVE-2026-141416",
-    "slug": "cve-2026-141416",
-    "vendor": "npm",
-    "product": "bootstrap",
-    "name": "Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 6.1,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "Bootstrap's new Datepicker plugin (Bootstrap 6) is documented to take any Vanilla Calendar Pro setting through the data attribute data-bs-vcp-options, holding a JSON object. Bootstrap's data API JSON-decodes that attribute, and the Datepicker spreads the decoded object straight into Vanilla Calendar Pro, which renders its layouts option with innerHTML under an identity default sanitizer.",
-    "requiredAction": "Upgrade bootstrap to version 6.0.0-alpha.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141416"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141532",
-    "cveID": "CVE-2026-141532",
-    "slug": "cve-2026-141532",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable URI#origin= takes the host from the userinfo",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "Addressable::URI#origin= extracts the host from the assigned origin with a pattern that stops at the first :. When the assigned value contains userinfo with a colon, the host is taken from the userinfo instead of the authority.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cwmp-x65r-27fv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141532"
       }
     ],
     "source": "GITHUB"

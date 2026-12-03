@@ -11,6 +11,83 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "isc-stormcast-podcast-released-for-december-3-2026-8ee46196",
+    "title": "ISC Stormcast Podcast Released for December 3, 2026",
+    "summary": "The SANS Internet Storm Center published its weekly Stormcast podcast for Thursday, December 3, 2026. The episode covers recent threat intelligence trends, emerging attack techniques, and comprehensive defensive best practices for security professionals. Listeners can access the recording via the ISC website and benefit from the latest insights into the threat landscape.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33572",
+    "publishedAt": "2026-12-03T02:00:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-podcast-released-for-december-3-2026",
+      "article-8ee46196",
+      "8ee46196",
+      "isc-stormcast-podcast-released-for-december-3-2026-57dd82"
+    ]
+  },
+  {
+    "slug": "emacs-symbol-shorthand-exploit-enables-arbitrary-c-eaf3ee47",
+    "title": "Emacs Symbol Shorthand Exploit Enables Arbitrary Code",
+    "summary": "A flaw in Emacs misinterprets symbol shorthands in opened files, letting attackers trigger arbitrary code if a user opens a crafted file. The issue stems from improper handling of shorthand syntax, potentially enabling remote code execution without authentication; no public exploit yet. Ubuntu released a security update; users should install the latest Emacs package to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9467-1",
+    "publishedAt": "2026-12-03T01:13:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "emacs-symbol-shorthand-exploit-enables-arbitrary-c",
+      "article-eaf3ee47",
+      "eaf3ee47",
+      "emacs-symbol-shorthand-exploit-enables-arbitrary-c-7e4e89",
+      "emacs-symbol-shorthand-exploit-enables-arbitrary-code"
+    ]
+  },
+  {
+    "slug": "chrome-159-released-for-android-0778abb8",
+    "title": "Chrome 159 Released for Android",
+    "summary": "Google released Chrome 159 for Android to a small subset of users. The update focuses on stability and performance enhancements, with no security vulnerabilities disclosed. Users can install the update via Google Play within the next few days; bug reports should be filed through the Chrome bug tracker in the near future.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_02017500733.html",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-159-released-for-android",
+      "article-0778abb8",
+      "0778abb8",
+      "chrome-159-released-for-android-57bffb"
+    ]
+  },
+  {
+    "slug": "spice-gtk-vulnerabilities-enable-server-side-explo-942ad68c",
+    "title": "spice-gtk Vulnerabilities Enable Server-Side Exploits",
+    "summary": "spice-gtk failed to validate message sizes during demarshalling, letting a malicious authenticated server crash the client or possibly execute code. The flaw, CVE-2018-10873, and a separate QUIC image decoding issue (CVE-2020-14355) could cause denial of service or remote code execution on Ubuntu 16.04 and 18.04. Ubuntu patched both CVEs; users should update spice-gtk to the latest version.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9465-1",
+    "publishedAt": "2026-12-02T23:39:23.000Z",
+    "cves": [
+      "CVE-2018-10873",
+      "CVE-2020-14355"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "spice-gtk-vulnerabilities-enable-server-side-explo",
+      "article-942ad68c",
+      "942ad68c",
+      "spice-gtk-vulnerabilities-enable-server-side-explo-7e4e90",
+      "spice-gtk-vulnerabilities-enable-server-side-exploits"
+    ]
+  },
+  {
     "slug": "quantum-threats-demand-crypto-agility-shift-a3fe44e0",
     "title": "Quantum Threats Demand Crypto-Agility Shift",
     "summary": "Quantum computing threatens single-algorithm encryption, prompting security experts to advocate for crypto-agility. Threat actors are already preparing to exploit legacy ciphers, making the transition to multi-algorithm schemes urgent. Organizations should adopt modular cryptographic libraries, conduct cipher-strength assessments, and plan phased migrations to mitigate future quantum risks and ensure backward compatibility during the rollout.",
@@ -169,6 +246,24 @@ export const news: NewsBrief[] = [
       "article-79afdd86",
       "79afdd86",
       "usn-9463-1-cyrus-sasl-vulnerability-7e4e98"
+    ]
+  },
+  {
+    "slug": "usn-9462-1-alsa-lib-vulnerability-a26dbb69",
+    "title": "USN-9462-1: alsa-lib vulnerability",
+    "summary": "It was discovered that ALSA did not properly validate certain configuration data. If a user or automated system were tricked into using a specially crafted ALSA configuration file, an attacker could possibly use this issue to cause ALSA to crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9462-1",
+    "publishedAt": "2026-12-02T21:26:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9462-1-alsa-lib-vulnerability",
+      "article-a26dbb69",
+      "a26dbb69",
+      "usn-9462-1-alsa-lib-vulnerability-7e4e9b"
     ]
   },
   {
@@ -1076,6 +1171,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "android-17-adds-wi-fi-and-usb-safeguards-8016cc00",
+    "title": "Android 17 Adds Wi-Fi and USB Safeguards",
+    "summary": "Google rolled out Android 17 updates adding controls to stop phones from auto-joining unsecured Wi-Fi and block new USB data connections while locked. The safeguards mitigate credential theft and data exfiltration by limiting network and peripheral access on unattended devices. Users receive the update via Android OTA; administrators should enable the new Expert features in Advanced Protection settings.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/android-17-security-updates/",
+    "publishedAt": "2026-12-02T17:04:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-17-adds-wi-fi-and-usb-safeguards",
+      "article-8016cc00",
+      "8016cc00",
+      "android-17-adds-wi-fi-and-usb-safeguards-418ff4"
+    ]
+  },
+  {
     "slug": "django4shell-high-severity-flaw-could-let-hackers-542be62a",
     "title": "Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers",
     "summary": "Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Django4Shell and tracked as CVE-2026-124827, affects GeoDjango, the part of Django that handles geographic data.",
@@ -1113,6 +1226,24 @@ export const news: NewsBrief[] = [
       "9e41ec2b",
       "advantech-wise-6610-vulnerability-affects-pre-1-2-d5e8ec",
       "advantech-wise-6610-vulnerability-affects-pre-1-2-6-models"
+    ]
+  },
+  {
+    "slug": "chrome-beta-160-released-for-ios-5a9652ad",
+    "title": "Chrome Beta 160 Released for iOS",
+    "summary": "Google released Chrome Beta 160 for iOS to a subset of users. The update includes a partial list of changes, focusing on stability and performance improvements, with no security vulnerabilities disclosed. Users can install the update via the App Store within the next few days; bug reports should be filed through the Chrome bug tracker.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update.html",
+    "publishedAt": "2026-12-02T16:13:32.789Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-beta-160-released-for-ios",
+      "article-5a9652ad",
+      "5a9652ad",
+      "chrome-beta-160-released-for-ios-35ffcb"
     ]
   },
   {
@@ -1288,6 +1419,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "artex-prompt-injection-enables-shell-commands-1c242cd3",
+    "title": "Artex Prompt Injection Enables Shell Commands",
+    "summary": "A prompt-injection flaw in Artex’s AI penetration testing tool lets attackers embed malicious instructions on a website, enabling shell command execution. The issue stems from inadequate sanitization of user-supplied prompts, potentially allowing remote code execution on the host running the tool. No vendor patch is available; users should disable the tool or apply a fix when released to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+    "publishedAt": "2026-12-02T14:46:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-prompt-injection-enables-shell-commands",
+      "article-1c242cd3",
+      "1c242cd3",
+      "artex-prompt-injection-enables-shell-commands-3dd7ae"
+    ]
+  },
+  {
     "slug": "usn-9415-1-gpgme-vulnerability-457c246e",
     "title": "USN-9415-1: GPGME vulnerability",
     "summary": "Johan Carlsson discovered that GPGME incorrectly handled memory reallocation when reading status and colon-delimited lines. An attacker could possibly use this issue to cause applications using GPGME to crash, resulting in a denial of service, or execute arbitrary code.",
@@ -1303,6 +1452,24 @@ export const news: NewsBrief[] = [
       "article-457c246e",
       "457c246e",
       "usn-9415-1-gpgme-vulnerability-7e50d6"
+    ]
+  },
+  {
+    "slug": "whatsapp-logs-out-iphones-on-outdated-ios-df6b0253",
+    "title": "WhatsApp Logs Out iPhones on Outdated iOS",
+    "summary": "WhatsApp warned that opening an infected website can compromise iPhones on older iOS versions without app downloads or extra clicks. The flaw in legacy iOS allows remote code execution via web content, forcing account logout and requiring an OS update. WhatsApp is applying mitigations; users on vulnerable iOS should update to the latest release and monitor for forced logouts.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware/",
+    "publishedAt": "2026-12-02T14:42:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-logs-out-iphones-on-outdated-ios",
+      "article-df6b0253",
+      "df6b0253",
+      "whatsapp-logs-out-iphones-on-outdated-ios-39098c"
     ]
   },
   {
@@ -1928,6 +2095,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-insights-core-bug-fix-for-rhel-10-1e187ec1",
+    "title": "Red Hat Releases Insights-Core Bug Fix for RHEL 10",
+    "summary": "Red Hat released a moderate update for the insights-core component on Red Enterprise Linux 10 to address a bug. The fix resolves an internal flaw that could have permitted unauthorized access to system metrics, though no public exploit or CVE is cited. Administrators should apply the RHSA-2026:106707 update immediately to maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106707",
+    "publishedAt": "2026-12-02T10:40:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-insights-core-bug-fix-for-rhel-10",
+      "article-1e187ec1",
+      "1e187ec1",
+      "red-hat-releases-insights-core-bug-fix-for-rhel-10-2ee342"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106705-important-libreoffice-security-up-ab3d53ee",
     "title": "RHSA-2026:106705: Important: libreoffice security update",
     "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -2508,6 +2693,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "crowdstrike-safemind-detects-malicious-prompts-at-59f43676",
+    "title": "CrowdStrike SafeMind Detects Malicious Prompts at Scale",
+    "summary": "CrowdStrike introduced SafeMind Decision Models that analyze user prompts to identify malicious content before execution. The models employ machine learning to flag suspicious language patterns, reducing the risk of social engineering attacks across enterprise environments. Security teams can integrate SafeMind into existing workflows to enhance prompt validation and mitigate prompt injection threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
+    "publishedAt": "2026-12-02T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-safemind-detects-malicious-prompts-at",
+      "article-59f43676",
+      "59f43676",
+      "crowdstrike-safemind-detects-malicious-prompts-at-42981d",
+      "crowdstrike-safemind-detects-malicious-prompts-at-scale"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106603-important-libgsf-security-update-9bfdc207",
     "title": "RHSA-2026:106603: Important: libgsf security update",
     "summary": "An update for libgsf is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -2716,22 +2920,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "whatsapp-alerts-iphone-users-to-website-based-hija-21b0ec36",
-    "title": "WhatsApp Alerts iPhone Users to Website-Based Hijack Risk",
-    "summary": "WhatsApp warned that iPhones on vulnerable iOS versions can be hijacked by visiting malicious websites, without downloading apps. The advisory reveals a flaw that permits remote code execution when a user loads a malicious page, creating a high-risk attack vector. WhatsApp urges users to update to the latest iOS and avoid untrusted sites to mitigate the vulnerability.",
+    "slug": "whatsapp-warns-iphone-users-of-ios-remote-code-exe-152ede55",
+    "title": "WhatsApp Warns iPhone Users of iOS Remote Code Execution Flaw via Malicious Websites",
+    "summary": "WhatsApp warned iPhone users on outdated iOS versions that a remote code execution flaw allows device hijacking simply by visiting malicious websites. The vulnerability affects unpatched iOS releases, enabling attackers to execute arbitrary code and exfiltrate data without user interaction beyond loading a page. WhatsApp urges immediate updating to the latest iOS and avoiding untrusted sites to mitigate the threat.",
     "category": "Vulnerability",
     "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/whatsapp-iphone-warning/",
     "publishedAt": "2026-12-02T03:25:08.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
+      }
+    ],
     "aliases": [
-      "whatsapp-alerts-iphone-users-to-website-based-hija",
-      "article-21b0ec36",
-      "21b0ec36",
-      "whatsapp-alerts-iphone-users-to-website-based-hija-4912b1",
-      "whatsapp-alerts-iphone-users-to-website-based-hijack-risk"
+      "whatsapp-warns-iphone-users-of-ios-remote-code-exe",
+      "article-152ede55",
+      "152ede55",
+      "whatsapp-warns-iphone-users-of-ios-remote-code-exe-4912b1",
+      "whatsapp-warns-iphone-users-of-ios-remote-code-execution-fla"
     ]
   },
   {
@@ -2806,6 +3015,24 @@ export const news: NewsBrief[] = [
       "62ff7c27",
       "red-hat-issues-important-container-networking-upda-2ee333",
       "red-hat-issues-important-container-networking-update"
+    ]
+  },
+  {
+    "slug": "artex-campaign-compromises-over-100-organizations-21c0276f",
+    "title": "ARTEX Campaign Compromises Over 100 Organizations",
+    "summary": "The ARTEX financial campaign leveraged an agentic AI framework to infiltrate more than 100 targeted organizations within a month. The framework automated credential harvesting and lateral movement, enabling attackers to exfiltrate sensitive financial data, though specific CVEs are not disclosed. Defenders should monitor for authentication patterns, apply least privilege controls, and conduct incident response drills to mitigate similar attacks.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Sophos Threat Research",
+    "sourceUrl": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-campaign-compromises-over-100-organizations",
+      "article-21c0276f",
+      "21c0276f",
+      "artex-campaign-compromises-over-100-organizations-352fe2"
     ]
   },
   {
@@ -9255,230 +9482,6 @@ export const news: NewsBrief[] = [
       "4228b5ab",
       "abb-advises-update-for-knxnet-ip-interface-vulnera-9325dc",
       "abb-advises-update-for-knxnet-ip-interface-vulnerability"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-update-for-qt5-qt3d-28111703",
-    "title": "Red Hat Issues Update for qt5-qt3d",
-    "summary": "Red Hat released an update for qt5-qt3d on RHEL 8.8, fixing a flaw that could allow remote code execution via malformed 3D assets. The flaw, referenced by multiple CVEs, scores 8.5 CVSS, indicating high severity and potential unauthenticated exploitation. Apply the patch or upgrade to the latest RHEL 8.8; until then, disable qt5-qt3d or restrict asset ingestion to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104957",
-    "publishedAt": "2026-11-30T15:06:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-update-for-qt5-qt3d",
-      "article-28111703",
-      "28111703",
-      "red-hat-issues-update-for-qt5-qt3d-2ee261"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104949-important-python-pyasn1-security-cd6797bd",
-    "title": "RHSA-2026:104949: Important: python-pyasn1 security update",
-    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104949",
-    "publishedAt": "2026-11-30T15:04:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104949-important-python-pyasn1-security",
-      "article-cd6797bd",
-      "cd6797bd",
-      "rhsa-2026-104949-important-python-pyasn1-security-2ee261",
-      "rhsa-2026-104949-important-python-pyasn1-security-update"
-    ]
-  },
-  {
-    "slug": "ai-agents-expose-credentials-without-notice-bff1066c",
-    "title": "AI Agents Expose Credentials Without Notice",
-    "summary": "AI agents used for routine employee requests can unintentionally expose corporate credentials and bypass security controls. NordLayer’s analysis of two incidents shows the agents leveraged privileged API access and lacked proper audit logging, creating a covert credential leakage vector. Organizations should implement strict role-based access controls, monitor agent activity, and enforce least-privilege policies to mitigate this emerging threat.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-    "publishedAt": "2026-11-30T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-expose-credentials-without-notice",
-      "article-bff1066c",
-      "bff1066c",
-      "ai-agents-expose-credentials-without-notice-61b6d6"
-    ]
-  },
-  {
-    "slug": "moscow-court-orders-psychiatric-treatment-for-russ-6465834b",
-    "title": "Moscow Court Orders Psychiatric Treatment for Russian Post Hacker",
-    "summary": "A Moscow court has ordered a programmer to undergo mandatory psychiatric treatment for his involvement in the 2021 cyberattack on Russia’s state-owned postal service. The court cited the hacker’s role in compromising the Russian Post’s network, citing evidence of unauthorized access and data exfiltration. No technical patch or vulnerability is referenced; the ruling underscores the legal consequences of state-level cyberattacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/russia-post-cyberattack-sentencing",
-    "publishedAt": "2026-11-30T15:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "moscow-court-orders-psychiatric-treatment-for-russ",
-      "article-6465834b",
-      "6465834b",
-      "moscow-court-orders-psychiatric-treatment-for-russ-5c415b",
-      "moscow-court-orders-psychiatric-treatment-for-russian-post-h"
-    ]
-  },
-  {
-    "slug": "us-air-force-platform-breached-by-undisclosed-vuln-9b1c9ca9",
-    "title": "US Air Force Platform Breached by Undisclosed Vulnerability",
-    "summary": "Check Point Research reported a breach of the US Air Force’s computing platform, where attackers exploited an undisclosed software vulnerability. The intrusion disrupted application migrations and software updates, potentially exposing sensitive military and personnel data, though the full extent remains unclear. Security teams should conduct a thorough forensic investigation, apply vendor patches, and monitor for further anomalous activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Check Point Research",
-    "sourceUrl": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
-    "publishedAt": "2026-11-30T14:54:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-air-force-platform-breached-by-undisclosed-vuln",
-      "article-9b1c9ca9",
-      "9b1c9ca9",
-      "us-air-force-platform-breached-by-undisclosed-vuln-73049e",
-      "us-air-force-platform-breached-by-undisclosed-vulnerability"
-    ]
-  },
-  {
-    "slug": "hackers-advertise-one-click-google-account-hijacks-9904f8e9",
-    "title": "Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web",
-    "summary": "An underground seller claims a single click on a link hosted on a legitimate Google domain is enough to hijack a Google account. Other sellers are advertising purported Windows zero-days, including a tool that allegedly keeps Microsoft Defender running while stopping its updates.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/one-click-google-account/",
-    "publishedAt": "2026-11-30T14:35:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-advertise-one-click-google-account-hijacks",
-      "article-9904f8e9",
-      "9904f8e9",
-      "hackers-advertise-one-click-google-account-hijacks-4ed0d4",
-      "hackers-advertise-one-click-google-account-hijacks-and-windo"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104854-important-postgresql-18-security-0e34f9a2",
-    "title": "RHSA-2026:104854: Important: postgresql:18 security update",
-    "summary": "An update for the postgresql:18 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104854",
-    "publishedAt": "2026-11-30T14:31:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104854-important-postgresql-18-security",
-      "article-0e34f9a2",
-      "0e34f9a2",
-      "rhsa-2026-104854-important-postgresql-18-security-2ee25e",
-      "rhsa-2026-104854-important-postgresql-18-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-8-5aa94130",
-    "title": "Red Hat Issues Kernel Update for RHEL 8",
-    "summary": "Red Hat released a kernel update for Enterprise Linux 8 addressing several security issues. The fixes cover vulnerabilities with CVSS scores up to 8.5, but no CVE identifiers are disclosed in the advisory. Apply the kernel package via the standard update mechanism to mitigate the identified weaknesses immediately for all systems.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104852",
-    "publishedAt": "2026-11-30T14:29:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-8",
-      "article-5aa94130",
-      "5aa94130",
-      "red-hat-issues-kernel-update-for-rhel-8-2ee25d"
-    ]
-  },
-  {
-    "slug": "socket-dev-releases-function-level-reachability-fo-0dc6a948",
-    "title": "Socket.dev Releases Function-Level Reachability for Rust",
-    "summary": "Socket.dev introduces a build-aware, function-level reachability tool for Rust, tracing execution paths through dependencies and generated code to identify vulnerable functions. The tool analyzes binaries and source, mapping call graphs and highlighting functions that may be exposed to security risks without runtime instrumentation. Integrating it into CI pipelines generates reachability reports that help prioritize patching and hardening efforts.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/rust-function-level-reachability",
-    "publishedAt": "2026-11-30T14:19:45.946Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-dev-releases-function-level-reachability-fo",
-      "article-0dc6a948",
-      "0dc6a948",
-      "socket-dev-releases-function-level-reachability-fo-20895f",
-      "socket-dev-releases-function-level-reachability-for-rust"
-    ]
-  },
-  {
-    "slug": "dell-security-advisory-av26-1213-728cc7c6",
-    "title": "Dell security advisory (AV26-1213)",
-    "summary": "DSA-2026-451: Security Update for Dell Enterprise SONiC Distribution . DSA-2026-507: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple . DSA-2026-386: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple .",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1213",
-    "publishedAt": "2026-11-30T14:18:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dell-security-advisory-av26-1213",
-      "article-728cc7c6",
-      "728cc7c6",
-      "dell-security-advisory-av26-1213-699b87"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104971-important-kpatch-patch-4-18-0-553-d9894915",
-    "title": "RHSA-2026:104971: Important: kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_72_1, and kpatch-patch-4_18_0-553_85_1 security update",
-    "summary": "An update for kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_72_1, and kpatch-patch-4_18_0-553_85_1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104971",
-    "publishedAt": "2026-11-30T14:08:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104971-important-kpatch-patch-4-18-0-553",
-      "article-d9894915",
-      "d9894915",
-      "rhsa-2026-104971-important-kpatch-patch-4-18-0-553-2ee261",
-      "rhsa-2026-104971-important-kpatch-patch-4-18-0-553-109-1-kpa"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104850-important-webkit2gtk3-security-up-2a062a71",
-    "title": "RHSA-2026:104850: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104850",
-    "publishedAt": "2026-11-30T14:05:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104850-important-webkit2gtk3-security-up",
-      "article-2a062a71",
-      "2a062a71",
-      "rhsa-2026-104850-important-webkit2gtk3-security-up-2ee25d",
-      "rhsa-2026-104850-important-webkit2gtk3-security-update"
     ]
   }
 ];

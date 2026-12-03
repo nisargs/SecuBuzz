@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:49:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ISC Stormcast Podcast Released for December 3, 2026</title>
+      <link>https://secubuzz.com/news/isc-stormcast-podcast-released-for-december-3-2026-8ee46196</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-released-for-december-3-2026-8ee46196</guid>
+      <description><![CDATA[The SANS Internet Storm Center published its weekly Stormcast podcast for Thursday, December 3, 2026. The episode covers recent threat intelligence trends, emerging attack techniques, and comprehensive defensive best practices for security professionals. Listeners can access the recording via the ISC website and benefit from the latest insights into the threat landscape.]]></description>
+      <pubDate>Thu, 03 Dec 2026 02:00:03 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33572">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Emacs Symbol Shorthand Exploit Enables Arbitrary Code</title>
+      <link>https://secubuzz.com/news/emacs-symbol-shorthand-exploit-enables-arbitrary-c-eaf3ee47</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/emacs-symbol-shorthand-exploit-enables-arbitrary-c-eaf3ee47</guid>
+      <description><![CDATA[A flaw in Emacs misinterprets symbol shorthands in opened files, letting attackers trigger arbitrary code if a user opens a crafted file. The issue stems from improper handling of shorthand syntax, potentially enabling remote code execution without authentication; no public exploit yet. Ubuntu released a security update; users should install the latest Emacs package to mitigate the risk.]]></description>
+      <pubDate>Thu, 03 Dec 2026 01:13:04 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9467-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chrome 159 Released for Android</title>
+      <link>https://secubuzz.com/news/chrome-159-released-for-android-0778abb8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-159-released-for-android-0778abb8</guid>
+      <description><![CDATA[Google released Chrome 159 for Android to a small subset of users. The update focuses on stability and performance enhancements, with no security vulnerabilities disclosed. Users can install the update via Google Play within the next few days; bug reports should be filed through the Chrome bug tracker in the near future.]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_02017500733.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>spice-gtk Vulnerabilities Enable Server-Side Exploits</title>
+      <link>https://secubuzz.com/news/spice-gtk-vulnerabilities-enable-server-side-explo-942ad68c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/spice-gtk-vulnerabilities-enable-server-side-explo-942ad68c</guid>
+      <description><![CDATA[spice-gtk failed to validate message sizes during demarshalling, letting a malicious authenticated server crash the client or possibly execute code. The flaw, CVE-2018-10873, and a separate QUIC image decoding issue (CVE-2020-14355) could cause denial of service or remote code execution on Ubuntu 16.04 and 18.04. Ubuntu patched both CVEs; users should update spice-gtk to the latest version.]]></description>
+      <pubDate>Wed, 02 Dec 2026 23:39:23 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9465-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Quantum Threats Demand Crypto-Agility Shift</title>
       <link>https://secubuzz.com/news/quantum-threats-demand-crypto-agility-shift-a3fe44e0</link>
@@ -77,6 +113,15 @@
       <description><![CDATA[It was discovered that Cyrus SASL incorrectly handled certain channel binding data during SCRAM authentication. A remote attacker could possibly use this issue to cause Cyrus SASL to crash, resulting in a denial of service.]]></description>
       <pubDate>Wed, 02 Dec 2026 21:27:31 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9463-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9462-1: alsa-lib vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9462-1-alsa-lib-vulnerability-a26dbb69</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9462-1-alsa-lib-vulnerability-a26dbb69</guid>
+      <description><![CDATA[It was discovered that ALSA did not properly validate certain configuration data. If a user or automated system were tricked into using a specially crafted ALSA configuration file, an attacker could possibly use this issue to cause ALSA to crash, resulting in a denial of service.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:26:23 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9462-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -411,51 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 18:30:00 GMT</pubDate>
       <source url="https://therecord.media/accenture-foxconn-ransomware-cyber">The Record</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Veeam Vulnerabilities Exploited in Wild</title>
-      <link>https://secubuzz.com/news/veeam-vulnerabilities-exploited-in-wild-be312fb4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/veeam-vulnerabilities-exploited-in-wild-be312fb4</guid>
-      <description><![CDATA[Veeam ONE 13.1.0.7034 and Service Provider Console 9.3.0.35057 are affected by CVE-2026-58072 and CVE-2026-58073, which are actively exploited. The flaws are actively exploited, indicating a high risk of compromise for systems lacking timely patches. Administrators should apply the latest Veeam updates KB4893 and KB4892 immediately to remediate the vulnerabilities today.]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:28:52 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106934: Important: curl security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106934-important-curl-security-update-0e09e8da</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106934-important-curl-security-update-0e09e8da</guid>
-      <description><![CDATA[An update for curl is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:13:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106934">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chrome iOS Stable 159 Released with Performance Fixes</title>
-      <link>https://secubuzz.com/news/chrome-ios-stable-159-released-with-performance-fi-de6d1d9f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-ios-stable-159-released-with-performance-fi-de6d1d9f</guid>
-      <description><![CDATA[Google released Chrome Stable 159 (159.0.8154.57) for iOS, adding stability and performance enhancements. The update will appear on the App Store within hours, and users are encouraged to report new issues via bug filings. No security vulnerabilities are disclosed; the release focuses solely on performance and stability improvements for all iOS users.]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:13:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Socket.dev Introduces Alerts UI and Repository Monitoring</title>
-      <link>https://secubuzz.com/news/socket-dev-introduces-alerts-ui-and-repository-mon-fd75138f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/socket-dev-introduces-alerts-ui-and-repository-mon-fd75138f</guid>
-      <description><![CDATA[Socket.dev unveiled a redesigned Alerts UI, enabling users to view and manage security alerts more efficiently. The update adds multi-branch repository monitoring and new tools for resolving findings, searching scans, and filtering alerts. Security teams should explore the new UI, configure monitoring thresholds, and integrate alert management into existing workflows.]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:07:28 GMT</pubDate>
-      <source url="https://socket.dev/blog/new-alerts-ui-and-alert-management">Socket.dev</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106876: Important: mstflint security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106876-important-mstflint-security-updat-89f1e58e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106876-important-mstflint-security-updat-89f1e58e</guid>
-      <description><![CDATA[An update for mstflint is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:05:18 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106876">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
