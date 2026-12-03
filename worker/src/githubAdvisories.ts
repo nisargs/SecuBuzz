@@ -1,5 +1,86 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-88991",
+    "cveID": "CVE-2026-88991",
+    "slug": "cve-2026-88991",
+    "vendor": "Composer",
+    "product": "silverstripe/userforms",
+    "name": "silverstripe/userforms allows server-side template injection in email subjects",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-1336",
+    "ransomware": false,
+    "description": "The email subject of a user-defined form email recipient was rendered as a template when the form was submitted. A CMS author who can edit user defined forms could use template code in this field to run code on the server. This vulnerability has no commit of its own to resolve it. Instead, the fix for SS-2026-001 also fixes it. Jack Wallace from Bastion Security",
+    "requiredAction": "Upgrade silverstripe/userforms to version 6.4.10 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8f3c-h6mw-83ch"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88991"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-88990",
+    "cveID": "CVE-2026-88990",
+    "slug": "cve-2026-88990",
+    "vendor": "Composer",
+    "product": "symbiote/silverstripe-advancedworkflow",
+    "name": "symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-1336",
+    "ransomware": false,
+    "description": "The email template of an advanced workflow \"Notify Users\" action was rendered as a template when the action ran. A CMS user who can edit workflow definitions could use template code in this field to run code on the server. This vulnerability has no commit of its own to resolve it. Instead, the fix for SS-2026-002 also fixes it. Jack Wallace from Bastion Security",
+    "requiredAction": "Upgrade symbiote/silverstripe-advancedworkflow to version 6.4.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-32cf-mp5x-gv7j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88990"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-65840",
+    "cveID": "CVE-2026-65840",
+    "slug": "cve-2026-65840",
+    "vendor": "Go",
+    "product": "fider · getfider",
+    "name": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 9.6,
+    "severity": "Critical",
+    "cwe": "CWE-639",
+    "ransomware": false,
+    "description": "In multi-tenant mode (HOST_MODE=multi), an attacker can use an email verification key issued by Tenant A to authenticate as the same email address on Tenant B. This completely bypasses tenant isolation and allows unauthorized account takeover across tenants. Single-host deployments (HOST_MODE=single, the default) are NOT affected.",
+    "requiredAction": "Upgrade fider · getfider to version 0.36.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65840"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-140000",
     "cveID": "CVE-2026-140000",
     "slug": "cve-2026-140000",
@@ -1244,87 +1325,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140242"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140244",
-    "cveID": "CVE-2026-140244",
-    "slug": "cve-2026-140244",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "node-tar checks that a symlink's target stays inside cwd, but the check is lexical. It runs path.resolve(dirname, linkpath), which collapses .. without following symlinks. Entry 1 s1 -> . is accepted because its target is cwd. Entry 2 s2 -> s1/../secret.txt resolves lexically to <cwd>/secret.txt and is accepted too.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140244"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140245",
-    "cveID": "CVE-2026-140245",
-    "slug": "cve-2026-140245",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "A relative symlink linkpath is validated against path.posix.dirname(entry.path) but created at path.resolve(cwd, entry.path). An entry named 'x/.' shifts the check's base one level shallower, so one '..' is absorbed by the check and the link still escapes the extraction directory, with default options and no warning. Regression in 7.5.5-7.5.22 (introduced by the #450 fix).",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140245"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140246",
-    "cveID": "CVE-2026-140246",
-    "slug": "cve-2026-140246",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "On a non-Windows host, extracting a crafted tar with default options makes node-tar (<= 7.5.22, current latest) create a SymbolicLink whose target resolves OUTSIDE the extraction directory, breaking the documented guarantee that \"Link and SymbolicLink entries are not allowed to target locations outside of the extraction folder\".",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140246"
       }
     ],
     "source": "GITHUB"

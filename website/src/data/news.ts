@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-perl-text-csv-xs-security-update-a6b44fa6",
+    "title": "Red Hat Issues Perl-Text-CSV_XS Security Update",
+    "summary": "A flaw in perl-Text-CSV_XS on Red Hat Enterprise Linux 10 has been identified, prompting a vendor-issued security update. Red Hat rates the issue as Important, with a CVSS base score indicating high risk, though no public exploit is known. Apply the latest perl-Text-CSV_XS update via RHEL10 channels to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107908",
+    "publishedAt": "2026-12-03T17:23:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-perl-text-csv-xs-security-update",
+      "article-a6b44fa6",
+      "a6b44fa6",
+      "red-hat-issues-perl-text-csv-xs-security-update-2ee3be"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-postgresql-odbc-security-update-6b4f90b1",
+    "title": "Red Hat Issues PostgreSQL-ODBC Security Update",
+    "summary": "A vulnerability in the postgresql-odbc driver on Red Hat Enterprise Linux 10 has been discovered, leading to a vendor-issued security patch. Red Hat classifies the flaw as Important, assigning a CVSS base score that signals significant exploitation potential, though no active exploit has been reported. Install the latest postgresql-odbc update through RHEL10 update channels to resolve the issue.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107915",
+    "publishedAt": "2026-12-03T17:21:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-postgresql-odbc-security-update",
+      "article-6b4f90b1",
+      "6b4f90b1",
+      "red-hat-issues-postgresql-odbc-security-update-2ee3be"
+    ]
+  },
+  {
+    "slug": "socket-zero-automates-rubygems-cve-remediation-9371b1ce",
+    "title": "Socket Zero Automates RubyGems CVE Remediation",
+    "summary": "Socket Zero launches an automated remediation platform that applies upgrades and targeted patches to address vulnerabilities across software stacks. The solution claims to cover 100% of known, patchable RubyGems CVEs, streamlining patch management for Ruby applications. Users can integrate Socket Zero into CI/CD pipelines to automatically apply the latest patches, reducing manual intervention.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/zero",
+    "publishedAt": "2026-12-03T17:01:14.231Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "socket-zero-automates-rubygems-cve-remediation",
+      "article-9371b1ce",
+      "9371b1ce",
+      "socket-zero-automates-rubygems-cve-remediation-579876"
+    ]
+  },
+  {
+    "slug": "foxconn-confirms-server-hack-by-whitearmor-ransomw-ae9c7232",
+    "title": "Foxconn Confirms Server Hack by WhiteArmor Ransomware",
+    "summary": "Foxconn confirmed a server compromise by the WhiteArmor ransomware group, which has exfiltrated recruitment and employee records. WhiteArmor demands a $15 million ransom, marking a high-profile extortion attempt against a major electronics manufacturer. Foxconn should enforce immediate incident response, isolate affected systems, and apply the latest security patches to mitigate further compromise.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+    "publishedAt": "2026-12-03T16:51:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "foxconn-confirms-server-hack-by-whitearmor-ransomw",
+      "article-ae9c7232",
+      "ae9c7232",
+      "foxconn-confirms-server-hack-by-whitearmor-ransomw-7426c5",
+      "foxconn-confirms-server-hack-by-whitearmor-ransomware"
+    ]
+  },
+  {
     "slug": "red-hat-updates-jboss-apache-http-server-2-4-62-sp-7559babe",
     "title": "Red Hat Updates JBoss Apache HTTP Server 2.4.62 SP8",
     "summary": "Red Hat released a security update for JBoss Core Services Apache HTTP Server 2.4.62 SP8, fixing multiple vulnerabilities exploitable by remote attackers. The update is rated Important, with CVSS base scores for each flaw listed in the CVE references, indicating moderate-to-high risk. Apply the patch via Red Hat’s update channels to prevent exploitation.",
@@ -128,6 +201,44 @@ export const news: NewsBrief[] = [
       "article-4bc2d8cc",
       "4bc2d8cc",
       "red-hat-updates-microshift-4-21-44-security-2ee23f"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106969-important-red-hat-jboss-core-serv-be228b03",
+    "title": "RHSA-2026:106969: Important: Red Hat JBoss Core Services Apache HTTP Server 2.4.62 SP8 security update",
+    "summary": "Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 8 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106969",
+    "publishedAt": "2026-12-03T15:03:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106969-important-red-hat-jboss-core-serv",
+      "article-be228b03",
+      "be228b03",
+      "rhsa-2026-106969-important-red-hat-jboss-core-serv-2ee34a",
+      "rhsa-2026-106969-important-red-hat-jboss-core-services-apach"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-104057-important-openshift-container-pla-e588bb71",
+    "title": "RHSA-2026:104057: Important: OpenShift Container Platform 4.14.79 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.14.79 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.14. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104057",
+    "publishedAt": "2026-12-03T15:02:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-104057-important-openshift-container-pla",
+      "article-e588bb71",
+      "e588bb71",
+      "rhsa-2026-104057-important-openshift-container-pla-2ee23f",
+      "rhsa-2026-104057-important-openshift-container-platform-4-14"
     ]
   },
   {
@@ -9396,116 +9507,6 @@ export const news: NewsBrief[] = [
       "article-f82f2b8b",
       "f82f2b8b",
       "rhsa-2026-104745-important-fltk-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104760-important-mariadb-10-11-security-3ffcb5a7",
-    "title": "RHSA-2026:104760: Important: mariadb:10.11 security update",
-    "summary": "An update for the mariadb:10.11 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104760",
-    "publishedAt": "2026-12-01T02:34:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104760-important-mariadb-10-11-security",
-      "article-3ffcb5a7",
-      "3ffcb5a7",
-      "rhsa-2026-104760-important-mariadb-10-11-security-2ee25a",
-      "rhsa-2026-104760-important-mariadb-10-11-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-update-for-grafana-pcp-6e0e98dc",
-    "title": "Red Hat Issues Moderate Update for Grafana-PCP",
-    "summary": "Red Hat released a security update for the grafana-pcp component on Red Enterprise Linux 8. The update addresses multiple vulnerabilities with a CVSS base score indicating moderate risk, and no active exploitation has been reported. Users should apply the RHSA-2026:104768 update immediately to mitigate potential remote code execution threats and ensure system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104768",
-    "publishedAt": "2026-12-01T02:32:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-update-for-grafana-pcp",
-      "article-6e0e98dc",
-      "6e0e98dc",
-      "red-hat-issues-moderate-update-for-grafana-pcp-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-update-for-grafana-3457691d",
-    "title": "Red Hat Issues Moderate Update for Grafana",
-    "summary": "Red Hat released a security update for the grafana component on Red Enterprise Linux 8. The update mitigates multiple vulnerabilities with a CVSS base score indicating moderate risk, and no active exploitation has been observed. Users should apply the RHSA-2026:104769 update immediately to prevent potential remote code execution and maintain system security.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104769",
-    "publishedAt": "2026-12-01T02:32:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-update-for-grafana",
-      "article-3457691d",
-      "3457691d",
-      "red-hat-issues-moderate-update-for-grafana-2ee25a"
-    ]
-  },
-  {
-    "slug": "claude-ai-discovers-theoretical-quantum-attack-on-10dcd635",
-    "title": "Claude AI Discovers Theoretical Quantum Attack on ML-KEM, ML-DSA",
-    "summary": "Anthropic’s Claude models uncovered a quantum algorithm that, in theory, can solve the math behind ML-KEM and ML-DSA faster as key sizes grow. These schemes are NIST post-quantum standards, yet 21 cryptographers assessed the results and found no practical exploitation path. No patch is required now; teams should watch for future proof-of-concept releases but the attack remains theoretical.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-    "publishedAt": "2026-12-01T02:29:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "claude-ai-discovers-theoretical-quantum-attack-on",
-      "article-10dcd635",
-      "10dcd635",
-      "claude-ai-discovers-theoretical-quantum-attack-on-c977cb",
-      "claude-ai-discovers-theoretical-quantum-attack-on-ml-kem-ml-"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-released-for-dec-1-2026-8b2376fd",
-    "title": "ISC Stormcast Released for Dec 1, 2026",
-    "summary": "The SANS Internet Storm Center published its weekly Stormcast briefing for Tuesday, December 1, 2026. The briefing summarizes global threat activity, emerging tactics, and notable incidents, providing analysts with contextual insights and trend analysis. No security patches or vulnerability disclosures are included; the release serves as a general threat intelligence update.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33560",
-    "publishedAt": "2026-12-01T02:00:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-released-for-dec-1-2026",
-      "article-8b2376fd",
-      "8b2376fd",
-      "isc-stormcast-released-for-dec-1-2026-57dd81"
-    ]
-  },
-  {
-    "slug": "anthropic-adds-claude-security-scans-to-github-prs-2d6d0a01",
-    "title": "Anthropic Adds Claude Security Scans to GitHub PRs",
-    "summary": "Anthropic expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before merge. The GitHub Actions integration reviews proposed code changes, posts findings with fixes, and can block merges when severity thresholds are met. Developers can use the tool to detect issues early, but no patch or vulnerability is disclosed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/claude-security-scans-to-github/",
-    "publishedAt": "2026-12-01T01:57:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-adds-claude-security-scans-to-github-prs",
-      "article-2d6d0a01",
-      "2d6d0a01",
-      "anthropic-adds-claude-security-scans-to-github-prs-4adebe"
     ]
   }
 ];

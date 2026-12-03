@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:45:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:44:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Perl-Text-CSV_XS Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-perl-text-csv-xs-security-update-a6b44fa6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-perl-text-csv-xs-security-update-a6b44fa6</guid>
+      <description><![CDATA[A flaw in perl-Text-CSV_XS on Red Hat Enterprise Linux 10 has been identified, prompting a vendor-issued security update. Red Hat rates the issue as Important, with a CVSS base score indicating high risk, though no public exploit is known. Apply the latest perl-Text-CSV_XS update via RHEL10 channels to mitigate the vulnerability.]]></description>
+      <pubDate>Thu, 03 Dec 2026 17:23:16 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107908">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues PostgreSQL-ODBC Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-postgresql-odbc-security-update-6b4f90b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-postgresql-odbc-security-update-6b4f90b1</guid>
+      <description><![CDATA[A vulnerability in the postgresql-odbc driver on Red Hat Enterprise Linux 10 has been discovered, leading to a vendor-issued security patch. Red Hat classifies the flaw as Important, assigning a CVSS base score that signals significant exploitation potential, though no active exploit has been reported. Install the latest postgresql-odbc update through RHEL10 update channels to resolve the issue.]]></description>
+      <pubDate>Thu, 03 Dec 2026 17:21:31 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107915">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Socket Zero Automates RubyGems CVE Remediation</title>
+      <link>https://secubuzz.com/news/socket-zero-automates-rubygems-cve-remediation-9371b1ce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/socket-zero-automates-rubygems-cve-remediation-9371b1ce</guid>
+      <description><![CDATA[Socket Zero launches an automated remediation platform that applies upgrades and targeted patches to address vulnerabilities across software stacks. The solution claims to cover 100% of known, patchable RubyGems CVEs, streamlining patch management for Ruby applications. Users can integrate Socket Zero into CI/CD pipelines to automatically apply the latest patches, reducing manual intervention.]]></description>
+      <pubDate>Thu, 03 Dec 2026 17:01:14 GMT</pubDate>
+      <source url="https://socket.dev/blog/zero">Socket.dev</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Foxconn Confirms Server Hack by WhiteArmor Ransomware</title>
+      <link>https://secubuzz.com/news/foxconn-confirms-server-hack-by-whitearmor-ransomw-ae9c7232</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/foxconn-confirms-server-hack-by-whitearmor-ransomw-ae9c7232</guid>
+      <description><![CDATA[Foxconn confirmed a server compromise by the WhiteArmor ransomware group, which has exfiltrated recruitment and employee records. WhiteArmor demands a $15 million ransom, marking a high-profile extortion attempt against a major electronics manufacturer. Foxconn should enforce immediate incident response, isolate affected systems, and apply the latest security patches to mitigate further compromise.]]></description>
+      <pubDate>Thu, 03 Dec 2026 16:51:28 GMT</pubDate>
+      <source url="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">SecurityWeek</source>
+      <category>Ransomware</category>
+    </item>
     <item>
       <title>Red Hat Updates JBoss Apache HTTP Server 2.4.62 SP8</title>
       <link>https://secubuzz.com/news/red-hat-updates-jboss-apache-http-server-2-4-62-sp-7559babe</link>
@@ -60,6 +96,24 @@
       <pubDate>Thu, 03 Dec 2026 15:10:30 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:104055">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106969: Important: Red Hat JBoss Core Services Apache HTTP Server 2.4.62 SP8 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106969-important-red-hat-jboss-core-serv-be228b03</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106969-important-red-hat-jboss-core-serv-be228b03</guid>
+      <description><![CDATA[Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 8 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:03:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106969">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:104057: Important: OpenShift Container Platform 4.14.79 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-104057-important-openshift-container-pla-e588bb71</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104057-important-openshift-container-pla-e588bb71</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.14.79 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.14. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:02:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104057">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>JetBrains security advisory (AV26-1224)</title>
@@ -402,60 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 10:32:11 GMT</pubDate>
       <source url="https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/">SecurityWeek</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Autodesk Sync Errors After Windows 11 Update</title>
-      <link>https://secubuzz.com/news/autodesk-sync-errors-after-windows-11-update-fe0431c6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/autodesk-sync-errors-after-windows-11-update-fe0431c6</guid>
-      <description><![CDATA[Autodesk users report cloud sync failures after installing Microsoft Windows 11 November 2026 update KB5132061 or hotpatch KB5132043. The conflict stems from the update’s kernel changes affecting Autodesk’s cloud sync, with no exploit or CVE. Microsoft advises postponing the update until a fix is released; Autodesk recommends reverting to the prior Windows version or applying the hotpatch.]]></description>
-      <pubDate>Thu, 03 Dec 2026 10:20:08 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues mstflint Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-mstflint-security-update-91986917</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-mstflint-security-update-91986917</guid>
-      <description><![CDATA[Red Hat released an important security update for mstflint on RHEL 9. The update fixes multiple vulnerabilities listed via CVE links, with CVSS scores indicating high risk, though specific CVE IDs are not named. Apply the mstflint update through the package manager to protect systems from the identified vulnerabilities today.]]></description>
-      <pubDate>Thu, 03 Dec 2026 10:08:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107641">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107642: Important: flatpak security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107642-important-flatpak-security-update-cf399f5d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107642-important-flatpak-security-update-cf399f5d</guid>
-      <description><![CDATA[An update for flatpak is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 10:05:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107642">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107644: Important: flatpak security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107644-important-flatpak-security-update-a25576c5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107644-important-flatpak-security-update-a25576c5</guid>
-      <description><![CDATA[An update for flatpak is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 10:02:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107644">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI-Powered Malware Can Decide How to Attack Windows PCs Without Human Instructions</title>
-      <link>https://secubuzz.com/news/ai-powered-malware-can-decide-how-to-attack-window-7650f917</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-powered-malware-can-decide-how-to-attack-window-7650f917</guid>
-      <description><![CDATA[A Windows remote access Trojan called Neural Override can choose what to do on an infected computer without waiting for its operator to send a command. The Python malware uses Telegram for remote control and an AI model to select actions such as encrypting files or setting itself up to run again after a restart.]]></description>
-      <pubDate>Thu, 03 Dec 2026 09:43:02 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-powered-malware-attack/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>vBulletin Unauthenticated RCE Exploit Public</title>
-      <link>https://secubuzz.com/news/vbulletin-unauthenticated-rce-exploit-public-74f3b953</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vbulletin-unauthenticated-rce-exploit-public-74f3b953</guid>
-      <description><![CDATA[A public proof-of-concept for CVE-2026-137330, vBulletin2Shell, lets unauthenticated attackers run OS commands on self-hosted vBulletin servers. The flaw arises from improper input validation in the forum’s file-upload handler, enabling remote code execution without credentials; no attacks reported. Red Bulletin released a patch on November 19; administrators should apply it immediately or disable the vulnerable upload feature.]]></description>
-      <pubDate>Thu, 03 Dec 2026 09:33:45 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html">The Hacker News</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
