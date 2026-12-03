@@ -1473,6 +1473,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rival-security-launches-with-10m-pay-for-results-m-bab8cf87",
+    "title": "Rival Security Launches with $10M Pay-for-Results Model",
+    "summary": "Rival Security, a stealth-born startup, has secured $10 million in funding and introduced a pay-for-results pricing model. The company deploys over 100 AI agents to automate cybersecurity tasks, promising cost efficiency by charging only for successful outcomes. The announcement positions Rival Security among emerging AI-driven security firms, though no product release or patch is currently available.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+    "publishedAt": "2026-12-02T14:40:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rival-security-launches-with-10m-pay-for-results-m",
+      "article-bab8cf87",
+      "bab8cf87",
+      "rival-security-launches-with-10m-pay-for-results-m-74d428",
+      "rival-security-launches-with-10m-pay-for-results-model"
+    ]
+  },
+  {
     "slug": "google-gemini-cli-vulnerability-enables-remote-com-4e3582a6",
     "title": "Google Gemini CLI Vulnerability Enables Remote Command Execution",
     "summary": "A critical flaw in Google Gemini CLI’s legacy GitHub Actions workflows lets unauthenticated attackers run arbitrary commands and read files via crafted issue text. Tracked as CVE-2026-85259, the vulnerability bypasses validation in the run-gemini-cli action, enabling remote code execution without login.",
@@ -1491,6 +1510,25 @@ export const news: NewsBrief[] = [
       "4e3582a6",
       "google-gemini-cli-vulnerability-enables-remote-com-5f9d2b",
       "google-gemini-cli-vulnerability-enables-remote-command-execu"
+    ]
+  },
+  {
+    "slug": "mint-security-secures-35m-funding-for-ai-agent-pla-02642787",
+    "title": "Mint Security Secures $35M Funding for AI Agent Platform",
+    "summary": "Mint Security, a stealth-born startup, has raised $35 million to develop a unified platform securing AI agents across enterprise environments. The platform aims to provide centralized governance, monitoring, and threat detection for AI workloads, addressing emerging security gaps in automated systems. No product release or patch is announced yet, but the funding signals growing investor interest in AI security solutions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+    "publishedAt": "2026-12-02T14:24:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mint-security-secures-35m-funding-for-ai-agent-pla",
+      "article-02642787",
+      "02642787",
+      "mint-security-secures-35m-funding-for-ai-agent-pla-38dbee",
+      "mint-security-secures-35m-funding-for-ai-agent-platform"
     ]
   },
   {
@@ -2132,21 +2170,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "fbi-warns-of-scammers-posing-as-european-vcs-34197150",
-    "title": "FBI warns of scammers posing as European VCs",
-    "summary": "FBI warns of scammers impersonating European venture capitalists targeting U.S. technology startups via email. Scammers exploit publicly available investment data to craft convincing messages, potentially leading to cryptocurrency theft. Startups should verify contact authenticity, avoid sharing sensitive data before independent verification, and implement email filtering and multi-factor authentication today immediately.",
+    "slug": "fbi-warns-of-fake-european-investors-targeting-u-s-5cb2476f",
+    "title": "FBI Warns of Fake European Investors Targeting U.S. Startups to Steal Crypto",
+    "summary": "The FBI warned that scammers impersonate European venture capitalists to target U.S. technology startups through unsolicited emails. Attackers exploit public investment data and conference listings, conduct prolonged negotiations, then steal cryptocurrency or sensitive information before verification. Startups should independently verify investor identities, use secure channels, monitor wallet addresses, filter email, and enable multi-factor authentication.",
     "category": "General",
-    "severity": "LOW",
+    "severity": "MEDIUM",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
     "publishedAt": "2026-12-02T10:16:28.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/fbi-warns-fake-european-investors/"
+      }
+    ],
     "aliases": [
-      "fbi-warns-of-scammers-posing-as-european-vcs",
-      "article-34197150",
-      "34197150",
-      "fbi-warns-of-scammers-posing-as-european-vcs-4ae7ab"
+      "fbi-warns-of-fake-european-investors-targeting-u-s",
+      "article-5cb2476f",
+      "5cb2476f",
+      "fbi-warns-of-fake-european-investors-targeting-u-s-4ae7ab",
+      "fbi-warns-of-fake-european-investors-targeting-u-s-startups-"
     ]
   },
   {
@@ -9444,44 +9488,6 @@ export const news: NewsBrief[] = [
       "article-b60f3ac8",
       "b60f3ac8",
       "red-hat-issues-kernel-update-for-rhel-9-6-eus-2ee261"
-    ]
-  },
-  {
-    "slug": "1password-breach-iphone-attacks-drupal-exploits-re-b7f6c6ed",
-    "title": "1Password Breach, iPhone Attacks, Drupal Exploits Recap",
-    "summary": "The recap covers a 1Password breach, iPhone attacks, Drupal exploits, and an encryption backdoor battle. It notes that job interviews, payment emails, and software updates can mask malicious activity, while login pages may be spoofed and trusted developer accounts exploited. The recap warns that security holes persist from previous fixes and that criminals are selling access to corporate systems.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-    "publishedAt": "2026-11-30T15:16:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "1password-breach-iphone-attacks-drupal-exploits-re",
-      "article-b7f6c6ed",
-      "b7f6c6ed",
-      "1password-breach-iphone-attacks-drupal-exploits-re-321e91",
-      "1password-breach-iphone-attacks-drupal-exploits-recap"
-    ]
-  },
-  {
-    "slug": "abb-advises-update-for-knxnet-ip-interface-vulnera-4228b5ab",
-    "title": "ABB Advises Update for KNXnet/IP Interface Vulnerability",
-    "summary": "ABB issued a security advisory for its KNXnet/IP Interface IPS/S3.1.1, affecting versions up to 1.0.494. The advisory notes a vulnerability that could allow unauthorized access to the control system network, but no CVE is referenced. Users should review the provided links and install any available updates through the vendor’s support portal to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215",
-    "publishedAt": "2026-11-30T15:07:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "abb-advises-update-for-knxnet-ip-interface-vulnera",
-      "article-4228b5ab",
-      "4228b5ab",
-      "abb-advises-update-for-knxnet-ip-interface-vulnera-9325dc",
-      "abb-advises-update-for-knxnet-ip-interface-vulnerability"
     ]
   }
 ];

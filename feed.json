@@ -1299,6 +1299,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+    "sourceUrl": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+    "title": "Rival Security Launches with $10M Pay-for-Results Model",
+    "headline": "Rival Security Launches with $10M Pay-for-Results Model",
+    "summary": "Rival Security, a stealth-born startup, has secured $10 million in funding and introduced a pay-for-results pricing model. The company deploys over 100 AI agents to automate cybersecurity tasks, promising cost efficiency by charging only for successful outcomes. The announcement positions Rival Security among emerging AI-driven security firms, though no product release or patch is currently available.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-02T14:40:38.000Z",
+    "ingestedAt": "2026-12-03T03:44:21.227Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/gemini-cli-security-flaw/",
     "sourceUrl": "https://cybersecuritynews.com/gemini-cli-security-flaw/",
     "title": "Google Gemini CLI Vulnerability Enables Remote Command Execution",
@@ -1312,6 +1328,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/gemini-cli-security-flaw/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+    "sourceUrl": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+    "title": "Mint Security Secures $35M Funding for AI Agent Platform",
+    "headline": "Mint Security Secures $35M Funding for AI Agent Platform",
+    "summary": "Mint Security, a stealth-born startup, has raised $35 million to develop a unified platform securing AI agents across enterprise environments. The platform aims to provide centralized governance, monitoring, and threat detection for AI workloads, addressing emerging security gaps in automated systems. No product release or patch is announced yet, but the funding signals growing investor interest in AI security solutions.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-02T14:24:38.000Z",
+    "ingestedAt": "2026-12-03T03:44:21.228Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
     "additionalSources": []
   },
   {
@@ -1882,18 +1914,23 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-    "title": "FBI warns of scammers posing as European VCs",
-    "headline": "FBI warns of scammers posing as European VCs",
-    "summary": "FBI warns of scammers impersonating European venture capitalists targeting U.S. technology startups via email. Scammers exploit publicly available investment data to craft convincing messages, potentially leading to cryptocurrency theft. Startups should verify contact authenticity, avoid sharing sensitive data before independent verification, and implement email filtering and multi-factor authentication today immediately.",
+    "title": "FBI Warns of Fake European Investors Targeting U.S. Startups to Steal Crypto",
+    "headline": "FBI Warns of Fake European Investors Targeting U.S. Startups to Steal Crypto",
+    "summary": "The FBI warned that scammers impersonate European venture capitalists to target U.S. technology startups through unsolicited emails. Attackers exploit public investment data and conference listings, conduct prolonged negotiations, then steal cryptocurrency or sensitive information before verification. Startups should independently verify investor identities, use secure channels, monitor wallet addresses, filter email, and enable multi-factor authentication.",
     "category": "GENERAL",
-    "severity": "LOW",
+    "severity": "MEDIUM",
     "source": "BleepingComputer",
     "publishedAt": "2026-12-02T10:16:28.000Z",
     "ingestedAt": "2026-12-02T10:43:27.637Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/fbi-warns-fake-european-investors/"
+      }
+    ]
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:106697",
@@ -8340,38 +8377,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:104959",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-    "sourceUrl": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-    "title": "1Password Breach, iPhone Attacks, Drupal Exploits Recap",
-    "headline": "1Password Breach, iPhone Attacks, Drupal Exploits Recap",
-    "summary": "The recap covers a 1Password breach, iPhone attacks, Drupal exploits, and an encryption backdoor battle. It notes that job interviews, payment emails, and software updates can mask malicious activity, while login pages may be spoofed and trusted developer accounts exploited. The recap warns that security holes persist from previous fixes and that criminals are selling access to corporate systems.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "publishedAt": "2026-11-30T15:16:38.000Z",
-    "ingestedAt": "2026-11-30T19:43:21.136Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215",
-    "title": "ABB Advises Update for KNXnet/IP Interface Vulnerability",
-    "headline": "ABB Advises Update for KNXnet/IP Interface Vulnerability",
-    "summary": "ABB issued a security advisory for its KNXnet/IP Interface IPS/S3.1.1, affecting versions up to 1.0.494. The advisory notes a vulnerability that could allow unauthorized access to the control system network, but no CVE is referenced. Users should review the provided links and install any available updates through the vendor’s support portal to mitigate the risk.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "publishedAt": "2026-11-30T15:07:51.000Z",
-    "ingestedAt": "2026-11-30T15:43:15.327Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215",
     "additionalSources": []
   }
 ]
