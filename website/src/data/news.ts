@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "google-releases-android-december-2026-security-upd-ba101400",
+    "title": "Google Releases Android December 2026 Security Update",
+    "summary": "Google released Android December 2026 updates patching multiple vulnerabilities and adding privacy features. The update addresses unspecified security flaws and enhances scam protection, but no CVE IDs are disclosed; the patch mitigates potential exploitation vectors. Android users should install the December 2026 update via OTA or manual download to ensure protection.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+    "publishedAt": "2026-12-03T10:32:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-releases-android-december-2026-security-upd",
+      "article-ba101400",
+      "ba101400",
+      "google-releases-android-december-2026-security-upd-254cf1",
+      "google-releases-android-december-2026-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-flatpak-security-update-c7b9d7fb",
+    "title": "Red Hat Issues Flatpak Security Update",
+    "summary": "Red Hat released an important security update for Flatpak on RHEL 9.6 EUS. The update addresses multiple vulnerabilities referenced by CVE links, with a CVSS base score indicating significant risk, but no specific CVE IDs are disclosed in the advisory. Users should apply the Flatpak update immediately via the package manager to mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107643",
+    "publishedAt": "2026-12-03T10:12:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-flatpak-security-update",
+      "article-c7b9d7fb",
+      "c7b9d7fb",
+      "red-hat-issues-flatpak-security-update-2ee3b3"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-mstflint-security-update-91986917",
+    "title": "Red Hat Issues mstflint Security Update",
+    "summary": "Red Hat released an important security update for mstflint on RHEL 9. The update fixes multiple vulnerabilities listed via CVE links, with CVSS scores indicating high risk, though specific CVE IDs are not named. Apply the mstflint update through the package manager to protect systems from the identified vulnerabilities today.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107641",
+    "publishedAt": "2026-12-03T10:08:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-mstflint-security-update",
+      "article-91986917",
+      "91986917",
+      "red-hat-issues-mstflint-security-update-2ee3b3"
+    ]
+  },
+  {
+    "slug": "ai-powered-malware-can-decide-how-to-attack-window-7650f917",
+    "title": "AI-Powered Malware Can Decide How to Attack Windows PCs Without Human Instructions",
+    "summary": "A Windows remote access Trojan called Neural Override can choose what to do on an infected computer without waiting for its operator to send a command. The Python malware uses Telegram for remote control and an AI model to select actions such as encrypting files or setting itself up to run again after a restart.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-powered-malware-attack/",
+    "publishedAt": "2026-12-03T09:43:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-powered-malware-can-decide-how-to-attack-window",
+      "article-7650f917",
+      "7650f917",
+      "ai-powered-malware-can-decide-how-to-attack-window-6fa4b6",
+      "ai-powered-malware-can-decide-how-to-attack-windows-pcs-with"
+    ]
+  },
+  {
     "slug": "vbulletin-unauthenticated-rce-exploit-public-74f3b953",
     "title": "vBulletin Unauthenticated RCE Exploit Public",
     "summary": "A public proof-of-concept for CVE-2026-137330, vBulletin2Shell, lets unauthenticated attackers run OS commands on self-hosted vBulletin servers. The flaw arises from improper input validation in the forum’s file-upload handler, enabling remote code execution without credentials; no attacks reported. Red Bulletin released a patch on November 19; administrators should apply it immediately or disable the vulnerable upload feature.",
@@ -92,6 +166,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-103811-important-openshift-container-pla-93c96d21",
+    "title": "RHSA-2026:103811: Important: OpenShift Container Platform 4.16.76 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.16.76 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103811",
+    "publishedAt": "2026-12-03T08:52:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-103811-important-openshift-container-pla",
+      "article-93c96d21",
+      "93c96d21",
+      "rhsa-2026-103811-important-openshift-container-pla-2ee1e9",
+      "rhsa-2026-103811-important-openshift-container-platform-4-16"
+    ]
+  },
+  {
     "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-ad51b8a6",
     "title": "Red Hat Issues Critical Kernel Update for RHEL 8",
     "summary": "Red Hat released a kernel security update for RHEL 8 to fix multiple vulnerabilities that could enable privilege escalation or denial of service. The update is rated Critical, and each flaw’s CVSS base score is listed in the CVE references, indicating high exploitability. Apply the kernel patch immediately per Red Hat’s guidance to prevent potential remote code execution.",
@@ -107,6 +200,25 @@ export const news: NewsBrief[] = [
       "article-ad51b8a6",
       "ad51b8a6",
       "red-hat-issues-critical-kernel-update-for-rhel-8-2ee3b3"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-103507-important-openshift-container-pla-9a6822ed",
+    "title": "RHSA-2026:103507: Important: OpenShift Container Platform 4.18.61 packages and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.18.61 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103507",
+    "publishedAt": "2026-12-03T08:14:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-103507-important-openshift-container-pla",
+      "article-9a6822ed",
+      "9a6822ed",
+      "rhsa-2026-103507-important-openshift-container-pla-2ee1dd",
+      "rhsa-2026-103507-important-openshift-container-platform-4-18"
     ]
   },
   {
@@ -498,6 +610,25 @@ export const news: NewsBrief[] = [
       "b42abfcc",
       "drp-platforms-track-look-alike-domains-and-brand-a-3afb75",
       "drp-platforms-track-look-alike-domains-and-brand-abuse"
+    ]
+  },
+  {
+    "slug": "lapdogs-proxy-network-resurfaces-with-familiar-clu-02cd4470",
+    "title": "LapDogs Proxy Network Resurfaces with Familiar Clues",
+    "summary": "A Chinese proxy network known as LapDogs, used by state hackers, reappeared on new servers after previous nodes were shut down. Operators reused file names from burned servers, leaving forensic fingerprints that aid attribution, network continues to provide services espionage traffic. Security teams should monitor for LapDogs infrastructure and block traffic to known ORB nodes to disrupt the state-sponsored relay.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/chinese-orb-proxy-network-rebuilt/",
+    "publishedAt": "2026-12-03T05:30:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lapdogs-proxy-network-resurfaces-with-familiar-clu",
+      "article-02cd4470",
+      "02cd4470",
+      "lapdogs-proxy-network-resurfaces-with-familiar-clu-6cb0c8",
+      "lapdogs-proxy-network-resurfaces-with-familiar-clues"
     ]
   },
   {
@@ -9360,142 +9491,6 @@ export const news: NewsBrief[] = [
       "80fa1720",
       "former-ciso-discusses-evolution-of-security-progra-119277",
       "former-ciso-discusses-evolution-of-security-program-manageme"
-    ]
-  },
-  {
-    "slug": "dm-exposes-customer-data-in-bazaarvoice-breach-d3b84ccb",
-    "title": "dm Exposes Customer Data in Bazaarvoice Breach",
-    "summary": "German retailer dm disclosed that customer data were exposed in a breach of Bazaarvoice, its third-party product-review platform. The incident exposed personal information such as names, addresses, and purchase histories, potentially enabling identity theft or targeted phishing. dm notified affected customers and advised them to monitor accounts, change passwords, and enable multi-factor authentication while Bazaarvoice investigates the breach.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-    "publishedAt": "2026-11-30T20:18:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dm-exposes-customer-data-in-bazaarvoice-breach",
-      "article-d3b84ccb",
-      "d3b84ccb",
-      "dm-exposes-customer-data-in-bazaarvoice-breach-7dd163"
-    ]
-  },
-  {
-    "slug": "cve-2026-137930-improper-removal-of-sensitive-info-79ab8de4",
-    "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
-    "summary": "Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST Description: We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. Impacted versions: Refer to the article for the most up-to-date and complete information.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
-    "publishedAt": "2026-11-30T20:10:27.000Z",
-    "cves": [
-      "CVE-2026-137930"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-137930-improper-removal-of-sensitive-info",
-      "article-79ab8de4",
-      "79ab8de4",
-      "cve-2026-137930-improper-removal-of-sensitive-info-4f5afe",
-      "cve-2026-137930-improper-removal-of-sensitive-information-on"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-rt-update-fixes-critical-flaw-5f9e428c",
-    "title": "Red Hat Kernel-rt Update Fixes Critical Flaw",
-    "summary": "Red Hat issued a kernel-rt update for Enterprise Linux 9.2 SAP, fixing a critical flaw that could enable privilege escalation or denial of service. The kernel bug, rated high CVSS, is exploitable remotely if local access is achieved, potentially compromising system integrity. Red Hat recommends applying the patch via standard update channels; the release also adds hardening enhancements.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104737",
-    "publishedAt": "2026-11-30T19:52:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-rt-update-fixes-critical-flaw",
-      "article-5f9e428c",
-      "5f9e428c",
-      "red-hat-kernel-rt-update-fixes-critical-flaw-2ee25a"
-    ]
-  },
-  {
-    "slug": "react2keys-campaign-harvests-credentials-via-react-0d1c30d5",
-    "title": "React2Keys Campaign Harvests Credentials via React2Shell",
-    "summary": "The React2Keys campaign automated exploitation of the critical React2Shell flaw in Next.js, harvesting credentials from cloud, AI, and CI/CD systems across 400+ organizations. The flaw permits arbitrary code execution within the application, enabling credential theft without user interaction. Apply vendor patches for React2Shell, enforce least privilege, and monitor authentication logs for suspicious activity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-    "publishedAt": "2026-11-30T19:36:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "react2keys-campaign-harvests-credentials-via-react",
-      "article-0d1c30d5",
-      "0d1c30d5",
-      "react2keys-campaign-harvests-credentials-via-react-2cd311",
-      "react2keys-campaign-harvests-credentials-via-react2shell"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-addresses-critical-flaw-45d9bd75",
-    "title": "Red Hat Kernel Update Addresses Critical Flaw",
-    "summary": "Red Hat released a kernel update for Enterprise Linux 9.2 SAP, fixing a high-CVSS flaw that could enable privilege escalation or denial of service. The vulnerability, exploitable remotely after local access, threatens system integrity. Red Hat urges users to apply the patch via standard update channels and notes added hardening measures.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104738",
-    "publishedAt": "2026-11-30T19:21:06.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104726"
-      }
-    ],
-    "aliases": [
-      "red-hat-kernel-update-addresses-critical-flaw",
-      "article-45d9bd75",
-      "45d9bd75",
-      "red-hat-kernel-update-addresses-critical-flaw-2ee25a"
-    ]
-  },
-  {
-    "slug": "open-source-tools-secure-ai-workloads-at-kubecon-c87e90af",
-    "title": "Open Source Tools Secure AI Workloads at KubeCon",
-    "summary": "The KubeCon 2026 conference highlighted the importance of open source for securing AI workloads, emphasizing community-driven solutions. Key takeaways include new open source tools designed to secure agentic AI adoption across cloud-native environments. Security teams are encouraged to integrate these tools to mitigate risks associated with autonomous AI systems in production.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
-    "publishedAt": "2026-11-30T19:15:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "open-source-tools-secure-ai-workloads-at-kubecon",
-      "article-c87e90af",
-      "c87e90af",
-      "open-source-tools-secure-ai-workloads-at-kubecon-22d934"
-    ]
-  },
-  {
-    "slug": "pcloud-reports-access-to-encrypted-password-manage-d910dbf7",
-    "title": "pCloud Reports Access to Encrypted Password Manager Data",
-    "summary": "pCloud disclosed that attackers accessed user emails and an encrypted copy of pCloud Pass data. The breach did not expose master passwords, but the encrypted data could be valuable if decrypted. pCloud recommends users monitor account activity, change passwords, and enable two-factor authentication to mitigate potential compromise, and review account logs.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-    "publishedAt": "2026-11-30T18:55:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pcloud-reports-access-to-encrypted-password-manage",
-      "article-d910dbf7",
-      "d910dbf7",
-      "pcloud-reports-access-to-encrypted-password-manage-6bfb3c",
-      "pcloud-reports-access-to-encrypted-password-manager-data"
     ]
   }
 ];
