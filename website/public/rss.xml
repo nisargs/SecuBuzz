@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:44:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:44:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:107459: Important: qt5-qt3d security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c</guid>
+      <description><![CDATA[An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 06:25:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107459">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:107458: Important: qt5-qt3d security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107458-important-qt5-qt3d-security-updat-8200d0e0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107458-important-qt5-qt3d-security-updat-8200d0e0</guid>
+      <description><![CDATA[An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 06:21:53 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107458">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Update for PostgreSQL-ODBC on RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-postgresql-odb-73a417a3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-postgresql-odb-73a417a3</guid>
+      <description><![CDATA[Red Hat released an important security update for the postgresql-odbc driver on RHEL 8, addressing multiple vulnerabilities. The update mitigates flaws that could allow attackers to exploit the driver, with CVSS scores available via CVE references. The patch is available through standard RHEL 8 update channels; administrators should apply it promptly to maintain security.]]></description>
+      <pubDate>Thu, 03 Dec 2026 05:49:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107424">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Iranian Hackers Target U.S. and U.K. Water Systems</title>
+      <link>https://secubuzz.com/news/iranian-hackers-target-u-s-and-u-k-water-systems-323a25a3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/iranian-hackers-target-u-s-and-u-k-water-systems-323a25a3</guid>
+      <description><![CDATA[A pro-Iranian threat cluster, identified by Palo Alto Networks as TGR-STA-1128, has intensified attacks against internet-exposed industrial control systems in U.S. and U.K. water, wastewater, and energy facilities. The actors exploit exposed remote access points and default credentials, risking operational disruption of critical infrastructure. Operators should harden exposed systems, enforce network segmentation, and monitor for TGR-STA-1128 indicators.]]></description>
+      <pubDate>Thu, 03 Dec 2026 05:44:47 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html">The Hacker News</source>
+      <category>Nation State</category>
+    </item>
     <item>
       <title>RHSA-2026:107432: Important: mariadb11.8 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-107432-important-mariadb11-8-security-up-7982896f</link>
@@ -15,6 +51,15 @@
       <pubDate>Thu, 03 Dec 2026 05:34:45 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107432">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>DRP Platforms Track Look-Alike Domains and Brand Abuse</title>
+      <link>https://secubuzz.com/news/drp-platforms-track-look-alike-domains-and-brand-a-b42abfcc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/drp-platforms-track-look-alike-domains-and-brand-a-b42abfcc</guid>
+      <description><![CDATA[Digital risk protection platforms monitor beyond the perimeter, tracking look-alike domains, leaked data, spoofed social accounts, exposed assets, and brand abuse. The main differentiator is whether a platform can remove fake domains, not just report them, with intelligence depth varying across vendors. The article ranks and scores the ten DRP solutions for 2026, offering guidance for organizations selecting a platform.]]></description>
+      <pubDate>Thu, 03 Dec 2026 05:34:31 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-digital-risk-protection/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Foxconn Breach: Hackers Demand $15 Million</title>
@@ -42,6 +87,15 @@
       <pubDate>Thu, 03 Dec 2026 04:04:43 GMT</pubDate>
       <source url="https://cybersecuritynews.com/netkit-telnet-vulnerability/">Cyber Security News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>OpenSSH Warns of Future Quantum Decryption Risk</title>
+      <link>https://secubuzz.com/news/openssh-warns-of-future-quantum-decryption-risk-2dedbde5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openssh-warns-of-future-quantum-decryption-risk-2dedbde5</guid>
+      <description><![CDATA[OpenSSH 10.1 alerts that quantum computers could later decrypt recorded SSH traffic when legacy key-exchange protocols are used. The warning underscores that current Diffie-Hellman or ECDH exchanges may become vulnerable to quantum attacks, exposing session keys and compromising confidentiality. Users should upgrade to the latest OpenSSH release and migrate to quantum-resistant key-exchange algorithms.]]></description>
+      <pubDate>Thu, 03 Dec 2026 02:42:15 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/openssh-post-quantum-cryptography/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Microsoft Investigates Python RAT Supply-Chain Attack</title>
@@ -402,60 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 19:17:57 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/">Arctic Wolf</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>NSO Group had ‘full access’ to data collected through spyware, Polish PM says</title>
-      <link>https://secubuzz.com/news/nso-group-had-full-access-to-data-collected-throug-79fd1ee1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nso-group-had-full-access-to-data-collected-throug-79fd1ee1</guid>
-      <description><![CDATA[Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:15:00 GMT</pubDate>
-      <source url="https://therecord.media/spyware-pegasus-poland-israel">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106877: Important: mstflint security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106877-important-mstflint-security-updat-858ffe06</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106877-important-mstflint-security-updat-858ffe06</guid>
-      <description><![CDATA[An update for mstflint is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:09:41 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106877">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Insights-Core Update Fixes Security Issues</title>
-      <link>https://secubuzz.com/news/red-hat-insights-core-update-fixes-security-issues-de8c7d54</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-insights-core-update-fixes-security-issues-de8c7d54</guid>
-      <description><![CDATA[An update for the insights-core component on Red Hat Enterprise Linux 9 addresses multiple security issues. The patch fixes several vulnerabilities rated as Moderate by Red Hat Product Security, reducing the risk of unauthorized data exposure. Red Hat advises installing the update promptly; no additional mitigations are required to ensure system integrity.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:08:37 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106861">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106878: Important: mstflint security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106878-important-mstflint-security-updat-b36e342a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106878-important-mstflint-security-updat-b36e342a</guid>
-      <description><![CDATA[An update for mstflint is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:08:28 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106878">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical Kernel Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-7d746af6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-7d746af6</guid>
-      <description><![CDATA[Red Hat issued a kernel security update for Enterprise Linux 7 Extended Lifecycle Support, addressing critical vulnerabilities. The advisory references multiple CVE entries with high CVSS scores, indicating potential unauthenticated remote code execution risks. Administrators should apply the update immediately, verify kernel integrity, and monitor for anomalous activity to mitigate exploitation.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:00:47 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107000">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases haproxy Update for RHEL 9.8 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-releases-haproxy-update-for-rhel-9-8-eus-886e0ea0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-haproxy-update-for-rhel-9-8-eus-886e0ea0</guid>
-      <description><![CDATA[A haproxy update for RHEL 9.8 EUS fixes vulnerabilities that could enable remote code execution or privilege escalation. Red Hat rates the update as Important and lists CVSS scores for each flaw via CVE links, indicating high exploitability. The patch is available through standard RHEL update channels; administrators should apply it promptly to mitigate the risks.]]></description>
-      <pubDate>Wed, 02 Dec 2026 18:58:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106834">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

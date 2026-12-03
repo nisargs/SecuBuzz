@@ -11,6 +11,81 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c",
+    "title": "RHSA-2026:107459: Important: qt5-qt3d security update",
+    "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107459",
+    "publishedAt": "2026-12-03T06:25:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107459-important-qt5-qt3d-security-updat",
+      "article-9c97310c",
+      "9c97310c",
+      "rhsa-2026-107459-important-qt5-qt3d-security-updat-2ee3ac",
+      "rhsa-2026-107459-important-qt5-qt3d-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107458-important-qt5-qt3d-security-updat-8200d0e0",
+    "title": "RHSA-2026:107458: Important: qt5-qt3d security update",
+    "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107458",
+    "publishedAt": "2026-12-03T06:21:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107458-important-qt5-qt3d-security-updat",
+      "article-8200d0e0",
+      "8200d0e0",
+      "rhsa-2026-107458-important-qt5-qt3d-security-updat-2ee3ac",
+      "rhsa-2026-107458-important-qt5-qt3d-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-update-for-postgresql-odb-73a417a3",
+    "title": "Red Hat Issues Important Update for PostgreSQL-ODBC on RHEL 8",
+    "summary": "Red Hat released an important security update for the postgresql-odbc driver on RHEL 8, addressing multiple vulnerabilities. The update mitigates flaws that could allow attackers to exploit the driver, with CVSS scores available via CVE references. The patch is available through standard RHEL 8 update channels; administrators should apply it promptly to maintain security.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107424",
+    "publishedAt": "2026-12-03T05:49:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-postgresql-odb",
+      "article-73a417a3",
+      "73a417a3",
+      "red-hat-issues-important-update-for-postgresql-odb-2ee3ab",
+      "red-hat-issues-important-update-for-postgresql-odbc-on-rhel-"
+    ]
+  },
+  {
+    "slug": "iranian-hackers-target-u-s-and-u-k-water-systems-323a25a3",
+    "title": "Iranian Hackers Target U.S. and U.K. Water Systems",
+    "summary": "A pro-Iranian threat cluster, identified by Palo Alto Networks as TGR-STA-1128, has intensified attacks against internet-exposed industrial control systems in U.S. and U.K. water, wastewater, and energy facilities. The actors exploit exposed remote access points and default credentials, risking operational disruption of critical infrastructure. Operators should harden exposed systems, enforce network segmentation, and monitor for TGR-STA-1128 indicators.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "publishedAt": "2026-12-03T05:44:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iranian-hackers-target-u-s-and-u-k-water-systems",
+      "article-323a25a3",
+      "323a25a3",
+      "iranian-hackers-target-u-s-and-u-k-water-systems-3cf1a2"
+    ]
+  },
+  {
     "slug": "rhsa-2026-107432-important-mariadb11-8-security-up-7982896f",
     "title": "RHSA-2026:107432: Important: mariadb11.8 security update",
     "summary": "An update for mariadb11.8 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -27,6 +102,25 @@ export const news: NewsBrief[] = [
       "7982896f",
       "rhsa-2026-107432-important-mariadb11-8-security-up-2ee3ab",
       "rhsa-2026-107432-important-mariadb11-8-security-update"
+    ]
+  },
+  {
+    "slug": "drp-platforms-track-look-alike-domains-and-brand-a-b42abfcc",
+    "title": "DRP Platforms Track Look-Alike Domains and Brand Abuse",
+    "summary": "Digital risk protection platforms monitor beyond the perimeter, tracking look-alike domains, leaked data, spoofed social accounts, exposed assets, and brand abuse. The main differentiator is whether a platform can remove fake domains, not just report them, with intelligence depth varying across vendors. The article ranks and scores the ten DRP solutions for 2026, offering guidance for organizations selecting a platform.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-digital-risk-protection/",
+    "publishedAt": "2026-12-03T05:34:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "drp-platforms-track-look-alike-domains-and-brand-a",
+      "article-b42abfcc",
+      "b42abfcc",
+      "drp-platforms-track-look-alike-domains-and-brand-a-3afb75",
+      "drp-platforms-track-look-alike-domains-and-brand-abuse"
     ]
   },
   {
@@ -83,6 +177,24 @@ export const news: NewsBrief[] = [
       "article-e2a10a4a",
       "e2a10a4a",
       "netkit-telnet-cve-enables-root-access-6b4e1d"
+    ]
+  },
+  {
+    "slug": "openssh-warns-of-future-quantum-decryption-risk-2dedbde5",
+    "title": "OpenSSH Warns of Future Quantum Decryption Risk",
+    "summary": "OpenSSH 10.1 alerts that quantum computers could later decrypt recorded SSH traffic when legacy key-exchange protocols are used. The warning underscores that current Diffie-Hellman or ECDH exchanges may become vulnerable to quantum attacks, exposing session keys and compromising confidentiality. Users should upgrade to the latest OpenSSH release and migrate to quantum-resistant key-exchange algorithms.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openssh-post-quantum-cryptography/",
+    "publishedAt": "2026-12-03T02:42:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openssh-warns-of-future-quantum-decryption-risk",
+      "article-2dedbde5",
+      "2dedbde5",
+      "openssh-warns-of-future-quantum-decryption-risk-3249e8"
     ]
   },
   {
@@ -2386,6 +2498,24 @@ export const news: NewsBrief[] = [
       "6fd68b3b",
       "federal-agencies-targeted-by-ai-assisted-attacks-g-4d5e8b",
       "federal-agencies-targeted-by-ai-assisted-attacks-guidance-is"
+    ]
+  },
+  {
+    "slug": "openai-models-beat-uk-ai-security-institute-test-db55f75f",
+    "title": "OpenAI Models Beat UK AI Security Institute Test",
+    "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models defeated the UK’s AI Security Institute cyber-range, the hardest AI hacking test built to date. The range simulated advanced threat scenarios, but the models leveraged large-scale language understanding to bypass defensive checks, demonstrating AI’s rapid penetration capabilities. Security teams should evaluate AI-driven attack simulations and update defensive tooling to detect language-model-based intrusion tactics.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+    "publishedAt": "2026-12-02T10:47:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openai-models-beat-uk-ai-security-institute-test",
+      "article-db55f75f",
+      "db55f75f",
+      "openai-models-beat-uk-ai-security-institute-test-67b4a6"
     ]
   },
   {
@@ -9363,142 +9493,6 @@ export const news: NewsBrief[] = [
       "6788bd9e",
       "openshift-4-22-24-releases-bug-fixes-and-security-2ee1da",
       "openshift-4-22-24-releases-bug-fixes-and-security-update"
-    ]
-  },
-  {
-    "slug": "wiz-workstation-sensor-public-preview-launches-22f1e817",
-    "title": "Wiz Workstation Sensor Public Preview Launches",
-    "summary": "Wiz has released its Workstation Sensor in public preview, aiming to map the blast radius from local workstations to the cloud. The sensor monitors rogue coding agents and malicious packages that could drift from user intent, preventing potential cloud breaches. Security teams should integrate the sensor into their endpoint detection and response workflows and monitor alerts for anomalous code execution.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-workstation-sensor-public-preview",
-    "publishedAt": "2026-11-30T17:08:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-workstation-sensor-public-preview-launches",
-      "article-22f1e817",
-      "22f1e817",
-      "wiz-workstation-sensor-public-preview-launches-46cdce"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104963-important-xorg-x11-server-securit-13f71b6c",
-    "title": "RHSA-2026:104963: Important: xorg-x11-server security update",
-    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104963",
-    "publishedAt": "2026-11-30T17:07:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104963-important-xorg-x11-server-securit",
-      "article-13f71b6c",
-      "13f71b6c",
-      "rhsa-2026-104963-important-xorg-x11-server-securit-2ee261",
-      "rhsa-2026-104963-important-xorg-x11-server-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105053-important-awscli2-security-bug-fi-5fceb0e4",
-    "title": "RHSA-2026:105053: Important: awscli2 security, bug fix, and enhancement update",
-    "summary": "An update for awscli2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105053",
-    "publishedAt": "2026-11-30T17:02:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105053-important-awscli2-security-bug-fi",
-      "article-5fceb0e4",
-      "5fceb0e4",
-      "rhsa-2026-105053-important-awscli2-security-bug-fi-2ee2b4",
-      "rhsa-2026-105053-important-awscli2-security-bug-fix-and-enha"
-    ]
-  },
-  {
-    "slug": "college-board-breach-ai-powered-credential-theft-e-ed338c06",
-    "title": "College Board Breach: AI-Powered Credential Theft Exposes Student Data",
-    "summary": "College Board suffered a breach when attackers used AI-powered techniques to compromise user accounts and access sensitive data. The intrusion enabled attackers to reset passwords, steal personal information, and exfiltrate exam registration details, exposing thousands of students. College Board has issued a security advisory, reset affected passwords, and is working with law enforcement to investigate the attack.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cyberattack-college-board-ai",
-    "publishedAt": "2026-11-30T16:45:00.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
-      }
-    ],
-    "aliases": [
-      "college-board-breach-ai-powered-credential-theft-e",
-      "article-ed338c06",
-      "ed338c06",
-      "college-board-breach-ai-powered-credential-theft-e-5c0358",
-      "college-board-breach-ai-powered-credential-theft-exposes-stu"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105009-important-xorg-x11-server-securit-1f6b7188",
-    "title": "RHSA-2026:105009: Important: xorg-x11-server security update",
-    "summary": "An update for xorg-x11-server is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105009",
-    "publishedAt": "2026-11-30T16:40:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105009-important-xorg-x11-server-securit",
-      "article-1f6b7188",
-      "1f6b7188",
-      "rhsa-2026-105009-important-xorg-x11-server-securit-2ee2b3",
-      "rhsa-2026-105009-important-xorg-x11-server-security-update"
-    ]
-  },
-  {
-    "slug": "greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-233fc776",
-    "title": "GreedyRat Hijacks Android TV Boxes for Bandwidth Monetization",
-    "summary": "GreedyRat has infected inexpensive Android TV boxes, covertly running multiple legitimate bandwidth-sharing apps to monetize owners’ internet traffic. Infected devices run six to eight programs from Pawns.app, Honeygain, and Repocket, routing traffic through home networks without user awareness. Security teams should monitor outbound traffic for anomalies and restrict bandwidth-sharing apps on IoT devices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-    "publishedAt": "2026-11-30T16:38:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "greedyrat-hijacks-android-tv-boxes-for-bandwidth-m",
-      "article-233fc776",
-      "233fc776",
-      "greedyrat-hijacks-android-tv-boxes-for-bandwidth-m-2ecda7",
-      "greedyrat-hijacks-android-tv-boxes-for-bandwidth-monetizatio"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-emacs-security-update-17c83957",
-    "title": "Red Hat Releases Emacs Security Update",
-    "summary": "Red Hat has released an Emacs security update for Red Enterprise Linux 9, addressing identified vulnerabilities. The update mitigates multiple flaws rated as Important, with CVSS base scores provided via CVE links in the advisory. Administrators should apply the update promptly to ensure protection against the disclosed vulnerabilities and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104974",
-    "publishedAt": "2026-11-30T16:32:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-emacs-security-update",
-      "article-17c83957",
-      "17c83957",
-      "red-hat-releases-emacs-security-update-2ee261"
     ]
   }
 ];
