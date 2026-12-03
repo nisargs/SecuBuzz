@@ -2,6 +2,382 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-87887",
+    "slug": "cve-2026-87887",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+    "dateAdded": "2026-12-03",
+    "dueDate": "2026-12-17",
+    "severity": "High",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk guidance and CISA’s “Forensics Triage Requirements”. Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "references": [
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+      },
+      {
+        "label": "CISA KEV catalog",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887"
+      }
+    ],
+    "source": "CISA KEV"
+  },
+  {
+    "cve": "CVE-2026-142638",
+    "cveID": "CVE-2026-142638",
+    "slug": "cve-2026-142638",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 4.2,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "Blade's <x-dynamic-component> did not HTML-escape bound attributes (:attr=\"$value\") when the target resolved to a class-based component. If user-controlled data was bound to an attribute that is not a constructor parameter and the component outputs {{ $attributes }}, the value could break out of the HTML attribute and lead to cross-site scripting (XSS).",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9966-43cq-4mpr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142638"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142648",
+    "cveID": "CVE-2026-142648",
+    "slug": "cve-2026-142648",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Storage Signed URL Mode Confusion",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 4.9,
+    "severity": "Medium",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "A temporary signed read URL for a private local-storage object can be replayed as a PUT upload to the same URL path. The route signature authenticates only the URL and query string, while the read/write mode is determined later from request input. This vulnerability allows overwrite of files using a read-only temporary signed URL. Patched in #61145",
+    "requiredAction": "Upgrade laravel/framework to version 13.26.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gvpq-g4gw-8p4x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142648"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142625",
+    "cveID": "CVE-2026-142625",
+    "slug": "cve-2026-142625",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Denial of service in email validation via oversized Unicode domains",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Applications using the default Laravel email validation rule on untrusted input can be exposed to excessive CPU and memory consumption when validating oversized email addresses with specially crafted non-ASCII domains. The reported attack triggers expensive Unicode normalization during native IDN conversion when the PHP intl extension is enabled.",
+    "requiredAction": "Upgrade laravel/framework to version 12.72.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cvfq-f547-rv2g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142625"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142650",
+    "cveID": "CVE-2026-142650",
+    "slug": "cve-2026-142650",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: SQL Injection in Laravel PostgreSQL Query Grammar",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "Laravel's PostgreSQL Query Grammar does not escape embedded single quotes in JSON path attributes when compiling non-raw Query Builder APIs. A user-influenced JSON path / identifier segment can break out of the single-quoted SQL string literal context used by PostgreSQL JSON operators.",
+    "requiredAction": "Upgrade laravel/framework to version 13.24.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hmj2-jgmw-v4m4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142650"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142635",
+    "cveID": "CVE-2026-142635",
+    "slug": "cve-2026-142635",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-346",
+    "ransomware": false,
+    "description": "On applications with no trusted proxies configured, Laravel could treat a request as coming through a trusted Forge or Vapor proxy based on a header the visitor controls. An attacker could use this to fake their IP address and make an insecure request look like HTTPS. This can let an attacker get around IP-based rate limits, such as login throttling, and IP allowlists.",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-559m-v249-7qw2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142635"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142626",
+    "cveID": "CVE-2026-142626",
+    "slug": "cve-2026-142626",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Markdown secured encoding bypassed when Blade views are cached",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 3.1,
+    "severity": "Low",
+    "cwe": "CWE-116",
+    "ransomware": false,
+    "description": "Applications that enable Markdown::withSecuredEncoding() to escape user-controlled data in Markdown mail and mail notifications may not get that protection when views have been precompiled with php artisan view:cache or php artisan optimize. The cached view, compiled with the default echo format, is reused when mail views are rendered, so the secured encoder never runs.",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5xc4-gpwg-p8wq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142626"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142634",
+    "cveID": "CVE-2026-142634",
+    "slug": "cve-2026-142634",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-915",
+    "ransomware": false,
+    "description": "Eloquent's $guarded protection can be bypassed with an alternate spelling of a guarded attribute name, such as a hyphen or whitespace variant of is_admin. The guard check compared the raw key, while set-mutator resolution normalized it with Str::studly() or Str::camel().",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6pxv-c29g-cc5h"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142634"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142636",
+    "cveID": "CVE-2026-142636",
+    "slug": "cve-2026-142636",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 6.8,
+    "severity": "Medium",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "When an authenticated user is first resolved while Eloquent is initializing an eager-loaded relation, Eloquent's relation constraints are temporarily disabled. A lazy key-constrained lookup made during that window, such as Sanctum's token owner lookup, runs without its key restriction. The guard can then return the lowest-ID user (often an administrator) instead of the token's owner.",
+    "requiredAction": "Upgrade laravel/framework to version 12.73.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vfxr-r8f8-gfmp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142636"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140391",
+    "cveID": "CVE-2026-140391",
+    "slug": "cve-2026-140391",
+    "vendor": "npm",
+    "product": "dompurify",
+    "name": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "With SAFE_FOR_TEMPLATES: true, DOMPurify 3.4.17 returns strings that contain no {{ or }}, but which turn into a live {{…}} expression as soon as the string is assigned to innerHTML. A template engine that then compiles that DOM (verified with Vue 3 in-DOM templates and AngularJS 1.8.3) evaluates the attacker's expression, giving arbitrary JavaScript execution.",
+    "requiredAction": "Upgrade dompurify to version 3.4.18 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140391"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142645",
+    "cveID": "CVE-2026-142645",
+    "slug": "cve-2026-142645",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Temporary signed URL expiration bypass",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-613",
+    "ransomware": false,
+    "description": "When PHP's max_input_vars limit causes the expires query parameter to be dropped from the parsed query, Laravel's signed URL validation can still verify the signature against the raw query string. signatureHasNotExpired() then treats the URL as non-expiring, so an expired temporary signed URL may be accepted.",
+    "requiredAction": "Upgrade laravel/framework to version 12.72.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v5ch-g375-82r6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142645"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142647",
+    "cveID": "CVE-2026-142647",
+    "slug": "cve-2026-142647",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-613",
+    "ransomware": false,
+    "description": "When an application passes attacker-influenced, numeric-keyed parameters (for example a request's query array) to temporarySignedRoute() or signedRoute(), and those parameters do not fill a route placeholder, Laravel appended their values to the query string without URL encoding. An attacker can use this to add a second expires field to the signed URL.",
+    "requiredAction": "Upgrade laravel/framework to version 12.72.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6rv8-qj5v-p8ch"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142647"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142652",
+    "cveID": "CVE-2026-142652",
+    "slug": "cve-2026-142652",
+    "vendor": "Pip",
+    "product": "agenta",
+    "name": "Agenta: SQL injection in tracing full-text content filter",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "The full-text content filter used by the span query endpoint (POST /api/spans/query) inserted the user-supplied search term into the SQL query without parameter binding or escaping. A single quote in the search term ends the SQL string literal, and the rest of the term runs as SQL. Any authenticated user who can view spans in their own project can send this filter.",
+    "requiredAction": "Upgrade agenta to version 0.122.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-96p7-33vc-xgf2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142652"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142651",
+    "cveID": "CVE-2026-142651",
+    "slug": "cve-2026-142651",
+    "vendor": "Go",
+    "product": "whodb (core) · clidey",
+    "name": "WhoDB: Unauthenticated host file read through forged profile trust",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-73",
+    "ransomware": false,
+    "description": "WhoDB accepted a client-controlled IsProfile flag from legacy Bearer and Token cookie credentials. Setting this flag to true allowed an unauthenticated requester to pass arbitrary advanced MySQL connection options, including allowAllFiles=true, to go-sql-driver/mysql.",
+    "requiredAction": "Upgrade whodb (core) · clidey to version 0.0.0-20260929145727-cf6828f1a57f or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2mwr-p8j5-rm33"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142651"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-88991",
     "cveID": "CVE-2026-88991",
     "slug": "cve-2026-88991",
@@ -984,349 +1360,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-m6xr-c2x3-g93f"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-298x-3jqf-3wvc",
-    "cveID": "GHSA-298x-3jqf-3wvc",
-    "slug": "ghsa-298x-3jqf-3wvc",
-    "vendor": "Pip",
-    "product": "magique-ai",
-    "name": "Malicious code in magique-ai (PyPI)",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 8.5,
-    "severity": "High",
-    "cwe": "CWE-506",
-    "ransomware": false,
-    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique-ai were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully characterized here.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-298x-3jqf-3wvc"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-qmjc-65wp-7v34",
-    "cveID": "GHSA-qmjc-65wp-7v34",
-    "slug": "ghsa-qmjc-65wp-7v34",
-    "vendor": "Pip",
-    "product": "magique",
-    "name": "Malicious code in magique (PyPI)",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 8.5,
-    "severity": "High",
-    "cwe": "CWE-506",
-    "ransomware": false,
-    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully characterized here.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qmjc-65wp-7v34"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140230",
-    "cveID": "CVE-2026-140230",
-    "slug": "cve-2026-140230",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "node-tar's PathReservations.getDirs() materializes every parent-directory prefix of a given path as individual strings — an O(N²) operation. The existing maxDepth guard applies only to entry.path, not to entry.linkpath. A crafted archive with a shallow entry.path and a deeply-nested linkpath bypasses the guard entirely, forcing a catastrophic heap allocation.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140230"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140231",
-    "cveID": "CVE-2026-140231",
-    "slug": "cve-2026-140231",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-409",
-    "ransomware": false,
-    "description": "The GHSA-23hp-3jrh-7fp fix (7.5.19, commit 2812e93) aborts when the total decompressed size exceeds maxDecompressionRatio times the compressed size. That limits total work, not how much is held in memory at once. When reading from a file, each read chunk is inflated synchronously and its output is buffered in a paused ReadEntry, so memory use isn't bounded while staying under the ratio.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9hmx-4f52-v64x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140231"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140234",
-    "cveID": "CVE-2026-140234",
-    "slug": "cve-2026-140234",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-158",
-    "ransomware": false,
-    "description": "Names are cut at the first NUL with .replace(/\\0.*/, ''). Without the s flag, . doesn't match \\n, \\r, U+2028 or U+2029. If one of these follows the NUL, only part of the name is removed, and the NUL remains. The GHSA-gvwx-54wh-qm9j fix (7.5.17, commit 7a635c2) added this regex for PAX values on the assumption that PAX lines can't contain line terminators.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140234"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140235",
-    "cveID": "CVE-2026-140235",
-    "slug": "cve-2026-140235",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "node-tar parses POSIX pax extended headers by splitting the header body on every newline and validating each resulting line's length prefix, instead of consuming length-delimited records as the format specifies.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140235"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140236",
-    "cveID": "CVE-2026-140236",
-    "slug": "cve-2026-140236",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "The GHSA-vmf3 fix (7.5.16, commit 21a8220) stopped Header.decode from applying extended-header values to non-file blocks. ReadEntry, however, still copies the PAX size onto meta entries (GNU long-name/long-link and PAX headers), and the parser uses that value to decide how many bytes belong to the meta entry. node-tar can therefore frame an archive differently from other tar implementations.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140236"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140237",
-    "cveID": "CVE-2026-140237",
-    "slug": "cve-2026-140237",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "A crafted tar archive containing consecutive PAX headers can make node-tar interpret a block inside a PAX metadata body as a real filesystem entry. Under default options, both tar.list() and tar.extract() expose the hidden entry, and extraction can truncate an existing file inside the destination directory.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140237"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140238",
-    "cveID": "CVE-2026-140238",
-    "slug": "cve-2026-140238",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "node-tar's PAX extended-header record framing is not enforced by byte length, so a newline embedded in any PAX value is reinterpreted on extraction as a record boundary. This lets an attacker forge arbitrary PAX records (path, linkpath, size, uid, ...) for an entry, overriding its real header-derived attributes.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140238"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140239",
-    "cveID": "CVE-2026-140239",
-    "slug": "cve-2026-140239",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "A tar archive with a Global Extended Header (PAX type g) with a linkpath field injects that value into every entry returned by tar.Parser , including plain File and Directory entries, with zero warnings under strict: true. This happens because header.js's #slurp() correctly excludes linkpath from global headers, but read-entry.js's #slurp() does not apply the same filter.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140239"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140240",
-    "cveID": "CVE-2026-140240",
-    "slug": "cve-2026-140240",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-401",
-    "ransomware": false,
-    "description": "The GHSA-f5x3-32g6-xq36 fix bounded the depth (component count) of entry.path with maxDepth. The path-reservation code still computes every ancestor prefix of each reserved path, and its cost grows with the number of components multiplied by the path length. That bound doesn't apply to linkpath, nor to long components within the depth limit.",
-    "requiredAction": "Upgrade tar to version 8.0.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140240"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140241",
-    "cveID": "CVE-2026-140241",
-    "slug": "cve-2026-140241",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "An unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd support (Node 18.x, 20.x, 21.x, 22.0-22.14, 23.0-23.7, all of which satisfy the package's declared engines: node >= 18).",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-72fp-85cc-g945"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140241"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140242",
-    "cveID": "CVE-2026-140242",
-    "slug": "cve-2026-140242",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-1284",
-    "ransomware": false,
-    "description": "tar (node-tar) does not validate that a numeric size value supplied through a PAX extended header (typeflag x) is finite before it is applied to the following archive entry. A PAX record such as 17 size=Infinity\\n is coerced to the JavaScript number Infinity and accepted, because the only guard on the value is a >= 0 check and Infinity >= 0 is true.",
-    "requiredAction": "Upgrade tar to version 7.5.24 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140242"
       }
     ],
     "source": "GITHUB"

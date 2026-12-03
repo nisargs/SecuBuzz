@@ -11,6 +11,116 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "qks-names-arctic-wolf-leader-in-ai-soc-automation-c6951519",
+    "title": "QKS Names Arctic Wolf Leader in AI SOC Automation",
+    "summary": "QKS Group named Arctic Wolf a leader in its Q4 2026 QKS SPARK Matrix for AI SOC Automation, citing advanced security orchestration. The review assessed AI-driven threat detection, incident response automation, and integration with existing SOCs, ranking Arctic Wolf among top performers. Teams can use Arctic Wolf’s platform to accelerate SOC workflows and cut manual investigation time.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/video/why-qks-group-named-arctic-wolf-a-leader-in-ai-soc-automation/",
+    "publishedAt": "2026-12-03T18:36:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "qks-names-arctic-wolf-leader-in-ai-soc-automation",
+      "article-c6951519",
+      "c6951519",
+      "qks-names-arctic-wolf-leader-in-ai-soc-automation-ea627e"
+    ]
+  },
+  {
+    "slug": "android-17-patch-fixes-no-interaction-flaws-742757f0",
+    "title": "Android 17 Patch Fixes No-Interaction Flaws",
+    "summary": "Google issued an Android 17 update that fixes three serious flaws enabling code execution without user interaction on affected devices. The vulnerabilities could be triggered remotely via crafted media or network traffic, allowing attackers to elevate privileges on unpatched phones. Security teams should apply the update promptly and verify device compliance to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction",
+    "publishedAt": "2026-12-03T17:51:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-17-patch-fixes-no-interaction-flaws",
+      "article-742757f0",
+      "742757f0",
+      "android-17-patch-fixes-no-interaction-flaws-15580f"
+    ]
+  },
+  {
+    "slug": "port-of-rotterdam-investigates-employee-data-theft-46e8121f",
+    "title": "Port of Rotterdam Investigates Employee Data Theft",
+    "summary": "A cyberattack on the Port of Rotterdam exposed personal data of its employees. Attackers accessed internal systems, compromising employee records such as names, contact details, and employment information, with no financial data disclosed. The port is investigating, has notified affected staff, and is tightening access controls and monitoring for further intrusion.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/rotterdam-port-cyberattack-data",
+    "publishedAt": "2026-12-03T17:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "port-of-rotterdam-investigates-employee-data-theft",
+      "article-46e8121f",
+      "46e8121f",
+      "port-of-rotterdam-investigates-employee-data-theft-7854f1"
+    ]
+  },
+  {
+    "slug": "codesys-flaw-enables-passwordless-remote-code-exec-74881474",
+    "title": "CODESYS Flaw Enables Passwordless Remote Code Execution",
+    "summary": "A critical flaw in CODESYS Control allows attackers to execute code on PLCs without authentication. The vulnerability requires only network access to the controller’s online services, enabling remote exploitation without user action. Affected products have fixed versions; operators should apply vendor patches or disable online services to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "publishedAt": "2026-12-03T17:43:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "codesys-flaw-enables-passwordless-remote-code-exec",
+      "article-74881474",
+      "74881474",
+      "codesys-flaw-enables-passwordless-remote-code-exec-7351f8",
+      "codesys-flaw-enables-passwordless-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "gta-vi-port-developer-arrested-over-claude-ai-expl-25ba5b2e",
+    "title": "GTA VI Port Developer Arrested Over Claude AI Exploit",
+    "summary": "A GTA VI PC port developer was arrested after claiming a Claude AI flaw that allegedly granted unlimited access to Claude Opus 5.5. The developer, known as Orkan, said the vulnerability allowed unrestricted use of the AI service, but no independent verification has surfaced. The arrest highlights the importance of verifying AI security claims before public release.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested/",
+    "publishedAt": "2026-12-03T17:27:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gta-vi-port-developer-arrested-over-claude-ai-expl",
+      "article-25ba5b2e",
+      "25ba5b2e",
+      "gta-vi-port-developer-arrested-over-claude-ai-expl-6c6c1a",
+      "gta-vi-port-developer-arrested-over-claude-ai-exploit"
+    ]
+  },
+  {
+    "slug": "pypi-packages-exploit-dependencies-to-hide-malware-2b3c942a",
+    "title": "PyPI Packages Exploit Dependencies to Hide Malware",
+    "summary": "An evolving campaign targeting the Python Package Index uses a technique called DevGating to unlock malware payloads with victim dependencies. The attackers have released eight malicious packages across four waves since September 25, 2026, iterating evasion tactics to bypass detection. Security teams should verify package integrity, employ dependency scanning, and monitor for anomalous imports to mitigate this threat.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "publishedAt": "2026-12-03T17:24:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pypi-packages-exploit-dependencies-to-hide-malware",
+      "article-2b3c942a",
+      "2b3c942a",
+      "pypi-packages-exploit-dependencies-to-hide-malware-690b86"
+    ]
+  },
+  {
     "slug": "red-hat-issues-perl-text-csv-xs-security-update-a6b44fa6",
     "title": "Red Hat Issues Perl-Text-CSV_XS Security Update",
     "summary": "A flaw in perl-Text-CSV_XS on Red Hat Enterprise Linux 10 has been identified, prompting a vendor-issued security update. Red Hat rates the issue as Important, with a CVSS base score indicating high risk, though no public exploit is known. Apply the latest perl-Text-CSV_XS update via RHEL10 channels to mitigate the vulnerability.",
@@ -47,6 +157,63 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-107906-important-perl-http-date-security-78dcaca5",
+    "title": "RHSA-2026:107906: Important: perl-HTTP-Date security update",
+    "summary": "An update for perl-HTTP-Date is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107906",
+    "publishedAt": "2026-12-03T17:18:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107906-important-perl-http-date-security",
+      "article-78dcaca5",
+      "78dcaca5",
+      "rhsa-2026-107906-important-perl-http-date-security-2ee3be",
+      "rhsa-2026-107906-important-perl-http-date-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107907-important-perl-http-date-security-03eb7109",
+    "title": "RHSA-2026:107907: Important: perl-HTTP-Date security update",
+    "summary": "An update for perl-HTTP-Date is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107907",
+    "publishedAt": "2026-12-03T17:16:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107907-important-perl-http-date-security",
+      "article-03eb7109",
+      "03eb7109",
+      "rhsa-2026-107907-important-perl-http-date-security-2ee3be",
+      "rhsa-2026-107907-important-perl-http-date-security-update"
+    ]
+  },
+  {
+    "slug": "fake-mcp-servers-on-github-target-claude-and-curso-eeacf622",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "publishedAt": "2026-12-03T17:04:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-mcp-servers-on-github-target-claude-and-curso",
+      "article-eeacf622",
+      "eeacf622",
+      "fake-mcp-servers-on-github-target-claude-and-curso-6cc8e7",
+      "fake-mcp-servers-on-github-target-claude-and-cursor-users-wi"
+    ]
+  },
+  {
     "slug": "socket-zero-automates-rubygems-cve-remediation-9371b1ce",
     "title": "Socket Zero Automates RubyGems CVE Remediation",
     "summary": "Socket Zero launches an automated remediation platform that applies upgrades and targeted patches to address vulnerabilities across software stacks. The solution claims to cover 100% of known, patchable RubyGems CVEs, streamlining patch management for Ruby applications. Users can integrate Socket Zero into CI/CD pipelines to automatically apply the latest patches, reducing manual intervention.",
@@ -62,6 +229,25 @@ export const news: NewsBrief[] = [
       "article-9371b1ce",
       "9371b1ce",
       "socket-zero-automates-rubygems-cve-remediation-579876"
+    ]
+  },
+  {
+    "slug": "microsoft-security-highlights-december-2026-update-68c2f863",
+    "title": "Microsoft Security Highlights December 2026 Updates",
+    "summary": "Microsoft’s December 2026 security blog outlines new features and best practices for endpoint, identity, and security teams, emphasizing operational efficiency. The update highlights enhancements to threat detection, policy management, and integration with Microsoft Defender for Endpoint. Teams should review the guidance and apply recommended configurations to strengthen their security posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+    "publishedAt": "2026-12-03T17:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-security-highlights-december-2026-update",
+      "article-68c2f863",
+      "68c2f863",
+      "microsoft-security-highlights-december-2026-update-177fd5",
+      "microsoft-security-highlights-december-2026-updates"
     ]
   },
   {
@@ -81,6 +267,25 @@ export const news: NewsBrief[] = [
       "ae9c7232",
       "foxconn-confirms-server-hack-by-whitearmor-ransomw-7426c5",
       "foxconn-confirms-server-hack-by-whitearmor-ransomware"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107909-important-perl-text-csv-xs-securi-6b2beb47",
+    "title": "RHSA-2026:107909: Important: perl-Text-CSV_XS security update",
+    "summary": "An update for perl-Text-CSV_XS is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107909",
+    "publishedAt": "2026-12-03T16:44:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107909-important-perl-text-csv-xs-securi",
+      "article-6b2beb47",
+      "6b2beb47",
+      "rhsa-2026-107909-important-perl-text-csv-xs-securi-2ee3be",
+      "rhsa-2026-107909-important-perl-text-csv-xs-security-update"
     ]
   },
   {
@@ -512,6 +717,24 @@ export const news: NewsBrief[] = [
       "b388d64d",
       "industry-pushes-faster-post-quantum-encryption-ado-493d47",
       "industry-pushes-faster-post-quantum-encryption-adoption"
+    ]
+  },
+  {
+    "slug": "uk-bans-ransomware-payments-for-public-sector-4e7a912b",
+    "title": "UK Bans Ransomware Payments for Public Sector",
+    "summary": "The UK government has banned paying ransomware demands to actors targeting public sector and critical national infrastructure organizations. The policy seeks to undercut the lucrative business model that fuels ransomware, making these sectors a less attractive target. By positioning the UK as the hardest place to conduct ransomware attacks, the ban reinforces regulatory deterrence for critical infrastructure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+    "publishedAt": "2026-12-03T13:15:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-bans-ransomware-payments-for-public-sector",
+      "article-4e7a912b",
+      "4e7a912b",
+      "uk-bans-ransomware-payments-for-public-sector-7cd8ab"
     ]
   },
   {
@@ -9283,230 +9506,6 @@ export const news: NewsBrief[] = [
       "article-18ed0d63",
       "18ed0d63",
       "red-hat-updates-json-glib-for-security-2ee25a"
-    ]
-  },
-  {
-    "slug": "apple-app-store-spyware-steals-whatsapp-chats-reco-2e9982f6",
-    "title": "Apple App Store Spyware Steals WhatsApp Chats, Records Audio",
-    "summary": "A malicious iPhone app named MySupport, listed in Apple’s App Store for six months, acted as spyware, recording audio, tracking location, and accessing contacts. It captured WhatsApp chats and communications, constituting a data-theft threat without exploiting a known vulnerability. Apple removed the app; security teams should verify permissions, enforce least-privilege policies, and monitor for unauthorized microphone or location use.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/",
-    "publishedAt": "2026-12-01T03:22:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-app-store-spyware-steals-whatsapp-chats-reco",
-      "article-2e9982f6",
-      "2e9982f6",
-      "apple-app-store-spyware-steals-whatsapp-chats-reco-311c4a",
-      "apple-app-store-spyware-steals-whatsapp-chats-records-audio"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104719-important-mariadb11-8-security-up-83476193",
-    "title": "RHSA-2026:104719: Important: mariadb11.8 security update",
-    "summary": "An update for mariadb11.8 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104719",
-    "publishedAt": "2026-12-01T03:19:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104719-important-mariadb11-8-security-up",
-      "article-83476193",
-      "83476193",
-      "rhsa-2026-104719-important-mariadb11-8-security-up-2ee259",
-      "rhsa-2026-104719-important-mariadb11-8-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105492-important-openvswitch3-5-security-50d3b22f",
-    "title": "RHSA-2026:105492: Important: openvswitch3.5 security update",
-    "summary": "An update for openvswitch3.5 is now available for Fast Datapath for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105492",
-    "publishedAt": "2026-12-01T03:08:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105492-important-openvswitch3-5-security",
-      "article-50d3b22f",
-      "50d3b22f",
-      "rhsa-2026-105492-important-openvswitch3-5-security-2ee2c3",
-      "rhsa-2026-105492-important-openvswitch3-5-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105491-important-openvswitch3-3-security-1f980001",
-    "title": "RHSA-2026:105491: Important: openvswitch3.3 security update",
-    "summary": "An update for openvswitch3.3 is now available for Fast Datapath for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105491",
-    "publishedAt": "2026-12-01T03:08:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105491-important-openvswitch3-3-security",
-      "article-1f980001",
-      "1f980001",
-      "rhsa-2026-105491-important-openvswitch3-3-security-2ee2c3",
-      "rhsa-2026-105491-important-openvswitch3-3-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105493-important-openvswitch3-1-security-72ecb0f3",
-    "title": "RHSA-2026:105493: Important: openvswitch3.1 security update",
-    "summary": "An update for openvswitch3.1 is now available for Fast Datapath for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105493",
-    "publishedAt": "2026-12-01T03:07:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105493-important-openvswitch3-1-security",
-      "article-72ecb0f3",
-      "72ecb0f3",
-      "rhsa-2026-105493-important-openvswitch3-1-security-2ee2c3",
-      "rhsa-2026-105493-important-openvswitch3-1-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104739-important-nodejs-22-security-bug-6918761b",
-    "title": "RHSA-2026:104739: Important: nodejs:22 security, bug fix, and enhancement update",
-    "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104739",
-    "publishedAt": "2026-12-01T02:52:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104739-important-nodejs-22-security-bug",
-      "article-6918761b",
-      "6918761b",
-      "rhsa-2026-104739-important-nodejs-22-security-bug-2ee25a",
-      "rhsa-2026-104739-important-nodejs-22-security-bug-fix-and-en"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104758-important-perl-net-dns-security-u-998de325",
-    "title": "RHSA-2026:104758: Important: perl-Net-DNS security update",
-    "summary": "An update for perl-Net-DNS is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104758",
-    "publishedAt": "2026-12-01T02:52:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104758-important-perl-net-dns-security-u",
-      "article-998de325",
-      "998de325",
-      "rhsa-2026-104758-important-perl-net-dns-security-u-2ee25a",
-      "rhsa-2026-104758-important-perl-net-dns-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104753-important-nodejs-22-security-bug-76d8cb93",
-    "title": "RHSA-2026:104753: Important: nodejs:22 security, bug fix, and enhancement update",
-    "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104753",
-    "publishedAt": "2026-12-01T02:50:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104753-important-nodejs-22-security-bug",
-      "article-76d8cb93",
-      "76d8cb93",
-      "rhsa-2026-104753-important-nodejs-22-security-bug-2ee25a",
-      "rhsa-2026-104753-important-nodejs-22-security-bug-fix-and-en"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104791-important-libgsf-security-update-548a2a57",
-    "title": "RHSA-2026:104791: Important: libgsf security update",
-    "summary": "An update for libgsf is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104791",
-    "publishedAt": "2026-12-01T02:50:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104791-important-libgsf-security-update",
-      "article-548a2a57",
-      "548a2a57",
-      "rhsa-2026-104791-important-libgsf-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104706-important-python3-security-update-702c9ccf",
-    "title": "RHSA-2026:104706: Important: python3 security update",
-    "summary": "An update for python3 is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104706",
-    "publishedAt": "2026-12-01T02:46:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104706-important-python3-security-update",
-      "article-702c9ccf",
-      "702c9ccf",
-      "rhsa-2026-104706-important-python3-security-update-2ee259"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-openvswitch-3-5-security-update-3eb739fe",
-    "title": "Red Hat Issues OpenVSwitch 3.5 Security Update",
-    "summary": "Red Hat released a security update for openvswitch 3.5 on Fast Datapath in RHEL 10, addressing a flaw that could allow local privilege escalation via OpenFlow messages. The vulnerability, rated with a CVSS base score in the advisory, is exploitable by attackers with network access to the switch controller. Red Hat recommends applying the update or upgrading to OpenVSwitch.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105490",
-    "publishedAt": "2026-12-01T02:42:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-openvswitch-3-5-security-update",
-      "article-3eb739fe",
-      "3eb739fe",
-      "red-hat-issues-openvswitch-3-5-security-update-2ee2c3"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104745-important-fltk-security-update-f82f2b8b",
-    "title": "RHSA-2026:104745: Important: fltk security update",
-    "summary": "An update for fltk is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104745",
-    "publishedAt": "2026-12-01T02:35:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104745-important-fltk-security-update",
-      "article-f82f2b8b",
-      "f82f2b8b",
-      "rhsa-2026-104745-important-fltk-security-update-2ee25a"
     ]
   }
 ];
