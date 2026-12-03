@@ -5,8 +5,89 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:44:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:44:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>libwebp Memory Exhaustion Causes Denial of Service</title>
+      <link>https://secubuzz.com/news/libwebp-memory-exhaustion-causes-denial-of-service-880dbaac</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/libwebp-memory-exhaustion-causes-denial-of-service-880dbaac</guid>
+      <description><![CDATA[A memory handling flaw in libwebp lets attackers trigger a denial of service by forcing the library to allocate excessive memory when parsing crafted images. The bug stems from insufficient bounds checking during image decoding, causing uncontrolled allocation and eventual crash. Apply the latest libwebp update or vendor patch to prevent memory exhaustion and service disruption.]]></description>
+      <pubDate>Thu, 03 Dec 2026 23:09:51 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9526-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Cryostat 4.3.0 Container Image Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-cryostat-4-3-0-container-image-up-90350070</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-cryostat-4-3-0-container-image-up-90350070</guid>
+      <description><![CDATA[Red Hat released a new Cryostat 4.3.0 build for RHEL 9 container images to fix security issues. The update addresses multiple vulnerabilities, each with a CVSS base score, though specific CVE IDs are not disclosed. Users should pull the updated image and apply the patch to mitigate the identified risks.]]></description>
+      <pubDate>Thu, 03 Dec 2026 23:00:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:105018">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Automated Email Resend Rules Enable Phishing Bypass</title>
+      <link>https://secubuzz.com/news/automated-email-resend-rules-enable-phishing-bypas-38f933ac</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/automated-email-resend-rules-enable-phishing-bypas-38f933ac</guid>
+      <description><![CDATA[Automated rules that forward personal emails to corporate inboxes can allow phishing messages to bypass email gateways. The flaw exploits the email forwarding configuration, enabling malicious attachments or links to reach corporate mailboxes without gateway inspection, delivering credential-stealing payloads. Organizations should disable or restrict auto-forwarding of personal mail to corporate accounts and enforce gateway scanning on all inbound traffic.]]></description>
+      <pubDate>Thu, 03 Dec 2026 23:00:13 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/">Unit 42</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Scilab Vulnerabilities Allow Crash or Code Execution</title>
+      <link>https://secubuzz.com/news/scilab-vulnerabilities-allow-crash-or-code-executi-119dd7bc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/scilab-vulnerabilities-allow-crash-or-code-executi-119dd7bc</guid>
+      <description><![CDATA[Ubuntu identified multiple Scilab vulnerabilities stemming from ezXML's improper XML parsing. The flaws could cause crashes or, in some cases, arbitrary code execution, affecting Ubuntu 18.04, 20.04, 22.04, and 24.04 LTS, with CVE-2021-30485 and CVE-2021-31229 cited. Users should update Scilab to the latest patched version or apply the provided security updates.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:56:27 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9519-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Water Utilities Struggle Amid Attack Pressure and Funding Gap</title>
+      <link>https://secubuzz.com/news/water-utilities-struggle-amid-attack-pressure-and-d65910c5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/water-utilities-struggle-amid-attack-pressure-and-d65910c5</guid>
+      <description><![CDATA[Recent attacks on water and sewer infrastructure are increasing pressure on regulators to act. The lack of specialized expertise and limited funding hampers rapid deployment of protective measures, leaving critical utilities vulnerable to sabotage or ransomware. Stakeholders should prioritize investment in skilled personnel, threat intelligence sharing, and resilient operational technology controls to mitigate future incidents.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:51:31 GMT</pubDate>
+      <source url="https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>ChromeOS Dev Channel Updated to OS 16905.5.0</title>
+      <link>https://secubuzz.com/news/chromeos-dev-channel-updated-to-os-16905-5-0-489ad265</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-dev-channel-updated-to-os-16905-5-0-489ad265</guid>
+      <description><![CDATA[Google released a Dev channel update for ChromeOS and ChromeOS Flex, upgrading the OS to version 16905.5.0 and the browser to 160.0.8195.11. The update includes bug fixes and performance improvements, but no new security vulnerabilities were disclosed. Users on the Dev channel should install the update promptly and report any regressions through the ChromeOS community channels.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:44:55 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9515-1: JSON-XS vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9515-1-json-xs-vulnerability-ffb364aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9515-1-json-xs-vulnerability-ffb364aa</guid>
+      <description><![CDATA[It was discovered that JSON-XS incorrectly handled parsing certain JSON data. An attacker could possibly use this issue to cause JSON-XS to crash, resulting in a denial of service, or possibly have another unspecified impact.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:43:52 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9515-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>SentinelOne Offers PQC Readiness Dashboard</title>
+      <link>https://secubuzz.com/news/sentinelone-offers-pqc-readiness-dashboard-473ef98b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sentinelone-offers-pqc-readiness-dashboard-473ef98b</guid>
+      <description><![CDATA[SentinelOne introduced a Post-Quantum Cryptography (PQC) Readiness dashboard to help customers identify weak encryption in their environments. The dashboard aggregates data from SentinelOne’s hunt queries, highlighting legacy algorithms that are vulnerable to quantum-era attacks. Clients should run the readiness assessment, replace deprecated ciphers, and monitor the dashboard for ongoing compliance.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:38:51 GMT</pubDate>
+      <source url="https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/">SentinelOne</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9514-1: Eventlet vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9514-1-eventlet-vulnerability-71839103</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9514-1-eventlet-vulnerability-71839103</guid>
+      <description><![CDATA[It was discovered that Eventlet incorrectly handled certain requests. An attacker could possibly use this issue to bypass front-end security controls, launch targeted attacks against active site users, and poison web caches.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:35:38 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9514-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Consumer Devices Found on OT and Healthcare Networks</title>
       <link>https://secubuzz.com/news/consumer-devices-found-on-ot-and-healthcare-networ-7d1f9cf3</link>
@@ -197,6 +278,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>AI-Driven Attacks Target Over 100 Firms</title>
+      <link>https://secubuzz.com/news/ai-driven-attacks-target-over-100-firms-463ee571</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-driven-attacks-target-over-100-firms-463ee571</guid>
+      <description><![CDATA[ThreatsDay reports that attackers are using AI to harvest stolen credentials and conceal malicious code in unlikely locations. The article highlights 100+ firms impacted, a GPU root exploit, and incidents where security checks were weaponized as bait. Defenders should monitor credential reuse, inspect hidden code paths, and treat security tooling as potential attack vectors.]]></description>
+      <pubDate>Thu, 03 Dec 2026 17:45:35 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Port of Rotterdam Investigates Employee Data Theft</title>
       <link>https://secubuzz.com/news/port-of-rotterdam-investigates-employee-data-theft-46e8121f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/port-of-rotterdam-investigates-employee-data-theft-46e8121f</guid>
@@ -365,96 +455,6 @@
       <description><![CDATA[Red Hat released a security update for JBoss Core Services Apache HTTP Server 2.4.62 SP8, fixing multiple vulnerabilities exploitable by remote attackers. The update is rated Important, with CVSS base scores for each flaw listed in the CVE references, indicating moderate-to-high risk. Apply the patch via Red Hat’s update channels to prevent exploitation.]]></description>
       <pubDate>Thu, 03 Dec 2026 16:06:11 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106968">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chinese Espionage Backdoors Exposed via GitHub Repositories</title>
-      <link>https://secubuzz.com/news/chinese-espionage-backdoors-exposed-via-github-rep-5304b61c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chinese-espionage-backdoors-exposed-via-github-rep-5304b61c</guid>
-      <description><![CDATA[A Chinese espionage actor used public GitHub repositories to deploy GitDoor and GraphDoor backdoors, targeting victims in 23 countries. The implants exploit code injection and insecure dependencies, enabling remote persistence and data exfiltration without a publicly assigned CVE. Security teams should audit repository access, monitor for backdoor signatures, and enforce least privilege controls to prevent future implant distribution.]]></description>
-      <pubDate>Thu, 03 Dec 2026 16:04:12 GMT</pubDate>
-      <source url="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/">SecurityWeek</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>vBulletin Vulnerability Affects Versions 6.2.2-6.2.4</title>
-      <link>https://secubuzz.com/news/vbulletin-vulnerability-affects-versions-6-2-2-6-2-ad9e414e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vbulletin-vulnerability-affects-versions-6-2-2-6-2-ad9e414e</guid>
-      <description><![CDATA[vBulletin versions prior to 6.2.4 Patch Level 1 are vulnerable to a flaw that could allow remote attackers to execute arbitrary code. The vulnerability, identified as CVE-2026-137330, is mitigated by applying the released security patch for self-hosted vBulletin 6.2.4, 6.2.3, and 6.2.2. Administrators should update immediately to prevent exploitation of the flaw.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:53:24 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Kamailio Vulnerabilities Cause Denial of Service on Ubuntu</title>
-      <link>https://secubuzz.com/news/kamailio-vulnerabilities-cause-denial-of-service-o-f41e60a8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kamailio-vulnerabilities-cause-denial-of-service-o-f41e60a8</guid>
-      <description><![CDATA[Multiple CVEs (CVE-2026-39863, CVE-2026-39864, and others) allow remote attackers to trigger denial-of-service conditions in Kamailio on Ubuntu 16.04, 20.04, 22.04, and 24.04 LTS. The flaws stem from improper handling of TCP data, authentication checks, and IMS module messages, leading to application crashes. Apply the official Ubuntu security updates to patch Kamailio and prevent service disruption.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:49:04 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9473-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>OpenText Operations Agent Vulnerability Affects Version 12.30</title>
-      <link>https://secubuzz.com/news/opentext-operations-agent-vulnerability-affects-ve-ed9b5725</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/opentext-operations-agent-vulnerability-affects-ve-ed9b5725</guid>
-      <description><![CDATA[OpenText Operations Agent versions prior to OA 12.30 CHF_OA_251126 contain a flaw that could allow remote attackers to execute arbitrary code and potentially gain system control. The vulnerability, identified as CVE-2026-125924, is mitigated by applying the security update referenced in Support Article 16756117. Administrators should update immediately to close the security gap.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:47:18 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Copilot Zero-Click Flaws Exfiltrate Data</title>
-      <link>https://secubuzz.com/news/microsoft-365-copilot-zero-click-flaws-exfiltrate-e2067b9c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-365-copilot-zero-click-flaws-exfiltrate-e2067b9c</guid>
-      <description><![CDATA[Microsoft patched three zero-click vulnerabilities in 365 Copilot that could let attackers exfiltrate confidential data without email opening. The flaws, identified by Cato AI Labs as ReLeak, enabled Copilot to retrieve messages, execute embedded instructions, and transmit sensitive information to external servers. Microsoft recommends applying the latest Copilot updates and reviewing security settings to prevent unauthorized data access.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:32:43 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Wiz AIDR Enhances AI Estate Runtime Detection</title>
-      <link>https://secubuzz.com/news/wiz-aidr-enhances-ai-estate-runtime-detection-fef3e32a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-aidr-enhances-ai-estate-runtime-detection-fef3e32a</guid>
-      <description><![CDATA[Wiz Research launched Wiz AIDR, a monitoring tool that detects manipulated and rogue AI agents across cloud, SaaS, and agentic endpoints. The tool traces agent activity, providing visibility into compromised resources and enabling rapid investigation before attackers pivot or exfiltrate data. Teams should deploy Wiz AIDR, integrate it with observability stacks, and configure automated response playbooks to mitigate agentic threats.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:27:31 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/wiz-aidr">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>EU Warns Meta of DSA Breach Over Scam Ads</title>
-      <link>https://secubuzz.com/news/eu-warns-meta-of-dsa-breach-over-scam-ads-ce46c44a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/eu-warns-meta-of-dsa-breach-over-scam-ads-ce46c44a</guid>
-      <description><![CDATA[The European Commission warned that Meta may have breached the Digital Services Act by allowing millions of deceptive Facebook and Instagram ads. Investigators found the ads generated billions of impressions across the EU, exposing users to potential financial losses. Meta has not yet released a remediation plan, but the Commission urges stricter ad vetting and user protection.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:16:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/facebook-instagram-scam-ads/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>UK Cyber Agency Advises on Encryption Algorithmic Threat</title>
-      <link>https://secubuzz.com/news/uk-cyber-agency-advises-on-encryption-algorithmic-08ed31e6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-cyber-agency-advises-on-encryption-algorithmic-08ed31e6</guid>
-      <description><![CDATA[The UK National Cyber Security Centre announced a novel threat targeting encryption algorithms currently deployed across active infrastructure. This confirmed threat operates independently from recent theoretical next-generation cryptographic attack vectors published by researchers at Anthropic. Security teams must monitor NCSC technical advisories and review active algorithm deployments to evaluate prospective exposure.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:15:00 GMT</pubDate>
-      <source url="https://therecord.media/uk-cryptography-cyber-encryption">The Record</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates MicroShift 4.21.44 Security</title>
-      <link>https://secubuzz.com/news/red-hat-updates-microshift-4-21-44-security-4bc2d8cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-microshift-4-21-44-security-4bc2d8cc</guid>
-      <description><![CDATA[Red Hat released a security update for its MicroShift 4.21.44 build, fixing multiple vulnerabilities in bundled packages and container images. The fixes address potential privilege escalation or unauthorized code execution within the container runtime, with CVSS base scores listed in the advisory. Apply the MicroShift 4.21.44 update immediately; no work-arounds are provided beyond the patch.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:10:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104055">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106969: Important: Red Hat JBoss Core Services Apache HTTP Server 2.4.62 SP8 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106969-important-red-hat-jboss-core-serv-be228b03</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106969-important-red-hat-jboss-core-serv-be228b03</guid>
-      <description><![CDATA[Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 8 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:03:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106969">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

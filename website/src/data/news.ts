@@ -11,6 +11,175 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "libwebp-memory-exhaustion-causes-denial-of-service-880dbaac",
+    "title": "libwebp Memory Exhaustion Causes Denial of Service",
+    "summary": "A memory handling flaw in libwebp lets attackers trigger a denial of service by forcing the library to allocate excessive memory when parsing crafted images. The bug stems from insufficient bounds checking during image decoding, causing uncontrolled allocation and eventual crash. Apply the latest libwebp update or vendor patch to prevent memory exhaustion and service disruption.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9526-1",
+    "publishedAt": "2026-12-03T23:09:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "libwebp-memory-exhaustion-causes-denial-of-service",
+      "article-880dbaac",
+      "880dbaac",
+      "libwebp-memory-exhaustion-causes-denial-of-service-7e4246"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-cryostat-4-3-0-container-image-up-90350070",
+    "title": "Red Hat Releases Cryostat 4.3.0 Container Image Update",
+    "summary": "Red Hat released a new Cryostat 4.3.0 build for RHEL 9 container images to fix security issues. The update addresses multiple vulnerabilities, each with a CVSS base score, though specific CVE IDs are not disclosed. Users should pull the updated image and apply the patch to mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105018",
+    "publishedAt": "2026-12-03T23:00:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-cryostat-4-3-0-container-image-up",
+      "article-90350070",
+      "90350070",
+      "red-hat-releases-cryostat-4-3-0-container-image-up-2ee2b3",
+      "red-hat-releases-cryostat-4-3-0-container-image-update"
+    ]
+  },
+  {
+    "slug": "automated-email-resend-rules-enable-phishing-bypas-38f933ac",
+    "title": "Automated Email Resend Rules Enable Phishing Bypass",
+    "summary": "Automated rules that forward personal emails to corporate inboxes can allow phishing messages to bypass email gateways. The flaw exploits the email forwarding configuration, enabling malicious attachments or links to reach corporate mailboxes without gateway inspection, delivering credential-stealing payloads. Organizations should disable or restrict auto-forwarding of personal mail to corporate accounts and enforce gateway scanning on all inbound traffic.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+    "publishedAt": "2026-12-03T23:00:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "automated-email-resend-rules-enable-phishing-bypas",
+      "article-38f933ac",
+      "38f933ac",
+      "automated-email-resend-rules-enable-phishing-bypas-3f90b7",
+      "automated-email-resend-rules-enable-phishing-bypass"
+    ]
+  },
+  {
+    "slug": "scilab-vulnerabilities-allow-crash-or-code-executi-119dd7bc",
+    "title": "Scilab Vulnerabilities Allow Crash or Code Execution",
+    "summary": "Ubuntu identified multiple Scilab vulnerabilities stemming from ezXML's improper XML parsing. The flaws could cause crashes or, in some cases, arbitrary code execution, affecting Ubuntu 18.04, 20.04, 22.04, and 24.04 LTS, with CVE-2021-30485 and CVE-2021-31229 cited. Users should update Scilab to the latest patched version or apply the provided security updates.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9519-1",
+    "publishedAt": "2026-12-03T22:56:27.000Z",
+    "cves": [
+      "CVE-2021-30485",
+      "CVE-2021-31229"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "scilab-vulnerabilities-allow-crash-or-code-executi",
+      "article-119dd7bc",
+      "119dd7bc",
+      "scilab-vulnerabilities-allow-crash-or-code-executi-7e42af",
+      "scilab-vulnerabilities-allow-crash-or-code-execution"
+    ]
+  },
+  {
+    "slug": "water-utilities-struggle-amid-attack-pressure-and-d65910c5",
+    "title": "Water Utilities Struggle Amid Attack Pressure and Funding Gap",
+    "summary": "Recent attacks on water and sewer infrastructure are increasing pressure on regulators to act. The lack of specialized expertise and limited funding hampers rapid deployment of protective measures, leaving critical utilities vulnerable to sabotage or ransomware. Stakeholders should prioritize investment in skilled personnel, threat intelligence sharing, and resilient operational technology controls to mitigate future incidents.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+    "publishedAt": "2026-12-03T22:51:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "water-utilities-struggle-amid-attack-pressure-and",
+      "article-d65910c5",
+      "d65910c5",
+      "water-utilities-struggle-amid-attack-pressure-and-1ac4bf",
+      "water-utilities-struggle-amid-attack-pressure-and-funding-ga"
+    ]
+  },
+  {
+    "slug": "chromeos-dev-channel-updated-to-os-16905-5-0-489ad265",
+    "title": "ChromeOS Dev Channel Updated to OS 16905.5.0",
+    "summary": "Google released a Dev channel update for ChromeOS and ChromeOS Flex, upgrading the OS to version 16905.5.0 and the browser to 160.0.8195.11. The update includes bug fixes and performance improvements, but no new security vulnerabilities were disclosed. Users on the Dev channel should install the update promptly and report any regressions through the ChromeOS community channels.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos.html",
+    "publishedAt": "2026-12-03T22:44:55.353Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chromeos-dev-channel-updated-to-os-16905-5-0",
+      "article-489ad265",
+      "489ad265",
+      "chromeos-dev-channel-updated-to-os-16905-5-0-3bf6f8"
+    ]
+  },
+  {
+    "slug": "usn-9515-1-json-xs-vulnerability-ffb364aa",
+    "title": "USN-9515-1: JSON-XS vulnerability",
+    "summary": "It was discovered that JSON-XS incorrectly handled parsing certain JSON data. An attacker could possibly use this issue to cause JSON-XS to crash, resulting in a denial of service, or possibly have another unspecified impact.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9515-1",
+    "publishedAt": "2026-12-03T22:43:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9515-1-json-xs-vulnerability",
+      "article-ffb364aa",
+      "ffb364aa",
+      "usn-9515-1-json-xs-vulnerability-7e42bf"
+    ]
+  },
+  {
+    "slug": "sentinelone-offers-pqc-readiness-dashboard-473ef98b",
+    "title": "SentinelOne Offers PQC Readiness Dashboard",
+    "summary": "SentinelOne introduced a Post-Quantum Cryptography (PQC) Readiness dashboard to help customers identify weak encryption in their environments. The dashboard aggregates data from SentinelOne’s hunt queries, highlighting legacy algorithms that are vulnerable to quantum-era attacks. Clients should run the readiness assessment, replace deprecated ciphers, and monitor the dashboard for ongoing compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/",
+    "publishedAt": "2026-12-03T22:38:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sentinelone-offers-pqc-readiness-dashboard",
+      "article-473ef98b",
+      "473ef98b",
+      "sentinelone-offers-pqc-readiness-dashboard-220ed7"
+    ]
+  },
+  {
+    "slug": "usn-9514-1-eventlet-vulnerability-71839103",
+    "title": "USN-9514-1: Eventlet vulnerability",
+    "summary": "It was discovered that Eventlet incorrectly handled certain requests. An attacker could possibly use this issue to bypass front-end security controls, launch targeted attacks against active site users, and poison web caches.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9514-1",
+    "publishedAt": "2026-12-03T22:35:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9514-1-eventlet-vulnerability",
+      "article-71839103",
+      "71839103",
+      "usn-9514-1-eventlet-vulnerability-7e42c2"
+    ]
+  },
+  {
     "slug": "consumer-devices-found-on-ot-and-healthcare-networ-7d1f9cf3",
     "title": "Consumer Devices Found on OT and Healthcare Networks",
     "summary": "A recent study identified tens of thousands of consumer game consoles and smartwatches connected to operational technology and healthcare networks. These devices lack hardened security controls, exposing networks to credential theft, lateral movement, and ransomware deployment, creating new attack vectors for adversaries. Security teams should inventory connected consumer devices, enforce network segmentation, and apply hardening policies to mitigate unauthorized access.",
@@ -408,6 +577,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-driven-attacks-target-over-100-firms-463ee571",
+    "title": "AI-Driven Attacks Target Over 100 Firms",
+    "summary": "ThreatsDay reports that attackers are using AI to harvest stolen credentials and conceal malicious code in unlikely locations. The article highlights 100+ firms impacted, a GPU root exploit, and incidents where security checks were weaponized as bait. Defenders should monitor credential reuse, inspect hidden code paths, and treat security tooling as potential attack vectors.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "publishedAt": "2026-12-03T17:45:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-driven-attacks-target-over-100-firms",
+      "article-463ee571",
+      "463ee571",
+      "ai-driven-attacks-target-over-100-firms-337144"
+    ]
+  },
+  {
     "slug": "port-of-rotterdam-investigates-employee-data-theft-46e8121f",
     "title": "Port of Rotterdam Investigates Employee Data Theft",
     "summary": "A cyberattack on the Port of Rotterdam exposed personal data of its employees. Attackers accessed internal systems, compromising employee records such as names, contact details, and employment information, with no financial data disclosed. The port is investigating, has notified affected staff, and is tightening access controls and monitoring for further intrusion.",
@@ -777,6 +964,47 @@ export const news: NewsBrief[] = [
       "5304b61c",
       "chinese-espionage-backdoors-exposed-via-github-rep-2c6a50",
       "chinese-espionage-backdoors-exposed-via-github-repositories"
+    ]
+  },
+  {
+    "slug": "azure-sap-center-rce-via-authorization-bypass-49e951fc",
+    "title": "Azure SAP Center RCE via Authorization Bypass",
+    "summary": "A remote code execution flaw (CVE-2026-133300) in Microsoft Azure Center for SAP Solutions lets attackers run arbitrary code by bypassing authorization. The issue arises from improper access control that permits unauthenticated users to invoke privileged API endpoints, enabling full remote code execution. Microsoft has issued an out-of-band patch; apply it immediately and verify authorization logic enforcement.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
+    "publishedAt": "2026-12-03T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-133300"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "azure-sap-center-rce-via-authorization-bypass",
+      "article-49e951fc",
+      "49e951fc",
+      "azure-sap-center-rce-via-authorization-bypass-1fcf33"
+    ]
+  },
+  {
+    "slug": "azure-portal-privilege-escalation-vulnerability-cv-1e6a88c4",
+    "title": "Azure Portal Privilege Escalation Vulnerability CVE-2026-69515",
+    "summary": "Microsoft disclosed CVE-2026-69515, a flaw in Azure Portal that permits an authorized attacker to elevate privileges across the network. The vulnerability stems from improper input validation, enabling attackers to bypass role checks and gain higher access levels. Microsoft recommends applying the latest Azure Portal patch or updating to the patched image to mitigate the privilege escalation risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+    "publishedAt": "2026-12-03T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-69515"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "azure-portal-privilege-escalation-vulnerability-cv",
+      "article-1e6a88c4",
+      "1e6a88c4",
+      "azure-portal-privilege-escalation-vulnerability-cv-745a5f",
+      "azure-portal-privilege-escalation-vulnerability-cve-2026-695"
     ]
   },
   {
@@ -2505,6 +2733,46 @@ export const news: NewsBrief[] = [
       "article-a0d6615c",
       "a0d6615c",
       "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
+    ]
+  },
+  {
+    "slug": "freebsd-kernel-af-unix-use-after-free-lpe-exploit-6b63c415",
+    "title": "FreeBSD Kernel AF_UNIX Use-After-Free LPE Exploit",
+    "summary": "A local privilege escalation flaw (CVE-2026-127759) in FreeBSD Kernel’s AF_UNIX allows attackers to gain root via a use-after-free. The kernel fails to nullify a freed socket pointer, letting low-privilege code trigger privileged system calls. Apply the latest FreeBSD patch and update the kernel to eliminate the escalation vector immediately, as per advisory.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1181/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-127759"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "freebsd-kernel-af-unix-use-after-free-lpe-exploit",
+      "article-6b63c415",
+      "6b63c415",
+      "freebsd-kernel-af-unix-use-after-free-lpe-exploit-77f3ca"
+    ]
+  },
+  {
+    "slug": "freebsd-kernel-resource-limit-lpe-use-after-free-191e38fa",
+    "title": "FreeBSD Kernel Resource Limit LPE Use-After-Free",
+    "summary": "A local privilege escalation flaw (CVE-2026-127760) in FreeBSD Kernel’s resource limit handling permits attackers to gain root via a use-after-free. The bug occurs when the kernel fails to reset a freed resource counter, allowing low-privilege code to trigger privileged operations. Update to the latest FreeBSD release and apply the patch to remove the escalation path.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1180/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-127760"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "freebsd-kernel-resource-limit-lpe-use-after-free",
+      "article-191e38fa",
+      "191e38fa",
+      "freebsd-kernel-resource-limit-lpe-use-after-free-77f3ca"
     ]
   },
   {
@@ -9266,254 +9534,6 @@ export const news: NewsBrief[] = [
       "d6969373",
       "easydns-breach-exposes-aws-keys-and-password-hashe-2b8416",
       "easydns-breach-exposes-aws-keys-and-password-hashes"
-    ]
-  },
-  {
-    "slug": "new-usb2shell-attack-lets-hackers-gain-root-access-c2ec365c",
-    "title": "New USB2shell Attack Lets Hackers Gain Root Access with a Malicious USB",
-    "summary": "A malicious USB device can make an unpatched Linux system run commands as root, the operating system’s highest level of access. The flaw, dubbed usb2shell and tracked as CVE-2026-98232, kicks in when the Linux kernel automatically checks a newly connected USB storage device.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/new-usb2shell-attack/",
-    "publishedAt": "2026-12-01T09:22:06.000Z",
-    "cves": [
-      "CVE-2026-98232"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "new-usb2shell-attack-lets-hackers-gain-root-access",
-      "article-c2ec365c",
-      "c2ec365c",
-      "new-usb2shell-attack-lets-hackers-gain-root-access-63047e",
-      "new-usb2shell-attack-lets-hackers-gain-root-access-with-a-ma"
-    ]
-  },
-  {
-    "slug": "mono-authenticode-spoofing-cve-2023-35373-28cf220b",
-    "title": "Mono Authenticode Spoofing CVE-2023-35373",
-    "summary": "Mono’s Authenticode validation can be spoofed, letting attackers trick the runtime into accepting unsigned or malicious assemblies. Identified as CVE-2023-35373, the flaw permits code execution when a crafted assembly bypasses signature checks, though no public exploit exists. Mono maintainers released a patch in the latest release; developers should update to the newest version to eliminate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
-    "publishedAt": "2026-12-01T09:12:07.000Z",
-    "cves": [
-      "CVE-2023-35373"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mono-authenticode-spoofing-cve-2023-35373",
-      "article-28cf220b",
-      "28cf220b",
-      "mono-authenticode-spoofing-cve-2023-35373-13392f"
-    ]
-  },
-  {
-    "slug": "canada-detects-hackers-inside-government-networks-8768eb94",
-    "title": "Canada Detects Hackers Inside Government Networks, Warns Public Websites Could Go Offline",
-    "summary": "Canada says it detected unauthorized activity inside federal government networks over several weeks and may temporarily take some public websites and online services offline to install security patches. The Office of the Chief Information Officer said on November 30 that hackers appear to have used AI-powered tools.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/canada-government-network-breach/",
-    "publishedAt": "2026-12-01T09:04:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "canada-detects-hackers-inside-government-networks",
-      "article-8768eb94",
-      "8768eb94",
-      "canada-detects-hackers-inside-government-networks-64d432",
-      "canada-detects-hackers-inside-government-networks-warns-publ"
-    ]
-  },
-  {
-    "slug": "jera-data-breach-400-records-stolen-598f3918",
-    "title": "JERA Data Breach: 400 Records Stolen",
-    "summary": "Hackers accessed JERA’s systems and exfiltrated 400 records, including email addresses and business partner details. The breach involved credential theft and unauthorized data extraction, but no evidence of financial loss or system compromise has been reported. JERA has notified affected parties and is conducting a forensic investigation; organizations should review access controls and monitor for suspicious activity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-    "publishedAt": "2026-12-01T09:01:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "jera-data-breach-400-records-stolen",
-      "article-598f3918",
-      "598f3918",
-      "jera-data-breach-400-records-stolen-186687"
-    ]
-  },
-  {
-    "slug": "azerbaijani-civil-society-targeted-by-spyware-atta-c33ba68f",
-    "title": "Azerbaijani Civil Society Targeted by Spyware Attack",
-    "summary": "Digital freedom groups reported that two spouses of Azerbaijani political prisoners were spearphished, deploying Windows spyware. The social engineering attack delivered malicious payloads that can exfiltrate credentials and monitor activity, though no data loss has been confirmed. Affected parties should enforce MFA, scrutinize email attachments, and apply the latest Windows updates to mitigate future threats.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
-    "publishedAt": "2026-12-01T09:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "azerbaijani-civil-society-targeted-by-spyware-atta",
-      "article-c33ba68f",
-      "c33ba68f",
-      "azerbaijani-civil-society-targeted-by-spyware-atta-47366c",
-      "azerbaijani-civil-society-targeted-by-spyware-attack"
-    ]
-  },
-  {
-    "slug": "microsoft-revamps-azure-and-entra-id-bounty-progra-fa31a5a6",
-    "title": "Microsoft Revamps Azure and Entra ID Bounty Programs",
-    "summary": "Microsoft revamped its Azure and Identity bug bounty programs, moving Entra ID into the Identity program and revising reward criteria for cloud and sign-in flaws. The Microsoft Identity Bounty Program lists awards up to $100,000 for select critical findings, not a guaranteed Azure payout. Security researchers should review the updated scope and submission requirements before reporting vulnerabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-revamps-entra-id-bug-bounty/",
-    "publishedAt": "2026-12-01T08:58:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-revamps-azure-and-entra-id-bounty-progra",
-      "article-fa31a5a6",
-      "fa31a5a6",
-      "microsoft-revamps-azure-and-entra-id-bounty-progra-3c6df0",
-      "microsoft-revamps-azure-and-entra-id-bounty-programs"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105858-important-json-glib-security-upda-69fa734e",
-    "title": "RHSA-2026:105858: Important: json-glib security update",
-    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105858",
-    "publishedAt": "2026-12-01T08:58:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105858-important-json-glib-security-upda",
-      "article-69fa734e",
-      "69fa734e",
-      "rhsa-2026-105858-important-json-glib-security-upda-2ee2d2",
-      "rhsa-2026-105858-important-json-glib-security-update"
-    ]
-  },
-  {
-    "slug": "fbi-initiates-90-day-countershift-campaign-against-5fecd750",
-    "title": "FBI Initiates 90-Day Countershift Campaign Against AI Cyberattacks",
-    "summary": "The FBI launched Countershift, a 90-day campaign targeting AI-driven cyberattacks, credential theft, and identity fraud across businesses, utilities, and local governments. The initiative tackles the rapid rise of AI-assisted phishing and credential harvesting that exploit social engineering and automated credential stuffing. Organizations should adopt the campaign’s guidance, including multi-factor authentication, AI-based threat detection, and rapid incident response planning.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/",
-    "publishedAt": "2026-12-01T08:54:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-initiates-90-day-countershift-campaign-against",
-      "article-5fecd750",
-      "5fecd750",
-      "fbi-initiates-90-day-countershift-campaign-against-61de57",
-      "fbi-initiates-90-day-countershift-campaign-against-ai-cybera"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105859-important-json-glib-security-upda-25c642ae",
-    "title": "RHSA-2026:105859: Important: json-glib security update",
-    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105859",
-    "publishedAt": "2026-12-01T08:47:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105859-important-json-glib-security-upda",
-      "article-25c642ae",
-      "25c642ae",
-      "rhsa-2026-105859-important-json-glib-security-upda-2ee2d2",
-      "rhsa-2026-105859-important-json-glib-security-update"
-    ]
-  },
-  {
-    "slug": "cryptographic-weaknesses-not-always-critical-7a4cd8aa",
-    "title": "Cryptographic Weaknesses Not Always Critical",
-    "summary": "An analysis argues that a significant cryptographic weakness does not automatically become critical, citing AI-driven discoveries of Linux kernel and PHP flaws. Automated research uncovered unknown bugs, but impact ranges from academic proofs to practical vulnerabilities. Teams should evaluate each weakness, patching only when exploitation potential or exposure is evident.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33562",
-    "publishedAt": "2026-12-01T08:46:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cryptographic-weaknesses-not-always-critical",
-      "article-7a4cd8aa",
-      "7a4cd8aa",
-      "cryptographic-weaknesses-not-always-critical-57dd81"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105857-important-json-glib-security-upda-115beb12",
-    "title": "RHSA-2026:105857: Important: json-glib security update",
-    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105857",
-    "publishedAt": "2026-12-01T08:44:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105857-important-json-glib-security-upda",
-      "article-115beb12",
-      "115beb12",
-      "rhsa-2026-105857-important-json-glib-security-upda-2ee2d2",
-      "rhsa-2026-105857-important-json-glib-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-libgsf-security-update-for-rhel-8-7b8316f8",
-    "title": "Red Hat Releases libgsf Security Update for RHEL 8.8",
-    "summary": "Red Hat issued a security update for libgsf on RHEL 8.8 Update Services for SAP Solutions and the Telecommunications Update Service, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS base scores detailed in the CVE links provided in the advisory references. Users should apply the libgsf patch immediately to mitigate potential exploitation and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105856",
-    "publishedAt": "2026-12-01T08:44:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-libgsf-security-update-for-rhel-8",
-      "article-7b8316f8",
-      "7b8316f8",
-      "red-hat-releases-libgsf-security-update-for-rhel-8-2ee2d2",
-      "red-hat-releases-libgsf-security-update-for-rhel-8-8"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105861-important-nodejs-nodemon-security-3c019f98",
-    "title": "RHSA-2026:105861: Important: nodejs-nodemon security update",
-    "summary": "An update for nodejs-nodemon is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105861",
-    "publishedAt": "2026-12-01T08:33:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105861-important-nodejs-nodemon-security",
-      "article-3c019f98",
-      "3c019f98",
-      "rhsa-2026-105861-important-nodejs-nodemon-security-2ee2d2",
-      "rhsa-2026-105861-important-nodejs-nodemon-security-update"
     ]
   }
 ];

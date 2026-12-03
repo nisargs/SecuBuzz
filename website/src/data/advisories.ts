@@ -27,6 +27,114 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-142622",
+    "cveID": "CVE-2026-142622",
+    "slug": "cve-2026-142622",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 3.1,
+    "severity": "Low",
+    "cwe": "CWE-346",
+    "ransomware": false,
+    "description": "The Pusher and Reverb broadcasters answered the /broadcasting/auth endpoint with a JSONP response when a callback parameter was present. The endpoint also accepts GET requests without CSRF protection. A malicious page could therefore load the endpoint as a script and read the channel auth token of a logged-in user.",
+    "requiredAction": "Upgrade laravel/framework to version 12.53.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ww2c-pqp9-rvrq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142622"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142637",
+    "cveID": "CVE-2026-142637",
+    "slug": "cve-2026-142637",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 4.8,
+    "severity": "Medium",
+    "cwe": "CWE-943",
+    "ransomware": false,
+    "description": "When Rule::exists() or Rule::unique() is scoped with the fluent where() method, the condition is serialized into the string rule format and parsed again. A scalar value of NULL, NOT_NULL, or one starting with ! could be evaluated as an IS NULL, IS NOT NULL, or not-equal predicate instead of a literal comparison.",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142637"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-74870",
+    "cveID": "CVE-2026-74870",
+    "slug": "cve-2026-74870",
+    "vendor": "Pip",
+    "product": "openssl-encrypt",
+    "name": "openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 2.4,
+    "severity": "Low",
+    "cwe": "CWE-532",
+    "ransomware": false,
+    "description": "The 'openssl-encrypt hsm fido2-test' and 'hsm onlykey-test' diagnostic commands unconditionally print the full derived hardware pepper as hex to the terminal (openssl_encrypt/modules/crypt_cli.py, handle_hsm_command).",
+    "requiredAction": "Upgrade openssl-encrypt to version 1.4.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74870"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-74871",
+    "cveID": "CVE-2026-74871",
+    "slug": "cve-2026-74871",
+    "vendor": "Pip",
+    "product": "openssl_encrypt",
+    "name": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 6.2,
+    "severity": "Medium",
+    "cwe": "CWE-916",
+    "ransomware": false,
+    "description": "Files encrypted in sequential XOR composition mode (--xor / --use-xor-composition, on-disk format_version 8 or 10) derive a key in which the last stage cancels out. The weakness is only security-relevant for a specific, non-default configuration (see Exploitability below).",
+    "requiredAction": "Upgrade openssl_encrypt to version 1.4.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74871"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-91111",
     "cveID": "CVE-2026-91111",
     "slug": "cve-2026-91111",
@@ -1252,114 +1360,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142612"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-142594",
-    "cveID": "CVE-2026-142594",
-    "slug": "cve-2026-142594",
-    "vendor": "RubyGems",
-    "product": "rack",
-    "name": "Rack: `Rack::Multipart` extracts the boundary by substring match rather than parameter parsing, allowing parser differentials and WAF bypass",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "Rack::Multipart::Parser.parse_boundary locates the multipart boundary by matching boundary= anywhere in the Content-Type header with a regular expression, rather than parsing the header's parameters. The matched value is also cut at the first \", ;, or , even inside a quoted-string, and surrounding whitespace is kept.",
-    "requiredAction": "Upgrade rack to version 2.2.26 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r243-pfwh-7rpx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142594"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141554",
-    "cveID": "CVE-2026-141554",
-    "slug": "cve-2026-141554",
-    "vendor": "Pip",
-    "product": "ag2",
-    "name": "AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 3.1,
-    "severity": "Low",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "SandboxShellTool(ignore=[...]) refuses a command when a path written in the command matches an ignore pattern. It does not look at files a program finds by itself. readonly=True allows grep and diff, and with -r they open every file under a directory, so grep -r KEY . prints the contents of .env, .key and secrets/ while cat .env is refused. The docs cover part of this.",
-    "requiredAction": "Upgrade ag2 to version 1.3.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141554"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-142590",
-    "cveID": "CVE-2026-142590",
-    "slug": "cve-2026-142590",
-    "vendor": "RubyGems",
-    "product": "rack",
-    "name": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 4.8,
-    "severity": "Medium",
-    "cwe": "CWE-93",
-    "ransomware": false,
-    "description": "The fix for CVE-2026-26962 was incomplete. Rack::Multipart::Parser can still place a raw carriage return or line feed from a multipart part header into a parameter name in the application's params hash: In Rack 3.1.16+ and 3.2, the parser unfolds folded (obs-fold) Content-Type and Content-Disposition values but not Content-ID.",
-    "requiredAction": "Upgrade rack to version 2.2.26 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-frgv-948x-h96g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142590"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-135393",
-    "cveID": "CVE-2026-135393",
-    "slug": "cve-2026-135393",
-    "vendor": "Go",
-    "product": "dtls · pion",
-    "name": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "Pion DTLS could repeatedly process a client's certificate flight while waiting for the client's Finished message. A malicious client could withhold Finished and send additional handshake traffic, causing the server to repeat certificate processing and cryptographic verification for the same handshake.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qpgj-64qg-5m4r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135393"
       }
     ],
     "source": "GITHUB"
