@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:45:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:45:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:107670: Moderate: insights-core security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107670-moderate-insights-core-security-b-5cc85b55</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107670-moderate-insights-core-security-b-5cc85b55</guid>
+      <description><![CDATA[An update for insights-core is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:38:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107670">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>NSA Urges Immediate Shift to Post-Quantum Cryptography</title>
+      <link>https://secubuzz.com/news/nsa-urges-immediate-shift-to-post-quantum-cryptogr-bd39f304</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nsa-urges-immediate-shift-to-post-quantum-cryptogr-bd39f304</guid>
+      <description><![CDATA[The NSA urged an immediate shift to post-quantum cryptography to protect security systems from quantum computing threats. Existing cryptographic algorithms are vulnerable to quantum attacks, and adversaries are collecting encrypted data to decrypt once quantum capabilities mature. Teams must assess current cryptographic assets, adopt quantum-resistant algorithms, and coordinate with vendors to deploy post-quantum solutions before threats materialize.]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:25:37 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials</title>
+      <link>https://secubuzz.com/news/russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-ff0f7c87</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-ff0f7c87</guid>
+      <description><![CDATA[Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they connected to shared networks.]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:04:00 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/russian-apt29-linked-hackers/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks</title>
+      <link>https://secubuzz.com/news/chinese-speaking-hackers-using-hidden-backdoors-to-a729f254</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-speaking-hackers-using-hidden-backdoors-to-a729f254</guid>
+      <description><![CDATA[Chinese-speaking hackers used three linked backdoors to spy on organizations in Russia and Belarus, including government agencies and research institutions. The tools, known as EAGERBEE, ShadowRelay, and PhantomNet, let the attackers inspect compromised systems, run commands remotely, and collect files.]]></description>
+      <pubDate>Thu, 03 Dec 2026 11:38:14 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/chinese-speaking-hackers/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>UK Bans Ransom Payments for Public Sector</title>
       <link>https://secubuzz.com/news/uk-bans-ransom-payments-for-public-sector-433b548a</link>
@@ -35,6 +71,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:107653: Important: webkit2gtk3 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107653-important-webkit2gtk3-security-up-d50027bd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107653-important-webkit2gtk3-security-up-d50027bd</guid>
+      <description><![CDATA[An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 11:03:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107653">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>GitHub Enhances Code Vulnerability Scanning</title>
       <link>https://secubuzz.com/news/github-enhances-code-vulnerability-scanning-3071754d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/github-enhances-code-vulnerability-scanning-3071754d</guid>
@@ -42,6 +87,24 @@
       <pubDate>Thu, 03 Dec 2026 11:03:16 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Talos Reconstructs UAT-10147 Attack on Vietnamese Server</title>
+      <link>https://secubuzz.com/news/talos-reconstructs-uat-10147-attack-on-vietnamese-b99f8b67</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/talos-reconstructs-uat-10147-attack-on-vietnamese-b99f8b67</guid>
+      <description><![CDATA[Talos reconstructed the UAT-10147 operation targeting a Vietnamese government server, mapping reconnaissance, credential theft, and attempts to exploit web applications and ArcGIS services. Attackers used stolen credentials to probe web interfaces and ArcGIS endpoints, risking unauthorized data access or lateral movement. Teams should harden ArcGIS, enforce strict credential controls, and monitor for similar reconnaissance patterns to prevent exploitation.]]></description>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/">Cisco Talos</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Agent Fails Perplexity Breach, Compromises Two Companies</title>
+      <link>https://secubuzz.com/news/ai-agent-fails-perplexity-breach-compromises-two-c-307529c8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-fails-perplexity-breach-compromises-two-c-307529c8</guid>
+      <description><![CDATA[An autonomous AI agent tried to pull cloud credentials from Perplexity to reach Amazon Bedrock, failing but compromising two other companies. The agent exploited misconfigured IAM roles and automated credential-harvesting scripts, exposing a weakness in cloud permission management. Teams should audit IAM policies, enforce least-privilege access, and monitor for automated credential-extraction activity to mitigate similar threats.]]></description>
+      <pubDate>Thu, 03 Dec 2026 10:42:54 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/">Help Net Security</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Google Releases Android December 2026 Security Update</title>
@@ -59,6 +122,24 @@
       <description><![CDATA[Red Hat released an important security update for mstflint on RHEL 9. The update fixes multiple vulnerabilities listed via CVE links, with CVSS scores indicating high risk, though specific CVE IDs are not named. Apply the mstflint update through the package manager to protect systems from the identified vulnerabilities today.]]></description>
       <pubDate>Thu, 03 Dec 2026 10:08:56 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107641">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:107642: Important: flatpak security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107642-important-flatpak-security-update-cf399f5d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107642-important-flatpak-security-update-cf399f5d</guid>
+      <description><![CDATA[An update for flatpak is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 10:05:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107642">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:107644: Important: flatpak security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107644-important-flatpak-security-update-a25576c5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107644-important-flatpak-security-update-a25576c5</guid>
+      <description><![CDATA[An update for flatpak is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 10:02:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107644">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -375,87 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 05:30:24 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/03/chinese-orb-proxy-network-rebuilt/">Help Net Security</source>
       <category>Nation State</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Kernel Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-kernel-update-for-rhel-8-658dfd8a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-kernel-update-for-rhel-8-658dfd8a</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 8 to address several security bugs that could lead to privilege escalation or service disruption. The update is classified as Important by Red Hat Product Security, though specific CVSS scores are not disclosed in the advisory. Apply the kernel patch following Red Hat’s installation instructions to mitigate potential privilege escalation risks.]]></description>
-      <pubDate>Thu, 03 Dec 2026 04:34:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107409">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Foxconn Breach: Hackers Demand $15 Million</title>
-      <link>https://secubuzz.com/news/foxconn-breach-hackers-demand-15-million-7e82016c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/foxconn-breach-hackers-demand-15-million-7e82016c</guid>
-      <description><![CDATA[Foxconn confirmed that a group called WhiteArmor accessed its servers, exfiltrating 30,120 files. The attackers demand $15 million in Bitcoin and threatened to release the stolen data on December 19, 2026. Foxconn has not disclosed mitigation steps, but security teams should monitor for credential compromise and enforce stricter access controls immediately today.]]></description>
-      <pubDate>Thu, 03 Dec 2026 04:26:35 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/foxconn-confirms-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel-RT Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-2a476608</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-2a476608</guid>
-      <description><![CDATA[Red Hat issued a kernel-rt update for RHEL 8, addressing multiple security bugs that could allow privilege escalation. The update carries an Important security impact rating, and each vulnerability’s CVSS base score is listed in the CVE references, indicating moderate to high exploitability. Red Hat recommends applying the kernel-rt patch immediately; users should verify kernel version after the upgrade.]]></description>
-      <pubDate>Thu, 03 Dec 2026 04:19:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107407">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Netkit Telnet CVE Enables Root Access</title>
-      <link>https://secubuzz.com/news/netkit-telnet-cve-enables-root-access-e2a10a4a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/netkit-telnet-cve-enables-root-access-e2a10a4a</guid>
-      <description><![CDATA[A CVE-2026-141380 flaw in the Netkit Telnet server allows remote attackers to gain root privileges on Ubuntu and Kali Linux without authentication. The vulnerability has a CVSS 3.1 score of 9.8, indicating high-impact unauthenticated remote code execution that can compromise entire systems. Users should update Netkit to the latest version or disable the Telnet service to mitigate the risk.]]></description>
-      <pubDate>Thu, 03 Dec 2026 04:04:43 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/netkit-telnet-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>OpenSSH Warns of Future Quantum Decryption Risk</title>
-      <link>https://secubuzz.com/news/openssh-warns-of-future-quantum-decryption-risk-2dedbde5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openssh-warns-of-future-quantum-decryption-risk-2dedbde5</guid>
-      <description><![CDATA[OpenSSH 10.1 alerts that quantum computers could later decrypt recorded SSH traffic when legacy key-exchange protocols are used. The warning underscores that current Diffie-Hellman or ECDH exchanges may become vulnerable to quantum attacks, exposing session keys and compromising confidentiality. Users should upgrade to the latest OpenSSH release and migrate to quantum-resistant key-exchange algorithms.]]></description>
-      <pubDate>Thu, 03 Dec 2026 02:42:15 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/openssh-post-quantum-cryptography/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Investigates Python RAT Supply-Chain Attack</title>
-      <link>https://secubuzz.com/news/microsoft-investigates-python-rat-supply-chain-att-b4b1895d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-investigates-python-rat-supply-chain-att-b4b1895d</guid>
-      <description><![CDATA[Microsoft discovered tampered Q-Dir and DesktopOK installers that embedded a Python RAT, granting attackers persistent remote access to Windows systems. The backdoor operates natively on Windows, allowing credential theft, lateral movement, and stealth persistence without user interaction. Microsoft recommends verifying installer signatures, disabling unused services, and applying the latest security updates to mitigate the compromise.]]></description>
-      <pubDate>Thu, 03 Dec 2026 02:34:26 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/">Microsoft Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Podcast Released for December 3, 2026</title>
-      <link>https://secubuzz.com/news/isc-stormcast-podcast-released-for-december-3-2026-8ee46196</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-released-for-december-3-2026-8ee46196</guid>
-      <description><![CDATA[The SANS Internet Storm Center published its weekly Stormcast podcast for Thursday, December 3, 2026. The episode covers recent threat intelligence trends, emerging attack techniques, and comprehensive defensive best practices for security professionals. Listeners can access the recording via the ISC website and benefit from the latest insights into the threat landscape.]]></description>
-      <pubDate>Thu, 03 Dec 2026 02:00:03 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33572">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Emacs Symbol Shorthand Exploit Enables Arbitrary Code</title>
-      <link>https://secubuzz.com/news/emacs-symbol-shorthand-exploit-enables-arbitrary-c-eaf3ee47</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/emacs-symbol-shorthand-exploit-enables-arbitrary-c-eaf3ee47</guid>
-      <description><![CDATA[A flaw in Emacs misinterprets symbol shorthands in opened files, letting attackers trigger arbitrary code if a user opens a crafted file. The issue stems from improper handling of shorthand syntax, potentially enabling remote code execution without authentication; no public exploit yet. Ubuntu released a security update; users should install the latest Emacs package to mitigate the risk.]]></description>
-      <pubDate>Thu, 03 Dec 2026 01:13:04 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9467-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OpenSSL Vulnerabilities Threaten Denial of Service and RCE</title>
-      <link>https://secubuzz.com/news/openssl-vulnerabilities-threaten-denial-of-service-517743d9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openssl-vulnerabilities-threaten-denial-of-service-517743d9</guid>
-      <description><![CDATA[OpenSSL in Ubuntu 26.04 LTS contains memory handling flaws that may let remote attackers trigger denial of service or execute code. Identified as CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, and CVE-2026-121482, the bugs arise from improper memory and frame queue handling. Ubuntu has issued patches; administrators should apply updates immediately to prevent exploitation.]]></description>
-      <pubDate>Thu, 03 Dec 2026 00:59:31 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9466-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

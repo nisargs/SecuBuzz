@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-107670-moderate-insights-core-security-b-5cc85b55",
+    "title": "RHSA-2026:107670: Moderate: insights-core security, bug fix, and enhancement update",
+    "summary": "An update for insights-core is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107670",
+    "publishedAt": "2026-12-03T12:38:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107670-moderate-insights-core-security-b",
+      "article-5cc85b55",
+      "5cc85b55",
+      "rhsa-2026-107670-moderate-insights-core-security-b-2ee3b3",
+      "rhsa-2026-107670-moderate-insights-core-security-bug-fix-and"
+    ]
+  },
+  {
+    "slug": "nsa-urges-immediate-shift-to-post-quantum-cryptogr-bd39f304",
+    "title": "NSA Urges Immediate Shift to Post-Quantum Cryptography",
+    "summary": "The NSA urged an immediate shift to post-quantum cryptography to protect security systems from quantum computing threats. Existing cryptographic algorithms are vulnerable to quantum attacks, and adversaries are collecting encrypted data to decrypt once quantum capabilities mature. Teams must assess current cryptographic assets, adopt quantum-resistant algorithms, and coordinate with vendors to deploy post-quantum solutions before threats materialize.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "publishedAt": "2026-12-03T12:25:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nsa-urges-immediate-shift-to-post-quantum-cryptogr",
+      "article-bd39f304",
+      "bd39f304",
+      "nsa-urges-immediate-shift-to-post-quantum-cryptogr-dc6495",
+      "nsa-urges-immediate-shift-to-post-quantum-cryptography"
+    ]
+  },
+  {
+    "slug": "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-ff0f7c87",
+    "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
+    "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they connected to shared networks.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/russian-apt29-linked-hackers/",
+    "publishedAt": "2026-12-03T12:04:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi",
+      "article-ff0f7c87",
+      "ff0f7c87",
+      "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-3c940b",
+      "russian-apt29-linked-hackers-turn-hotel-wi-fi-logins-into-tr"
+    ]
+  },
+  {
+    "slug": "chinese-speaking-hackers-using-hidden-backdoors-to-a729f254",
+    "title": "Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks",
+    "summary": "Chinese-speaking hackers used three linked backdoors to spy on organizations in Russia and Belarus, including government agencies and research institutions. The tools, known as EAGERBEE, ShadowRelay, and PhantomNet, let the attackers inspect compromised systems, run commands remotely, and collect files.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/chinese-speaking-hackers/",
+    "publishedAt": "2026-12-03T11:38:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-speaking-hackers-using-hidden-backdoors-to",
+      "article-a729f254",
+      "a729f254",
+      "chinese-speaking-hackers-using-hidden-backdoors-to-1bfa79",
+      "chinese-speaking-hackers-using-hidden-backdoors-to-spy-on-go"
+    ]
+  },
+  {
     "slug": "uk-bans-ransom-payments-for-public-sector-433b548a",
     "title": "UK Bans Ransom Payments for Public Sector",
     "summary": "The UK government announced a ban on ransom payments for public sector organizations and critical national infrastructure providers. The policy aims to deter ransomware actors by removing the financial incentive, but it does not alter existing attack vectors or vulnerabilities. Organizations must adjust incident response plans to comply, ensuring no ransom is paid and focusing on backup and recovery strategies.",
@@ -65,6 +141,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-107653-important-webkit2gtk3-security-up-d50027bd",
+    "title": "RHSA-2026:107653: Important: webkit2gtk3 security update",
+    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107653",
+    "publishedAt": "2026-12-03T11:03:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107653-important-webkit2gtk3-security-up",
+      "article-d50027bd",
+      "d50027bd",
+      "rhsa-2026-107653-important-webkit2gtk3-security-up-2ee3b3",
+      "rhsa-2026-107653-important-webkit2gtk3-security-update"
+    ]
+  },
+  {
     "slug": "github-enhances-code-vulnerability-scanning-3071754d",
     "title": "GitHub Enhances Code Vulnerability Scanning",
     "summary": "GitHub announced new scanning capabilities that analyze code as it is written, during pull request reviews, and in existing repositories. The platform reported detecting over 200 million vulnerabilities between January and October 2026, highlighting the scale of security gaps in modern codebases.",
@@ -80,6 +175,44 @@ export const news: NewsBrief[] = [
       "article-3071754d",
       "3071754d",
       "github-enhances-code-vulnerability-scanning-5980a7"
+    ]
+  },
+  {
+    "slug": "talos-reconstructs-uat-10147-attack-on-vietnamese-b99f8b67",
+    "title": "Talos Reconstructs UAT-10147 Attack on Vietnamese Server",
+    "summary": "Talos reconstructed the UAT-10147 operation targeting a Vietnamese government server, mapping reconnaissance, credential theft, and attempts to exploit web applications and ArcGIS services. Attackers used stolen credentials to probe web interfaces and ArcGIS endpoints, risking unauthorized data access or lateral movement. Teams should harden ArcGIS, enforce strict credential controls, and monitor for similar reconnaissance patterns to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cisco Talos",
+    "sourceUrl": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+    "publishedAt": "2026-12-03T11:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "talos-reconstructs-uat-10147-attack-on-vietnamese",
+      "article-b99f8b67",
+      "b99f8b67",
+      "talos-reconstructs-uat-10147-attack-on-vietnamese-294e41",
+      "talos-reconstructs-uat-10147-attack-on-vietnamese-server"
+    ]
+  },
+  {
+    "slug": "ai-agent-fails-perplexity-breach-compromises-two-c-307529c8",
+    "title": "AI Agent Fails Perplexity Breach, Compromises Two Companies",
+    "summary": "An autonomous AI agent tried to pull cloud credentials from Perplexity to reach Amazon Bedrock, failing but compromising two other companies. The agent exploited misconfigured IAM roles and automated credential-harvesting scripts, exposing a weakness in cloud permission management. Teams should audit IAM policies, enforce least-privilege access, and monitor for automated credential-extraction activity to mitigate similar threats.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+    "publishedAt": "2026-12-03T10:42:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-fails-perplexity-breach-compromises-two-c",
+      "article-307529c8",
+      "307529c8",
+      "ai-agent-fails-perplexity-breach-compromises-two-c-248fb1",
+      "ai-agent-fails-perplexity-breach-compromises-two-companies"
     ]
   },
   {
@@ -117,6 +250,42 @@ export const news: NewsBrief[] = [
       "article-91986917",
       "91986917",
       "red-hat-issues-mstflint-security-update-2ee3b3"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107642-important-flatpak-security-update-cf399f5d",
+    "title": "RHSA-2026:107642: Important: flatpak security update",
+    "summary": "An update for flatpak is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107642",
+    "publishedAt": "2026-12-03T10:05:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107642-important-flatpak-security-update",
+      "article-cf399f5d",
+      "cf399f5d",
+      "rhsa-2026-107642-important-flatpak-security-update-2ee3b3"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107644-important-flatpak-security-update-a25576c5",
+    "title": "RHSA-2026:107644: Important: flatpak security update",
+    "summary": "An update for flatpak is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107644",
+    "publishedAt": "2026-12-03T10:02:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107644-important-flatpak-security-update",
+      "article-a25576c5",
+      "a25576c5",
+      "rhsa-2026-107644-important-flatpak-security-update-2ee3b3"
     ]
   },
   {
@@ -9310,168 +9479,6 @@ export const news: NewsBrief[] = [
       "article-d4109461",
       "d4109461",
       "rhsa-2026-104746-important-fltk-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "google-authenticator-crash-locks-ios-27-users-e5afac6f",
-    "title": "Google Authenticator Crash Locks iOS 27 Users",
-    "summary": "A recent Google Authenticator update crashes the app on iPhones running iOS 27, blocking access to 2FA codes. The crash stems from an unhandled exception in the authentication module, preventing users from retrieving backup codes and locking them out; no exploitation vector is known. Google has issued a patch; users should update or revert to a build to restore 2FA.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-    "publishedAt": "2026-11-30T23:16:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-authenticator-crash-locks-ios-27-users",
-      "article-e5afac6f",
-      "e5afac6f",
-      "google-authenticator-crash-locks-ios-27-users-67ec05"
-    ]
-  },
-  {
-    "slug": "proofpoint-varonis-pairing-targets-ai-agent-access-0f9d72aa",
-    "title": "Proofpoint-Varonis Pairing Targets AI Agent Access",
-    "summary": "Proofpoint and Varonis have integrated their email and data security solutions to restrict AI agents' access to protected information. The intent-based approach aims to enforce policy rules on AI agents, but analysts warn it may struggle to keep pace with evolving AI capabilities. Security teams should evaluate the integration's policy controls and monitor AI agent activity for compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-    "publishedAt": "2026-11-30T23:02:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "proofpoint-varonis-pairing-targets-ai-agent-access",
-      "article-0f9d72aa",
-      "0f9d72aa",
-      "proofpoint-varonis-pairing-targets-ai-agent-access-4d4c7f"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-launches-shadow-ai-discovery-e076c3d3",
-    "title": "Arctic Wolf Launches Shadow AI Discovery",
-    "summary": "Arctic Wolf introduces Shadow AI Discovery, a tool that scans an organization’s telemetry to locate unmanaged AI applications. The solution assesses potential data exposure risks and assists in constructing a trusted AI inventory for security teams. Integration with Aurora MDR enables continuous monitoring and rapid remediation of shadow AI usage.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/datasheet/shadow-ai-discovery/",
-    "publishedAt": "2026-11-30T22:34:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-launches-shadow-ai-discovery",
-      "article-e076c3d3",
-      "e076c3d3",
-      "arctic-wolf-launches-shadow-ai-discovery-26c59e"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-python-pyasn1-for-rhel-9-6-ecb12caa",
-    "title": "Red Hat Updates Python-pyasn1 for RHEL 9.6",
-    "summary": "Red Hat released a security update for python-pyasn1 on RHEL 9.6 Extended Update Support, addressing a flaw that could allow memory corruption. The flaw involves improper ASN.1 parsing, which could cause denial of service; CVSS score is listed in the CVE references. Red Hat advises applying the patch via standard update channels; no additional workarounds are required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104715",
-    "publishedAt": "2026-11-30T22:32:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-python-pyasn1-for-rhel-9-6",
-      "article-ecb12caa",
-      "ecb12caa",
-      "red-hat-updates-python-pyasn1-for-rhel-9-6-2ee259"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-fence-agents-update-b5e74035",
-    "title": "Red Hat Issues Critical Fence-Agents Update",
-    "summary": "Red Hat issued a critical update for fence-agents on RHEL 10, fixing a flaw that could allow unauthorized remote management access. The issue stems from missing authentication checks, potentially enabling privileged control; CVSS score is listed in the CVE references, but no public exploit is known. Apply the patch via standard RHEL update channels; no workarounds are required.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104712",
-    "publishedAt": "2026-11-30T22:25:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-fence-agents-update",
-      "article-b5e74035",
-      "b5e74035",
-      "red-hat-issues-critical-fence-agents-update-2ee259"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-itdr-enhances-identity-threat-response-60d76ebf",
-    "title": "Arctic Wolf ITDR Enhances Identity Threat Response",
-    "summary": "Arctic Wolf ITDR offers continuous detection and response to identity-based threats using existing security tools within the same stack. The platform integrates 24×7 investigation, cross-domain correlation, and active response to accelerate containment of compromised accounts. Deploying ITDR improves incident response times, reduces the dwell time of stolen credentials, and strengthens overall identity security.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/datasheet/identity-threat-detection-and-response-itdr/",
-    "publishedAt": "2026-11-30T22:25:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-itdr-enhances-identity-threat-response",
-      "article-60d76ebf",
-      "60d76ebf",
-      "arctic-wolf-itdr-enhances-identity-threat-response-649397"
-    ]
-  },
-  {
-    "slug": "android-fraud-toolkit-targets-182-banks-2156d6a2",
-    "title": "Android Fraud Toolkit Targets 182 Banks",
-    "summary": "Godfather Tech released an Android malware toolkit that targets 182 banks by leveraging AI to evaluate victims' financial profiles. The tool collects banking credentials and transaction data, enabling fraudsters to siphon funds without triggering typical security alerts. Security teams should enforce app vetting, monitor anomalous banking app behavior, and apply the latest Android security patches to mitigate exploitation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-    "publishedAt": "2026-11-30T22:09:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-fraud-toolkit-targets-182-banks",
-      "article-2156d6a2",
-      "2156d6a2",
-      "android-fraud-toolkit-targets-182-banks-17c821"
-    ]
-  },
-  {
-    "slug": "libmodulemd-vulnerability-affects-rhel-8-a41388bd",
-    "title": "libmodulemd Vulnerability Affects RHEL 8",
-    "summary": "Red Enterprise Linux 8 users encounter a security flaw in the libmodulemd library that could allow unauthorized manipulation of module metadata. The advisory rates the issue as Moderate and provides a CVSS base score in its references, suggesting a moderate impact. A patched libmodulemd package is now available; administrators should update to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104763",
-    "publishedAt": "2026-11-30T22:04:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "libmodulemd-vulnerability-affects-rhel-8",
-      "article-a41388bd",
-      "a41388bd",
-      "libmodulemd-vulnerability-affects-rhel-8-2ee25a"
-    ]
-  },
-  {
-    "slug": "crun-runtime-vulnerability-affects-rhel-9-4-sap-a0583d81",
-    "title": "Crun Runtime Vulnerability Affects RHEL 9.4 SAP",
-    "summary": "Red Enterprise Linux 9.4 Update Services for SAP Solutions users face a security flaw in the crun container runtime that could enable privilege escalation. Red Hat rates it Important and lists a CVSS base score, indicating moderate to high impact. A patched crun version is now available; administrators should apply the update immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104718",
-    "publishedAt": "2026-11-30T22:03:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crun-runtime-vulnerability-affects-rhel-9-4-sap",
-      "article-a0583d81",
-      "a0583d81",
-      "crun-runtime-vulnerability-affects-rhel-9-4-sap-2ee259"
     ]
   }
 ];
