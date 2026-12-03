@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-107432-important-mariadb11-8-security-up-7982896f",
+    "title": "RHSA-2026:107432: Important: mariadb11.8 security update",
+    "summary": "An update for mariadb11.8 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107432",
+    "publishedAt": "2026-12-03T05:34:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107432-important-mariadb11-8-security-up",
+      "article-7982896f",
+      "7982896f",
+      "rhsa-2026-107432-important-mariadb11-8-security-up-2ee3ab",
+      "rhsa-2026-107432-important-mariadb11-8-security-update"
+    ]
+  },
+  {
     "slug": "foxconn-breach-hackers-demand-15-million-7e82016c",
     "title": "Foxconn Breach: Hackers Demand $15 Million",
     "summary": "Foxconn confirmed that a group called WhiteArmor accessed its servers, exfiltrating 30,120 files. The attackers demand $15 million in Bitcoin and threatened to release the stolen data on December 19, 2026. Foxconn has not disclosed mitigation steps, but security teams should monitor for credential compromise and enforce stricter access controls immediately today.",
@@ -403,6 +422,28 @@ export const news: NewsBrief[] = [
       "article-717058e0",
       "717058e0",
       "chrome-early-stable-desktop-update-released-6fad06"
+    ]
+  },
+  {
+    "slug": "zoneminder-directory-traversal-and-file-path-flaws-45c21da2",
+    "title": "ZoneMinder Directory Traversal and File Path Flaws Exposed",
+    "summary": "ZoneMinder's bundled Apache configuration allowed unauthenticated directory traversal, enabling attackers to view camera images. The flaw, identified as CVE-2016-10140, and a separate file path validation issue, CVE-2017-5595, let attackers read arbitrary files when authenticated, exposing sensitive data. Ubuntu Security Advisories recommend installing the latest ZoneMinder update that patches both CVEs, and administrators should restrict web access to camera directories.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9461-1",
+    "publishedAt": "2026-12-02T21:17:26.000Z",
+    "cves": [
+      "CVE-2016-10140",
+      "CVE-2017-5595"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zoneminder-directory-traversal-and-file-path-flaws",
+      "article-45c21da2",
+      "45c21da2",
+      "zoneminder-directory-traversal-and-file-path-flaws-7e4e9f",
+      "zoneminder-directory-traversal-and-file-path-flaws-exposed"
     ]
   },
   {
@@ -9458,25 +9499,6 @@ export const news: NewsBrief[] = [
       "article-17c83957",
       "17c83957",
       "red-hat-releases-emacs-security-update-2ee261"
-    ]
-  },
-  {
-    "slug": "google-expands-sms-verification-after-false-accoun-a2fff035",
-    "title": "Google Expands SMS Verification After False Account Suspension",
-    "summary": "Google reported that its automated security system mistakenly suspended user @itsnoahd, unrelated to its Gemini or Antigravity AI platforms. The company clarified the suspension was an error and announced an expanded SMS verification process for temporarily locked accounts. Affected users should verify their accounts via SMS and contact support if the lock persists, as no security breach was reported.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/google-confirms-account-suspension-error/",
-    "publishedAt": "2026-11-30T16:30:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-expands-sms-verification-after-false-accoun",
-      "article-a2fff035",
-      "a2fff035",
-      "google-expands-sms-verification-after-false-accoun-f07414",
-      "google-expands-sms-verification-after-false-account-suspensi"
     ]
   }
 ];

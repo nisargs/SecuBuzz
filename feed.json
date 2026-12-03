@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:107432",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107432",
+    "title": "RHSA-2026:107432: Important: mariadb11.8 security update",
+    "headline": "RHSA-2026:107432: Important: mariadb11.8 security update",
+    "summary": "An update for mariadb11.8 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-03T05:34:45.000Z",
+    "ingestedAt": "2026-12-03T05:43:20.697Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://cybersecuritynews.com/foxconn-confirms-data-breach/",
     "sourceUrl": "https://cybersecuritynews.com/foxconn-confirms-data-breach/",
     "title": "Foxconn Breach: Hackers Demand $15 Million",
@@ -336,6 +353,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9461-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9461-1",
+    "title": "ZoneMinder Directory Traversal and File Path Flaws Exposed",
+    "headline": "ZoneMinder Directory Traversal and File Path Flaws Exposed",
+    "summary": "ZoneMinder's bundled Apache configuration allowed unauthenticated directory traversal, enabling attackers to view camera images. The flaw, identified as CVE-2016-10140, and a separate file path validation issue, CVE-2017-5595, let attackers read arbitrary files when authenticated, exposing sensitive data. Ubuntu Security Advisories recommend installing the latest ZoneMinder update that patches both CVEs, and administrators should restrict web access to camera directories.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-02T21:17:26.000Z",
+    "ingestedAt": "2026-12-03T05:43:33.507Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://ubuntu.com/security/notices/USN-9461-1",
     "additionalSources": []
   },
   {
@@ -8302,38 +8335,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:104974",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/google-confirms-account-suspension-error/",
-    "sourceUrl": "https://cybersecuritynews.com/google-confirms-account-suspension-error/",
-    "title": "Google Expands SMS Verification After False Account Suspension",
-    "headline": "Google Expands SMS Verification After False Account Suspension",
-    "summary": "Google reported that its automated security system mistakenly suspended user @itsnoahd, unrelated to its Gemini or Antigravity AI platforms. The company clarified the suspension was an error and announced an expanded SMS verification process for temporarily locked accounts. Affected users should verify their accounts via SMS and contact support if the lock persists, as no security breach was reported.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-11-30T16:30:26.000Z",
-    "ingestedAt": "2026-11-30T18:44:14.379Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/google-confirms-account-suspension-error/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:104951",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104951",
-    "title": "Red Hat Releases Critical Kernel Security Update",
-    "headline": "Red Hat Releases Critical Kernel Security Update",
-    "summary": "Red Hat issued a kernel security update for RHEL 9.8 Extended Update Support, addressing multiple critical vulnerabilities. The update carries a CVSS base score of 9.0-10.0 for each CVE referenced, indicating high exploitability and potential for remote code execution. Red Hat recommends applying the patch immediately and reviewing affected kernel modules; no work-around is available until the update is installed.",
-    "category": "VULNERABILITY",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-11-30T16:23:59.000Z",
-    "ingestedAt": "2026-11-30T16:43:15.262Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:104951",
     "additionalSources": []
   }
 ]
