@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "releak-zero-click-attacks-exfiltrate-microsoft-365-5ef3c5ea",
+    "title": "ReLeak Zero-Click Attacks Exfiltrate Microsoft 365 Copilot Data",
+    "summary": "Microsoft 365 Copilot suffered three zero-click attacks, ReLeak, that bypassed prompt-injection safeguards to read internal emails. The flaw exploits a logic error in Copilot’s prompt handling, allowing attackers to exfiltrate confidential data without interaction. Microsoft released an update patching the prompt-injection logic; users should apply the latest Copilot update and monitor for anomalous access.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "publishedAt": "2026-12-03T13:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "releak-zero-click-attacks-exfiltrate-microsoft-365",
+      "article-5ef3c5ea",
+      "5ef3c5ea",
+      "releak-zero-click-attacks-exfiltrate-microsoft-365-27167f",
+      "releak-zero-click-attacks-exfiltrate-microsoft-365-copilot-d"
+    ]
+  },
+  {
+    "slug": "industry-pushes-faster-post-quantum-encryption-ado-b388d64d",
+    "title": "Industry Pushes Faster Post-Quantum Encryption Adoption",
+    "summary": "Tech giants, AI firms, and the NSA are calling for accelerated adoption of post-quantum encryption standards. The shift aims to mitigate future quantum-computing threats that could break current asymmetric algorithms used in secure communications. Security teams should evaluate their cryptographic libraries, plan migration to quantum-resistant algorithms, and monitor vendor guidance for implementation timelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades",
+    "publishedAt": "2026-12-03T13:26:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "industry-pushes-faster-post-quantum-encryption-ado",
+      "article-b388d64d",
+      "b388d64d",
+      "industry-pushes-faster-post-quantum-encryption-ado-493d47",
+      "industry-pushes-faster-post-quantum-encryption-adoption"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-freeradius-on-rhel-9-for-vulnerabi-dd852c65",
+    "title": "Red Hat Updates freeradius on RHEL 9 for Vulnerabilities",
+    "summary": "Red Hat released a security update for freeradius on RHEL 9, fixing vulnerabilities that could allow unauthorized access. The advisory rates the impact as Important, with CVSS scores linked to CVE references, but no public exploits are known. Red Hat recommends installing the updated freeradius package immediately; no workaround is provided.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107673",
+    "publishedAt": "2026-12-03T13:10:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-freeradius-on-rhel-9-for-vulnerabi",
+      "article-dd852c65",
+      "dd852c65",
+      "red-hat-updates-freeradius-on-rhel-9-for-vulnerabi-2ee3b3",
+      "red-hat-updates-freeradius-on-rhel-9-for-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-insights-core-on-rhel-9-8-eus-5d18143a",
+    "title": "Red Hat Updates insights-core on RHEL 9.8 EUS",
+    "summary": "Red Hat released an update for insights-core on RHEL 9.8 EUS, addressing security and bug issues that could affect system monitoring. The advisory assigns a Moderate impact rating, with CVSS base scores linked to CVE references, but no active exploitation is reported. Users should install the latest insights-core package promptly; no workaround is documented.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107671",
+    "publishedAt": "2026-12-03T12:58:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-insights-core-on-rhel-9-8-eus",
+      "article-5d18143a",
+      "5d18143a",
+      "red-hat-updates-insights-core-on-rhel-9-8-eus-2ee3b3"
+    ]
+  },
+  {
+    "slug": "pcloud-pass-breach-exposes-encrypted-user-vaults-4c568aeb",
+    "title": "pCloud Pass Breach Exposes Encrypted User Vaults",
+    "summary": "pCloud Pass exposed encrypted copies of users’ vault data, extending beyond the initial disclosure of email addresses. The breach involved unauthorized access to encrypted storage, but pCloud states the data itself was not compromised and no credential theft was reported. pCloud advises customers to monitor activity, change passwords, and review the security advisory for mitigations.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
+    "publishedAt": "2026-12-03T12:42:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pcloud-pass-breach-exposes-encrypted-user-vaults",
+      "article-4c568aeb",
+      "4c568aeb",
+      "pcloud-pass-breach-exposes-encrypted-user-vaults-2f3f92"
+    ]
+  },
+  {
     "slug": "rhsa-2026-107670-moderate-insights-core-security-b-5cc85b55",
     "title": "RHSA-2026:107670: Moderate: insights-core security, bug fix, and enhancement update",
     "summary": "An update for insights-core is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -49,6 +142,30 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "vtk-gltf-handling-vulnerabilities-enable-arbitrary-c57077ae",
+    "title": "VTK GLTF Handling Vulnerabilities Enable Arbitrary Code Execution",
+    "summary": "VTK incorrectly processes GLTF files, creating buffer overflow and use-after-free conditions that could allow attackers to crash the application or execute arbitrary code. The vulnerabilities are identified as CVE-2025-57106, CVE-2025-57107, CVE-2025-57108, and CVE-2025-57109, with no public exploit evidence reported yet. Users should upgrade to the latest VTK release that patches these CVEs; no workaround is documented.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9470-1",
+    "publishedAt": "2026-12-03T12:09:33.000Z",
+    "cves": [
+      "CVE-2025-57106",
+      "CVE-2025-57107",
+      "CVE-2025-57108",
+      "CVE-2025-57109"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vtk-gltf-handling-vulnerabilities-enable-arbitrary",
+      "article-c57077ae",
+      "c57077ae",
+      "vtk-gltf-handling-vulnerabilities-enable-arbitrary-7e4e2f",
+      "vtk-gltf-handling-vulnerabilities-enable-arbitrary-code-exec"
+    ]
+  },
+  {
     "slug": "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-ff0f7c87",
     "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
     "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they connected to shared networks.",
@@ -65,6 +182,42 @@ export const news: NewsBrief[] = [
       "ff0f7c87",
       "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-3c940b",
       "russian-apt29-linked-hackers-turn-hotel-wi-fi-logins-into-tr"
+    ]
+  },
+  {
+    "slug": "patch-delays-expose-systems-before-fixes-arrive-291df23e",
+    "title": "Patch Delays Expose Systems Before Fixes Arrive",
+    "summary": "When a new vulnerability emerges, most teams wait for vendor patches, but exposure begins long before patches are released. Verizon’s 2026 Data Breach Investigations Report indicates that exploiting a vulnerability is now the most common entry point for attackers. Until patches arrive, security teams should deploy interim mitigations, monitor for exploitation indicators, and enforce least-privilege controls to reduce risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "publishedAt": "2026-12-03T12:03:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "patch-delays-expose-systems-before-fixes-arrive",
+      "article-291df23e",
+      "291df23e",
+      "patch-delays-expose-systems-before-fixes-arrive-5f3c69"
+    ]
+  },
+  {
+    "slug": "accenture-limits-inc-ransomware-data-theft-claim-f31ed0c6",
+    "title": "Accenture Limits INC Ransomware Data Theft Claim",
+    "summary": "Accenture reports that the ransomware group INC claimed to have stolen 35 GB of data from a single client’s service-delivery environment. The incident is confined to that environment, and Accenture has not confirmed broader compromise or credential theft. Security teams should verify data integrity, isolate affected systems, and apply any vendor-issued patches or mitigations to prevent further exploitation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+    "publishedAt": "2026-12-03T12:01:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "accenture-limits-inc-ransomware-data-theft-claim",
+      "article-f31ed0c6",
+      "f31ed0c6",
+      "accenture-limits-inc-ransomware-data-theft-claim-c7e16d"
     ]
   },
   {
@@ -178,6 +331,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-107654-important-webkit2gtk3-security-up-62a7e105",
+    "title": "RHSA-2026:107654: Important: webkit2gtk3 security update",
+    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107654",
+    "publishedAt": "2026-12-03T11:00:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107654-important-webkit2gtk3-security-up",
+      "article-62a7e105",
+      "62a7e105",
+      "rhsa-2026-107654-important-webkit2gtk3-security-up-2ee3b3",
+      "rhsa-2026-107654-important-webkit2gtk3-security-update"
+    ]
+  },
+  {
     "slug": "talos-reconstructs-uat-10147-attack-on-vietnamese-b99f8b67",
     "title": "Talos Reconstructs UAT-10147 Attack on Vietnamese Server",
     "summary": "Talos reconstructed the UAT-10147 operation targeting a Vietnamese government server, mapping reconnaissance, credential theft, and attempts to exploit web applications and ArcGIS services. Attackers used stolen credentials to probe web interfaces and ArcGIS endpoints, risking unauthorized data access or lateral movement. Teams should harden ArcGIS, enforce strict credential controls, and monitor for similar reconnaissance patterns to prevent exploitation.",
@@ -194,6 +366,25 @@ export const news: NewsBrief[] = [
       "b99f8b67",
       "talos-reconstructs-uat-10147-attack-on-vietnamese-294e41",
       "talos-reconstructs-uat-10147-attack-on-vietnamese-server"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107652-important-webkit2gtk3-security-up-ac8fe8a5",
+    "title": "RHSA-2026:107652: Important: webkit2gtk3 security update",
+    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107652",
+    "publishedAt": "2026-12-03T10:49:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107652-important-webkit2gtk3-security-up",
+      "article-ac8fe8a5",
+      "ac8fe8a5",
+      "rhsa-2026-107652-important-webkit2gtk3-security-up-2ee3b3",
+      "rhsa-2026-107652-important-webkit2gtk3-security-update"
     ]
   },
   {
@@ -9295,190 +9486,6 @@ export const news: NewsBrief[] = [
       "5d729435",
       "rhsa-2026-104732-important-python-pyasn1-security-2ee259",
       "rhsa-2026-104732-important-python-pyasn1-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104701-critical-edk2-security-bug-fix-an-ddc07716",
-    "title": "RHSA-2026:104701: Critical: edk2 security, bug fix, and enhancement update",
-    "summary": "An update for edk2 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104701",
-    "publishedAt": "2026-12-01T00:13:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104701-critical-edk2-security-bug-fix-an",
-      "article-ddc07716",
-      "ddc07716",
-      "rhsa-2026-104701-critical-edk2-security-bug-fix-an-2ee259",
-      "rhsa-2026-104701-critical-edk2-security-bug-fix-and-enhancem"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104724-important-python-pyasn1-security-643821c3",
-    "title": "RHSA-2026:104724: Important: python-pyasn1 security update",
-    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104724",
-    "publishedAt": "2026-12-01T00:12:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104724-important-python-pyasn1-security",
-      "article-643821c3",
-      "643821c3",
-      "rhsa-2026-104724-important-python-pyasn1-security-2ee259",
-      "rhsa-2026-104724-important-python-pyasn1-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-libgsf-security-update-fa9a5420",
-    "title": "Red Hat Issues LibGSF Security Update",
-    "summary": "Red Hat issued a security update for libgsf on RHEL 10.0 EUS, correcting a flaw in the library that handles OLE compound documents. The vulnerability permits remote code execution through malformed OLE files, with an unspecified CVSS score marked as Important; no exploit has been publicly disclosed. Red Hat advises installing the libgsf update immediately; no further mitigations are required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104782",
-    "publishedAt": "2026-12-01T00:07:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-libgsf-security-update",
-      "article-fa9a5420",
-      "fa9a5420",
-      "red-hat-issues-libgsf-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "ai-encryption-discovery-not-threatening-current-cr-c9f8b876",
-    "title": "AI Encryption Discovery Not Threatening Current Cryptography",
-    "summary": "A recent AI model claimed to break widely used cryptographic standards, but the claim was refuted. The mathematical analysis published Monday demonstrated that the purported vulnerability does not compromise existing encryption schemes, and no active exploitation is known. Cryptographers advise no immediate patching is required, but continued monitoring of AI research is recommended.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-encryption-discovery-not-threatening-current-cr",
-      "article-c9f8b876",
-      "c9f8b876",
-      "ai-encryption-discovery-not-threatening-current-cr-365c74",
-      "ai-encryption-discovery-not-threatening-current-cryptography"
-    ]
-  },
-  {
-    "slug": "uk-pm-says-ai-enabled-dwp-cyberattack-646abdde",
-    "title": "UK PM Says AI Enabled DWP Cyberattack",
-    "summary": "British Prime Minister Andy Burnham told a parliamentary committee that a cyberattack against the Department for Work and Pensions last week was enabled by artificial intelligence. The disclosure did not identify the attack vector, affected systems, or whether data was compromised, leaving the operational impact unclear.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-pm-says-ai-enabled-dwp-cyberattack",
-      "article-646abdde",
-      "646abdde",
-      "uk-pm-says-ai-enabled-dwp-cyberattack-4087b9"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-webkitgtk4-security-update-e8e3c0a1",
-    "title": "Red Hat Issues WebKitGTK4 Security Update",
-    "summary": "Red Hat released a security update for webkitgtk4 on RHEL 7 ELS, addressing a vulnerability affecting the web rendering engine. The flaw allows potential remote code execution via crafted web content, with an unspecified CVSS score indicated as Important; no public exploit reported. Red Hat recommends applying the webkitgtk4 update immediately; no additional workarounds are provided.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104744",
-    "publishedAt": "2026-11-30T23:56:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-webkitgtk4-security-update",
-      "article-e8e3c0a1",
-      "e8e3c0a1",
-      "red-hat-issues-webkitgtk4-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-frr-security-update-12eed99e",
-    "title": "Red Hat Issues frr Security Update",
-    "summary": "Red Hat released a security update for the frr routing daemon on RHEL 10.2 EUS, addressing several vulnerabilities. The flaws involve mishandling of routing configuration data, potentially enabling local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104796",
-    "publishedAt": "2026-11-30T23:40:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-frr-security-update",
-      "article-12eed99e",
-      "12eed99e",
-      "red-hat-issues-frr-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-libxi-security-update-091303eb",
-    "title": "Red Hat Issues libXi Security Update",
-    "summary": "Red Hat released a security update for the libXi graphics library on RHEL 10.0 EUS, addressing vulnerabilities. The defects involve improper validation of X11 input events, potentially allowing local privilege escalation or denial of service, though no active exploitation has been reported. Red Hat provides CVSS base scores for each CVE; administrators should apply the patch promptly to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104793",
-    "publishedAt": "2026-11-30T23:31:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-libxi-security-update",
-      "article-091303eb",
-      "091303eb",
-      "red-hat-issues-libxi-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104750-important-python-dns-security-upd-fdf01e26",
-    "title": "RHSA-2026:104750: Important: python-dns security update",
-    "summary": "An update for python-dns is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104750",
-    "publishedAt": "2026-11-30T23:31:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104750-important-python-dns-security-upd",
-      "article-fdf01e26",
-      "fdf01e26",
-      "rhsa-2026-104750-important-python-dns-security-upd-2ee25a",
-      "rhsa-2026-104750-important-python-dns-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104746-important-fltk-security-update-d4109461",
-    "title": "RHSA-2026:104746: Important: fltk security update",
-    "summary": "An update for fltk is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104746",
-    "publishedAt": "2026-11-30T23:17:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104746-important-fltk-security-update",
-      "article-d4109461",
-      "d4109461",
-      "rhsa-2026-104746-important-fltk-security-update-2ee25a"
     ]
   }
 ];
