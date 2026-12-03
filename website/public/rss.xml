@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:46:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:39:39 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Linux Kernel Flaw Enables Firewall Rule Bypass via IPv6</title>
+      <link>https://secubuzz.com/news/linux-kernel-flaw-enables-firewall-rule-bypass-via-5e5743ea</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-flaw-enables-firewall-rule-bypass-via-5e5743ea</guid>
+      <description><![CDATA[A 21-year-old Linux kernel flaw lets remote attackers bypass firewall rules via crafted IPv6 packets. The flaw exploits kernel IPv6 packet handling, enabling unauthenticated attackers to circumvent network filtering, though no public exploit exists. Linux distributions have issued kernel updates; administrators should apply the latest patches or upgrade to supported kernels.]]></description>
+      <pubDate>Thu, 03 Dec 2026 19:21:39 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Mitel MiCollab Vulnerability Exploited in Wild</title>
+      <link>https://secubuzz.com/news/mitel-micollab-vulnerability-exploited-in-wild-bef92e13</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mitel-micollab-vulnerability-exploited-in-wild-bef92e13</guid>
+      <description><![CDATA[Mitel MiCollab and MiVoice Business Solution Virtual Instance are vulnerable to exploitation in the wild. The flaw permits remote attackers to gain unauthorized access or execute code on affected systems, potentially compromising communications. Mitel released advisory MISA-2026-0015; administrators should apply the latest patches or upgrade to versions 10.3.0.19 and R2.1.0.10-3.]]></description>
+      <pubDate>Thu, 03 Dec 2026 18:43:38 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>QKS Names Arctic Wolf Leader in AI SOC Automation</title>
       <link>https://secubuzz.com/news/qks-names-arctic-wolf-leader-in-ai-soc-automation-c6951519</link>
@@ -125,6 +143,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>USN-9474-1: Modules vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9474-1-modules-vulnerability-3c9a4c39</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9474-1-modules-vulnerability-3c9a4c39</guid>
+      <description><![CDATA[It was discovered that Modules did not properly handle certain module names during Bash command completion. A local attacker could possibly use this issue to execute arbitrary commands in the shell of a user who uses command completion. This issue was only addressed in Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS.]]></description>
+      <pubDate>Thu, 03 Dec 2026 16:53:27 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9474-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Foxconn Confirms Server Hack by WhiteArmor Ransomware</title>
       <link>https://secubuzz.com/news/foxconn-confirms-server-hack-by-whitearmor-ransomw-ae9c7232</link>
       <guid isPermaLink="true">https://secubuzz.com/news/foxconn-confirms-server-hack-by-whitearmor-ransomw-ae9c7232</guid>
@@ -141,6 +168,15 @@
       <pubDate>Thu, 03 Dec 2026 16:44:45 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107909">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Optimizing SOC Efficiency Through Effective Threat Intelligence Utilization</title>
+      <link>https://secubuzz.com/news/optimizing-soc-efficiency-through-effective-threat-a045fe72</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/optimizing-soc-efficiency-through-effective-threat-a045fe72</guid>
+      <description><![CDATA[Security Operations Centers often fail to realize operational efficiency gains despite consuming high volumes of external threat intelligence data. Security analysts continue to expend significant shift hours manually validating indicators, gathering contextual background, and investigating previously documented threats. Organizations require improved operational integration of threat context to minimize manual indicator checking and recover analyst capacity during investigations.]]></description>
+      <pubDate>Thu, 03 Dec 2026 16:20:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Updates JBoss Apache HTTP Server 2.4.62 SP8</title>
@@ -420,42 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 12:13:50 GMT</pubDate>
       <source url="https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/">SecurityWeek</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>ImageMagick Vulnerabilities Cause Denial of Service</title>
-      <link>https://secubuzz.com/news/imagemagick-vulnerabilities-cause-denial-of-servic-6100bb9a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/imagemagick-vulnerabilities-cause-denial-of-servic-6100bb9a</guid>
-      <description><![CDATA[ImageMagick 7.1.0-23 on Ubuntu 14.04 and 16.04 contains CVEs that let attackers crash the program with malformed images. The bugs stem from improper memory handling during image decoding and morphology, causing buffer overflows or undefined behavior; no remote code execution is confirmed. Ubuntu has released patches; users should upgrade ImageMagick or apply the vendor’s workaround to prevent crashes.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:11:01 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9469-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>VTK GLTF Handling Vulnerabilities Enable Arbitrary Code Execution</title>
-      <link>https://secubuzz.com/news/vtk-gltf-handling-vulnerabilities-enable-arbitrary-c57077ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vtk-gltf-handling-vulnerabilities-enable-arbitrary-c57077ae</guid>
-      <description><![CDATA[VTK incorrectly processes GLTF files, creating buffer overflow and use-after-free conditions that could allow attackers to crash the application or execute arbitrary code. The vulnerabilities are identified as CVE-2025-57106, CVE-2025-57107, CVE-2025-57108, and CVE-2025-57109, with no public exploit evidence reported yet. Users should upgrade to the latest VTK release that patches these CVEs; no workaround is documented.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:09:33 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9470-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials</title>
-      <link>https://secubuzz.com/news/russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-ff0f7c87</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-ff0f7c87</guid>
-      <description><![CDATA[Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they connected to shared networks.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:04:00 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/russian-apt29-linked-hackers/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Patch Delays Expose Systems Before Fixes Arrive</title>
-      <link>https://secubuzz.com/news/patch-delays-expose-systems-before-fixes-arrive-291df23e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/patch-delays-expose-systems-before-fixes-arrive-291df23e</guid>
-      <description><![CDATA[When a new vulnerability emerges, most teams wait for vendor patches, but exposure begins long before patches are released. Verizon’s 2026 Data Breach Investigations Report indicates that exploiting a vulnerability is now the most common entry point for attackers. Until patches arrive, security teams should deploy interim mitigations, monitor for exploitation indicators, and enforce least-privilege controls to reduce risk.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:03:32 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html">The Hacker News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

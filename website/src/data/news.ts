@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "linux-kernel-flaw-enables-firewall-rule-bypass-via-5e5743ea",
+    "title": "Linux Kernel Flaw Enables Firewall Rule Bypass via IPv6",
+    "summary": "A 21-year-old Linux kernel flaw lets remote attackers bypass firewall rules via crafted IPv6 packets. The flaw exploits kernel IPv6 packet handling, enabling unauthenticated attackers to circumvent network filtering, though no public exploit exists. Linux distributions have issued kernel updates; administrators should apply the latest patches or upgrade to supported kernels.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "publishedAt": "2026-12-03T19:21:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-flaw-enables-firewall-rule-bypass-via",
+      "article-5e5743ea",
+      "5e5743ea",
+      "linux-kernel-flaw-enables-firewall-rule-bypass-via-55ad88",
+      "linux-kernel-flaw-enables-firewall-rule-bypass-via-ipv6"
+    ]
+  },
+  {
+    "slug": "mitel-micollab-vulnerability-exploited-in-wild-bef92e13",
+    "title": "Mitel MiCollab Vulnerability Exploited in Wild",
+    "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance are vulnerable to exploitation in the wild. The flaw permits remote attackers to gain unauthorized access or execute code on affected systems, potentially compromising communications. Mitel released advisory MISA-2026-0015; administrators should apply the latest patches or upgrade to versions 10.3.0.19 and R2.1.0.10-3.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+    "publishedAt": "2026-12-03T18:43:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mitel-micollab-vulnerability-exploited-in-wild",
+      "article-bef92e13",
+      "bef92e13",
+      "mitel-micollab-vulnerability-exploited-in-wild-69662a"
+    ]
+  },
+  {
     "slug": "qks-names-arctic-wolf-leader-in-ai-soc-automation-c6951519",
     "title": "QKS Names Arctic Wolf Leader in AI SOC Automation",
     "summary": "QKS Group named Arctic Wolf a leader in its Q4 2026 QKS SPARK Matrix for AI SOC Automation, citing advanced security orchestration. The review assessed AI-driven threat detection, incident response automation, and integration with existing SOCs, ranking Arctic Wolf among top performers. Teams can use Arctic Wolf’s platform to accelerate SOC workflows and cut manual investigation time.",
@@ -251,6 +288,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9474-1-modules-vulnerability-3c9a4c39",
+    "title": "USN-9474-1: Modules vulnerability",
+    "summary": "It was discovered that Modules did not properly handle certain module names during Bash command completion. A local attacker could possibly use this issue to execute arbitrary commands in the shell of a user who uses command completion. This issue was only addressed in Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9474-1",
+    "publishedAt": "2026-12-03T16:53:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9474-1-modules-vulnerability",
+      "article-3c9a4c39",
+      "3c9a4c39",
+      "usn-9474-1-modules-vulnerability-7e4e20"
+    ]
+  },
+  {
     "slug": "foxconn-confirms-server-hack-by-whitearmor-ransomw-ae9c7232",
     "title": "Foxconn Confirms Server Hack by WhiteArmor Ransomware",
     "summary": "Foxconn confirmed a server compromise by the WhiteArmor ransomware group, which has exfiltrated recruitment and employee records. WhiteArmor demands a $15 million ransom, marking a high-profile extortion attempt against a major electronics manufacturer. Foxconn should enforce immediate incident response, isolate affected systems, and apply the latest security patches to mitigate further compromise.",
@@ -286,6 +341,25 @@ export const news: NewsBrief[] = [
       "6b2beb47",
       "rhsa-2026-107909-important-perl-text-csv-xs-securi-2ee3be",
       "rhsa-2026-107909-important-perl-text-csv-xs-security-update"
+    ]
+  },
+  {
+    "slug": "optimizing-soc-efficiency-through-effective-threat-a045fe72",
+    "title": "Optimizing SOC Efficiency Through Effective Threat Intelligence Utilization",
+    "summary": "Security Operations Centers often fail to realize operational efficiency gains despite consuming high volumes of external threat intelligence data. Security analysts continue to expend significant shift hours manually validating indicators, gathering contextual background, and investigating previously documented threats. Organizations require improved operational integration of threat context to minimize manual indicator checking and recover analyst capacity during investigations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence/",
+    "publishedAt": "2026-12-03T16:20:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "optimizing-soc-efficiency-through-effective-threat",
+      "article-a045fe72",
+      "a045fe72",
+      "optimizing-soc-efficiency-through-effective-threat-2f423c",
+      "optimizing-soc-efficiency-through-effective-threat-intellige"
     ]
   },
   {
@@ -1060,6 +1134,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "european-commission-it-outage-disrupts-internal-sy-b6bfc5eb",
+    "title": "European Commission IT Outage Disrupts Internal Systems and VPN",
+    "summary": "The European Commission experienced an internal IT system outage, leaving thousands of staff unable to access core networks. Four EU officials confirmed the disruption impacted critical internal services, including the organization's corporate virtual private network infrastructure. Officials have not yet determined if the disruption was triggered by internal maintenance errors, technical glitches, or external malicious activity.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/european-commission-it-outage/",
+    "publishedAt": "2026-12-03T11:05:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "european-commission-it-outage-disrupts-internal-sy",
+      "article-b6bfc5eb",
+      "b6bfc5eb",
+      "european-commission-it-outage-disrupts-internal-sy-603a3b",
+      "european-commission-it-outage-disrupts-internal-systems-and-"
+    ]
+  },
+  {
     "slug": "rhsa-2026-107653-important-webkit2gtk3-security-up-d50027bd",
     "title": "RHSA-2026:107653: Important: webkit2gtk3 security update",
     "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1300,6 +1393,25 @@ export const news: NewsBrief[] = [
       "article-74f3b953",
       "74f3b953",
       "vbulletin-unauthenticated-rce-exploit-public-1b7521"
+    ]
+  },
+  {
+    "slug": "aikido-security-reaches-4-billion-valuation-follow-5ea38b5c",
+    "title": "Aikido Security Reaches 4 Billion Valuation Following Funding Round",
+    "summary": "Belgian firm Aikido Security secured a $370 million funding round, elevating its market valuation to $4 billion. This capital infusion arrives less than one year after the company achieved unicorn status following a $60 million Series B round. The business announcement highlights expanding investor confidence in developer-focused security tooling without indicating specific technical asset changes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+    "publishedAt": "2026-12-03T09:29:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aikido-security-reaches-4-billion-valuation-follow",
+      "article-5ea38b5c",
+      "5ea38b5c",
+      "aikido-security-reaches-4-billion-valuation-follow-66605c",
+      "aikido-security-reaches-4-billion-valuation-following-fundin"
     ]
   },
   {
@@ -1790,6 +1902,90 @@ export const news: NewsBrief[] = [
       "article-a0d6615c",
       "a0d6615c",
       "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
+    ]
+  },
+  {
+    "slug": "libreoffice-pdf-parsing-integer-overflow-exploitab-1faa49c1",
+    "title": "LibreOffice PDF Parsing Integer Overflow Exploitable via RCE",
+    "summary": "LibreOffice is vulnerable to a PDF parsing integer overflow that permits remote code execution. CVE-2026-84234 requires user interaction but can fully compromise a system when a malicious document is opened. LibreOffice has released a patch; users should update to the latest version or apply the vendor’s advisory to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1179/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-84234"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "libreoffice-pdf-parsing-integer-overflow-exploitab",
+      "article-1faa49c1",
+      "1faa49c1",
+      "libreoffice-pdf-parsing-integer-overflow-exploitab-77f3c7",
+      "libreoffice-pdf-parsing-integer-overflow-exploitable-via-rce"
+    ]
+  },
+  {
+    "slug": "libreoffice-configuration-ui-warning-bypass-enable-e82f094a",
+    "title": "LibreOffice Configuration UI Warning Bypass Enables RCE",
+    "summary": "LibreOffice is affected by a configuration UI warning bypass that allows remote code execution. CVE-2026-101352 requires user interaction but can lead to full system compromise when a malicious document is opened. LibreOffice has issued a patch; administrators should update to the latest release or apply the vendor’s advisory to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1177/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-101352"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "libreoffice-configuration-ui-warning-bypass-enable",
+      "article-e82f094a",
+      "e82f094a",
+      "libreoffice-configuration-ui-warning-bypass-enable-77f3c7",
+      "libreoffice-configuration-ui-warning-bypass-enables-rce"
+    ]
+  },
+  {
+    "slug": "zdi-26-1178-libreoffice-hwp-file-parsing-out-of-bo-adb63f51",
+    "title": "ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The following CVEs are assigned: CVE-2026-98100.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1178/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-98100"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1178-libreoffice-hwp-file-parsing-out-of-bo",
+      "article-adb63f51",
+      "adb63f51",
+      "zdi-26-1178-libreoffice-hwp-file-parsing-out-of-bo-77f3c7",
+      "zdi-26-1178-libreoffice-hwp-file-parsing-out-of-bounds-read-"
+    ]
+  },
+  {
+    "slug": "zdi-26-1176-libreoffice-writer-ntlm-response-infor-8f3bb739",
+    "title": "ZDI-26-1176: LibreOffice Writer NTLM Response Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-5202.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1176/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-5202"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1176-libreoffice-writer-ntlm-response-infor",
+      "article-8f3bb739",
+      "8f3bb739",
+      "zdi-26-1176-libreoffice-writer-ntlm-response-infor-77f3c7",
+      "zdi-26-1176-libreoffice-writer-ntlm-response-information-dis"
     ]
   },
   {
@@ -9321,191 +9517,6 @@ export const news: NewsBrief[] = [
       "article-6e45446b",
       "6e45446b",
       "red-hat-issues-nodejs-24-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gimp-security-update-d4c21fbd",
-    "title": "Red Hat Issues gimp Security Update",
-    "summary": "Red Hat Enterprise Linux 9 users receive a security update for the gimp image editor. The update is rated Important, with CVSS base scores provided for each referenced CVE, reflecting medium-to-high severity flaws. Applying the gimp update promptly is advised to eliminate the identified vulnerabilities and maintain system security and protect user data.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104792",
-    "publishedAt": "2026-12-01T04:29:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gimp-security-update",
-      "article-d4c21fbd",
-      "d4c21fbd",
-      "red-hat-issues-gimp-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "google-authenticator-crash-locks-iphone-users-f654728f",
-    "title": "Google Authenticator Crash Locks iPhone Users",
-    "summary": "A Google Authenticator update released on November 30, 2026 crashes on iPhones running iOS 27, blocking users from generating one-time codes. The crash happens after the logo appears, closing before code display, effectively locking users out of two-factor authentication. Google recommends uninstalling the 5.2.2 release and reinstalling a stable version or awaiting a patch.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/",
-    "publishedAt": "2026-12-01T04:23:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-authenticator-crash-locks-iphone-users",
-      "article-f654728f",
-      "f654728f",
-      "google-authenticator-crash-locks-iphone-users-bd2b64"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104734-important-nodejs-26-security-bug-17971215",
-    "title": "RHSA-2026:104734: Important: nodejs:26 security, bug fix, and enhancement update",
-    "summary": "An update for the nodejs:26 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104734",
-    "publishedAt": "2026-12-01T04:18:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104734-important-nodejs-26-security-bug",
-      "article-17971215",
-      "17971215",
-      "rhsa-2026-104734-important-nodejs-26-security-bug-2ee25a",
-      "rhsa-2026-104734-important-nodejs-26-security-bug-fix-and-en"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104754-important-libreoffice-security-up-a2b5dabe",
-    "title": "RHSA-2026:104754: Important: libreoffice security update",
-    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104754",
-    "publishedAt": "2026-12-01T04:09:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104754-important-libreoffice-security-up",
-      "article-a2b5dabe",
-      "a2b5dabe",
-      "rhsa-2026-104754-important-libreoffice-security-up-2ee25a",
-      "rhsa-2026-104754-important-libreoffice-security-update"
-    ]
-  },
-  {
-    "slug": "anthropic-finds-theoretical-quantum-attack-on-nist-df97bcf6",
-    "title": "Anthropic Finds Theoretical Quantum Attack on NIST PQC Standards",
-    "summary": "Anthropic researchers using a Claude model identified a theoretical quantum attack on the mathematical foundations of two NIST post-quantum cryptography standards. The method, faster than prior approaches for mathematical problems, does not break the standards at current settings and lacks a practical implementation. Security teams should monitor research progress, evaluate PQC deployment risks, and prepare mitigations as the attack matures.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/",
-    "publishedAt": "2026-12-01T04:03:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-finds-theoretical-quantum-attack-on-nist",
-      "article-df97bcf6",
-      "df97bcf6",
-      "anthropic-finds-theoretical-quantum-attack-on-nist-7bfbe4",
-      "anthropic-finds-theoretical-quantum-attack-on-nist-pqc-stand"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105342-critical-389-ds-base-security-upd-4fa83237",
-    "title": "RHSA-2026:105342: Critical: 389-ds-base security update",
-    "summary": "An update for 389-ds-base is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105342",
-    "publishedAt": "2026-12-01T03:50:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105342-critical-389-ds-base-security-upd",
-      "article-4fa83237",
-      "4fa83237",
-      "rhsa-2026-105342-critical-389-ds-base-security-upd-2ee2bf",
-      "rhsa-2026-105342-critical-389-ds-base-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104723-important-mariadb-10-11-security-2e9da445",
-    "title": "RHSA-2026:104723: Important: mariadb:10.11 security update",
-    "summary": "An update for the mariadb:10.11 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104723",
-    "publishedAt": "2026-12-01T03:44:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104723-important-mariadb-10-11-security",
-      "article-2e9da445",
-      "2e9da445",
-      "rhsa-2026-104723-important-mariadb-10-11-security-2ee259",
-      "rhsa-2026-104723-important-mariadb-10-11-security-update"
-    ]
-  },
-  {
-    "slug": "icu-genrb-buffer-overflow-vulnerability-identified-4333a6c8",
-    "title": "ICU Genrb Buffer Overflow Vulnerability Identified",
-    "summary": "A buffer overflow flaw in Ubuntu’s ICU genrb utility can be triggered by malicious resource bundle files. The flaw stems from improper handling of fixed-size buffers during parsing, potentially causing stack corruption or denial of service. Ubuntu recommends compiling ICU with default safety options or applying the latest security update to mitigate the overflow risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9210-1",
-    "publishedAt": "2026-12-01T03:27:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "icu-genrb-buffer-overflow-vulnerability-identified",
-      "article-4333a6c8",
-      "4333a6c8",
-      "icu-genrb-buffer-overflow-vulnerability-identified-7e6d18"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-gimp-2-8-for-security-d8bc3d17",
-    "title": "Red Hat Updates GIMP 2.8 for Security",
-    "summary": "A security update for the gimp:2.8 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities that could allow attackers to exploit the application. The advisory lists CVSS base scores for each flaw, but no CVE identifiers are provided. Red Hat recommends installing the update immediately; no workarounds are required.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104789",
-    "publishedAt": "2026-12-01T03:24:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-gimp-2-8-for-security",
-      "article-d8bc3d17",
-      "d8bc3d17",
-      "red-hat-updates-gimp-2-8-for-security-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-json-glib-for-security-18ed0d63",
-    "title": "Red Hat Updates json-glib for Security",
-    "summary": "Red Hat released a security update for the json-glib library on Enterprise Linux 8 to fix multiple vulnerabilities that could allow attackers to compromise the application. The advisory provides CVSS base scores for each flaw, but no CVE identifiers are listed. Install the json-glib update immediately; no additional workarounds are necessary.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104790",
-    "publishedAt": "2026-12-01T03:23:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-json-glib-for-security",
-      "article-18ed0d63",
-      "18ed0d63",
-      "red-hat-updates-json-glib-for-security-2ee25a"
     ]
   }
 ];

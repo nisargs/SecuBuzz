@@ -1,5 +1,167 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-142649",
+    "cveID": "CVE-2026-142649",
+    "slug": "cve-2026-142649",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-697",
+    "ransomware": false,
+    "description": "The in validation rule (and Rule::in, and not_in via the same code) compares the scalar input to the allowlist with a non-strict in_array(). PHP 8 then compares numeric strings numerically, so many values that are not literally in the list pass validation — including whitespace-padded, leading-zero, signed, and scientific-notation forms, and an embedded newline.",
+    "requiredAction": "Upgrade laravel/framework to version 12.67.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h2hg-mfj4-rg7q"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142649"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142643",
+    "cveID": "CVE-2026-142643",
+    "slug": "cve-2026-142643",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-843",
+    "ransomware": false,
+    "description": "The exists and unique validation rules passed integer and boolean values from the request unchanged to the database query. On MySQL and MariaDB, comparing a string column with an integer casts the column to a number. As a result, JSON input such as 0, false or [0] could satisfy a rule like required|exists:invites,code on a non-numeric string column without a valid value.",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142643"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142624",
+    "cveID": "CVE-2026-142624",
+    "slug": "cve-2026-142624",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": " Laravel: Nested sometimes validation rules skipped when value is __missing__",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "When an attribute is nested or uses a wildcard (for example profile.age or items.*.quantity) and is validated with the sometimes rule, submitting the literal string missing as its value causes the attribute to be treated as absent. All of its rules are skipped, the request passes validation, and the unvalidated value is returned by validated().",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-f3ph-5p6j-34xr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142624"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142623",
+    "cveID": "CVE-2026-142623",
+    "slug": "cve-2026-142623",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Illuminate\\JsonSchema\\Deserializer resolved chained local $ref pointers recursively without limiting the depth of the chain. Applications that pass attacker-influenced JSON Schema data to JsonSchema::fromArray() or Deserializer::deserialize() could be sent a crafted schema containing a long linear chain of $ref references.",
+    "requiredAction": "Upgrade laravel/framework to version 12.73.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cgwv-q695-mj8g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142623"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142642",
+    "cveID": "CVE-2026-142642",
+    "slug": "cve-2026-142642",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-83",
+    "ransomware": false,
+    "description": "Blade component attribute bags did not HTML-escape non-Htmlable object values, such as Illuminate\\Support\\Stringable, passed to ComponentAttributeBag::merge() or prepends().",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hv67-wfqj-w9xv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142642"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142641",
+    "cveID": "CVE-2026-142641",
+    "slug": "cve-2026-142641",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: File validation bypass via empty input field colliding with an upload in Request::all()",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-235",
+    "ransomware": false,
+    "description": "In Laravel 13.x, Request::all() let a text input with the same name as an uploaded file take precedence over the file. If an attacker submitted an empty value alongside the file, request validation (including FormRequest validation) saw the empty value instead of the upload. Rules such as nullable, image, mimes and max were then skipped.",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hxc4-wvjf-r59p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142641"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-142638",
     "cveID": "CVE-2026-142638",
     "slug": "cve-2026-142638",
@@ -1175,164 +1337,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142551"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-135392",
-    "cveID": "CVE-2026-135392",
-    "slug": "cve-2026-135392",
-    "vendor": "Go",
-    "product": "dtls (v3) · pion",
-    "name": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "Pion DTLS retained handshake messages in an append-only cache without a limit on entry count or total memory consumption. The cache continued accepting entries after handshake completion. Discovered by Anthropic's OSS Scanner, tracking ID AMMUN4CQ.",
-    "requiredAction": "Upgrade dtls (v3) · pion to version 3.1.13 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jm57-r6vj-mwg9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135392"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85400",
-    "cveID": "CVE-2026-85400",
-    "slug": "cve-2026-85400",
-    "vendor": "Composer",
-    "product": "typo3/cms-lowlevel",
-    "name": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-266",
-    "ransomware": false,
-    "description": "Backend administrators without system maintainer privileges were able to schedule any of the configuration:remove, configuration:set, and configuration:show commands. This allowed them to modify arbitrary system configuration, which is normally limited to system maintainers. As a consequence, this allowed them, for example, to gain system maintainer privileges or cause a denial of service.",
-    "requiredAction": "Upgrade typo3/cms-lowlevel to version 14.3.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85400"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141544",
-    "cveID": "CVE-2026-141544",
-    "slug": "cve-2026-141544",
-    "vendor": "npm",
-    "product": "@convex-dev/auth",
-    "name": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-307",
-    "ransomware": false,
-    "description": "Apps using an Email or Phone OTP provider could allow an unauthenticated caller unlimited attempts at guessing a verification code. Exposure depends on the length of the code the provider generates. Short numeric codes (fewer than 8 digits) are reachable by brute force within their lifetime; longer ones are much less so.",
-    "requiredAction": "Upgrade @convex-dev/auth to version 0.0.95 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141544"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-14967",
-    "cveID": "CVE-2026-14967",
-    "slug": "cve-2026-14967",
-    "vendor": "Pip",
-    "product": "bbot",
-    "name": "BBOT workflow downloads can write outside of the configured output directory",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 3.1,
-    "severity": "Low",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "BBOT's github_workflows module could be induced to write a downloaded artifact outside its configured output directory: its path-containment check did not resolve .., so a crafted CODE_REPOSITORY URL could traverse out of the intended folder. The write is bounded to two directory levels above the output location and its target is determined by the operator's configuration, not the attacker.",
-    "requiredAction": "Upgrade bbot to version 3.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h359-45mw-f872"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14967"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-64858",
-    "cveID": "CVE-2026-64858",
-    "slug": "cve-2026-64858",
-    "vendor": "Go",
-    "product": "vulnerability-operator · ckotzbauer",
-    "name": "vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "An unauthenticated information-disclosure vulnerability exposes all vulnerability scan reports served by the operator. The /report/ HTTP endpoint mounts a raw http.FileServer over the reports directory (default /reports) with no authentication, authorization, or middleware.",
-    "requiredAction": "Upgrade vulnerability-operator · ckotzbauer to version 0.0.0-20260703063738-b083ab0146e7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6v6c-4cxg-cc93"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64858"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-m6xr-c2x3-g93f",
-    "cveID": "GHSA-m6xr-c2x3-g93f",
-    "slug": "ghsa-m6xr-c2x3-g93f",
-    "vendor": "Pip",
-    "product": "mrbios",
-    "name": "Malicious code in mrbios (PyPI)",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 8.5,
-    "severity": "High",
-    "cwe": "CWE-506",
-    "ransomware": false,
-    "description": "Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of mrbios were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attempts self-propagation. This entry is a summary; behavior may not be fully characterized here.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-m6xr-c2x3-g93f"
       }
     ],
     "source": "GITHUB"
