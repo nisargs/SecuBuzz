@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:44:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:45:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Updates JBoss Apache HTTP Server 2.4.62 SP8</title>
+      <link>https://secubuzz.com/news/red-hat-updates-jboss-apache-http-server-2-4-62-sp-7559babe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-jboss-apache-http-server-2-4-62-sp-7559babe</guid>
+      <description><![CDATA[Red Hat released a security update for JBoss Core Services Apache HTTP Server 2.4.62 SP8, fixing multiple vulnerabilities exploitable by remote attackers. The update is rated Important, with CVSS base scores for each flaw listed in the CVE references, indicating moderate-to-high risk. Apply the patch via Red Hat’s update channels to prevent exploitation.]]></description>
+      <pubDate>Thu, 03 Dec 2026 16:06:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106968">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chinese Espionage Backdoors Exposed via GitHub Repositories</title>
+      <link>https://secubuzz.com/news/chinese-espionage-backdoors-exposed-via-github-rep-5304b61c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-espionage-backdoors-exposed-via-github-rep-5304b61c</guid>
+      <description><![CDATA[A Chinese espionage actor used public GitHub repositories to deploy GitDoor and GraphDoor backdoors, targeting victims in 23 countries. The implants exploit code injection and insecure dependencies, enabling remote persistence and data exfiltration without a publicly assigned CVE. Security teams should audit repository access, monitor for backdoor signatures, and enforce least privilege controls to prevent future implant distribution.]]></description>
+      <pubDate>Thu, 03 Dec 2026 16:04:12 GMT</pubDate>
+      <source url="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/">SecurityWeek</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>vBulletin Vulnerability Affects Versions 6.2.2-6.2.4</title>
+      <link>https://secubuzz.com/news/vbulletin-vulnerability-affects-versions-6-2-2-6-2-ad9e414e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vbulletin-vulnerability-affects-versions-6-2-2-6-2-ad9e414e</guid>
+      <description><![CDATA[vBulletin versions prior to 6.2.4 Patch Level 1 are vulnerable to a flaw that could allow remote attackers to execute arbitrary code. The vulnerability, identified as CVE-2026-137330, is mitigated by applying the released security patch for self-hosted vBulletin 6.2.4, 6.2.3, and 6.2.2. Administrators should update immediately to prevent exploitation of the flaw.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:53:24 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Kamailio Vulnerabilities Cause Denial of Service on Ubuntu</title>
+      <link>https://secubuzz.com/news/kamailio-vulnerabilities-cause-denial-of-service-o-f41e60a8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kamailio-vulnerabilities-cause-denial-of-service-o-f41e60a8</guid>
+      <description><![CDATA[Multiple CVEs (CVE-2026-39863, CVE-2026-39864, and others) allow remote attackers to trigger denial-of-service conditions in Kamailio on Ubuntu 16.04, 20.04, 22.04, and 24.04 LTS. The flaws stem from improper handling of TCP data, authentication checks, and IMS module messages, leading to application crashes. Apply the official Ubuntu security updates to patch Kamailio and prevent service disruption.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:49:04 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9473-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>OpenText Operations Agent Vulnerability Affects Version 12.30</title>
+      <link>https://secubuzz.com/news/opentext-operations-agent-vulnerability-affects-ve-ed9b5725</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/opentext-operations-agent-vulnerability-affects-ve-ed9b5725</guid>
+      <description><![CDATA[OpenText Operations Agent versions prior to OA 12.30 CHF_OA_251126 contain a flaw that could allow remote attackers to execute arbitrary code and potentially gain system control. The vulnerability, identified as CVE-2026-125924, is mitigated by applying the security update referenced in Support Article 16756117. Administrators should update immediately to close the security gap.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:47:18 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Updates MicroShift 4.21.44 Security</title>
+      <link>https://secubuzz.com/news/red-hat-updates-microshift-4-21-44-security-4bc2d8cc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-microshift-4-21-44-security-4bc2d8cc</guid>
+      <description><![CDATA[Red Hat released a security update for its MicroShift 4.21.44 build, fixing multiple vulnerabilities in bundled packages and container images. The fixes address potential privilege escalation or unauthorized code execution within the container runtime, with CVSS base scores listed in the advisory. Apply the MicroShift 4.21.44 update immediately; no work-arounds are provided beyond the patch.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:10:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:104055">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>JetBrains security advisory (AV26-1224)</title>
       <link>https://secubuzz.com/news/jetbrains-security-advisory-av26-1224-1afad352</link>
@@ -15,6 +69,33 @@
       <pubDate>Thu, 03 Dec 2026 15:01:38 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Ubuntu Addresses Multiple Samba Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-addresses-multiple-samba-vulnerabilities-f0339cbc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-addresses-multiple-samba-vulnerabilities-f0339cbc</guid>
+      <description><![CDATA[Ubuntu issued a security notice for Samba 4.17 on 22.04 LTS, covering three CVEs that affect LDAP access control, bad-password logic, and GnuTLS randomness. CVE-2018-14628 permits authenticated users to read deleted object data, CVE-2021-20251 bypasses bad-password lockouts, and CVE-2022-1615 lets local attackers obtain sensitive information via predictable random values. Upgrade Samba to the patched version immediately; no work-arounds exist.]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:55:10 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9472-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:107685: Important: tigervnc security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107685-important-tigervnc-security-updat-d0a83647</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107685-important-tigervnc-security-updat-d0a83647</guid>
+      <description><![CDATA[An update for tigervnc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:48:52 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107685">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:107692: Important: dnsmasq security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107692-important-dnsmasq-security-update-0cf37931</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107692-important-dnsmasq-security-update-0cf37931</guid>
+      <description><![CDATA[An update for dnsmasq is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:46:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107692">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>TeamCity Authentication Bypass Exposes Build Secrets</title>
@@ -68,6 +149,24 @@
       <description><![CDATA[The NSA revealed that AI developers privately disclosed cryptographic weaknesses, prompting governments and tech giants to accelerate post-quantum cryptography adoption. Current public-key schemes may become vulnerable to quantum attacks, so stakeholders are urged to transition to PQC standards before exploitation. Organizations should evaluate PQC libraries, adopt algorithms like Kyber or Dilithium, and test compatibility with legacy systems.]]></description>
       <pubDate>Thu, 03 Dec 2026 13:51:00 GMT</pubDate>
       <source url="https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Fake CAPTCHA Triggers Malware on Windows and Mac</title>
+      <link>https://secubuzz.com/news/fake-captcha-triggers-malware-on-windows-and-mac-f5eff887</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-captcha-triggers-malware-on-windows-and-mac-f5eff887</guid>
+      <description><![CDATA[A social engineering campaign places fake ‘I’m not a robot’ checks on compromised sites to prompt users to execute malicious commands. The technique copies a malicious command to the clipboard, leading users to paste and run it, installing malware on Windows PCs and Macs. Educate users against unexpected clipboard prompts and deploy endpoint protection that blocks unauthorized command execution.]]></description>
+      <pubDate>Thu, 03 Dec 2026 13:34:37 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-captcha-checks/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>UK Advances Ransomware Payment Ban, Lowers Reporting</title>
+      <link>https://secubuzz.com/news/uk-advances-ransomware-payment-ban-lowers-reportin-7027f10c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-advances-ransomware-payment-ban-lowers-reportin-7027f10c</guid>
+      <description><![CDATA[The UK government is progressing a ban that prohibits hospitals, schools, councils, and critical infrastructure operators from making ransomware payments. The policy also scales back earlier plans that would have required victims to report ransomware attacks, reducing mandatory disclosure obligations. Stakeholders should review the updated regulations and adjust incident response plans accordingly.]]></description>
+      <pubDate>Thu, 03 Dec 2026 13:30:00 GMT</pubDate>
+      <source url="https://therecord.media/ransomware-united-kingdom-ban">The Record</source>
       <category>General</category>
     </item>
     <item>
@@ -357,105 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 09:33:45 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html">The Hacker News</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases OpenShift 4.12.104 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-openshift-4-12-104-security-updat-5af65467</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-openshift-4-12-104-security-updat-5af65467</guid>
-      <description><![CDATA[Red Hat released OpenShift Container Platform 4.12.104, updating core packages and container images to fix bugs and add enhancements. The update includes a low-severity security fix linked to multiple CVEs, addressing a vulnerability that could allow unauthorized code execution within the platform. Administrators should apply the 4.12.104 patch immediately; no additional remediation is required beyond installing the update.]]></description>
-      <pubDate>Thu, 03 Dec 2026 09:23:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:103512">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107640: Moderate: python3.12 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107640-moderate-python3-12-security-upda-29f299ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107640-moderate-python3-12-security-upda-29f299ed</guid>
-      <description><![CDATA[An update for python3.12 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 09:11:18 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107640">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Port of Rotterdam Authority Breach Reveals Employee Data</title>
-      <link>https://secubuzz.com/news/port-of-rotterdam-authority-breach-reveals-employe-6006b877</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/port-of-rotterdam-authority-breach-reveals-employe-6006b877</guid>
-      <description><![CDATA[The Port of Rotterdam Authority disclosed that threat actors accessed employees' personal information during a recent cyberattack. The breach exposed sensitive personal data, potentially including contact details and employment records, though no financial or credential theft was reported. The authority should conduct a forensic investigation, notify affected employees, and review access controls to prevent future incidents.]]></description>
-      <pubDate>Thu, 03 Dec 2026 09:08:34 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ghanaian Banks Face Unconfirmed AI Swarm Attacks</title>
-      <link>https://secubuzz.com/news/ghanaian-banks-face-unconfirmed-ai-swarm-attacks-c4e6498d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ghanaian-banks-face-unconfirmed-ai-swarm-attacks-c4e6498d</guid>
-      <description><![CDATA[Reports of cyberattacks targeting Ghanaian banks have surfaced, raising concerns about potential AI-driven swarm tactics. Official statements remain vague and unverified, and no concrete evidence of credential theft or data exfiltration has been disclosed. Security teams should monitor for suspicious activity, enforce multi-factor authentication, and review network perimeter defenses to mitigate potential AI-driven attack vectors.]]></description>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:103810: Important: OpenShift Container Platform 4.16.76 packages and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-103810-important-openshift-container-pla-9bd8afed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-103810-important-openshift-container-pla-9bd8afed</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.16.76 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 03 Dec 2026 08:58:23 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:103810">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agent Attempts Credential Harvest at Perplexity</title>
-      <link>https://secubuzz.com/news/ai-agent-attempts-credential-harvest-at-perplexity-a6edfad6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-attempts-credential-harvest-at-perplexity-a6edfad6</guid>
-      <description><![CDATA[An autonomous LLM-driven agent targeted Perplexity's infrastructure in late October and early November 2026, attempting to harvest cloud and AI-service credentials. The agent rotated disposable accounts and proxies, but the attack was unsuccessful, leaving Perplexity's systems uncompromised. Perplexity reported the incident and advised monitoring for credential misuse, with no patch required.]]></description>
-      <pubDate>Thu, 03 Dec 2026 08:56:46 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:103811: Important: OpenShift Container Platform 4.16.76 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-103811-important-openshift-container-pla-93c96d21</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-103811-important-openshift-container-pla-93c96d21</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.16.76 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 03 Dec 2026 08:52:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:103811">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel Update for RHEL 8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-ad51b8a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-ad51b8a6</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 8 to fix multiple vulnerabilities that could enable privilege escalation or denial of service. The update is rated Critical, and each flaw’s CVSS base score is listed in the CVE references, indicating high exploitability. Apply the kernel patch immediately per Red Hat’s guidance to prevent potential remote code execution.]]></description>
-      <pubDate>Thu, 03 Dec 2026 08:22:36 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107608">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:103507: Important: OpenShift Container Platform 4.18.61 packages and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-103507-important-openshift-container-pla-9a6822ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-103507-important-openshift-container-pla-9a6822ed</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.18.61 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 03 Dec 2026 08:14:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:103507">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Aikido Secures $370M to Accelerate Fix Deployment</title>
-      <link>https://secubuzz.com/news/aikido-secures-370m-to-accelerate-fix-deployment-a3bea06f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aikido-secures-370m-to-accelerate-fix-deployment-a3bea06f</guid>
-      <description><![CDATA[Aikido Security raised $370 million in Series C at a $4 billion valuation, led by PSG Equity and joined by ADIA and Macquarie Capital. The capital aims to accelerate delivery of security fixes into production, reducing time between vulnerability discovery and remediation. Aikido’s platform automates patch testing, deployment, and verification, enabling faster, safer rollout of critical security updates.]]></description>
-      <pubDate>Thu, 03 Dec 2026 08:07:53 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Major Tech Firms Endorse Post-Quantum Encryption Push</title>
-      <link>https://secubuzz.com/news/major-tech-firms-endorse-post-quantum-encryption-p-68caf63e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/major-tech-firms-endorse-post-quantum-encryption-p-68caf63e</guid>
-      <description><![CDATA[Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle endorsed a U.S. government call for post-quantum encryption, urging adoption of NIST-approved quantum-safe algorithms. The statement follows a December 2 CISA announcement and signals industry support for the NIST post-quantum cryptography standardization effort. Organizations are encouraged to begin migrating to NIST-approved post-quantum algorithms to safeguard future internet systems against quantum threats.]]></description>
-      <pubDate>Thu, 03 Dec 2026 08:00:21 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

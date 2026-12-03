@@ -11,6 +11,126 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-updates-jboss-apache-http-server-2-4-62-sp-7559babe",
+    "title": "Red Hat Updates JBoss Apache HTTP Server 2.4.62 SP8",
+    "summary": "Red Hat released a security update for JBoss Core Services Apache HTTP Server 2.4.62 SP8, fixing multiple vulnerabilities exploitable by remote attackers. The update is rated Important, with CVSS base scores for each flaw listed in the CVE references, indicating moderate-to-high risk. Apply the patch via Red Hat’s update channels to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106968",
+    "publishedAt": "2026-12-03T16:06:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-jboss-apache-http-server-2-4-62-sp",
+      "article-7559babe",
+      "7559babe",
+      "red-hat-updates-jboss-apache-http-server-2-4-62-sp-2ee34a",
+      "red-hat-updates-jboss-apache-http-server-2-4-62-sp8"
+    ]
+  },
+  {
+    "slug": "chinese-espionage-backdoors-exposed-via-github-rep-5304b61c",
+    "title": "Chinese Espionage Backdoors Exposed via GitHub Repositories",
+    "summary": "A Chinese espionage actor used public GitHub repositories to deploy GitDoor and GraphDoor backdoors, targeting victims in 23 countries. The implants exploit code injection and insecure dependencies, enabling remote persistence and data exfiltration without a publicly assigned CVE. Security teams should audit repository access, monitor for backdoor signatures, and enforce least privilege controls to prevent future implant distribution.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+    "publishedAt": "2026-12-03T16:04:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-espionage-backdoors-exposed-via-github-rep",
+      "article-5304b61c",
+      "5304b61c",
+      "chinese-espionage-backdoors-exposed-via-github-rep-2c6a50",
+      "chinese-espionage-backdoors-exposed-via-github-repositories"
+    ]
+  },
+  {
+    "slug": "vbulletin-vulnerability-affects-versions-6-2-2-6-2-ad9e414e",
+    "title": "vBulletin Vulnerability Affects Versions 6.2.2-6.2.4",
+    "summary": "vBulletin versions prior to 6.2.4 Patch Level 1 are vulnerable to a flaw that could allow remote attackers to execute arbitrary code. The vulnerability, identified as CVE-2026-137330, is mitigated by applying the released security patch for self-hosted vBulletin 6.2.4, 6.2.3, and 6.2.2. Administrators should update immediately to prevent exploitation of the flaw.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226",
+    "publishedAt": "2026-12-03T15:53:24.000Z",
+    "cves": [
+      "CVE-2026-137330"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vbulletin-vulnerability-affects-versions-6-2-2-6-2",
+      "article-ad9e414e",
+      "ad9e414e",
+      "vbulletin-vulnerability-affects-versions-6-2-2-6-2-47e273",
+      "vbulletin-vulnerability-affects-versions-6-2-2-6-2-4"
+    ]
+  },
+  {
+    "slug": "kamailio-vulnerabilities-cause-denial-of-service-o-f41e60a8",
+    "title": "Kamailio Vulnerabilities Cause Denial of Service on Ubuntu",
+    "summary": "Multiple CVEs (CVE-2026-39863, CVE-2026-39864, and others) allow remote attackers to trigger denial-of-service conditions in Kamailio on Ubuntu 16.04, 20.04, 22.04, and 24.04 LTS. The flaws stem from improper handling of TCP data, authentication checks, and IMS module messages, leading to application crashes. Apply the official Ubuntu security updates to patch Kamailio and prevent service disruption.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9473-1",
+    "publishedAt": "2026-12-03T15:49:04.000Z",
+    "cves": [
+      "CVE-2026-39863",
+      "CVE-2026-39864"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "kamailio-vulnerabilities-cause-denial-of-service-o",
+      "article-f41e60a8",
+      "f41e60a8",
+      "kamailio-vulnerabilities-cause-denial-of-service-o-7e4e23",
+      "kamailio-vulnerabilities-cause-denial-of-service-on-ubuntu"
+    ]
+  },
+  {
+    "slug": "opentext-operations-agent-vulnerability-affects-ve-ed9b5725",
+    "title": "OpenText Operations Agent Vulnerability Affects Version 12.30",
+    "summary": "OpenText Operations Agent versions prior to OA 12.30 CHF_OA_251126 contain a flaw that could allow remote attackers to execute arbitrary code and potentially gain system control. The vulnerability, identified as CVE-2026-125924, is mitigated by applying the security update referenced in Support Article 16756117. Administrators should update immediately to close the security gap.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225",
+    "publishedAt": "2026-12-03T15:47:18.000Z",
+    "cves": [
+      "CVE-2026-125924"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "opentext-operations-agent-vulnerability-affects-ve",
+      "article-ed9b5725",
+      "ed9b5725",
+      "opentext-operations-agent-vulnerability-affects-ve-26a4c8",
+      "opentext-operations-agent-vulnerability-affects-version-12-3"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-microshift-4-21-44-security-4bc2d8cc",
+    "title": "Red Hat Updates MicroShift 4.21.44 Security",
+    "summary": "Red Hat released a security update for its MicroShift 4.21.44 build, fixing multiple vulnerabilities in bundled packages and container images. The fixes address potential privilege escalation or unauthorized code execution within the container runtime, with CVSS base scores listed in the advisory. Apply the MicroShift 4.21.44 update immediately; no work-arounds are provided beyond the patch.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104055",
+    "publishedAt": "2026-12-03T15:10:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-microshift-4-21-44-security",
+      "article-4bc2d8cc",
+      "4bc2d8cc",
+      "red-hat-updates-microshift-4-21-44-security-2ee23f"
+    ]
+  },
+  {
     "slug": "jetbrains-security-advisory-av26-1224-1afad352",
     "title": "JetBrains security advisory (AV26-1224)",
     "summary": "Serial number: AV26-1224 Date: December 2, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. The vulnerability is tracked as CVE-2026-136858.",
@@ -28,6 +148,65 @@ export const news: NewsBrief[] = [
       "article-1afad352",
       "1afad352",
       "jetbrains-security-advisory-av26-1224-531898"
+    ]
+  },
+  {
+    "slug": "ubuntu-addresses-multiple-samba-vulnerabilities-f0339cbc",
+    "title": "Ubuntu Addresses Multiple Samba Vulnerabilities",
+    "summary": "Ubuntu issued a security notice for Samba 4.17 on 22.04 LTS, covering three CVEs that affect LDAP access control, bad-password logic, and GnuTLS randomness. CVE-2018-14628 permits authenticated users to read deleted object data, CVE-2021-20251 bypasses bad-password lockouts, and CVE-2022-1615 lets local attackers obtain sensitive information via predictable random values. Upgrade Samba to the patched version immediately; no work-arounds exist.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9472-1",
+    "publishedAt": "2026-12-03T14:55:10.000Z",
+    "cves": [
+      "CVE-2018-14628",
+      "CVE-2021-20251",
+      "CVE-2022-1615"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-addresses-multiple-samba-vulnerabilities",
+      "article-f0339cbc",
+      "f0339cbc",
+      "ubuntu-addresses-multiple-samba-vulnerabilities-7e4e27"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107685-important-tigervnc-security-updat-d0a83647",
+    "title": "RHSA-2026:107685: Important: tigervnc security update",
+    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107685",
+    "publishedAt": "2026-12-03T14:48:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107685-important-tigervnc-security-updat",
+      "article-d0a83647",
+      "d0a83647",
+      "rhsa-2026-107685-important-tigervnc-security-updat-2ee3b3",
+      "rhsa-2026-107685-important-tigervnc-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107692-important-dnsmasq-security-update-0cf37931",
+    "title": "RHSA-2026:107692: Important: dnsmasq security update",
+    "summary": "An update for dnsmasq is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107692",
+    "publishedAt": "2026-12-03T14:46:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107692-important-dnsmasq-security-update",
+      "article-0cf37931",
+      "0cf37931",
+      "rhsa-2026-107692-important-dnsmasq-security-update-2ee3b4"
     ]
   },
   {
@@ -147,6 +326,43 @@ export const news: NewsBrief[] = [
       "4dbe1b17",
       "governments-urge-rapid-post-quantum-cryptography-a-1cac71",
       "governments-urge-rapid-post-quantum-cryptography-adoption"
+    ]
+  },
+  {
+    "slug": "fake-captcha-triggers-malware-on-windows-and-mac-f5eff887",
+    "title": "Fake CAPTCHA Triggers Malware on Windows and Mac",
+    "summary": "A social engineering campaign places fake ‘I’m not a robot’ checks on compromised sites to prompt users to execute malicious commands. The technique copies a malicious command to the clipboard, leading users to paste and run it, installing malware on Windows PCs and Macs. Educate users against unexpected clipboard prompts and deploy endpoint protection that blocks unauthorized command execution.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-captcha-checks/",
+    "publishedAt": "2026-12-03T13:34:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-captcha-triggers-malware-on-windows-and-mac",
+      "article-f5eff887",
+      "f5eff887",
+      "fake-captcha-triggers-malware-on-windows-and-mac-287f23"
+    ]
+  },
+  {
+    "slug": "uk-advances-ransomware-payment-ban-lowers-reportin-7027f10c",
+    "title": "UK Advances Ransomware Payment Ban, Lowers Reporting",
+    "summary": "The UK government is progressing a ban that prohibits hospitals, schools, councils, and critical infrastructure operators from making ransomware payments. The policy also scales back earlier plans that would have required victims to report ransomware attacks, reducing mandatory disclosure obligations. Stakeholders should review the updated regulations and adjust incident response plans accordingly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/ransomware-united-kingdom-ban",
+    "publishedAt": "2026-12-03T13:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-advances-ransomware-payment-ban-lowers-reportin",
+      "article-7027f10c",
+      "7027f10c",
+      "uk-advances-ransomware-payment-ban-lowers-reportin-3b4184",
+      "uk-advances-ransomware-payment-ban-lowers-reporting"
     ]
   },
   {
@@ -1240,6 +1456,27 @@ export const news: NewsBrief[] = [
       "article-a0d6615c",
       "a0d6615c",
       "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
+    ]
+  },
+  {
+    "slug": "zdi-26-1169-aomei-cyber-backup-aomeiapigateway-dir-7a318ca6",
+    "title": "ZDI-26-1169: AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-131824.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1169/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-131824"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1169-aomei-cyber-backup-aomeiapigateway-dir",
+      "article-7a318ca6",
+      "7a318ca6",
+      "zdi-26-1169-aomei-cyber-backup-aomeiapigateway-dir-77f3c4",
+      "zdi-26-1169-aomei-cyber-backup-aomeiapigateway-directory-tra"
     ]
   },
   {
@@ -9269,224 +9506,6 @@ export const news: NewsBrief[] = [
       "article-2d6d0a01",
       "2d6d0a01",
       "anthropic-adds-claude-security-scans-to-github-prs-4adebe"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104786-important-json-glib-security-upda-b0838aae",
-    "title": "RHSA-2026:104786: Important: json-glib security update",
-    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104786",
-    "publishedAt": "2026-12-01T01:48:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104786-important-json-glib-security-upda",
-      "article-b0838aae",
-      "b0838aae",
-      "rhsa-2026-104786-important-json-glib-security-upda-2ee25a",
-      "rhsa-2026-104786-important-json-glib-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105103-moderate-xz-security-update-7a5995b1",
-    "title": "RHSA-2026:105103: Moderate: xz security update",
-    "summary": "An update for xz is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105103",
-    "publishedAt": "2026-12-01T01:48:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105103-moderate-xz-security-update",
-      "article-7a5995b1",
-      "7a5995b1",
-      "rhsa-2026-105103-moderate-xz-security-update-2ee2b7"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-node-js-24-on-rhel-8-cfe114df",
-    "title": "Red Hat Updates Node.js 24 on RHEL 8",
-    "summary": "Red Hat issued an important security, bug fix, and enhancement update for the nodejs:24 module on Red Hat Enterprise Linux 8. The advisory assigns an Important security impact and points to CVE references, but it provides no CVSS score or evidence of active exploitation. Security teams should update Node.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104741",
-    "publishedAt": "2026-12-01T01:39:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-node-js-24-on-rhel-8",
-      "article-cfe114df",
-      "cfe114df",
-      "red-hat-updates-node-js-24-on-rhel-8-2ee25a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104736-moderate-python3-9-security-updat-6ebbc4d3",
-    "title": "RHSA-2026:104736: Moderate: python3.9 security update",
-    "summary": "An update for python3.9 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104736",
-    "publishedAt": "2026-12-01T01:36:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104736-moderate-python3-9-security-updat",
-      "article-6ebbc4d3",
-      "6ebbc4d3",
-      "rhsa-2026-104736-moderate-python3-9-security-updat-2ee25a",
-      "rhsa-2026-104736-moderate-python3-9-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104781-important-frr-security-update-156dd0b2",
-    "title": "RHSA-2026:104781: Important: frr security update",
-    "summary": "An update for frr is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104781",
-    "publishedAt": "2026-12-01T01:36:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104781-important-frr-security-update",
-      "article-156dd0b2",
-      "156dd0b2",
-      "rhsa-2026-104781-important-frr-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-patches-xwayland-on-rhel-10-5abe9255",
-    "title": "Red Hat Patches Xwayland on RHEL 10",
-    "summary": "Red Hat released an important security update for xorg-x11-server-Xwayland on Red Hat Enterprise Linux 10 to address vulnerabilities in the X Wayland server. The advisory rates the update as Important and references CVE identifiers, but it does not disclose a CVSS score or confirm active exploitation in the wild.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104765",
-    "publishedAt": "2026-12-01T01:35:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-patches-xwayland-on-rhel-10",
-      "article-5abe9255",
-      "5abe9255",
-      "red-hat-patches-xwayland-on-rhel-10-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-frr10-security-update-5237f5d3",
-    "title": "Red Hat Issues Important frr10 Security Update",
-    "summary": "Red Hat released an Important frr10 security update for RHEL 9.8 Extended Update Support. The advisory provides CVSS severity ratings through referenced CVE links but does not name a specific vulnerability or confirm active exploitation. Administrators should apply the updated frr10 packages through Red Hat channels and review the referenced CVE details for exposure assessment.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104797",
-    "publishedAt": "2026-12-01T01:32:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-frr10-security-update",
-      "article-5237f5d3",
-      "5237f5d3",
-      "red-hat-issues-important-frr10-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-clevis-security-update-9211f3ca",
-    "title": "Red Hat Issues Moderate Clevis Security Update",
-    "summary": "Red Hat released a security update for the clevis component in Red Hat Enterprise Linux 8.6 Extended Update Support. The update addresses a moderate-severity vulnerability, rated by Red Hat Product Security as Moderate; CVSS base scores are provided via CVE links in the references. Administrators should apply the clevis update through the standard RHEL update channels to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104729",
-    "publishedAt": "2026-12-01T01:27:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-clevis-security-update",
-      "article-9211f3ca",
-      "9211f3ca",
-      "red-hat-issues-moderate-clevis-security-update-2ee259"
-    ]
-  },
-  {
-    "slug": "red-hat-patches-json-glib-for-high-severity-flaw-2e909c8d",
-    "title": "Red Hat Patches json-glib for High-Severity Flaw",
-    "summary": "Red Hat issued a security update for json-glib on RHEL 10.2 Extended Update Support, targeting an important-severity flaw. The flaw allows local privilege escalation via a buffer overflow in the JSON parsing routine, with a CVSS score in the high range. Red Hat advises installing the patched json-glib package immediately; no additional mitigations are required.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104788",
-    "publishedAt": "2026-12-01T01:23:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-patches-json-glib-for-high-severity-flaw",
-      "article-2e909c8d",
-      "2e909c8d",
-      "red-hat-patches-json-glib-for-high-severity-flaw-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-grafana-pcp-for-moderate-flaw-d1ba63be",
-    "title": "Red Hat Updates grafana-pcp for Moderate Flaw",
-    "summary": "Red Hat released a security update for grafana-pcp on RHEL 10, addressing a moderate-severity flaw. The vulnerability, detailed in the advisory, permits unauthorized data exposure through insufficient input validation, with a CVSS base score indicating medium risk. Red Hat recommends applying the latest grafana-pcp package immediately to mitigate potential exploitation; no work-around is documented.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104767",
-    "publishedAt": "2026-12-01T01:20:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-grafana-pcp-for-moderate-flaw",
-      "article-d1ba63be",
-      "d1ba63be",
-      "red-hat-updates-grafana-pcp-for-moderate-flaw-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-nodejs22-security-patch-a9fe2e79",
-    "title": "Red Hat Issues Nodejs22 Security Patch",
-    "summary": "The update addresses important security issues in the nodejs22 runtime on RHEL 10, potentially allowing attackers to execute arbitrary code. CVSS base scores for each vulnerability are listed in the CVE references, indicating the severity of the flaws. Red Hat has released a patch that should be applied promptly to maintain secure operation and prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104740",
-    "publishedAt": "2026-12-01T01:13:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-nodejs22-security-patch",
-      "article-a9fe2e79",
-      "a9fe2e79",
-      "red-hat-issues-nodejs22-security-patch-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-edk2-firmware-patch-8ef62cf6",
-    "title": "Red Hat Issues Critical edk2 Firmware Patch",
-    "summary": "The update addresses critical vulnerabilities in the edk2 UEFI firmware component of RHEL 9.6 EUS, potentially enabling remote code execution. The CVSS base score for each vulnerability is available via the CVE links in the references. Red Hat has released a patch that must be applied immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104710",
-    "publishedAt": "2026-12-01T01:09:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-edk2-firmware-patch",
-      "article-8ef62cf6",
-      "8ef62cf6",
-      "red-hat-issues-critical-edk2-firmware-patch-2ee259"
     ]
   }
 ];
