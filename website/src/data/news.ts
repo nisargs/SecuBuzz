@@ -11,6 +11,81 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "foxconn-breach-hackers-demand-15-million-7e82016c",
+    "title": "Foxconn Breach: Hackers Demand $15 Million",
+    "summary": "Foxconn confirmed that a group called WhiteArmor accessed its servers, exfiltrating 30,120 files. The attackers demand $15 million in Bitcoin and threatened to release the stolen data on December 19, 2026. Foxconn has not disclosed mitigation steps, but security teams should monitor for credential compromise and enforce stricter access controls immediately today.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/foxconn-confirms-data-breach/",
+    "publishedAt": "2026-12-03T04:26:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "foxconn-breach-hackers-demand-15-million",
+      "article-7e82016c",
+      "7e82016c",
+      "foxconn-breach-hackers-demand-15-million-21ee57"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-rt-security-update-2a476608",
+    "title": "Red Hat Releases Kernel-RT Security Update",
+    "summary": "Red Hat issued a kernel-rt update for RHEL 8, addressing multiple security bugs that could allow privilege escalation. The update carries an Important security impact rating, and each vulnerability’s CVSS base score is listed in the CVE references, indicating moderate to high exploitability. Red Hat recommends applying the kernel-rt patch immediately; users should verify kernel version after the upgrade.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107407",
+    "publishedAt": "2026-12-03T04:19:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-rt-security-update",
+      "article-2a476608",
+      "2a476608",
+      "red-hat-releases-kernel-rt-security-update-2ee3ab"
+    ]
+  },
+  {
+    "slug": "netkit-telnet-cve-enables-root-access-e2a10a4a",
+    "title": "Netkit Telnet CVE Enables Root Access",
+    "summary": "A CVE-2026-141380 flaw in the Netkit Telnet server allows remote attackers to gain root privileges on Ubuntu and Kali Linux without authentication. The vulnerability has a CVSS 3.1 score of 9.8, indicating high-impact unauthenticated remote code execution that can compromise entire systems. Users should update Netkit to the latest version or disable the Telnet service to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/netkit-telnet-vulnerability/",
+    "publishedAt": "2026-12-03T04:04:43.000Z",
+    "cves": [
+      "CVE-2026-141380"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "netkit-telnet-cve-enables-root-access",
+      "article-e2a10a4a",
+      "e2a10a4a",
+      "netkit-telnet-cve-enables-root-access-6b4e1d"
+    ]
+  },
+  {
+    "slug": "microsoft-investigates-python-rat-supply-chain-att-b4b1895d",
+    "title": "Microsoft Investigates Python RAT Supply-Chain Attack",
+    "summary": "Microsoft discovered tampered Q-Dir and DesktopOK installers that embedded a Python RAT, granting attackers persistent remote access to Windows systems. The backdoor operates natively on Windows, allowing credential theft, lateral movement, and stealth persistence without user interaction. Microsoft recommends verifying installer signatures, disabling unused services, and applying the latest security updates to mitigate the compromise.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+    "publishedAt": "2026-12-03T02:34:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-investigates-python-rat-supply-chain-att",
+      "article-b4b1895d",
+      "b4b1895d",
+      "microsoft-investigates-python-rat-supply-chain-att-5b5444",
+      "microsoft-investigates-python-rat-supply-chain-attack"
+    ]
+  },
+  {
     "slug": "isc-stormcast-podcast-released-for-december-3-2026-8ee46196",
     "title": "ISC Stormcast Podcast Released for December 3, 2026",
     "summary": "The SANS Internet Storm Center published its weekly Stormcast podcast for Thursday, December 3, 2026. The episode covers recent threat intelligence trends, emerging attack techniques, and comprehensive defensive best practices for security professionals. Listeners can access the recording via the ISC website and benefit from the latest insights into the threat landscape.",
@@ -45,6 +120,30 @@ export const news: NewsBrief[] = [
       "eaf3ee47",
       "emacs-symbol-shorthand-exploit-enables-arbitrary-c-7e4e89",
       "emacs-symbol-shorthand-exploit-enables-arbitrary-code"
+    ]
+  },
+  {
+    "slug": "openssl-vulnerabilities-threaten-denial-of-service-517743d9",
+    "title": "OpenSSL Vulnerabilities Threaten Denial of Service and RCE",
+    "summary": "OpenSSL in Ubuntu 26.04 LTS contains memory handling flaws that may let remote attackers trigger denial of service or execute code. Identified as CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, and CVE-2026-121482, the bugs arise from improper memory and frame queue handling. Ubuntu has issued patches; administrators should apply updates immediately to prevent exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9466-1",
+    "publishedAt": "2026-12-03T00:59:31.000Z",
+    "cves": [
+      "CVE-2026-107493",
+      "CVE-2026-107494",
+      "CVE-2026-107496",
+      "CVE-2026-121482"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "openssl-vulnerabilities-threaten-denial-of-service",
+      "article-517743d9",
+      "517743d9",
+      "openssl-vulnerabilities-threaten-denial-of-service-7e4e8c",
+      "openssl-vulnerabilities-threaten-denial-of-service-and-rce"
     ]
   },
   {
@@ -228,6 +327,28 @@ export const news: NewsBrief[] = [
       "article-499ff8b1",
       "499ff8b1",
       "flock-cuts-28-staff-over-alpr-backlash-54795d"
+    ]
+  },
+  {
+    "slug": "puma-vulnerabilities-enable-denial-of-service-and-09957e02",
+    "title": "Puma Vulnerabilities Enable Denial of Service and IP Spoofing",
+    "summary": "Puma web server with PROXY protocol support has flaws that let remote attackers exhaust memory or spoof source IPs. CVE-2026-47736 and CVE-2026-47737 arise from improper memory limits and header parsing, enabling DoS and IP spoofing. Puma has issued recent patches; administrators should upgrade or apply workarounds to mitigate the vulnerabilities.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9464-1",
+    "publishedAt": "2026-12-02T21:27:55.000Z",
+    "cves": [
+      "CVE-2026-47736",
+      "CVE-2026-47737"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "puma-vulnerabilities-enable-denial-of-service-and",
+      "article-09957e02",
+      "09957e02",
+      "puma-vulnerabilities-enable-denial-of-service-and-7e4e94",
+      "puma-vulnerabilities-enable-denial-of-service-and-ip-spoofin"
     ]
   },
   {
@@ -1551,6 +1672,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ciso-salary-report-shows-company-size-trumps-ai-3aaa93b3",
+    "title": "CISO Salary Report Shows Company Size Trumps AI",
+    "summary": "The 2026 CISO Salary Report indicates that company size has a stronger influence on compensation than AI responsibilities. Only 30% of routine pay increases exceeded 5%, while CISO roles with broader AI duties were more likely to receive double-digit raises. The report highlights that larger organizations prioritize strategic leadership over AI specialization when determining CISO compensation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+    "publishedAt": "2026-12-02T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ciso-salary-report-shows-company-size-trumps-ai",
+      "article-3aaa93b3",
+      "3aaa93b3",
+      "ciso-salary-report-shows-company-size-trumps-ai-381798"
+    ]
+  },
+  {
+    "slug": "stolen-ad-rms-key-enables-cross-trust-identity-for-b91386db",
+    "title": "Stolen AD RMS Key Enables Cross-Trust Identity Forgery",
+    "summary": "A stolen AD RMS licensor private key lets attackers forge identities across a trust, granting unauthorized document access. The flaw signs tokens with the compromised key, bypassing certificate validation and enabling read access to content never encrypted with that key. Microsoft recommends rotating AD RMS licensor keys, revoking compromised certificates, and installing the latest security updates to halt identity forgery.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust",
+    "publishedAt": "2026-12-02T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "stolen-ad-rms-key-enables-cross-trust-identity-for",
+      "article-b91386db",
+      "b91386db",
+      "stolen-ad-rms-key-enables-cross-trust-identity-for-75f971",
+      "stolen-ad-rms-key-enables-cross-trust-identity-forgery"
+    ]
+  },
+  {
     "slug": "varlock-joins-cloudflare-to-secure-environment-var-986cb7f8",
     "title": "Varlock Joins Cloudflare to Secure Environment Variables",
     "summary": "Varlock has joined Cloudflare to introduce structured schema validation and security guardrails for environment variables. The collaboration aims to develop open standards that protect secrets across local development, production, and AI workflows. Organizations should adopt Varlock’s validation tools to enforce consistent secret handling and reduce exposure risks across all environments.",
@@ -1817,6 +1975,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "hpe-enhances-sovereign-cloud-recovery-with-cyber-v-499799a3",
+    "title": "HPE Enhances Sovereign Cloud Recovery with Cyber Vault",
+    "summary": "HPE introduced sovereign cloud features that give regulated enterprises and government agencies tighter control over workload placement, infrastructure, and data resiliency. The cyber vault and threat detection tools let organizations modernize infrastructure, deliver services within geographic boundaries, and manage spending across public and on-premises clouds. Sovereignty is enforced throughout a workload’s lifecycle, controlling access, telemetry location, and critical service restoration.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/hpe-sovereign-cloud-capabilities/",
+    "publishedAt": "2026-12-02T12:46:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hpe-enhances-sovereign-cloud-recovery-with-cyber-v",
+      "article-499799a3",
+      "499799a3",
+      "hpe-enhances-sovereign-cloud-recovery-with-cyber-v-56be05",
+      "hpe-enhances-sovereign-cloud-recovery-with-cyber-vault"
+    ]
+  },
+  {
     "slug": "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-006a5d5f",
     "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
     "summary": "Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra - two general-purpose large language models - solved the range in every completed run, while the older GPT-5.6 Sol failed every time.",
@@ -1833,6 +2010,25 @@ export const news: NewsBrief[] = [
       "006a5d5f",
       "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-6b81b9",
       "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-urges-orgs-"
+    ]
+  },
+  {
+    "slug": "oscilar-launches-ai-agent-detection-for-real-time-f9c73ccc",
+    "title": "Oscilar Launches AI Agent Detection for Real-Time Risk",
+    "summary": "Oscilar introduced Agentic Intelligence, a product family that supports Know Your Agent practices in financial risk management. Its first capability detects AI agents in web sessions, even those that do not self-identify, and feeds signals into real-time risk decisions. Institutions can then apply their own risk policies to respond to detected agent activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/oscilar-agentic-intelligence/",
+    "publishedAt": "2026-12-02T12:27:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "oscilar-launches-ai-agent-detection-for-real-time",
+      "article-f9c73ccc",
+      "f9c73ccc",
+      "oscilar-launches-ai-agent-detection-for-real-time-7b4fd7",
+      "oscilar-launches-ai-agent-detection-for-real-time-risk"
     ]
   },
   {
@@ -2130,6 +2326,25 @@ export const news: NewsBrief[] = [
       "article-cc84dfbb",
       "cc84dfbb",
       "rhsa-2026-106708-important-qt-security-update-2ee342"
+    ]
+  },
+  {
+    "slug": "federal-agencies-targeted-by-ai-assisted-attacks-g-6fd68b3b",
+    "title": "Federal Agencies Targeted by AI-Assisted Attacks, Guidance Issued",
+    "summary": "CISA and FBI released guidance after federal agencies were targeted by AI-assisted attacks that accelerate attack speed and scale. The guidance warns that some AI frameworks do not adhere to rules of engagement, increasing the risk of widespread exploitation. Security teams should review the new recommendations and update defensive controls to mitigate AI-driven threat activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+    "publishedAt": "2026-12-02T10:55:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "federal-agencies-targeted-by-ai-assisted-attacks-g",
+      "article-6fd68b3b",
+      "6fd68b3b",
+      "federal-agencies-targeted-by-ai-assisted-attacks-g-4d5e8b",
+      "federal-agencies-targeted-by-ai-assisted-attacks-guidance-is"
     ]
   },
   {
@@ -9262,232 +9477,6 @@ export const news: NewsBrief[] = [
       "a2fff035",
       "google-expands-sms-verification-after-false-accoun-f07414",
       "google-expands-sms-verification-after-false-account-suspensi"
-    ]
-  },
-  {
-    "slug": "usn-9222-1-rsync-vulnerabilities-871cb067",
-    "title": "USN-9222-1: rsync vulnerabilities",
-    "summary": "An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2026-53789) It was discovered that rsync had multiple command and argument injection vulnerabilities.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9222-1",
-    "publishedAt": "2026-11-30T16:12:56.000Z",
-    "cves": [
-      "CVE-2026-53783",
-      "CVE-2026-53789",
-      "CVE-2026-53784",
-      "CVE-2026-53785",
-      "CVE-2026-53786",
-      "CVE-2026-53788",
-      "CVE-2026-53790",
-      "CVE-2026-53791",
-      "CVE-2026-53792",
-      "CVE-2026-53793",
-      "CVE-2026-53794",
-      "CVE-2026-53795",
-      "CVE-2026-53796",
-      "CVE-2026-53797",
-      "CVE-2026-53798",
-      "CVE-2026-53799",
-      "CVE-2026-53800",
-      "CVE-2026-53801",
-      "CVE-2026-53802",
-      "CVE-2026-53803",
-      "CVE-2026-70452",
-      "CVE-2026-70453",
-      "CVE-2026-70454",
-      "CVE-2026-70455",
-      "CVE-2026-70456",
-      "CVE-2026-70457",
-      "CVE-2026-70458",
-      "CVE-2026-70459",
-      "CVE-2026-70460",
-      "CVE-2026-70461",
-      "CVE-2026-70462",
-      "CVE-2026-70463",
-      "CVE-2026-70464",
-      "CVE-2026-119741"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9222-1-rsync-vulnerabilities",
-      "article-871cb067",
-      "871cb067",
-      "usn-9222-1-rsync-vulnerabilities-7e6c9c"
-    ]
-  },
-  {
-    "slug": "wiz-launches-cloud-guardrails-to-close-misconfigur-e1f41d4b",
-    "title": "Wiz Launches Cloud Guardrails to Close Misconfiguration Loop",
-    "summary": "Wiz has introduced Cloud Guardrails and a Code-to-Cloud Agent to complete the remediation loop for cloud misconfigurations. The solution automatically detects root causes, applies corrective changes, and prevents recurrence of misconfigurations across cloud environments. Security teams should integrate the Guardrails into their cloud governance pipelines and monitor alerts for policy violations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention",
-    "publishedAt": "2026-11-30T16:07:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-launches-cloud-guardrails-to-close-misconfigur",
-      "article-e1f41d4b",
-      "e1f41d4b",
-      "wiz-launches-cloud-guardrails-to-close-misconfigur-230b51",
-      "wiz-launches-cloud-guardrails-to-close-misconfiguration-loop"
-    ]
-  },
-  {
-    "slug": "easydns-data-breach-exposes-customer-aws-keys-and-7ab37a5d",
-    "title": "easyDNS Data Breach Exposes Customer AWS Keys and Email Password Hashes",
-    "summary": "Domain registrar easyDNS suffered a data breach following unauthorized access to its internal AWS infrastructure. The incident exposed customer contact details, stored AWS keys, and easyMail password hashes, risking unauthorized cloud resource hijacking. easyDNS revoked exposed API keys, notified affected users, and advised immediate credential rotation to mitigate further risk.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-    "publishedAt": "2026-11-30T16:02:56.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
-      }
-    ],
-    "aliases": [
-      "easydns-data-breach-exposes-customer-aws-keys-and",
-      "article-7ab37a5d",
-      "7ab37a5d",
-      "easydns-data-breach-exposes-customer-aws-keys-and-2d5bfd",
-      "easydns-data-breach-exposes-customer-aws-keys-and-email-pass"
-    ]
-  },
-  {
-    "slug": "hackers-sell-fully-configured-artex-ai-pen-testing-c8c5339f",
-    "title": "Hackers Sell Fully Configured ARTEX AI Pen Testing Service",
-    "summary": "Hackers are offering a $250 service to install and configure ARTEX, a self-hosted AI penetration testing platform, on customers' servers. The service includes a Russian-language version with ten built-in functions, OpenRouter support, and customization, but lacks independent verification of features and setup times. Security teams should avoid using unverified third-party services and verify ARTEX installations through official channels.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/artex-ai-sold-as-service/",
-    "publishedAt": "2026-11-30T16:00:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-sell-fully-configured-artex-ai-pen-testing",
-      "article-c8c5339f",
-      "c8c5339f",
-      "hackers-sell-fully-configured-artex-ai-pen-testing-7a7291",
-      "hackers-sell-fully-configured-artex-ai-pen-testing-service"
-    ]
-  },
-  {
-    "slug": "private-vulnerability-reporting-is-reshaping-open-3a62ee1f",
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "summary": "More repositories are opening a private channel for vulnerability reports-and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-    "publishedAt": "2026-11-30T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "private-vulnerability-reporting-is-reshaping-open",
-      "article-3a62ee1f",
-      "3a62ee1f",
-      "private-vulnerability-reporting-is-reshaping-open-6e64b5",
-      "private-vulnerability-reporting-is-reshaping-open-source-sec"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-announces-managed-detection-and-respon-269d0b42",
-    "title": "Arctic Wolf Announces Managed Detection and Response Solution",
-    "summary": "Arctic Wolf detailed its Managed Detection and Response service designed to protect organizational networks, endpoint devices, and cloud infrastructure environments. The platform provides continuous threat monitoring capabilities to detect active adversary activity, mitigate operational risks, and accelerate incident response timelines.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/datasheet/arctic-wolf-managed-detection-and-response/",
-    "publishedAt": "2026-11-30T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-announces-managed-detection-and-respon",
-      "article-269d0b42",
-      "269d0b42",
-      "arctic-wolf-announces-managed-detection-and-respon-59c86c",
-      "arctic-wolf-announces-managed-detection-and-response-solutio"
-    ]
-  },
-  {
-    "slug": "rabbitmq-vulnerability-grants-unauthenticated-admi-56f82190",
-    "title": "RabbitMQ Vulnerability Grants Unauthenticated Admin Access",
-    "summary": "A critical RabbitMQ vulnerability allows attackers to gain administrator access without authentication, enabling them to read, forge, or delete messages on affected brokers. The flaw targets deployments using OAuth2 for the RabbitMQ management interface and was disclosed in a critical OAuth2 security advisory issued on November 27, 2026. RabbitMQ released a patch; update brokers immediately.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/",
-    "publishedAt": "2026-11-30T15:58:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rabbitmq-vulnerability-grants-unauthenticated-admi",
-      "article-56f82190",
-      "56f82190",
-      "rabbitmq-vulnerability-grants-unauthenticated-admi-75c182",
-      "rabbitmq-vulnerability-grants-unauthenticated-admin-access"
-    ]
-  },
-  {
-    "slug": "bilimclass-suffers-second-student-targeted-breach-1d5cb024",
-    "title": "BilimClass Suffers Second Student-Targeted Breach",
-    "summary": "BilimClass, a widely used Kazakh education platform, experienced a breach over the weekend that triggered a brief shutdown. The attack targeted student accounts, exploiting an undisclosed vulnerability that allowed unauthorized access to the platform’s user database. No patch is currently available; administrators should enforce multi-factor authentication and monitor for anomalous login activity until a vendor fix is released.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-    "publishedAt": "2026-11-30T15:55:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bilimclass-suffers-second-student-targeted-breach",
-      "article-1d5cb024",
-      "1d5cb024",
-      "bilimclass-suffers-second-student-targeted-breach-631e44"
-    ]
-  },
-  {
-    "slug": "trojanpony-targets-ai-coding-tools-spreads-malware-29b3e5ca",
-    "title": "TrojanPony Targets AI Coding Tools, Spreads Malware",
-    "summary": "TrojanPony malware targets AI coding tools, distributing malicious code across more than 400 repositories, compromising build pipelines. The threat leverages poisoned coding-agent skills and plug-ins, while MopsStealer infections continue to spread, affecting developers. Security teams should audit AI tool dependencies, remove compromised plug-ins, and monitor for MopsStealer activity to mitigate supply-chain risk.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-    "publishedAt": "2026-11-30T15:48:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "trojanpony-targets-ai-coding-tools-spreads-malware",
-      "article-29b3e5ca",
-      "29b3e5ca",
-      "trojanpony-targets-ai-coding-tools-spreads-malware-585384"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-update-for-rhel-9-6-eus-b60f3ac8",
-    "title": "Red Hat Issues Kernel Update for RHEL 9.6 EUS",
-    "summary": "Red Hat released a kernel update for Enterprise Linux 9.6 Extended Update Support addressing multiple security flaws. The update contains fixes for vulnerabilities with CVSS scores up to 9.0, but no CVE identifiers are listed in the advisory. Security teams should apply the patch immediately; Red Hat provides the kernel package via the standard update channels.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104959",
-    "publishedAt": "2026-11-30T15:23:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-update-for-rhel-9-6-eus",
-      "article-b60f3ac8",
-      "b60f3ac8",
-      "red-hat-issues-kernel-update-for-rhel-9-6-eus-2ee261"
     ]
   }
 ];
