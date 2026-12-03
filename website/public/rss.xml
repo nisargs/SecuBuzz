@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:44:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:44:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Consumer Devices Found on OT and Healthcare Networks</title>
+      <link>https://secubuzz.com/news/consumer-devices-found-on-ot-and-healthcare-networ-7d1f9cf3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/consumer-devices-found-on-ot-and-healthcare-networ-7d1f9cf3</guid>
+      <description><![CDATA[A recent study identified tens of thousands of consumer game consoles and smartwatches connected to operational technology and healthcare networks. These devices lack hardened security controls, exposing networks to credential theft, lateral movement, and ransomware deployment, creating new attack vectors for adversaries. Security teams should inventory connected consumer devices, enforce network segmentation, and apply hardening policies to mitigate unauthorized access.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:27:31 GMT</pubDate>
+      <source url="https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew</title>
+      <link>https://secubuzz.com/news/cve-2026-144226-incorrect-default-permissions-on-l-7df73393</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-144226-incorrect-default-permissions-on-l-7df73393</guid>
+      <description><![CDATA[Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Windows is not affected.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:14:57 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Fake Meta Ads Manager Apps Steal Facebook Accounts</title>
+      <link>https://secubuzz.com/news/fake-meta-ads-manager-apps-steal-facebook-accounts-7159d0f6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-meta-ads-manager-apps-steal-facebook-accounts-7159d0f6</guid>
+      <description><![CDATA[Apple removed 19 counterfeit Meta Ads Manager apps from the App Store that masqueraded as legitimate tools to harvest Facebook account credentials. The malicious apps used social engineering and embedded credential-stealing code, allowing attackers to access users' Facebook profiles and linked services. Users should delete suspicious Meta-related apps, review account activity, and enable two-factor authentication to protect against credential compromise.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:14:03 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>ABA Takes Website Offline Amid AI-Powered Attack</title>
       <link>https://secubuzz.com/news/aba-takes-website-offline-amid-ai-powered-attack-e106fb06</link>
@@ -17,12 +44,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:107921: Critical: kernel security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107921-critical-kernel-security-update-ebb98e3a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107921-critical-kernel-security-update-ebb98e3a</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 21:27:35 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107921">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>UK Bans Ransom Payments, Requires Incident Reporting</title>
       <link>https://secubuzz.com/news/uk-bans-ransom-payments-requires-incident-reportin-0db6d06c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/uk-bans-ransom-payments-requires-incident-reportin-0db6d06c</guid>
       <description><![CDATA[The United Kingdom will become the first nation to test a ban on ransom payments as part of its new cybercrime strategy. The policy also mandates that organizations report ransomware incidents to authorities, aiming to reduce the incentive for attackers. Lawmakers argue the measure will deter extortion and encourage better security practices, though critics warn it may drive attacks underground.]]></description>
       <pubDate>Thu, 03 Dec 2026 21:23:04 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:103508: Important: OpenShift Container Platform 4.18.61 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-103508-important-openshift-container-pla-acf0f6dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-103508-important-openshift-container-pla-acf0f6dd</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.18.61 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 03 Dec 2026 21:18:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:103508">Red Hat Security Advisories</source>
       <category>General</category>
     </item>
     <item>
@@ -123,6 +168,15 @@
       <pubDate>Thu, 03 Dec 2026 18:36:23 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/video/why-qks-group-named-arctic-wolf-a-leader-in-ai-soc-automation/">Arctic Wolf</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</title>
+      <link>https://secubuzz.com/news/critical-21-year-old-linux-kernel-flaw-lets-attack-fe2c7bc4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-21-year-old-linux-kernel-flaw-lets-attack-fe2c7bc4</guid>
+      <description><![CDATA[A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction.]]></description>
+      <pubDate>Thu, 03 Dec 2026 18:23:43 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Android 17 Patch Fixes No-Interaction Flaws</title>
@@ -401,60 +455,6 @@
       <description><![CDATA[Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 8 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Thu, 03 Dec 2026 15:03:27 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:106969">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:104057: Important: OpenShift Container Platform 4.14.79 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-104057-important-openshift-container-pla-e588bb71</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-104057-important-openshift-container-pla-e588bb71</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.14.79 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.14. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:02:15 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:104057">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>JetBrains security advisory (AV26-1224)</title>
-      <link>https://secubuzz.com/news/jetbrains-security-advisory-av26-1224-1afad352</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jetbrains-security-advisory-av26-1224-1afad352</guid>
-      <description><![CDATA[Serial number: AV26-1224 Date: December 2, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. The vulnerability is tracked as CVE-2026-136858.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:01:38 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Attackers Extend ClickFix Into Longer Chains</title>
-      <link>https://secubuzz.com/news/attackers-extend-clickfix-into-longer-chains-3b0213f9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/attackers-extend-clickfix-into-longer-chains-3b0213f9</guid>
-      <description><![CDATA[Attackers have evolved ClickFix from a simple script downloader into a multi-stage weapon used for malvertising lures, lateral movement, and remote access trojans. The technique now chains with additional payloads, allowing adversaries to expand foothold after initial compromise. Defenders should monitor for ClickFix signatures, block known malicious domains, and enforce least privilege to limit lateral spread.]]></description>
-      <pubDate>Thu, 03 Dec 2026 15:01:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu Addresses Multiple Samba Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-addresses-multiple-samba-vulnerabilities-f0339cbc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-addresses-multiple-samba-vulnerabilities-f0339cbc</guid>
-      <description><![CDATA[Ubuntu issued a security notice for Samba 4.17 on 22.04 LTS, covering three CVEs that affect LDAP access control, bad-password logic, and GnuTLS randomness. CVE-2018-14628 permits authenticated users to read deleted object data, CVE-2021-20251 bypasses bad-password lockouts, and CVE-2022-1615 lets local attackers obtain sensitive information via predictable random values. Upgrade Samba to the patched version immediately; no work-arounds exist.]]></description>
-      <pubDate>Thu, 03 Dec 2026 14:55:10 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9472-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107685: Important: tigervnc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107685-important-tigervnc-security-updat-d0a83647</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107685-important-tigervnc-security-updat-d0a83647</guid>
-      <description><![CDATA[An update for tigervnc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 14:48:52 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107685">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107692: Important: dnsmasq security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107692-important-dnsmasq-security-update-0cf37931</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107692-important-dnsmasq-security-update-0cf37931</guid>
-      <description><![CDATA[An update for dnsmasq is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 14:46:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107692">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

@@ -27,6 +27,87 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-91111",
+    "cveID": "CVE-2026-91111",
+    "slug": "cve-2026-91111",
+    "vendor": "Composer",
+    "product": "silverstripe/userforms",
+    "name": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "A file containing script could be uploaded through a user-defined form file-upload field under an XML-based file extension. The file was served inline, so the script ran in the browser of a CMS user who opened the uploaded file. Jack Wallace from Bastion Security",
+    "requiredAction": "Upgrade silverstripe/userforms to version 7.1.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91111"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-91110",
+    "cveID": "CVE-2026-91110",
+    "slug": "cve-2026-91110",
+    "vendor": "Composer",
+    "product": "silverstripe/framework",
+    "name": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "The HTML sanitiser did not remove javascript: URLs preceded by certain control bytes. A CMS author could store content that runs JavaScript in the browser of another user who views it. Jack Wallace from Bastion Security",
+    "requiredAction": "Upgrade silverstripe/framework to version 6.2.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91110"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-88992",
+    "cveID": "CVE-2026-88992",
+    "slug": "cve-2026-88992",
+    "vendor": "Composer",
+    "product": "silverstripe/userforms",
+    "name": "silverstripe/userforms exposes restricted uploaded files through CSV export",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "Exporting user-defined form submissions to CSV gave the exporting user access to uploaded files that they did not have permission to view. Will Frame (wpf.nz)",
+    "requiredAction": "Upgrade silverstripe/userforms to version 7.1.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c7hh-3mcg-3rjx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88992"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-6ppq-9x26-5r92",
     "cveID": "GHSA-6ppq-9x26-5r92",
     "slug": "ghsa-6ppq-9x26-5r92",
@@ -1279,83 +1360,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135393"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-135391",
-    "cveID": "CVE-2026-135391",
-    "slug": "cve-2026-135391",
-    "vendor": "Go",
-    "product": "dtls (v3) · pion",
-    "name": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "Pion DTLS did not limit the size of RSA public keys in peer certificates before performing signature verification. A remote peer could provide a certificate containing an unusually large RSA modulus and trigger expensive cryptographic operations, causing excessive CPU consumption. Discovered by Anthropic's OSS Scanner, tracking ID 3X1BUF5Y.",
-    "requiredAction": "Upgrade dtls (v3) · pion to version 3.1.13 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jp25-wc3w-p9xp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135391"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-64671",
-    "cveID": "CVE-2026-64671",
-    "slug": "cve-2026-64671",
-    "vendor": "npm",
-    "product": "@waline/client",
-    "name": "Waline: UserList stored XSS via unescaped commenter fields",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "The @waline/client UserList widget builds its DOM by concatenating server-returned commenter fields directly into root.innerHTML with no HTML escaping. The commenter nick and link are stored and returned verbatim by the server (only the comment body is sanitized), and the link field is never sent to the spam filter.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64671"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-vf52-ppm4-c35w",
-    "cveID": "GHSA-vf52-ppm4-c35w",
-    "slug": "ghsa-vf52-ppm4-c35w",
-    "vendor": "Go",
-    "product": "go.opentelemetry.io/collector/config/confighttp",
-    "name": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-789",
-    "ransomware": false,
-    "description": "The OTLP/HTTP and OTLP/gRPC receive paths decode zstd-compressed requests without limiting the decoder's history window. A sender declares that window in a single header byte, and the decoder allocates it before producing any output. A tiny (about 10-byte) request can therefore make the collector allocate about 0.5 GiB of memory. Repeated requests can exhaust memory and crash the collector.",
-    "requiredAction": "Upgrade go.opentelemetry.io/collector/config/confighttp to version 1.71.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vf52-ppm4-c35w"
       }
     ],
     "source": "GITHUB"

@@ -11,6 +11,64 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "consumer-devices-found-on-ot-and-healthcare-networ-7d1f9cf3",
+    "title": "Consumer Devices Found on OT and Healthcare Networks",
+    "summary": "A recent study identified tens of thousands of consumer game consoles and smartwatches connected to operational technology and healthcare networks. These devices lack hardened security controls, exposing networks to credential theft, lateral movement, and ransomware deployment, creating new attack vectors for adversaries. Security teams should inventory connected consumer devices, enforce network segmentation, and apply hardening policies to mitigate unauthorized access.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+    "publishedAt": "2026-12-03T22:27:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "consumer-devices-found-on-ot-and-healthcare-networ",
+      "article-7d1f9cf3",
+      "7d1f9cf3",
+      "consumer-devices-found-on-ot-and-healthcare-networ-5deb18",
+      "consumer-devices-found-on-ot-and-healthcare-networks"
+    ]
+  },
+  {
+    "slug": "cve-2026-144226-incorrect-default-permissions-on-l-7df73393",
+    "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
+    "summary": "Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Windows is not affected.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
+    "publishedAt": "2026-12-03T22:14:57.000Z",
+    "cves": [
+      "CVE-2026-144226"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-144226-incorrect-default-permissions-on-l",
+      "article-7df73393",
+      "7df73393",
+      "cve-2026-144226-incorrect-default-permissions-on-l-46d2c3",
+      "cve-2026-144226-incorrect-default-permissions-on-local-data-"
+    ]
+  },
+  {
+    "slug": "fake-meta-ads-manager-apps-steal-facebook-accounts-7159d0f6",
+    "title": "Fake Meta Ads Manager Apps Steal Facebook Accounts",
+    "summary": "Apple removed 19 counterfeit Meta Ads Manager apps from the App Store that masqueraded as legitimate tools to harvest Facebook account credentials. The malicious apps used social engineering and embedded credential-stealing code, allowing attackers to access users' Facebook profiles and linked services. Users should delete suspicious Meta-related apps, review account activity, and enable two-factor authentication to protect against credential compromise.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+    "publishedAt": "2026-12-03T22:14:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-meta-ads-manager-apps-steal-facebook-accounts",
+      "article-7159d0f6",
+      "7159d0f6",
+      "fake-meta-ads-manager-apps-steal-facebook-accounts-587343"
+    ]
+  },
+  {
     "slug": "aba-takes-website-offline-amid-ai-powered-attack-e106fb06",
     "title": "ABA Takes Website Offline Amid AI-Powered Attack",
     "summary": "The American Bar Association has taken its website offline in response to an AI-powered malicious activity that disrupted services for over a week. The attack seems to use automated content tools to overwhelm the site, though the exact vector remains unclear. ABA recommends monitoring for similar attacks and ensuring web application firewalls are properly configured.",
@@ -26,6 +84,24 @@ export const news: NewsBrief[] = [
       "article-e106fb06",
       "e106fb06",
       "aba-takes-website-offline-amid-ai-powered-attack-3684ca"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107921-critical-kernel-security-update-ebb98e3a",
+    "title": "RHSA-2026:107921: Critical: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107921",
+    "publishedAt": "2026-12-03T21:27:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107921-critical-kernel-security-update",
+      "article-ebb98e3a",
+      "ebb98e3a",
+      "rhsa-2026-107921-critical-kernel-security-update-2ee3be"
     ]
   },
   {
@@ -45,6 +121,25 @@ export const news: NewsBrief[] = [
       "0db6d06c",
       "uk-bans-ransom-payments-requires-incident-reportin-1edba5",
       "uk-bans-ransom-payments-requires-incident-reporting"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-103508-important-openshift-container-pla-acf0f6dd",
+    "title": "RHSA-2026:103508: Important: OpenShift Container Platform 4.18.61 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.18.61 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103508",
+    "publishedAt": "2026-12-03T21:18:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-103508-important-openshift-container-pla",
+      "article-acf0f6dd",
+      "acf0f6dd",
+      "rhsa-2026-103508-important-openshift-container-pla-2ee1dd",
+      "rhsa-2026-103508-important-openshift-container-platform-4-18"
     ]
   },
   {
@@ -252,6 +347,27 @@ export const news: NewsBrief[] = [
       "article-c6951519",
       "c6951519",
       "qks-names-arctic-wolf-leader-in-ai-soc-automation-ea627e"
+    ]
+  },
+  {
+    "slug": "critical-21-year-old-linux-kernel-flaw-lets-attack-fe2c7bc4",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "publishedAt": "2026-12-03T18:23:43.000Z",
+    "cves": [
+      "CVE-2026-139281"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "critical-21-year-old-linux-kernel-flaw-lets-attack",
+      "article-fe2c7bc4",
+      "fe2c7bc4",
+      "critical-21-year-old-linux-kernel-flaw-lets-attack-394d7c",
+      "critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass"
     ]
   },
   {
@@ -1807,6 +1923,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "wireshark-5-0-0-adds-process-tagging-by-default-3d62f7c4",
+    "title": "Wireshark 5.0.0 Adds Process Tagging by Default",
+    "summary": "Wireshark’s 5.0.0 release introduces a default feature that tags each captured packet with the host process ID and name. This change increases the amount of metadata exposed in pcapng files, potentially revealing sensitive process information to external analysts or vendors. Users should disable the process tagging option in the GUI or command line to limit data leakage when sharing captures.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/",
+    "publishedAt": "2026-12-03T09:52:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wireshark-5-0-0-adds-process-tagging-by-default",
+      "article-3d62f7c4",
+      "3d62f7c4",
+      "wireshark-5-0-0-adds-process-tagging-by-default-f926c7"
+    ]
+  },
+  {
     "slug": "ai-powered-malware-can-decide-how-to-attack-window-7650f917",
     "title": "AI-Powered Malware Can Decide How to Attack Windows PCs Without Human Instructions",
     "summary": "A Windows remote access Trojan called Neural Override can choose what to do on an infected computer without waiting for its operator to send a command. The Python malware uses Telegram for remote control and an AI model to select actions such as encrypting files or setting itself up to run again after a restart.",
@@ -1843,6 +1977,25 @@ export const news: NewsBrief[] = [
       "article-74f3b953",
       "74f3b953",
       "vbulletin-unauthenticated-rce-exploit-public-1b7521"
+    ]
+  },
+  {
+    "slug": "crushmft-27-replaces-crushftp-12-with-security-fir-465bf243",
+    "title": "CrushMFT 27 Replaces CrushFTP 12 with Security-First Rebuild",
+    "summary": "CrushFTP’s development team launched CrushMFT 27, a security-first rebuilt managed file transfer server that supersedes the older CrushFTP 12 release. The new version replaces legacy code, provides updated security fixes, and offers a migration assistant that imports settings from versions 8-11, ensuring continuity for existing SFTP clients.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/",
+    "publishedAt": "2026-12-03T09:32:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crushmft-27-replaces-crushftp-12-with-security-fir",
+      "article-465bf243",
+      "465bf243",
+      "crushmft-27-replaces-crushftp-12-with-security-fir-242114",
+      "crushmft-27-replaces-crushftp-12-with-security-first-rebuild"
     ]
   },
   {
@@ -2694,6 +2847,27 @@ export const news: NewsBrief[] = [
       "article-323a25a3",
       "323a25a3",
       "iranian-hackers-target-u-s-and-u-k-water-systems-3cf1a2"
+    ]
+  },
+  {
+    "slug": "usn-9468-1-libtiff-vulnerabilities-2ed965d8",
+    "title": "USN-9468-1: LibTIFF vulnerabilities",
+    "summary": "If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause a denial of service or execute arbitrary code. (CVE-2026-18495) Satriyo Utomo discovered that LibTIFF did not correctly handle uncompressing certain images.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9468-1",
+    "publishedAt": "2026-12-03T05:39:44.000Z",
+    "cves": [
+      "CVE-2026-18495",
+      "CVE-2026-36849"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9468-1-libtiff-vulnerabilities",
+      "article-2ed965d8",
+      "2ed965d8",
+      "usn-9468-1-libtiff-vulnerabilities-7e4e85"
     ]
   },
   {
@@ -9340,175 +9514,6 @@ export const news: NewsBrief[] = [
       "3c019f98",
       "rhsa-2026-105861-important-nodejs-nodemon-security-2ee2d2",
       "rhsa-2026-105861-important-nodejs-nodemon-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105855-important-libgsf-security-update-ae4dc523",
-    "title": "RHSA-2026:105855: Important: libgsf security update",
-    "summary": "An update for libgsf is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105855",
-    "publishedAt": "2026-12-01T08:33:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105855-important-libgsf-security-update",
-      "article-ae4dc523",
-      "ae4dc523",
-      "rhsa-2026-105855-important-libgsf-security-update-2ee2d2"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-edk2-firmware-update-349fed17",
-    "title": "Red Hat Issues Critical edk2 Firmware Update",
-    "summary": "Red Hat released a critical update for the UEFI firmware component edk2 on RHEL 8, fixing multiple high-impact vulnerabilities. The fix addresses several CVE-identified flaws, each rated with a CVSS base score indicating potential remote code execution or privilege escalation. Red Hat urges immediate application of RHSA-2026:105069 and verification of CVSS scores in the advisory references to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105069",
-    "publishedAt": "2026-12-01T08:10:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-edk2-firmware-update",
-      "article-349fed17",
-      "349fed17",
-      "red-hat-issues-critical-edk2-firmware-update-2ee2b4"
-    ]
-  },
-  {
-    "slug": "cisa-warns-ai-tools-used-against-federal-agencies-4489401a",
-    "title": "CISA Warns AI Tools Used Against Federal Agencies",
-    "summary": "CISA warned that attackers are using AI tools ARTEX, PentAGI, and HexStrike against federal civilian agencies and state and local organizations. A November 30 alert said the agency observed and responded to numerous incidents involving these tools, which accelerate attack execution and scale. Security teams should review CISA guidance and monitor for related activity across exposed systems.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/",
-    "publishedAt": "2026-12-01T07:44:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-warns-ai-tools-used-against-federal-agencies",
-      "article-4489401a",
-      "4489401a",
-      "cisa-warns-ai-tools-used-against-federal-agencies-2a960e"
-    ]
-  },
-  {
-    "slug": "usb2shell-linux-kernel-flaw-lets-malicious-usb-dev-36106482",
-    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-    "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. The vulnerability is tracked as CVE-2026-98232.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "publishedAt": "2026-12-01T07:38:25.000Z",
-    "cves": [
-      "CVE-2026-98232"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usb2shell-linux-kernel-flaw-lets-malicious-usb-dev",
-      "article-36106482",
-      "36106482",
-      "usb2shell-linux-kernel-flaw-lets-malicious-usb-dev-3b0f40",
-      "usb2shell-linux-kernel-flaw-lets-malicious-usb-devices-gain-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105828-important-tigervnc-security-updat-d805ed37",
-    "title": "RHSA-2026:105828: Important: tigervnc security update",
-    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105828",
-    "publishedAt": "2026-12-01T07:32:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105828-important-tigervnc-security-updat",
-      "article-d805ed37",
-      "d805ed37",
-      "rhsa-2026-105828-important-tigervnc-security-updat-2ee2d2",
-      "rhsa-2026-105828-important-tigervnc-security-update"
-    ]
-  },
-  {
-    "slug": "issuerd-earns-openid-certification-as-keycloak-alt-87d75b3a",
-    "title": "Issuerd Earns OpenID Certification as Keycloak Alternative",
-    "summary": "Issuerd, an open-source Rust identity server, has passed the OpenID Foundation’s certification tests, positioning it as a viable Keycloak replacement. The single-binary distribution eliminates Java dependencies, maintains Keycloak’s realm model and admin API, and is released under the Apache-2.0 license. Security teams can deploy Issuerd without additional runtime requirements, benefiting from open-source transparency and official conformance across 11 OpenID profiles.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/",
-    "publishedAt": "2026-12-01T07:00:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "issuerd-earns-openid-certification-as-keycloak-alt",
-      "article-87d75b3a",
-      "87d75b3a",
-      "issuerd-earns-openid-certification-as-keycloak-alt-1b745f",
-      "issuerd-earns-openid-certification-as-keycloak-alternative"
-    ]
-  },
-  {
-    "slug": "xerox-replaces-qr-labels-after-adult-content-issue-f1b319ed",
-    "title": "Xerox Replaces QR Labels After Adult Content Issue",
-    "summary": "Xerox is replacing UK printer QR labels after links to an expired domain began showing adult content. The QR codes, embedded in device labels, resolved to the domain, which now hosts pornographic material, exposing users to inappropriate content. Xerox advises customers to avoid scanning the current QR codes and to wait for replacement labels while investigating the domain misuse.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-    "publishedAt": "2026-12-01T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "xerox-replaces-qr-labels-after-adult-content-issue",
-      "article-f1b319ed",
-      "f1b319ed",
-      "xerox-replaces-qr-labels-after-adult-content-issue-2be201"
-    ]
-  },
-  {
-    "slug": "anthropic-postpones-new-ai-model-training-for-safe-eefdb1b1",
-    "title": "Anthropic Postpones New AI Model Training for Safety",
-    "summary": "Anthropic has postponed the training of its newest AI model by at least six weeks to ensure compliance with internal safety standards. The delay reflects the company’s focus on mitigating potential misuse risks and refining safety mitigations before public release. Security teams should monitor Anthropic’s updates and adjust model deployment timelines accordingly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-    "publishedAt": "2026-12-01T06:56:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-postpones-new-ai-model-training-for-safe",
-      "article-eefdb1b1",
-      "eefdb1b1",
-      "anthropic-postpones-new-ai-model-training-for-safe-427328",
-      "anthropic-postpones-new-ai-model-training-for-safety"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104711-important-fence-agents-security-u-2c7030b0",
-    "title": "RHSA-2026:104711: Important: fence-agents security update",
-    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104711",
-    "publishedAt": "2026-12-01T06:39:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104711-important-fence-agents-security-u",
-      "article-2c7030b0",
-      "2c7030b0",
-      "rhsa-2026-104711-important-fence-agents-security-u-2ee259",
-      "rhsa-2026-104711-important-fence-agents-security-update"
     ]
   }
 ];
