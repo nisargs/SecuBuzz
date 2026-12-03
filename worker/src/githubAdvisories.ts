@@ -1,5 +1,221 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-77132",
+    "cveID": "CVE-2026-77132",
+    "slug": "cve-2026-77132",
+    "vendor": "Composer",
+    "product": "typo3/cms-backend",
+    "name": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "It has been discovered that several AJAX routes used for the backend localization wizard failed to perform authorization checks. This allowed authenticated, low-privileged backend users to access information about records and content elements that fall outside of their permitted range. Exploiting this vulnerability requires a low-privileged backend user account.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x5pg-547h-6r2p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77132"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-69180",
+    "cveID": "CVE-2026-69180",
+    "slug": "cve-2026-69180",
+    "vendor": "Composer",
+    "product": "tastyigniter/ti-ext-payregister",
+    "name": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-345",
+    "ransomware": false,
+    "description": "| Field | Details | |---|---| | Package | tastyigniter/ti-ext-payregister | | Affected File | src/Payments/Stripe.php — getWebhookPayload() (lines 741–754) | | Affected Versions | All current versions (tested on v4.2.1) | | CWE | CWE-345 — Insufficient Verification of Data Authenticity | | Reported | 2026-04-20 | ---",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69180"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-14535",
+    "cveID": "CVE-2026-14535",
+    "slug": "cve-2026-14535",
+    "vendor": "Pip",
+    "product": "fickling",
+    "name": "Fickling MLAllowlist analysis can miss non-allowlisted imports",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 8.4,
+    "severity": "High",
+    "cwe": "CWE-1023",
+    "ransomware": false,
+    "description": "The issue was confirmed and resolved in Users are affected when running the MLAllowlist analysis pass _after_ another pass within the same analysis context, in which case it would fail to flag non-allowlisted imports. This fix makes MLAllowlist functional again, and opt-in as originally intended, after upgrading to fix.",
+    "requiredAction": "Upgrade fickling to version 0.1.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cffv-grgg-g429"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14535"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142608",
+    "cveID": "CVE-2026-142608",
+    "slug": "cve-2026-142608",
+    "vendor": "npm",
+    "product": "mongoose",
+    "name": "Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 0,
+    "severity": "Low",
+    "cwe": "CWE-843",
+    "ransomware": false,
+    "description": "From 6.3.5-6.13.12, Mongoose 6 decides whether a value is a BSON type by checking only its _bsontype property. A plain object such as {\"_bsontype\":\"ObjectID\",\"id\":\"\"} therefore passes the ObjectId cast. bson 4.x then writes no id bytes but still advances 12 bytes in its serialization buffer, so the value sent to MongoDB is whatever the previous command left at that offset.",
+    "requiredAction": "Upgrade mongoose to version 6.13.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rxm2-55pg-68q6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142608"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142611",
+    "cveID": "CVE-2026-142611",
+    "slug": "cve-2026-142611",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Empty array key validation bypass",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-186",
+    "ransomware": false,
+    "description": "When validated input contains an array element whose key is an empty string, such as {\"items\": {\"\": {\"name\": \"...\"}}} in a JSON request, the rules attached to items. are never applied to that element.",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cq3g-fj94-c8p3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142611"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142612",
+    "cveID": "CVE-2026-142612",
+    "slug": "cve-2026-142612",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Denial of service via crafted JSON request body",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "A specially crafted JSON request of ordinary size can make a Laravel application use far too much CPU and memory while it handles the request. An unauthenticated attacker can send a small number of these requests at once to use up every PHP worker and take the application offline.",
+    "requiredAction": "Upgrade laravel/framework to version 13.38.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8h64-cpq2-9h2g"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142612"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142594",
+    "cveID": "CVE-2026-142594",
+    "slug": "cve-2026-142594",
+    "vendor": "RubyGems",
+    "product": "rack",
+    "name": "Rack: `Rack::Multipart` extracts the boundary by substring match rather than parameter parsing, allowing parser differentials and WAF bypass",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-436",
+    "ransomware": false,
+    "description": "Rack::Multipart::Parser.parse_boundary locates the multipart boundary by matching boundary= anywhere in the Content-Type header with a regular expression, rather than parsing the header's parameters. The matched value is also cut at the first \", ;, or , even inside a quoted-string, and surrounding whitespace is kept.",
+    "requiredAction": "Upgrade rack to version 2.2.26 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r243-pfwh-7rpx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142594"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-141554",
+    "cveID": "CVE-2026-141554",
+    "slug": "cve-2026-141554",
+    "vendor": "Pip",
+    "product": "ag2",
+    "name": "AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+    "dateAdded": "2026-12-02",
+    "dueDate": "",
+    "cvss": 3.1,
+    "severity": "Low",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "SandboxShellTool(ignore=[...]) refuses a command when a path written in the command matches an ignore pattern. It does not look at files a program finds by itself. readonly=True allows grep and diff, and with -r they open every file under a directory, so grep -r KEY . prints the contents of .env, .key and secrets/ while cat .env is refused. The docs cover part of this.",
+    "requiredAction": "Upgrade ag2 to version 1.3.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141554"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-142590",
     "cveID": "CVE-2026-142590",
     "slug": "cve-2026-142590",
@@ -1113,222 +1329,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141538"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141539",
-    "cveID": "CVE-2026-141539",
-    "slug": "cve-2026-141539",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable native IDNA backend truncates a host at a pct-encoded NUL when normalizing",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 4.8,
-    "severity": "Medium",
-    "cwe": "CWE-158",
-    "ransomware": false,
-    "description": "With the native IDNA backend, which Addressable uses when the idn-ruby gem is installed, a host with a pct-encoded NUL is cut short when it is normalized. Addressable::URI#normalized_host decodes the host and passes each label to libidn, which reads the NUL as the end of the string and drops the rest of the label.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mrrj-5mhw-rcf2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141539"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141531",
-    "cveID": "CVE-2026-141531",
-    "slug": "cve-2026-141531",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable display_uri shows a deceptive label boundary for a host label that decodes to U+3002",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 3.1,
-    "severity": "Low",
-    "cwe": "CWE-451",
-    "ransomware": false,
-    "description": "IDNA2003 requires U+3002 IDEOGRAPHIC FULL STOP, U+FF0E FULLWIDTH FULL STOP and U+FF61 HALFWIDTH IDEOGRAPHIC FULL STOP to be recognized as dots, and treats two domain names as the same whichever of these separators they use (Section 3.1 of RFC 3490).",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x378-rg7m-2c49"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141531"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141529",
-    "cveID": "CVE-2026-141529",
-    "slug": "cve-2026-141529",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable::Template builds its regexp in quadratic time for patterns with non-ASCII characters or many adjacent expressions",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Addressable::Template builds a regular expression from its pattern the first time it's needed, by #match, #extract, #to_regexp, #variables (and its aliases #keys and #names), #variable_defaults or #freeze. When the pattern has non-ASCII characters, or a long run of expressions with no literal text between them (such as {a}{b}{c}), building it takes time quadratic in the pattern's length.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h78h-gj97-g737"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141529"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141528",
-    "cveID": "CVE-2026-141528",
-    "slug": "cve-2026-141528",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable: Regular Expression Denial of Service in templates with several variables",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "Within the URI template implementation in Addressable, some templates with several variables still generate regular expressions vulnerable to excessive backtracking. GHSA-9f42-57jx-vpp3 reported these templates and listed 2.9.1 as patched, but its fix didn't cover these shapes: 1.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xj9m-f88p-5j38"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141528"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141526",
-    "cveID": "CVE-2026-141526",
-    "slug": "cve-2026-141526",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable: Regular Expression Denial of Service in templates with exploded variables next to other variables",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "Within the URI template implementation in Addressable, some templates with exploded variables still generate regular expressions vulnerable to excessive backtracking. GHSA-4w5q-wg7v-w6gp reported expressions with several exploded variables and listed 2.9.1 as patched, but its fix didn't cover these shapes: 1.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xfg6-27c4-wr4r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141526"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141527",
-    "cveID": "CVE-2026-141527",
-    "slug": "cve-2026-141527",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable: Regular Expression Denial of Service in templates with literal text between expressions",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "Within the URI template implementation in Addressable, templates with literal text between expressions generate regular expressions vulnerable to excessive backtracking when a variable before the literal text can also match it. Realistic templates are affected: - /{year}-{month}-{day}, where each variable can contain - - /v{major}.{minor}.{patch}, where each variable can contain .",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-grhv-8jgq-r74x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141527"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141525",
-    "cveID": "CVE-2026-141525",
-    "slug": "cve-2026-141525",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable: Regular Expression Denial of Service in Addressable templates on MRI Ruby 3.2 and TruffleRuby",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-1333",
-    "ransomware": false,
-    "description": "Addressable 2.9.1 changed the regular expressions generated for URI templates to fix GHSA-9f42-57jx-vpp3 and GHSA-4w5q-wg7v-w6gp. The new regular expressions contain lookaround assertions for some expressions, such as {a}{b}, {a,b}, {/a,b}, {?a,b} and expressions with an exploded variable followed by unexploded ones.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jrfq-gw62-2f3j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141525"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141524",
-    "cveID": "CVE-2026-141524",
-    "slug": "cve-2026-141524",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable::Template#match and #extract take variable names from the URI, so a URI can add or reassign variables",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "Addressable::Template#match and #extract take the name of a variable in a ;, ? or & expression from the URI, not from the template, when the variable isn't exploded. The template /search{?q} matches /search?admin=true and gives {\"q\" => nil, \"admin\" => \"true\"}: the mapping has a variable the template doesn't have, and q is missing its value.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q5vw-6v74-fg2g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141524"
       }
     ],
     "source": "GITHUB"

@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "quantum-threats-demand-crypto-agility-shift-a3fe44e0",
+    "title": "Quantum Threats Demand Crypto-Agility Shift",
+    "summary": "Quantum computing threatens single-algorithm encryption, prompting security experts to advocate for crypto-agility. Threat actors are already preparing to exploit legacy ciphers, making the transition to multi-algorithm schemes urgent. Organizations should adopt modular cryptographic libraries, conduct cipher-strength assessments, and plan phased migrations to mitigate future quantum risks and ensure backward compatibility during the rollout.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+    "publishedAt": "2026-12-02T23:00:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "quantum-threats-demand-crypto-agility-shift",
+      "article-a3fe44e0",
+      "a3fe44e0",
+      "quantum-threats-demand-crypto-agility-shift-7b581b"
+    ]
+  },
+  {
     "slug": "usn-9450-1-matio-vulnerabilities-fdc84804",
     "title": "USN-9450-1: matio vulnerabilities",
     "summary": "This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. (CVE-2022-1515) It was discovered that matio did not properly handle certain MAT files. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-2337) It was discovered that matio did not properly handle certain MAT files.",
@@ -92,6 +110,103 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "flock-cuts-28-staff-over-alpr-backlash-499ff8b1",
+    "title": "Flock Cuts 28% Staff Over ALPR Backlash",
+    "summary": "Flock Safety announced a 28% workforce reduction as it confronts mounting public backlash over its automated license plate reader cameras. The layoffs, affecting roughly 28% of employees, aim to stabilize the company amid regulatory scrutiny and consumer privacy concerns. Stakeholders should monitor Flock's compliance updates and assess the impact on its ALPR service offerings.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/flock-safety-cameras-layoffs",
+    "publishedAt": "2026-12-02T21:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "flock-cuts-28-staff-over-alpr-backlash",
+      "article-499ff8b1",
+      "499ff8b1",
+      "flock-cuts-28-staff-over-alpr-backlash-54795d"
+    ]
+  },
+  {
+    "slug": "usn-9463-1-cyrus-sasl-vulnerability-79afdd86",
+    "title": "USN-9463-1: Cyrus SASL vulnerability",
+    "summary": "It was discovered that Cyrus SASL incorrectly handled certain channel binding data during SCRAM authentication. A remote attacker could possibly use this issue to cause Cyrus SASL to crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9463-1",
+    "publishedAt": "2026-12-02T21:27:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9463-1-cyrus-sasl-vulnerability",
+      "article-79afdd86",
+      "79afdd86",
+      "usn-9463-1-cyrus-sasl-vulnerability-7e4e98"
+    ]
+  },
+  {
+    "slug": "chrome-early-stable-desktop-update-released-717058e0",
+    "title": "Chrome Early Stable Desktop Update Released",
+    "summary": "Google Chrome released an early stable desktop update, version 159.0.8154.58/.59, for Windows and macOS to a small percentage of users. The update includes minor bug fixes and performance improvements, with a full changelog available in the release notes. Users are encouraged to enable early stable channel or manually install the build to benefit from the latest fixes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop.html",
+    "publishedAt": "2026-12-02T21:25:44.709Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-early-stable-desktop-update-released",
+      "article-717058e0",
+      "717058e0",
+      "chrome-early-stable-desktop-update-released-6fad06"
+    ]
+  },
+  {
+    "slug": "ubuntu-patches-sqlite-flaws-in-24-04-lts-e4b831c8",
+    "title": "Ubuntu Patches SQLite Flaws in 24.04 LTS",
+    "summary": "Ubuntu issued USN-9259-2 to fix SQLite flaws affecting Ubuntu 24.04 LTS. CVE-2026-119371 permits denial-of-service crashes through excessive common table expression depth, while CVE-2026-119372 causes use-after-free in FTS3/FTS4 snippet() queries, potentially exposing sensitive data; an FTS5 prefix query heap buffer overflow was also addressed. Administrators should apply the corresponding Ubuntu updates promptly to mitigate crashes and information disclosure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9259-2",
+    "publishedAt": "2026-12-02T21:16:43.000Z",
+    "cves": [
+      "CVE-2026-119371",
+      "CVE-2026-119372"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-patches-sqlite-flaws-in-24-04-lts",
+      "article-e4b831c8",
+      "e4b831c8",
+      "ubuntu-patches-sqlite-flaws-in-24-04-lts-7e6b25"
+    ]
+  },
+  {
+    "slug": "usn-9459-1-radare2-vulnerabilities-a9f9da1d",
+    "title": "USN-9459-1: Radare2 vulnerabilities",
+    "summary": "If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause radare2 to crash, resulting in a denial of service. (CVE-2017-6197) It was discovered that radare2 incorrectly handled certain DEX files.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9459-1",
+    "publishedAt": "2026-12-02T21:16:17.000Z",
+    "cves": [
+      "CVE-2017-6197",
+      "CVE-2017-6448",
+      "CVE-2017-10929"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9459-1-radare2-vulnerabilities",
+      "article-a9f9da1d",
+      "a9f9da1d",
+      "usn-9459-1-radare2-vulnerabilities-7e4ef6"
+    ]
+  },
+  {
     "slug": "usn-9458-1-pymongo-vulnerabilities-f0fb27d5",
     "title": "USN-9458-1: PyMongo vulnerabilities",
     "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2024-5629) It was discovered that PyMongo incorrectly handled file identifiers in GridFS, which could cause them to be interpreted as query conditions. This issue only affected Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-96747) It was discovered that PyMongo incorrectly parsed connection strings.",
@@ -157,6 +272,25 @@ export const news: NewsBrief[] = [
       "dcd80674",
       "correction-cve-2026-141517-improper-resolution-of-2f4d2e",
       "correction-cve-2026-141517-improper-resolution-of-path-equiv"
+    ]
+  },
+  {
+    "slug": "perplexity-targeted-by-autonomous-ai-credential-th-220db225",
+    "title": "Perplexity Targeted by Autonomous AI Credential Theft Attempt",
+    "summary": "An autonomous AI hacking agent targeted Perplexity to acquire Amazon Bedrock cloud credentials. The agent attempted credential theft via automated reconnaissance, but the attack failed to obtain valid credentials, leaving Perplexity’s cloud access intact. Perplexity should review access logs, enforce multi-factor authentication, and monitor for similar automated probing to mitigate future attempts.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "publishedAt": "2026-12-02T21:06:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "perplexity-targeted-by-autonomous-ai-credential-th",
+      "article-220db225",
+      "220db225",
+      "perplexity-targeted-by-autonomous-ai-credential-th-4ceaf6",
+      "perplexity-targeted-by-autonomous-ai-credential-theft-attemp"
     ]
   },
   {
@@ -825,6 +959,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-160-promoted-to-beta-channel-36e7f149",
+    "title": "Chrome 160 Promoted to Beta Channel",
+    "summary": "Google Chrome has promoted version 160 to the Beta channel for Windows, macOS, and Linux platforms. The update includes performance and stability improvements alongside new features, with a partial list of changes available in the Git log. Users can switch channels via the Chrome Release Team instructions and report issues through the community help forum.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update.html",
+    "publishedAt": "2026-12-02T17:58:32.968Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-160-promoted-to-beta-channel",
+      "article-36e7f149",
+      "36e7f149",
+      "chrome-160-promoted-to-beta-channel-76cef1"
+    ]
+  },
+  {
     "slug": "feds-ai-firms-disclosed-recent-discoveries-on-cryp-f7427361",
     "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
     "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
@@ -841,6 +993,42 @@ export const news: NewsBrief[] = [
       "f7427361",
       "feds-ai-firms-disclosed-recent-discoveries-on-cryp-4406af",
       "feds-ai-firms-disclosed-recent-discoveries-on-cryptography-n"
+    ]
+  },
+  {
+    "slug": "nsa-urges-rapid-post-quantum-cryptography-adoption-d6ec50c2",
+    "title": "NSA Urges Rapid Post-Quantum Cryptography Adoption",
+    "summary": "The U.S. National Security Agency issued an advisory urging National Security System stakeholders to accelerate post-quantum cryptography adoption. The guidance recommends locating legacy cryptographic algorithms, updating network services and signing mechanisms, and isolating vulnerable equipment to mitigate quantum threats. Stakeholders should conduct risk assessments, replace vulnerable protocols, and coordinate with vendors to deploy PQC-compatible solutions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nsa-post-quantum-cryptography/",
+    "publishedAt": "2026-12-02T17:40:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nsa-urges-rapid-post-quantum-cryptography-adoption",
+      "article-d6ec50c2",
+      "d6ec50c2",
+      "nsa-urges-rapid-post-quantum-cryptography-adoption-771726"
+    ]
+  },
+  {
+    "slug": "ai-agents-drive-shift-to-checkpoint-web-4169ac32",
+    "title": "AI Agents Drive Shift to Checkpoint Web",
+    "summary": "AI agents and automated traffic are reshaping the open web, prompting platforms to implement identity verification checkpoints. Token Security reports that the emerging checkpoint web requires AI agents to possess distinct identities, permissions, and accountability to protect services from abuse. Organizations should adopt identity-and-access-management controls, enforce verification protocols, and monitor agent behavior to maintain service integrity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+    "publishedAt": "2026-12-02T17:18:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-drive-shift-to-checkpoint-web",
+      "article-4169ac32",
+      "4169ac32",
+      "ai-agents-drive-shift-to-checkpoint-web-6e7dce"
     ]
   },
   {
@@ -1918,6 +2106,25 @@ export const news: NewsBrief[] = [
       "642491a3",
       "google-allows-history-retention-while-opting-out-o-5cb6fb",
       "google-allows-history-retention-while-opting-out-of-ai-train"
+    ]
+  },
+  {
+    "slug": "tzrat-android-malware-hijacks-phones-streams-scree-95422ca5",
+    "title": "TZRat Android Malware Hijacks Phones, Streams Screens",
+    "summary": "A new Android malware family, TZRat, can seize control of infected devices and stream victims' screens to a remote server. Campaigns targeted Android users in Romania and the UAE during late September and early October 2026 with malicious apps. Defenders should block known malicious domains, enforce app-store vetting, and deploy mobile threat defense to detect and isolate TZRat.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "publishedAt": "2026-12-02T09:26:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tzrat-android-malware-hijacks-phones-streams-scree",
+      "article-95422ca5",
+      "95422ca5",
+      "tzrat-android-malware-hijacks-phones-streams-scree-594353",
+      "tzrat-android-malware-hijacks-phones-streams-screens"
     ]
   },
   {
@@ -9265,206 +9472,6 @@ export const news: NewsBrief[] = [
       "article-86912511",
       "86912511",
       "8-105-hosts-run-autonomous-ai-hacking-frameworks-fc3d47"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-8-bf97bf78",
-    "title": "Red Hat Issues Critical Kernel Update for RHEL 8.8",
-    "summary": "Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services, fixing multiple critical flaws. The update addresses kernel vulnerabilities with CVSS scores available via CVE links, though no public exploit or CVE ID is cited. Apply the patch promptly; no additional workarounds are required to secure the kernel.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104958",
-    "publishedAt": "2026-11-30T13:41:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-update-for-rhel-8-8",
-      "article-bf97bf78",
-      "bf97bf78",
-      "red-hat-issues-critical-kernel-update-for-rhel-8-8-2ee261"
-    ]
-  },
-  {
-    "slug": "leptonica-jpeg-2000-image-handling-vulnerability-f6cfcba8",
-    "title": "Leptonica JPEG 2000 Image Handling Vulnerability",
-    "summary": "A flaw in Leptonica’s JPEG 2000 image handling allows attackers to exploit mismatched component dimensions. The bug causes incorrect memory bounds checks, potentially leaking sensitive data; no public exploit yet, but the vulnerability could be used for information disclosure. Ubuntu has issued USN-9219-1 recommending users upgrade to the patched Leptonica library or apply the vendor’s security update.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9219-1",
-    "publishedAt": "2026-11-30T13:35:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "leptonica-jpeg-2000-image-handling-vulnerability",
-      "article-f6cfcba8",
-      "f6cfcba8",
-      "leptonica-jpeg-2000-image-handling-vulnerability-7e6cf6"
-    ]
-  },
-  {
-    "slug": "jera-confirms-unauthorized-access-to-systems-7148583c",
-    "title": "JERA Confirms Unauthorized Access to Systems",
-    "summary": "JERA, Japan’s largest power generation firm, reported that an unauthorized party accessed its internal systems. The incident, disclosed on November 30, indicates a breach of critical infrastructure, though no operational impact was confirmed. JERA has initiated an internal investigation and is coordinating with national security agencies to assess the breach scope.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/japan-jera-cyberattack-energy",
-    "publishedAt": "2026-11-30T13:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "jera-confirms-unauthorized-access-to-systems",
-      "article-7148583c",
-      "7148583c",
-      "jera-confirms-unauthorized-access-to-systems-1a47ec"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104953-important-python-pyasn1-security-58acba0f",
-    "title": "RHSA-2026:104953: Important: python-pyasn1 security update",
-    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104953",
-    "publishedAt": "2026-11-30T13:24:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104953-important-python-pyasn1-security",
-      "article-58acba0f",
-      "58acba0f",
-      "rhsa-2026-104953-important-python-pyasn1-security-2ee261",
-      "rhsa-2026-104953-important-python-pyasn1-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104818-important-git-security-update-d4ec2f68",
-    "title": "RHSA-2026:104818: Important: git security update",
-    "summary": "An update for git is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104818",
-    "publishedAt": "2026-11-30T13:23:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104818-important-git-security-update",
-      "article-d4ec2f68",
-      "d4ec2f68",
-      "rhsa-2026-104818-important-git-security-update-2ee25d"
-    ]
-  },
-  {
-    "slug": "czechia-shuts-digital-services-after-cyberattack-3ac48b17",
-    "title": "Czechia Shuts Digital Services After Cyberattack",
-    "summary": "Czech authorities disabled three major digital government portals and the national ID service following an attempted cyberattack. The incident, reported over the weekend, aligns with a broader wave of attacks targeting public institutions across Europe. Czech officials are investigating the breach and coordinating with European cybersecurity agencies to assess potential impact.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/czechia-cyberattack-europe-hackers",
-    "publishedAt": "2026-11-30T13:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "czechia-shuts-digital-services-after-cyberattack",
-      "article-3ac48b17",
-      "3ac48b17",
-      "czechia-shuts-digital-services-after-cyberattack-666ddb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-tomcat-update-for-rhel-9-8-eus-c1014217",
-    "title": "Red Hat Issues Tomcat Update for RHEL 9.8 EUS",
-    "summary": "A Tomcat vulnerability targets Red Hat Enterprise Linux 9.8 Extended Update Support, triggering a security patch release. The advisory references multiple CVE entries with CVSS base scores marked Important, yet no specific CVE ID is disclosed. Red Hat advises installing the Tomcat update immediately; no workaround is offered, and affected systems should confirm patch deployment.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104858",
-    "publishedAt": "2026-11-30T13:10:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-tomcat-update-for-rhel-9-8-eus",
-      "article-c1014217",
-      "c1014217",
-      "red-hat-issues-tomcat-update-for-rhel-9-8-eus-2ee25e"
-    ]
-  },
-  {
-    "slug": "pacific-blue-cross-investigates-system-outage-cybe-3c73d1ef",
-    "title": "Pacific Blue Cross Investigates System Outage Cyberattack",
-    "summary": "Pacific Blue Cross, a Canadian insurer, is probing a cyber incident that disrupted some internal systems and brought its website offline. The attack, reported on November 30, has not yet revealed any data exfiltration or credential compromise. Pacific Blue Cross is coordinating with cybersecurity teams and law enforcement to determine the breach scope and mitigate further risk.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-    "publishedAt": "2026-11-30T13:08:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pacific-blue-cross-investigates-system-outage-cybe",
-      "article-3c73d1ef",
-      "3c73d1ef",
-      "pacific-blue-cross-investigates-system-outage-cybe-60c869",
-      "pacific-blue-cross-investigates-system-outage-cyberattack"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-4-a18aa14e",
-    "title": "Red Hat Issues Critical Kernel Update for RHEL 8.4",
-    "summary": "Red Hat released a kernel security update for RHEL 8.4 Advanced Mission Critical and Extended Update Support, addressing several critical vulnerabilities. The advisory references CVSS scores via CVE links, but no CVE ID or public exploit is disclosed. Security teams should apply the patch immediately; no workarounds are needed today.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104853",
-    "publishedAt": "2026-11-30T13:07:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-update-for-rhel-8-4",
-      "article-a18aa14e",
-      "a18aa14e",
-      "red-hat-issues-critical-kernel-update-for-rhel-8-4-2ee25d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-tomcat-update-for-rhel-9-6-eus-fbe26202",
-    "title": "Red Hat Issues Tomcat Update for RHEL 9.6 EUS",
-    "summary": "A critical Tomcat flaw affects Red Hat Enterprise Linux 9.6 Extended Update Support, prompting an immediate security update. The advisory lists multiple CVE references with CVSS base scores indicating an Important impact, but no single CVE ID is named. Red Hat recommends applying the Tomcat update immediately; no workaround is provided, and affected systems should verify the patch installation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104859",
-    "publishedAt": "2026-11-30T13:07:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-tomcat-update-for-rhel-9-6-eus",
-      "article-fbe26202",
-      "fbe26202",
-      "red-hat-issues-tomcat-update-for-rhel-9-6-eus-2ee25e"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104860-important-tomcat-security-update-01997080",
-    "title": "RHSA-2026:104860: Important: tomcat security update",
-    "summary": "An update for tomcat is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104860",
-    "publishedAt": "2026-11-30T13:02:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104860-important-tomcat-security-update",
-      "article-01997080",
-      "01997080",
-      "rhsa-2026-104860-important-tomcat-security-update-2ee25e"
     ]
   }
 ];

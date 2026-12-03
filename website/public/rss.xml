@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:44:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:51:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quantum Threats Demand Crypto-Agility Shift</title>
+      <link>https://secubuzz.com/news/quantum-threats-demand-crypto-agility-shift-a3fe44e0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quantum-threats-demand-crypto-agility-shift-a3fe44e0</guid>
+      <description><![CDATA[Quantum computing threatens single-algorithm encryption, prompting security experts to advocate for crypto-agility. Threat actors are already preparing to exploit legacy ciphers, making the transition to multi-algorithm schemes urgent. Organizations should adopt modular cryptographic libraries, conduct cipher-strength assessments, and plan phased migrations to mitigate future quantum risks and ensure backward compatibility during the rollout.]]></description>
+      <pubDate>Wed, 02 Dec 2026 23:00:38 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/">Unit 42</source>
+      <category>General</category>
+    </item>
     <item>
       <title>USN-9450-1: matio vulnerabilities</title>
       <link>https://secubuzz.com/news/usn-9450-1-matio-vulnerabilities-fdc84804</link>
@@ -44,6 +53,51 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Flock Cuts 28% Staff Over ALPR Backlash</title>
+      <link>https://secubuzz.com/news/flock-cuts-28-staff-over-alpr-backlash-499ff8b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/flock-cuts-28-staff-over-alpr-backlash-499ff8b1</guid>
+      <description><![CDATA[Flock Safety announced a 28% workforce reduction as it confronts mounting public backlash over its automated license plate reader cameras. The layoffs, affecting roughly 28% of employees, aim to stabilize the company amid regulatory scrutiny and consumer privacy concerns. Stakeholders should monitor Flock's compliance updates and assess the impact on its ALPR service offerings.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:30:00 GMT</pubDate>
+      <source url="https://therecord.media/flock-safety-cameras-layoffs">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9463-1: Cyrus SASL vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9463-1-cyrus-sasl-vulnerability-79afdd86</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9463-1-cyrus-sasl-vulnerability-79afdd86</guid>
+      <description><![CDATA[It was discovered that Cyrus SASL incorrectly handled certain channel binding data during SCRAM authentication. A remote attacker could possibly use this issue to cause Cyrus SASL to crash, resulting in a denial of service.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:27:31 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9463-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chrome Early Stable Desktop Update Released</title>
+      <link>https://secubuzz.com/news/chrome-early-stable-desktop-update-released-717058e0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-early-stable-desktop-update-released-717058e0</guid>
+      <description><![CDATA[Google Chrome released an early stable desktop update, version 159.0.8154.58/.59, for Windows and macOS to a small percentage of users. The update includes minor bug fixes and performance improvements, with a full changelog available in the release notes. Users are encouraged to enable early stable channel or manually install the build to benefit from the latest fixes.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:25:44 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Ubuntu Patches SQLite Flaws in 24.04 LTS</title>
+      <link>https://secubuzz.com/news/ubuntu-patches-sqlite-flaws-in-24-04-lts-e4b831c8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-patches-sqlite-flaws-in-24-04-lts-e4b831c8</guid>
+      <description><![CDATA[Ubuntu issued USN-9259-2 to fix SQLite flaws affecting Ubuntu 24.04 LTS. CVE-2026-119371 permits denial-of-service crashes through excessive common table expression depth, while CVE-2026-119372 causes use-after-free in FTS3/FTS4 snippet() queries, potentially exposing sensitive data; an FTS5 prefix query heap buffer overflow was also addressed. Administrators should apply the corresponding Ubuntu updates promptly to mitigate crashes and information disclosure.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:16:43 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9259-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9459-1: Radare2 vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9459-1-radare2-vulnerabilities-a9f9da1d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9459-1-radare2-vulnerabilities-a9f9da1d</guid>
+      <description><![CDATA[If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause radare2 to crash, resulting in a denial of service. (CVE-2017-6197) It was discovered that radare2 incorrectly handled certain DEX files.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:16:17 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9459-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>USN-9458-1: PyMongo vulnerabilities</title>
       <link>https://secubuzz.com/news/usn-9458-1-pymongo-vulnerabilities-f0fb27d5</link>
       <guid isPermaLink="true">https://secubuzz.com/news/usn-9458-1-pymongo-vulnerabilities-f0fb27d5</guid>
@@ -69,6 +123,15 @@
       <pubDate>Wed, 02 Dec 2026 21:10:40 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Perplexity Targeted by Autonomous AI Credential Theft Attempt</title>
+      <link>https://secubuzz.com/news/perplexity-targeted-by-autonomous-ai-credential-th-220db225</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/perplexity-targeted-by-autonomous-ai-credential-th-220db225</guid>
+      <description><![CDATA[An autonomous AI hacking agent targeted Perplexity to acquire Amazon Bedrock cloud credentials. The agent attempted credential theft via automated reconnaissance, but the attack failed to obtain valid credentials, leaving Perplexity’s cloud access intact. Perplexity should review access logs, enforce multi-factor authentication, and monitor for similar automated probing to mitigate future attempts.]]></description>
+      <pubDate>Wed, 02 Dec 2026 21:06:22 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">BleepingComputer</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>New TZRat Android malware silently livestreams victims’ screens</title>
@@ -386,76 +449,13 @@
       <category>General</category>
     </item>
     <item>
-      <title>Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance</title>
-      <link>https://secubuzz.com/news/feds-ai-firms-disclosed-recent-discoveries-on-cryp-f7427361</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/feds-ai-firms-disclosed-recent-discoveries-on-cryp-f7427361</guid>
-      <description><![CDATA[In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries "that impact the security of some cryptographic systems currently in use."]]></description>
-      <pubDate>Wed, 02 Dec 2026 17:55:00 GMT</pubDate>
-      <source url="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">The Record</source>
+      <title>Chrome 160 Promoted to Beta Channel</title>
+      <link>https://secubuzz.com/news/chrome-160-promoted-to-beta-channel-36e7f149</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-160-promoted-to-beta-channel-36e7f149</guid>
+      <description><![CDATA[Google Chrome has promoted version 160 to the Beta channel for Windows, macOS, and Linux platforms. The update includes performance and stability improvements alongside new features, with a partial list of changes available in the Git log. Users can switch channels via the Chrome Release Team instructions and report issues through the community help forum.]]></description>
+      <pubDate>Wed, 02 Dec 2026 17:58:32 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update.html">Google Chrome Releases</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers</title>
-      <link>https://secubuzz.com/news/django4shell-high-severity-flaw-could-let-hackers-542be62a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/django4shell-high-severity-flaw-could-let-hackers-542be62a</guid>
-      <description><![CDATA[Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Django4Shell and tracked as CVE-2026-124827, affects GeoDjango, the part of Django that handles geographic data.]]></description>
-      <pubDate>Wed, 02 Dec 2026 16:52:03 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/django4shell-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Advantech WISE-6610 Vulnerability Affects Pre-1.2.6 Models</title>
-      <link>https://secubuzz.com/news/advantech-wise-6610-vulnerability-affects-pre-1-2-9e41ec2b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/advantech-wise-6610-vulnerability-affects-pre-1-2-9e41ec2b</guid>
-      <description><![CDATA[A vulnerability in Advantech WISE-6610 devices running firmware earlier than 1.2.6 permits potential exploitation. The flaw allows unauthorized configuration changes and could cause denial of service or data exposure; no public exploit yet. Advantech advises updating to firmware 1.2.6 or later and reviewing advisory links for patch guidance in the advisory.]]></description>
-      <pubDate>Wed, 02 Dec 2026 16:37:15 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>pCloud Password Vaults Exposed to Hackers</title>
-      <link>https://secubuzz.com/news/pcloud-password-vaults-exposed-to-hackers-2c00f6a4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pcloud-password-vaults-exposed-to-hackers-2c00f6a4</guid>
-      <description><![CDATA[pCloud Pass users discovered that encrypted copies of their password vaults were exfiltrated during a recent cyberattack. The breach involved unauthorized access to encrypted data stored in cloud vaults; the encryption keys remained uncompromised. pCloud advises users to change passwords, enable two-factor authentication, and monitor account activity for suspicious behavior.]]></description>
-      <pubDate>Wed, 02 Dec 2026 16:06:23 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions</title>
-      <link>https://secubuzz.com/news/node-js-issues-security-alert-over-high-severity-f-9a12d9a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/node-js-issues-security-alert-over-high-severity-f-9a12d9a2</guid>
-      <description><![CDATA[The Node.js project has issued a security alert for its 26.x, 24.x, and 22.x release lines. Maintainers plan to publish updates on or shortly after Wednesday, December 9, 2026. The advance security notice, updated December 2, says the highest severity rating is High for each of the three lines.]]></description>
-      <pubDate>Wed, 02 Dec 2026 15:56:29 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/node-js-issues-security-alert/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Russian Hackers Target Kyiv Power Utility Site</title>
-      <link>https://secubuzz.com/news/russian-hackers-target-kyiv-power-utility-site-03ab58f0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russian-hackers-target-kyiv-power-utility-site-03ab58f0</guid>
-      <description><![CDATA[Russian threat actors launched a cyberattack against the website of Kyiv’s electricity distribution company during ongoing power outages. The attack aimed to disrupt online services used by residents to navigate outages, potentially compromising service availability and user trust. Security teams should monitor web traffic, apply web application firewall rules, and coordinate with local authorities to mitigate further disruptions.]]></description>
-      <pubDate>Wed, 02 Dec 2026 15:45:00 GMT</pubDate>
-      <source url="https://therecord.media/russia-kyiv-cyberattack-electricity">The Record</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Django Advises Patch for Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/django-advises-patch-for-multiple-vulnerabilities-1bf4cdb8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/django-advises-patch-for-multiple-vulnerabilities-1bf4cdb8</guid>
-      <description><![CDATA[Django has disclosed multiple vulnerabilities affecting versions before 5.2.20, 6.0.11, and 6.1.4, exploitable through crafted HTTP requests. The flaws lack public CVE IDs but could enable unauthorized code execution or data leakage, though no active exploitation has been observed. Security releases 5.2.20, 6.0.11, and 6.1.4 are available; administrators should apply them promptly to mitigate the risk.]]></description>
-      <pubDate>Wed, 02 Dec 2026 15:36:41 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction</title>
-      <link>https://secubuzz.com/news/google-fixes-android-video-decoder-and-ims-flaws-t-20224f0f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-fixes-android-video-decoder-and-ims-flaws-t-20224f0f</guid>
-      <description><![CDATA[Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.]]></description>
-      <pubDate>Wed, 02 Dec 2026 15:30:43 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html">The Hacker News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
