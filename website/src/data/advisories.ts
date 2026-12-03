@@ -2,6 +2,110 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-92542",
+    "cveID": "CVE-2026-92542",
+    "slug": "cve-2026-92542",
+    "vendor": "Go",
+    "product": "moby (v2) · moby",
+    "name": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-290",
+    "ransomware": false,
+    "description": "The firewall rules which mark VXLAN datagrams for encryption indiscriminately match both authentic VXLAN datagrams sent from the kernel and forged datagrams sent by user processes.",
+    "requiredAction": "Upgrade moby (v2) · moby to version 2.0.0-beta.25 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6m9p-4h64-m6vh"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92542"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-q5pw-pp6j-mvfc",
+    "cveID": "GHSA-q5pw-pp6j-mvfc",
+    "slug": "ghsa-q5pw-pp6j-mvfc",
+    "vendor": "Actions",
+    "product": "Samsung/CredSweeper",
+    "name": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-15",
+    "ransomware": false,
+    "description": "The CredSweeper GitHub Action passes user-controlled inputs into the CredSweeper CLI as raw arguments. An attacker who can influence those action inputs can inject --log_config <malicious.yml>, which makes CredSweeper load attacker-chosen logging configuration and pass it into Python's logging.config.dictConfig(...).",
+    "requiredAction": "Upgrade Samsung/CredSweeper to version 1.17.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-10055",
+    "cveID": "CVE-2026-10055",
+    "slug": "cve-2026-10055",
+    "vendor": "npm",
+    "product": "@theia/core",
+    "name": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 8.5,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "A client that can reach the standard browser-facing /services messaging endpoint can invoke the /services/request-service RPC with an attacker-controlled URL. The Theia backend performs the HTTP request server-side via BackendRequestFacade (packages/core/src/node/request/backend-request-facade.ts) and returns the full response body, base64-encoded via RequestContext.compress, back to the caller.",
+    "requiredAction": "Upgrade @theia/core to version 1.73.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10055"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-10054",
+    "cveID": "CVE-2026-10054",
+    "slug": "cve-2026-10054",
+    "vendor": "npm",
+    "product": "@theia/core",
+    "name": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-306",
+    "ransomware": false,
+    "description": "The Theia browser backend exposes privileged terminal RPC services over WebSocket (/services/shell-terminal, /services/terminals/:id) without service-level authentication or authorization. WebSocket origin validation in @theia/core is fail-open: connections are accepted when the Origin header is missing or when no THEIA_HOSTS allowlist is configured (the default).",
+    "requiredAction": "Upgrade @theia/core to version 1.73.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10054"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-77132",
     "cveID": "CVE-2026-77132",
     "slug": "cve-2026-77132",
@@ -1223,114 +1327,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141532"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141536",
-    "cveID": "CVE-2026-141536",
-    "slug": "cve-2026-141536",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable URI#request_uri returns control characters unencoded with possible HTTP request splitting",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-93",
-    "ransomware": false,
-    "description": "Addressable::URI#request_uri returns the path and query as stored, including carriage returns, line feeds, other control characters and spaces. #request_uri was designed to be written into an HTTP request line, so a client that does that with a URI built from untrusted input could have the request line ended early and extra headers, or a second request, added after it.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qg8x-qm93-fw27"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141536"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141535",
-    "cveID": "CVE-2026-141535",
-    "slug": "cve-2026-141535",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable URI#hostname strips brackets from hosts that aren't IP literals",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "Addressable::URI.parse accepts a host in brackets even when the text inside isn't an IPv6 address or an IPvFuture literal, such as or #host keeps the brackets, but #hostname strips them, so code that checks host and connects to hostname checks one name and connects to another. Net::HTTP connects to hostname when given an Addressable URI.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c7j3-jq7p-v3pr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141535"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141537",
-    "cveID": "CVE-2026-141537",
-    "slug": "cve-2026-141537",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable URI normalization takes quadratic time on long runs of combining marks",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Normalizing a URI that contains a long run of combining marks takes time quadratic in the length of the run. A 16 kB path takes about 2 seconds of CPU time. The marks can also be pct-encoded, so a URI with only ASCII characters triggers it.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v6hg-69pc-4f3f"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141537"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141538",
-    "cveID": "CVE-2026-141538",
-    "slug": "cve-2026-141538",
-    "vendor": "RubyGems",
-    "product": "addressable",
-    "name": "Addressable URI userinfo setters store delimiters raw, so the serialized URI names a different host",
-    "dateAdded": "2026-12-01",
-    "dueDate": "",
-    "cvss": 4.8,
-    "severity": "Medium",
-    "cwe": "CWE-74",
-    "ransomware": false,
-    "description": "Addressable::URI#user=, #password=, #userinfo= and the matching Addressable::URI.new options store the value they are given without encoding or rejecting delimiters. A value containing /, ? or # ends the userinfo early when the URI is serialized, so #to_s names a different host than #host and #origin report.",
-    "requiredAction": "Upgrade addressable to version 2.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qrq6-rcpx-pmm6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141538"
       }
     ],
     "source": "GITHUB"
