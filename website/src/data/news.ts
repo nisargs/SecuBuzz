@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "windows-11-updates-trigger-boot-failures-e81c12c2",
+    "title": "Windows 11 Updates Trigger Boot Failures",
+    "summary": "Recent Windows 11 updates released since October 2026 trigger boot failures on PCs running outdated PxHlpa64.sys drivers. The flaw arises from an improper driver compatibility check, causing the boot loader to hang during initialization, and is not actively exploited. Microsoft has issued a patch to update PxHlpa64.sys and recommends applying the latest cumulative update to resolve the issue.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+    "publishedAt": "2026-12-03T07:25:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-11-updates-trigger-boot-failures",
+      "article-e81c12c2",
+      "e81c12c2",
+      "windows-11-updates-trigger-boot-failures-41bf3a"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107496-important-postgresql-odbc-securit-9ae1ec06",
+    "title": "RHSA-2026:107496: Important: postgresql-odbc security update",
+    "summary": "An update for postgresql-odbc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107496",
+    "publishedAt": "2026-12-03T07:25:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107496-important-postgresql-odbc-securit",
+      "article-9ae1ec06",
+      "9ae1ec06",
+      "rhsa-2026-107496-important-postgresql-odbc-securit-2ee3ac",
+      "rhsa-2026-107496-important-postgresql-odbc-security-update"
+    ]
+  },
+  {
+    "slug": "nsa-urges-post-quantum-migration-after-ai-findings-cb4dddea",
+    "title": "NSA Urges Post-Quantum Migration After AI Findings",
+    "summary": "The U.S. National Security Agency has directed National Security System owners and vendors to accelerate post-quantum cryptography migration after AI discoveries. Frontier AI companies disclosed findings threatening existing cryptographic systems, prompting the agency to label the development a significant threat. Security teams should evaluate cryptographic implementations, apply vendor-issued post-quantum updates, and adopt quantum-resistant algorithms to mitigate risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "publishedAt": "2026-12-03T07:03:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nsa-urges-post-quantum-migration-after-ai-findings",
+      "article-cb4dddea",
+      "cb4dddea",
+      "nsa-urges-post-quantum-migration-after-ai-findings-17309b"
+    ]
+  },
+  {
     "slug": "rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c",
     "title": "RHSA-2026:107459: Important: qt5-qt3d security update",
     "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -46,6 +101,42 @@ export const news: NewsBrief[] = [
       "8200d0e0",
       "rhsa-2026-107458-important-qt5-qt3d-security-updat-2ee3ac",
       "rhsa-2026-107458-important-qt5-qt3d-security-update"
+    ]
+  },
+  {
+    "slug": "top-10-ato-protection-solutions-2026-95021075",
+    "title": "Top 10 ATO Protection Solutions 2026",
+    "summary": "Account takeover remains the primary exit point for stolen-credential economies, funneling breach dumps and phishing harvests into login portals. Defending ATO requires eliminating credential stuffing at the edge, detecting anomalous session patterns, and balancing security with user experience. The 2026 list evaluates solutions on threat detection, friction minimization, and deployment ease, guiding organizations to layered ATO defenses.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-account-takeover-protection/",
+    "publishedAt": "2026-12-03T05:54:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-ato-protection-solutions-2026",
+      "article-95021075",
+      "95021075",
+      "top-10-ato-protection-solutions-2026-7086c5"
+    ]
+  },
+  {
+    "slug": "top-10-fraud-detection-software-2026-8ee3a7ad",
+    "title": "Top 10 Fraud Detection Software 2026",
+    "summary": "Fraud detection must prevent losses while retaining legitimate customers, a balance highlighted by the 2026 ranked list of top platforms. Platforms are scored on e-commerce chargeback detection, payments, fintech, identity fraud, and new-account abuse, emphasizing accuracy, speed, and integration. The list helps organizations choose solutions that blend robust analytics, low user friction, and seamless deployment to protect revenue.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-fraud-detection/",
+    "publishedAt": "2026-12-03T05:51:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-fraud-detection-software-2026",
+      "article-8ee3a7ad",
+      "8ee3a7ad",
+      "top-10-fraud-detection-software-2026-d00b75"
     ]
   },
   {
@@ -9398,101 +9489,6 @@ export const news: NewsBrief[] = [
       "26537b3c",
       "github-copilot-enhances-code-review-with-multiple-26dcd5",
       "github-copilot-enhances-code-review-with-multiple-ai-agents"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-postgresql-16-security-update-469e3d7b",
-    "title": "Red Hat Issues PostgreSQL 16 Security Update",
-    "summary": "Red Hat released a security update for PostgreSQL 16 on RHEL 8, addressing multiple vulnerabilities. The advisory does not list CVE IDs, but CVSS base scores indicate an Important impact, implying significant exploitation risk. Apply the latest PostgreSQL 16 package from RHSA-2026:105015 to mitigate the identified weaknesses in production environments.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105015",
-    "publishedAt": "2026-11-30T17:29:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-postgresql-16-security-update",
-      "article-469e3d7b",
-      "469e3d7b",
-      "red-hat-issues-postgresql-16-security-update-2ee2b3"
-    ]
-  },
-  {
-    "slug": "qt-xml-recursion-vulnerabilities-disclosed-3260be6f",
-    "title": "Qt XML Recursion Vulnerabilities Disclosed",
-    "summary": "Qt library contains three XML parsing flaws that let attackers trigger crashes through deeply nested elements, causing denial of service. The defects, CVE-2026-105925, CVE-2026-11573, and CVE-2026-19248, arise from insufficient recursion limits during XML document type definition handling, with no remote code execution. Ubuntu advises installing the latest Qt updates, which add recursion bounds checks, to prevent service disruption.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9223-1",
-    "publishedAt": "2026-11-30T17:19:56.000Z",
-    "cves": [
-      "CVE-2026-105925",
-      "CVE-2026-11573",
-      "CVE-2026-19248"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "qt-xml-recursion-vulnerabilities-disclosed",
-      "article-3260be6f",
-      "3260be6f",
-      "qt-xml-recursion-vulnerabilities-disclosed-7e6c98"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-openshift-4-21-44-security-update-34fa30e9",
-    "title": "Red Hat Issues OpenShift 4.21.44 Security Update",
-    "summary": "Red Hat released OpenShift Container Platform 4.21.44, which includes bug fixes and a security update for the 4.21 release. The advisory does not specify CVE identifiers, but CVSS base scores indicate an Important impact, suggesting potential for significant exploitation. Apply the latest OpenShift 4.21.44 packages and images from RHSA-2026:102911 to address the identified vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102911",
-    "publishedAt": "2026-11-30T17:18:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-openshift-4-21-44-security-update",
-      "article-34fa30e9",
-      "34fa30e9",
-      "red-hat-issues-openshift-4-21-44-security-update-2ee178"
-    ]
-  },
-  {
-    "slug": "openshift-5-0-3-releases-critical-bug-fix-update-263385ef",
-    "title": "OpenShift 5.0.3 Releases Critical Bug Fix Update",
-    "summary": "Red Hat released OpenShift Container Platform 5.0.3, addressing multiple bugs and adding security fixes for the 5.0 product line. Product Security rated the update as Critical, with CVSS base scores linked to individual CVE references, indicating high-severity vulnerabilities. Administrators should apply the 5.0.3 release immediately, ensuring all affected packages and images are updated to mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102895",
-    "publishedAt": "2026-11-30T17:12:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openshift-5-0-3-releases-critical-bug-fix-update",
-      "article-263385ef",
-      "263385ef",
-      "openshift-5-0-3-releases-critical-bug-fix-update-2ee175"
-    ]
-  },
-  {
-    "slug": "openshift-4-22-24-releases-bug-fixes-and-security-6788bd9e",
-    "title": "OpenShift 4.22.24 Releases Bug Fixes and Security Update",
-    "summary": "Red Hat OpenShift Container Platform 4.22.24 introduces bug fixes and a security update addressing multiple vulnerabilities in the platform. The update carries an Important security impact rating, with CVSS base scores linked to each CVE, indicating moderate to high severity. Administrators should apply the 4.22.24 release promptly, updating container images and packages to comply with vendor security recommendations.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103452",
-    "publishedAt": "2026-11-30T17:10:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openshift-4-22-24-releases-bug-fixes-and-security",
-      "article-6788bd9e",
-      "6788bd9e",
-      "openshift-4-22-24-releases-bug-fixes-and-security-2ee1da",
-      "openshift-4-22-24-releases-bug-fixes-and-security-update"
     ]
   }
 ];
