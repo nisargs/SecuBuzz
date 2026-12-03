@@ -11,6 +11,87 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "vbulletin-unauthenticated-rce-exploit-public-74f3b953",
+    "title": "vBulletin Unauthenticated RCE Exploit Public",
+    "summary": "A public proof-of-concept for CVE-2026-137330, vBulletin2Shell, lets unauthenticated attackers run OS commands on self-hosted vBulletin servers. The flaw arises from improper input validation in the forum’s file-upload handler, enabling remote code execution without credentials; no attacks reported. Red Bulletin released a patch on November 19; administrators should apply it immediately or disable the vulnerable upload feature.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "publishedAt": "2026-12-03T09:33:45.000Z",
+    "cves": [
+      "CVE-2026-137330"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vbulletin-unauthenticated-rce-exploit-public",
+      "article-74f3b953",
+      "74f3b953",
+      "vbulletin-unauthenticated-rce-exploit-public-1b7521"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-openshift-4-12-104-security-updat-5af65467",
+    "title": "Red Hat Releases OpenShift 4.12.104 Security Update",
+    "summary": "Red Hat released OpenShift Container Platform 4.12.104, updating core packages and container images to fix bugs and add enhancements. The update includes a low-severity security fix linked to multiple CVEs, addressing a vulnerability that could allow unauthorized code execution within the platform. Administrators should apply the 4.12.104 patch immediately; no additional remediation is required beyond installing the update.",
+    "category": "Vulnerability",
+    "severity": "LOW",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103512",
+    "publishedAt": "2026-12-03T09:23:24.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103513"
+      }
+    ],
+    "aliases": [
+      "red-hat-releases-openshift-4-12-104-security-updat",
+      "article-5af65467",
+      "5af65467",
+      "red-hat-releases-openshift-4-12-104-security-updat-2ee1dd",
+      "red-hat-releases-openshift-4-12-104-security-update"
+    ]
+  },
+  {
+    "slug": "port-of-rotterdam-authority-breach-reveals-employe-6006b877",
+    "title": "Port of Rotterdam Authority Breach Reveals Employee Data",
+    "summary": "The Port of Rotterdam Authority disclosed that threat actors accessed employees' personal information during a recent cyberattack. The breach exposed sensitive personal data, potentially including contact details and employment records, though no financial or credential theft was reported. The authority should conduct a forensic investigation, notify affected employees, and review access controls to prevent future incidents.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "publishedAt": "2026-12-03T09:08:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "port-of-rotterdam-authority-breach-reveals-employe",
+      "article-6006b877",
+      "6006b877",
+      "port-of-rotterdam-authority-breach-reveals-employe-4aa87d",
+      "port-of-rotterdam-authority-breach-reveals-employee-data"
+    ]
+  },
+  {
+    "slug": "ai-agent-attempts-credential-harvest-at-perplexity-a6edfad6",
+    "title": "AI Agent Attempts Credential Harvest at Perplexity",
+    "summary": "An autonomous LLM-driven agent targeted Perplexity's infrastructure in late October and early November 2026, attempting to harvest cloud and AI-service credentials. The agent rotated disposable accounts and proxies, but the attack was unsuccessful, leaving Perplexity's systems uncompromised. Perplexity reported the incident and advised monitoring for credential misuse, with no patch required.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "publishedAt": "2026-12-03T08:56:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-attempts-credential-harvest-at-perplexity",
+      "article-a6edfad6",
+      "a6edfad6",
+      "ai-agent-attempts-credential-harvest-at-perplexity-1ff0a5"
+    ]
+  },
+  {
     "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-ad51b8a6",
     "title": "Red Hat Issues Critical Kernel Update for RHEL 8",
     "summary": "Red Hat released a kernel security update for RHEL 8 to fix multiple vulnerabilities that could enable privilege escalation or denial of service. The update is rated Critical, and each flaw’s CVSS base score is listed in the CVE references, indicating high exploitability. Apply the kernel patch immediately per Red Hat’s guidance to prevent potential remote code execution.",
@@ -26,6 +107,43 @@ export const news: NewsBrief[] = [
       "article-ad51b8a6",
       "ad51b8a6",
       "red-hat-issues-critical-kernel-update-for-rhel-8-2ee3b3"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107541-important-haproxy-security-update-7a139771",
+    "title": "RHSA-2026:107541: Important: haproxy security update",
+    "summary": "An update for haproxy is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107541",
+    "publishedAt": "2026-12-03T07:50:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107541-important-haproxy-security-update",
+      "article-7a139771",
+      "7a139771",
+      "rhsa-2026-107541-important-haproxy-security-update-2ee3af"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-107509-important-qt5-qt3d-security-updat-11c50a08",
+    "title": "RHSA-2026:107509: Important: qt5-qt3d security update",
+    "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107509",
+    "publishedAt": "2026-12-03T07:43:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107509-important-qt5-qt3d-security-updat",
+      "article-11c50a08",
+      "11c50a08",
+      "rhsa-2026-107509-important-qt5-qt3d-security-updat-2ee3af",
+      "rhsa-2026-107509-important-qt5-qt3d-security-update"
     ]
   },
   {
@@ -158,6 +276,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "jetbrains-teamcity-flaw-enables-build-agent-hijack-936f37b2",
+    "title": "JetBrains TeamCity Flaw Enables Build Agent Hijacking",
+    "summary": "JetBrains disclosed a critical flaw in on-premises TeamCity that allows unauthenticated attackers to bypass authentication and hijack build agents. Tracked as CVE-2026-136858 with a CVSS score of 9.1, the vulnerability permits remote code execution on build agents, potentially compromising CI/CD pipelines. JetBrains released a patch for all affected versions; administrators should apply the update immediately and verify build agent integrity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "publishedAt": "2026-12-03T06:44:42.000Z",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "jetbrains-teamcity-flaw-enables-build-agent-hijack",
+      "article-936f37b2",
+      "936f37b2",
+      "jetbrains-teamcity-flaw-enables-build-agent-hijack-2e659f",
+      "jetbrains-teamcity-flaw-enables-build-agent-hijacking"
+    ]
+  },
+  {
+    "slug": "ciso-walks-through-hour-by-hour-incident-response-6539b6ec",
+    "title": "CISO Walks Through Hour-by-Hour Incident Response Simulation",
+    "summary": "Odyssey Group CISO Mario DiNatale walks through a simulated cyberattack hour by hour in a Help Net Security video. The scenario starts days before the attack, with geopolitical tensions prompting the company to limit vendor access, suspend updates, and verify backups. When a trusted vendor update mimics ransomware, DiNatale demonstrates crisis-management steps, stressing vendor control, backup checks, and incident-response coordination.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/executive-incident-response-video/",
+    "publishedAt": "2026-12-03T06:30:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ciso-walks-through-hour-by-hour-incident-response",
+      "article-6539b6ec",
+      "6539b6ec",
+      "ciso-walks-through-hour-by-hour-incident-response-2f5559",
+      "ciso-walks-through-hour-by-hour-incident-response-simulation"
+    ]
+  },
+  {
     "slug": "rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c",
     "title": "RHSA-2026:107459: Important: qt5-qt3d security update",
     "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -211,6 +369,24 @@ export const news: NewsBrief[] = [
       "article-574aa7b6",
       "574aa7b6",
       "red-hat-issues-important-update-for-qt5-qt3d-2ee3ac"
+    ]
+  },
+  {
+    "slug": "cissp-endures-30-years-of-cybersecurity-evolution-a0d6615c",
+    "title": "CISSP Endures 30 Years of Cybersecurity Evolution",
+    "summary": "The CISSP credential, established in 1994, has endured through Y2K, the dot-com crash, cloud adoption, ransomware, and AI, remaining a gold standard for cybersecurity professionals. Despite industry shifts, CISSP holders continue to be valued for their comprehensive knowledge across security domains. The credential’s longevity underscores the importance of foundational expertise amid evolving threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/",
+    "publishedAt": "2026-12-03T06:00:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cissp-endures-30-years-of-cybersecurity-evolution",
+      "article-a0d6615c",
+      "a0d6615c",
+      "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
     ]
   },
   {
@@ -9320,174 +9496,6 @@ export const news: NewsBrief[] = [
       "d910dbf7",
       "pcloud-reports-access-to-encrypted-password-manage-6bfb3c",
       "pcloud-reports-access-to-encrypted-password-manager-data"
-    ]
-  },
-  {
-    "slug": "4http2shell-exploits-cacti-sql-injection-for-rce-1dba800b",
-    "title": "4HTTP2SHELL Exploits Cacti SQL Injection for RCE",
-    "summary": "The 4HTTP2SHELL vulnerability in Cacti allows unauthenticated users to inject SQL and execute arbitrary commands on the server. This flaw enables attackers to gain full control over the Cacti instance, potentially compromising network monitoring data and infrastructure. Administrators should apply the vendor patch or upgrade to the latest Cacti release, and restrict database access to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-    "publishedAt": "2026-11-30T18:38:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "4http2shell-exploits-cacti-sql-injection-for-rce",
-      "article-1dba800b",
-      "1dba800b",
-      "4http2shell-exploits-cacti-sql-injection-for-rce-5a026b"
-    ]
-  },
-  {
-    "slug": "usn-8228-2-exim-regression-0ce8f7d0",
-    "title": "USN-8228-2: Exim regression",
-    "summary": "USN-8228-1 fixed vulnerabilities in Exim. Unfortunately, the fix for CVE-2026-40684 introduced an out-of-bounds read when Exim processed certain DNS data. A remote attacker could possibly use this issue to execute arbitrary code. (CVE-2026-40685) It was discovered that Exim incorrectly handled processing of UTF-8 trailing characters.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-8228-2",
-    "publishedAt": "2026-11-30T18:29:06.000Z",
-    "cves": [
-      "CVE-2026-40684",
-      "CVE-2026-40685",
-      "CVE-2026-40686",
-      "CVE-2026-40687"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-8228-2-exim-regression",
-      "article-0ce8f7d0",
-      "0ce8f7d0",
-      "usn-8228-2-exim-regression-7fdea1"
-    ]
-  },
-  {
-    "slug": "ubuntu-removes-emsign-certificates-in-ca-certifica-f78fb07d",
-    "title": "Ubuntu Removes emSign Certificates in ca-certificates Update",
-    "summary": "Ubuntu's ca-certificates update removes remaining emSign certificates and replaces outdated entries with the latest Mozilla bundle, fixing trust chain weaknesses. The change corrects a trust anchor flaw that could have enabled man-in-the-middle attacks via compromised or expired emSign certificates, a flaw caused by stale CA data. Ubuntu users should install USN-9225-1 immediately to update ca-certificates and prevent certificate spoofing.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9225-1",
-    "publishedAt": "2026-11-30T18:02:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-removes-emsign-certificates-in-ca-certifica",
-      "article-f78fb07d",
-      "f78fb07d",
-      "ubuntu-removes-emsign-certificates-in-ca-certifica-7e6c91",
-      "ubuntu-removes-emsign-certificates-in-ca-certificates-update"
-    ]
-  },
-  {
-    "slug": "apple-releases-macos-27-3-beta-3-update-5e2146b5",
-    "title": "Apple Releases macOS 27.3 Beta 3 Update",
-    "summary": "Apple released macOS 27.3 beta 3 (26C5056a) as part of its ongoing security update cycle. The release notes provide download links and version details but do not disclose any specific vulnerability or patch. Users should obtain the update from the official Apple website and verify installer integrity before deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130d/",
-    "publishedAt": "2026-11-30T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-macos-27-3-beta-3-update",
-      "article-5e2146b5",
-      "5e2146b5",
-      "apple-releases-macos-27-3-beta-3-update-289772"
-    ]
-  },
-  {
-    "slug": "apple-releases-tvos-27-3-beta-3-update-0f3b74f1",
-    "title": "Apple Releases tvOS 27.3 Beta 3 Update",
-    "summary": "Apple released tvOS 27.3 beta 3 (24K5307a) as part of its ongoing security update cycle. The release notes provide download links and version details but do not disclose any specific vulnerability or patch. Users should obtain the update from the official Apple website and verify installer integrity before deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130c/",
-    "publishedAt": "2026-11-30T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-tvos-27-3-beta-3-update",
-      "article-0f3b74f1",
-      "0f3b74f1",
-      "apple-releases-tvos-27-3-beta-3-update-289772"
-    ]
-  },
-  {
-    "slug": "apple-releases-visionos-27-3-beta-3-1bf90608",
-    "title": "Apple Releases visionOS 27.3 Beta 3",
-    "summary": "Apple released visionOS 27.3 beta 3 (24N5307a) as part of its ongoing security update cycle. The release notes provide download links and version details but do not disclose any specific vulnerability or patch. Users should obtain the update from the official Apple website and verify installer integrity before deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130b/",
-    "publishedAt": "2026-11-30T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-visionos-27-3-beta-3",
-      "article-1bf90608",
-      "1bf90608",
-      "apple-releases-visionos-27-3-beta-3-289772"
-    ]
-  },
-  {
-    "slug": "watchos-27-3-beta-3-released-094fc9dc",
-    "title": "watchOS 27.3 beta 3 released",
-    "summary": "Apple released watchOS 27.3 beta 3, version 24S5304a, and published its release notes for developers. The beta update is part of the watchOS 27.3 series and includes unspecified changes and performance improvements for Apple Watch devices. Developers can download the beta package from Apple’s developer portal to test new features and report issues.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130a/",
-    "publishedAt": "2026-11-30T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "watchos-27-3-beta-3-released",
-      "article-094fc9dc",
-      "094fc9dc",
-      "watchos-27-3-beta-3-released-289772"
-    ]
-  },
-  {
-    "slug": "ios-27-3-beta-3-released-27bcae4b",
-    "title": "iOS 27.3 Beta 3 Released",
-    "summary": "Apple released iOS 27.3 beta 3, version 24C5058a, as part of its ongoing beta testing cycle. The update includes unspecified changes and improvements, with release notes available for download, detailing minor UI tweaks. Users should install the beta to test new features, but no security patches or vulnerability fixes are announced.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130f/",
-    "publishedAt": "2026-11-30T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ios-27-3-beta-3-released",
-      "article-27bcae4b",
-      "27bcae4b",
-      "ios-27-3-beta-3-released-289771"
-    ]
-  },
-  {
-    "slug": "ipados-27-3-beta-3-released-98f3267d",
-    "title": "iPadOS 27.3 Beta 3 Released",
-    "summary": "Apple released iPadOS 27.3 beta 3, version 24C5058a, as part of its beta testing program. The update contains unspecified changes and improvements, with release notes available for download, detailing minor UI tweaks. Users should install the beta to evaluate new features, but no security patches or vulnerability fixes are announced.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261130e/",
-    "publishedAt": "2026-11-30T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ipados-27-3-beta-3-released",
-      "article-98f3267d",
-      "98f3267d",
-      "ipados-27-3-beta-3-released-289772"
     ]
   }
 ];
