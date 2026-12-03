@@ -11,6 +11,121 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "aba-takes-website-offline-amid-ai-powered-attack-e106fb06",
+    "title": "ABA Takes Website Offline Amid AI-Powered Attack",
+    "summary": "The American Bar Association has taken its website offline in response to an AI-powered malicious activity that disrupted services for over a week. The attack seems to use automated content tools to overwhelm the site, though the exact vector remains unclear. ABA recommends monitoring for similar attacks and ensuring web application firewalls are properly configured.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "publishedAt": "2026-12-03T21:39:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aba-takes-website-offline-amid-ai-powered-attack",
+      "article-e106fb06",
+      "e106fb06",
+      "aba-takes-website-offline-amid-ai-powered-attack-3684ca"
+    ]
+  },
+  {
+    "slug": "uk-bans-ransom-payments-requires-incident-reportin-0db6d06c",
+    "title": "UK Bans Ransom Payments, Requires Incident Reporting",
+    "summary": "The United Kingdom will become the first nation to test a ban on ransom payments as part of its new cybercrime strategy. The policy also mandates that organizations report ransomware incidents to authorities, aiming to reduce the incentive for attackers. Lawmakers argue the measure will deter extortion and encourage better security practices, though critics warn it may drive attacks underground.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+    "publishedAt": "2026-12-03T21:23:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-bans-ransom-payments-requires-incident-reportin",
+      "article-0db6d06c",
+      "0db6d06c",
+      "uk-bans-ransom-payments-requires-incident-reportin-1edba5",
+      "uk-bans-ransom-payments-requires-incident-reporting"
+    ]
+  },
+  {
+    "slug": "vbulletin-rce-enables-unauthenticated-command-exec-36fb054e",
+    "title": "vBulletin RCE Enables Unauthenticated Command Execution",
+    "summary": "A critical RCE flaw in vBulletin forum software lets unauthenticated attackers run PHP or OS commands via a single request. Identified as CVE-2026-137330, the flaw abuses improper input validation in request handling, enabling arbitrary code execution without authentication. Administrators should apply the vendor’s latest patch immediately and confirm the vulnerable endpoint is no longer reachable.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+    "publishedAt": "2026-12-03T21:04:26.000Z",
+    "cves": [
+      "CVE-2026-137330"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vbulletin-rce-enables-unauthenticated-command-exec",
+      "article-36fb054e",
+      "36fb054e",
+      "vbulletin-rce-enables-unauthenticated-command-exec-299d21",
+      "vbulletin-rce-enables-unauthenticated-command-execution"
+    ]
+  },
+  {
+    "slug": "1password-breach-originated-from-compromised-githu-d8c89e0c",
+    "title": "1Password Breach Originated From Compromised GitHub Account",
+    "summary": "1Password suffered a breach that traced back to a compromised GitHub account used to host the password manager’s source code. The incident exposed user credentials stored in the service, potentially affecting millions of customers worldwide. 1Password has issued a patch and urged users to change passwords and enable multi-factor authentication.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+    "publishedAt": "2026-12-03T20:50:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "1password-breach-originated-from-compromised-githu",
+      "article-d8c89e0c",
+      "d8c89e0c",
+      "1password-breach-originated-from-compromised-githu-16a3ed",
+      "1password-breach-originated-from-compromised-github-account"
+    ]
+  },
+  {
+    "slug": "libgphoto2-buffer-overflow-enables-potential-code-0565cf8b",
+    "title": "libgphoto2 Buffer Overflow Enables Potential Code Execution",
+    "summary": "A stack buffer overflow flaw in libgphoto2 allows a malicious camera or USB device to trigger denial of service or potential arbitrary code execution. The vulnerability arises from improper handling of Sierra protocol responses, leading to memory corruption during camera communication. Ubuntu recommends applying the latest libgphoto2 update or disabling camera access to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9476-1",
+    "publishedAt": "2026-12-03T20:47:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "libgphoto2-buffer-overflow-enables-potential-code",
+      "article-0565cf8b",
+      "0565cf8b",
+      "libgphoto2-buffer-overflow-enables-potential-code-7e4e18",
+      "libgphoto2-buffer-overflow-enables-potential-code-execution"
+    ]
+  },
+  {
+    "slug": "teamviewer-affected-by-multiple-vulnerabilities-ac-be1cd998",
+    "title": "TeamViewer Affected by Multiple Vulnerabilities Across Versions",
+    "summary": "TeamViewer disclosed vulnerabilities in Full Client, Full Host, Portable, and ITbrain_Backup_Service across Windows, Linux, macOS, and older Windows 7/8 versions. Affected releases precede 15.84 for most products and 26.11.1 for ITbrain_Backup_Service, potentially enabling remote code execution or privilege escalation. Apply the latest TeamViewer updates or upgrade to supported versions to mitigate the risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
+    "publishedAt": "2026-12-03T20:20:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "teamviewer-affected-by-multiple-vulnerabilities-ac",
+      "article-be1cd998",
+      "be1cd998",
+      "teamviewer-affected-by-multiple-vulnerabilities-ac-64a44b",
+      "teamviewer-affected-by-multiple-vulnerabilities-across-versi"
+    ]
+  },
+  {
     "slug": "meta-fails-to-block-scam-ads-on-instagram-facebook-03530a6b",
     "title": "Meta Fails to Block Scam Ads on Instagram, Facebook",
     "summary": "European regulators determined that Meta repeatedly failed to shield Instagram and Facebook users from scam advertisements. The assessment indicates that Meta’s ad moderation policies and automated detection systems were insufficient, allowing deceptive campaigns to reach millions of users. Meta has pledged to enhance ad verification and improve user reporting tools, but no immediate remediation steps are publicly disclosed.",
@@ -44,6 +159,25 @@ export const news: NewsBrief[] = [
       "article-4c005442",
       "4c005442",
       "fortra-security-advisory-av26-1228-1ee3be"
+    ]
+  },
+  {
+    "slug": "wiz-releases-tooling-for-post-quantum-cryptography-40b52e4d",
+    "title": "Wiz Releases Tooling for Post-Quantum Cryptography Migration",
+    "summary": "Wiz released Wiz for PQC Readiness to assist organizations with post-quantum cryptography migration strategies across cloud environments. The solution provides continuous Cryptographic Bill of Materials inventory capabilities alongside Security Graph risk prioritization to identify vulnerable cryptographic assets. Security teams can implement automated guardrails to enforce post-quantum migration standards across enterprise infrastructure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility",
+    "publishedAt": "2026-12-03T20:09:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-releases-tooling-for-post-quantum-cryptography",
+      "article-40b52e4d",
+      "40b52e4d",
+      "wiz-releases-tooling-for-post-quantum-cryptography-69c76e",
+      "wiz-releases-tooling-for-post-quantum-cryptography-migration"
     ]
   },
   {
@@ -594,6 +728,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-365-copilot-zero-click-flaws-exfiltrate-e2067b9c",
+    "title": "Microsoft 365 Copilot Zero-Click Flaws Exfiltrate Data",
+    "summary": "Microsoft patched three zero-click vulnerabilities in 365 Copilot that could let attackers exfiltrate confidential data without email opening. The flaws, identified by Cato AI Labs as ReLeak, enabled Copilot to retrieve messages, execute embedded instructions, and transmit sensitive information to external servers. Microsoft recommends applying the latest Copilot updates and reviewing security settings to prevent unauthorized data access.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/",
+    "publishedAt": "2026-12-03T15:32:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-365-copilot-zero-click-flaws-exfiltrate",
+      "article-e2067b9c",
+      "e2067b9c",
+      "microsoft-365-copilot-zero-click-flaws-exfiltrate-108b4d",
+      "microsoft-365-copilot-zero-click-flaws-exfiltrate-data"
+    ]
+  },
+  {
     "slug": "wiz-aidr-enhances-ai-estate-runtime-detection-fef3e32a",
     "title": "Wiz AIDR Enhances AI Estate Runtime Detection",
     "summary": "Wiz Research launched Wiz AIDR, a monitoring tool that detects manipulated and rogue AI agents across cloud, SaaS, and agentic endpoints. The tool traces agent activity, providing visibility into compromised resources and enabling rapid investigation before attackers pivot or exfiltrate data. Teams should deploy Wiz AIDR, integrate it with observability stacks, and configure automated response playbooks to mitigate agentic threats.",
@@ -627,6 +780,25 @@ export const news: NewsBrief[] = [
       "article-ce46c44a",
       "ce46c44a",
       "eu-warns-meta-of-dsa-breach-over-scam-ads-13d667"
+    ]
+  },
+  {
+    "slug": "uk-cyber-agency-advises-on-encryption-algorithmic-08ed31e6",
+    "title": "UK Cyber Agency Advises on Encryption Algorithmic Threat",
+    "summary": "The UK National Cyber Security Centre announced a novel threat targeting encryption algorithms currently deployed across active infrastructure. This confirmed threat operates independently from recent theoretical next-generation cryptographic attack vectors published by researchers at Anthropic. Security teams must monitor NCSC technical advisories and review active algorithm deployments to evaluate prospective exposure.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/uk-cryptography-cyber-encryption",
+    "publishedAt": "2026-12-03T15:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-cyber-agency-advises-on-encryption-algorithmic",
+      "article-08ed31e6",
+      "08ed31e6",
+      "uk-cyber-agency-advises-on-encryption-algorithmic-c13c7b",
+      "uk-cyber-agency-advises-on-encryption-algorithmic-threat"
     ]
   },
   {
@@ -1226,6 +1398,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "uk-government-discloses-secret-technical-capabilit-94b1e508",
+    "title": "UK Government Discloses Secret Technical Capability Notice to Apple",
+    "summary": "The UK Investigatory Powers Tribunal ruled that the government must disclose secret orders issued to Apple under the Investigatory Powers Act 2016. The statutory Technical Capability Notice under Section 253 mandates technology providers to modify platform services to facilitate legal interception capabilities. Security administrators and privacy officers should review statutory compliance obligations governing technology services operating within the UK jurisdiction.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+    "publishedAt": "2026-12-03T12:07:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-government-discloses-secret-technical-capabilit",
+      "article-94b1e508",
+      "94b1e508",
+      "uk-government-discloses-secret-technical-capabilit-75c20b",
+      "uk-government-discloses-secret-technical-capability-notice-t"
+    ]
+  },
+  {
     "slug": "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-ff0f7c87",
     "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
     "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they connected to shared networks.",
@@ -1278,6 +1469,26 @@ export const news: NewsBrief[] = [
       "article-f31ed0c6",
       "f31ed0c6",
       "accenture-limits-inc-ransomware-data-theft-claim-c7e16d"
+    ]
+  },
+  {
+    "slug": "cisa-adds-acronis-backup-exploit-to-kev-catalog-b2feb910",
+    "title": "CISA Adds Acronis Backup Exploit to KEV Catalog",
+    "summary": "CISA added CVE-2026-87887, an incorrect authorization flaw in Acronis Backup, to its KEV catalog after confirming active exploitation. The flaw lets attackers bypass authentication, granting full control over backup assets, and has been used in attacks against federal agencies. CISA urges immediate patching of affected Acronis Backup versions and prioritization of remediation under Binding Operational Directive 26-04.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-acronis-backup-exploit-to-kev-catalog",
+      "article-b2feb910",
+      "b2feb910",
+      "cisa-adds-acronis-backup-exploit-to-kev-catalog-4c334f"
     ]
   },
   {
@@ -1445,6 +1656,25 @@ export const news: NewsBrief[] = [
       "b99f8b67",
       "talos-reconstructs-uat-10147-attack-on-vietnamese-294e41",
       "talos-reconstructs-uat-10147-attack-on-vietnamese-server"
+    ]
+  },
+  {
+    "slug": "hpe-patches-hardcoded-credentials-flaw-in-manageme-b18fff7e",
+    "title": "HPE Patches Hardcoded Credentials Flaw in Management Platform",
+    "summary": "Hewlett Packard Enterprise released patches for critical vulnerabilities in its HPE Central On-Premises management platform. The underlying flaws involve hardcoded credentials that permit unauthenticated remote attackers to gain SSH access and modify sensitive system information. Administrators must immediately apply the official HPE software patches to secure affected management platforms against unauthorized remote exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+    "publishedAt": "2026-12-03T10:54:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hpe-patches-hardcoded-credentials-flaw-in-manageme",
+      "article-b18fff7e",
+      "b18fff7e",
+      "hpe-patches-hardcoded-credentials-flaw-in-manageme-2b4650",
+      "hpe-patches-hardcoded-credentials-flaw-in-management-platfor"
     ]
   },
   {
@@ -9279,239 +9509,6 @@ export const news: NewsBrief[] = [
       "2c7030b0",
       "rhsa-2026-104711-important-fence-agents-security-u-2ee259",
       "rhsa-2026-104711-important-fence-agents-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104780-important-fence-agents-security-u-c37c71f8",
-    "title": "RHSA-2026:104780: Important: fence-agents security update",
-    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104780",
-    "publishedAt": "2026-12-01T06:39:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104780-important-fence-agents-security-u",
-      "article-c37c71f8",
-      "c37c71f8",
-      "rhsa-2026-104780-important-fence-agents-security-u-2ee25a",
-      "rhsa-2026-104780-important-fence-agents-security-update"
-    ]
-  },
-  {
-    "slug": "ai-agent-exploits-leaked-github-secret-in-minutes-4623658b",
-    "title": "AI Agent Exploits Leaked GitHub Secret in Minutes",
-    "summary": "Microsoft disclosed an intrusion in which an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault, according to Microsoft Threat Intelligence.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
-    "publishedAt": "2026-12-01T06:30:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-exploits-leaked-github-secret-in-minutes",
-      "article-4623658b",
-      "4623658b",
-      "ai-agent-exploits-leaked-github-secret-in-minutes-19f7b3"
-    ]
-  },
-  {
-    "slug": "canada-s-export-permit-system-breached-in-ai-assis-f637c29b",
-    "title": "Canada’s Export Permit System Breached in AI-Assisted Attack",
-    "summary": "Hackers accessed Canada’s New Export Controls Online (NEXCOL) system, breaching the export permit database during a suspected AI-assisted attack. The intrusion, detected amid weeks of unauthorized activity on federal networks, indicates attackers leveraged automated tools to compromise authentication mechanisms. Global Affairs Canada removed NEXCOL from service, applied security patches, and restored the platform after a thorough forensic review.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "publishedAt": "2026-12-01T06:26:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "canada-s-export-permit-system-breached-in-ai-assis",
-      "article-f637c29b",
-      "f637c29b",
-      "canada-s-export-permit-system-breached-in-ai-assis-795f64",
-      "canada-s-export-permit-system-breached-in-ai-assisted-attack"
-    ]
-  },
-  {
-    "slug": "wp-rocket-plugin-exploited-for-unauthenticated-rce-029f8586",
-    "title": "WP Rocket Plugin Exploited for Unauthenticated RCE",
-    "summary": "Threat actors are actively exploiting a critical flaw in the WP Rocket caching plugin for WordPress, enabling unauthenticated remote code execution. The vulnerability, CVE-2026-125812, scores 9.8 on CVSS and affects all plugin versions before 3.24.2, allowing attackers to run arbitrary code. WP Rocket released version 3.24.2 on November 19, 2026; administrators must upgrade immediately to eliminate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-    "publishedAt": "2026-12-01T06:20:22.000Z",
-    "cves": [
-      "CVE-2026-125812"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "wp-rocket-plugin-exploited-for-unauthenticated-rce",
-      "article-029f8586",
-      "029f8586",
-      "wp-rocket-plugin-exploited-for-unauthenticated-rce-22d498"
-    ]
-  },
-  {
-    "slug": "attacks-in-2026-left-no-damage-0f460102",
-    "title": "Attacks in 2026 left no damage",
-    "summary": "In 2026, numerous application attacks, such as SQL injection and buffer overflows, were observed but did not cause system failures. The lack of observable impact highlights that many exploits fail silently, leaving performance degradations like increased error rates and latency spikes. Security teams should focus on observability metrics to detect silent failures and implement defensive controls before attacks can succeed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/sweet-security-application-security-threats/",
-    "publishedAt": "2026-12-01T06:00:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "attacks-in-2026-left-no-damage",
-      "article-0f460102",
-      "0f460102",
-      "attacks-in-2026-left-no-damage-54b172"
-    ]
-  },
-  {
-    "slug": "agents-of-chaos-challenge-highlights-winners-and-l-ea3c9aed",
-    "title": "Agents of Chaos Challenge Highlights Winners and Lessons",
-    "summary": "The Agents of Chaos Challenge concluded with a showcase of participants who successfully navigated complex adversarial scenarios. Insights revealed common attack vectors and defensive tactics, emphasizing the importance of rapid threat detection and response. Security teams can apply these lessons by refining playbooks and conducting regular red-team exercises to improve resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "agents-of-chaos-challenge-highlights-winners-and-l",
-      "article-ea3c9aed",
-      "ea3c9aed",
-      "agents-of-chaos-challenge-highlights-winners-and-l-7bdd58",
-      "agents-of-chaos-challenge-highlights-winners-and-lessons"
-    ]
-  },
-  {
-    "slug": "crowdstrike-explains-session-token-theft-preventio-fb022470",
-    "title": "CrowdStrike Explains Session Token Theft Prevention",
-    "summary": "CrowdStrike details how attackers hijack session tokens to impersonate users and gain unauthorized access. The technique relies on intercepting authentication cookies or exploiting insecure token storage, enabling credential-less lateral movement. The company recommends implementing token binding, short lifetimes, and monitoring for anomalous session activity in production to mitigate the threat.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-explains-session-token-theft-preventio",
-      "article-fb022470",
-      "fb022470",
-      "crowdstrike-explains-session-token-theft-preventio-2ff64e",
-      "crowdstrike-explains-session-token-theft-prevention"
-    ]
-  },
-  {
-    "slug": "crowdstrike-secures-ai-agents-and-aws-workloads-380b9d7b",
-    "title": "CrowdStrike Secures AI Agents and AWS Workloads",
-    "summary": "CrowdStrike announced a security enhancement for its AI agents and the associated AWS workloads on December 1, 2026. The update implements additional authentication controls and monitoring to protect the agents from unauthorized access and potential exploitation. Security teams should apply the new configuration settings and verify that AWS IAM roles are correctly scoped to limit agent privileges.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-secures-ai-agents-and-aws-workloads",
-      "article-380b9d7b",
-      "380b9d7b",
-      "crowdstrike-secures-ai-agents-and-aws-workloads-445176"
-    ]
-  },
-  {
-    "slug": "autodesk-fusion-enables-remote-code-execution-5000a07d",
-    "title": "Autodesk Fusion Enables Remote Code Execution",
-    "summary": "A heap-based buffer overflow in Autodesk Fusion’s F3D file parser allows remote attackers to execute arbitrary code on affected installations. The flaw, identified as CVE-2026-88913, requires user interaction-opening a malicious file or visiting a compromised page-and carries a CVSS score of 7.8, indicating high severity. Affected users should apply Autodesk’s security update when released to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1161/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-88913"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "autodesk-fusion-enables-remote-code-execution",
-      "article-5000a07d",
-      "5000a07d",
-      "autodesk-fusion-enables-remote-code-execution-77f3c3"
-    ]
-  },
-  {
-    "slug": "autodesk-fusion-vulnerability-allows-remote-code-e-9ef925e0",
-    "title": "Autodesk Fusion Vulnerability Allows Remote Code Execution",
-    "summary": "A heap-based buffer overflow in Autodesk Fusion’s F3D file parser allows remote attackers to execute arbitrary code on affected installations. The flaw, identified as CVE-2026-88911, requires user interaction-opening a malicious file or visiting a compromised page-and carries a CVSS score of 7.8, indicating high severity. Affected users should apply Autodesk’s security update when released to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1160/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-88911"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "autodesk-fusion-vulnerability-allows-remote-code-e",
-      "article-9ef925e0",
-      "9ef925e0",
-      "autodesk-fusion-vulnerability-allows-remote-code-e-77f3c3",
-      "autodesk-fusion-vulnerability-allows-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "zdi-26-1167-apache-pinot-ingestfromuri-exposed-dan-6194a725",
-    "title": "ZDI-26-1167: Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-134858.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1167/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-134858"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1167-apache-pinot-ingestfromuri-exposed-dan",
-      "article-6194a725",
-      "6194a725",
-      "zdi-26-1167-apache-pinot-ingestfromuri-exposed-dan-77f3c3",
-      "zdi-26-1167-apache-pinot-ingestfromuri-exposed-dangerous-met"
-    ]
-  },
-  {
-    "slug": "zdi-26-1166-oracle-autonomous-ai-database-apex-fin-01491743",
-    "title": "ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-114849.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1166/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-114849"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1166-oracle-autonomous-ai-database-apex-fin",
-      "article-01491743",
-      "01491743",
-      "zdi-26-1166-oracle-autonomous-ai-database-apex-fin-77f3c3",
-      "zdi-26-1166-oracle-autonomous-ai-database-apex-find-item-by-"
     ]
   }
 ];

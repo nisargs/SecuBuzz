@@ -27,6 +27,79 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "GHSA-6ppq-9x26-5r92",
+    "cveID": "GHSA-6ppq-9x26-5r92",
+    "slug": "ghsa-6ppq-9x26-5r92",
+    "vendor": "Go",
+    "product": "ots · Luzifer",
+    "name": "OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "OTS allows clients to override the configured secret expiry through the expire query parameter on the secret creation endpoint. When a server is configured with a positive SECRET_EXPIRY value, sending expire=0 bypasses the configured maximum TTL and creates a secret without an expiration time.",
+    "requiredAction": "Upgrade ots · Luzifer to version 1.21.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6ppq-9x26-5r92"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-92r4-rpw3-7cwm",
+    "cveID": "GHSA-92r4-rpw3-7cwm",
+    "slug": "ghsa-92r4-rpw3-7cwm",
+    "vendor": "Go",
+    "product": "ots · Luzifer",
+    "name": "OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-367",
+    "ransomware": false,
+    "description": "The Redis storage backend performs secret retrieval and deletion as two separate operations (GET followed by DEL). Under highly concurrent access to the same secret ID, more than one request may read the secret before it is deleted. This can violate the intended one-time-read property for Redis-backed deployments.",
+    "requiredAction": "Upgrade ots · Luzifer to version 1.21.8 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-92r4-rpw3-7cwm"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142644",
+    "cveID": "CVE-2026-142644",
+    "slug": "cve-2026-142644",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-1333",
+    "ransomware": false,
+    "description": "The decimal validation rule counts decimal places with a regular expression that backtracks quadratically on certain input. A very long run of digits followed by an exponent (for example, a value ending in e5) passes the rule's is_numeric() check and then forces excessive regex backtracking before the match fails.",
+    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h84h-g58v-xg2h"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142644"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-142649",
     "cveID": "CVE-2026-142649",
     "slug": "cve-2026-142649",
@@ -1283,87 +1356,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-vf52-ppm4-c35w"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-142550",
-    "cveID": "CVE-2026-142550",
-    "slug": "cve-2026-142550",
-    "vendor": "Swift",
-    "product": "jwt-kit · vapor",
-    "name": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-681",
-    "ransomware": false,
-    "description": "JWTKit can crash while parsing a JWT header containing an extremely large integer value. When decoding header fields, the library parses JSON numbers as Double and converts integral values to Int without checking whether the value fits into the valid Int range. A header containing a value such as 1e300 causes a Swift runtime trap.",
-    "requiredAction": "Upgrade jwt-kit · vapor to version 5.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hfm2-66rr-3mcf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142550"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-142549",
-    "cveID": "CVE-2026-142549",
-    "slug": "cve-2026-142549",
-    "vendor": "Swift",
-    "product": "jwt-kit · vapor",
-    "name": "JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 4.9,
-    "severity": "Medium",
-    "cwe": "CWE-345",
-    "ransomware": false,
-    "description": "X5CVerifier.verifyJWS() decodes ValidationTimePayload.signedDate before verifying the JWS signature and uses it as fixedExpiryValidationTime during X.509 certificate validation. Since signedDate originates from an unauthenticated payload, an attacker can backdate certificate validation and bypass certificate expiration if they possess the private key of an expired, previously trusted certificate.",
-    "requiredAction": "Upgrade jwt-kit · vapor to version 5.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pfgx-7g34-46fm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142549"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-142551",
-    "cveID": "CVE-2026-142551",
-    "slug": "cve-2026-142551",
-    "vendor": "Swift",
-    "product": "jwt-kit · vapor",
-    "name": "JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass",
-    "dateAdded": "2026-12-02",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-287",
-    "ransomware": false,
-    "description": "AppleIdentityToken, GoogleIdentityToken, and MicrosoftIdentityToken validate a signed ID token's issuer and expiry, but do not validate that the aud claim is intended for the current application. This allows cross-client ID token reuse when an application relies on JWTKit's built-in vendor token verification as complete authentication.",
-    "requiredAction": "Upgrade jwt-kit · vapor to version 5.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gxx9-vxm7-hgrq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142551"
       }
     ],
     "source": "GITHUB"
