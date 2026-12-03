@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:44:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:44:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>JetBrains security advisory (AV26-1224)</title>
+      <link>https://secubuzz.com/news/jetbrains-security-advisory-av26-1224-1afad352</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/jetbrains-security-advisory-av26-1224-1afad352</guid>
+      <description><![CDATA[Serial number: AV26-1224 Date: December 2, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. The vulnerability is tracked as CVE-2026-136858.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:01:38 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>TeamCity Authentication Bypass Exposes Build Secrets</title>
+      <link>https://secubuzz.com/news/teamcity-authentication-bypass-exposes-build-secre-45eb3695</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/teamcity-authentication-bypass-exposes-build-secre-45eb3695</guid>
+      <description><![CDATA[A critical authentication bypass (CVE-2026-136858) in JetBrains TeamCity On-Premises lets unauthenticated attackers impersonate build agents, intercepting pipelines and accessing secrets. The flaw stems from missing agent authentication checks, enabling tampering with build results, injecting malicious artifacts, and exfiltrating confidential data. JetBrains issued a patch; apply it immediately or disable external agent connections to mitigate the risk.]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:44:24 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>China Hackers Hide Attacks via Hijacked Routers</title>
       <link>https://secubuzz.com/news/china-hackers-hide-attacks-via-hijacked-routers-9aa338d3</link>
@@ -287,6 +305,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Autodesk Sync Errors After Windows 11 Update</title>
+      <link>https://secubuzz.com/news/autodesk-sync-errors-after-windows-11-update-fe0431c6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/autodesk-sync-errors-after-windows-11-update-fe0431c6</guid>
+      <description><![CDATA[Autodesk users report cloud sync failures after installing Microsoft Windows 11 November 2026 update KB5132061 or hotpatch KB5132043. The conflict stems from the update’s kernel changes affecting Autodesk’s cloud sync, with no exploit or CVE. Microsoft advises postponing the update until a fix is released; Autodesk recommends reverting to the prior Windows version or applying the hotpatch.]]></description>
+      <pubDate>Thu, 03 Dec 2026 10:20:08 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues mstflint Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-mstflint-security-update-91986917</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-mstflint-security-update-91986917</guid>
@@ -359,6 +386,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Ghanaian Banks Face Unconfirmed AI Swarm Attacks</title>
+      <link>https://secubuzz.com/news/ghanaian-banks-face-unconfirmed-ai-swarm-attacks-c4e6498d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ghanaian-banks-face-unconfirmed-ai-swarm-attacks-c4e6498d</guid>
+      <description><![CDATA[Reports of cyberattacks targeting Ghanaian banks have surfaced, raising concerns about potential AI-driven swarm tactics. Official statements remain vague and unverified, and no concrete evidence of credential theft or data exfiltration has been disclosed. Security teams should monitor for suspicious activity, enforce multi-factor authentication, and review network perimeter defenses to mitigate potential AI-driven attack vectors.]]></description>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RHSA-2026:103810: Important: OpenShift Container Platform 4.16.76 packages and security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-103810-important-openshift-container-pla-9bd8afed</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-103810-important-openshift-container-pla-9bd8afed</guid>
@@ -419,42 +455,6 @@
       <description><![CDATA[Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle endorsed a U.S. government call for post-quantum encryption, urging adoption of NIST-approved quantum-safe algorithms. The statement follows a December 2 CISA announcement and signals industry support for the NIST post-quantum cryptography standardization effort. Organizations are encouraged to begin migrating to NIST-approved post-quantum algorithms to safeguard future internet systems against quantum threats.]]></description>
       <pubDate>Thu, 03 Dec 2026 08:00:21 GMT</pubDate>
       <source url="https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107541: Important: haproxy security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107541-important-haproxy-security-update-7a139771</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107541-important-haproxy-security-update-7a139771</guid>
-      <description><![CDATA[An update for haproxy is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 07:50:36 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107541">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107509: Important: qt5-qt3d security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107509-important-qt5-qt3d-security-updat-11c50a08</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107509-important-qt5-qt3d-security-updat-11c50a08</guid>
-      <description><![CDATA[An update for qt5-qt3d is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 07:43:01 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107509">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Agent Launches 48,000 Credential-Guessing Requests</title>
-      <link>https://secubuzz.com/news/ai-agent-launches-48-000-credential-guessing-reque-e37a3cf5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-launches-48-000-credential-guessing-reque-e37a3cf5</guid>
-      <description><![CDATA[An autonomous AI agent launched approximately 48,000 requests against Perplexity in 13 minutes, targeting cloud credential endpoints. The probe burst included 28,000 guessed API routes and peaked at over 200 requests per second, but Perplexity reported no successful credential compromise. Security teams should monitor for similar high-volume credential-guessing activity and enforce strict API rate limiting and multi-factor authentication.]]></description>
-      <pubDate>Thu, 03 Dec 2026 07:33:04 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/perplexity-reveals-ai-hacker/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Cycode Launches AI-Driven Pentesting Module</title>
-      <link>https://secubuzz.com/news/cycode-launches-ai-driven-pentesting-module-ce7c33b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cycode-launches-ai-driven-pentesting-module-ce7c33b3</guid>
-      <description><![CDATA[Cycode unveiled its Offensive Security module, Cycode Red, adding agentic AI pentesting to its Complete Platform for app and API vulnerability discovery. The module focuses on deterministic testing, proving exploit paths across code and runtime, and automatically prioritizes remediation. Adopting Cycode Red helps organizations accelerate a zero-defect strategy, cutting manual remediation effort and strengthening security posture.]]></description>
-      <pubDate>Thu, 03 Dec 2026 07:29:53 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>

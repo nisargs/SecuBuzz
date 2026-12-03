@@ -11,6 +11,47 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "jetbrains-security-advisory-av26-1224-1afad352",
+    "title": "JetBrains security advisory (AV26-1224)",
+    "summary": "Serial number: AV26-1224 Date: December 2, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. The vulnerability is tracked as CVE-2026-136858.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
+    "publishedAt": "2026-12-03T15:01:38.000Z",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "jetbrains-security-advisory-av26-1224",
+      "article-1afad352",
+      "1afad352",
+      "jetbrains-security-advisory-av26-1224-531898"
+    ]
+  },
+  {
+    "slug": "teamcity-authentication-bypass-exposes-build-secre-45eb3695",
+    "title": "TeamCity Authentication Bypass Exposes Build Secrets",
+    "summary": "A critical authentication bypass (CVE-2026-136858) in JetBrains TeamCity On-Premises lets unauthenticated attackers impersonate build agents, intercepting pipelines and accessing secrets. The flaw stems from missing agent authentication checks, enabling tampering with build results, injecting malicious artifacts, and exfiltrating confidential data. JetBrains issued a patch; apply it immediately or disable external agent connections to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+    "publishedAt": "2026-12-03T14:44:24.000Z",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "teamcity-authentication-bypass-exposes-build-secre",
+      "article-45eb3695",
+      "45eb3695",
+      "teamcity-authentication-bypass-exposes-build-secre-64aa37",
+      "teamcity-authentication-bypass-exposes-build-secrets"
+    ]
+  },
+  {
     "slug": "china-hackers-hide-attacks-via-hijacked-routers-9aa338d3",
     "title": "China Hackers Hide Attacks via Hijacked Routers",
     "summary": "China-linked threat actors use hijacked routers and proxy servers to obscure attack origins, complicating attribution. The ConfettiMagic study shows traffic routed through compromised devices before reaching targets, masking command and control nodes. Defenders should actively monitor anomalous traffic, block known malicious IPs, and segment networks to limit lateral movement comprehensively.",
@@ -601,6 +642,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "autodesk-sync-errors-after-windows-11-update-fe0431c6",
+    "title": "Autodesk Sync Errors After Windows 11 Update",
+    "summary": "Autodesk users report cloud sync failures after installing Microsoft Windows 11 November 2026 update KB5132061 or hotpatch KB5132043. The conflict stems from the update’s kernel changes affecting Autodesk’s cloud sync, with no exploit or CVE. Microsoft advises postponing the update until a fix is released; Autodesk recommends reverting to the prior Windows version or applying the hotpatch.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "publishedAt": "2026-12-03T10:20:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "autodesk-sync-errors-after-windows-11-update",
+      "article-fe0431c6",
+      "fe0431c6",
+      "autodesk-sync-errors-after-windows-11-update-4b0561"
+    ]
+  },
+  {
     "slug": "red-hat-issues-mstflint-security-update-91986917",
     "title": "Red Hat Issues mstflint Security Update",
     "summary": "Red Hat released an important security update for mstflint on RHEL 9. The update fixes multiple vulnerabilities listed via CVE links, with CVSS scores indicating high risk, though specific CVE IDs are not named. Apply the mstflint update through the package manager to protect systems from the identified vulnerabilities today.",
@@ -753,6 +812,24 @@ export const news: NewsBrief[] = [
       "6006b877",
       "port-of-rotterdam-authority-breach-reveals-employe-4aa87d",
       "port-of-rotterdam-authority-breach-reveals-employee-data"
+    ]
+  },
+  {
+    "slug": "ghanaian-banks-face-unconfirmed-ai-swarm-attacks-c4e6498d",
+    "title": "Ghanaian Banks Face Unconfirmed AI Swarm Attacks",
+    "summary": "Reports of cyberattacks targeting Ghanaian banks have surfaced, raising concerns about potential AI-driven swarm tactics. Official statements remain vague and unverified, and no concrete evidence of credential theft or data exfiltration has been disclosed. Security teams should monitor for suspicious activity, enforce multi-factor authentication, and review network perimeter defenses to mitigate potential AI-driven attack vectors.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+    "publishedAt": "2026-12-03T09:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ghanaian-banks-face-unconfirmed-ai-swarm-attacks",
+      "article-c4e6498d",
+      "c4e6498d",
+      "ghanaian-banks-face-unconfirmed-ai-swarm-attacks-668d74"
     ]
   },
   {
@@ -1163,6 +1240,90 @@ export const news: NewsBrief[] = [
       "article-a0d6615c",
       "a0d6615c",
       "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
+    ]
+  },
+  {
+    "slug": "apple-macos-usd-integer-overflow-enables-remote-co-696d8fd5",
+    "title": "Apple macOS USD Integer Overflow Enables Remote Code Execution",
+    "summary": "Apple macOS USD library integer overflow (CVE-2026-113953) permits remote attackers to execute arbitrary code on affected systems. The vulnerability requires interaction with the USD library, and its CVSS score of 7.8 indicates high-severity exploitation potential. Apple has released a patch; users should update macOS to the latest version to remediate the flaw.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1172/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-113953"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apple-macos-usd-integer-overflow-enables-remote-co",
+      "article-696d8fd5",
+      "696d8fd5",
+      "apple-macos-usd-integer-overflow-enables-remote-co-77f3c7",
+      "apple-macos-usd-integer-overflow-enables-remote-code-executi"
+    ]
+  },
+  {
+    "slug": "aomei-cyber-backup-sql-injection-bypasses-authenti-dc98c617",
+    "title": "AOMEI Cyber Backup SQL Injection Bypasses Authentication",
+    "summary": "AOMEI Cyber Backup suffers a username SQL injection (CVE-2026-131826) that bypasses authentication on affected installations. The flaw allows attackers to gain unauthorized access without credentials, with a CVSS score of 8.6 indicating high risk. AOMEI has issued a patch; administrators should apply it immediately to prevent credential-less exploitation and protect data.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1171/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-131826"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aomei-cyber-backup-sql-injection-bypasses-authenti",
+      "article-dc98c617",
+      "dc98c617",
+      "aomei-cyber-backup-sql-injection-bypasses-authenti-77f3c6",
+      "aomei-cyber-backup-sql-injection-bypasses-authentication"
+    ]
+  },
+  {
+    "slug": "aomei-cyber-backup-hardcoded-key-enables-privilege-7fd22f02",
+    "title": "AOMEI Cyber Backup Hardcoded Key Enables Privilege Escalation",
+    "summary": "AOMEI Cyber Backup contains a hardcoded cryptographic key (CVE-2026-131823) that enables privilege escalation on affected systems. The vulnerability requires authentication and has a CVSS score of 8.8, allowing attackers to gain elevated privileges. AOMEI released a patch; users should update the software promptly to eliminate the hardcoded key flaw and secure the system.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1168/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-131823"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aomei-cyber-backup-hardcoded-key-enables-privilege",
+      "article-7fd22f02",
+      "7fd22f02",
+      "aomei-cyber-backup-hardcoded-key-enables-privilege-77f3c4",
+      "aomei-cyber-backup-hardcoded-key-enables-privilege-escalatio"
+    ]
+  },
+  {
+    "slug": "aomei-cyber-backup-directory-traversal-vulnerabili-31d53e7e",
+    "title": "AOMEI Cyber Backup Directory Traversal Vulnerability Exposed",
+    "summary": "A directory traversal flaw in AOMEI Cyber Backup Explorer permits remote attackers to disclose sensitive information on affected installations. CVE-2026-131825 requires authentication, but the mechanism can be bypassed, and it has a CVSS score of 4.9. AOMEI released a patch; users should update to the latest version or apply the advisory to mitigate disclosure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1170/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-131825"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aomei-cyber-backup-directory-traversal-vulnerabili",
+      "article-31d53e7e",
+      "31d53e7e",
+      "aomei-cyber-backup-directory-traversal-vulnerabili-77f3c6",
+      "aomei-cyber-backup-directory-traversal-vulnerability-exposed"
     ]
   },
   {
@@ -9326,169 +9487,6 @@ export const news: NewsBrief[] = [
       "article-8ef62cf6",
       "8ef62cf6",
       "red-hat-issues-critical-edk2-firmware-patch-2ee259"
-    ]
-  },
-  {
-    "slug": "post-quantum-cryptography-remains-secure-970fa084",
-    "title": "Post-Quantum Cryptography Remains Secure",
-    "summary": "Anthropic researchers released proofs that lattice-based post-quantum schemes resist attacks even with future quantum computers. The study shows quantum resources required far exceed practical limits, with runtimes longer than the universe’s age, confirming current encrypted data remains safe. Practitioners should adopt post-quantum algorithms in long-term roadmaps, though no immediate action is necessary.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
-    "publishedAt": "2026-12-01T01:04:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "post-quantum-cryptography-remains-secure",
-      "article-970fa084",
-      "970fa084",
-      "post-quantum-cryptography-remains-secure-3d6ffe"
-    ]
-  },
-  {
-    "slug": "gnu-c-library-iconv-denial-of-service-vulnerabilit-acc557a2",
-    "title": "GNU C Library iconv Denial-of-Service Vulnerability",
-    "summary": "A flaw in GNU C Library’s iconv function on Ubuntu 14.04-20.04 lets attackers trigger a denial of service. The bug, CVE-2026-4046, mishandles IBM character sets, potentially exhausting resources but not enabling code execution. Ubuntu’s USN-8611-2 patch addresses the issue across all supported releases; apply it promptly to prevent service disruption.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-8611-2",
-    "publishedAt": "2026-12-01T00:49:23.000Z",
-    "cves": [
-      "CVE-2026-4046"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "gnu-c-library-iconv-denial-of-service-vulnerabilit",
-      "article-acc557a2",
-      "acc557a2",
-      "gnu-c-library-iconv-denial-of-service-vulnerabilit-7fe98f",
-      "gnu-c-library-iconv-denial-of-service-vulnerability"
-    ]
-  },
-  {
-    "slug": "ubuntu-publishes-znc-vulnerability-fixes-3be005c7",
-    "title": "Ubuntu Publishes ZNC Vulnerability Fixes",
-    "summary": "Ubuntu updated ZNC on 16.04, 18.04, 20.04, and 22.04 LTS to fix three flaws that let authenticated remote users crash or run code. The flaws are CVE-2019-9917, CVE-2026-82373, and a NULL pointer dereference in the crypt module, each with a CVSS base score. Apply the latest ZNC packages immediately; no workarounds are needed.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9290-1",
-    "publishedAt": "2026-12-01T00:40:25.000Z",
-    "cves": [
-      "CVE-2019-9917",
-      "CVE-2026-82373"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-publishes-znc-vulnerability-fixes",
-      "article-3be005c7",
-      "3be005c7",
-      "ubuntu-publishes-znc-vulnerability-fixes-7e6975"
-    ]
-  },
-  {
-    "slug": "zip-vulnerability-allows-arbitrary-command-executi-ba6fe445",
-    "title": "zip Vulnerability Allows Arbitrary Command Execution",
-    "summary": "A flaw in Ubuntu's zip utility lets attackers execute arbitrary commands by exploiting improper quoting of archive names during the -T test. The issue occurs when a user or automated system processes a specially crafted archive name, potentially enabling remote code execution. Update to the latest zip package; no workarounds are available.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9289-1",
-    "publishedAt": "2026-12-01T00:38:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zip-vulnerability-allows-arbitrary-command-executi",
-      "article-ba6fe445",
-      "ba6fe445",
-      "zip-vulnerability-allows-arbitrary-command-executi-7e69c7",
-      "zip-vulnerability-allows-arbitrary-command-execution"
-    ]
-  },
-  {
-    "slug": "xmlbeans-vulnerability-enables-xml-entity-expansio-2153f413",
-    "title": "XMLBeans Vulnerability Enables XML Entity Expansion",
-    "summary": "An Ubuntu security notice reports a flaw in XMLBeans that fails to configure XML parsers against malicious input. The vulnerability permits XML entity expansion attacks, potentially exhausting system resources and causing a denial-of-service condition. Users should update to the latest XMLBeans package or apply the provided patch to mitigate the resource-exhaustion risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9287-1",
-    "publishedAt": "2026-12-01T00:37:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "xmlbeans-vulnerability-enables-xml-entity-expansio",
-      "article-2153f413",
-      "2153f413",
-      "xmlbeans-vulnerability-enables-xml-entity-expansio-7e69cf",
-      "xmlbeans-vulnerability-enables-xml-entity-expansion"
-    ]
-  },
-  {
-    "slug": "phppgadmin-deserialization-flaw-enables-arbitrary-c7e5cbbb",
-    "title": "phpPgAdmin Deserialization Flaw Enables Arbitrary Code Execution",
-    "summary": "A deserialization flaw in phpPgAdmin permits attackers to execute arbitrary code by feeding untrusted data into the application. The vulnerability arises from improper handling of serialized input, which can be exploited remotely without authentication to gain full control of the server. Security teams should update phpPgAdmin to the latest version and enforce strict input validation to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9286-1",
-    "publishedAt": "2026-12-01T00:37:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phppgadmin-deserialization-flaw-enables-arbitrary",
-      "article-c7e5cbbb",
-      "c7e5cbbb",
-      "phppgadmin-deserialization-flaw-enables-arbitrary-7e69d3",
-      "phppgadmin-deserialization-flaw-enables-arbitrary-code-execu"
-    ]
-  },
-  {
-    "slug": "pgpool-ii-exposes-credentials-bypasses-authenticat-eac427d2",
-    "title": "Pgpool-II Exposes Credentials, Bypasses Authentication - CVE-2023-2025",
-    "summary": "Three CVEs (CVE-2023-22332, CVE-2024-45624, CVE-2025-46801) in Pgpool-II allow authenticated attackers to read other users’ credentials or bypass authentication on Ubuntu 16.04, 20.04, 22.04, and 24.04. The flaws stem from improper table-access enforcement and faulty client-authentication handling, enabling credential leakage or unauthorized login. Ubuntu has issued patches for all affected releases; administrators should apply them immediately to eliminate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9285-1",
-    "publishedAt": "2026-12-01T00:37:22.000Z",
-    "cves": [
-      "CVE-2023-2025",
-      "CVE-2023-22332",
-      "CVE-2024-45624",
-      "CVE-2025-46801"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "pgpool-ii-exposes-credentials-bypasses-authenticat",
-      "article-eac427d2",
-      "eac427d2",
-      "pgpool-ii-exposes-credentials-bypasses-authenticat-7e69d6",
-      "pgpool-ii-exposes-credentials-bypasses-authentication-cve-20"
-    ]
-  },
-  {
-    "slug": "openrazer-driver-buffer-overflows-expose-privilege-4e266de2",
-    "title": "OpenRazer Driver Buffer Overflows Expose Privilege Escalation",
-    "summary": "OpenRazer drivers for keyboards, mice, and accessories on Ubuntu 20.04 and 22.04 LTS have buffer overflow flaws that let attackers read stack addresses. The flaws (CVE-2022-23467, CVE-2022-29021-23) stem from improper USB data size validation, enabling denial of service or privilege escalation. Canonical and Red Hat released patches; users should update OpenRazer to the latest package.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9283-1",
-    "publishedAt": "2026-12-01T00:36:46.000Z",
-    "cves": [
-      "CVE-2022-23467",
-      "CVE-2022-29021"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "openrazer-driver-buffer-overflows-expose-privilege",
-      "article-4e266de2",
-      "4e266de2",
-      "openrazer-driver-buffer-overflows-expose-privilege-7e69de",
-      "openrazer-driver-buffer-overflows-expose-privilege-escalatio"
     ]
   }
 ];
