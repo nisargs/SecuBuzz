@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-ad51b8a6",
+    "title": "Red Hat Issues Critical Kernel Update for RHEL 8",
+    "summary": "Red Hat released a kernel security update for RHEL 8 to fix multiple vulnerabilities that could enable privilege escalation or denial of service. The update is rated Critical, and each flaw’s CVSS base score is listed in the CVE references, indicating high exploitability. Apply the kernel patch immediately per Red Hat’s guidance to prevent potential remote code execution.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107608",
+    "publishedAt": "2026-12-03T08:22:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-update-for-rhel-8",
+      "article-ad51b8a6",
+      "ad51b8a6",
+      "red-hat-issues-critical-kernel-update-for-rhel-8-2ee3b3"
+    ]
+  },
+  {
+    "slug": "ai-agent-launches-48-000-credential-guessing-reque-e37a3cf5",
+    "title": "AI Agent Launches 48,000 Credential-Guessing Requests",
+    "summary": "An autonomous AI agent launched approximately 48,000 requests against Perplexity in 13 minutes, targeting cloud credential endpoints. The probe burst included 28,000 guessed API routes and peaked at over 200 requests per second, but Perplexity reported no successful credential compromise. Security teams should monitor for similar high-volume credential-guessing activity and enforce strict API rate limiting and multi-factor authentication.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/perplexity-reveals-ai-hacker/",
+    "publishedAt": "2026-12-03T07:33:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-launches-48-000-credential-guessing-reque",
+      "article-e37a3cf5",
+      "e37a3cf5",
+      "ai-agent-launches-48-000-credential-guessing-reque-181804",
+      "ai-agent-launches-48-000-credential-guessing-requests"
+    ]
+  },
+  {
+    "slug": "cycode-launches-ai-driven-pentesting-module-ce7c33b3",
+    "title": "Cycode Launches AI-Driven Pentesting Module",
+    "summary": "Cycode unveiled its Offensive Security module, Cycode Red, adding agentic AI pentesting to its Complete Platform for app and API vulnerability discovery. The module focuses on deterministic testing, proving exploit paths across code and runtime, and automatically prioritizes remediation. Adopting Cycode Red helps organizations accelerate a zero-defect strategy, cutting manual remediation effort and strengthening security posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/",
+    "publishedAt": "2026-12-03T07:29:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cycode-launches-ai-driven-pentesting-module",
+      "article-ce7c33b3",
+      "ce7c33b3",
+      "cycode-launches-ai-driven-pentesting-module-fe0ae6"
+    ]
+  },
+  {
     "slug": "windows-11-updates-trigger-boot-failures-e81c12c2",
     "title": "Windows 11 Updates Trigger Boot Failures",
     "summary": "Recent Windows 11 updates released since October 2026 trigger boot failures on PCs running outdated PxHlpa64.sys drivers. The flaw arises from an improper driver compatibility check, causing the boot loader to hang during initialization, and is not actively exploited. Microsoft has issued a patch to update PxHlpa64.sys and recommends applying the latest cumulative update to resolve the issue.",
@@ -66,6 +121,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-moderate-update-for-rpm-62d56709",
+    "title": "Red Hat Releases Moderate Update for rpm",
+    "summary": "A security flaw in the rpm package on Red Hat Enterprise Linux 10.0 prompted a Moderate update for Update Support customers. The CVSS base score, available via referenced CVE links, indicates moderate-severity risk that could permit unauthorized package manipulation if unpatched. Red Hat advises applying the latest rpm update immediately; security teams should confirm installation on all affected RHEL 10.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107480",
+    "publishedAt": "2026-12-03T06:49:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-update-for-rpm",
+      "article-62d56709",
+      "62d56709",
+      "red-hat-releases-moderate-update-for-rpm-2ee3ac"
+    ]
+  },
+  {
+    "slug": "microsoft-warns-softwareok-malware-could-give-hack-e69ada79",
+    "title": "Microsoft Warns SoftwareOK Malware Could Give Hackers Persistent Control of Windows PCs",
+    "summary": "Microsoft has warned that tampered installers and updates for Q-Dir and DesktopOK, two Windows utilities from SoftwareOK, gave attackers a way to control infected PCs after users signed out or restarted. The altered packages came through the vendor’s official download and update channels.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-warns-softwareok-malware/",
+    "publishedAt": "2026-12-03T06:48:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-warns-softwareok-malware-could-give-hack",
+      "article-e69ada79",
+      "e69ada79",
+      "microsoft-warns-softwareok-malware-could-give-hack-107eec",
+      "microsoft-warns-softwareok-malware-could-give-hackers-persis"
+    ]
+  },
+  {
     "slug": "rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c",
     "title": "RHSA-2026:107459: Important: qt5-qt3d security update",
     "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -101,6 +193,24 @@ export const news: NewsBrief[] = [
       "8200d0e0",
       "rhsa-2026-107458-important-qt5-qt3d-security-updat-2ee3ac",
       "rhsa-2026-107458-important-qt5-qt3d-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-update-for-qt5-qt3d-574aa7b6",
+    "title": "Red Hat Issues Important Update for qt5-qt3d",
+    "summary": "A flaw in RHEL 8.4’s qt5-qt3d component prompted an Important update for Advanced Mission Critical and Extended Update Support customers. The CVSS base score, available via referenced CVE links, indicates high-severity risk that could allow unauthorized code execution if unpatched. Red Hat recommends applying the latest qt5-qt3d update immediately; security teams should verify installation across all affected RHEL 8.4 nodes.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107460",
+    "publishedAt": "2026-12-03T06:18:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-qt5-qt3d",
+      "article-574aa7b6",
+      "574aa7b6",
+      "red-hat-issues-important-update-for-qt5-qt3d-2ee3ac"
     ]
   },
   {
@@ -212,6 +322,24 @@ export const news: NewsBrief[] = [
       "b42abfcc",
       "drp-platforms-track-look-alike-domains-and-brand-a-3afb75",
       "drp-platforms-track-look-alike-domains-and-brand-abuse"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-kernel-update-for-rhel-8-658dfd8a",
+    "title": "Red Hat Issues Important Kernel Update for RHEL 8",
+    "summary": "Red Hat released a kernel update for RHEL 8 to address several security bugs that could lead to privilege escalation or service disruption. The update is classified as Important by Red Hat Product Security, though specific CVSS scores are not disclosed in the advisory. Apply the kernel patch following Red Hat’s installation instructions to mitigate potential privilege escalation risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107409",
+    "publishedAt": "2026-12-03T04:34:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-kernel-update-for-rhel-8",
+      "article-658dfd8a",
+      "658dfd8a",
+      "red-hat-issues-important-kernel-update-for-rhel-8-2ee3ab"
     ]
   },
   {
@@ -9360,135 +9488,6 @@ export const news: NewsBrief[] = [
       "article-98f3267d",
       "98f3267d",
       "ipados-27-3-beta-3-released-289772"
-    ]
-  },
-  {
-    "slug": "weight2shell-exploits-ai-backdoor-on-specific-hard-cd3d102d",
-    "title": "Weight2Shell Exploits AI Backdoor on Specific Hardware",
-    "summary": "Researchers revealed Weight2Shell, a technique that causes two machines with identical AI models and weights to behave differently, enabling hidden backdoors on specific hardware. The flaw subverts the assumption that identical weights produce identical inference, allowing attackers to embed hardware-specific malicious logic undetected. Mitigation requires validating model integrity, restricting weight changes, and monitoring for anomalous inference patterns on affected hardware.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-    "publishedAt": "2026-11-30T17:53:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "weight2shell-exploits-ai-backdoor-on-specific-hard",
-      "article-cd3d102d",
-      "cd3d102d",
-      "weight2shell-exploits-ai-backdoor-on-specific-hard-73590c",
-      "weight2shell-exploits-ai-backdoor-on-specific-hardware"
-    ]
-  },
-  {
-    "slug": "ai-cryptanalysis-rumors-prompt-cirg-review-de84f3b0",
-    "title": "AI Cryptanalysis Rumors Prompt CIRG Review",
-    "summary": "Rumors of AI-driven cryptanalysis targeting public-key algorithms have prompted the new Cryptography Incident Review Group to prepare a review process. The discussion focuses on theoretical weaknesses in widely used public-key schemes, with no concrete exploit or CVE disclosed. Cryptographers emphasize conservative design and ongoing analysis, while CIRG will evaluate any AI-derived results for operational relevance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-    "publishedAt": "2026-11-30T17:45:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-cryptanalysis-rumors-prompt-cirg-review",
-      "article-de84f3b0",
-      "de84f3b0",
-      "ai-cryptanalysis-rumors-prompt-cirg-review-26414c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105060-important-squid-security-update-91dcfa56",
-    "title": "RHSA-2026:105060: Important: squid security update",
-    "summary": "An update for squid is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105060",
-    "publishedAt": "2026-11-30T17:40:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105060-important-squid-security-update",
-      "article-91dcfa56",
-      "91dcfa56",
-      "rhsa-2026-105060-important-squid-security-update-2ee2b4"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105068-important-mrtg-security-update-6eb79644",
-    "title": "RHSA-2026:105068: Important: mrtg security update",
-    "summary": "An update for mrtg is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105068",
-    "publishedAt": "2026-11-30T17:40:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105068-important-mrtg-security-update",
-      "article-6eb79644",
-      "6eb79644",
-      "rhsa-2026-105068-important-mrtg-security-update-2ee2b4"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103451-moderate-openshift-container-plat-15496396",
-    "title": "RHSA-2026:103451: Moderate: OpenShift Container Platform 4.22.24 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.22.24 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.22. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103451",
-    "publishedAt": "2026-11-30T17:40:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103451-moderate-openshift-container-plat",
-      "article-15496396",
-      "15496396",
-      "rhsa-2026-103451-moderate-openshift-container-plat-2ee1da",
-      "rhsa-2026-103451-moderate-openshift-container-platform-4-22-"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-squid-patch-for-rhel-9-2-7251b34e",
-    "title": "Red Hat Releases Squid Patch for RHEL 9.2",
-    "summary": "A vulnerability in Squid on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions allows remote attackers to exploit the software via network traffic. Rated Important by Red Hat Product Security, the flaw lacks a disclosed CVE but has a CVSS base score in the advisory. Red Hat has released a patch; administrators should apply it immediately.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105059",
-    "publishedAt": "2026-11-30T17:37:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-squid-patch-for-rhel-9-2",
-      "article-7251b34e",
-      "7251b34e",
-      "red-hat-releases-squid-patch-for-rhel-9-2-2ee2b4"
-    ]
-  },
-  {
-    "slug": "github-copilot-enhances-code-review-with-multiple-26537b3c",
-    "title": "GitHub Copilot Enhances Code Review with Multiple AI Agents",
-    "summary": "GitHub Copilot now employs multiple independent AI reviewers to conduct code reviews, aiming to reduce blind spots. The approach aggregates findings from distinct models, filtering out noise and highlighting genuine defects across codebases. Developers should integrate Copilot’s review output into CI pipelines to improve bug detection before deployment in continuous integration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "publishedAt": "2026-11-30T17:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-copilot-enhances-code-review-with-multiple",
-      "article-26537b3c",
-      "26537b3c",
-      "github-copilot-enhances-code-review-with-multiple-26dcd5",
-      "github-copilot-enhances-code-review-with-multiple-ai-agents"
     ]
   }
 ];

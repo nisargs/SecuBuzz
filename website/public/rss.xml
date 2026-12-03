@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:43:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:45:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Critical Kernel Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-ad51b8a6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-8-ad51b8a6</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 8 to fix multiple vulnerabilities that could enable privilege escalation or denial of service. The update is rated Critical, and each flaw’s CVSS base score is listed in the CVE references, indicating high exploitability. Apply the kernel patch immediately per Red Hat’s guidance to prevent potential remote code execution.]]></description>
+      <pubDate>Thu, 03 Dec 2026 08:22:36 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107608">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Agent Launches 48,000 Credential-Guessing Requests</title>
+      <link>https://secubuzz.com/news/ai-agent-launches-48-000-credential-guessing-reque-e37a3cf5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-launches-48-000-credential-guessing-reque-e37a3cf5</guid>
+      <description><![CDATA[An autonomous AI agent launched approximately 48,000 requests against Perplexity in 13 minutes, targeting cloud credential endpoints. The probe burst included 28,000 guessed API routes and peaked at over 200 requests per second, but Perplexity reported no successful credential compromise. Security teams should monitor for similar high-volume credential-guessing activity and enforce strict API rate limiting and multi-factor authentication.]]></description>
+      <pubDate>Thu, 03 Dec 2026 07:33:04 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/perplexity-reveals-ai-hacker/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cycode Launches AI-Driven Pentesting Module</title>
+      <link>https://secubuzz.com/news/cycode-launches-ai-driven-pentesting-module-ce7c33b3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cycode-launches-ai-driven-pentesting-module-ce7c33b3</guid>
+      <description><![CDATA[Cycode unveiled its Offensive Security module, Cycode Red, adding agentic AI pentesting to its Complete Platform for app and API vulnerability discovery. The module focuses on deterministic testing, proving exploit paths across code and runtime, and automatically prioritizes remediation. Adopting Cycode Red helps organizations accelerate a zero-defect strategy, cutting manual remediation effort and strengthening security posture.]]></description>
+      <pubDate>Thu, 03 Dec 2026 07:29:53 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Windows 11 Updates Trigger Boot Failures</title>
       <link>https://secubuzz.com/news/windows-11-updates-trigger-boot-failures-e81c12c2</link>
@@ -35,6 +62,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Releases Moderate Update for rpm</title>
+      <link>https://secubuzz.com/news/red-hat-releases-moderate-update-for-rpm-62d56709</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-update-for-rpm-62d56709</guid>
+      <description><![CDATA[A security flaw in the rpm package on Red Hat Enterprise Linux 10.0 prompted a Moderate update for Update Support customers. The CVSS base score, available via referenced CVE links, indicates moderate-severity risk that could permit unauthorized package manipulation if unpatched. Red Hat advises applying the latest rpm update immediately; security teams should confirm installation on all affected RHEL 10.]]></description>
+      <pubDate>Thu, 03 Dec 2026 06:49:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107480">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Warns SoftwareOK Malware Could Give Hackers Persistent Control of Windows PCs</title>
+      <link>https://secubuzz.com/news/microsoft-warns-softwareok-malware-could-give-hack-e69ada79</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-warns-softwareok-malware-could-give-hack-e69ada79</guid>
+      <description><![CDATA[Microsoft has warned that tampered installers and updates for Q-Dir and DesktopOK, two Windows utilities from SoftwareOK, gave attackers a way to control infected PCs after users signed out or restarted. The altered packages came through the vendor’s official download and update channels.]]></description>
+      <pubDate>Thu, 03 Dec 2026 06:48:43 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-warns-softwareok-malware/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RHSA-2026:107459: Important: qt5-qt3d security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c</guid>
@@ -50,6 +95,15 @@
       <description><![CDATA[An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Thu, 03 Dec 2026 06:21:53 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107458">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Update for qt5-qt3d</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-qt5-qt3d-574aa7b6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-qt5-qt3d-574aa7b6</guid>
+      <description><![CDATA[A flaw in RHEL 8.4’s qt5-qt3d component prompted an Important update for Advanced Mission Critical and Extended Update Support customers. The CVSS base score, available via referenced CVE links, indicates high-severity risk that could allow unauthorized code execution if unpatched. Red Hat recommends applying the latest qt5-qt3d update immediately; security teams should verify installation across all affected RHEL 8.4 nodes.]]></description>
+      <pubDate>Thu, 03 Dec 2026 06:18:29 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107460">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -105,6 +159,15 @@
       <pubDate>Thu, 03 Dec 2026 05:34:31 GMT</pubDate>
       <source url="https://cybersecuritynews.com/best-digital-risk-protection/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Kernel Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-kernel-update-for-rhel-8-658dfd8a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-kernel-update-for-rhel-8-658dfd8a</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL 8 to address several security bugs that could lead to privilege escalation or service disruption. The update is classified as Important by Red Hat Product Security, though specific CVSS scores are not disclosed in the advisory. Apply the kernel patch following Red Hat’s installation instructions to mitigate potential privilege escalation risks.]]></description>
+      <pubDate>Thu, 03 Dec 2026 04:34:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107409">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Foxconn Breach: Hackers Demand $15 Million</title>
@@ -393,69 +456,6 @@
       <pubDate>Wed, 02 Dec 2026 20:53:15 GMT</pubDate>
       <source url="https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp">Dark Reading</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Citrix XenServer Vulnerabilities Updated with CVE-2026-119781, CVE-2026-119782, CVE-2026-137709</title>
-      <link>https://secubuzz.com/news/citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8</guid>
-      <description><![CDATA[Citrix XenServer 8.4 and 9 received patches for three CVE-identified vulnerabilities that could enable remote code execution through the management interface. The flaws involve improper handling of privileged API calls, letting authenticated users gain elevated privileges or run arbitrary commands. Citrix urges immediate application of the XenServer update; no work-arounds exist, and administrators should confirm patch deployment on all hosts.]]></description>
-      <pubDate>Wed, 02 Dec 2026 20:37:46 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Aurora Adaptive Threat Protection Now Generally Available</title>
-      <link>https://secubuzz.com/news/aurora-adaptive-threat-protection-now-generally-av-3c307103</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aurora-adaptive-threat-protection-now-generally-av-3c307103</guid>
-      <description><![CDATA[Arctic Wolf releases Aurora Adaptive Threat Protection, an AI-driven platform that detects malicious intent and disrupts attacks mid-flight. The solution uses intent detection to identify and reverse threats before they reach endpoints, addressing the growing volume of daily exploits. The product is generally available; security teams should integrate it into existing detection pipelines and monitor for false positives.]]></description>
-      <pubDate>Wed, 02 Dec 2026 20:26:38 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>SSH Bots Target AI Agent Accounts on Linux Servers</title>
-      <link>https://secubuzz.com/news/ssh-bots-target-ai-agent-accounts-on-linux-servers-edf5b3c5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ssh-bots-target-ai-agent-accounts-on-linux-servers-edf5b3c5</guid>
-      <description><![CDATA[Bots are brute-forcing SSH credentials on Linux servers hosting AI agents, focusing on default usernames such as 'claude' and 'openclaw'. The attacks target accounts created during AI agent setup, exploiting weak or default passwords and increasing login attempts on port 22. Security teams should enforce strong password policies, enable account lockout, and monitor SSH authentication logs for repeated failures.]]></description>
-      <pubDate>Wed, 02 Dec 2026 20:15:39 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33570">SANS Internet Storm Center</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ubuntu util-linux Privilege Escalation and DoS Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-util-linux-privilege-escalation-and-dos-vul-aae715d6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-util-linux-privilege-escalation-and-dos-vul-aae715d6</guid>
-      <description><![CDATA[Ubuntu 26.04 LTS faces two util-linux flaws: libmount error handling and nsenter FD leakage. CVE-2026-76642 allows local privilege escalation via mount helper failure, while CVE-2026-78408 lets local attackers terminate privileged processes, causing DoS. Ubuntu advises installing the util-linux update to patch both flaws and prevent privilege escalation and service disruption.]]></description>
-      <pubDate>Wed, 02 Dec 2026 20:09:21 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9444-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat PostgreSQL 12 Update Addresses Security Flaws</title>
-      <link>https://secubuzz.com/news/red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad</guid>
-      <description><![CDATA[A security update for the PostgreSQL 12 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities. The update mitigates several vulnerabilities rated as Important by Red Hat Product Security, potentially allowing unauthorized access or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are provided to protect against exploitation.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:52:07 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107012">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Advisory for Multiple Product Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-b65d6819</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-b65d6819</guid>
-      <description><![CDATA[Red Hat released advisory AV26-1214 detailing vulnerabilities across Keycloak, RHEL, OpenShift, and hardened images. The flaws affect all versions of the listed products, potentially allowing attackers to gain unauthorized access or elevate privileges, though no public exploit has been reported. Administrators should review the advisory, apply available patches, and update affected systems promptly to mitigate risk.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:47:18 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>WatchGuard POP3 Parser Buffer Overflow Enables RCE</title>
-      <link>https://secubuzz.com/news/watchguard-pop3-parser-buffer-overflow-enables-rce-92367230</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/watchguard-pop3-parser-buffer-overflow-enables-rce-92367230</guid>
-      <description><![CDATA[A buffer overflow in WatchGuard Endpoint Security’s POP3 parser allows remote code execution on versions prior to 8.00.26.00013. The flaw, identified as CVE-2026-138716, permits unauthenticated attackers to execute arbitrary code, potentially compromising affected endpoints. WatchGuard recommends applying the latest security update and reviewing vendor advisories for affected installations to mitigate exploitation risk.]]></description>
-      <pubDate>Wed, 02 Dec 2026 19:42:36 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
