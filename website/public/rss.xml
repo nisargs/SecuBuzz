@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:39:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:44:40 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta Fails to Block Scam Ads on Instagram, Facebook</title>
+      <link>https://secubuzz.com/news/meta-fails-to-block-scam-ads-on-instagram-facebook-03530a6b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/meta-fails-to-block-scam-ads-on-instagram-facebook-03530a6b</guid>
+      <description><![CDATA[European regulators determined that Meta repeatedly failed to shield Instagram and Facebook users from scam advertisements. The assessment indicates that Meta’s ad moderation policies and automated detection systems were insufficient, allowing deceptive campaigns to reach millions of users. Meta has pledged to enhance ad verification and improve user reporting tools, but no immediate remediation steps are publicly disclosed.]]></description>
+      <pubDate>Thu, 03 Dec 2026 20:18:00 GMT</pubDate>
+      <source url="https://therecord.media/ec-says-meta-likely-broke-law-scam-ads">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Fortra security advisory (AV26-1228)</title>
+      <link>https://secubuzz.com/news/fortra-security-advisory-av26-1228-4c005442</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortra-security-advisory-av26-1228-4c005442</guid>
+      <description><![CDATA[Serial number: AV26-1228 Date: December 3, 2026 As of December 2, 2026, Fortra is affected by a vulnerability in the following product: GoAnywhere MFT Prior to 7.10.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
+      <pubDate>Thu, 03 Dec 2026 20:09:41 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Linux Kernel Flaw Enables Firewall Rule Bypass via IPv6</title>
       <link>https://secubuzz.com/news/linux-kernel-flaw-enables-firewall-rule-bypass-via-5e5743ea</link>
@@ -15,6 +33,15 @@
       <pubDate>Thu, 03 Dec 2026 19:21:39 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/">BleepingComputer</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Agentic Defense: Practical Guardrails and Deception Tactics</title>
+      <link>https://secubuzz.com/news/agentic-defense-practical-guardrails-and-deception-d22f3140</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/agentic-defense-practical-guardrails-and-deception-d22f3140</guid>
+      <description><![CDATA[Cisco Talos authors Hazel and Nick Biasini illustrate how to apply agentic defense principles to strengthen security posture. They identify practical guardrails and deception tactics that can be integrated into existing workflows to reduce attack surface and improve detection. Security teams should adopt these strategies as part of a layered defense, ensuring continuous monitoring and user education.]]></description>
+      <pubDate>Thu, 03 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.talosintelligence.com/the-good-chocolate/">Cisco Talos</source>
+      <category>General</category>
     </item>
     <item>
       <title>Mitel MiCollab Vulnerability Exploited in Wild</title>
@@ -42,6 +69,15 @@
       <pubDate>Thu, 03 Dec 2026 17:51:48 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction">Malwarebytes Labs</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Zero Trust: Verify Every Access Request Continuously</title>
+      <link>https://secubuzz.com/news/zero-trust-verify-every-access-request-continuousl-f2458508</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zero-trust-verify-every-access-request-continuousl-f2458508</guid>
+      <description><![CDATA[Zero Trust denies implicit trust to users, devices, or applications, requiring verification for every access request. It enforces identity, device health, and contextual checks before granting access, limiting privileges to the minimum necessary and re-evaluating continuously during sessions. Adopting Zero Trust requires micro-segmentation, least-privilege policies, and continuous monitoring to detect and contain lateral movement.]]></description>
+      <pubDate>Thu, 03 Dec 2026 17:48:30 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/glossary-uk/what-is-zero-trust/">Arctic Wolf</source>
+      <category>General</category>
     </item>
     <item>
       <title>Port of Rotterdam Investigates Employee Data Theft</title>
@@ -96,6 +132,15 @@
       <pubDate>Thu, 03 Dec 2026 17:21:31 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107915">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Zero Trust Security Model Explained</title>
+      <link>https://secubuzz.com/news/zero-trust-security-model-explained-78bf9c38</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zero-trust-security-model-explained-78bf9c38</guid>
+      <description><![CDATA[Zero Trust is a cybersecurity approach that denies implicit trust to users, devices, or applications. It requires continuous verification of identity, device health, and context for each access request, limiting permissions to the minimum necessary and re-evaluating throughout sessions. Organizations should adopt Zero Trust principles by implementing identity-centric access controls, continuous monitoring, and least-privilege enforcement to reduce attack surface.]]></description>
+      <pubDate>Thu, 03 Dec 2026 17:20:08 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/glossary/zero-trust/">Arctic Wolf</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:107906: Important: perl-HTTP-Date security update</title>
@@ -170,6 +215,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>ISC Internship Experience and Honeypot Exploration</title>
+      <link>https://secubuzz.com/news/isc-internship-experience-and-honeypot-exploration-b1e741ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-internship-experience-and-honeypot-exploration-b1e741ed</guid>
+      <description><![CDATA[The author recounts their first interaction with Dr. Ullrich during an internship discussion at the Internet Storm Center. The narrative highlights the ISC’s extensive publications, skilled handlers, and daily Stormcast, and the author’s deep dive into honeypot data. The experience underscores the value of hands-on honeypot analysis for threat intelligence professionals seeking deeper insight into attacker behaviors.]]></description>
+      <pubDate>Thu, 03 Dec 2026 16:26:17 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33568">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Optimizing SOC Efficiency Through Effective Threat Intelligence Utilization</title>
       <link>https://secubuzz.com/news/optimizing-soc-efficiency-through-effective-threat-a045fe72</link>
       <guid isPermaLink="true">https://secubuzz.com/news/optimizing-soc-efficiency-through-effective-threat-a045fe72</guid>
@@ -177,6 +231,15 @@
       <pubDate>Thu, 03 Dec 2026 16:20:21 GMT</pubDate>
       <source url="https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>BRED Bank Breach Exposes Customer Data, Halts Transactions</title>
+      <link>https://secubuzz.com/news/bred-bank-breach-exposes-customer-data-halts-trans-7a6ed556</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bred-bank-breach-exposes-customer-data-halts-trans-7a6ed556</guid>
+      <description><![CDATA[A cyberattack on French cooperative bank BRED Banque Populaire exposed customers’ personal and banking information, forcing a temporary suspension of online banking services. The attack exploited an undisclosed vulnerability to gain unauthorized access, compromising sensitive data and disrupting transaction processing. BRED applied security patches, enhanced monitoring, and notified affected customers to review account activity and change credentials.]]></description>
+      <pubDate>Thu, 03 Dec 2026 16:15:00 GMT</pubDate>
+      <source url="https://therecord.media/france-cyberattack-bred-breach">The Record</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat Updates JBoss Apache HTTP Server 2.4.62 SP8</title>
@@ -224,6 +287,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Wiz AIDR Enhances AI Estate Runtime Detection</title>
+      <link>https://secubuzz.com/news/wiz-aidr-enhances-ai-estate-runtime-detection-fef3e32a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-aidr-enhances-ai-estate-runtime-detection-fef3e32a</guid>
+      <description><![CDATA[Wiz Research launched Wiz AIDR, a monitoring tool that detects manipulated and rogue AI agents across cloud, SaaS, and agentic endpoints. The tool traces agent activity, providing visibility into compromised resources and enabling rapid investigation before attackers pivot or exfiltrate data. Teams should deploy Wiz AIDR, integrate it with observability stacks, and configure automated response playbooks to mitigate agentic threats.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:27:31 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/wiz-aidr">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>EU Warns Meta of DSA Breach Over Scam Ads</title>
+      <link>https://secubuzz.com/news/eu-warns-meta-of-dsa-breach-over-scam-ads-ce46c44a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/eu-warns-meta-of-dsa-breach-over-scam-ads-ce46c44a</guid>
+      <description><![CDATA[The European Commission warned that Meta may have breached the Digital Services Act by allowing millions of deceptive Facebook and Instagram ads. Investigators found the ads generated billions of impressions across the EU, exposing users to potential financial losses. Meta has not yet released a remediation plan, but the Commission urges stricter ad vetting and user protection.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:16:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/facebook-instagram-scam-ads/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Updates MicroShift 4.21.44 Security</title>
       <link>https://secubuzz.com/news/red-hat-updates-microshift-4-21-44-security-4bc2d8cc</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-microshift-4-21-44-security-4bc2d8cc</guid>
@@ -258,6 +339,15 @@
       <pubDate>Thu, 03 Dec 2026 15:01:38 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Attackers Extend ClickFix Into Longer Chains</title>
+      <link>https://secubuzz.com/news/attackers-extend-clickfix-into-longer-chains-3b0213f9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/attackers-extend-clickfix-into-longer-chains-3b0213f9</guid>
+      <description><![CDATA[Attackers have evolved ClickFix from a simple script downloader into a multi-stage weapon used for malvertising lures, lateral movement, and remote access trojans. The technique now chains with additional payloads, allowing adversaries to expand foothold after initial compromise. Defenders should monitor for ClickFix signatures, block known malicious domains, and enforce least privilege to limit lateral spread.]]></description>
+      <pubDate>Thu, 03 Dec 2026 15:01:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/">BleepingComputer</source>
+      <category>General</category>
     </item>
     <item>
       <title>Ubuntu Addresses Multiple Samba Vulnerabilities</title>
@@ -366,96 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 13:30:00 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/">BleepingComputer</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Industry Pushes Faster Post-Quantum Encryption Adoption</title>
-      <link>https://secubuzz.com/news/industry-pushes-faster-post-quantum-encryption-ado-b388d64d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/industry-pushes-faster-post-quantum-encryption-ado-b388d64d</guid>
-      <description><![CDATA[Tech giants, AI firms, and the NSA are calling for accelerated adoption of post-quantum encryption standards. The shift aims to mitigate future quantum-computing threats that could break current asymmetric algorithms used in secure communications. Security teams should evaluate their cryptographic libraries, plan migration to quantum-resistant algorithms, and monitor vendor guidance for implementation timelines.]]></description>
-      <pubDate>Thu, 03 Dec 2026 13:26:08 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>UK Bans Ransomware Payments for Public Sector</title>
-      <link>https://secubuzz.com/news/uk-bans-ransomware-payments-for-public-sector-4e7a912b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-bans-ransomware-payments-for-public-sector-4e7a912b</guid>
-      <description><![CDATA[The UK government has banned paying ransomware demands to actors targeting public sector and critical national infrastructure organizations. The policy seeks to undercut the lucrative business model that fuels ransomware, making these sectors a less attractive target. By positioning the UK as the hardest place to conduct ransomware attacks, the ban reinforces regulatory deterrence for critical infrastructure.]]></description>
-      <pubDate>Thu, 03 Dec 2026 13:15:06 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Updates freeradius on RHEL 9 for Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-updates-freeradius-on-rhel-9-for-vulnerabi-dd852c65</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-freeradius-on-rhel-9-for-vulnerabi-dd852c65</guid>
-      <description><![CDATA[Red Hat released a security update for freeradius on RHEL 9, fixing vulnerabilities that could allow unauthorized access. The advisory rates the impact as Important, with CVSS scores linked to CVE references, but no public exploits are known. Red Hat recommends installing the updated freeradius package immediately; no workaround is provided.]]></description>
-      <pubDate>Thu, 03 Dec 2026 13:10:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107673">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates insights-core on RHEL 9.8 EUS</title>
-      <link>https://secubuzz.com/news/red-hat-updates-insights-core-on-rhel-9-8-eus-5d18143a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-insights-core-on-rhel-9-8-eus-5d18143a</guid>
-      <description><![CDATA[Red Hat released an update for insights-core on RHEL 9.8 EUS, addressing security and bug issues that could affect system monitoring. The advisory assigns a Moderate impact rating, with CVSS base scores linked to CVE references, but no active exploitation is reported. Users should install the latest insights-core package promptly; no workaround is documented.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:58:43 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107671">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Freeradius Security Update for RHEL 10</title>
-      <link>https://secubuzz.com/news/red-hat-releases-freeradius-security-update-for-rh-b08568c5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-freeradius-security-update-for-rh-b08568c5</guid>
-      <description><![CDATA[Red Hat released a security update for freeradius on RHEL 10, addressing multiple authentication flaws. The update fixes vulnerabilities that could be exploited via crafted requests, potentially enabling privilege escalation or denial of service. Apply the latest freeradius package immediately and verify its integrity with the provided checksum or RPM signature.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:54:32 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107672">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>pCloud Pass Breach Exposes Encrypted User Vaults</title>
-      <link>https://secubuzz.com/news/pcloud-pass-breach-exposes-encrypted-user-vaults-4c568aeb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pcloud-pass-breach-exposes-encrypted-user-vaults-4c568aeb</guid>
-      <description><![CDATA[pCloud Pass exposed encrypted copies of users’ vault data, extending beyond the initial disclosure of email addresses. The breach involved unauthorized access to encrypted storage, but pCloud states the data itself was not compromised and no credential theft was reported. pCloud advises customers to monitor activity, change passwords, and review the security advisory for mitigations.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:42:58 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107670: Moderate: insights-core security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107670-moderate-insights-core-security-b-5cc85b55</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107670-moderate-insights-core-security-b-5cc85b55</guid>
-      <description><![CDATA[An update for insights-core is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:38:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107670">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NSA Urges Immediate Shift to Post-Quantum Cryptography</title>
-      <link>https://secubuzz.com/news/nsa-urges-immediate-shift-to-post-quantum-cryptogr-bd39f304</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nsa-urges-immediate-shift-to-post-quantum-cryptogr-bd39f304</guid>
-      <description><![CDATA[The NSA urged an immediate shift to post-quantum cryptography to protect security systems from quantum computing threats. Existing cryptographic algorithms are vulnerable to quantum attacks, and adversaries are collecting encrypted data to decrypt once quantum capabilities mature. Teams must assess current cryptographic assets, adopt quantum-resistant algorithms, and coordinate with vendors to deploy post-quantum solutions before threats materialize.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:25:37 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Character.AI Bankruptcy Sale May Transfer Adult Chat Histories</title>
-      <link>https://secubuzz.com/news/character-ai-bankruptcy-sale-may-transfer-adult-ch-2220ea9a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/character-ai-bankruptcy-sale-may-transfer-adult-ch-2220ea9a</guid>
-      <description><![CDATA[If the court approves Character.AI’s bankruptcy sale, adult chat histories could transfer to the new owner. The transfer would involve private user conversations, raising privacy concerns for individuals who used the platform. Affected users should monitor data-breach notifications and consider changing passwords or disabling chat features until the sale outcome is finalized.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:25:21 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Django4Shell RCE Vulnerability Exposed</title>
-      <link>https://secubuzz.com/news/django4shell-rce-vulnerability-exposed-cd379d3d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/django4shell-rce-vulnerability-exposed-cd379d3d</guid>
-      <description><![CDATA[A flaw in Django 4.2, identified as CVE-2026-124827, permits remote code execution via crafted HTTP requests. The vulnerability stems from improper validation of template rendering parameters, allowing attackers to inject arbitrary code; a public PoC confirms exploitation. Django has released an immediate patch; administrators should apply the update or deploy the workaround to block exploitation.]]></description>
-      <pubDate>Thu, 03 Dec 2026 12:13:50 GMT</pubDate>
-      <source url="https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/">SecurityWeek</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

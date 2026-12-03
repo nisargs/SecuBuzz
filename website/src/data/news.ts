@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "meta-fails-to-block-scam-ads-on-instagram-facebook-03530a6b",
+    "title": "Meta Fails to Block Scam Ads on Instagram, Facebook",
+    "summary": "European regulators determined that Meta repeatedly failed to shield Instagram and Facebook users from scam advertisements. The assessment indicates that Meta’s ad moderation policies and automated detection systems were insufficient, allowing deceptive campaigns to reach millions of users. Meta has pledged to enhance ad verification and improve user reporting tools, but no immediate remediation steps are publicly disclosed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+    "publishedAt": "2026-12-03T20:18:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "meta-fails-to-block-scam-ads-on-instagram-facebook",
+      "article-03530a6b",
+      "03530a6b",
+      "meta-fails-to-block-scam-ads-on-instagram-facebook-1f9d69"
+    ]
+  },
+  {
+    "slug": "fortra-security-advisory-av26-1228-4c005442",
+    "title": "Fortra security advisory (AV26-1228)",
+    "summary": "Serial number: AV26-1228 Date: December 3, 2026 As of December 2, 2026, Fortra is affected by a vulnerability in the following product: GoAnywhere MFT Prior to 7.10.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
+    "publishedAt": "2026-12-03T20:09:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortra-security-advisory-av26-1228",
+      "article-4c005442",
+      "4c005442",
+      "fortra-security-advisory-av26-1228-1ee3be"
+    ]
+  },
+  {
     "slug": "linux-kernel-flaw-enables-firewall-rule-bypass-via-5e5743ea",
     "title": "Linux Kernel Flaw Enables Firewall Rule Bypass via IPv6",
     "summary": "A 21-year-old Linux kernel flaw lets remote attackers bypass firewall rules via crafted IPv6 packets. The flaw exploits kernel IPv6 packet handling, enabling unauthenticated attackers to circumvent network filtering, though no public exploit exists. Linux distributions have issued kernel updates; administrators should apply the latest patches or upgrade to supported kernels.",
@@ -27,6 +63,25 @@ export const news: NewsBrief[] = [
       "5e5743ea",
       "linux-kernel-flaw-enables-firewall-rule-bypass-via-55ad88",
       "linux-kernel-flaw-enables-firewall-rule-bypass-via-ipv6"
+    ]
+  },
+  {
+    "slug": "agentic-defense-practical-guardrails-and-deception-d22f3140",
+    "title": "Agentic Defense: Practical Guardrails and Deception Tactics",
+    "summary": "Cisco Talos authors Hazel and Nick Biasini illustrate how to apply agentic defense principles to strengthen security posture. They identify practical guardrails and deception tactics that can be integrated into existing workflows to reduce attack surface and improve detection. Security teams should adopt these strategies as part of a layered defense, ensuring continuous monitoring and user education.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cisco Talos",
+    "sourceUrl": "https://blog.talosintelligence.com/the-good-chocolate/",
+    "publishedAt": "2026-12-03T19:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "agentic-defense-practical-guardrails-and-deception",
+      "article-d22f3140",
+      "d22f3140",
+      "agentic-defense-practical-guardrails-and-deception-4de483",
+      "agentic-defense-practical-guardrails-and-deception-tactics"
     ]
   },
   {
@@ -81,6 +136,25 @@ export const news: NewsBrief[] = [
       "article-742757f0",
       "742757f0",
       "android-17-patch-fixes-no-interaction-flaws-15580f"
+    ]
+  },
+  {
+    "slug": "zero-trust-verify-every-access-request-continuousl-f2458508",
+    "title": "Zero Trust: Verify Every Access Request Continuously",
+    "summary": "Zero Trust denies implicit trust to users, devices, or applications, requiring verification for every access request. It enforces identity, device health, and contextual checks before granting access, limiting privileges to the minimum necessary and re-evaluating continuously during sessions. Adopting Zero Trust requires micro-segmentation, least-privilege policies, and continuous monitoring to detect and contain lateral movement.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/glossary-uk/what-is-zero-trust/",
+    "publishedAt": "2026-12-03T17:48:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zero-trust-verify-every-access-request-continuousl",
+      "article-f2458508",
+      "f2458508",
+      "zero-trust-verify-every-access-request-continuousl-61825b",
+      "zero-trust-verify-every-access-request-continuously"
     ]
   },
   {
@@ -191,6 +265,24 @@ export const news: NewsBrief[] = [
       "article-6b4f90b1",
       "6b4f90b1",
       "red-hat-issues-postgresql-odbc-security-update-2ee3be"
+    ]
+  },
+  {
+    "slug": "zero-trust-security-model-explained-78bf9c38",
+    "title": "Zero Trust Security Model Explained",
+    "summary": "Zero Trust is a cybersecurity approach that denies implicit trust to users, devices, or applications. It requires continuous verification of identity, device health, and context for each access request, limiting permissions to the minimum necessary and re-evaluating throughout sessions. Organizations should adopt Zero Trust principles by implementing identity-centric access controls, continuous monitoring, and least-privilege enforcement to reduce attack surface.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/glossary/zero-trust/",
+    "publishedAt": "2026-12-03T17:20:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zero-trust-security-model-explained",
+      "article-78bf9c38",
+      "78bf9c38",
+      "zero-trust-security-model-explained-596adb"
     ]
   },
   {
@@ -344,6 +436,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "isc-internship-experience-and-honeypot-exploration-b1e741ed",
+    "title": "ISC Internship Experience and Honeypot Exploration",
+    "summary": "The author recounts their first interaction with Dr. Ullrich during an internship discussion at the Internet Storm Center. The narrative highlights the ISC’s extensive publications, skilled handlers, and daily Stormcast, and the author’s deep dive into honeypot data. The experience underscores the value of hands-on honeypot analysis for threat intelligence professionals seeking deeper insight into attacker behaviors.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33568",
+    "publishedAt": "2026-12-03T16:26:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-internship-experience-and-honeypot-exploration",
+      "article-b1e741ed",
+      "b1e741ed",
+      "isc-internship-experience-and-honeypot-exploration-57dd81"
+    ]
+  },
+  {
     "slug": "optimizing-soc-efficiency-through-effective-threat-a045fe72",
     "title": "Optimizing SOC Efficiency Through Effective Threat Intelligence Utilization",
     "summary": "Security Operations Centers often fail to realize operational efficiency gains despite consuming high volumes of external threat intelligence data. Security analysts continue to expend significant shift hours manually validating indicators, gathering contextual background, and investigating previously documented threats. Organizations require improved operational integration of threat context to minimize manual indicator checking and recover analyst capacity during investigations.",
@@ -360,6 +470,25 @@ export const news: NewsBrief[] = [
       "a045fe72",
       "optimizing-soc-efficiency-through-effective-threat-2f423c",
       "optimizing-soc-efficiency-through-effective-threat-intellige"
+    ]
+  },
+  {
+    "slug": "bred-bank-breach-exposes-customer-data-halts-trans-7a6ed556",
+    "title": "BRED Bank Breach Exposes Customer Data, Halts Transactions",
+    "summary": "A cyberattack on French cooperative bank BRED Banque Populaire exposed customers’ personal and banking information, forcing a temporary suspension of online banking services. The attack exploited an undisclosed vulnerability to gain unauthorized access, compromising sensitive data and disrupting transaction processing. BRED applied security patches, enhanced monitoring, and notified affected customers to review account activity and change credentials.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/france-cyberattack-bred-breach",
+    "publishedAt": "2026-12-03T16:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bred-bank-breach-exposes-customer-data-halts-trans",
+      "article-7a6ed556",
+      "7a6ed556",
+      "bred-bank-breach-exposes-customer-data-halts-trans-2a33b0",
+      "bred-bank-breach-exposes-customer-data-halts-transactions"
     ]
   },
   {
@@ -465,6 +594,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "wiz-aidr-enhances-ai-estate-runtime-detection-fef3e32a",
+    "title": "Wiz AIDR Enhances AI Estate Runtime Detection",
+    "summary": "Wiz Research launched Wiz AIDR, a monitoring tool that detects manipulated and rogue AI agents across cloud, SaaS, and agentic endpoints. The tool traces agent activity, providing visibility into compromised resources and enabling rapid investigation before attackers pivot or exfiltrate data. Teams should deploy Wiz AIDR, integrate it with observability stacks, and configure automated response playbooks to mitigate agentic threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/wiz-aidr",
+    "publishedAt": "2026-12-03T15:27:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-aidr-enhances-ai-estate-runtime-detection",
+      "article-fef3e32a",
+      "fef3e32a",
+      "wiz-aidr-enhances-ai-estate-runtime-detection-b1a34d"
+    ]
+  },
+  {
+    "slug": "eu-warns-meta-of-dsa-breach-over-scam-ads-ce46c44a",
+    "title": "EU Warns Meta of DSA Breach Over Scam Ads",
+    "summary": "The European Commission warned that Meta may have breached the Digital Services Act by allowing millions of deceptive Facebook and Instagram ads. Investigators found the ads generated billions of impressions across the EU, exposing users to potential financial losses. Meta has not yet released a remediation plan, but the Commission urges stricter ad vetting and user protection.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/facebook-instagram-scam-ads/",
+    "publishedAt": "2026-12-03T15:16:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "eu-warns-meta-of-dsa-breach-over-scam-ads",
+      "article-ce46c44a",
+      "ce46c44a",
+      "eu-warns-meta-of-dsa-breach-over-scam-ads-13d667"
+    ]
+  },
+  {
     "slug": "red-hat-updates-microshift-4-21-44-security-4bc2d8cc",
     "title": "Red Hat Updates MicroShift 4.21.44 Security",
     "summary": "Red Hat released a security update for its MicroShift 4.21.44 build, fixing multiple vulnerabilities in bundled packages and container images. The fixes address potential privilege escalation or unauthorized code execution within the container runtime, with CVSS base scores listed in the advisory. Apply the MicroShift 4.21.44 update immediately; no work-arounds are provided beyond the patch.",
@@ -538,6 +703,24 @@ export const news: NewsBrief[] = [
       "article-1afad352",
       "1afad352",
       "jetbrains-security-advisory-av26-1224-531898"
+    ]
+  },
+  {
+    "slug": "attackers-extend-clickfix-into-longer-chains-3b0213f9",
+    "title": "Attackers Extend ClickFix Into Longer Chains",
+    "summary": "Attackers have evolved ClickFix from a simple script downloader into a multi-stage weapon used for malvertising lures, lateral movement, and remote access trojans. The technique now chains with additional payloads, allowing adversaries to expand foothold after initial compromise. Defenders should monitor for ClickFix signatures, block known malicious domains, and enforce least privilege to limit lateral spread.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+    "publishedAt": "2026-12-03T15:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "attackers-extend-clickfix-into-longer-chains",
+      "article-3b0213f9",
+      "3b0213f9",
+      "attackers-extend-clickfix-into-longer-chains-119183"
     ]
   },
   {
@@ -943,6 +1126,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "airbus-prefers-cso-over-ciso-says-pascal-andrei-4b8f962e",
+    "title": "Airbus Prefers CSO Over CISO, Says Pascal Andrei",
+    "summary": "Pascal Andrei, Airbus’ chief security officer, said the company’s evolving threat landscape led to replacing the traditional CISO role with a broader CSO position. The CSO model aligns security strategy with business objectives, addressing cyber risks alongside operational and supply-chain challenges. Security teams should assess if a CSO structure better matches their risk appetite and strategic goals.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+    "publishedAt": "2026-12-03T12:23:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "airbus-prefers-cso-over-ciso-says-pascal-andrei",
+      "article-4b8f962e",
+      "4b8f962e",
+      "airbus-prefers-cso-over-ciso-says-pascal-andrei-5547e2"
+    ]
+  },
+  {
     "slug": "django4shell-rce-vulnerability-exposed-cd379d3d",
     "title": "Django4Shell RCE Vulnerability Exposed",
     "summary": "A flaw in Django 4.2, identified as CVE-2026-124827, permits remote code execution via crafted HTTP requests. The vulnerability stems from improper validation of template rendering parameters, allowing attackers to inject arbitrary code; a public PoC confirms exploitation. Django has released an immediate patch; administrators should apply the update or deploy the workaround to block exploitation.",
@@ -960,6 +1161,25 @@ export const news: NewsBrief[] = [
       "article-cd379d3d",
       "cd379d3d",
       "django4shell-rce-vulnerability-exposed-3aed62"
+    ]
+  },
+  {
+    "slug": "cloudflare-targets-full-post-quantum-deployment-by-3f7010cb",
+    "title": "Cloudflare Targets Full Post-Quantum Deployment by 2027",
+    "summary": "Cloudflare announced it will complete its transition to post-quantum cryptography by 2027, accelerating the timeline from the previously planned 2029. The shift follows AI-accelerated research that has shortened the development cycle for quantum-resistant algorithms, prompting the earlier deadline. Cloudflare recommends customers upgrade to the latest TLS 1.3 configuration and monitor for any compatibility issues during the transition.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/",
+    "publishedAt": "2026-12-03T12:13:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-targets-full-post-quantum-deployment-by",
+      "article-3f7010cb",
+      "3f7010cb",
+      "cloudflare-targets-full-post-quantum-deployment-by-c2ba34",
+      "cloudflare-targets-full-post-quantum-deployment-by-2027"
     ]
   },
   {
@@ -1902,6 +2122,68 @@ export const news: NewsBrief[] = [
       "article-a0d6615c",
       "a0d6615c",
       "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
+    ]
+  },
+  {
+    "slug": "zdi-26-1175-openoffice-hypersql-incorrect-resource-4452a188",
+    "title": "ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
+    "summary": "This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-90625.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-90625"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1175-openoffice-hypersql-incorrect-resource",
+      "article-4452a188",
+      "4452a188",
+      "zdi-26-1175-openoffice-hypersql-incorrect-resource-77f3c7",
+      "zdi-26-1175-openoffice-hypersql-incorrect-resource-transfer-"
+    ]
+  },
+  {
+    "slug": "libreoffice-arbitrary-file-creation-vulnerability-8a1b8388",
+    "title": "LibreOffice Arbitrary File Creation Vulnerability",
+    "summary": "A file creation flaw in LibreOffice’s HyperSQL component lets attackers write arbitrary files when a user opens a malicious document or visits a malicious page. The vulnerability, CVE-2026-101353, scores 7.8 on CVSS and requires user interaction, but can enable persistence or code execution. LibreOffice has issued a patch in the latest update; apply it or disable HyperSQL as a workaround.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1174/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-101353"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "libreoffice-arbitrary-file-creation-vulnerability",
+      "article-8a1b8388",
+      "8a1b8388",
+      "libreoffice-arbitrary-file-creation-vulnerability-77f3c7"
+    ]
+  },
+  {
+    "slug": "zdi-26-1173-libreoffice-pict-image-parsing-uniniti-28ed93e5",
+    "title": "ZDI-26-1173: LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-101351.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1173/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-101351"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1173-libreoffice-pict-image-parsing-uniniti",
+      "article-28ed93e5",
+      "28ed93e5",
+      "zdi-26-1173-libreoffice-pict-image-parsing-uniniti-77f3c7",
+      "zdi-26-1173-libreoffice-pict-image-parsing-uninitialized-mem"
     ]
   },
   {
@@ -9230,293 +9512,6 @@ export const news: NewsBrief[] = [
       "01491743",
       "zdi-26-1166-oracle-autonomous-ai-database-apex-fin-77f3c3",
       "zdi-26-1166-oracle-autonomous-ai-database-apex-find-item-by-"
-    ]
-  },
-  {
-    "slug": "windows-win32kfull-heap-overflow-enables-local-pri-1bae6a9d",
-    "title": "Windows win32kfull Heap Overflow Enables Local Privilege Escalation",
-    "summary": "A heap-based buffer overflow in Windows win32kfull allows local attackers to elevate privileges on affected Windows installations. The flaw requires prior low-privilege code execution, has a CVSS score of 8.8, and can lead to full system compromise if exploited. Microsoft has assigned CVE-2026-50489 and recommends applying the latest security update to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-50489"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-win32kfull-heap-overflow-enables-local-pri",
-      "article-1bae6a9d",
-      "1bae6a9d",
-      "windows-win32kfull-heap-overflow-enables-local-pri-77f3c3",
-      "windows-win32kfull-heap-overflow-enables-local-privilege-esc"
-    ]
-  },
-  {
-    "slug": "foxit-pdf-reader-oob-read-enables-remote-code-exec-dc81d101",
-    "title": "Foxit PDF Reader OOB Read Enables Remote Code Execution",
-    "summary": "An out-of-bounds read in Foxit PDF Reader permits remote attackers to execute arbitrary code on affected installations. The vulnerability requires user interaction, has a CVSS score of 7.8, and can compromise the system if actively exploited. CVE-2026-130472 is assigned; vendors should apply the latest security patch to address the flaw.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-130472"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "foxit-pdf-reader-oob-read-enables-remote-code-exec",
-      "article-dc81d101",
-      "dc81d101",
-      "foxit-pdf-reader-oob-read-enables-remote-code-exec-77f3c3",
-      "foxit-pdf-reader-oob-read-enables-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "gimp-xpm-parsing-enables-remote-code-execution-1f9a0e9c",
-    "title": "GIMP XPM Parsing Enables Remote Code Execution",
-    "summary": "A remote code execution flaw in GIMP’s XPM file parser allows attackers to run arbitrary code on affected installations. The vulnerability requires user interaction, carries a CVSS score of 7.8, and can compromise the system if actively exploited. CVE-2026-134008 is assigned; applying the latest GIMP update will remediate the issue.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-134008"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "gimp-xpm-parsing-enables-remote-code-execution",
-      "article-1f9a0e9c",
-      "1f9a0e9c",
-      "gimp-xpm-parsing-enables-remote-code-execution-77f3c3"
-    ]
-  },
-  {
-    "slug": "zdi-26-1162-automationdirect-c-more-ea9-eap9-file-bf29284d",
-    "title": "ZDI-26-1162: AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-127280.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1162/",
-    "publishedAt": "2026-12-01T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-127280"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1162-automationdirect-c-more-ea9-eap9-file",
-      "article-bf29284d",
-      "bf29284d",
-      "zdi-26-1162-automationdirect-c-more-ea9-eap9-file-77f3c3",
-      "zdi-26-1162-automationdirect-c-more-ea9-eap9-file-parsing-me"
-    ]
-  },
-  {
-    "slug": "raspberry-pi-drops-browsers-daily-os-image-patches-d87de3d5",
-    "title": "Raspberry Pi Drops Browsers, Daily OS Image Patches",
-    "summary": "Raspberry Pi now rebuilds its OS images daily, removing Chromium and Firefox to curb known browser vulnerabilities. The update targets the high volume of security holes that historically appear in web browsers, shrinking the attack surface for users. Users should download the latest images and avoid legacy browser packages; Raspberry Pi recommends updating to current builds to maintain security.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/",
-    "publishedAt": "2026-12-01T05:58:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "raspberry-pi-drops-browsers-daily-os-image-patches",
-      "article-d87de3d5",
-      "d87de3d5",
-      "raspberry-pi-drops-browsers-daily-os-image-patches-53d478"
-    ]
-  },
-  {
-    "slug": "phishing-operator-exposed-via-malware-on-own-compu-143166b7",
-    "title": "Phishing Operator Exposed via Malware on Own Computers",
-    "summary": "A phishing operation used 818 domains to target customers of over 170 U.S. banks and credit unions, primarily regional institutions. The campaign’s infrastructure was traced to an operator whose own computers were infected with malware that harvested records, enabling attribution and evidence collection. The operator’s probable identity and supporting evidence were shared with law enforcement, facilitating potential legal action.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
-    "publishedAt": "2026-12-01T05:30:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phishing-operator-exposed-via-malware-on-own-compu",
-      "article-143166b7",
-      "143166b7",
-      "phishing-operator-exposed-via-malware-on-own-compu-712921",
-      "phishing-operator-exposed-via-malware-on-own-computers"
-    ]
-  },
-  {
-    "slug": "google-lets-users-opt-out-of-ai-training-keep-hist-32fb4fe2",
-    "title": "Google Lets Users Opt-Out of AI Training, Keep History",
-    "summary": "Google introduced a setting that allows users to opt out of their data being used to train AI models while preserving search history. The setting applies to future activity in Search services, including Google Search, and does not affect existing search history data. Users can enable the opt-out through the Search Settings interface; no patch or firmware update is required.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-    "publishedAt": "2026-12-01T05:27:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-lets-users-opt-out-of-ai-training-keep-hist",
-      "article-32fb4fe2",
-      "32fb4fe2",
-      "google-lets-users-opt-out-of-ai-training-keep-hist-9a5389",
-      "google-lets-users-opt-out-of-ai-training-keep-history"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-json-glib-security-update-902d94b4",
-    "title": "Red Hat Issues Important json-glib Security Update for RHEL 9",
-    "summary": "Red Hat released an important security update for the json-glib library on Red Hat Enterprise Linux 9. The update addresses multiple vulnerabilities that could lead to memory corruption or denial of service, with CVSS scores indicating significant risk; CVE identifiers are provided in the advisory references. Users should apply the json-glib update promptly to mitigate the identified security weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104787",
-    "publishedAt": "2026-12-01T05:21:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-json-glib-security-update",
-      "article-902d94b4",
-      "902d94b4",
-      "red-hat-issues-important-json-glib-security-update-2ee25a",
-      "red-hat-issues-important-json-glib-security-update-for-rhel-"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-node-js-26-security-update-08b0d294",
-    "title": "Red Hat Releases Node.js 26 Security Update",
-    "summary": "Red Hat has issued a security update for the nodejs:26 module on RHEL 9, addressing multiple vulnerabilities. The update carries an Important impact rating, with CVSS scores available via referenced CVE links, indicating moderate to high risk. Administrators should apply the nodejs:26 update promptly to eliminate the identified weaknesses and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104733",
-    "publishedAt": "2026-12-01T05:16:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-node-js-26-security-update",
-      "article-08b0d294",
-      "08b0d294",
-      "red-hat-releases-node-js-26-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-grafana-security-update-8bdad703",
-    "title": "Red Hat Issues Grafana Security Update",
-    "summary": "Red Hat released a security update for Grafana on RHEL 9, addressing several vulnerabilities. The update is rated Moderate, with CVSS scores linked to CVE references, reflecting medium risk. Users should install the Grafana update to mitigate the identified weaknesses, preserve platform stability, and ensure compliance with security best practices.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104779",
-    "publishedAt": "2026-12-01T05:16:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-grafana-security-update",
-      "article-8bdad703",
-      "8bdad703",
-      "red-hat-issues-grafana-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "cisa-flags-exploited-rejetto-hfs-vulnerability-6ca0d429",
-    "title": "CISA Flags Exploited Rejetto HFS Vulnerability",
-    "summary": "CISA identified active exploitation of a Rejetto HTTP File Server flaw, CVE-2026-61500, targeting Check Point servers. The vulnerability arises from a cryptographically weak pseudo-random number generator, rated CVSS 9.3, enabling attackers to bypass authentication and execute arbitrary code. Red Hat and Check Point should apply the available patches and disable the vulnerable HFS service immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-    "publishedAt": "2026-12-01T05:10:24.000Z",
-    "cves": [
-      "CVE-2026-61500"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-flags-exploited-rejetto-hfs-vulnerability",
-      "article-6ca0d429",
-      "6ca0d429",
-      "cisa-flags-exploited-rejetto-hfs-vulnerability-6ab9c5"
-    ]
-  },
-  {
-    "slug": "cybersecurity-jobs-open-dec-1-2026-93af1b75",
-    "title": "Cybersecurity Jobs Open Dec 1, 2026",
-    "summary": "Help Net Security posted several cybersecurity roles for December 1, 2026, including analyst and technical specialist positions. The analyst role in Ireland focuses on incident investigations, detection use-case validation, and vulnerability management oversight. The UK technical specialist position emphasizes design, review, and support of security controls across IT environments globally.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/cybersecurity-jobs-available-right-now-december-1-2026/",
-    "publishedAt": "2026-12-01T05:00:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cybersecurity-jobs-open-dec-1-2026",
-      "article-93af1b75",
-      "93af1b75",
-      "cybersecurity-jobs-open-dec-1-2026-118f6d"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-update-for-rhel-1-ebb60fff",
-    "title": "Red Hat Releases Critical Kernel Update for RHEL 10",
-    "summary": "A critical kernel update has been released for Red Hat Enterprise Linux 10, addressing multiple security vulnerabilities. The update fixes bugs that could allow privilege escalation or denial of service, with CVSS scores indicating high severity; specific CVE identifiers are listed in the advisory references. Red Hat recommends applying the kernel update immediately to mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105695",
-    "publishedAt": "2026-12-01T04:48:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-update-for-rhel-1",
-      "article-ebb60fff",
-      "ebb60fff",
-      "red-hat-releases-critical-kernel-update-for-rhel-1-2ee2cb",
-      "red-hat-releases-critical-kernel-update-for-rhel-10"
-    ]
-  },
-  {
-    "slug": "qtsvg-recursion-bug-enables-denial-of-service-22188ec8",
-    "title": "QtSvg Recursion Bug Enables Denial of Service",
-    "summary": "A flaw in QtSvg’s recursion handling lets attackers craft deeply nested SVG files that trigger a stack overflow, crashing applications. The issue arises from missing bounds checks during SVG parsing, causing denial of service without authentication; no CVE is assigned. Until an official Qt update is issued, users should avoid automatic SVG rendering or validate file depth before processing.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9291-1",
-    "publishedAt": "2026-12-01T04:41:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "qtsvg-recursion-bug-enables-denial-of-service",
-      "article-22188ec8",
-      "22188ec8",
-      "qtsvg-recursion-bug-enables-denial-of-service-7e6971"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-nodejs-24-security-update-6e45446b",
-    "title": "Red Hat Issues nodejs:24 Security Update",
-    "summary": "A security update for the nodejs:24 module on Red Hat Enterprise Linux 9 addresses multiple vulnerabilities. The update carries an Important impact rating, with CVSS base scores listed for each referenced CVE, indicating medium-to-high severity flaws. Red Hat recommends applying the nodejs:24 update immediately to mitigate the identified weaknesses and ensure system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104735",
-    "publishedAt": "2026-12-01T04:31:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-nodejs-24-security-update",
-      "article-6e45446b",
-      "6e45446b",
-      "red-hat-issues-nodejs-24-security-update-2ee25a"
     ]
   }
 ];
