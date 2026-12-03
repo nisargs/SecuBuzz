@@ -11,6 +11,78 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "uk-bans-ransom-payments-for-public-sector-433b548a",
+    "title": "UK Bans Ransom Payments for Public Sector",
+    "summary": "The UK government announced a ban on ransom payments for public sector organizations and critical national infrastructure providers. The policy aims to deter ransomware actors by removing the financial incentive, but it does not alter existing attack vectors or vulnerabilities. Organizations must adjust incident response plans to comply, ensuring no ransom is paid and focusing on backup and recovery strategies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "publishedAt": "2026-12-03T11:33:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-bans-ransom-payments-for-public-sector",
+      "article-433b548a",
+      "433b548a",
+      "uk-bans-ransom-payments-for-public-sector-592ab0"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-flatpak-security-update-3ab47cd6",
+    "title": "Red Hat Issues Flatpak Security Update",
+    "summary": "Red Hat released an Important security update for Flatpak on RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple vulnerabilities whose CVSS base scores are listed in the referenced CVE links, but no public exploit is reported. Administrators should apply the RHSA-2026:107666 update immediately to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107666",
+    "publishedAt": "2026-12-03T11:06:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-flatpak-security-update",
+      "article-3ab47cd6",
+      "3ab47cd6",
+      "red-hat-issues-flatpak-security-update-2ee3b3"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-webkit2gtk3-security-update-294ae878",
+    "title": "Red Hat Issues WebKit2GTK3 Security Update",
+    "summary": "Red Hat released an Important security update for WebKit2GTK3 on RHEL 9.8 Extended Update Support. The update fixes multiple critical vulnerabilities whose CVSS base scores are provided via the referenced CVE links, with no public exploit disclosed. System administrators should install the RHSA-2026:107655 update promptly to close the security gaps.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107655",
+    "publishedAt": "2026-12-03T11:06:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-webkit2gtk3-security-update",
+      "article-294ae878",
+      "294ae878",
+      "red-hat-issues-webkit2gtk3-security-update-2ee3b3"
+    ]
+  },
+  {
+    "slug": "github-enhances-code-vulnerability-scanning-3071754d",
+    "title": "GitHub Enhances Code Vulnerability Scanning",
+    "summary": "GitHub announced new scanning capabilities that analyze code as it is written, during pull request reviews, and in existing repositories. The platform reported detecting over 200 million vulnerabilities between January and October 2026, highlighting the scale of security gaps in modern codebases.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/",
+    "publishedAt": "2026-12-03T11:03:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-enhances-code-vulnerability-scanning",
+      "article-3071754d",
+      "3071754d",
+      "github-enhances-code-vulnerability-scanning-5980a7"
+    ]
+  },
+  {
     "slug": "google-releases-android-december-2026-security-upd-ba101400",
     "title": "Google Releases Android December 2026 Security Update",
     "summary": "Google released Android December 2026 updates patching multiple vulnerabilities and adding privacy features. The update addresses unspecified security flaws and enhances scam protection, but no CVE IDs are disclosed; the patch mitigates potential exploitation vectors. Android users should install the December 2026 update via OTA or manual download to ensure protection.",
@@ -27,24 +99,6 @@ export const news: NewsBrief[] = [
       "ba101400",
       "google-releases-android-december-2026-security-upd-254cf1",
       "google-releases-android-december-2026-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-flatpak-security-update-c7b9d7fb",
-    "title": "Red Hat Issues Flatpak Security Update",
-    "summary": "Red Hat released an important security update for Flatpak on RHEL 9.6 EUS. The update addresses multiple vulnerabilities referenced by CVE links, with a CVSS base score indicating significant risk, but no specific CVE IDs are disclosed in the advisory. Users should apply the Flatpak update immediately via the package manager to mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107643",
-    "publishedAt": "2026-12-03T10:12:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-flatpak-security-update",
-      "article-c7b9d7fb",
-      "c7b9d7fb",
-      "red-hat-issues-flatpak-security-update-2ee3b3"
     ]
   },
   {
@@ -129,6 +183,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-107640-moderate-python3-12-security-upda-29f299ed",
+    "title": "RHSA-2026:107640: Moderate: python3.12 security update",
+    "summary": "An update for python3.12 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107640",
+    "publishedAt": "2026-12-03T09:11:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-107640-moderate-python3-12-security-upda",
+      "article-29f299ed",
+      "29f299ed",
+      "rhsa-2026-107640-moderate-python3-12-security-upda-2ee3b3",
+      "rhsa-2026-107640-moderate-python3-12-security-update"
+    ]
+  },
+  {
     "slug": "port-of-rotterdam-authority-breach-reveals-employe-6006b877",
     "title": "Port of Rotterdam Authority Breach Reveals Employee Data",
     "summary": "The Port of Rotterdam Authority disclosed that threat actors accessed employees' personal information during a recent cyberattack. The breach exposed sensitive personal data, potentially including contact details and employment records, though no financial or credential theft was reported. The authority should conduct a forensic investigation, notify affected employees, and review access controls to prevent future incidents.",
@@ -145,6 +218,25 @@ export const news: NewsBrief[] = [
       "6006b877",
       "port-of-rotterdam-authority-breach-reveals-employe-4aa87d",
       "port-of-rotterdam-authority-breach-reveals-employee-data"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-103810-important-openshift-container-pla-9bd8afed",
+    "title": "RHSA-2026:103810: Important: OpenShift Container Platform 4.16.76 packages and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.16.76 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103810",
+    "publishedAt": "2026-12-03T08:58:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-103810-important-openshift-container-pla",
+      "article-9bd8afed",
+      "9bd8afed",
+      "rhsa-2026-103810-important-openshift-container-pla-2ee1e9",
+      "rhsa-2026-103810-important-openshift-container-platform-4-16"
     ]
   },
   {
@@ -219,6 +311,43 @@ export const news: NewsBrief[] = [
       "9a6822ed",
       "rhsa-2026-103507-important-openshift-container-pla-2ee1dd",
       "rhsa-2026-103507-important-openshift-container-platform-4-18"
+    ]
+  },
+  {
+    "slug": "aikido-secures-370m-to-accelerate-fix-deployment-a3bea06f",
+    "title": "Aikido Secures $370M to Accelerate Fix Deployment",
+    "summary": "Aikido Security raised $370 million in Series C at a $4 billion valuation, led by PSG Equity and joined by ADIA and Macquarie Capital. The capital aims to accelerate delivery of security fixes into production, reducing time between vulnerability discovery and remediation. Aikido’s platform automates patch testing, deployment, and verification, enabling faster, safer rollout of critical security updates.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/",
+    "publishedAt": "2026-12-03T08:07:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aikido-secures-370m-to-accelerate-fix-deployment",
+      "article-a3bea06f",
+      "a3bea06f",
+      "aikido-secures-370m-to-accelerate-fix-deployment-127201"
+    ]
+  },
+  {
+    "slug": "major-tech-firms-endorse-post-quantum-encryption-p-68caf63e",
+    "title": "Major Tech Firms Endorse Post-Quantum Encryption Push",
+    "summary": "Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle endorsed a U.S. government call for post-quantum encryption, urging adoption of NIST-approved quantum-safe algorithms. The statement follows a December 2 CISA announcement and signals industry support for the NIST post-quantum cryptography standardization effort. Organizations are encouraged to begin migrating to NIST-approved post-quantum algorithms to safeguard future internet systems against quantum threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/",
+    "publishedAt": "2026-12-03T08:00:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "major-tech-firms-endorse-post-quantum-encryption-p",
+      "article-68caf63e",
+      "68caf63e",
+      "major-tech-firms-endorse-post-quantum-encryption-p-7f506f",
+      "major-tech-firms-endorse-post-quantum-encryption-push"
     ]
   },
   {
@@ -554,6 +683,24 @@ export const news: NewsBrief[] = [
       "73a417a3",
       "red-hat-issues-important-update-for-postgresql-odb-2ee3ab",
       "red-hat-issues-important-update-for-postgresql-odbc-on-rhel-"
+    ]
+  },
+  {
+    "slug": "top-10-brand-protection-tools-ranked-2026-58f0db2b",
+    "title": "Top 10 Brand Protection Tools Ranked 2026",
+    "summary": "The article ranks the top ten brand protection and anti-impersonation tools for 2026, covering spoofed domains and credential-harvesting pages. It separates security teams’ focus on domain spoofing from legal teams’ emphasis on knock-offs, grey-market sellers, and trademark abuse. The post offers scoring and ranking to help organizations choose tools that address both technical and legal brand protection needs.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-brand-protection/",
+    "publishedAt": "2026-12-03T05:48:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-brand-protection-tools-ranked-2026",
+      "article-58f0db2b",
+      "58f0db2b",
+      "top-10-brand-protection-tools-ranked-2026-40f366"
     ]
   },
   {
@@ -9325,172 +9472,6 @@ export const news: NewsBrief[] = [
       "article-a0583d81",
       "a0583d81",
       "crun-runtime-vulnerability-affects-rhel-9-4-sap-2ee259"
-    ]
-  },
-  {
-    "slug": "cyberav3ngers-target-water-and-wastewater-systems-a36f59d1",
-    "title": "CyberAv3ngers Target Water and Wastewater Systems",
-    "summary": "Unit 42 uncovered a campaign by the CyberAv3ngers group targeting internet-exposed water and wastewater control systems. The attackers leveraged exposed SCADA interfaces and vulnerable firmware to gain remote access, potentially disrupting water treatment processes; no public exploit is confirmed. Security teams should harden network segmentation, update firmware, and monitor for anomalous SCADA traffic to mitigate the threat.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-    "publishedAt": "2026-11-30T22:00:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cyberav3ngers-target-water-and-wastewater-systems",
-      "article-a36f59d1",
-      "a36f59d1",
-      "cyberav3ngers-target-water-and-wastewater-systems-4ff5d8"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-update-for-python-dns-vulnerability-8b261844",
-    "title": "Red Hat Issues Update for python-dns Vulnerability",
-    "summary": "A security flaw in the python-dns library used by Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Extended Update Support enables potential exploitation. Red Hat Product Security rates the issue as Important, with a CVSS base score available via referenced CVE links. The vendor has released an update; administrators should apply the patch to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104752",
-    "publishedAt": "2026-11-30T21:57:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-update-for-python-dns-vulnerability",
-      "article-8b261844",
-      "8b261844",
-      "red-hat-issues-update-for-python-dns-vulnerability-2ee25a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-update-for-perl-net-dns-vulnerabili-ee357a99",
-    "title": "Red Hat Issues Update for perl-Net-DNS Vulnerability",
-    "summary": "A security flaw in the perl-Net-DNS library used by Red Hat Enterprise Linux 8 enables potential exploitation. Red Hat Product Security rates the issue as Important, with a CVSS base score available through referenced CVE links. The vendor has issued an update; administrators should apply the patch immediately to eliminate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104757",
-    "publishedAt": "2026-11-30T21:55:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-update-for-perl-net-dns-vulnerabili",
-      "article-ee357a99",
-      "ee357a99",
-      "red-hat-issues-update-for-perl-net-dns-vulnerabili-2ee25a",
-      "red-hat-issues-update-for-perl-net-dns-vulnerability"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-qt5-qtdeclarative-update-for-rhel7-3dbad7cd",
-    "title": "Red Hat Issues qt5-qtdeclarative Update for RHEL7 ELS",
-    "summary": "Red Hat released a security update for qt5-qtdeclarative on RHEL7 ELS, addressing multiple vulnerabilities rated as Important to protect against potential exploitation. The update mitigates issues identified in the component, with CVSS base scores provided via CVE references and ensures compliance with security best practices. Red Hat recommends applying the update immediately to maintain system integrity and prevent unauthorized access.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104748",
-    "publishedAt": "2026-11-30T21:37:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-qt5-qtdeclarative-update-for-rhel7",
-      "article-3dbad7cd",
-      "3dbad7cd",
-      "red-hat-issues-qt5-qtdeclarative-update-for-rhel7-2ee25a",
-      "red-hat-issues-qt5-qtdeclarative-update-for-rhel7-els"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-webkit2gtk3-update-for-rhel9-6-eus-d1948261",
-    "title": "Red Hat Issues webkit2gtk3 Update for RHEL9.6 EUS",
-    "summary": "Red Hat released a security update for webkit2gtk3 on RHEL9.6 EUS, addressing multiple vulnerabilities rated as Important to mitigate exploitation risks. The update corrects identified flaws in the component, with CVSS base scores available through CVE references, ensuring compliance with security standards. Red Hat advises applying the update promptly to preserve system integrity and prevent potential unauthorized access.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104759",
-    "publishedAt": "2026-11-30T21:34:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-webkit2gtk3-update-for-rhel9-6-eus",
-      "article-d1948261",
-      "d1948261",
-      "red-hat-issues-webkit2gtk3-update-for-rhel9-6-eus-2ee25a"
-    ]
-  },
-  {
-    "slug": "google-ends-ai-training-search-history-blocking-1c8948b7",
-    "title": "Google Ends AI Training Search History Blocking",
-    "summary": "Google announced it will no longer block search history for users who opt out of AI training. The change follows user protests after the company removed non-shared search results from its training data, potentially affecting personalization and privacy. Google’s updated policy now retains opt-out search data, and users can manage preferences via the privacy settings dashboard.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
-    "publishedAt": "2026-11-30T21:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-ends-ai-training-search-history-blocking",
-      "article-1c8948b7",
-      "1c8948b7",
-      "google-ends-ai-training-search-history-blocking-221e84"
-    ]
-  },
-  {
-    "slug": "turnitin-confirms-student-data-breach-cb967b7a",
-    "title": "Turnitin Confirms Student Data Breach",
-    "summary": "Turnitin confirmed a breach exposing student data after threat actors accessed its systems between Oct 1 and Nov 23. The attackers exploited internal vulnerabilities to retrieve sensitive educational records, though the full extent of exfiltration is still under investigation. Turnitin advised users to monitor account activity, change credentials, and is conducting a forensic review to assess impact.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-    "publishedAt": "2026-11-30T21:26:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "turnitin-confirms-student-data-breach",
-      "article-cb967b7a",
-      "cb967b7a",
-      "turnitin-confirms-student-data-breach-1798a8"
-    ]
-  },
-  {
-    "slug": "ghana-warns-of-cyberattacks-disrupting-national-ba-817a3dab",
-    "title": "Ghana Warns of Cyberattacks Disrupting National Banking System",
-    "summary": "Ghana's central bank issued a warning regarding ongoing cybersecurity incidents impacting dozens of commercial banks across the national financial system. The cyberattacks caused operational disruptions to banking services, threatening the stability and integrity of the country's broader financial infrastructure. Financial institutions must implement heightened monitoring, incident response protocols, and defensive security controls to mitigate further sector-wide operational disruption.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/ghana-cyberattack-financial-system",
-    "publishedAt": "2026-11-30T21:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ghana-warns-of-cyberattacks-disrupting-national-ba",
-      "article-817a3dab",
-      "817a3dab",
-      "ghana-warns-of-cyberattacks-disrupting-national-ba-1b3e95",
-      "ghana-warns-of-cyberattacks-disrupting-national-banking-syst"
-    ]
-  },
-  {
-    "slug": "former-ciso-discusses-evolution-of-security-progra-80fa1720",
-    "title": "Former CISO Discusses Evolution of Security Program Management",
-    "summary": "Longtime former Chief Information Security Officer Renee Guttmann shared historical insights regarding three decades of cybersecurity leadership across major enterprise environments. According to Guttmann, modern security leadership roles have shifted significantly from traditional risk management toward building operational resilience across enterprises.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
-    "publishedAt": "2026-11-30T20:48:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "former-ciso-discusses-evolution-of-security-progra",
-      "article-80fa1720",
-      "80fa1720",
-      "former-ciso-discusses-evolution-of-security-progra-119277",
-      "former-ciso-discusses-evolution-of-security-program-manageme"
     ]
   }
 ];

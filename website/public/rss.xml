@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:45:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:45:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UK Bans Ransom Payments for Public Sector</title>
+      <link>https://secubuzz.com/news/uk-bans-ransom-payments-for-public-sector-433b548a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-bans-ransom-payments-for-public-sector-433b548a</guid>
+      <description><![CDATA[The UK government announced a ban on ransom payments for public sector organizations and critical national infrastructure providers. The policy aims to deter ransomware actors by removing the financial incentive, but it does not alter existing attack vectors or vulnerabilities. Organizations must adjust incident response plans to comply, ensuring no ransom is paid and focusing on backup and recovery strategies.]]></description>
+      <pubDate>Thu, 03 Dec 2026 11:33:14 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Flatpak Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-flatpak-security-update-3ab47cd6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-flatpak-security-update-3ab47cd6</guid>
+      <description><![CDATA[Red Hat released an Important security update for Flatpak on RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple vulnerabilities whose CVSS base scores are listed in the referenced CVE links, but no public exploit is reported. Administrators should apply the RHSA-2026:107666 update immediately to mitigate the identified weaknesses.]]></description>
+      <pubDate>Thu, 03 Dec 2026 11:06:41 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107666">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues WebKit2GTK3 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-webkit2gtk3-security-update-294ae878</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-webkit2gtk3-security-update-294ae878</guid>
+      <description><![CDATA[Red Hat released an Important security update for WebKit2GTK3 on RHEL 9.8 Extended Update Support. The update fixes multiple critical vulnerabilities whose CVSS base scores are provided via the referenced CVE links, with no public exploit disclosed. System administrators should install the RHSA-2026:107655 update promptly to close the security gaps.]]></description>
+      <pubDate>Thu, 03 Dec 2026 11:06:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107655">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitHub Enhances Code Vulnerability Scanning</title>
+      <link>https://secubuzz.com/news/github-enhances-code-vulnerability-scanning-3071754d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-enhances-code-vulnerability-scanning-3071754d</guid>
+      <description><![CDATA[GitHub announced new scanning capabilities that analyze code as it is written, during pull request reviews, and in existing repositories. The platform reported detecting over 200 million vulnerabilities between January and October 2026, highlighting the scale of security gaps in modern codebases.]]></description>
+      <pubDate>Thu, 03 Dec 2026 11:03:16 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Google Releases Android December 2026 Security Update</title>
       <link>https://secubuzz.com/news/google-releases-android-december-2026-security-upd-ba101400</link>
@@ -14,15 +50,6 @@
       <description><![CDATA[Google released Android December 2026 updates patching multiple vulnerabilities and adding privacy features. The update addresses unspecified security flaws and enhances scam protection, but no CVE IDs are disclosed; the patch mitigates potential exploitation vectors. Android users should install the December 2026 update via OTA or manual download to ensure protection.]]></description>
       <pubDate>Thu, 03 Dec 2026 10:32:11 GMT</pubDate>
       <source url="https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Flatpak Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-flatpak-security-update-c7b9d7fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-flatpak-security-update-c7b9d7fb</guid>
-      <description><![CDATA[Red Hat released an important security update for Flatpak on RHEL 9.6 EUS. The update addresses multiple vulnerabilities referenced by CVE links, with a CVSS base score indicating significant risk, but no specific CVE IDs are disclosed in the advisory. Users should apply the Flatpak update immediately via the package manager to mitigate the identified risks.]]></description>
-      <pubDate>Thu, 03 Dec 2026 10:12:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107643">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -62,6 +89,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:107640: Moderate: python3.12 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-107640-moderate-python3-12-security-upda-29f299ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107640-moderate-python3-12-security-upda-29f299ed</guid>
+      <description><![CDATA[An update for python3.12 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 03 Dec 2026 09:11:18 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107640">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Port of Rotterdam Authority Breach Reveals Employee Data</title>
       <link>https://secubuzz.com/news/port-of-rotterdam-authority-breach-reveals-employe-6006b877</link>
       <guid isPermaLink="true">https://secubuzz.com/news/port-of-rotterdam-authority-breach-reveals-employe-6006b877</guid>
@@ -69,6 +105,15 @@
       <pubDate>Thu, 03 Dec 2026 09:08:34 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>RHSA-2026:103810: Important: OpenShift Container Platform 4.16.76 packages and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-103810-important-openshift-container-pla-9bd8afed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-103810-important-openshift-container-pla-9bd8afed</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.16.76 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 03 Dec 2026 08:58:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:103810">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>AI Agent Attempts Credential Harvest at Perplexity</title>
@@ -104,6 +149,24 @@
       <description><![CDATA[Red Hat OpenShift Container Platform release 4.18.61 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
       <pubDate>Thu, 03 Dec 2026 08:14:35 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:103507">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Aikido Secures $370M to Accelerate Fix Deployment</title>
+      <link>https://secubuzz.com/news/aikido-secures-370m-to-accelerate-fix-deployment-a3bea06f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aikido-secures-370m-to-accelerate-fix-deployment-a3bea06f</guid>
+      <description><![CDATA[Aikido Security raised $370 million in Series C at a $4 billion valuation, led by PSG Equity and joined by ADIA and Macquarie Capital. The capital aims to accelerate delivery of security fixes into production, reducing time between vulnerability discovery and remediation. Aikido’s platform automates patch testing, deployment, and verification, enabling faster, safer rollout of critical security updates.]]></description>
+      <pubDate>Thu, 03 Dec 2026 08:07:53 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Major Tech Firms Endorse Post-Quantum Encryption Push</title>
+      <link>https://secubuzz.com/news/major-tech-firms-endorse-post-quantum-encryption-p-68caf63e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/major-tech-firms-endorse-post-quantum-encryption-p-68caf63e</guid>
+      <description><![CDATA[Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle endorsed a U.S. government call for post-quantum encryption, urging adoption of NIST-approved quantum-safe algorithms. The statement follows a December 2 CISA announcement and signals industry support for the NIST post-quantum cryptography standardization effort. Organizations are encouraged to begin migrating to NIST-approved post-quantum algorithms to safeguard future internet systems against quantum threats.]]></description>
+      <pubDate>Thu, 03 Dec 2026 08:00:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -269,6 +332,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Top 10 Brand Protection Tools Ranked 2026</title>
+      <link>https://secubuzz.com/news/top-10-brand-protection-tools-ranked-2026-58f0db2b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-10-brand-protection-tools-ranked-2026-58f0db2b</guid>
+      <description><![CDATA[The article ranks the top ten brand protection and anti-impersonation tools for 2026, covering spoofed domains and credential-harvesting pages. It separates security teams’ focus on domain spoofing from legal teams’ emphasis on knock-offs, grey-market sellers, and trademark abuse. The post offers scoring and ranking to help organizations choose tools that address both technical and legal brand protection needs.]]></description>
+      <pubDate>Thu, 03 Dec 2026 05:48:45 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-brand-protection/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Iranian Hackers Target U.S. and U.K. Water Systems</title>
       <link>https://secubuzz.com/news/iranian-hackers-target-u-s-and-u-k-water-systems-323a25a3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/iranian-hackers-target-u-s-and-u-k-water-systems-323a25a3</guid>
@@ -383,78 +455,6 @@
       <description><![CDATA[OpenSSL in Ubuntu 26.04 LTS contains memory handling flaws that may let remote attackers trigger denial of service or execute code. Identified as CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, and CVE-2026-121482, the bugs arise from improper memory and frame queue handling. Ubuntu has issued patches; administrators should apply updates immediately to prevent exploitation.]]></description>
       <pubDate>Thu, 03 Dec 2026 00:59:31 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9466-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome 159 Released for Android</title>
-      <link>https://secubuzz.com/news/chrome-159-released-for-android-0778abb8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-159-released-for-android-0778abb8</guid>
-      <description><![CDATA[Google released Chrome 159 for Android to a small subset of users. The update focuses on stability and performance enhancements, with no security vulnerabilities disclosed. Users can install the update via Google Play within the next few days; bug reports should be filed through the Chrome bug tracker in the near future.]]></description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_02017500733.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>spice-gtk Vulnerabilities Enable Server-Side Exploits</title>
-      <link>https://secubuzz.com/news/spice-gtk-vulnerabilities-enable-server-side-explo-942ad68c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/spice-gtk-vulnerabilities-enable-server-side-explo-942ad68c</guid>
-      <description><![CDATA[spice-gtk failed to validate message sizes during demarshalling, letting a malicious authenticated server crash the client or possibly execute code. The flaw, CVE-2018-10873, and a separate QUIC image decoding issue (CVE-2020-14355) could cause denial of service or remote code execution on Ubuntu 16.04 and 18.04. Ubuntu patched both CVEs; users should update spice-gtk to the latest version.]]></description>
-      <pubDate>Wed, 02 Dec 2026 23:39:23 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9465-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Quantum Threats Demand Crypto-Agility Shift</title>
-      <link>https://secubuzz.com/news/quantum-threats-demand-crypto-agility-shift-a3fe44e0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/quantum-threats-demand-crypto-agility-shift-a3fe44e0</guid>
-      <description><![CDATA[Quantum computing threatens single-algorithm encryption, prompting security experts to advocate for crypto-agility. Threat actors are already preparing to exploit legacy ciphers, making the transition to multi-algorithm schemes urgent. Organizations should adopt modular cryptographic libraries, conduct cipher-strength assessments, and plan phased migrations to mitigate future quantum risks and ensure backward compatibility during the rollout.]]></description>
-      <pubDate>Wed, 02 Dec 2026 23:00:38 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/">Unit 42</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9450-1: matio vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9450-1-matio-vulnerabilities-fdc84804</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9450-1-matio-vulnerabilities-fdc84804</guid>
-      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. (CVE-2022-1515) It was discovered that matio did not properly handle certain MAT files. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-2337) It was discovered that matio did not properly handle certain MAT files.]]></description>
-      <pubDate>Wed, 02 Dec 2026 22:37:57 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9450-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Osaic Wealth Breach Exposes 3.3 Million Personal Records</title>
-      <link>https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-personal-r-d51cd60c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/osaic-wealth-breach-exposes-3-3-million-personal-r-d51cd60c</guid>
-      <description><![CDATA[A data breach at Osaic Wealth exposed sensitive personal information of 3.3 million customers. The breach resulted from unauthorized access to the broker-dealer’s customer database, compromising names, addresses, SSNs, and account details, though no financial data was reported. Osaic Wealth notified affected clients, advised monitoring, and is working with security teams to investigate the intrusion and strengthen access controls.]]></description>
-      <pubDate>Wed, 02 Dec 2026 22:32:39 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>USN-9451-1: NASM vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9451-1-nasm-vulnerabilities-1a230db7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9451-1-nasm-vulnerabilities-1a230db7</guid>
-      <description><![CDATA[This issue only affected Ubuntu 22.04 LTS. (CVE-2020-21528) It was discovered that NASM did not properly handle relocations for which no suitable symbol could be found when generating a.out object output, leading to a NULL pointer dereference. This issue only affected Ubuntu 22.04 LTS. (CVE-2022-46457) It was discovered that NASM incorrectly handled invalid radix specifiers in macro parameters, leading to a NULL pointer dereference.]]></description>
-      <pubDate>Wed, 02 Dec 2026 22:08:23 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9451-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Hugging Face Removes 3,500 Pages of Fake Game Cheats</title>
-      <link>https://secubuzz.com/news/hugging-face-removes-3-500-pages-of-fake-game-chea-49418da7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hugging-face-removes-3-500-pages-of-fake-game-chea-49418da7</guid>
-      <description><![CDATA[Hugging Face removed 3,500 pages that distributed fake game cheat tools. The pages contained links that redirected users to download information-stealing malware masquerading as game cheats, compromising personal data of unsuspecting gamers. The platform has purged the malicious content, issued a warning to users, and is monitoring for similar phishing attempts.]]></description>
-      <pubDate>Wed, 02 Dec 2026 21:57:23 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server</title>
-      <link>https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-f162cd54</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-142134-uncontrolled-search-path-element-i-f162cd54</guid>
-      <description><![CDATA[Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.]]></description>
-      <pubDate>Wed, 02 Dec 2026 21:36:14 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/">AWS Security Bulletins</source>
       <category>CVE</category>
     </item>
   </channel>
