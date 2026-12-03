@@ -11,6 +11,104 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "china-hackers-hide-attacks-via-hijacked-routers-9aa338d3",
+    "title": "China Hackers Hide Attacks via Hijacked Routers",
+    "summary": "China-linked threat actors use hijacked routers and proxy servers to obscure attack origins, complicating attribution. The ConfettiMagic study shows traffic routed through compromised devices before reaching targets, masking command and control nodes. Defenders should actively monitor anomalous traffic, block known malicious IPs, and segment networks to limit lateral movement comprehensively.",
+    "category": "Nation State",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/china-linked-hackers-routers/",
+    "publishedAt": "2026-12-03T14:28:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "china-hackers-hide-attacks-via-hijacked-routers",
+      "article-9aa338d3",
+      "9aa338d3",
+      "china-hackers-hide-attacks-via-hijacked-routers-d3203b"
+    ]
+  },
+  {
+    "slug": "fake-gta-vi-launcher-steals-passwords-07ea35ec",
+    "title": "Fake GTA VI Launcher Steals Passwords",
+    "summary": "A counterfeit GTA VI launcher, GTA6Cloud, delivers malware that harvests saved passwords, browser sessions, and crypto wallet data. The malicious app is distributed via a download page offering ZIP and command-line installers, allowing users to unknowingly run the payload. Defenders should block the GTA6Cloud domain, remove the malware, and enforce multi-factor authentication to mitigate credential theft.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/",
+    "publishedAt": "2026-12-03T14:26:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-gta-vi-launcher-steals-passwords",
+      "article-07ea35ec",
+      "07ea35ec",
+      "fake-gta-vi-launcher-steals-passwords-27cb6b"
+    ]
+  },
+  {
+    "slug": "device-code-phishing-campaign-creates-rogue-entra-3beb8ee2",
+    "title": "Device-Code Phishing Campaign Creates Rogue Entra ID Registrations Across Hundreds of Tenants",
+    "summary": "Device-code phishing attackers registered over 400 rogue Windows devices in more than 300 Microsoft Entra ID tenants, bypassing standard authentication. The exploit abuses the device-code flow, allowing attackers to create authenticated identities without credential compromise. Microsoft urges organizations to audit device registration logs, revoke suspicious devices, and enforce stricter authentication policies.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "publishedAt": "2026-12-03T14:14:17.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Huntress",
+        "sourceUrl": "https://www.huntress.com/blog/device-code-phishing-m365-registrations"
+      }
+    ],
+    "aliases": [
+      "device-code-phishing-campaign-creates-rogue-entra",
+      "article-3beb8ee2",
+      "3beb8ee2",
+      "device-code-phishing-campaign-creates-rogue-entra-57bb70",
+      "device-code-phishing-campaign-creates-rogue-entra-id-registr"
+    ]
+  },
+  {
+    "slug": "lunex-stealer-uses-fake-translate-extension-in-eur-83469948",
+    "title": "Lunex Stealer Uses Fake Translate Extension in Europe",
+    "summary": "Researchers uncovered a delivery chain that deploys the Lunex stealer via a counterfeit Google Translate extension targeting European hospitality firms. The malware is a heavily obfuscated JScript file that unpacks a PowerShell stager, enabling attackers to execute commands and exfiltrate credentials. Security teams should block the extension, update browser policies, and deploy endpoint detection to isolate the JScript payload.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "publishedAt": "2026-12-03T14:13:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lunex-stealer-uses-fake-translate-extension-in-eur",
+      "article-83469948",
+      "83469948",
+      "lunex-stealer-uses-fake-translate-extension-in-eur-17b7e0",
+      "lunex-stealer-uses-fake-translate-extension-in-europe"
+    ]
+  },
+  {
+    "slug": "governments-urge-rapid-post-quantum-cryptography-a-4dbe1b17",
+    "title": "Governments Urge Rapid Post-Quantum Cryptography Adoption",
+    "summary": "The NSA revealed that AI developers privately disclosed cryptographic weaknesses, prompting governments and tech giants to accelerate post-quantum cryptography adoption. Current public-key schemes may become vulnerable to quantum attacks, so stakeholders are urged to transition to PQC standards before exploitation. Organizations should evaluate PQC libraries, adopt algorithms like Kyber or Dilithium, and test compatibility with legacy systems.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+    "publishedAt": "2026-12-03T13:51:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "governments-urge-rapid-post-quantum-cryptography-a",
+      "article-4dbe1b17",
+      "4dbe1b17",
+      "governments-urge-rapid-post-quantum-cryptography-a-1cac71",
+      "governments-urge-rapid-post-quantum-cryptography-adoption"
+    ]
+  },
+  {
     "slug": "releak-zero-click-attacks-exfiltrate-microsoft-365-5ef3c5ea",
     "title": "ReLeak Zero-Click Attacks Exfiltrate Microsoft 365 Copilot Data",
     "summary": "Microsoft 365 Copilot suffered three zero-click attacks, ReLeak, that bypassed prompt-injection safeguards to read internal emails. The flaw exploits a logic error in Copilot’s prompt handling, allowing attackers to exfiltrate confidential data without interaction. Microsoft released an update patching the prompt-injection logic; users should apply the latest Copilot update and monitor for anomalous access.",
@@ -86,6 +184,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-freeradius-security-update-for-rh-b08568c5",
+    "title": "Red Hat Releases Freeradius Security Update for RHEL 10",
+    "summary": "Red Hat released a security update for freeradius on RHEL 10, addressing multiple authentication flaws. The update fixes vulnerabilities that could be exploited via crafted requests, potentially enabling privilege escalation or denial of service. Apply the latest freeradius package immediately and verify its integrity with the provided checksum or RPM signature.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107672",
+    "publishedAt": "2026-12-03T12:54:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-freeradius-security-update-for-rh",
+      "article-b08568c5",
+      "b08568c5",
+      "red-hat-releases-freeradius-security-update-for-rh-2ee3b3",
+      "red-hat-releases-freeradius-security-update-for-rhel-10"
+    ]
+  },
+  {
     "slug": "pcloud-pass-breach-exposes-encrypted-user-vaults-4c568aeb",
     "title": "pCloud Pass Breach Exposes Encrypted User Vaults",
     "summary": "pCloud Pass exposed encrypted copies of users’ vault data, extending beyond the initial disclosure of email addresses. The breach involved unauthorized access to encrypted storage, but pCloud states the data itself was not compromised and no credential theft was reported. pCloud advises customers to monitor activity, change passwords, and review the security advisory for mitigations.",
@@ -139,6 +256,64 @@ export const news: NewsBrief[] = [
       "bd39f304",
       "nsa-urges-immediate-shift-to-post-quantum-cryptogr-dc6495",
       "nsa-urges-immediate-shift-to-post-quantum-cryptography"
+    ]
+  },
+  {
+    "slug": "character-ai-bankruptcy-sale-may-transfer-adult-ch-2220ea9a",
+    "title": "Character.AI Bankruptcy Sale May Transfer Adult Chat Histories",
+    "summary": "If the court approves Character.AI’s bankruptcy sale, adult chat histories could transfer to the new owner. The transfer would involve private user conversations, raising privacy concerns for individuals who used the platform. Affected users should monitor data-breach notifications and consider changing passwords or disabling chat features until the sale outcome is finalized.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
+    "publishedAt": "2026-12-03T12:25:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "character-ai-bankruptcy-sale-may-transfer-adult-ch",
+      "article-2220ea9a",
+      "2220ea9a",
+      "character-ai-bankruptcy-sale-may-transfer-adult-ch-5c4901",
+      "character-ai-bankruptcy-sale-may-transfer-adult-chat-histori"
+    ]
+  },
+  {
+    "slug": "django4shell-rce-vulnerability-exposed-cd379d3d",
+    "title": "Django4Shell RCE Vulnerability Exposed",
+    "summary": "A flaw in Django 4.2, identified as CVE-2026-124827, permits remote code execution via crafted HTTP requests. The vulnerability stems from improper validation of template rendering parameters, allowing attackers to inject arbitrary code; a public PoC confirms exploitation. Django has released an immediate patch; administrators should apply the update or deploy the workaround to block exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+    "publishedAt": "2026-12-03T12:13:50.000Z",
+    "cves": [
+      "CVE-2026-124827"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "django4shell-rce-vulnerability-exposed",
+      "article-cd379d3d",
+      "cd379d3d",
+      "django4shell-rce-vulnerability-exposed-3aed62"
+    ]
+  },
+  {
+    "slug": "imagemagick-vulnerabilities-cause-denial-of-servic-6100bb9a",
+    "title": "ImageMagick Vulnerabilities Cause Denial of Service",
+    "summary": "ImageMagick 7.1.0-23 on Ubuntu 14.04 and 16.04 contains CVEs that let attackers crash the program with malformed images. The bugs stem from improper memory handling during image decoding and morphology, causing buffer overflows or undefined behavior; no remote code execution is confirmed. Ubuntu has released patches; users should upgrade ImageMagick or apply the vendor’s workaround to prevent crashes.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9469-1",
+    "publishedAt": "2026-12-03T12:11:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "imagemagick-vulnerabilities-cause-denial-of-servic",
+      "article-6100bb9a",
+      "6100bb9a",
+      "imagemagick-vulnerabilities-cause-denial-of-servic-7e4e81",
+      "imagemagick-vulnerabilities-cause-denial-of-service"
     ]
   },
   {
@@ -9314,178 +9489,6 @@ export const news: NewsBrief[] = [
       "4e266de2",
       "openrazer-driver-buffer-overflows-expose-privilege-7e69de",
       "openrazer-driver-buffer-overflows-expose-privilege-escalatio"
-    ]
-  },
-  {
-    "slug": "mbed-tls-cves-cause-buffer-overflows-and-key-expos-f78a10ac",
-    "title": "Mbed TLS CVEs Cause Buffer Overflows and Key Exposure",
-    "summary": "Ubuntu 22.04 LTS users face Mbed TLS flaws CVE-2022-35409, CVE-2022-46392, and a DTLS ID overflow that can cause crashes, data exposure, or RSA key leakage. They arise from improper ClientHello handling, weak RSA key protection, and unchecked DTLS IDs, each with moderate-to-high CVSS. Ubuntu released patched Mbed TLS packages; administrators should update immediately to mitigate over-read, overflow, and side-channel risks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9281-1",
-    "publishedAt": "2026-12-01T00:36:34.000Z",
-    "cves": [
-      "CVE-2022-35409",
-      "CVE-2022-46392"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mbed-tls-cves-cause-buffer-overflows-and-key-expos",
-      "article-f78a10ac",
-      "f78a10ac",
-      "mbed-tls-cves-cause-buffer-overflows-and-key-expos-7e69e5",
-      "mbed-tls-cves-cause-buffer-overflows-and-key-exposure"
-    ]
-  },
-  {
-    "slug": "mat2-path-validation-flaw-enables-sensitive-data-e-379ae514",
-    "title": "mat2 Path Validation Flaw Enables Sensitive Data Exposure",
-    "summary": "Ubuntu 22.04 users face a flaw in the mat2 library that fails to validate file paths during ZIP archive cleaning, potentially allowing path traversal. An attacker could craft a malicious archive to trick the system into accessing sensitive files, leading to possible data exposure. Ubuntu has released a patched mat2 package; administrators should update immediately to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9280-1",
-    "publishedAt": "2026-12-01T00:36:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mat2-path-validation-flaw-enables-sensitive-data-e",
-      "article-379ae514",
-      "379ae514",
-      "mat2-path-validation-flaw-enables-sensitive-data-e-7e69e9",
-      "mat2-path-validation-flaw-enables-sensitive-data-exposure"
-    ]
-  },
-  {
-    "slug": "firebird-xdr-handling-bug-causes-crash-059c542e",
-    "title": "Firebird XDR Handling Bug Causes Crash",
-    "summary": "Firebird’s XDR message handling incorrectly processes certain client packets, leading to a NULL pointer dereference that can crash the database server. The flaw is a denial-of-service vulnerability; it requires an attacker to send malformed XDR data. Ubuntu recommends applying the provided patch that fixes XDR parsing, and suggests restarting Firebird to clear any corrupted state.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9277-1",
-    "publishedAt": "2026-12-01T00:35:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "firebird-xdr-handling-bug-causes-crash",
-      "article-059c542e",
-      "059c542e",
-      "firebird-xdr-handling-bug-causes-crash-7e6a43"
-    ]
-  },
-  {
-    "slug": "usn-9274-1-apache-log4j-2-vulnerabilities-9eafb858",
-    "title": "USN-9274-1: Apache Log4j 2 vulnerabilities",
-    "summary": "It was discovered that Apache Log4j 2 was vulnerable to a remote code execution attack when configured to use a JDBC Appender with a JNDI LDAP data source URI. This issue only affected Ubuntu 16.04 LTS. (CVE-2021-44832) Hideki Okamoto and Guy Lederfein discovered that Apache Log4j 2 did not protect against infinite recursion in lookup evaluation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9274-1",
-    "publishedAt": "2026-12-01T00:35:08.000Z",
-    "cves": [
-      "CVE-2021-44832",
-      "CVE-2021-45105",
-      "CVE-2025-68161"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9274-1-apache-log4j-2-vulnerabilities",
-      "article-9eafb858",
-      "9eafb858",
-      "usn-9274-1-apache-log4j-2-vulnerabilities-7e6a4f"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-python-pyasn1-security-update-e7cc8e25",
-    "title": "Red Hat releases python-pyasn1 security update",
-    "summary": "Red Hat issued a security update for python-pyasn1 on Red Hat Enterprise Linux 9.8 Extended Update Support. The advisory indicates an Important impact per CVSS, but no specific CVE identifiers are listed. Administrators should install the updated python-pyasn1 package promptly and consult the advisory for CVE references to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104730",
-    "publishedAt": "2026-12-01T00:30:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-python-pyasn1-security-update",
-      "article-e7cc8e25",
-      "e7cc8e25",
-      "red-hat-releases-python-pyasn1-security-update-2ee259"
-    ]
-  },
-  {
-    "slug": "xmltooling-ssrf-vulnerability-discovered-681b4e68",
-    "title": "XMLTooling SSRF Vulnerability Discovered",
-    "summary": "XMLTooling accepts malformed KeyInfo elements, enabling attackers to craft XML signatures that may trigger server-side request forgery. The flaw stems from inadequate validation of KeyInfo content, exposing internal services without authentication; no public exploit exists yet. Ubuntu advises installing the latest patch that corrects XMLTooling’s signature parsing, and recommends limiting outbound traffic from affected services.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9288-1",
-    "publishedAt": "2026-12-01T00:29:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "xmltooling-ssrf-vulnerability-discovered",
-      "article-681b4e68",
-      "681b4e68",
-      "xmltooling-ssrf-vulnerability-discovered-7e69cb"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-json-glib-security-update-323bfb53",
-    "title": "Red Hat releases json-glib security update",
-    "summary": "Red Hat released a security update for json-glib on Red Hat Enterprise Linux 10. The update addresses multiple vulnerabilities with a CVSS base score indicating an Important impact, though specific CVE identifiers are not listed in the advisory. Users should apply the json-glib update immediately to mitigate potential exploitation and consult the advisory for detailed CVE references.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104770",
-    "publishedAt": "2026-12-01T00:29:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-json-glib-security-update",
-      "article-323bfb53",
-      "323bfb53",
-      "red-hat-releases-json-glib-security-update-2ee25a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104709-critical-edk2-security-update-0e390d53",
-    "title": "RHSA-2026:104709: Critical: edk2 security update",
-    "summary": "An update for edk2 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104709",
-    "publishedAt": "2026-12-01T00:29:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104709-critical-edk2-security-update",
-      "article-0e390d53",
-      "0e390d53",
-      "rhsa-2026-104709-critical-edk2-security-update-2ee259"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104732-important-python-pyasn1-security-5d729435",
-    "title": "RHSA-2026:104732: Important: python-pyasn1 security update",
-    "summary": "An update for python-pyasn1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104732",
-    "publishedAt": "2026-12-01T00:27:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104732-important-python-pyasn1-security",
-      "article-5d729435",
-      "5d729435",
-      "rhsa-2026-104732-important-python-pyasn1-security-2ee259",
-      "rhsa-2026-104732-important-python-pyasn1-security-update"
     ]
   }
 ];

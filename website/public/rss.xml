@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:44:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:44:36 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>China Hackers Hide Attacks via Hijacked Routers</title>
+      <link>https://secubuzz.com/news/china-hackers-hide-attacks-via-hijacked-routers-9aa338d3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/china-hackers-hide-attacks-via-hijacked-routers-9aa338d3</guid>
+      <description><![CDATA[China-linked threat actors use hijacked routers and proxy servers to obscure attack origins, complicating attribution. The ConfettiMagic study shows traffic routed through compromised devices before reaching targets, masking command and control nodes. Defenders should actively monitor anomalous traffic, block known malicious IPs, and segment networks to limit lateral movement comprehensively.]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:28:49 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/china-linked-hackers-routers/">Cyber Security News</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Fake GTA VI Launcher Steals Passwords</title>
+      <link>https://secubuzz.com/news/fake-gta-vi-launcher-steals-passwords-07ea35ec</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-gta-vi-launcher-steals-passwords-07ea35ec</guid>
+      <description><![CDATA[A counterfeit GTA VI launcher, GTA6Cloud, delivers malware that harvests saved passwords, browser sessions, and crypto wallet data. The malicious app is distributed via a download page offering ZIP and command-line installers, allowing users to unknowingly run the payload. Defenders should block the GTA6Cloud domain, remove the malware, and enforce multi-factor authentication to mitigate credential theft.]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:26:33 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Device-Code Phishing Campaign Creates Rogue Entra ID Registrations Across Hundreds of Tenants</title>
+      <link>https://secubuzz.com/news/device-code-phishing-campaign-creates-rogue-entra-3beb8ee2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/device-code-phishing-campaign-creates-rogue-entra-3beb8ee2</guid>
+      <description><![CDATA[Device-code phishing attackers registered over 400 rogue Windows devices in more than 300 Microsoft Entra ID tenants, bypassing standard authentication. The exploit abuses the device-code flow, allowing attackers to create authenticated identities without credential compromise. Microsoft urges organizations to audit device registration logs, revoke suspicious devices, and enforce stricter authentication policies.]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:14:17 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Lunex Stealer Uses Fake Translate Extension in Europe</title>
+      <link>https://secubuzz.com/news/lunex-stealer-uses-fake-translate-extension-in-eur-83469948</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lunex-stealer-uses-fake-translate-extension-in-eur-83469948</guid>
+      <description><![CDATA[Researchers uncovered a delivery chain that deploys the Lunex stealer via a counterfeit Google Translate extension targeting European hospitality firms. The malware is a heavily obfuscated JScript file that unpacks a PowerShell stager, enabling attackers to execute commands and exfiltrate credentials. Security teams should block the extension, update browser policies, and deploy endpoint detection to isolate the JScript payload.]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:13:09 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/lunex-stealer-targets-european.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Governments Urge Rapid Post-Quantum Cryptography Adoption</title>
+      <link>https://secubuzz.com/news/governments-urge-rapid-post-quantum-cryptography-a-4dbe1b17</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/governments-urge-rapid-post-quantum-cryptography-a-4dbe1b17</guid>
+      <description><![CDATA[The NSA revealed that AI developers privately disclosed cryptographic weaknesses, prompting governments and tech giants to accelerate post-quantum cryptography adoption. Current public-key schemes may become vulnerable to quantum attacks, so stakeholders are urged to transition to PQC standards before exploitation. Organizations should evaluate PQC libraries, adopt algorithms like Kyber or Dilithium, and test compatibility with legacy systems.]]></description>
+      <pubDate>Thu, 03 Dec 2026 13:51:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/">SecurityWeek</source>
+      <category>General</category>
+    </item>
     <item>
       <title>ReLeak Zero-Click Attacks Exfiltrate Microsoft 365 Copilot Data</title>
       <link>https://secubuzz.com/news/releak-zero-click-attacks-exfiltrate-microsoft-365-5ef3c5ea</link>
@@ -44,6 +89,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases Freeradius Security Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-releases-freeradius-security-update-for-rh-b08568c5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-freeradius-security-update-for-rh-b08568c5</guid>
+      <description><![CDATA[Red Hat released a security update for freeradius on RHEL 10, addressing multiple authentication flaws. The update fixes vulnerabilities that could be exploited via crafted requests, potentially enabling privilege escalation or denial of service. Apply the latest freeradius package immediately and verify its integrity with the provided checksum or RPM signature.]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:54:32 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:107672">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>pCloud Pass Breach Exposes Encrypted User Vaults</title>
       <link>https://secubuzz.com/news/pcloud-pass-breach-exposes-encrypted-user-vaults-4c568aeb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/pcloud-pass-breach-exposes-encrypted-user-vaults-4c568aeb</guid>
@@ -69,6 +123,33 @@
       <pubDate>Thu, 03 Dec 2026 12:25:37 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">Schneier on Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Character.AI Bankruptcy Sale May Transfer Adult Chat Histories</title>
+      <link>https://secubuzz.com/news/character-ai-bankruptcy-sale-may-transfer-adult-ch-2220ea9a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/character-ai-bankruptcy-sale-may-transfer-adult-ch-2220ea9a</guid>
+      <description><![CDATA[If the court approves Character.AI’s bankruptcy sale, adult chat histories could transfer to the new owner. The transfer would involve private user conversations, raising privacy concerns for individuals who used the platform. Affected users should monitor data-breach notifications and consider changing passwords or disabling chat features until the sale outcome is finalized.]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:25:21 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Django4Shell RCE Vulnerability Exposed</title>
+      <link>https://secubuzz.com/news/django4shell-rce-vulnerability-exposed-cd379d3d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/django4shell-rce-vulnerability-exposed-cd379d3d</guid>
+      <description><![CDATA[A flaw in Django 4.2, identified as CVE-2026-124827, permits remote code execution via crafted HTTP requests. The vulnerability stems from improper validation of template rendering parameters, allowing attackers to inject arbitrary code; a public PoC confirms exploitation. Django has released an immediate patch; administrators should apply the update or deploy the workaround to block exploitation.]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:13:50 GMT</pubDate>
+      <source url="https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>ImageMagick Vulnerabilities Cause Denial of Service</title>
+      <link>https://secubuzz.com/news/imagemagick-vulnerabilities-cause-denial-of-servic-6100bb9a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/imagemagick-vulnerabilities-cause-denial-of-servic-6100bb9a</guid>
+      <description><![CDATA[ImageMagick 7.1.0-23 on Ubuntu 14.04 and 16.04 contains CVEs that let attackers crash the program with malformed images. The bugs stem from improper memory handling during image decoding and morphology, causing buffer overflows or undefined behavior; no remote code execution is confirmed. Ubuntu has released patches; users should upgrade ImageMagick or apply the vendor’s workaround to prevent crashes.]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:11:01 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9469-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>VTK GLTF Handling Vulnerabilities Enable Arbitrary Code Execution</title>
@@ -375,87 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 07:29:53 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Windows 11 Updates Trigger Boot Failures</title>
-      <link>https://secubuzz.com/news/windows-11-updates-trigger-boot-failures-e81c12c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-11-updates-trigger-boot-failures-e81c12c2</guid>
-      <description><![CDATA[Recent Windows 11 updates released since October 2026 trigger boot failures on PCs running outdated PxHlpa64.sys drivers. The flaw arises from an improper driver compatibility check, causing the boot loader to hang during initialization, and is not actively exploited. Microsoft has issued a patch to update PxHlpa64.sys and recommends applying the latest cumulative update to resolve the issue.]]></description>
-      <pubDate>Thu, 03 Dec 2026 07:25:58 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107496: Important: postgresql-odbc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107496-important-postgresql-odbc-securit-9ae1ec06</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107496-important-postgresql-odbc-securit-9ae1ec06</guid>
-      <description><![CDATA[An update for postgresql-odbc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 07:25:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107496">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NSA Urges Post-Quantum Migration After AI Findings</title>
-      <link>https://secubuzz.com/news/nsa-urges-post-quantum-migration-after-ai-findings-cb4dddea</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nsa-urges-post-quantum-migration-after-ai-findings-cb4dddea</guid>
-      <description><![CDATA[The U.S. National Security Agency has directed National Security System owners and vendors to accelerate post-quantum cryptography migration after AI discoveries. Frontier AI companies disclosed findings threatening existing cryptographic systems, prompting the agency to label the development a significant threat. Security teams should evaluate cryptographic implementations, apply vendor-issued post-quantum updates, and adopt quantum-resistant algorithms to mitigate risk.]]></description>
-      <pubDate>Thu, 03 Dec 2026 07:03:36 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Moderate Update for rpm</title>
-      <link>https://secubuzz.com/news/red-hat-releases-moderate-update-for-rpm-62d56709</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-update-for-rpm-62d56709</guid>
-      <description><![CDATA[A security flaw in the rpm package on Red Hat Enterprise Linux 10.0 prompted a Moderate update for Update Support customers. The CVSS base score, available via referenced CVE links, indicates moderate-severity risk that could permit unauthorized package manipulation if unpatched. Red Hat advises applying the latest rpm update immediately; security teams should confirm installation on all affected RHEL 10.]]></description>
-      <pubDate>Thu, 03 Dec 2026 06:49:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107480">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Warns SoftwareOK Malware Could Give Hackers Persistent Control of Windows PCs</title>
-      <link>https://secubuzz.com/news/microsoft-warns-softwareok-malware-could-give-hack-e69ada79</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-warns-softwareok-malware-could-give-hack-e69ada79</guid>
-      <description><![CDATA[Microsoft has warned that tampered installers and updates for Q-Dir and DesktopOK, two Windows utilities from SoftwareOK, gave attackers a way to control infected PCs after users signed out or restarted. The altered packages came through the vendor’s official download and update channels.]]></description>
-      <pubDate>Thu, 03 Dec 2026 06:48:43 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-warns-softwareok-malware/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>JetBrains TeamCity Flaw Enables Build Agent Hijacking</title>
-      <link>https://secubuzz.com/news/jetbrains-teamcity-flaw-enables-build-agent-hijack-936f37b2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jetbrains-teamcity-flaw-enables-build-agent-hijack-936f37b2</guid>
-      <description><![CDATA[JetBrains disclosed a critical flaw in on-premises TeamCity that allows unauthenticated attackers to bypass authentication and hijack build agents. Tracked as CVE-2026-136858 with a CVSS score of 9.1, the vulnerability permits remote code execution on build agents, potentially compromising CI/CD pipelines. JetBrains released a patch for all affected versions; administrators should apply the update immediately and verify build agent integrity.]]></description>
-      <pubDate>Thu, 03 Dec 2026 06:44:42 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CISO Walks Through Hour-by-Hour Incident Response Simulation</title>
-      <link>https://secubuzz.com/news/ciso-walks-through-hour-by-hour-incident-response-6539b6ec</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ciso-walks-through-hour-by-hour-incident-response-6539b6ec</guid>
-      <description><![CDATA[Odyssey Group CISO Mario DiNatale walks through a simulated cyberattack hour by hour in a Help Net Security video. The scenario starts days before the attack, with geopolitical tensions prompting the company to limit vendor access, suspend updates, and verify backups. When a trusted vendor update mimics ransomware, DiNatale demonstrates crisis-management steps, stressing vendor control, backup checks, and incident-response coordination.]]></description>
-      <pubDate>Thu, 03 Dec 2026 06:30:06 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/03/executive-incident-response-video/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107459: Important: qt5-qt3d security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c</guid>
-      <description><![CDATA[An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 06:25:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107459">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107458: Important: qt5-qt3d security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107458-important-qt5-qt3d-security-updat-8200d0e0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107458-important-qt5-qt3d-security-updat-8200d0e0</guid>
-      <description><![CDATA[An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 06:21:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107458">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
