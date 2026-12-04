@@ -967,6 +967,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-copilot-elevation-of-privilege-vulnerabi-0456d525",
+    "title": "Microsoft Copilot Elevation of Privilege Vulnerability CVE-2026-118743",
+    "summary": "A server-side request forgery in Microsoft Copilot lets an authorized attacker elevate privileges across the network. The flaw manipulates internal request handling, enabling broader access to Copilot services; no public exploit or CVSS score is disclosed. Microsoft assigned CVE-2026-118743 and released a patch in the latest Copilot update; administrators should apply it immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+    "publishedAt": "2026-12-03T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-118743"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-copilot-elevation-of-privilege-vulnerabi",
+      "article-0456d525",
+      "0456d525",
+      "microsoft-copilot-elevation-of-privilege-vulnerabi-1fe90c",
+      "microsoft-copilot-elevation-of-privilege-vulnerability-cve-2"
+    ]
+  },
+  {
+    "slug": "azure-api-management-elevation-of-privilege-vulner-28a8060f",
+    "title": "Azure API Management Elevation of Privilege Vulnerability CVE-2026-139934",
+    "summary": "An incorrect authorization check in Azure API Management lets an unauthorized attacker elevate privileges across the network. The flaw bypasses role-based access controls, potentially granting full API management rights; no public exploit or CVSS score is reported. Microsoft assigned CVE-2026-139934 and released a patch in the latest Azure API Management update; administrators should apply it immediately.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+    "publishedAt": "2026-12-03T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "azure-api-management-elevation-of-privilege-vulner",
+      "article-28a8060f",
+      "28a8060f",
+      "azure-api-management-elevation-of-privilege-vulner-1fcc62",
+      "azure-api-management-elevation-of-privilege-vulnerability-cv"
+    ]
+  },
+  {
     "slug": "azure-sap-center-rce-via-authorization-bypass-49e951fc",
     "title": "Azure SAP Center RCE via Authorization Bypass",
     "summary": "A remote code execution flaw (CVE-2026-133300) in Microsoft Azure Center for SAP Solutions lets attackers run arbitrary code by bypassing authorization. The issue arises from improper access control that permits unauthenticated users to invoke privileged API endpoints, enabling full remote code execution. Microsoft has issued an out-of-band patch; apply it immediately and verify authorization logic enforcement.",
@@ -2363,6 +2405,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "germany-funds-freebsd-secure-boot-and-supply-chain-2853b3c4",
+    "title": "Germany Funds FreeBSD Secure Boot and Supply-Chain Fixes",
+    "summary": "Germany’s Sovereign Tech Agency allocated €464,160 to fix Secure Boot and supply-chain gaps in FreeBSD, expanding enterprise use. The FreeBSD Foundation manages a contract covering nine work packages from October 2026 to January 2027, addressing manual setup on Secure Boot hardware. FreeBSD users on Secure Boot platforms should monitor updates and plan for patches to maintain compliance and stability.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
+    "publishedAt": "2026-12-03T08:55:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "germany-funds-freebsd-secure-boot-and-supply-chain",
+      "article-2853b3c4",
+      "2853b3c4",
+      "germany-funds-freebsd-secure-boot-and-supply-chain-70acfa",
+      "germany-funds-freebsd-secure-boot-and-supply-chain-fixes"
+    ]
+  },
+  {
     "slug": "rhsa-2026-103811-important-openshift-container-pla-93c96d21",
     "title": "RHSA-2026:103811: Important: OpenShift Container Platform 4.16.76 bug fix and security update",
     "summary": "Red Hat OpenShift Container Platform release 4.16.76 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -2379,6 +2440,25 @@ export const news: NewsBrief[] = [
       "93c96d21",
       "rhsa-2026-103811-important-openshift-container-pla-2ee1e9",
       "rhsa-2026-103811-important-openshift-container-platform-4-16"
+    ]
+  },
+  {
+    "slug": "akeyless-launches-identity-secrets-intelligence-to-5ae25335",
+    "title": "Akeyless Launches Identity & Secrets Intelligence Tool",
+    "summary": "Akeyless launched its Identity & Secrets Intelligence platform, letting enterprises detect unmanaged identities, exposed credentials, and risky access across environments. The tool delivers contextual insights into how exposures threaten critical systems and AI-powered guidance speeds remediation. Adopting the platform integrates identity risk discovery, credential lifecycle management, and runtime access enforcement for end-to-end security.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
+    "publishedAt": "2026-12-03T08:35:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "akeyless-launches-identity-secrets-intelligence-to",
+      "article-5ae25335",
+      "5ae25335",
+      "akeyless-launches-identity-secrets-intelligence-to-460f29",
+      "akeyless-launches-identity-secrets-intelligence-tool"
     ]
   },
   {
@@ -2416,6 +2496,24 @@ export const news: NewsBrief[] = [
       "9a6822ed",
       "rhsa-2026-103507-important-openshift-container-pla-2ee1dd",
       "rhsa-2026-103507-important-openshift-container-platform-4-18"
+    ]
+  },
+  {
+    "slug": "devai-unveils-blast-radius-impact-mapping-tool-97922d45",
+    "title": "DevAI Unveils Blast Radius Impact Mapping Tool",
+    "summary": "DevAI introduced Blast Radius, a tool that predicts which applications and hardware will be affected by a patch before deployment. It maps dependencies from applications through virtualization to physical infrastructure, reconciling data from CMDB, observability, and endpoint security tools via DevAI’s IT Intelligence Engine. IT teams use Blast Radius to assess disruption risk and plan mitigations during patch cycles.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/",
+    "publishedAt": "2026-12-03T08:14:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "devai-unveils-blast-radius-impact-mapping-tool",
+      "article-97922d45",
+      "97922d45",
+      "devai-unveils-blast-radius-impact-mapping-tool-7c5832"
     ]
   },
   {
@@ -3267,6 +3365,24 @@ export const news: NewsBrief[] = [
       "article-e2a10a4a",
       "e2a10a4a",
       "netkit-telnet-cve-enables-root-access-6b4e1d"
+    ]
+  },
+  {
+    "slug": "shell-probes-reveal-honeypot-fingerprint-4e572257",
+    "title": "Shell Probes Reveal Honeypot Fingerprint",
+    "summary": "Shell probes exposed a potential honeypot fingerprint, revealing that attackers were probing for decoy systems across the network. The detection indicates that the honeypot's signature was visible through shell activity, potentially compromising its stealth and undermining its effectiveness. Security teams should review probe patterns, refine detection rules, and adjust honeypot configurations to mitigate exposure and preserve deception.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33546",
+    "publishedAt": "2026-12-03T03:17:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "shell-probes-reveal-honeypot-fingerprint",
+      "article-4e572257",
+      "4e572257",
+      "shell-probes-reveal-honeypot-fingerprint-57dd81"
     ]
   },
   {
@@ -6742,6 +6858,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-accelerates-attacks-demands-faster-response-b80d6625",
+    "title": "AI Accelerates Attacks, Demands Faster Response",
+    "summary": "AI is accelerating cyberattacks, increasing speed and volume, forcing incident response teams to make faster decisions. Unit 42 highlights that agentic attacks, driven by autonomous systems, can overwhelm traditional response workflows, exposing gaps in detection and containment. The report urges organizations to adopt AI-powered defenses and autonomous containment solutions to keep pace with evolving threat actors.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+    "publishedAt": "2026-12-01T21:45:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-accelerates-attacks-demands-faster-response",
+      "article-b80d6625",
+      "b80d6625",
+      "ai-accelerates-attacks-demands-faster-response-a37619"
+    ]
+  },
+  {
     "slug": "ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f",
     "title": "AI Accelerates Cyberattacks, Unit 42 Calls for Defenses",
     "summary": "Unit 42 highlighted that artificial intelligence is amplifying the speed and volume of cyberattacks worldwide. The trend enables attackers to launch automated, large-scale campaigns with minimal human oversight, increasing the likelihood of successful breaches across diverse sectors. Organizations are urged to adopt AI-powered defensive tools and autonomous containment strategies to mitigate the escalating threat landscape.",
@@ -9402,138 +9536,6 @@ export const news: NewsBrief[] = [
       "19302884",
       "cisa-warns-of-ai-powered-attacks-on-federal-agenci-41e55b",
       "cisa-warns-of-ai-powered-attacks-on-federal-agencies"
-    ]
-  },
-  {
-    "slug": "canada-warns-sites-may-go-offline-after-ai-attack-d281bdcf",
-    "title": "Canada Warns Sites May Go Offline After AI Attack",
-    "summary": "Canadian officials detected unauthorized activity within federal networks over weeks, attributing it to AI-enabled threat actors. The intrusion could force temporary shutdowns of public-facing government sites as a precaution while patches are applied, though no data exfiltration has been confirmed. Agencies should apply pending patches, monitor traffic, and enforce stricter access controls to mitigate disruptions.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
-    "publishedAt": "2026-12-01T10:29:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "canada-warns-sites-may-go-offline-after-ai-attack",
-      "article-d281bdcf",
-      "d281bdcf",
-      "canada-warns-sites-may-go-offline-after-ai-attack-29124c"
-    ]
-  },
-  {
-    "slug": "artex-ai-hacking-tool-used-by-cybercriminals-can-b-e04d3d76",
-    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-    "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "publishedAt": "2026-12-01T10:23:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-ai-hacking-tool-used-by-cybercriminals-can-b",
-      "article-e04d3d76",
-      "e04d3d76",
-      "artex-ai-hacking-tool-used-by-cybercriminals-can-b-7961e2",
-      "artex-ai-hacking-tool-used-by-cybercriminals-can-be-hacked-b"
-    ]
-  },
-  {
-    "slug": "tzrat-android-malware-turns-on-developer-mode-to-s-a3b8c88d",
-    "title": "TZRat Android malware turns on developer mode to spy on screens",
-    "summary": "ESET researchers have found new Android malware, TZRat, that switches on a phone’s wireless debugging, pairs the phone with itself, and streams the victim’s screen to its operators. ESET spotted the malware on devices in Romania and the United Arab Emirates in late September and early October 2026, disguised as the Chrome browser.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/",
-    "publishedAt": "2026-12-01T10:00:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tzrat-android-malware-turns-on-developer-mode-to-s",
-      "article-a3b8c88d",
-      "a3b8c88d",
-      "tzrat-android-malware-turns-on-developer-mode-to-s-5cce63",
-      "tzrat-android-malware-turns-on-developer-mode-to-spy-on-scre"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105880-important-gimp-security-update-a8f4a043",
-    "title": "RHSA-2026:105880: Important: gimp security update",
-    "summary": "An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105880",
-    "publishedAt": "2026-12-01T09:54:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105880-important-gimp-security-update",
-      "article-a8f4a043",
-      "a8f4a043",
-      "rhsa-2026-105880-important-gimp-security-update-2ee2d2"
-    ]
-  },
-  {
-    "slug": "protopterus-spyware-targets-azerbaijani-political-ebd1ed00",
-    "title": "Protopterus Spyware Targets Azerbaijani Political Prisoner Families",
-    "summary": "A new Windows spyware family, Protopterus, targets families of Azerbaijani political prisoners via spear-phishing emails. Access Now, Citizen Lab, and Qurium’s DIE Project traced the campaign to social-engineering delivery of persistent monitoring tools. Defenders should block malicious domains, enforce email filtering, and train users to avoid unknown attachments and links.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "publishedAt": "2026-12-01T09:37:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "protopterus-spyware-targets-azerbaijani-political",
-      "article-ebd1ed00",
-      "ebd1ed00",
-      "protopterus-spyware-targets-azerbaijani-political-73c09e",
-      "protopterus-spyware-targets-azerbaijani-political-prisoner-f"
-    ]
-  },
-  {
-    "slug": "chromium-v8-type-confusion-cve-2026-87564-6accc3a9",
-    "title": "Chromium V8 Type Confusion CVE-2026-87564",
-    "summary": "A type confusion flaw in Chromium’s V8 JavaScript engine lets attackers manipulate memory via crafted scripts. Identified as CVE-2026-87564, the bug can enable arbitrary code execution when untrusted content is processed, though no public exploit exists. Microsoft and Chromium teams have issued a patch in the latest update; users should apply it immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564",
-    "publishedAt": "2026-12-01T09:30:30.000Z",
-    "cves": [
-      "CVE-2026-87564"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-v8-type-confusion-cve-2026-87564",
-      "article-6accc3a9",
-      "6accc3a9",
-      "chromium-v8-type-confusion-cve-2026-87564-743f18"
-    ]
-  },
-  {
-    "slug": "easydns-breach-exposes-aws-keys-and-password-hashe-d6969373",
-    "title": "easyDNS Breach Exposes AWS Keys and Password Hashes",
-    "summary": "easyDNS disclosed a breach exposing AWS access keys, contact data, and password hashes for 28,941 easyMail mailboxes across 14,780 domains. The keys came from customers who supplied credentials for easyRoute53, allowing attackers to potentially access AWS resources and compromise services. Affected users should rotate keys, review IAM permissions, and monitor for suspicious activity, underscoring secure credential management in third-party integrations.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/easydns-data-breach/",
-    "publishedAt": "2026-12-01T09:23:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "easydns-breach-exposes-aws-keys-and-password-hashe",
-      "article-d6969373",
-      "d6969373",
-      "easydns-breach-exposes-aws-keys-and-password-hashe-2b8416",
-      "easydns-breach-exposes-aws-keys-and-password-hashes"
     ]
   }
 ];

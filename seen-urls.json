@@ -8419,5 +8419,12 @@
   "https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos.html",
   "https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/",
   "https://ubuntu.com/security/notices/USN-9514-1",
-  "https://ubuntu.com/security/notices/USN-9515-1"
+  "https://ubuntu.com/security/notices/USN-9515-1",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+  "https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
+  "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
+  "https://isc.sans.edu/diary/rss/33546",
+  "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+  "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/"
 ]

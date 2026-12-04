@@ -2,6 +2,114 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-137198",
+    "cveID": "CVE-2026-137198",
+    "slug": "cve-2026-137198",
+    "vendor": "npm",
+    "product": "cross-spawn",
+    "name": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+    "dateAdded": "2026-12-04",
+    "dueDate": "",
+    "cvss": 8.3,
+    "severity": "High",
+    "cwe": "CWE-88",
+    "ransomware": false,
+    "description": "On Windows, when cross-spawn runs a command through cmd.exe, it quotes each argument and doubles the backslashes that precede a double quote or the end of the argument, so that they aren't taken as escaping the quote.",
+    "requiredAction": "Upgrade cross-spawn to version 7.1.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137198"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142610",
+    "cveID": "CVE-2026-142610",
+    "slug": "cve-2026-142610",
+    "vendor": "Composer",
+    "product": "laravel/framework",
+    "name": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+    "dateAdded": "2026-12-04",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "The multiple_of validation rule, and the gt, gte, lt and lte rules when they compare against another numeric field, expand numeric input using arbitrary-precision arithmetic without bounding its exponent. A request containing a very small or very large exponent value, such as one in scientific notation, can cause excessive memory and CPU use and may exhaust PHP's memory limit.",
+    "requiredAction": "Upgrade laravel/framework to version 12.74.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c25c-x5r7-2v5m"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142610"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142595",
+    "cveID": "CVE-2026-142595",
+    "slug": "cve-2026-142595",
+    "vendor": "npm",
+    "product": "mongoose",
+    "name": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+    "dateAdded": "2026-12-04",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-943",
+    "ransomware": false,
+    "description": "Mongoose's sanitizeFilter option is meant to block query selector injection. Before this fix, it only refused four top-level operators by name: $jsonSchema, $where, $expr and $text. Any other top-level $ operator was passed to MongoDB unchanged.",
+    "requiredAction": "Upgrade mongoose to version 6.13.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142595"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142596",
+    "cveID": "CVE-2026-142596",
+    "slug": "cve-2026-142596",
+    "vendor": "npm",
+    "product": "mongoose",
+    "name": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+    "dateAdded": "2026-12-04",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "Since Mongoose 8.5.0, the sanitizeProjection option prevents untrusted projections from including fields that the schema deselects with select: false, like password hashes and reset tokens. Several projection forms got around that check, so a user-controlled projection could still return select: false fields even with sanitizeProjection enabled.",
+    "requiredAction": "Upgrade mongoose to version 8.24.10 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142596"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-87887",
     "slug": "cve-2026-87887",
     "vendor": "Acronis",
@@ -25,6 +133,137 @@ export const advisories: Advisory[] = [
       }
     ],
     "source": "CISA KEV"
+  },
+  {
+    "cve": "CVE-2026-144292",
+    "cveID": "CVE-2026-144292",
+    "slug": "cve-2026-144292",
+    "vendor": "npm",
+    "product": "dompurify",
+    "name": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 7.6,
+    "severity": "High",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "With SAFE_FOR_TEMPLATES: true, DOMPurify 3.4.18 returns a string that contains no {{ or }}, yet becomes a live {{…}} expression as soon as it is assigned to innerHTML. A template engine that compiles that DOM (verified with Vue 3 in-DOM templates and AngularJS 1.8.3) evaluates the attacker's expression, giving arbitrary JavaScript execution.",
+    "requiredAction": "Upgrade dompurify to version 3.5.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144292"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142592",
+    "cveID": "CVE-2026-142592",
+    "slug": "cve-2026-142592",
+    "vendor": "RubyGems",
+    "product": "rack",
+    "name": "Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Rack::Multipart::Parser#tag_multipart_encoding calls Encoding.find once for every charset parameter in the Content-Type header of a multipart part. When the name is not a known encoding, Ruby's Encoding.find attempts to load an encoding library of that name, which searches every directory on $LOAD_PATH before failing.",
+    "requiredAction": "Upgrade rack to version 3.1.24 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-58mf-c3jj-277p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142592"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142591",
+    "cveID": "CVE-2026-142591",
+    "slug": "cve-2026-142591",
+    "vendor": "RubyGems",
+    "product": "rack",
+    "name": "Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Rack::QueryParser splits query strings and application/x-www-form-urlencoded bodies on the regular expression /& */n, which also consumes spaces following each &.",
+    "requiredAction": "Upgrade rack to version 2.2.26 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-f7cc-57h7-qrcg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142591"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-xj2x-f8qw-37mr",
+    "cveID": "GHSA-xj2x-f8qw-37mr",
+    "slug": "ghsa-xj2x-f8qw-37mr",
+    "vendor": "Rust (Cargo)",
+    "product": "bcrypt",
+    "name": "bcrypt: Non-ASCII hash input can cause verification panic",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "bcrypt::verify(password, hash) and HashParts::from_str(hash) panic in str::slice_error_fail when given a 60-byte &str containing a multi-byte UTF-8 character at certain byte positions. Any Rust code that calls bcrypt::verify (or HashParts::from_str) with an attacker-controlled hash string will panic.",
+    "requiredAction": "Upgrade bcrypt to version 0.19.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xj2x-f8qw-37mr"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-142593",
+    "cveID": "CVE-2026-142593",
+    "slug": "cve-2026-142593",
+    "vendor": "RubyGems",
+    "product": "rack",
+    "name": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
+    "dateAdded": "2026-12-03",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "Rack::Directory#get decides whether a request path containing .. stays inside the root by expanding it lexically with File.expand_path, but then joins the original, unnormalized path onto the root and passes it to File.stat and Dir.foreach. The operating system resolves a symbolic link before applying a ..",
+    "requiredAction": "Upgrade rack to version 2.2.26 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mhj6-xc86-54m8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142593"
+      }
+    ],
+    "source": "GITHUB"
   },
   {
     "cve": "CVE-2026-142622",
@@ -1121,245 +1360,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92542"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-q5pw-pp6j-mvfc",
-    "cveID": "GHSA-q5pw-pp6j-mvfc",
-    "slug": "ghsa-q5pw-pp6j-mvfc",
-    "vendor": "Actions",
-    "product": "Samsung/CredSweeper",
-    "name": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-15",
-    "ransomware": false,
-    "description": "The CredSweeper GitHub Action passes user-controlled inputs into the CredSweeper CLI as raw arguments. An attacker who can influence those action inputs can inject --log_config <malicious.yml>, which makes CredSweeper load attacker-chosen logging configuration and pass it into Python's logging.config.dictConfig(...).",
-    "requiredAction": "Upgrade Samsung/CredSweeper to version 1.17.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-10055",
-    "cveID": "CVE-2026-10055",
-    "slug": "cve-2026-10055",
-    "vendor": "npm",
-    "product": "@theia/core",
-    "name": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 8.5,
-    "severity": "High",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "A client that can reach the standard browser-facing /services messaging endpoint can invoke the /services/request-service RPC with an attacker-controlled URL. The Theia backend performs the HTTP request server-side via BackendRequestFacade (packages/core/src/node/request/backend-request-facade.ts) and returns the full response body, base64-encoded via RequestContext.compress, back to the caller.",
-    "requiredAction": "Upgrade @theia/core to version 1.73.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10055"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-10054",
-    "cveID": "CVE-2026-10054",
-    "slug": "cve-2026-10054",
-    "vendor": "npm",
-    "product": "@theia/core",
-    "name": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "The Theia browser backend exposes privileged terminal RPC services over WebSocket (/services/shell-terminal, /services/terminals/:id) without service-level authentication or authorization. WebSocket origin validation in @theia/core is fail-open: connections are accepted when the Origin header is missing or when no THEIA_HOSTS allowlist is configured (the default).",
-    "requiredAction": "Upgrade @theia/core to version 1.73.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10054"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77132",
-    "cveID": "CVE-2026-77132",
-    "slug": "cve-2026-77132",
-    "vendor": "Composer",
-    "product": "typo3/cms-backend",
-    "name": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "It has been discovered that several AJAX routes used for the backend localization wizard failed to perform authorization checks. This allowed authenticated, low-privileged backend users to access information about records and content elements that fall outside of their permitted range. Exploiting this vulnerability requires a low-privileged backend user account.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x5pg-547h-6r2p"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77132"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-69180",
-    "cveID": "CVE-2026-69180",
-    "slug": "cve-2026-69180",
-    "vendor": "Composer",
-    "product": "tastyigniter/ti-ext-payregister",
-    "name": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-345",
-    "ransomware": false,
-    "description": "| Field | Details | |---|---| | Package | tastyigniter/ti-ext-payregister | | Affected File | src/Payments/Stripe.php — getWebhookPayload() (lines 741–754) | | Affected Versions | All current versions (tested on v4.2.1) | | CWE | CWE-345 — Insufficient Verification of Data Authenticity | | Reported | 2026-04-20 | ---",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69180"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-14535",
-    "cveID": "CVE-2026-14535",
-    "slug": "cve-2026-14535",
-    "vendor": "Pip",
-    "product": "fickling",
-    "name": "Fickling MLAllowlist analysis can miss non-allowlisted imports",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 8.4,
-    "severity": "High",
-    "cwe": "CWE-1023",
-    "ransomware": false,
-    "description": "The issue was confirmed and resolved in Users are affected when running the MLAllowlist analysis pass _after_ another pass within the same analysis context, in which case it would fail to flag non-allowlisted imports. This fix makes MLAllowlist functional again, and opt-in as originally intended, after upgrading to fix.",
-    "requiredAction": "Upgrade fickling to version 0.1.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cffv-grgg-g429"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14535"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-142608",
-    "cveID": "CVE-2026-142608",
-    "slug": "cve-2026-142608",
-    "vendor": "npm",
-    "product": "mongoose",
-    "name": "Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 0,
-    "severity": "Low",
-    "cwe": "CWE-843",
-    "ransomware": false,
-    "description": "From 6.3.5-6.13.12, Mongoose 6 decides whether a value is a BSON type by checking only its _bsontype property. A plain object such as {\"_bsontype\":\"ObjectID\",\"id\":\"\"} therefore passes the ObjectId cast. bson 4.x then writes no id bytes but still advances 12 bytes in its serialization buffer, so the value sent to MongoDB is whatever the previous command left at that offset.",
-    "requiredAction": "Upgrade mongoose to version 6.13.13 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rxm2-55pg-68q6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142608"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-142611",
-    "cveID": "CVE-2026-142611",
-    "slug": "cve-2026-142611",
-    "vendor": "Composer",
-    "product": "laravel/framework",
-    "name": "Laravel: Empty array key validation bypass",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-186",
-    "ransomware": false,
-    "description": "When validated input contains an array element whose key is an empty string, such as {\"items\": {\"\": {\"name\": \"...\"}}} in a JSON request, the rules attached to items. are never applied to that element.",
-    "requiredAction": "Upgrade laravel/framework to version 13.43.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cq3g-fj94-c8p3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142611"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-142612",
-    "cveID": "CVE-2026-142612",
-    "slug": "cve-2026-142612",
-    "vendor": "Composer",
-    "product": "laravel/framework",
-    "name": "Laravel: Denial of service via crafted JSON request body",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "A specially crafted JSON request of ordinary size can make a Laravel application use far too much CPU and memory while it handles the request. An unauthenticated attacker can send a small number of these requests at once to use up every PHP worker and take the application offline.",
-    "requiredAction": "Upgrade laravel/framework to version 13.38.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8h64-cpq2-9h2g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142612"
       }
     ],
     "source": "GITHUB"
