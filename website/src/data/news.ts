@@ -11,6 +11,66 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-azure-api-management-elevation-vulnerabi-2a6263d4",
+    "title": "Microsoft Azure API Management Elevation Vulnerability CVE-2026-139934",
+    "summary": "Microsoft issued a security advisory for Azure API Management, identifying an elevation of privilege flaw (CVE-2026-139934). The vulnerability allows attackers to gain higher privileges within the APIM service, potentially enabling unauthorized configuration changes; CISA listed it as a known exploited vulnerability. Microsoft recommends applying the latest APIM patch; administrators should review the advisory links for update instructions.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
+    "publishedAt": "2026-12-04T19:26:37.000Z",
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-azure-api-management-elevation-vulnerabi",
+      "article-2a6263d4",
+      "2a6263d4",
+      "microsoft-azure-api-management-elevation-vulnerabi-71afcc",
+      "microsoft-azure-api-management-elevation-vulnerability-cve-2"
+    ]
+  },
+  {
+    "slug": "jetbrains-teamcity-build-agent-hijack-via-cve-2026-00432aae",
+    "title": "JetBrains TeamCity Build Agent Hijack via CVE-2026-136858",
+    "summary": "Hackers exploited a critical flaw (CVE-2026-136858) in JetBrains TeamCity On-Premises to hijack build agents. The vulnerability permits attackers to take control of build agents, enabling arbitrary code execution and credential theft within the CI environment. JetBrains recommends applying the latest security patch; administrators should update TeamCity and monitor agent activity for signs of compromise.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "publishedAt": "2026-12-04T19:18:19.000Z",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "jetbrains-teamcity-build-agent-hijack-via-cve-2026",
+      "article-00432aae",
+      "00432aae",
+      "jetbrains-teamcity-build-agent-hijack-via-cve-2026-6b7897",
+      "jetbrains-teamcity-build-agent-hijack-via-cve-2026-136858"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-kernel-update-for-rhel7-e04159c8",
+    "title": "Red Hat Issues Critical Kernel Update for RHEL7",
+    "summary": "Red Hat released a kernel security update for Red Hat Enterprise Linux 7 Extended Lifecycle Support, addressing critical kernel flaws. The update mitigates vulnerabilities that could enable privilege escalation or remote code execution, with CVSS scores indicating a critical impact, though CVE IDs are not listed. Red Hat recommends applying the update; advisory links provide CVE details for assessment.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:108700",
+    "publishedAt": "2026-12-04T18:45:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-update-for-rhel7",
+      "article-e04159c8",
+      "e04159c8",
+      "red-hat-issues-critical-kernel-update-for-rhel7-2ee42b"
+    ]
+  },
+  {
     "slug": "fbi-countershift-agentic-attacks-nsa-post-quantum-6aafbfa4",
     "title": "FBI Countershift, Agentic Attacks, NSA Post-Quantum Urgency",
     "summary": "FBI launches Countershift to counter AI-speed attacks targeting federal agencies. Agentic attack frameworks exploit accelerated AI to breach systems, while NSA warns that existing cryptography is vulnerable to quantum attacks, urging immediate post-quantum migration. Countershift offers mitigation guidance; agencies should adopt post-quantum algorithms and monitor for AI-driven exploitation in 2026.",
@@ -27,6 +87,24 @@ export const news: NewsBrief[] = [
       "6aafbfa4",
       "fbi-countershift-agentic-attacks-nsa-post-quantum-71fb0b",
       "fbi-countershift-agentic-attacks-nsa-post-quantum-urgency"
+    ]
+  },
+  {
+    "slug": "chrome-dev-channel-updated-to-161-0-8198-0-c43c8a50",
+    "title": "Chrome Dev Channel Updated to 161.0.8198.0",
+    "summary": "Google released a new version of Chrome Dev for Desktop, updating the channel to 161.0.8198.0 across Windows, Mac, and Linux. The update includes various bug fixes and performance improvements, with a partial list of changes documented in the Git log. Users can switch release channels or report new issues via the Chrome Release Team or community help forum.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update.html",
+    "publishedAt": "2026-12-04T18:13:32.569Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-dev-channel-updated-to-161-0-8198-0",
+      "article-c43c8a50",
+      "c43c8a50",
+      "chrome-dev-channel-updated-to-161-0-8198-0-176a68"
     ]
   },
   {
@@ -9479,83 +9557,6 @@ export const news: NewsBrief[] = [
       "efe8e345",
       "rhsa-2026-102912-important-openshift-container-pla-2ee178",
       "rhsa-2026-102912-important-openshift-container-platform-4-19"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102893-important-openshift-container-pla-bd2e72ed",
-    "title": "RHSA-2026:102893: Important: OpenShift Container Platform 4.20.48 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.20.48 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.20. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102893",
-    "publishedAt": "2026-12-01T20:01:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102893-important-openshift-container-pla",
-      "article-bd2e72ed",
-      "bd2e72ed",
-      "rhsa-2026-102893-important-openshift-container-pla-2ee175",
-      "rhsa-2026-102893-important-openshift-container-platform-4-20"
-    ]
-  },
-  {
-    "slug": "uk-investigates-ai-driven-attack-on-pensions-depar-51bfda9f",
-    "title": "UK Investigates AI-Driven Attack on Pensions Department",
-    "summary": "The UK Department for Work and Pensions was compromised last week in a cyberattack that likely leveraged artificial intelligence tools. The incident exposed sensitive employee data and payroll information, potentially enabling credential theft and unauthorized access to financial systems. Authorities are conducting forensic analysis, and the DWP has applied temporary access controls while awaiting a full incident response plan.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-    "publishedAt": "2026-12-01T19:59:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-investigates-ai-driven-attack-on-pensions-depar",
-      "article-51bfda9f",
-      "51bfda9f",
-      "uk-investigates-ai-driven-attack-on-pensions-depar-54ead6",
-      "uk-investigates-ai-driven-attack-on-pensions-department"
-    ]
-  },
-  {
-    "slug": "aws-postgresql-logfdw-path-traversal-cve-2026-1398-76023c1f",
-    "title": "AWS Postgresql-Logfdw Path Traversal CVE-2026-139820",
-    "summary": "AWS disclosed CVE-2026-139820, a relative path traversal flaw in postgresql-logfdw before 1.5 that lets non-superuser roles read files outside the log directory. The vulnerability stems from inadequate validation of foreign table file names, enabling access to any file readable by the database server process. Apply the latest postgresql-logfdw update or upgrade to 1.5+ to mitigate the flaw.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/",
-    "publishedAt": "2026-12-01T19:45:30.000Z",
-    "cves": [
-      "CVE-2026-139820"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aws-postgresql-logfdw-path-traversal-cve-2026-1398",
-      "article-76023c1f",
-      "76023c1f",
-      "aws-postgresql-logfdw-path-traversal-cve-2026-1398-4da626",
-      "aws-postgresql-logfdw-path-traversal-cve-2026-139820"
-    ]
-  },
-  {
-    "slug": "chromeos-beta-update-to-os-16883-23-0-eecad14e",
-    "title": "ChromeOS Beta Update to OS 16883.23.0",
-    "summary": "Google updated the ChromeOS and ChromeOS Flex beta channel to OS 16883.23.0 and browser 159.0.8154.54 for most devices. The release adds new features and bug fixes, with no security issues disclosed. Beta users should apply the update via system settings in the next few days to receive the latest improvements.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos.html",
-    "publishedAt": "2026-12-01T19:44:01.208Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chromeos-beta-update-to-os-16883-23-0",
-      "article-eecad14e",
-      "eecad14e",
-      "chromeos-beta-update-to-os-16883-23-0-d146d9"
     ]
   }
 ];

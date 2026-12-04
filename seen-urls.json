@@ -8528,5 +8528,9 @@
   "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
   "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
   "https://therecord.media/artificial-intelligence-doj-regulation",
-  "https://therecord.media/doordash-data-breach-used-ai-tools"
+  "https://therecord.media/doordash-data-breach-used-ai-tools",
+  "https://access.redhat.com/errata/RHSA-2026:108700",
+  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
+  "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+  "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update.html"
 ]
