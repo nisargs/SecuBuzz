@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fbi-countershift-agentic-attacks-nsa-post-quantum-6aafbfa4",
+    "title": "FBI Countershift, Agentic Attacks, NSA Post-Quantum Urgency",
+    "summary": "FBI launches Countershift to counter AI-speed attacks targeting federal agencies. Agentic attack frameworks exploit accelerated AI to breach systems, while NSA warns that existing cryptography is vulnerable to quantum attacks, urging immediate post-quantum migration. Countershift offers mitigation guidance; agencies should adopt post-quantum algorithms and monitor for AI-driven exploitation in 2026.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
+    "publishedAt": "2026-12-04T18:30:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-countershift-agentic-attacks-nsa-post-quantum",
+      "article-6aafbfa4",
+      "6aafbfa4",
+      "fbi-countershift-agentic-attacks-nsa-post-quantum-71fb0b",
+      "fbi-countershift-agentic-attacks-nsa-post-quantum-urgency"
+    ]
+  },
+  {
+    "slug": "chrome-blocks-ecdsa-p-256-ca-certificates-c9ce73fb",
+    "title": "Chrome Blocks ECDSA P-256 CA Certificates",
+    "summary": "Google Chrome will discontinue trust in certificates issued by CAs using ECDSA P-256 keys, effective March 2027. The change addresses cryptographic weaknesses exposed by quantum threats and mitigates potential exploitation of ECDSA P-256 signatures. Chrome will enforce the update; users should migrate to post-quantum compatible certificates and verify certificate chains in 2026.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "publishedAt": "2026-12-04T18:09:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-blocks-ecdsa-p-256-ca-certificates",
+      "article-c9ce73fb",
+      "c9ce73fb",
+      "chrome-blocks-ecdsa-p-256-ca-certificates-13aa47"
+    ]
+  },
+  {
+    "slug": "doj-clarifies-ai-guidance-not-general-regulator-7de9a0ad",
+    "title": "DOJ Clarifies AI Guidance, Not General Regulator",
+    "summary": "The Department of Justice released guidance for corporations on AI deployment compliance with existing laws. The guidance clarifies DOJ will not serve as a general regulator, focusing instead on enforcement of current statutes. Companies should review the guidance, align AI practices with applicable regulations, and document compliance today in 2026.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/artificial-intelligence-doj-regulation",
+    "publishedAt": "2026-12-04T17:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doj-clarifies-ai-guidance-not-general-regulator",
+      "article-7de9a0ad",
+      "7de9a0ad",
+      "doj-clarifies-ai-guidance-not-general-regulator-374e28"
+    ]
+  },
+  {
     "slug": "exposing-a-vulnerable-keycloak-server-to-the-inter-26209877",
     "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
     "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23;x26;&#x23;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed.",
@@ -29,6 +84,24 @@ export const news: NewsBrief[] = [
       "26209877",
       "exposing-a-vulnerable-keycloak-server-to-the-inter-57dd82",
       "exposing-a-vulnerable-keycloak-server-to-the-internet-fri-de"
+    ]
+  },
+  {
+    "slug": "doordash-reports-ai-driven-user-data-theft-201ed69a",
+    "title": "DoorDash Reports AI-Driven User Data Theft",
+    "summary": "DoorDash disclosed that cybercriminals used AI tools to exfiltrate customer names, phone numbers, and addresses. The breach did not compromise bank account details, payment card information, or passwords, but exposed personal identifiers that could facilitate phishing or identity theft. DoorDash should notify affected users, enhance AI monitoring, and enforce stricter access controls to protect personal data.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "publishedAt": "2026-12-04T16:47:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doordash-reports-ai-driven-user-data-theft",
+      "article-201ed69a",
+      "201ed69a",
+      "doordash-reports-ai-driven-user-data-theft-591200"
     ]
   },
   {
@@ -9483,83 +9556,6 @@ export const news: NewsBrief[] = [
       "article-eecad14e",
       "eecad14e",
       "chromeos-beta-update-to-os-16883-23-0-d146d9"
-    ]
-  },
-  {
-    "slug": "vk-app-returns-to-app-store-as-dog-owner-utility-808d453a",
-    "title": "VK App Returns to App Store as Dog-Owner Utility",
-    "summary": "VKontakte re-appeared on the Apple App Store disguised as a dog-owner utility, bypassing standard review. The deceptive packaging enables users to unknowingly download a VK client, potentially exposing personal data and facilitating credential theft. App Store reviewers should flag the app for policy violations, and security teams should monitor for unauthorized VK traffic and enforce device-level restrictions.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
-    "publishedAt": "2026-12-01T19:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vk-app-returns-to-app-store-as-dog-owner-utility",
-      "article-808d453a",
-      "808d453a",
-      "vk-app-returns-to-app-store-as-dog-owner-utility-7084e3"
-    ]
-  },
-  {
-    "slug": "apache-struts-cve-2026-133637-enables-expression-e-91c5109a",
-    "title": "Apache Struts CVE-2026-133637 Enables Expression Evaluation",
-    "summary": "Apache Struts versions up to 2.5.33, 6.12.0, and 7.4.0 contain CVE-2026-133637, a validation message flaw that evaluates expressions in the Bean Validation plugin. The vulnerability arises from unsanitized user input in validation messages, potentially allowing remote code execution when an attacker crafts a malicious expression.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218",
-    "publishedAt": "2026-12-01T19:25:52.000Z",
-    "cves": [
-      "CVE-2026-133637"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apache-struts-cve-2026-133637-enables-expression-e",
-      "article-91c5109a",
-      "91c5109a",
-      "apache-struts-cve-2026-133637-enables-expression-e-63357f",
-      "apache-struts-cve-2026-133637-enables-expression-evaluation"
-    ]
-  },
-  {
-    "slug": "sicuritalia-fined-for-undisclosed-worker-geolocati-0da21455",
-    "title": "Sicuritalia Fined for Undisclosed Worker Geolocation Tracking",
-    "summary": "Sicuritalia automatically detected employee geographic location every two minutes without disclosure, violating Italy’s privacy laws. The practice breached worker protection regulations, exposing personal data to potential misuse, though no data exfiltration was reported. The Privacy Guarantor imposed a fine and requires the firm to implement disclosure controls and cease unauthorized tracking.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-    "publishedAt": "2026-12-01T19:25:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sicuritalia-fined-for-undisclosed-worker-geolocati",
-      "article-0da21455",
-      "0da21455",
-      "sicuritalia-fined-for-undisclosed-worker-geolocati-3396b2",
-      "sicuritalia-fined-for-undisclosed-worker-geolocation-trackin"
-    ]
-  },
-  {
-    "slug": "illinois-alabama-systems-down-after-cyber-incident-573ae28d",
-    "title": "Illinois, Alabama Systems Down After Cyber Incidents",
-    "summary": "Cook County Circuit Court in Illinois and Alabama’s state pension system experienced cyberattacks that disrupted services during Thanksgiving and forced the pension site offline. Investigations indicate the attacks leveraged known vulnerabilities in web applications, but no evidence of data exfiltration has surfaced. Security teams should apply vendor patches, upgrade to supported platforms, and conduct forensic analysis to prevent recurrence.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-    "publishedAt": "2026-12-01T18:39:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "illinois-alabama-systems-down-after-cyber-incident",
-      "article-573ae28d",
-      "573ae28d",
-      "illinois-alabama-systems-down-after-cyber-incident-29d816",
-      "illinois-alabama-systems-down-after-cyber-incidents"
     ]
   }
 ];
