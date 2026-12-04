@@ -189,6 +189,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-bootstrap-xss-vulnerabilities-fixed-396a199d",
+    "title": "Ubuntu Bootstrap XSS Vulnerabilities Fixed",
+    "summary": "Bootstrap in Ubuntu 16.04, 18.04, 20.04, and 24.04 LTS fails to sanitize collapse data-parent and tooltip content, enabling attackers to inject malicious scripts. The flaws, CVE-2018-14040 and CVE-2025-1647, allow cross-site scripting that could compromise user sessions or exfiltrate data. Ubuntu has issued security updates; administrators should apply them or upgrade to newer releases to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9523-1",
+    "publishedAt": "2026-12-03T22:47:17.000Z",
+    "cves": [
+      "CVE-2018-14040",
+      "CVE-2025-1647"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-bootstrap-xss-vulnerabilities-fixed",
+      "article-396a199d",
+      "396a199d",
+      "ubuntu-bootstrap-xss-vulnerabilities-fixed-7e4252"
+    ]
+  },
+  {
     "slug": "tcpdf-vulnerabilities-cause-regex-denial-of-servic-dc76466a",
     "title": "TCPDF Vulnerabilities Cause Regex Denial of Service",
     "summary": "Multiple CVE-2024-22640, CVE-2024-22641, and CVE-2024-32489 flaws in TCPDF allow attackers to trigger regular expression denial of service by supplying crafted HTML colors, SVG, or syntax. The vulnerabilities affect Ubuntu 14.04 through 22.04 LTS releases and can exhaust CPU resources, potentially disrupting PDF generation services. Ubuntu advises installing the patched TCPDF package and monitoring resource usage to mitigate the denial-of-service risk.",
@@ -703,6 +724,25 @@ export const news: NewsBrief[] = [
       "fe2c7bc4",
       "critical-21-year-old-linux-kernel-flaw-lets-attack-394d7c",
       "critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass"
+    ]
+  },
+  {
+    "slug": "broken-ledger-60-scrambaiters-join-tampa-cybercrim-26d0d59c",
+    "title": "Broken Ledger: 60+ Scrambaiters Join Tampa Cybercrime Operation",
+    "summary": "Operation Broken Ledger gathered over 60 scrambaiters, hackers, and law enforcement in Tampa for a week to investigate cybercrime networks. Huntress documented lessons learned from coordinating with participants and law enforcement to disrupt cybercriminal activity. The operation demonstrates collaborative efforts between security firms and authorities, highlighting the importance of shared intelligence in combating cybercrime.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/operation-broken-ledger",
+    "publishedAt": "2026-12-03T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "broken-ledger-60-scrambaiters-join-tampa-cybercrim",
+      "article-26d0d59c",
+      "26d0d59c",
+      "broken-ledger-60-scrambaiters-join-tampa-cybercrim-312334",
+      "broken-ledger-60-scrambaiters-join-tampa-cybercrime-operatio"
     ]
   },
   {
@@ -9516,43 +9556,6 @@ export const news: NewsBrief[] = [
       "article-43a1adfc",
       "43a1adfc",
       "red-hat-issues-important-libgsf-security-update-2ee2d5"
-    ]
-  },
-  {
-    "slug": "mssp-growth-strategies-to-control-soc-costs-c0a5c82f",
-    "title": "MSSP Growth Strategies to Control SOC Costs",
-    "summary": "The article presents three tactics for MSSPs to boost profits while controlling SOC costs. It stresses balancing new client growth with operational expenses, maintaining detection quality, meeting SLAs, retaining analysts, and preserving margins. The piece offers strategic hiring and process guidance but omits detailed financial data or specific tool recommendations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "publishedAt": "2026-12-01T11:33:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mssp-growth-strategies-to-control-soc-costs",
-      "article-c0a5c82f",
-      "c0a5c82f",
-      "mssp-growth-strategies-to-control-soc-costs-71adbd"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-libfontenc-security-updat-bb0c4c5c",
-    "title": "Red Hat Issues Important libfontenc Security Update",
-    "summary": "Red Hat released a security update for the libfontenc library in RHEL 10. The update addresses critical vulnerabilities identified in libfontenc, each with a CVSS base score available via the CVE references, which could allow memory corruption or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are needed.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105915",
-    "publishedAt": "2026-12-01T11:28:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-libfontenc-security-updat",
-      "article-bb0c4c5c",
-      "bb0c4c5c",
-      "red-hat-issues-important-libfontenc-security-updat-2ee2d5",
-      "red-hat-issues-important-libfontenc-security-update"
     ]
   }
 ];

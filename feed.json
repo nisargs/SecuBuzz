@@ -144,6 +144,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://ubuntu.com/security/notices/USN-9523-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9523-1",
+    "title": "Ubuntu Bootstrap XSS Vulnerabilities Fixed",
+    "headline": "Ubuntu Bootstrap XSS Vulnerabilities Fixed",
+    "summary": "Bootstrap in Ubuntu 16.04, 18.04, 20.04, and 24.04 LTS fails to sanitize collapse data-parent and tooltip content, enabling attackers to inject malicious scripts. The flaws, CVE-2018-14040 and CVE-2025-1647, allow cross-site scripting that could compromise user sessions or exfiltrate data. Ubuntu has issued security updates; administrators should apply them or upgrade to newer releases to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-03T22:47:17.000Z",
+    "ingestedAt": "2026-12-04T03:43:08.694Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://ubuntu.com/security/notices/USN-9523-1",
+    "additionalSources": []
+  },
+  {
     "id": "https://ubuntu.com/security/notices/USN-9522-1",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9522-1",
     "title": "TCPDF Vulnerabilities Cause Regex Denial of Service",
@@ -585,6 +601,22 @@
     ],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://www.huntress.com/blog/operation-broken-ledger",
+    "sourceUrl": "https://www.huntress.com/blog/operation-broken-ledger",
+    "title": "Broken Ledger: 60+ Scrambaiters Join Tampa Cybercrime Operation",
+    "headline": "Broken Ledger: 60+ Scrambaiters Join Tampa Cybercrime Operation",
+    "summary": "Operation Broken Ledger gathered over 60 scrambaiters, hackers, and law enforcement in Tampa for a week to investigate cybercrime networks. Huntress documented lessons learned from coordinating with participants and law enforcement to disrupt cybercriminal activity. The operation demonstrates collaborative efforts between security firms and authorities, highlighting the importance of shared intelligence in combating cybercrime.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Huntress",
+    "publishedAt": "2026-12-03T18:00:00.000Z",
+    "ingestedAt": "2026-12-04T03:43:08.696Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.huntress.com/blog/operation-broken-ledger",
+    "additionalSources": []
   },
   {
     "id": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction",
@@ -8292,38 +8324,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:105917",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "title": "MSSP Growth Strategies to Control SOC Costs",
-    "headline": "MSSP Growth Strategies to Control SOC Costs",
-    "summary": "The article presents three tactics for MSSPs to boost profits while controlling SOC costs. It stresses balancing new client growth with operational expenses, maintaining detection quality, meeting SLAs, retaining analysts, and preserving margins. The piece offers strategic hiring and process guidance but omits detailed financial data or specific tool recommendations.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-01T11:33:30.000Z",
-    "ingestedAt": "2026-12-02T02:43:11.767Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:105915",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105915",
-    "title": "Red Hat Issues Important libfontenc Security Update",
-    "headline": "Red Hat Issues Important libfontenc Security Update",
-    "summary": "Red Hat released a security update for the libfontenc library in RHEL 10. The update addresses critical vulnerabilities identified in libfontenc, each with a CVSS base score available via the CVE references, which could allow memory corruption or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are needed.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T11:28:03.000Z",
-    "ingestedAt": "2026-12-01T11:43:11.256Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:105915",
     "additionalSources": []
   }
 ]

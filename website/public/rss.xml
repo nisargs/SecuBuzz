@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:44:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:43:33 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>DoorDash Breach via AI-Powered Attack</title>
@@ -87,6 +87,15 @@
       <pubDate>Thu, 03 Dec 2026 22:47:32 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9524-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubuntu Bootstrap XSS Vulnerabilities Fixed</title>
+      <link>https://secubuzz.com/news/ubuntu-bootstrap-xss-vulnerabilities-fixed-396a199d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-bootstrap-xss-vulnerabilities-fixed-396a199d</guid>
+      <description><![CDATA[Bootstrap in Ubuntu 16.04, 18.04, 20.04, and 24.04 LTS fails to sanitize collapse data-parent and tooltip content, enabling attackers to inject malicious scripts. The flaws, CVE-2018-14040 and CVE-2025-1647, allow cross-site scripting that could compromise user sessions or exfiltrate data. Ubuntu has issued security updates; administrators should apply them or upgrade to newer releases to mitigate the risk.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:47:17 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9523-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>TCPDF Vulnerabilities Cause Regex Denial of Service</title>
@@ -332,6 +341,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Broken Ledger: 60+ Scrambaiters Join Tampa Cybercrime Operation</title>
+      <link>https://secubuzz.com/news/broken-ledger-60-scrambaiters-join-tampa-cybercrim-26d0d59c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/broken-ledger-60-scrambaiters-join-tampa-cybercrim-26d0d59c</guid>
+      <description><![CDATA[Operation Broken Ledger gathered over 60 scrambaiters, hackers, and law enforcement in Tampa for a week to investigate cybercrime networks. Huntress documented lessons learned from coordinating with participants and law enforcement to disrupt cybercriminal activity. The operation demonstrates collaborative efforts between security firms and authorities, highlighting the importance of shared intelligence in combating cybercrime.]]></description>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/operation-broken-ledger">Huntress</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Android 17 Patch Fixes No-Interaction Flaws</title>
       <link>https://secubuzz.com/news/android-17-patch-fixes-no-interaction-flaws-742757f0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/android-17-patch-fixes-no-interaction-flaws-742757f0</guid>
@@ -438,24 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 17:16:16 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107907">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
-      <link>https://secubuzz.com/news/fake-mcp-servers-on-github-target-claude-and-curso-eeacf622</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-mcp-servers-on-github-target-claude-and-curso-eeacf622</guid>
-      <description><![CDATA[Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:04:49 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Socket Zero Automates RubyGems CVE Remediation</title>
-      <link>https://secubuzz.com/news/socket-zero-automates-rubygems-cve-remediation-9371b1ce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/socket-zero-automates-rubygems-cve-remediation-9371b1ce</guid>
-      <description><![CDATA[Socket Zero launches an automated remediation platform that applies upgrades and targeted patches to address vulnerabilities across software stacks. The solution claims to cover 100% of known, patchable RubyGems CVEs, streamlining patch management for Ruby applications. Users can integrate Socket Zero into CI/CD pipelines to automatically apply the latest patches, reducing manual intervention.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:01:14 GMT</pubDate>
-      <source url="https://socket.dev/blog/zero">Socket.dev</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
