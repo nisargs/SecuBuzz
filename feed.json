@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "sourceUrl": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "title": "40 New CODESYS Bugs Threaten Millions of PLCs",
+    "headline": "40 New CODESYS Bugs Threaten Millions of PLCs",
+    "summary": "Forty new CODESYS firmware bugs expose millions of PLCs to remote exploitation, threatening safety-critical processes. The bugs stem from input validation errors and buffer overflows, allowing attackers to trigger arbitrary code if the PLC is reachable, though no active exploitation has been seen. CODESYS released a patch set; operators should apply it immediately or isolate vulnerable devices until remediation completes.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "publishedAt": "2026-12-04T20:39:25.000Z",
+    "ingestedAt": "2026-12-04T21:10:49.790Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "additionalSources": []
+  },
+  {
     "id": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
     "title": "Microsoft Azure API Management Elevation Vulnerability CVE-2026-139934",
@@ -8302,22 +8318,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://arcticwolf.com/resources/technical-videos/how-arctic-wolfs-shadow-ai-discovery-reports-your-organizations-ai-service-usage/",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-arctic-wolfs-shadow-ai-discovery-reports-your-organizations-ai-service-usage/",
-    "title": "Arctic Wolf Demonstrates Shadow AI Discovery Report",
-    "headline": "Arctic Wolf Demonstrates Shadow AI Discovery Report",
-    "summary": "Arctic Wolf showcased its Shadow AI Discovery Report, an inventory tool that catalogs AI services deployed within an organization. The report uses telemetry from the MDR solution to assess usage patterns and highlight risk vectors of third-party AI platforms. Security teams can use the insights to enforce usage policies, monitor for anomalous activity, and apply mitigations before vulnerabilities are exploited.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "publishedAt": "2026-12-01T20:10:30.000Z",
-    "ingestedAt": "2026-12-02T00:44:18.179Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://arcticwolf.com/resources/technical-videos/how-arctic-wolfs-shadow-ai-discovery-reports-your-organizations-ai-service-usage/",
     "additionalSources": []
   }
 ]

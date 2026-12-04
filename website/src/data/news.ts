@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "40-new-codesys-bugs-threaten-millions-of-plcs-ba90bb85",
+    "title": "40 New CODESYS Bugs Threaten Millions of PLCs",
+    "summary": "Forty new CODESYS firmware bugs expose millions of PLCs to remote exploitation, threatening safety-critical processes. The bugs stem from input validation errors and buffer overflows, allowing attackers to trigger arbitrary code if the PLC is reachable, though no active exploitation has been seen. CODESYS released a patch set; operators should apply it immediately or isolate vulnerable devices until remediation completes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "publishedAt": "2026-12-04T20:39:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "40-new-codesys-bugs-threaten-millions-of-plcs",
+      "article-ba90bb85",
+      "ba90bb85",
+      "40-new-codesys-bugs-threaten-millions-of-plcs-516aa2"
+    ]
+  },
+  {
     "slug": "microsoft-azure-api-management-elevation-vulnerabi-2a6263d4",
     "title": "Microsoft Azure API Management Elevation Vulnerability CVE-2026-139934",
     "summary": "Microsoft issued a security advisory for Azure API Management, identifying an elevation of privilege flaw (CVE-2026-139934). The vulnerability allows attackers to gain higher privileges within the APIM service, potentially enabling unauthorized configuration changes; CISA listed it as a known exploited vulnerability. Microsoft recommends applying the latest APIM patch; administrators should review the advisory links for update instructions.",
@@ -9542,25 +9560,6 @@ export const news: NewsBrief[] = [
       "article-b7082539",
       "b7082539",
       "chrome-stable-update-adds-two-critical-cves-4b30e1"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-demonstrates-shadow-ai-discovery-repor-5404fde9",
-    "title": "Arctic Wolf Demonstrates Shadow AI Discovery Report",
-    "summary": "Arctic Wolf showcased its Shadow AI Discovery Report, an inventory tool that catalogs AI services deployed within an organization. The report uses telemetry from the MDR solution to assess usage patterns and highlight risk vectors of third-party AI platforms. Security teams can use the insights to enforce usage policies, monitor for anomalous activity, and apply mitigations before vulnerabilities are exploited.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-arctic-wolfs-shadow-ai-discovery-reports-your-organizations-ai-service-usage/",
-    "publishedAt": "2026-12-01T20:10:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-demonstrates-shadow-ai-discovery-repor",
-      "article-5404fde9",
-      "5404fde9",
-      "arctic-wolf-demonstrates-shadow-ai-discovery-repor-676aef",
-      "arctic-wolf-demonstrates-shadow-ai-discovery-report"
     ]
   }
 ];
