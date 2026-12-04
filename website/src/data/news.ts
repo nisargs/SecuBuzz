@@ -11,6 +11,70 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453",
+    "title": "Acronis Backup Vulnerability CVE-2026-87887 Exploited in Wild, Remote Code Execution Possible",
+    "summary": "Acronis Backup’s cPanel, WHM, and Plesk extensions were compromised by CVE-2026-87887, allowing attackers to execute arbitrary code on affected servers. The flaw permits remote code execution through malformed backup requests, exposing systems to high risk and enabling unauthorized data access. Acronis released patches; security teams must apply them immediately, verify backup integrity, and monitor logs for anomalous activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "publishedAt": "2026-12-04T07:37:14.000Z",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      }
+    ],
+    "aliases": [
+      "acronis-backup-vulnerability-cve-2026-87887-exploi",
+      "article-a9e8e453",
+      "a9e8e453",
+      "acronis-backup-vulnerability-cve-2026-87887-exploi-2750a1",
+      "acronis-backup-vulnerability-cve-2026-87887-exploited-in-wil"
+    ]
+  },
+  {
+    "slug": "patch-tuesday-forecast-no-downtime-expected-371205e4",
+    "title": "Patch Tuesday Forecast: No Downtime Expected",
+    "summary": "Microsoft is scheduled to release over 1,000 CVEs in the upcoming Patch Tuesday, with no anticipated downtime. Last month, 1,093 CVEs were reported, but only CVE-2026-124194 was actively exploited, and 63 were rated Critical. Security teams should monitor the release schedule, apply patches promptly, and verify system stability to mitigate potential risks.",
+    "category": "CVE",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
+    "publishedAt": "2026-12-04T07:37:09.000Z",
+    "cves": [
+      "CVE-2026-124194"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "patch-tuesday-forecast-no-downtime-expected",
+      "article-371205e4",
+      "371205e4",
+      "patch-tuesday-forecast-no-downtime-expected-7650b3"
+    ]
+  },
+  {
+    "slug": "uk-bans-public-sector-from-paying-ransomware-3dabb0a2",
+    "title": "UK Bans Public Sector from Paying Ransomware",
+    "summary": "The U.K. government announced a ban on public sector entities and critical national infrastructure from paying ransomware gangs. The measure, part of the upcoming National Cyber Action Plan, targets hospitals, schools, and councils to reduce the financial incentive for cybercriminals. Security teams should review procurement policies, enforce payment restrictions, and strengthen incident response plans to comply with the new regulation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "publishedAt": "2026-12-04T07:08:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-bans-public-sector-from-paying-ransomware",
+      "article-3dabb0a2",
+      "3dabb0a2",
+      "uk-bans-public-sector-from-paying-ransomware-60cad5"
+    ]
+  },
+  {
     "slug": "slow-security-in-a-hospital-doesn-t-stop-attackers-b716ed3c",
     "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
     "summary": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow.",
@@ -9483,67 +9547,6 @@ export const news: NewsBrief[] = [
       "article-f47793ae",
       "f47793ae",
       "red-hat-recommends-git-lfs-security-update-2ee2d5"
-    ]
-  },
-  {
-    "slug": "usn-9294-1-pip-vulnerabilities-18251bc9",
-    "title": "USN-9294-1: pip vulnerabilities",
-    "summary": "A remote attacker could possibly use this issue to cause pip to allocate unbounded amounts of memory, leading to a denial of service. (CVE-2026-97689) It was discovered that pip's bundled certifi library contained the emSign ECC Root CA - G3 certificate, to which the eight compromised eMudhra intermediate certificate authorities chain.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9294-1",
-    "publishedAt": "2026-12-01T12:25:35.000Z",
-    "cves": [
-      "CVE-2026-97689",
-      "CVE-2026-8643",
-      "CVE-2026-133949",
-      "CVE-2026-21441",
-      "CVE-2026-44431",
-      "CVE-2026-44432"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9294-1-pip-vulnerabilities",
-      "article-18251bc9",
-      "18251bc9",
-      "usn-9294-1-pip-vulnerabilities-7e6966"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-oci-seccomp-bpf-hook-update-f2d0f1c5",
-    "title": "Red Hat Issues oci-seccomp-bpf-hook Update",
-    "summary": "Red Hat issued an important security update for oci-seccomp-bpf-hook on RHEL 9, addressing undisclosed kernel-level vulnerabilities that could affect container isolation. The advisory references CVE identifiers and provides a CVSS base score for the affected flaw. Apply the patch immediately to prevent potential privilege escalation or denial of service within container environments.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105918",
-    "publishedAt": "2026-12-01T12:19:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-oci-seccomp-bpf-hook-update",
-      "article-f2d0f1c5",
-      "f2d0f1c5",
-      "red-hat-issues-oci-seccomp-bpf-hook-update-2ee2d5"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-qt6-qt5compat-security-update-c8c95555",
-    "title": "Red Hat Releases Qt6-Qt5compat Security Update",
-    "summary": "Red Hat released a security update for qt6-qt5compat on RHEL 10 to address a moderate-impact vulnerability. The flaw is referenced by CVE identifiers in the advisory, with a CVSS base score indicating moderate severity. Security teams should apply the update promptly to prevent potential exploitation of the affected component immediately.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105914",
-    "publishedAt": "2026-12-01T12:15:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-qt6-qt5compat-security-update",
-      "article-c8c95555",
-      "c8c95555",
-      "red-hat-releases-qt6-qt5compat-security-update-2ee2d5"
     ]
   }
 ];
