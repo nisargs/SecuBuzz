@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "g-skill-site-compromised-malware-distributed-via-d-7da9f983",
+    "title": "G.SKILL Site Compromised, Malware Distributed via Downloads",
+    "summary": "The G.SKILL official website was compromised, and threat actors altered software download links to deliver a Windows backdoor. The malicious payload functions as a stealthy backdoor, enabling remote persistence and credential theft on infected systems. Site administrators should restore original download links, deploy anti-malware scans, and verify integrity of distribution files to prevent further compromise.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "publishedAt": "2026-12-04T21:56:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "g-skill-site-compromised-malware-distributed-via-d",
+      "article-7da9f983",
+      "7da9f983",
+      "g-skill-site-compromised-malware-distributed-via-d-3b841e",
+      "g-skill-site-compromised-malware-distributed-via-downloads"
+    ]
+  },
+  {
+    "slug": "aba-site-down-ten-days-from-ai-attacks-021b982b",
+    "title": "ABA Site Down Ten Days from AI Attacks",
+    "summary": "The American Bar Association website has been non-operational for ten days after sustained AI-powered malicious activity began on November 24. The attack traffic includes high-volume automated requests that overwhelm the site, indicating a distributed denial-of-service or bot-based exploitation. Administrators should implement rate-limiting, deploy WAF rules, and monitor traffic patterns to mitigate further disruption while restoring service.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+    "publishedAt": "2026-12-04T21:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aba-site-down-ten-days-from-ai-attacks",
+      "article-021b982b",
+      "021b982b",
+      "aba-site-down-ten-days-from-ai-attacks-6140cf"
+    ]
+  },
+  {
     "slug": "40-new-codesys-bugs-threaten-millions-of-plcs-ba90bb85",
     "title": "40 New CODESYS Bugs Threaten Millions of PLCs",
     "summary": "Forty new CODESYS firmware bugs expose millions of PLCs to remote exploitation, threatening safety-critical processes. The bugs stem from input validation errors and buffer overflows, allowing attackers to trigger arbitrary code if the PLC is reachable, though no active exploitation has been seen. CODESYS released a patch set; operators should apply it immediately or isolate vulnerable devices until remediation completes.",
@@ -68,6 +105,24 @@ export const news: NewsBrief[] = [
       "00432aae",
       "jetbrains-teamcity-build-agent-hijack-via-cve-2026-6b7897",
       "jetbrains-teamcity-build-agent-hijack-via-cve-2026-136858"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-kernel-security-update-35ccbcb9",
+    "title": "Red Hat Releases Critical Kernel Security Update",
+    "summary": "Red Hat released a critical kernel security update for RHEL 8.4 AMCS and EUS LLA. The update patches multiple kernel flaws rated CVSS 9.0-10.0, each identified by a CVE reference. Apply the update immediately; verify CVE links for detailed impact and ensure kernel version compliance to maintain critical security posture.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:108721",
+    "publishedAt": "2026-12-04T18:45:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-security-update",
+      "article-35ccbcb9",
+      "35ccbcb9",
+      "red-hat-releases-critical-kernel-security-update-2ee42b"
     ]
   },
   {
@@ -1599,6 +1654,24 @@ export const news: NewsBrief[] = [
       "article-7e4ca0ca",
       "7e4ca0ca",
       "doordash-data-breach-involves-ai-assisted-attack-3fbae1"
+    ]
+  },
+  {
+    "slug": "greynoise-launches-ai-threats-tracker-5653f62e",
+    "title": "GreyNoise Launches AI Threats Tracker",
+    "summary": "GreyNoise Labs announced a new AI Threats Tracker that monitors internet attack activity exhibiting AI signatures. The tracker identifies AI offensive frameworks such as ARTEX, its forks, and CyberStrikeAI, along with common AI-written attack tooling habits. Security teams can use the tracker to detect AI-driven threats, refine detection rules, and improve defensive posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GreyNoise Labs",
+    "sourceUrl": "https://www.greynoise.io/blog/ai-threats-tracker",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "greynoise-launches-ai-threats-tracker",
+      "article-5653f62e",
+      "5653f62e",
+      "greynoise-launches-ai-threats-tracker-40a5f4"
     ]
   },
   {
@@ -6150,24 +6223,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-releases-critical-kernel-security-update-7d746af6",
-    "title": "Red Hat Releases Critical Kernel Security Update",
-    "summary": "Red Hat issued a kernel security update for Enterprise Linux 7 Extended Lifecycle Support, addressing critical vulnerabilities. The advisory references multiple CVE entries with high CVSS scores, indicating potential unauthenticated remote code execution risks. Administrators should apply the update immediately, verify kernel integrity, and monitor for anomalous activity to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107000",
-    "publishedAt": "2026-12-02T19:00:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-security-update",
-      "article-7d746af6",
-      "7d746af6",
-      "red-hat-releases-critical-kernel-security-update-2ee39c"
-    ]
-  },
-  {
     "slug": "red-hat-releases-haproxy-update-for-rhel-9-8-eus-886e0ea0",
     "title": "Red Hat Releases haproxy Update for RHEL 9.8 EUS",
     "summary": "A haproxy update for RHEL 9.8 EUS fixes vulnerabilities that could enable remote code execution or privilege escalation. Red Hat rates the update as Important and lists CVSS scores for each flaw via CVE links, indicating high exploitability. The patch is available through standard RHEL update channels; administrators should apply it promptly to mitigate the risks.",
@@ -9484,82 +9539,6 @@ export const news: NewsBrief[] = [
       "0a1590c4",
       "rhsa-2026-106276-important-postgresql-security-upd-2ee330",
       "rhsa-2026-106276-important-postgresql-security-update"
-    ]
-  },
-  {
-    "slug": "honeypot-decoy-systems-attract-attackers-72291607",
-    "title": "Honeypot Decoy Systems Attract Attackers",
-    "summary": "A honeypot is a decoy system or service designed to attract attackers by mimicking legitimate targets. Interactions with a honeypot indicate malicious activity, allowing defenders to study attacker tactics, techniques, and procedures. Deploying honeypots early in the network perimeter enhances intrusion detection, provides threat intelligence, and informs security policy adjustments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/glossary/honeypot/",
-    "publishedAt": "2026-12-01T20:29:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "honeypot-decoy-systems-attract-attackers",
-      "article-72291607",
-      "72291607",
-      "honeypot-decoy-systems-attract-attackers-153ceb"
-    ]
-  },
-  {
-    "slug": "chrome-158-released-for-android-09517bd6",
-    "title": "Chrome 158 Released for Android",
-    "summary": "Google released Chrome 158 for Android, version 158.0.8127.107, which will appear on Google Play within days. The update focuses on stability and performance enhancements, and it incorporates the same security fixes applied to the desktop releases for Windows, Mac, and Linux. Users should install the new package promptly and report any regressions via the bug-reporting channel to maintain platform security.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html",
-    "publishedAt": "2026-12-01T20:15:49.383Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-158-released-for-android",
-      "article-09517bd6",
-      "09517bd6",
-      "chrome-158-released-for-android-3d19ee"
-    ]
-  },
-  {
-    "slug": "chrome-updates-extended-stable-channel-to-156-0-80-da74d5fd",
-    "title": "Chrome Updates Extended Stable Channel to 156.0.8078.129",
-    "summary": "Google Chrome released a Stable channel update to 156.0.8078.129 for Windows and Mac, rolling out over the coming days and weeks. The update includes pending security changes that will be applied shortly, addressing identified vulnerabilities and improving browser resilience. Security teams should install the new build via Chrome’s update mechanism or download the installer to ensure protection against known exploits.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop.html",
-    "publishedAt": "2026-12-01T20:13:53.914Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-updates-extended-stable-channel-to-156-0-80",
-      "article-da74d5fd",
-      "da74d5fd",
-      "chrome-updates-extended-stable-channel-to-156-0-80-2802de",
-      "chrome-updates-extended-stable-channel-to-156-0-8078-129"
-    ]
-  },
-  {
-    "slug": "chrome-stable-update-adds-two-critical-cves-b7082539",
-    "title": "Chrome Stable Update Adds Two Critical CVEs",
-    "summary": "Google Chrome’s stable channel update for Windows, macOS, and Linux adds 229 fixes, including two critical bugs. CVE-2026-141751 is a use-after-free in writing assistance, while CVE-2026-141729 is a buffer overflow in ANGLE. The patch is released via the stable channel; users should update to 158.0.8127.107/108 immediately to mitigate the flaws.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-    "publishedAt": "2026-12-01T20:13:50.179Z",
-    "cves": [
-      "CVE-2026-141751",
-      "CVE-2026-141729"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-stable-update-adds-two-critical-cves",
-      "article-b7082539",
-      "b7082539",
-      "chrome-stable-update-adds-two-critical-cves-4b30e1"
     ]
   }
 ];
