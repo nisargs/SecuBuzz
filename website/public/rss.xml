@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:43:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:44:43 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Slow security in a hospital doesn’t stop attackers, it stops doctors</title>
+      <link>https://secubuzz.com/news/slow-security-in-a-hospital-doesn-t-stop-attackers-b716ed3c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/slow-security-in-a-hospital-doesn-t-stop-attackers-b716ed3c</guid>
+      <description><![CDATA[In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow.]]></description>
+      <pubDate>Fri, 04 Dec 2026 06:30:51 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam</title>
+      <link>https://secubuzz.com/news/product-showcase-avo-phone-security-checks-iphone-aeb59214</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/product-showcase-avo-phone-security-checks-iphone-aeb59214</guid>
+      <description><![CDATA[AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets.]]></description>
+      <pubDate>Fri, 04 Dec 2026 06:00:15 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>OT Devices Now Fastest Attack Vector</title>
       <link>https://secubuzz.com/news/ot-devices-now-fastest-attack-vector-55319ea2</link>
@@ -41,6 +59,15 @@
       <description><![CDATA[Rainer Gerhards uncovered rsyslog flaws that fail to sanitize control characters, common names, and rejected messages, enabling log injection and potential privilege escalation on Ubuntu 16.04-26.10. These GHSA-listed issues could let attackers modify logs, spoof peers, or execute arbitrary code, though no active exploitation has been observed.]]></description>
       <pubDate>Fri, 04 Dec 2026 04:31:49 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9527-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access</title>
+      <link>https://secubuzz.com/news/three-openvpn-flaws-let-attackers-crash-vpn-server-6746c591</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/three-openvpn-flaws-let-attackers-crash-vpn-server-6746c591</guid>
+      <description><![CDATA[The OpenVPN project released OpenVPN 2.7.10 on December 2, 2026, to fix three security vulnerabilities. One can crash a VPN server, another can consume CPU resources before authentication, and a third can allow elevated access through a DNS configuration feature on non-Windows systems.]]></description>
+      <pubDate>Fri, 04 Dec 2026 04:22:48 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/openvpn-server-crash-vulnerability/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -428,33 +455,6 @@
       <description><![CDATA[A critical flaw in CODESYS Control allows attackers to execute code on PLCs without authentication. The vulnerability requires only network access to the controller’s online services, enabling remote exploitation without user action. Affected products have fixed versions; operators should apply vendor patches or disable online services to mitigate the risk.]]></description>
       <pubDate>Thu, 03 Dec 2026 17:43:10 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GTA VI Port Developer Arrested Over Claude AI Exploit</title>
-      <link>https://secubuzz.com/news/gta-vi-port-developer-arrested-over-claude-ai-expl-25ba5b2e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gta-vi-port-developer-arrested-over-claude-ai-expl-25ba5b2e</guid>
-      <description><![CDATA[A GTA VI PC port developer was arrested after claiming a Claude AI flaw that allegedly granted unlimited access to Claude Opus 5.5. The developer, known as Orkan, said the vulnerability allowed unrestricted use of the AI service, but no independent verification has surfaced. The arrest highlights the importance of verifying AI security claims before public release.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:27:37 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PyPI Packages Exploit Dependencies to Hide Malware</title>
-      <link>https://secubuzz.com/news/pypi-packages-exploit-dependencies-to-hide-malware-2b3c942a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pypi-packages-exploit-dependencies-to-hide-malware-2b3c942a</guid>
-      <description><![CDATA[An evolving campaign targeting the Python Package Index uses a technique called DevGating to unlock malware payloads with victim dependencies. The attackers have released eight malicious packages across four waves since September 25, 2026, iterating evasion tactics to bypass detection. Security teams should verify package integrity, employ dependency scanning, and monitor for anomalous imports to mitigate this threat.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:24:41 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Perl-Text-CSV_XS Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-perl-text-csv-xs-security-update-a6b44fa6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-perl-text-csv-xs-security-update-a6b44fa6</guid>
-      <description><![CDATA[A flaw in perl-Text-CSV_XS on Red Hat Enterprise Linux 10 has been identified, prompting a vendor-issued security update. Red Hat rates the issue as Important, with a CVSS base score indicating high risk, though no public exploit is known. Apply the latest perl-Text-CSV_XS update via RHEL10 channels to mitigate the vulnerability.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:23:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107908">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

@@ -1,5 +1,39 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+    "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+    "headline": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+    "summary": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-04T06:30:51.000Z",
+    "ingestedAt": "2026-12-04T06:43:24.347Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+    "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+    "headline": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+    "summary": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-04T06:00:15.000Z",
+    "ingestedAt": "2026-12-04T06:43:24.345Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
     "title": "OT Devices Now Fastest Attack Vector",
@@ -62,6 +96,23 @@
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9527-1",
     "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/openvpn-server-crash-vulnerability/",
+    "sourceUrl": "https://cybersecuritynews.com/openvpn-server-crash-vulnerability/",
+    "title": "Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access",
+    "headline": "Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access",
+    "summary": "The OpenVPN project released OpenVPN 2.7.10 on December 2, 2026, to fix three security vulnerabilities. One can crash a VPN server, another can consume CPU resources before authentication, and a third can allow elevated access through a DNS configuration feature on non-Windows systems.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-04T04:22:48.000Z",
+    "ingestedAt": "2026-12-04T06:43:24.346Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
@@ -8262,60 +8313,5 @@
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:105914",
     "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/",
-    "sourceUrl": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/",
-    "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys",
-    "headline": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys",
-    "summary": "Docker fixed a flaw in Docker Sandboxes that could let a malicious third-party AI agent kit steal a developer’s Anthropic API key for Claude, OpenAI API key, or GitHub token. The flaw, tracked as CVE-2026-136998, allowed a kit update to reuse an earlier credential approval without asking the developer again.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-01T12:09:13.000Z",
-    "ingestedAt": "2026-12-01T13:44:25.363Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-136998"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-    "title": "Three-Point AI Regulation Blueprint Proposed",
-    "headline": "Three-Point AI Regulation Blueprint Proposed",
-    "summary": "Nathan E. Sanders co-authored an essay proposing a three-point AI regulation plan, noting the technology’s role in recent elections’ economic disruption and political corruption. The essay argues that without clear rules, AI will continue to shape policy debates and voter behavior, highlighting the need for legislative action. It does not prescribe enforcement mechanisms, leaving policymakers to craft detailed guidelines.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "publishedAt": "2026-12-01T12:02:04.000Z",
-    "ingestedAt": "2026-12-02T02:43:11.767Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-    "title": "OFFIS DCMTK (DICOM Toolkit)",
-    "headline": "OFFIS DCMTK (DICOM Toolkit)",
-    "summary": "The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4| CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 . Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "publishedAt": "2026-12-01T12:00:00.000Z",
-    "ingestedAt": "2026-12-01T18:43:41.190Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-125130",
-      "CVE-2026-126500"
-    ],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

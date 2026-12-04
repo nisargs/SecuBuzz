@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "slow-security-in-a-hospital-doesn-t-stop-attackers-b716ed3c",
+    "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+    "summary": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+    "publishedAt": "2026-12-04T06:30:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "slow-security-in-a-hospital-doesn-t-stop-attackers",
+      "article-b716ed3c",
+      "b716ed3c",
+      "slow-security-in-a-hospital-doesn-t-stop-attackers-580b98",
+      "slow-security-in-a-hospital-doesn-t-stop-attackers-it-stops-"
+    ]
+  },
+  {
+    "slug": "product-showcase-avo-phone-security-checks-iphone-aeb59214",
+    "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+    "summary": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+    "publishedAt": "2026-12-04T06:00:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "product-showcase-avo-phone-security-checks-iphone",
+      "article-aeb59214",
+      "aeb59214",
+      "product-showcase-avo-phone-security-checks-iphone-2afd30",
+      "product-showcase-avo-phone-security-checks-iphone-settings-a"
+    ]
+  },
+  {
     "slug": "ot-devices-now-fastest-attack-vector-55319ea2",
     "title": "OT Devices Now Fastest Attack Vector",
     "summary": "A 2026 SANS survey reports internet-reachable OT devices now account for 44% of initial attack vectors, up from 33% in 2025. The study found 39% of respondents saw automated scanning and exploitation of these exposed OT assets, refuting the low-risk assumption. Teams must treat all internet-exposed OT equipment as high-risk and deploy segmentation, monitoring, and automated threat detection.",
@@ -80,6 +118,25 @@ export const news: NewsBrief[] = [
       "article-faf3bb60",
       "faf3bb60",
       "rsyslog-log-injection-vulnerabilities-discovered-7e4243"
+    ]
+  },
+  {
+    "slug": "three-openvpn-flaws-let-attackers-crash-vpn-server-6746c591",
+    "title": "Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access",
+    "summary": "The OpenVPN project released OpenVPN 2.7.10 on December 2, 2026, to fix three security vulnerabilities. One can crash a VPN server, another can consume CPU resources before authentication, and a third can allow elevated access through a DNS configuration feature on non-Windows systems.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openvpn-server-crash-vulnerability/",
+    "publishedAt": "2026-12-04T04:22:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "three-openvpn-flaws-let-attackers-crash-vpn-server",
+      "article-6746c591",
+      "6746c591",
+      "three-openvpn-flaws-let-attackers-crash-vpn-server-4d75e2",
+      "three-openvpn-flaws-let-attackers-crash-vpn-servers-and-gain"
     ]
   },
   {
@@ -9487,66 +9544,6 @@ export const news: NewsBrief[] = [
       "article-c8c95555",
       "c8c95555",
       "red-hat-releases-qt6-qt5compat-security-update-2ee2d5"
-    ]
-  },
-  {
-    "slug": "docker-sandboxes-flaw-could-let-malicious-ai-agent-49d71897",
-    "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys",
-    "summary": "Docker fixed a flaw in Docker Sandboxes that could let a malicious third-party AI agent kit steal a developer’s Anthropic API key for Claude, OpenAI API key, or GitHub token. The flaw, tracked as CVE-2026-136998, allowed a kit update to reuse an earlier credential approval without asking the developer again.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/",
-    "publishedAt": "2026-12-01T12:09:13.000Z",
-    "cves": [
-      "CVE-2026-136998"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "docker-sandboxes-flaw-could-let-malicious-ai-agent",
-      "article-49d71897",
-      "49d71897",
-      "docker-sandboxes-flaw-could-let-malicious-ai-agent-3fafb5",
-      "docker-sandboxes-flaw-could-let-malicious-ai-agents-steal-op"
-    ]
-  },
-  {
-    "slug": "three-point-ai-regulation-blueprint-proposed-0dbd4662",
-    "title": "Three-Point AI Regulation Blueprint Proposed",
-    "summary": "Nathan E. Sanders co-authored an essay proposing a three-point AI regulation plan, noting the technology’s role in recent elections’ economic disruption and political corruption. The essay argues that without clear rules, AI will continue to shape policy debates and voter behavior, highlighting the need for legislative action. It does not prescribe enforcement mechanisms, leaving policymakers to craft detailed guidelines.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-    "publishedAt": "2026-12-01T12:02:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "three-point-ai-regulation-blueprint-proposed",
-      "article-0dbd4662",
-      "0dbd4662",
-      "three-point-ai-regulation-blueprint-proposed-7e3620"
-    ]
-  },
-  {
-    "slug": "offis-dcmtk-dicom-toolkit-d62b5372",
-    "title": "OFFIS DCMTK (DICOM Toolkit)",
-    "summary": "The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4| CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 . Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-    "publishedAt": "2026-12-01T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-125130",
-      "CVE-2026-126500"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "offis-dcmtk-dicom-toolkit",
-      "article-d62b5372",
-      "d62b5372",
-      "offis-dcmtk-dicom-toolkit-4b2d5f"
     ]
   }
 ];
