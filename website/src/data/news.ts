@@ -11,6 +11,102 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "google-chrome-vulnerability-affects-versions-befor-02da9f0d",
+    "title": "Google Chrome Vulnerability Affects Versions Before 158.0.8127.107",
+    "summary": "A vulnerability in Google Chrome channel versions prior to 158.0.8127.107/108 for Windows/Mac and 158.0.8127.107 for Linux was identified. The flaw permits potential exploitation of browser code, yet no active exploitation has been reported and no CVE or CVSS score is disclosed. Google advises users and administrators to review the advisory link and apply updates as they become available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
+    "publishedAt": "2026-12-04T15:18:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-chrome-vulnerability-affects-versions-befor",
+      "article-02da9f0d",
+      "02da9f0d",
+      "google-chrome-vulnerability-affects-versions-befor-170ca6",
+      "google-chrome-vulnerability-affects-versions-before-158-0-81"
+    ]
+  },
+  {
+    "slug": "veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit-91d8d516",
+    "title": "Veeam Bugs, AI Linux Hacking, PLC2Shell Vulnerabilities",
+    "summary": "The advisory highlights exploited Veeam backup bugs, AI-assisted Linux hacking attempts, and PLC2Shell vulnerabilities affecting industrial control systems. These flaws allow attackers to gain unauthorized access or execute code, though no CVE identifiers or CVSS scores are disclosed. Affected vendors should review advisories, apply patches, and monitor for suspicious activity to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+    "publishedAt": "2026-12-04T15:13:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit",
+      "article-91d8d516",
+      "91d8d516",
+      "veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit-77fd99",
+      "veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "ai-lowers-barriers-to-device-hacking-c0f99644",
+    "title": "AI Lowers Barriers to Device Hacking",
+    "summary": "AI-assisted 'vibe hacking' enables individuals to modify devices and launch attacks with reduced technical skill. The trend leverages generative models to automate firmware exploitation, increasing the frequency and scale of potential breaches. Security teams should monitor AI agent behavior, enforce strict access controls, and adopt defensive tooling to mitigate emerging threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "publishedAt": "2026-12-04T15:00:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-lowers-barriers-to-device-hacking",
+      "article-c0f99644",
+      "c0f99644",
+      "ai-lowers-barriers-to-device-hacking-3b225a"
+    ]
+  },
+  {
+    "slug": "acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3",
+    "title": "Acronis Vulnerability CVE-2026-87887 Exposes Sensitive Data",
+    "summary": "Acronis Backup plugin for cPanel/WHM and Plesk extensions are vulnerable to CVE-2026-87887, a sensitive information disclosure flaw due to improper authorization. The flaw permits unauthenticated attackers to read protected data, and CISA has added it to the Known Exploited Vulnerabilities catalog. Administrators should apply the latest plugin or extension updates and enforce strict access controls to mitigate exposure.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
+    "publishedAt": "2026-12-04T14:59:35.000Z",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "acronis-vulnerability-cve-2026-87887-exposes-sensi",
+      "article-31c5cae3",
+      "31c5cae3",
+      "acronis-vulnerability-cve-2026-87887-exposes-sensi-3a037e",
+      "acronis-vulnerability-cve-2026-87887-exposes-sensitive-data"
+    ]
+  },
+  {
+    "slug": "80-409-espionage-commands-by-chinese-speaking-hack-4abf968a",
+    "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
+    "summary": "A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years. In a December 2 report, Apiiro said it recovered 80,409 commands linked to organizations in at least 23 countries.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
+    "publishedAt": "2026-12-04T14:24:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "80-409-espionage-commands-by-chinese-speaking-hack",
+      "article-4abf968a",
+      "4abf968a",
+      "80-409-espionage-commands-by-chinese-speaking-hack-49ae2d",
+      "80-409-espionage-commands-by-chinese-speaking-hackers-expose"
+    ]
+  },
+  {
     "slug": "polish-public-health-institute-restricts-it-access-05d6732b",
     "title": "Polish Public Health Institute Restricts IT Access After Incident",
     "summary": "On November 30, the National Public Health Institute of Poland disabled connections to certain external services following a cyber incident. The action limited IT access to mitigate potential compromise and prevent further exploitation. No data breach or vulnerability was reported, and the institute has not released further details as of now.",
@@ -86,6 +182,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cjdoor-backdoor-enables-encrypted-p2p-device-contr-d789990a",
+    "title": "CJDoor Backdoor Enables Encrypted P2P Device Control",
+    "summary": "The CJDoor backdoor compromises Linux systems, allowing attackers to execute commands via an encrypted peer-to-peer UDP network. It establishes a covert command channel by listening on randomly selected UDP ports, evading standard monitoring and granting persistent remote control over compromised hosts. Organizations must monitor UDP traffic anomalies and remediate by isolating or reinstalling the OS, as no vendor patch exists.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-linux-backdoor/",
+    "publishedAt": "2026-12-04T13:27:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cjdoor-backdoor-enables-encrypted-p2p-device-contr",
+      "article-d789990a",
+      "d789990a",
+      "cjdoor-backdoor-enables-encrypted-p2p-device-contr-4b73bf",
+      "cjdoor-backdoor-enables-encrypted-p2p-device-control"
+    ]
+  },
+  {
     "slug": "industry-reacts-to-ai-driven-encryption-warnings-a2e77ad6",
     "title": "Industry Reacts to AI-Driven Encryption Warnings",
     "summary": "The NSA has urged a rapid post-quantum transition amid concerns over AI-driven encryption vulnerabilities, prompting industry experts to weigh in. Analysts highlighted Anthropic’s research on quantum-resistant algorithms and the need for agile cryptographic standards to mitigate emerging threats. Organizations should review their encryption stacks, adopt post-quantum primitives, and monitor AI-based cryptanalysis developments.",
@@ -101,6 +216,25 @@ export const news: NewsBrief[] = [
       "article-a2e77ad6",
       "a2e77ad6",
       "industry-reacts-to-ai-driven-encryption-warnings-39917e"
+    ]
+  },
+  {
+    "slug": "openemr-vulnerabilities-exploited-for-credential-t-b797bf64",
+    "title": "OpenEMR Vulnerabilities Exploited for Credential Theft",
+    "summary": "Threat actors exploited multiple OpenEMR vulnerabilities within 24 hours of disclosure to harvest user credentials. The flaws allowed unauthenticated remote code execution via malformed database queries, enabling attackers to read session tokens and login credentials, potentially compromising patient data. OpenEMR maintainers released patches for the affected modules; administrators should apply the latest updates and enforce strict access controls.",
+    "category": "Breach",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "publishedAt": "2026-12-04T13:05:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openemr-vulnerabilities-exploited-for-credential-t",
+      "article-b797bf64",
+      "b797bf64",
+      "openemr-vulnerabilities-exploited-for-credential-t-37119c",
+      "openemr-vulnerabilities-exploited-for-credential-theft"
     ]
   },
   {
@@ -137,6 +271,25 @@ export const news: NewsBrief[] = [
       "article-79df0f46",
       "79df0f46",
       "chrome-dev-161-released-for-android-60dfa6"
+    ]
+  },
+  {
+    "slug": "exposed-artex-servers-reveal-19-ai-hacking-skills-8c0e4085",
+    "title": "Exposed ARTEX Servers Reveal 19 AI Hacking Skills Used in South Korean Bank Attack",
+    "summary": "Exposed servers linked to the ARTEX attacks on South Korean financial institutions revealed 19 custom AI skills, ranging from web application testing to Android device automation. Hunt.io found the skills in records on a Hong Kong staging server linked to the ARTEX console.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/",
+    "publishedAt": "2026-12-04T12:09:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "exposed-artex-servers-reveal-19-ai-hacking-skills",
+      "article-8c0e4085",
+      "8c0e4085",
+      "exposed-artex-servers-reveal-19-ai-hacking-skills-66135d",
+      "exposed-artex-servers-reveal-19-ai-hacking-skills-used-in-so"
     ]
   },
   {
@@ -213,6 +366,24 @@ export const news: NewsBrief[] = [
       "950fe549",
       "alibaba-cloud-tool-prompted-ai-to-request-local-da-680d44",
       "alibaba-cloud-tool-prompted-ai-to-request-local-data"
+    ]
+  },
+  {
+    "slug": "acquia-breach-forces-credential-revocation-0d03a132",
+    "title": "Acquia Breach Forces Credential Revocation",
+    "summary": "Acquia disclosed a breach exposing customer credentials stored in its environments and pipelines. The compromise likely involved unauthorized access to API keys and deployment tokens, risking data exposure across connected services. Acquia recommends immediate revocation and reissuance of all affected credentials, along with a review of access controls and audit logs.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+    "publishedAt": "2026-12-04T11:34:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "acquia-breach-forces-credential-revocation",
+      "article-0d03a132",
+      "0d03a132",
+      "acquia-breach-forces-credential-revocation-207f8a"
     ]
   },
   {
@@ -3114,6 +3285,24 @@ export const news: NewsBrief[] = [
       "a729f254",
       "chinese-speaking-hackers-using-hidden-backdoors-to-1bfa79",
       "chinese-speaking-hackers-using-hidden-backdoors-to-spy-on-go"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-firefox-security-update-1a8295af",
+    "title": "Red Hat Releases Firefox Security Update",
+    "summary": "Red Hat issued an Important security update for Firefox on RHEL 9.6 EUS, addressing multiple vulnerabilities. The update mitigates several CVE-identified flaws, each rated with a CVSS base score, preventing potential remote code execution. Administrators should apply the latest package via yum or dnf to ensure compliance with Red Hat's security guidance.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107656",
+    "publishedAt": "2026-12-03T11:26:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-firefox-security-update",
+      "article-1a8295af",
+      "1a8295af",
+      "red-hat-releases-firefox-security-update-2ee3b3"
     ]
   },
   {
@@ -9362,193 +9551,6 @@ export const news: NewsBrief[] = [
       "article-53760218",
       "53760218",
       "red-hat-issues-tomcat-security-update-for-rhel-10-2ee32b"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-libmodulemd-on-rhel-9-d8c3cd5e",
-    "title": "Red Hat Updates libmodulemd on RHEL 9",
-    "summary": "Red Hat issued a security update for the libmodulemd library on Red Enterprise Linux 9, addressing multiple moderate-severity vulnerabilities. The flaws, detailed in the advisory, carry CVSS scores that indicate potential exploitation risk but lack public proof-of-concepts. Users should apply the RHSA-2026:106120 update immediately to mitigate the identified weaknesses today.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106120",
-    "publishedAt": "2026-12-01T17:06:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-libmodulemd-on-rhel-9",
-      "article-d8c3cd5e",
-      "d8c3cd5e",
-      "red-hat-updates-libmodulemd-on-rhel-9-2ee32c"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-libmodulemd-on-rhel-10-3c5381d2",
-    "title": "Red Hat Updates libmodulemd on RHEL 10",
-    "summary": "Red Hat released a security update for the libmodulemd component on Red Enterprise Linux 10, correcting several moderate-severity vulnerabilities. The advisory lists CVSS scores that reflect the potential impact, though no active exploitation has been reported. System administrators should install RHSA-2026:106119 to close the identified security gaps in the near term today.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106119",
-    "publishedAt": "2026-12-01T17:03:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-libmodulemd-on-rhel-10",
-      "article-3c5381d2",
-      "3c5381d2",
-      "red-hat-updates-libmodulemd-on-rhel-10-2ee32c"
-    ]
-  },
-  {
-    "slug": "meta-claims-glasses-hide-faces-privacy-groups-disp-434250f0",
-    "title": "Meta Claims Glasses Hide Faces; Privacy Groups Dispute",
-    "summary": "Meta asserted that its new glasses conceal users’ faces before transmitting images, a claim contested by privacy advocacy groups. The dispute centers on whether the device’s on-device processing effectively masks facial data, raising concerns about potential privacy violations. Until independent verification is available, users should review Meta’s privacy policy and consider disabling image transmission features.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
-    "publishedAt": "2026-12-01T17:02:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "meta-claims-glasses-hide-faces-privacy-groups-disp",
-      "article-434250f0",
-      "434250f0",
-      "meta-claims-glasses-hide-faces-privacy-groups-disp-1b78f4",
-      "meta-claims-glasses-hide-faces-privacy-groups-dispute"
-    ]
-  },
-  {
-    "slug": "cisa-responding-to-numerous-ai-attacks-on-federal-309cabce",
-    "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
-    "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
-    "publishedAt": "2026-12-01T16:59:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-responding-to-numerous-ai-attacks-on-federal",
-      "article-309cabce",
-      "309cabce",
-      "cisa-responding-to-numerous-ai-attacks-on-federal-3f7d6c",
-      "cisa-responding-to-numerous-ai-attacks-on-federal-state-agen"
-    ]
-  },
-  {
-    "slug": "zyxel-advises-firmware-update-for-gs1200v3-switche-e49a9a26",
-    "title": "Zyxel Advises Firmware Update for GS1200v3 Switches",
-    "summary": "Zyxel issued advisory AV26-1217, warning that firmware versions 1.00(ACPW.4)C0 or earlier on GS1200-10v3, GS1200-5HPv3, GS1200-5v3, GS1200-8HPv3, GS1200-8v3, and GS1200-5v3 series switches contain multiple vulnerabilities that could allow unauthorized configuration changes or denial of service. The advisory does not list CVE identifiers but recommends reviewing the provided links and applying firmware updates as soon as they become available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217",
-    "publishedAt": "2026-12-01T16:58:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zyxel-advises-firmware-update-for-gs1200v3-switche",
-      "article-e49a9a26",
-      "e49a9a26",
-      "zyxel-advises-firmware-update-for-gs1200v3-switche-5bfe2a",
-      "zyxel-advises-firmware-update-for-gs1200v3-switches"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105999-important-xorg-x11-server-xwaylan-b8716939",
-    "title": "RHSA-2026:105999: Important: xorg-x11-server-Xwayland security update",
-    "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105999",
-    "publishedAt": "2026-12-01T16:53:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105999-important-xorg-x11-server-xwaylan",
-      "article-b8716939",
-      "b8716939",
-      "rhsa-2026-105999-important-xorg-x11-server-xwaylan-2ee2d6",
-      "rhsa-2026-105999-important-xorg-x11-server-xwayland-security"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105997-important-libfontenc-security-upd-ae0a0fd8",
-    "title": "RHSA-2026:105997: Important: libfontenc security update",
-    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105997",
-    "publishedAt": "2026-12-01T16:51:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105997-important-libfontenc-security-upd",
-      "article-ae0a0fd8",
-      "ae0a0fd8",
-      "rhsa-2026-105997-important-libfontenc-security-upd-2ee2d6",
-      "rhsa-2026-105997-important-libfontenc-security-update"
-    ]
-  },
-  {
-    "slug": "codesys-control-rte-vulnerabilities-exposed-97452bad",
-    "title": "Codesys Control RTE Vulnerabilities Exposed",
-    "summary": "Canadian Cyber Centre issued an advisory for multiple vulnerabilities in Codesys Control RTE (SL) and related products, affecting versions before 3.5.22.50 across several platforms. The flaws allow attackers to compromise the runtime environment, potentially enabling unauthorized code execution or denial of service. Users should review the PDFs and apply the latest firmware or software patches promptly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216",
-    "publishedAt": "2026-12-01T16:51:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "codesys-control-rte-vulnerabilities-exposed",
-      "article-97452bad",
-      "97452bad",
-      "codesys-control-rte-vulnerabilities-exposed-3684da"
-    ]
-  },
-  {
-    "slug": "whatsapp-urges-iphone-users-to-update-ios-amid-mal-ef6e8410",
-    "title": "WhatsApp Urges iPhone Users to Update iOS Amid Malware",
-    "summary": "WhatsApp warned iOS users that older iOS versions have a vulnerability allowing malware to compromise devices via malicious websites. The flaw enables remote code execution, granting attackers full control over the iPhone and exposing all installed apps, including WhatsApp. Apple has issued iOS updates that patch the flaw; users should install the latest version immediately.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-    "publishedAt": "2026-12-01T16:50:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "whatsapp-urges-iphone-users-to-update-ios-amid-mal",
-      "article-ef6e8410",
-      "ef6e8410",
-      "whatsapp-urges-iphone-users-to-update-ios-amid-mal-2cb616",
-      "whatsapp-urges-iphone-users-to-update-ios-amid-malware"
-    ]
-  },
-  {
-    "slug": "central-banks-warn-ai-attacks-could-disrupt-paymen-21bd2b29",
-    "title": "Central Banks Warn AI Attacks Could Disrupt Payments",
-    "summary": "Central banks surveyed by OMFIF and Giesecke+Devrient warned that AI-driven cyberattacks could cripple global payment systems. The report noted that a 24-hour outage of key payment infrastructure would pose a critical threat to financial stability, with 70% of banks concerned. Banks should strengthen AI resilience, conduct scenario testing, and coordinate with regulators to mitigate systemic risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/central-banks-warn-ai-enabled-cyberattacks/",
-    "publishedAt": "2026-12-01T16:50:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "central-banks-warn-ai-attacks-could-disrupt-paymen",
-      "article-21bd2b29",
-      "21bd2b29",
-      "central-banks-warn-ai-attacks-could-disrupt-paymen-70cc8e",
-      "central-banks-warn-ai-attacks-could-disrupt-payments"
     ]
   }
 ];

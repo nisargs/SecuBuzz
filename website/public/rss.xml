@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:50:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:49:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Chrome Vulnerability Affects Versions Before 158.0.8127.107</title>
+      <link>https://secubuzz.com/news/google-chrome-vulnerability-affects-versions-befor-02da9f0d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-chrome-vulnerability-affects-versions-befor-02da9f0d</guid>
+      <description><![CDATA[A vulnerability in Google Chrome channel versions prior to 158.0.8127.107/108 for Windows/Mac and 158.0.8127.107 for Linux was identified. The flaw permits potential exploitation of browser code, yet no active exploitation has been reported and no CVE or CVSS score is disclosed. Google advises users and administrators to review the advisory link and apply updates as they become available.]]></description>
+      <pubDate>Fri, 04 Dec 2026 15:18:38 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Veeam Bugs, AI Linux Hacking, PLC2Shell Vulnerabilities</title>
+      <link>https://secubuzz.com/news/veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit-91d8d516</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit-91d8d516</guid>
+      <description><![CDATA[The advisory highlights exploited Veeam backup bugs, AI-assisted Linux hacking attempts, and PLC2Shell vulnerabilities affecting industrial control systems. These flaws allow attackers to gain unauthorized access or execute code, though no CVE identifiers or CVSS scores are disclosed. Affected vendors should review advisories, apply patches, and monitor for suspicious activity to mitigate exploitation.]]></description>
+      <pubDate>Fri, 04 Dec 2026 15:13:53 GMT</pubDate>
+      <source url="https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Lowers Barriers to Device Hacking</title>
+      <link>https://secubuzz.com/news/ai-lowers-barriers-to-device-hacking-c0f99644</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-lowers-barriers-to-device-hacking-c0f99644</guid>
+      <description><![CDATA[AI-assisted 'vibe hacking' enables individuals to modify devices and launch attacks with reduced technical skill. The trend leverages generative models to automate firmware exploitation, increasing the frequency and scale of potential breaches. Security teams should monitor AI agent behavior, enforce strict access controls, and adopt defensive tooling to mitigate emerging threats.]]></description>
+      <pubDate>Fri, 04 Dec 2026 15:00:10 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Acronis Vulnerability CVE-2026-87887 Exposes Sensitive Data</title>
+      <link>https://secubuzz.com/news/acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3</guid>
+      <description><![CDATA[Acronis Backup plugin for cPanel/WHM and Plesk extensions are vulnerable to CVE-2026-87887, a sensitive information disclosure flaw due to improper authorization. The flaw permits unauthenticated attackers to read protected data, and CISA has added it to the Known Exploited Vulnerabilities catalog. Administrators should apply the latest plugin or extension updates and enforce strict access controls to mitigate exposure.]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:59:35 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub</title>
+      <link>https://secubuzz.com/news/80-409-espionage-commands-by-chinese-speaking-hack-4abf968a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/80-409-espionage-commands-by-chinese-speaking-hack-4abf968a</guid>
+      <description><![CDATA[A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years. In a December 2 report, Apiiro said it recovered 80,409 commands linked to organizations in at least 23 countries.]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:24:17 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/chinese-espionage-commands-exposed/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Polish Public Health Institute Restricts IT Access After Incident</title>
       <link>https://secubuzz.com/news/polish-public-health-institute-restricts-it-access-05d6732b</link>
@@ -44,6 +89,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>CJDoor Backdoor Enables Encrypted P2P Device Control</title>
+      <link>https://secubuzz.com/news/cjdoor-backdoor-enables-encrypted-p2p-device-contr-d789990a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cjdoor-backdoor-enables-encrypted-p2p-device-contr-d789990a</guid>
+      <description><![CDATA[The CJDoor backdoor compromises Linux systems, allowing attackers to execute commands via an encrypted peer-to-peer UDP network. It establishes a covert command channel by listening on randomly selected UDP ports, evading standard monitoring and granting persistent remote control over compromised hosts. Organizations must monitor UDP traffic anomalies and remediate by isolating or reinstalling the OS, as no vendor patch exists.]]></description>
+      <pubDate>Fri, 04 Dec 2026 13:27:46 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/new-linux-backdoor/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Industry Reacts to AI-Driven Encryption Warnings</title>
       <link>https://secubuzz.com/news/industry-reacts-to-ai-driven-encryption-warnings-a2e77ad6</link>
       <guid isPermaLink="true">https://secubuzz.com/news/industry-reacts-to-ai-driven-encryption-warnings-a2e77ad6</guid>
@@ -51,6 +105,15 @@
       <pubDate>Fri, 04 Dec 2026 13:18:36 GMT</pubDate>
       <source url="https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>OpenEMR Vulnerabilities Exploited for Credential Theft</title>
+      <link>https://secubuzz.com/news/openemr-vulnerabilities-exploited-for-credential-t-b797bf64</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openemr-vulnerabilities-exploited-for-credential-t-b797bf64</guid>
+      <description><![CDATA[Threat actors exploited multiple OpenEMR vulnerabilities within 24 hours of disclosure to harvest user credentials. The flaws allowed unauthenticated remote code execution via malformed database queries, enabling attackers to read session tokens and login credentials, potentially compromising patient data. OpenEMR maintainers released patches for the affected modules; administrators should apply the latest updates and enforce strict access controls.]]></description>
+      <pubDate>Fri, 04 Dec 2026 13:05:24 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/">BleepingComputer</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Wiz Launches Fast Cloud Remediation Tool</title>
@@ -68,6 +131,15 @@
       <description><![CDATA[Google has released Chrome Dev 161 (161.0.8198.0) for Android, adding new features and platform updates. The update includes changes documented in the Git log and enhancements discussed on the Chromium blog, improving performance and security for developers. Users should download the new build from Google Play and report any issues through the bug-tracking system.]]></description>
       <pubDate>Fri, 04 Dec 2026 12:13:32 GMT</pubDate>
       <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Exposed ARTEX Servers Reveal 19 AI Hacking Skills Used in South Korean Bank Attack</title>
+      <link>https://secubuzz.com/news/exposed-artex-servers-reveal-19-ai-hacking-skills-8c0e4085</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/exposed-artex-servers-reveal-19-ai-hacking-skills-8c0e4085</guid>
+      <description><![CDATA[Exposed servers linked to the ARTEX attacks on South Korean financial institutions revealed 19 custom AI skills, ranging from web application testing to Android device automation. Hunt.io found the skills in records on a Hong Kong staging server linked to the ARTEX console.]]></description>
+      <pubDate>Fri, 04 Dec 2026 12:09:36 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -105,6 +177,15 @@
       <pubDate>Fri, 04 Dec 2026 11:36:14 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Acquia Breach Forces Credential Revocation</title>
+      <link>https://secubuzz.com/news/acquia-breach-forces-credential-revocation-0d03a132</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/acquia-breach-forces-credential-revocation-0d03a132</guid>
+      <description><![CDATA[Acquia disclosed a breach exposing customer credentials stored in its environments and pipelines. The compromise likely involved unauthorized access to API keys and deployment tokens, risking data exposure across connected services. Acquia recommends immediate revocation and reissuance of all affected credentials, along with a review of access controls and audit logs.]]></description>
+      <pubDate>Fri, 04 Dec 2026 11:34:01 GMT</pubDate>
+      <source url="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/">SecurityWeek</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks</title>
@@ -375,87 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 06:59:06 GMT</pubDate>
       <source url="https://cybersecuritynews.com/best-cyber-insurance-providers/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Slow security in a hospital doesn’t stop attackers, it stops doctors</title>
-      <link>https://secubuzz.com/news/slow-security-in-a-hospital-doesn-t-stop-attackers-b716ed3c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/slow-security-in-a-hospital-doesn-t-stop-attackers-b716ed3c</guid>
-      <description><![CDATA[In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow.]]></description>
-      <pubDate>Fri, 04 Dec 2026 06:30:51 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam</title>
-      <link>https://secubuzz.com/news/product-showcase-avo-phone-security-checks-iphone-aeb59214</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/product-showcase-avo-phone-security-checks-iphone-aeb59214</guid>
-      <description><![CDATA[AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets.]]></description>
-      <pubDate>Fri, 04 Dec 2026 06:00:15 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>OT Devices Now Fastest Attack Vector</title>
-      <link>https://secubuzz.com/news/ot-devices-now-fastest-attack-vector-55319ea2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ot-devices-now-fastest-attack-vector-55319ea2</guid>
-      <description><![CDATA[A 2026 SANS survey reports internet-reachable OT devices now account for 44% of initial attack vectors, up from 33% in 2025. The study found 39% of respondents saw automated scanning and exploitation of these exposed OT assets, refuting the low-risk assumption. Teams must treat all internet-exposed OT equipment as high-risk and deploy segmentation, monitoring, and automated threat detection.]]></description>
-      <pubDate>Fri, 04 Dec 2026 05:30:57 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>MCP Flaws Enable Hidden Commands and AWS Access</title>
-      <link>https://secubuzz.com/news/mcp-flaws-enable-hidden-commands-and-aws-access-30ae2e69</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mcp-flaws-enable-hidden-commands-and-aws-access-30ae2e69</guid>
-      <description><![CDATA[Alt researchers found five high-severity MCP Git server flaws that let status checks trigger server-side commands, potentially exposing AWS resources. The vulnerabilities, spanning three MCP projects, could allow attackers to run arbitrary code on the host, though no active exploitation has been observed. All issues have been patched; administrators should update MCP components and audit command execution permissions.]]></description>
-      <pubDate>Fri, 04 Dec 2026 05:18:28 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/mcp-security-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Internet Society Grants $3.85M for Cybersecurity</title>
-      <link>https://secubuzz.com/news/internet-society-grants-3-85m-for-cybersecurity-5787fb33</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/internet-society-grants-3-85m-for-cybersecurity-5787fb33</guid>
-      <description><![CDATA[The Internet Society Foundation announced a $3.85 million grant program to support 14 nonprofits protecting communities and strengthening critical Internet infrastructure. The Common Good Cyber Fund will fund these groups over two years, with recipients in eight countries focused on enhancing cyber resilience. The initiative broadens global cyber defense capabilities and fosters collaboration among civil society, industry, and academia.]]></description>
-      <pubDate>Fri, 04 Dec 2026 05:01:51 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>rsyslog Log Injection Vulnerabilities Discovered</title>
-      <link>https://secubuzz.com/news/rsyslog-log-injection-vulnerabilities-discovered-faf3bb60</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rsyslog-log-injection-vulnerabilities-discovered-faf3bb60</guid>
-      <description><![CDATA[Rainer Gerhards uncovered rsyslog flaws that fail to sanitize control characters, common names, and rejected messages, enabling log injection and potential privilege escalation on Ubuntu 16.04-26.10. These GHSA-listed issues could let attackers modify logs, spoof peers, or execute arbitrary code, though no active exploitation has been observed.]]></description>
-      <pubDate>Fri, 04 Dec 2026 04:31:49 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9527-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access</title>
-      <link>https://secubuzz.com/news/three-openvpn-flaws-let-attackers-crash-vpn-server-6746c591</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/three-openvpn-flaws-let-attackers-crash-vpn-server-6746c591</guid>
-      <description><![CDATA[The OpenVPN project released OpenVPN 2.7.10 on December 2, 2026, to fix three security vulnerabilities. One can crash a VPN server, another can consume CPU resources before authentication, and a third can allow elevated access through a DNS configuration feature on non-Windows systems.]]></description>
-      <pubDate>Fri, 04 Dec 2026 04:22:48 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/openvpn-server-crash-vulnerability/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Released for December 4, 2026</title>
-      <link>https://secubuzz.com/news/isc-stormcast-released-for-december-4-2026-3a274970</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-released-for-december-4-2026-3a274970</guid>
-      <description><![CDATA[The SANS Internet Storm Center released its Friday stormcast for December 4, 2026, providing a daily briefing on emerging threats and trends. The broadcast is distributed under a Creative Commons Attribution-Noncommercial 3.0 United States license, allowing free sharing with attribution. No technical vulnerabilities or incidents are reported in this release.]]></description>
-      <pubDate>Fri, 04 Dec 2026 02:30:12 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33574">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>DoorDash Data Breach Involves AI-Assisted Attack</title>
-      <link>https://secubuzz.com/news/doordash-data-breach-involves-ai-assisted-attack-7e4ca0ca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doordash-data-breach-involves-ai-assisted-attack-7e4ca0ca</guid>
-      <description><![CDATA[DoorDash suffered a data breach where AI-assisted attackers harvested names, emails, phone numbers and delivery locations. The intrusion exploited weak input validation in the platform’s API, allowing unauthenticated automated queries to exfiltrate sensitive customer records. DoorDash patched the flaw, urged users to change passwords, enable two-factor authentication and monitor activity.]]></description>
-      <pubDate>Fri, 04 Dec 2026 01:08:48 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
