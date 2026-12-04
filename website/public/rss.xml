@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:49:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:44:28 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Extortion Gang Sends Leaked Data Links to LifeStance Patients</title>
+      <link>https://secubuzz.com/news/extortion-gang-sends-leaked-data-links-to-lifestan-a4ea2316</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/extortion-gang-sends-leaked-data-links-to-lifestan-a4ea2316</guid>
+      <description><![CDATA[A vendor breach exposed patient data, leading an extortion gang to email LifeStance patients a link to the leaked information. The phishing link could deliver malware or steal credentials, but no confirmed exploitation of LifeStance’s systems has been reported. LifeStance urges patients to avoid the link and monitor accounts while the vendor applies patches and notifies affected parties.]]></description>
+      <pubDate>Fri, 04 Dec 2026 15:52:15 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Google Chrome Vulnerability Affects Versions Before 158.0.8127.107</title>
       <link>https://secubuzz.com/news/google-chrome-vulnerability-affects-versions-befor-02da9f0d</link>
@@ -35,6 +44,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Texas Agency Faces Cyberattack Causing Office Outages</title>
+      <link>https://secubuzz.com/news/texas-agency-faces-cyberattack-causing-office-outa-4e4721dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/texas-agency-faces-cyberattack-causing-office-outa-4e4721dd</guid>
+      <description><![CDATA[Texas officials investigate a cyberattack on the Texas Commission on Environmental Quality that has disrupted office operations. The attack likely involved unauthorized access or denial-of-service tactics, though specific techniques remain under investigation. Agencies are advised to review network segmentation, apply recent patches, and monitor for anomalous traffic and alerts daily.]]></description>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://therecord.media/texas-cyberattack-environmental-outage">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>AI Agents Require Clear Accountability Before Deployment</title>
+      <link>https://secubuzz.com/news/ai-agents-require-clear-accountability-before-depl-2fa4c973</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-require-clear-accountability-before-depl-2fa4c973</guid>
+      <description><![CDATA[The article warns that AI agents in networks must have clear authorization, change control, stoppage procedures, and accountability. Without governance, AI agents can make unauthorized changes and remain undetected, increasing risk. Teams should enforce strict access controls, audit trails, and incident response plans to manage AI agent risks comprehensively daily.]]></description>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Acronis Vulnerability CVE-2026-87887 Exposes Sensitive Data</title>
       <link>https://secubuzz.com/news/acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3</guid>
@@ -42,6 +69,15 @@
       <pubDate>Fri, 04 Dec 2026 14:59:35 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Socket Zero Automates GitHub Vulnerability Remediation</title>
+      <link>https://secubuzz.com/news/socket-zero-automates-github-vulnerability-remedia-1870018b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/socket-zero-automates-github-vulnerability-remedia-1870018b</guid>
+      <description><![CDATA[Socket Zero launches a service that automatically generates pull requests to remediate vulnerabilities in GitHub repositories. The tool applies patches and performs intelligent dependency upgrades, reducing manual effort and ensuring timely fixes for known security issues. Developers can integrate Socket Zero into CI/CD pipelines to maintain secure codebases without manual intervention.]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:43:37 GMT</pubDate>
+      <source url="https://socket.dev/blog/automated-remediation-prs">Socket.dev</source>
+      <category>General</category>
     </item>
     <item>
       <title>80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub</title>
@@ -53,12 +89,48 @@
       <category>General</category>
     </item>
     <item>
+      <title>Malicious Chrome Extensions Target Roblox Players via YouTube Campaign</title>
+      <link>https://secubuzz.com/news/malicious-chrome-extensions-target-roblox-players-1fb4237a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/malicious-chrome-extensions-target-roblox-players-1fb4237a</guid>
+      <description><![CDATA[A coordinated campaign distributed malicious Chrome extensions through 820 YouTube videos, targeting Roblox players. The extensions harvest credentials and personal data via social engineering, requiring user interaction but exploiting no known vulnerability. Security teams should block the identified extensions, enforce browser whitelisting, and educate users to avoid suspicious online downloads.]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:15:23 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Reveals Potential Weaknesses in Common Encryption Standards</title>
+      <link>https://secubuzz.com/news/ai-reveals-potential-weaknesses-in-common-encrypti-caf03196</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-reveals-potential-weaknesses-in-common-encrypti-caf03196</guid>
+      <description><![CDATA[AI analysis has identified potential weaknesses in widely used encryption standards, raising concerns about post-quantum cryptography readiness. The specific vulnerabilities remain unclear, but experts warn that current algorithms may be vulnerable to future quantum attacks. Organizations should review cryptographic libraries, plan for PQC migration, and monitor updates from NIST and vendors.]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:14:58 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Polish Public Health Institute Restricts IT Access After Incident</title>
       <link>https://secubuzz.com/news/polish-public-health-institute-restricts-it-access-05d6732b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/polish-public-health-institute-restricts-it-access-05d6732b</guid>
       <description><![CDATA[On November 30, the National Public Health Institute of Poland disabled connections to certain external services following a cyber incident. The action limited IT access to mitigate potential compromise and prevent further exploitation. No data breach or vulnerability was reported, and the institute has not released further details as of now.]]></description>
       <pubDate>Fri, 04 Dec 2026 14:13:00 GMT</pubDate>
       <source url="https://therecord.media/polish-national-public-health-institute-cyber-disruption">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Exploit N-able N-central 4EverAble2Shell for Root</title>
+      <link>https://secubuzz.com/news/hackers-exploit-n-able-n-central-4everable2shell-f-c935843e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-n-able-n-central-4everable2shell-f-c935843e</guid>
+      <description><![CDATA[Hackers have leveraged the 4EverAble2Shell flaw in N-able N-central to gain root access on vulnerable IT management servers. The vulnerability allows unauthenticated remote code execution, enabling attackers to install Monero miners and attempt remote-control implants, with active exploitation observed since November 12. N-able has released a patch; administrators should apply the update immediately and monitor for unauthorized processes.]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:10:29 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/4everable2shell-flaw/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>DeepSeek May Withhold AI Models Over Cyberattack Risks</title>
+      <link>https://secubuzz.com/news/deepseek-may-withhold-ai-models-over-cyberattack-r-90816859</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deepseek-may-withhold-ai-models-over-cyberattack-r-90816859</guid>
+      <description><![CDATA[DeepSeek may withhold downloads of its advanced AI models if internal testing fails to show a sufficient safety margin against large-scale cyberattacks. The December policy sets conditions for model release but does not halt open-source distribution, allowing developers to access models that meet safety criteria. Security teams should monitor DeepSeek’s policy updates and evaluate model usage for potential attack vectors.]]></description>
+      <pubDate>Fri, 04 Dec 2026 14:04:12 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -105,6 +177,15 @@
       <pubDate>Fri, 04 Dec 2026 13:18:36 GMT</pubDate>
       <source url="https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Chinese Hackers Target Russian, Belarusian Organizations</title>
+      <link>https://secubuzz.com/news/chinese-hackers-target-russian-belarusian-organiza-7395a5c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-hackers-target-russian-belarusian-organiza-7395a5c3</guid>
+      <description><![CDATA[Chinese-speaking hackers targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, according to Kaspersky researchers. The operation likely involved credential theft and data exfiltration, though specific techniques remain undisclosed. Kaspersky recommends monitoring for suspicious lateral movement and strengthening MFA on critical systems.]]></description>
+      <pubDate>Fri, 04 Dec 2026 13:15:00 GMT</pubDate>
+      <source url="https://therecord.media/china-hackers-russia-belarus">The Record</source>
+      <category>Nation State</category>
     </item>
     <item>
       <title>OpenEMR Vulnerabilities Exploited for Credential Theft</title>
@@ -375,87 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 08:02:45 GMT</pubDate>
       <source url="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">SecurityWeek</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Fake UnoPlay Installer Disguises IRAHook RAT</title>
-      <link>https://secubuzz.com/news/fake-unoplay-installer-disguises-irahook-rat-dc66a01c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-unoplay-installer-disguises-irahook-rat-dc66a01c</guid>
-      <description><![CDATA[A counterfeit UnoPlay installer for Windows embeds the IRAHook Java-based trojan, letting attackers harvest browser passwords and monitor machines. The malware harvests cookies and credentials, exploiting user trust in a familiar game title; no public exploit code is disclosed. Security teams should block the installer’s source, remove IRAHook binaries, and enforce application whitelisting or script-blocking policies to mitigate credential theft.]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:39:54 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/irahook-malware-in-fake-unoplay-game/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Acronis Backup Plugin CVE-2026-87887 Exploited in Targeted Attacks</title>
-      <link>https://secubuzz.com/news/acronis-backup-plugin-cve-2026-87887-exploited-in-b7250ab1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-plugin-cve-2026-87887-exploited-in-b7250ab1</guid>
-      <description><![CDATA[Attackers exploited CVE-2026-87887 in Acronis backup extensions for cPanel, WHM, and Plesk, enabling unauthenticated remote access to vulnerable servers. The improper authorization flaw, CVSS 7.5, permits configuration and credential exposure, with malformed backup requests potentially achieving remote code execution. Acronis released patches; administrators must update immediately, verify backup integrity, and monitor logs for anomalous activity.]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:37:14 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Patch Tuesday Forecast: No Downtime Expected</title>
-      <link>https://secubuzz.com/news/patch-tuesday-forecast-no-downtime-expected-371205e4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/patch-tuesday-forecast-no-downtime-expected-371205e4</guid>
-      <description><![CDATA[Microsoft is scheduled to release over 1,000 CVEs in the upcoming Patch Tuesday, with no anticipated downtime. Last month, 1,093 CVEs were reported, but only CVE-2026-124194 was actively exploited, and 63 were rated Critical. Security teams should monitor the release schedule, apply patches promptly, and verify system stability to mitigate potential risks.]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:37:09 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
-      <link>https://secubuzz.com/news/new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-1340b9d9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-1340b9d9</guid>
-      <description><![CDATA[An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:26:58 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Top 10 Cybersecurity Training Platforms Ranked 2026</title>
-      <link>https://secubuzz.com/news/top-10-cybersecurity-training-platforms-ranked-202-78cfe27f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-10-cybersecurity-training-platforms-ranked-202-78cfe27f</guid>
-      <description><![CDATA[The ranking evaluates eleven cybersecurity training and certification platforms for 2026, scoring them on instructional depth, credential recognition, hands-on realism, and value. SANS/GIAC leads the list, followed by (ISC)2 and Offensive Security, reflecting their strong industry reputation and comprehensive learning paths. The assessment helps organizations choose platforms that align with skill development and certification goals.]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:13:59 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-cybersecurity-training-certification/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top 10 vCISO Consulting Firms Ranked 2026</title>
-      <link>https://secubuzz.com/news/top-10-vciso-consulting-firms-ranked-2026-e7929679</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-10-vciso-consulting-firms-ranked-2026-e7929679</guid>
-      <description><![CDATA[The article ranks the top ten vCISO and cybersecurity consulting firms for 2026, highlighting the growing demand for outsourced CISO-level strategy before committing to hires. Firms range from Big Four transformation practices to boutique vCISO services, differentiated by the depth of personnel offered. The ranking provides organizations with a benchmark for selecting advisory partners based on scope and specialization.]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:10:46 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-vciso-consulting/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>UK Bans Public Sector from Paying Ransomware</title>
-      <link>https://secubuzz.com/news/uk-bans-public-sector-from-paying-ransomware-3dabb0a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-bans-public-sector-from-paying-ransomware-3dabb0a2</guid>
-      <description><![CDATA[The U.K. government announced a ban on public sector entities and critical national infrastructure from paying ransomware gangs. The measure, part of the upcoming National Cyber Action Plan, targets hospitals, schools, and councils to reduce the financial incentive for cybercriminals. Security teams should review procurement policies, enforce payment restrictions, and strengthen incident response plans to comply with the new regulation.]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:08:57 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top 10 Best Web3 / Smart Contract Security Companies in 2026 [Ranked &amp; Scored]</title>
-      <link>https://secubuzz.com/news/top-10-best-web3-smart-contract-security-companies-e9145dad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-10-best-web3-smart-contract-security-companies-e9145dad</guid>
-      <description><![CDATA[In Web3, code is law and deployment is irreversible a single unchecked reentrancy bug or logic flaw can drain a protocol in one block, with no rollback and no chargeback. Smart contract security firms exist to find those flaws before mainnet, through manual audits, formal verification, and continuous monitoring.]]></description>
-      <pubDate>Fri, 04 Dec 2026 07:07:43 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-web3-smart-contract-security/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Top Cyber Insurance Providers Ranked and Scored for 2026</title>
-      <link>https://secubuzz.com/news/top-cyber-insurance-providers-ranked-and-scored-fo-f99610ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-cyber-insurance-providers-ranked-and-scored-fo-f99610ad</guid>
-      <description><![CDATA[A new industry evaluation ranks the top ten cyber insurance providers operating in 2026 based on policy value and risk mitigation capabilities. Leading insurance carriers actively reduce loss by scanning attack surfaces and flagging exposures prior to threat exploitation. Top providers additionally supply dedicated incident response teams to assist policyholders when security breaches occur.]]></description>
-      <pubDate>Fri, 04 Dec 2026 06:59:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-cyber-insurance-providers/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

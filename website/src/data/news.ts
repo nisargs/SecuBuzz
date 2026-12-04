@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "extortion-gang-sends-leaked-data-links-to-lifestan-a4ea2316",
+    "title": "Extortion Gang Sends Leaked Data Links to LifeStance Patients",
+    "summary": "A vendor breach exposed patient data, leading an extortion gang to email LifeStance patients a link to the leaked information. The phishing link could deliver malware or steal credentials, but no confirmed exploitation of LifeStance’s systems has been reported. LifeStance urges patients to avoid the link and monitor accounts while the vendor applies patches and notifies affected parties.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
+    "publishedAt": "2026-12-04T15:52:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "extortion-gang-sends-leaked-data-links-to-lifestan",
+      "article-a4ea2316",
+      "a4ea2316",
+      "extortion-gang-sends-leaked-data-links-to-lifestan-4aa8bf",
+      "extortion-gang-sends-leaked-data-links-to-lifestance-patient"
+    ]
+  },
+  {
     "slug": "google-chrome-vulnerability-affects-versions-befor-02da9f0d",
     "title": "Google Chrome Vulnerability Affects Versions Before 158.0.8127.107",
     "summary": "A vulnerability in Google Chrome channel versions prior to 158.0.8127.107/108 for Windows/Mac and 158.0.8127.107 for Linux was identified. The flaw permits potential exploitation of browser code, yet no active exploitation has been reported and no CVE or CVSS score is disclosed. Google advises users and administrators to review the advisory link and apply updates as they become available.",
@@ -67,6 +86,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "texas-agency-faces-cyberattack-causing-office-outa-4e4721dd",
+    "title": "Texas Agency Faces Cyberattack Causing Office Outages",
+    "summary": "Texas officials investigate a cyberattack on the Texas Commission on Environmental Quality that has disrupted office operations. The attack likely involved unauthorized access or denial-of-service tactics, though specific techniques remain under investigation. Agencies are advised to review network segmentation, apply recent patches, and monitor for anomalous traffic and alerts daily.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/texas-cyberattack-environmental-outage",
+    "publishedAt": "2026-12-04T15:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "texas-agency-faces-cyberattack-causing-office-outa",
+      "article-4e4721dd",
+      "4e4721dd",
+      "texas-agency-faces-cyberattack-causing-office-outa-1c8be3",
+      "texas-agency-faces-cyberattack-causing-office-outages"
+    ]
+  },
+  {
+    "slug": "ai-agents-require-clear-accountability-before-depl-2fa4c973",
+    "title": "AI Agents Require Clear Accountability Before Deployment",
+    "summary": "The article warns that AI agents in networks must have clear authorization, change control, stoppage procedures, and accountability. Without governance, AI agents can make unauthorized changes and remain undetected, increasing risk. Teams should enforce strict access controls, audit trails, and incident response plans to manage AI agent risks comprehensively daily.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+    "publishedAt": "2026-12-04T15:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-require-clear-accountability-before-depl",
+      "article-2fa4c973",
+      "2fa4c973",
+      "ai-agents-require-clear-accountability-before-depl-7d9737",
+      "ai-agents-require-clear-accountability-before-deployment"
+    ]
+  },
+  {
     "slug": "acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3",
     "title": "Acronis Vulnerability CVE-2026-87887 Exposes Sensitive Data",
     "summary": "Acronis Backup plugin for cPanel/WHM and Plesk extensions are vulnerable to CVE-2026-87887, a sensitive information disclosure flaw due to improper authorization. The flaw permits unauthenticated attackers to read protected data, and CISA has added it to the Known Exploited Vulnerabilities catalog. Administrators should apply the latest plugin or extension updates and enforce strict access controls to mitigate exposure.",
@@ -85,6 +142,25 @@ export const news: NewsBrief[] = [
       "31c5cae3",
       "acronis-vulnerability-cve-2026-87887-exposes-sensi-3a037e",
       "acronis-vulnerability-cve-2026-87887-exposes-sensitive-data"
+    ]
+  },
+  {
+    "slug": "socket-zero-automates-github-vulnerability-remedia-1870018b",
+    "title": "Socket Zero Automates GitHub Vulnerability Remediation",
+    "summary": "Socket Zero launches a service that automatically generates pull requests to remediate vulnerabilities in GitHub repositories. The tool applies patches and performs intelligent dependency upgrades, reducing manual effort and ensuring timely fixes for known security issues. Developers can integrate Socket Zero into CI/CD pipelines to maintain secure codebases without manual intervention.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/automated-remediation-prs",
+    "publishedAt": "2026-12-04T14:43:37.251Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "socket-zero-automates-github-vulnerability-remedia",
+      "article-1870018b",
+      "1870018b",
+      "socket-zero-automates-github-vulnerability-remedia-6101e6",
+      "socket-zero-automates-github-vulnerability-remediation"
     ]
   },
   {
@@ -107,6 +183,49 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "malicious-chrome-extensions-target-roblox-players-1fb4237a",
+    "title": "Malicious Chrome Extensions Target Roblox Players via YouTube Campaign",
+    "summary": "A coordinated campaign distributed malicious Chrome extensions through 820 YouTube videos, targeting Roblox players. The extensions harvest credentials and personal data via social engineering, requiring user interaction but exploiting no known vulnerability. Security teams should block the identified extensions, enforce browser whitelisting, and educate users to avoid suspicious online downloads.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "publishedAt": "2026-12-04T14:15:23.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Check Point Research",
+        "sourceUrl": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/"
+      }
+    ],
+    "aliases": [
+      "malicious-chrome-extensions-target-roblox-players",
+      "article-1fb4237a",
+      "1fb4237a",
+      "malicious-chrome-extensions-target-roblox-players-726601",
+      "malicious-chrome-extensions-target-roblox-players-via-youtub"
+    ]
+  },
+  {
+    "slug": "ai-reveals-potential-weaknesses-in-common-encrypti-caf03196",
+    "title": "AI Reveals Potential Weaknesses in Common Encryption Standards",
+    "summary": "AI analysis has identified potential weaknesses in widely used encryption standards, raising concerns about post-quantum cryptography readiness. The specific vulnerabilities remain unclear, but experts warn that current algorithms may be vulnerable to future quantum attacks. Organizations should review cryptographic libraries, plan for PQC migration, and monitor updates from NIST and vendors.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+    "publishedAt": "2026-12-04T14:14:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-reveals-potential-weaknesses-in-common-encrypti",
+      "article-caf03196",
+      "caf03196",
+      "ai-reveals-potential-weaknesses-in-common-encrypti-104d58",
+      "ai-reveals-potential-weaknesses-in-common-encryption-standar"
+    ]
+  },
+  {
     "slug": "polish-public-health-institute-restricts-it-access-05d6732b",
     "title": "Polish Public Health Institute Restricts IT Access After Incident",
     "summary": "On November 30, the National Public Health Institute of Poland disabled connections to certain external services following a cyber incident. The action limited IT access to mitigate potential compromise and prevent further exploitation. No data breach or vulnerability was reported, and the institute has not released further details as of now.",
@@ -123,6 +242,44 @@ export const news: NewsBrief[] = [
       "05d6732b",
       "polish-public-health-institute-restricts-it-access-3105e1",
       "polish-public-health-institute-restricts-it-access-after-inc"
+    ]
+  },
+  {
+    "slug": "hackers-exploit-n-able-n-central-4everable2shell-f-c935843e",
+    "title": "Hackers Exploit N-able N-central 4EverAble2Shell for Root",
+    "summary": "Hackers have leveraged the 4EverAble2Shell flaw in N-able N-central to gain root access on vulnerable IT management servers. The vulnerability allows unauthenticated remote code execution, enabling attackers to install Monero miners and attempt remote-control implants, with active exploitation observed since November 12. N-able has released a patch; administrators should apply the update immediately and monitor for unauthorized processes.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/4everable2shell-flaw/",
+    "publishedAt": "2026-12-04T14:10:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-exploit-n-able-n-central-4everable2shell-f",
+      "article-c935843e",
+      "c935843e",
+      "hackers-exploit-n-able-n-central-4everable2shell-f-fdc5dd",
+      "hackers-exploit-n-able-n-central-4everable2shell-for-root"
+    ]
+  },
+  {
+    "slug": "deepseek-may-withhold-ai-models-over-cyberattack-r-90816859",
+    "title": "DeepSeek May Withhold AI Models Over Cyberattack Risks",
+    "summary": "DeepSeek may withhold downloads of its advanced AI models if internal testing fails to show a sufficient safety margin against large-scale cyberattacks. The December policy sets conditions for model release but does not halt open-source distribution, allowing developers to access models that meet safety criteria. Security teams should monitor DeepSeek’s policy updates and evaluate model usage for potential attack vectors.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/",
+    "publishedAt": "2026-12-04T14:04:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deepseek-may-withhold-ai-models-over-cyberattack-r",
+      "article-90816859",
+      "90816859",
+      "deepseek-may-withhold-ai-models-over-cyberattack-r-71440a",
+      "deepseek-may-withhold-ai-models-over-cyberattack-risks"
     ]
   },
   {
@@ -216,6 +373,25 @@ export const news: NewsBrief[] = [
       "article-a2e77ad6",
       "a2e77ad6",
       "industry-reacts-to-ai-driven-encryption-warnings-39917e"
+    ]
+  },
+  {
+    "slug": "chinese-hackers-target-russian-belarusian-organiza-7395a5c3",
+    "title": "Chinese Hackers Target Russian, Belarusian Organizations",
+    "summary": "Chinese-speaking hackers targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, according to Kaspersky researchers. The operation likely involved credential theft and data exfiltration, though specific techniques remain undisclosed. Kaspersky recommends monitoring for suspicious lateral movement and strengthening MFA on critical systems.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/china-hackers-russia-belarus",
+    "publishedAt": "2026-12-04T13:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-hackers-target-russian-belarusian-organiza",
+      "article-7395a5c3",
+      "7395a5c3",
+      "chinese-hackers-target-russian-belarusian-organiza-5a7240",
+      "chinese-hackers-target-russian-belarusian-organizations"
     ]
   },
   {
@@ -9379,178 +9555,6 @@ export const news: NewsBrief[] = [
       "2c54a38a",
       "anthropic-criticized-over-rsa-2048-research-disclo-323f70",
       "anthropic-criticized-over-rsa-2048-research-disclosure"
-    ]
-  },
-  {
-    "slug": "usn-9345-1-xtrlock-vulnerability-ba484b5f",
-    "title": "USN-9345-1: xtrlock vulnerability",
-    "summary": "It was discovered that xtrlock did not block multitouch events. A local attacker could possibly use this issue to send input to and control applications while the screen was locked.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9345-1",
-    "publishedAt": "2026-12-01T17:22:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9345-1-xtrlock-vulnerability",
-      "article-ba484b5f",
-      "ba484b5f",
-      "usn-9345-1-xtrlock-vulnerability-7e5d90"
-    ]
-  },
-  {
-    "slug": "proteus-xml-external-entity-vulnerabilities-disclo-e6e4f023",
-    "title": "Proteus XML External Entity Vulnerabilities Disclosed",
-    "summary": "Ubuntu’s Proteus service is vulnerable to XML external entity flaws that could expose sensitive data. The flaws, CVE-2022-26661 and CVE-2022-26662, let attackers inject external entities into XML-RPC messages, potentially leaking data or causing resource exhaustion and denial of service. Ubuntu has issued updates that sanitize XML parsing; administrators should apply the latest Proteus patch immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9344-1",
-    "publishedAt": "2026-12-01T17:22:34.000Z",
-    "cves": [
-      "CVE-2022-26661",
-      "CVE-2022-26662"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "proteus-xml-external-entity-vulnerabilities-disclo",
-      "article-e6e4f023",
-      "e6e4f023",
-      "proteus-xml-external-entity-vulnerabilities-disclo-7e5d94",
-      "proteus-xml-external-entity-vulnerabilities-disclosed"
-    ]
-  },
-  {
-    "slug": "usn-9343-1-tnef-vulnerabilities-608e2457",
-    "title": "USN-9343-1: TNEF vulnerabilities",
-    "summary": "If a user were tricked into opening a specially crafted email attachment, an attacker could possibly use this issue to write arbitrary files to the file system or cause TNEF to crash, resulting in a denial of service. (CVE-2019-18849) It was discovered that TNEF did not properly validate buffer boundaries when processing uncompressed RTF data, leading to an out-of-bounds read.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9343-1",
-    "publishedAt": "2026-12-01T17:22:22.000Z",
-    "cves": [
-      "CVE-2019-18849",
-      "CVE-2026-103678",
-      "CVE-2026-103679",
-      "CVE-2026-103680"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9343-1-tnef-vulnerabilities",
-      "article-608e2457",
-      "608e2457",
-      "usn-9343-1-tnef-vulnerabilities-7e5d98"
-    ]
-  },
-  {
-    "slug": "usn-9340-1-kaminari-vulnerability-a84e9dca",
-    "title": "USN-9340-1: Kaminari vulnerability",
-    "summary": "It was discovered that Kaminari incorrectly handled certain request parameters when generating pagination links. A remote attacker could possibly use this issue to inject arbitrary code into pages that contained pagination links.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9340-1",
-    "publishedAt": "2026-12-01T17:21:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9340-1-kaminari-vulnerability",
-      "article-a84e9dca",
-      "a84e9dca",
-      "usn-9340-1-kaminari-vulnerability-7e5da3"
-    ]
-  },
-  {
-    "slug": "usn-9338-1-haml-vulnerability-203484a6",
-    "title": "USN-9338-1: Haml vulnerability",
-    "summary": "It was discovered that Haml did not properly escape the single quote character. If Haml were made to process specially crafted input, an attacker could possibly use this issue to inject arbitrary HTML attributes and perform cross-site scripting attacks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9338-1",
-    "publishedAt": "2026-12-01T17:21:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9338-1-haml-vulnerability",
-      "article-203484a6",
-      "203484a6",
-      "usn-9338-1-haml-vulnerability-7e5dfa"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-maven-3-9-security-update-348f4d8c",
-    "title": "Red Hat Issues Maven 3.9 Security Update",
-    "summary": "Red Hat released a security update for the maven:3.9 module on RHEL 9, addressing multiple vulnerabilities that could allow remote code execution. The update carries an Important impact rating, with CVSS base scores available via the CVE links in the advisory, but no specific CVE identifiers are listed. Users should apply the update immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106115",
-    "publishedAt": "2026-12-01T17:13:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-maven-3-9-security-update",
-      "article-348f4d8c",
-      "348f4d8c",
-      "red-hat-issues-maven-3-9-security-update-2ee32b"
-    ]
-  },
-  {
-    "slug": "microsoft-adds-captcha-before-sms-voice-mfa-codes-98126bff",
-    "title": "Microsoft Adds CAPTCHA Before SMS/Voice MFA Codes",
-    "summary": "Microsoft rolled out an additional verification step for Entra ID users relying on SMS or voice calls for multifactor authentication. The change addresses potential man-in-the-middle attacks that could intercept or spoof verification codes, mitigating credential theft risk. The update is available globally, and administrators should enable the new CAPTCHA step to strengthen MFA security.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/entra-id-mfa-verification/",
-    "publishedAt": "2026-12-01T17:13:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-adds-captcha-before-sms-voice-mfa-codes",
-      "article-98126bff",
-      "98126bff",
-      "microsoft-adds-captcha-before-sms-voice-mfa-codes-265aa5"
-    ]
-  },
-  {
-    "slug": "socket-firewall-enterprise-now-available-for-vs-co-0d5829d1",
-    "title": "Socket Firewall Enterprise Now Available for VS Code",
-    "summary": "Socket.dev announced the general availability of Socket Firewall Enterprise for VS Code and Open VSX extensions, adding granular security policies and malware blocking to the development environment. The solution introduces cooldown periods and enforcement telemetry to monitor policy violations and mitigate malicious code execution. Developers should integrate the firewall into their IDE workflows to enforce extension security controls.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/socket-firewall-editor-extensions",
-    "publishedAt": "2026-12-01T17:10:26.321Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-firewall-enterprise-now-available-for-vs-co",
-      "article-0d5829d1",
-      "0d5829d1",
-      "socket-firewall-enterprise-now-available-for-vs-co-29412e",
-      "socket-firewall-enterprise-now-available-for-vs-code"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-tomcat-security-update-for-rhel-10-53760218",
-    "title": "Red Hat Issues Tomcat Security Update for RHEL 10",
-    "summary": "Red Hat released an important update for Tomcat on RHEL 10, addressing multiple security bugs that could enable remote code execution or privilege escalation. The advisory rates the update as Important, with CVSS base scores provided via CVE links, though specific CVE identifiers are not listed. Apply the update promptly to secure the application server.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106112",
-    "publishedAt": "2026-12-01T17:09:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-tomcat-security-update-for-rhel-10",
-      "article-53760218",
-      "53760218",
-      "red-hat-issues-tomcat-security-update-for-rhel-10-2ee32b"
     ]
   }
 ];
