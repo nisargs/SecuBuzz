@@ -49,6 +49,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wo-cdf5946e",
+    "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+    "summary": "Hackers tracked as UAT-10147 used artificial intelligence to adapt tools for attacks on CyberPanel, cPanel and WordPress servers. Files recovered from the group’s exposed infrastructure showed target lists and scanning activity associated with 656,857 internet-facing systems worldwide, with much of the activity concentrated in the Asia-Pacific region. The flaw is tracked as CVE-2026-87887.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/",
+    "publishedAt": "2026-12-04T11:28:58.000Z",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wo",
+      "article-cdf5946e",
+      "cdf5946e",
+      "hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wo-20c39e",
+      "hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wordpress-se"
+    ]
+  },
+  {
     "slug": "amazon-mandates-approval-for-kids-ai-toys-fadc62a9",
     "title": "Amazon Mandates Approval for Kids’ AI Toys",
     "summary": "Amazon has introduced a new approval process for children’s AI toys following tests that revealed sexually explicit responses and unsafe advice. The policy requires manufacturers to submit content and safety evaluations to Amazon before the toys can be sold on its platform. Amazon’s move aims to prevent inappropriate content exposure to minors and maintain compliance with child-safety regulations.",
@@ -208,22 +229,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "meta-faces-fine-over-scam-ads-on-facebook-instagra-dbaab04b",
-    "title": "Meta Faces Fine Over Scam Ads on Facebook, Instagram",
-    "summary": "The European Commission warned Meta it could face a fine of up to 6% of worldwide turnover for failing to protect Facebook and Instagram users from scam ads. The fine reflects Meta's failure to block deceptive ads that generated billions of impressions, exposing users to phishing. Meta must strengthen ad verification and comply with EU rules to avoid the penalty.",
+    "slug": "european-commission-warns-meta-of-dsa-fines-over-s-f1b9c3a1",
+    "title": "European Commission Warns Meta of DSA Fines Over Scam Ads on Facebook, Instagram",
+    "summary": "The European Commission warned Meta of fines up to 6% of global turnover under the Digital Services Act for failing to block millions of scam ads on Facebook and Instagram. These deceptive ads generated billions of EU impressions, exposing users to phishing and fraud through inadequate vetting. Meta must strengthen ad verification and comply with DSA risk-mitigation rules to avoid penalties.",
     "category": "General",
-    "severity": "LOW",
+    "severity": "MEDIUM",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
     "publishedAt": "2026-12-04T09:44:22.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+      }
+    ],
     "aliases": [
-      "meta-faces-fine-over-scam-ads-on-facebook-instagra",
-      "article-dbaab04b",
-      "dbaab04b",
-      "meta-faces-fine-over-scam-ads-on-facebook-instagra-6cf5bf",
-      "meta-faces-fine-over-scam-ads-on-facebook-instagram"
+      "european-commission-warns-meta-of-dsa-fines-over-s",
+      "article-f1b9c3a1",
+      "f1b9c3a1",
+      "european-commission-warns-meta-of-dsa-fines-over-s-6cf5bf",
+      "european-commission-warns-meta-of-dsa-fines-over-scam-ads-on"
     ]
   },
   {
@@ -1243,9 +1269,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "vbulletin-rce-enables-unauthenticated-command-exec-36fb054e",
-    "title": "vBulletin RCE Enables Unauthenticated Command Execution",
-    "summary": "A critical RCE flaw in vBulletin forum software lets unauthenticated attackers run PHP or OS commands via a single request. Identified as CVE-2026-137330, the flaw abuses improper input validation in request handling, enabling arbitrary code execution without authentication. Administrators should apply the vendor’s latest patch immediately and confirm the vulnerable endpoint is no longer reachable.",
+    "slug": "critical-unauthenticated-rce-in-vbulletin-cve-2026-da8b6fb1",
+    "title": "Critical Unauthenticated RCE in vBulletin (CVE-2026-137330) Exploitable via Single Request",
+    "summary": "Researchers disclosed CVE-2026-137330, a critical flaw in self-hosted vBulletin forum software. Improper input validation in request handling lets unauthenticated attackers execute PHP or OS commands through a single web request, bypassing registration controls for full remote code execution. Administrators should immediately apply the vendor's latest patch, upgrade, and confirm the vulnerable endpoint is unreachable.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "BleepingComputer",
@@ -1254,13 +1280,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-137330"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/"
+      }
+    ],
     "aliases": [
-      "vbulletin-rce-enables-unauthenticated-command-exec",
-      "article-36fb054e",
-      "36fb054e",
-      "vbulletin-rce-enables-unauthenticated-command-exec-299d21",
-      "vbulletin-rce-enables-unauthenticated-command-execution"
+      "critical-unauthenticated-rce-in-vbulletin-cve-2026",
+      "article-da8b6fb1",
+      "da8b6fb1",
+      "critical-unauthenticated-rce-in-vbulletin-cve-2026-299d21",
+      "critical-unauthenticated-rce-in-vbulletin-cve-2026-137330-ex"
     ]
   },
   {
@@ -9522,25 +9553,6 @@ export const news: NewsBrief[] = [
       "5d8b41db",
       "huntress-launches-managed-espm-to-detect-remote-ac-329ef1",
       "huntress-launches-managed-espm-to-detect-remote-access-tools"
-    ]
-  },
-  {
-    "slug": "jera-power-company-breach-leaves-operations-unaffe-0440dadc",
-    "title": "JERA Power Company Breach Leaves Operations Unaffected",
-    "summary": "Attackers breached JERA, Japan's largest power generation company, and exfiltrated data. The intrusion compromised internal systems but did not disrupt power plant operations, according to the company’s statement, which emphasized operational resilience. JERA has notified relevant authorities and is conducting a forensic investigation while reinforcing network segmentation, monitoring, and incident response readiness.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-    "publishedAt": "2026-12-01T14:18:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "jera-power-company-breach-leaves-operations-unaffe",
-      "article-0440dadc",
-      "0440dadc",
-      "jera-power-company-breach-leaves-operations-unaffe-78dbbd",
-      "jera-power-company-breach-leaves-operations-unaffected"
     ]
   }
 ];

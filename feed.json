@@ -32,6 +32,25 @@
     "additionalSources": []
   },
   {
+    "id": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/",
+    "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+    "headline": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
+    "summary": "Hackers tracked as UAT-10147 used artificial intelligence to adapt tools for attacks on CyberPanel, cPanel and WordPress servers. Files recovered from the group’s exposed infrastructure showed target lists and scanning activity associated with 656,857 internet-facing systems worldwide, with much of the activity concentrated in the Asia-Pacific region. The flaw is tracked as CVE-2026-87887.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-04T11:28:58.000Z",
+    "ingestedAt": "2026-12-04T13:44:09.504Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys",
     "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys",
     "title": "Amazon Mandates Approval for Kids’ AI Toys",
@@ -171,18 +190,23 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "title": "Meta Faces Fine Over Scam Ads on Facebook, Instagram",
-    "headline": "Meta Faces Fine Over Scam Ads on Facebook, Instagram",
-    "summary": "The European Commission warned Meta it could face a fine of up to 6% of worldwide turnover for failing to protect Facebook and Instagram users from scam ads. The fine reflects Meta's failure to block deceptive ads that generated billions of impressions, exposing users to phishing. Meta must strengthen ad verification and comply with EU rules to avoid the penalty.",
+    "title": "European Commission Warns Meta of DSA Fines Over Scam Ads on Facebook, Instagram",
+    "headline": "European Commission Warns Meta of DSA Fines Over Scam Ads on Facebook, Instagram",
+    "summary": "The European Commission warned Meta of fines up to 6% of global turnover under the Digital Services Act for failing to block millions of scam ads on Facebook and Instagram. These deceptive ads generated billions of EU impressions, exposing users to phishing and fraud through inadequate vetting. Meta must strengthen ad verification and comply with DSA risk-mitigation rules to avoid penalties.",
     "category": "GENERAL",
-    "severity": "LOW",
+    "severity": "MEDIUM",
     "source": "BleepingComputer",
     "publishedAt": "2026-12-04T09:44:22.000Z",
     "ingestedAt": "2026-12-04T11:43:27.132Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+      }
+    ]
   },
   {
     "id": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
@@ -1054,9 +1078,9 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-    "title": "vBulletin RCE Enables Unauthenticated Command Execution",
-    "headline": "vBulletin RCE Enables Unauthenticated Command Execution",
-    "summary": "A critical RCE flaw in vBulletin forum software lets unauthenticated attackers run PHP or OS commands via a single request. Identified as CVE-2026-137330, the flaw abuses improper input validation in request handling, enabling arbitrary code execution without authentication. Administrators should apply the vendor’s latest patch immediately and confirm the vulnerable endpoint is no longer reachable.",
+    "title": "Critical Unauthenticated RCE in vBulletin (CVE-2026-137330) Exploitable via Single Request",
+    "headline": "Critical Unauthenticated RCE in vBulletin (CVE-2026-137330) Exploitable via Single Request",
+    "summary": "Researchers disclosed CVE-2026-137330, a critical flaw in self-hosted vBulletin forum software. Improper input validation in request handling lets unauthenticated attackers execute PHP or OS commands through a single web request, bypassing registration controls for full remote code execution. Administrators should immediately apply the vendor's latest patch, upgrade, and confirm the vulnerable endpoint is unreachable.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "BleepingComputer",
@@ -1065,7 +1089,15 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-137330"
+    ]
   },
   {
     "id": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
@@ -8292,22 +8324,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-    "title": "JERA Power Company Breach Leaves Operations Unaffected",
-    "headline": "JERA Power Company Breach Leaves Operations Unaffected",
-    "summary": "Attackers breached JERA, Japan's largest power generation company, and exfiltrated data. The intrusion compromised internal systems but did not disrupt power plant operations, according to the company’s statement, which emphasized operational resilience. JERA has notified relevant authorities and is conducting a forensic investigation while reinforcing network segmentation, monitoring, and incident response readiness.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-01T14:18:36.000Z",
-    "ingestedAt": "2026-12-01T14:43:07.744Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
     "additionalSources": []
   }
 ]
