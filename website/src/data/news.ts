@@ -706,9 +706,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "critical-21-year-old-linux-kernel-flaw-lets-attack-fe2c7bc4",
-    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-    "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction.",
+    "slug": "21-year-old-linux-kernel-flaw-cve-2026-139281-enab-92dcd0de",
+    "title": "21-Year-Old Linux Kernel Flaw (CVE-2026-139281) Enables Firewall Bypass Without Credentials",
+    "summary": "A 21-year-old Linux kernel flaw (CVE-2026-139281) allows remote attackers to bypass stateful firewall rules without authentication. The vulnerability exploits Netfilter connection tracking, enabling crafted IPv6 packets to reach otherwise blocked services. Red Hat rated it Critical (CVSS 9.1); administrators should apply the kernel patch immediately and disable legacy firewall modules as a temporary fix.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -717,13 +717,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-139281"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/21-year-old-linux-kernel-flaw/"
+      }
+    ],
     "aliases": [
-      "critical-21-year-old-linux-kernel-flaw-lets-attack",
-      "article-fe2c7bc4",
-      "fe2c7bc4",
-      "critical-21-year-old-linux-kernel-flaw-lets-attack-394d7c",
-      "critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass"
+      "21-year-old-linux-kernel-flaw-cve-2026-139281-enab",
+      "article-92dcd0de",
+      "92dcd0de",
+      "21-year-old-linux-kernel-flaw-cve-2026-139281-enab-394d7c",
+      "21-year-old-linux-kernel-flaw-cve-2026-139281-enables-firewa"
     ]
   },
   {

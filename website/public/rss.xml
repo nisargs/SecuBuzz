@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:43:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:43:25 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>DoorDash Breach via AI-Powered Attack</title>
@@ -332,10 +332,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</title>
-      <link>https://secubuzz.com/news/critical-21-year-old-linux-kernel-flaw-lets-attack-fe2c7bc4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-21-year-old-linux-kernel-flaw-lets-attack-fe2c7bc4</guid>
-      <description><![CDATA[A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction.]]></description>
+      <title>21-Year-Old Linux Kernel Flaw (CVE-2026-139281) Enables Firewall Bypass Without Credentials</title>
+      <link>https://secubuzz.com/news/21-year-old-linux-kernel-flaw-cve-2026-139281-enab-92dcd0de</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/21-year-old-linux-kernel-flaw-cve-2026-139281-enab-92dcd0de</guid>
+      <description><![CDATA[A 21-year-old Linux kernel flaw (CVE-2026-139281) allows remote attackers to bypass stateful firewall rules without authentication. The vulnerability exploits Netfilter connection tracking, enabling crafted IPv6 packets to reach otherwise blocked services. Red Hat rated it Critical (CVSS 9.1); administrators should apply the kernel patch immediately and disable legacy firewall modules as a temporary fix.]]></description>
       <pubDate>Thu, 03 Dec 2026 18:23:43 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html">The Hacker News</source>
       <category>CVE</category>
