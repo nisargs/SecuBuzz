@@ -605,6 +605,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "title": "CISA Expands KEV Catalog with Three Exploited Vulnerabilities",
+    "headline": "CISA Expands KEV Catalog with Three Exploited Vulnerabilities",
+    "summary": "CISA added three CVEs-CVE-2026-80325, CVE-2026-80326, and CVE-2026-139934-to its Known Exploited Vulnerabilities catalog following exploitation of Ping Identity PingIDM permission flaws and Azure API Management authorization weakness. The flaws enable privilege escalation or authentication bypass on critical resources, threatening federal agencies that use these services. Agencies must follow BOD 26-04 guidance, apply patches or configuration fixes, and monitor for exploitation indicators.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "publishedAt": "2026-12-04T12:00:00.000Z",
+    "ingestedAt": "2026-12-04T20:43:12.795Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/",
     "sourceUrl": "https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/",
     "title": "Patchwork Hackers Use Compromised Mail to Deploy Spyware",
@@ -8303,22 +8319,5 @@
     "isFutureSkew": false,
     "url": "https://arcticwolf.com/resources/technical-videos/how-arctic-wolfs-shadow-ai-discovery-reports-your-organizations-ai-service-usage/",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:102912",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102912",
-    "title": "RHSA-2026:102912: Important: OpenShift Container Platform 4.19.57 packages and security update",
-    "headline": "RHSA-2026:102912: Important: OpenShift Container Platform 4.19.57 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.19.57 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T20:08:51.000Z",
-    "ingestedAt": "2026-12-01T23:44:12.855Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

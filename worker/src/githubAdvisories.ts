@@ -1,5 +1,32 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-137197",
+    "cveID": "CVE-2026-137197",
+    "slug": "cve-2026-137197",
+    "vendor": "npm",
+    "product": "cross-spawn",
+    "name": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+    "dateAdded": "2026-12-04",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-78",
+    "ransomware": false,
+    "description": "On Windows, cross-spawn runs commands that aren't executables, such as batch files (.bat and .cmd), through cmd.exe, and escapes their arguments for it. Batch files need a stricter escaping, because cmd.exe parses their arguments a second time. 7.1.0 and 6.0.7 fixed that escaping (GHSA-ghv9-86vm-4v8m), but it only applies when cross-spawn detects that the command is a batch file.",
+    "requiredAction": "Upgrade cross-spawn to version 7.1.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137197"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-137198",
     "cveID": "CVE-2026-137198",
     "slug": "cve-2026-137198",
@@ -1306,33 +1333,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135389"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-92542",
-    "cveID": "CVE-2026-92542",
-    "slug": "cve-2026-92542",
-    "vendor": "Go",
-    "product": "moby (v2) · moby",
-    "name": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
-    "dateAdded": "2026-12-03",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-290",
-    "ransomware": false,
-    "description": "The firewall rules which mark VXLAN datagrams for encryption indiscriminately match both authentic VXLAN datagrams sent from the kernel and forged datagrams sent by user processes.",
-    "requiredAction": "Upgrade moby (v2) · moby to version 2.0.0-beta.25 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6m9p-4h64-m6vh"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92542"
       }
     ],
     "source": "GITHUB"

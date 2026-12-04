@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:46:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:43:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Microsoft Azure API Management Elevation Vulnerability CVE-2026-139934</title>
@@ -341,6 +341,15 @@
       <category>Nation State</category>
     </item>
     <item>
+      <title>CISA Expands KEV Catalog with Three Exploited Vulnerabilities</title>
+      <link>https://secubuzz.com/news/cisa-expands-kev-catalog-with-three-exploited-vuln-06c8cc5c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-expands-kev-catalog-with-three-exploited-vuln-06c8cc5c</guid>
+      <description><![CDATA[CISA added three CVEs-CVE-2026-80325, CVE-2026-80326, and CVE-2026-139934-to its Known Exploited Vulnerabilities catalog following exploitation of Ping Identity PingIDM permission flaws and Azure API Management authorization weakness. The flaws enable privilege escalation or authentication bypass on critical resources, threatening federal agencies that use these services. Agencies must follow BOD 26-04 guidance, apply patches or configuration fixes, and monitor for exploitation indicators.]]></description>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Patchwork Hackers Use Compromised Mail to Deploy Spyware</title>
       <link>https://secubuzz.com/news/patchwork-hackers-use-compromised-mail-to-deploy-s-890d6873</link>
       <guid isPermaLink="true">https://secubuzz.com/news/patchwork-hackers-use-compromised-mail-to-deploy-s-890d6873</guid>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 09:56:39 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">The Hacker News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Lunex Malware Steals Credentials and Enables Remote Control</title>
-      <link>https://secubuzz.com/news/lunex-malware-steals-credentials-and-enables-remot-4a6d11b0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lunex-malware-steals-credentials-and-enables-remot-4a6d11b0</guid>
-      <description><![CDATA[A new Lunex malware campaign targets Windows PCs, primarily in European hospitality firms. The malware harvests stored passwords, browser session cookies, and cryptocurrency wallet data, then attempts to install a counterfeit Google Translate extension that grants attackers remote desktop access. Security teams should block the malicious extension, update endpoint protection, and monitor for credential exfiltration to mitigate the threat.]]></description>
-      <pubDate>Fri, 04 Dec 2026 09:52:50 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/lunex-windows-malware/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

@@ -717,6 +717,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-expands-kev-catalog-with-three-exploited-vuln-06c8cc5c",
+    "title": "CISA Expands KEV Catalog with Three Exploited Vulnerabilities",
+    "summary": "CISA added three CVEs-CVE-2026-80325, CVE-2026-80326, and CVE-2026-139934-to its Known Exploited Vulnerabilities catalog following exploitation of Ping Identity PingIDM permission flaws and Azure API Management authorization weakness. The flaws enable privilege escalation or authentication bypass on critical resources, threatening federal agencies that use these services. Agencies must follow BOD 26-04 guidance, apply patches or configuration fixes, and monitor for exploitation indicators.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-04T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-80325",
+      "CVE-2026-80326",
+      "CVE-2026-139934"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-expands-kev-catalog-with-three-exploited-vuln",
+      "article-06c8cc5c",
+      "06c8cc5c",
+      "cisa-expands-kev-catalog-with-three-exploited-vuln-16a614",
+      "cisa-expands-kev-catalog-with-three-exploited-vulnerabilitie"
+    ]
+  },
+  {
     "slug": "patchwork-hackers-use-compromised-mail-to-deploy-s-890d6873",
     "title": "Patchwork Hackers Use Compromised Mail to Deploy Spyware",
     "summary": "Patchwork hackers leveraged compromised enterprise mailboxes and stolen documents to deliver Windows malware targeting Pakistani government agencies, telecoms, and ISPs. The malware captures screenshots, records keystrokes, and exfiltrates files, while phishing campaigns also target recipients in China and Sri Lanka. Security teams should block malicious attachments, enforce mailbox authentication, and deploy endpoint detection to isolate the spyware before data loss.",
@@ -9538,25 +9561,6 @@ export const news: NewsBrief[] = [
       "5404fde9",
       "arctic-wolf-demonstrates-shadow-ai-discovery-repor-676aef",
       "arctic-wolf-demonstrates-shadow-ai-discovery-report"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-102912-important-openshift-container-pla-efe8e345",
-    "title": "RHSA-2026:102912: Important: OpenShift Container Platform 4.19.57 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.19.57 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.19. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102912",
-    "publishedAt": "2026-12-01T20:08:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-102912-important-openshift-container-pla",
-      "article-efe8e345",
-      "efe8e345",
-      "rhsa-2026-102912-important-openshift-container-pla-2ee178",
-      "rhsa-2026-102912-important-openshift-container-platform-4-19"
     ]
   }
 ];
