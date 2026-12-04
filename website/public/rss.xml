@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:45:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:45:54 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Woolworths Breach Exposes 14 Million Australian Customers</title>
+      <link>https://secubuzz.com/news/woolworths-breach-exposes-14-million-australian-cu-d2abb65f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-breach-exposes-14-million-australian-cu-d2abb65f</guid>
+      <description><![CDATA[Woolworths Group disclosed a data breach that exposed personal information of 14 million Australians. Attackers accessed a customer database containing names, addresses, phone numbers, and payment details, potentially enabling identity theft and fraud. The company notified affected customers, offered credit monitoring services, and is investigating the breach source while tightening security controls.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:38:40 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Critical Kernel Update for RHEL 8.6</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5</guid>
+      <description><![CDATA[Red Hat issued a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities rated critical by Red Hat Product Security, with CVSS base scores available via CVE references, potentially enabling privilege escalation. Administrators should apply the RHSA-2026:108619 update immediately to mitigate the critical security impact.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:16:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:108619">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Acronis Backup Plugin Zero-Day Exploited for Data Theft</title>
+      <link>https://secubuzz.com/news/acronis-backup-plugin-zero-day-exploited-for-data-488f3fd9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-plugin-zero-day-exploited-for-data-488f3fd9</guid>
+      <description><![CDATA[Acronis Backup plugin suffered a zero-day improper authorization flaw exploited in attacks against backup deployments. The flaw, identified as CVE-2026-87887, allows attackers to bypass authentication and exfiltrate sensitive configuration and backup data, with a high severity rating. Acronis has released an update patching the vulnerability; administrators should apply the fix immediately to prevent data disclosure.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:02:45 GMT</pubDate>
+      <source url="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Acronis Backup Vulnerability CVE-2026-87887 Exploited in Wild, Remote Code Execution Possible</title>
       <link>https://secubuzz.com/news/acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453</link>
@@ -26,12 +53,39 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
+      <link>https://secubuzz.com/news/new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-1340b9d9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-1340b9d9</guid>
+      <description><![CDATA[An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.]]></description>
+      <pubDate>Fri, 04 Dec 2026 07:26:58 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>UK Bans Public Sector from Paying Ransomware</title>
       <link>https://secubuzz.com/news/uk-bans-public-sector-from-paying-ransomware-3dabb0a2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/uk-bans-public-sector-from-paying-ransomware-3dabb0a2</guid>
       <description><![CDATA[The U.K. government announced a ban on public sector entities and critical national infrastructure from paying ransomware gangs. The measure, part of the upcoming National Cyber Action Plan, targets hospitals, schools, and councils to reduce the financial incentive for cybercriminals. Security teams should review procurement policies, enforce payment restrictions, and strengthen incident response plans to comply with the new regulation.]]></description>
       <pubDate>Fri, 04 Dec 2026 07:08:57 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Top 10 Best Web3 / Smart Contract Security Companies in 2026 [Ranked &amp; Scored]</title>
+      <link>https://secubuzz.com/news/top-10-best-web3-smart-contract-security-companies-e9145dad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-10-best-web3-smart-contract-security-companies-e9145dad</guid>
+      <description><![CDATA[In Web3, code is law and deployment is irreversible a single unchecked reentrancy bug or logic flaw can drain a protocol in one block, with no rollback and no chargeback. Smart contract security firms exist to find those flaws before mainnet, through manual audits, formal verification, and continuous monitoring.]]></description>
+      <pubDate>Fri, 04 Dec 2026 07:07:43 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-web3-smart-contract-security/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Top Cyber Insurance Providers Ranked and Scored for 2026</title>
+      <link>https://secubuzz.com/news/top-cyber-insurance-providers-ranked-and-scored-fo-f99610ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-cyber-insurance-providers-ranked-and-scored-fo-f99610ad</guid>
+      <description><![CDATA[A new industry evaluation ranks the top ten cyber insurance providers operating in 2026 based on policy value and risk mitigation capabilities. Leading insurance carriers actively reduce loss by scanning attack surfaces and flagging exposures prior to threat exploitation. Top providers additionally supply dedicated incident response teams to assist policyholders when security breaches occur.]]></description>
+      <pubDate>Fri, 04 Dec 2026 06:59:06 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-cyber-insurance-providers/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -401,60 +455,6 @@
       <description><![CDATA[Cisco Talos authors Hazel and Nick Biasini illustrate how to apply agentic defense principles to strengthen security posture. They identify practical guardrails and deception tactics that can be integrated into existing workflows to reduce attack surface and improve detection. Security teams should adopt these strategies as part of a layered defense, ensuring continuous monitoring and user education.]]></description>
       <pubDate>Thu, 03 Dec 2026 19:00:00 GMT</pubDate>
       <source url="https://blog.talosintelligence.com/the-good-chocolate/">Cisco Talos</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Mitel MiCollab Vulnerability Exploited in Wild</title>
-      <link>https://secubuzz.com/news/mitel-micollab-vulnerability-exploited-in-wild-bef92e13</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mitel-micollab-vulnerability-exploited-in-wild-bef92e13</guid>
-      <description><![CDATA[Mitel MiCollab and MiVoice Business Solution Virtual Instance are vulnerable to exploitation in the wild. The flaw permits remote attackers to gain unauthorized access or execute code on affected systems, potentially compromising communications. Mitel released advisory MISA-2026-0015; administrators should apply the latest patches or upgrade to versions 10.3.0.19 and R2.1.0.10-3.]]></description>
-      <pubDate>Thu, 03 Dec 2026 18:43:38 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>QKS Names Arctic Wolf Leader in AI SOC Automation</title>
-      <link>https://secubuzz.com/news/qks-names-arctic-wolf-leader-in-ai-soc-automation-c6951519</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/qks-names-arctic-wolf-leader-in-ai-soc-automation-c6951519</guid>
-      <description><![CDATA[QKS Group named Arctic Wolf a leader in its Q4 2026 QKS SPARK Matrix for AI SOC Automation, citing advanced security orchestration. The review assessed AI-driven threat detection, incident response automation, and integration with existing SOCs, ranking Arctic Wolf among top performers. Teams can use Arctic Wolf’s platform to accelerate SOC workflows and cut manual investigation time.]]></description>
-      <pubDate>Thu, 03 Dec 2026 18:36:23 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/video/why-qks-group-named-arctic-wolf-a-leader-in-ai-soc-automation/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>21-Year-Old Linux Kernel Flaw (CVE-2026-139281) Enables Firewall Bypass Without Credentials</title>
-      <link>https://secubuzz.com/news/21-year-old-linux-kernel-flaw-cve-2026-139281-enab-92dcd0de</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/21-year-old-linux-kernel-flaw-cve-2026-139281-enab-92dcd0de</guid>
-      <description><![CDATA[A 21-year-old Linux kernel flaw (CVE-2026-139281) allows remote attackers to bypass stateful firewall rules without authentication. The vulnerability exploits Netfilter connection tracking, enabling crafted IPv6 packets to reach otherwise blocked services. Red Hat rated it Critical (CVSS 9.1); administrators should apply the kernel patch immediately and disable legacy firewall modules as a temporary fix.]]></description>
-      <pubDate>Thu, 03 Dec 2026 18:23:43 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Broken Ledger: 60+ Scrambaiters Join Tampa Cybercrime Operation</title>
-      <link>https://secubuzz.com/news/broken-ledger-60-scrambaiters-join-tampa-cybercrim-26d0d59c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/broken-ledger-60-scrambaiters-join-tampa-cybercrim-26d0d59c</guid>
-      <description><![CDATA[Operation Broken Ledger gathered over 60 scrambaiters, hackers, and law enforcement in Tampa for a week to investigate cybercrime networks. Huntress documented lessons learned from coordinating with participants and law enforcement to disrupt cybercriminal activity. The operation demonstrates collaborative efforts between security firms and authorities, highlighting the importance of shared intelligence in combating cybercrime.]]></description>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/operation-broken-ledger">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Android 17 Patch Fixes No-Interaction Flaws</title>
-      <link>https://secubuzz.com/news/android-17-patch-fixes-no-interaction-flaws-742757f0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-17-patch-fixes-no-interaction-flaws-742757f0</guid>
-      <description><![CDATA[Google issued an Android 17 update that fixes three serious flaws enabling code execution without user interaction on affected devices. The vulnerabilities could be triggered remotely via crafted media or network traffic, allowing attackers to elevate privileges on unpatched phones. Security teams should apply the update promptly and verify device compliance to prevent exploitation.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:51:48 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Zero Trust: Verify Every Access Request Continuously</title>
-      <link>https://secubuzz.com/news/zero-trust-verify-every-access-request-continuousl-f2458508</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zero-trust-verify-every-access-request-continuousl-f2458508</guid>
-      <description><![CDATA[Zero Trust denies implicit trust to users, devices, or applications, requiring verification for every access request. It enforces identity, device health, and contextual checks before granting access, limiting privileges to the minimum necessary and re-evaluating continuously during sessions. Adopting Zero Trust requires micro-segmentation, least-privilege policies, and continuous monitoring to detect and contain lateral movement.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:48:30 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/glossary-uk/what-is-zero-trust/">Arctic Wolf</source>
       <category>General</category>
     </item>
   </channel>

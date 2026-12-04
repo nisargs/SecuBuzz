@@ -11,6 +11,65 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "woolworths-breach-exposes-14-million-australian-cu-d2abb65f",
+    "title": "Woolworths Breach Exposes 14 Million Australian Customers",
+    "summary": "Woolworths Group disclosed a data breach that exposed personal information of 14 million Australians. Attackers accessed a customer database containing names, addresses, phone numbers, and payment details, potentially enabling identity theft and fraud. The company notified affected customers, offered credit monitoring services, and is investigating the breach source while tightening security controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "publishedAt": "2026-12-04T08:38:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "woolworths-breach-exposes-14-million-australian-cu",
+      "article-d2abb65f",
+      "d2abb65f",
+      "woolworths-breach-exposes-14-million-australian-cu-61e9a7",
+      "woolworths-breach-exposes-14-million-australian-customers"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5",
+    "title": "Red Hat Releases Critical Kernel Update for RHEL 8.6",
+    "summary": "Red Hat issued a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities rated critical by Red Hat Product Security, with CVSS base scores available via CVE references, potentially enabling privilege escalation. Administrators should apply the RHSA-2026:108619 update immediately to mitigate the critical security impact.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:108619",
+    "publishedAt": "2026-12-04T08:16:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-update-for-rhel-8",
+      "article-fcc8e2e5",
+      "fcc8e2e5",
+      "red-hat-releases-critical-kernel-update-for-rhel-8-2ee427",
+      "red-hat-releases-critical-kernel-update-for-rhel-8-6"
+    ]
+  },
+  {
+    "slug": "acronis-backup-plugin-zero-day-exploited-for-data-488f3fd9",
+    "title": "Acronis Backup Plugin Zero-Day Exploited for Data Theft",
+    "summary": "Acronis Backup plugin suffered a zero-day improper authorization flaw exploited in attacks against backup deployments. The flaw, identified as CVE-2026-87887, allows attackers to bypass authentication and exfiltrate sensitive configuration and backup data, with a high severity rating. Acronis has released an update patching the vulnerability; administrators should apply the fix immediately to prevent data disclosure.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+    "publishedAt": "2026-12-04T08:02:45.000Z",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "acronis-backup-plugin-zero-day-exploited-for-data",
+      "article-488f3fd9",
+      "488f3fd9",
+      "acronis-backup-plugin-zero-day-exploited-for-data-3ec2b0",
+      "acronis-backup-plugin-zero-day-exploited-for-data-theft"
+    ]
+  },
+  {
     "slug": "acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453",
     "title": "Acronis Backup Vulnerability CVE-2026-87887 Exploited in Wild, Remote Code Execution Possible",
     "summary": "Acronis Backup’s cPanel, WHM, and Plesk extensions were compromised by CVE-2026-87887, allowing attackers to execute arbitrary code on affected servers. The flaw permits remote code execution through malformed backup requests, exposing systems to high risk and enabling unauthorized data access. Acronis released patches; security teams must apply them immediately, verify backup integrity, and monitor logs for anomalous activity.",
@@ -57,6 +116,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-1340b9d9",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "publishedAt": "2026-12-04T07:26:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo",
+      "article-1340b9d9",
+      "1340b9d9",
+      "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-14b58c",
+      "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbox-access-e"
+    ]
+  },
+  {
     "slug": "uk-bans-public-sector-from-paying-ransomware-3dabb0a2",
     "title": "UK Bans Public Sector from Paying Ransomware",
     "summary": "The U.K. government announced a ban on public sector entities and critical national infrastructure from paying ransomware gangs. The measure, part of the upcoming National Cyber Action Plan, targets hospitals, schools, and councils to reduce the financial incentive for cybercriminals. Security teams should review procurement policies, enforce payment restrictions, and strengthen incident response plans to comply with the new regulation.",
@@ -72,6 +150,44 @@ export const news: NewsBrief[] = [
       "article-3dabb0a2",
       "3dabb0a2",
       "uk-bans-public-sector-from-paying-ransomware-60cad5"
+    ]
+  },
+  {
+    "slug": "top-10-best-web3-smart-contract-security-companies-e9145dad",
+    "title": "Top 10 Best Web3 / Smart Contract Security Companies in 2026 [Ranked & Scored]",
+    "summary": "In Web3, code is law and deployment is irreversible a single unchecked reentrancy bug or logic flaw can drain a protocol in one block, with no rollback and no chargeback. Smart contract security firms exist to find those flaws before mainnet, through manual audits, formal verification, and continuous monitoring.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-web3-smart-contract-security/",
+    "publishedAt": "2026-12-04T07:07:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-best-web3-smart-contract-security-companies",
+      "article-e9145dad",
+      "e9145dad",
+      "top-10-best-web3-smart-contract-security-companies-2dbd52",
+      "top-10-best-web3-smart-contract-security-companies-in-2026-r"
+    ]
+  },
+  {
+    "slug": "top-cyber-insurance-providers-ranked-and-scored-fo-f99610ad",
+    "title": "Top Cyber Insurance Providers Ranked and Scored for 2026",
+    "summary": "A new industry evaluation ranks the top ten cyber insurance providers operating in 2026 based on policy value and risk mitigation capabilities. Leading insurance carriers actively reduce loss by scanning attack surfaces and flagging exposures prior to threat exploitation. Top providers additionally supply dedicated incident response teams to assist policyholders when security breaches occur.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-cyber-insurance-providers/",
+    "publishedAt": "2026-12-04T06:59:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-cyber-insurance-providers-ranked-and-scored-fo",
+      "article-f99610ad",
+      "f99610ad",
+      "top-cyber-insurance-providers-ranked-and-scored-fo-17b3bb",
+      "top-cyber-insurance-providers-ranked-and-scored-for-2026"
     ]
   },
   {
@@ -9415,138 +9531,6 @@ export const news: NewsBrief[] = [
       "article-a42cbeff",
       "a42cbeff",
       "usn-9295-1-apache-commons-vfs-vulnerability-7e6962"
-    ]
-  },
-  {
-    "slug": "usn-9301-1-openexr-vulnerabilities-d9a8b937",
-    "title": "USN-9301-1: OpenEXR vulnerabilities",
-    "summary": "This issue only affected Ubuntu 22.04 LTS. (CVE-2021-45942) It was discovered that OpenEXR did not properly validate the number of samples in deep scan line image files, leading to a heap-based buffer overflow. This issue only affected Ubuntu 24.04 LTS. (CVE-2023-5841) It was discovered that OpenEXR incorrectly handled certain uncompressed tiled image files, leading to a heap-based buffer overflow.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9301-1",
-    "publishedAt": "2026-12-01T12:45:07.000Z",
-    "cves": [
-      "CVE-2021-45942",
-      "CVE-2023-5841",
-      "CVE-2025-12495",
-      "CVE-2025-12839",
-      "CVE-2026-41142",
-      "CVE-2026-42216",
-      "CVE-2026-42217",
-      "CVE-2026-55059",
-      "CVE-2026-55373",
-      "CVE-2026-59183",
-      "CVE-2026-59184",
-      "CVE-2026-59186",
-      "CVE-2026-59189",
-      "CVE-2026-59981",
-      "CVE-2026-59982",
-      "CVE-2026-59983",
-      "CVE-2026-59984",
-      "CVE-2026-59985",
-      "CVE-2026-61555",
-      "CVE-2026-68515"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9301-1-openexr-vulnerabilities",
-      "article-d9a8b937",
-      "d9a8b937",
-      "usn-9301-1-openexr-vulnerabilities-7e5f71"
-    ]
-  },
-  {
-    "slug": "hackers-target-water-and-energy-systems-rewrite-sa-00190857",
-    "title": "Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms",
-    "summary": "Iran-linked hackers targeted internet-exposed industrial control systems at U.S. water and wastewater utilities and in the UK energy sector, moving beyond defacing operator screens to tampering with the software that keeps equipment within safe limits.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-target-water-and-energy-systems/",
-    "publishedAt": "2026-12-01T12:42:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-target-water-and-energy-systems-rewrite-sa",
-      "article-00190857",
-      "00190857",
-      "hackers-target-water-and-energy-systems-rewrite-sa-61e475",
-      "hackers-target-water-and-energy-systems-rewrite-safety-contr"
-    ]
-  },
-  {
-    "slug": "usn-8907-2-libgit2-vulnerability-ae23e293",
-    "title": "USN-8907-2: libgit2 vulnerability",
-    "summary": "USN-8907-1 fixed a vulnerability in libgit2. This update provides the corresponding update for Ubuntu 14.04 LTS. Original advisory details: It was discovered that libgit2 incorrectly handled IP address SubjectAltName verification in TLS certificate validation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-8907-2",
-    "publishedAt": "2026-12-01T12:40:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-8907-2-libgit2-vulnerability",
-      "article-ae23e293",
-      "ae23e293",
-      "usn-8907-2-libgit2-vulnerability-7fbfa6"
-    ]
-  },
-  {
-    "slug": "hackers-flood-hugging-face-and-github-with-5-000-f-106be401",
-    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-    "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-    "publishedAt": "2026-12-01T12:36:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-flood-hugging-face-and-github-with-5-000-f",
-      "article-106be401",
-      "106be401",
-      "hackers-flood-hugging-face-and-github-with-5-000-f-2cba78",
-      "hackers-flood-hugging-face-and-github-with-5-000-fake-game-c"
-    ]
-  },
-  {
-    "slug": "bazaarvoice-breach-exposes-dm-shoppers-personal-da-08c4fa10",
-    "title": "Bazaarvoice Breach Exposes dm Shoppers' Personal Data",
-    "summary": "Hackers accessed Bazaarvoice, a third-party review platform, exposing personal data of dm shoppers between Oct 15 and 22 2026. The breach revealed customer identifiers, contact details, and purchase histories, potentially enabling targeted phishing or identity theft. Bazaarvoice has issued a notice and recommends affected users review account activity, while dm advises customers to monitor for suspicious activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
-    "publishedAt": "2026-12-01T12:31:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bazaarvoice-breach-exposes-dm-shoppers-personal-da",
-      "article-08c4fa10",
-      "08c4fa10",
-      "bazaarvoice-breach-exposes-dm-shoppers-personal-da-6ad08a",
-      "bazaarvoice-breach-exposes-dm-shoppers-personal-data"
-    ]
-  },
-  {
-    "slug": "red-hat-recommends-git-lfs-security-update-f47793ae",
-    "title": "Red Hat Recommends git-lfs Security Update",
-    "summary": "Red Hat released an important security update for git-lfs on RHEL 8, addressing undisclosed vulnerabilities that could allow unauthorized access to repository data. The update carries a CVSS base score, with details linked to CVE references in the advisory. Security teams should apply the patch promptly to mitigate potential exploitation risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105916",
-    "publishedAt": "2026-12-01T12:27:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-recommends-git-lfs-security-update",
-      "article-f47793ae",
-      "f47793ae",
-      "red-hat-recommends-git-lfs-security-update-2ee2d5"
     ]
   }
 ];
