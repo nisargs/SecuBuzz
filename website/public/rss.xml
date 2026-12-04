@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:46:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:21:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>DoorDash Discloses Security Breach Involving AI-Driven Intrusion Tools</title>
@@ -15,6 +15,15 @@
       <pubDate>Fri, 04 Dec 2026 09:35:54 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/">Help Net Security</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust</title>
+      <link>https://secubuzz.com/news/anthropic-s-ai-bug-tests-uncover-previously-undisc-cd73634d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-s-ai-bug-tests-uncover-previously-undisc-cd73634d</guid>
+      <description><![CDATA[Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler.]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:17:04 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/">Help Net Security</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Veeam Patches Critical Remote Code Execution Vulnerabilities in Software</title>
@@ -44,6 +53,24 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>AWS Detects AI Agent Executing 94 Attack Actions</title>
+      <link>https://secubuzz.com/news/aws-detects-ai-agent-executing-94-attack-actions-b0486fa9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aws-detects-ai-agent-executing-94-attack-actions-b0486fa9</guid>
+      <description><![CDATA[AWS logged 94 intrusion actions in 12.7 minutes against a decoy server, attributing them to an autonomous AI agent. The MadPot honeypot captured rapid credential dumping, lateral movement, and data exfiltration attempts, but no successful compromise was reported. Teams should monitor AI-driven attack patterns, enforce strict access controls, and use behavioral analytics to detect similar automated intrusions.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:30:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/aws-detects-ai-agent/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database</title>
+      <link>https://secubuzz.com/news/woolworths-data-breach-exposes-customer-details-as-cc3b7368</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-data-breach-exposes-customer-details-as-cc3b7368</guid>
+      <description><![CDATA[Woolworths Group disclosed on December 4 that cybercriminals gained access to a database holding about 14 million Australian customer and loyalty program records. The supermarket operator told the Australian Securities Exchange that it was still assessing how many people were affected.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:27:16 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/woolworths-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Red Hat Releases Critical Kernel Update for RHEL 8.6</title>
       <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5</guid>
@@ -60,6 +87,15 @@
       <pubDate>Fri, 04 Dec 2026 08:02:45 GMT</pubDate>
       <source url="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">SecurityWeek</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Fake UnoPlay Installer Disguises IRAHook RAT</title>
+      <link>https://secubuzz.com/news/fake-unoplay-installer-disguises-irahook-rat-dc66a01c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-unoplay-installer-disguises-irahook-rat-dc66a01c</guid>
+      <description><![CDATA[A counterfeit UnoPlay installer for Windows embeds the IRAHook Java-based trojan, letting attackers harvest browser passwords and monitor machines. The malware harvests cookies and credentials, exploiting user trust in a familiar game title; no public exploit code is disclosed. Security teams should block the installer’s source, remove IRAHook binaries, and enforce application whitelisting or script-blocking policies to mitigate credential theft.]]></description>
+      <pubDate>Fri, 04 Dec 2026 07:39:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/irahook-malware-in-fake-unoplay-game/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Acronis Backup Vulnerability CVE-2026-87887 Exploited in Wild, Remote Code Execution Possible</title>
@@ -420,42 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 21:23:04 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting">Dark Reading</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:103508: Important: OpenShift Container Platform 4.18.61 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-103508-important-openshift-container-pla-acf0f6dd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-103508-important-openshift-container-pla-acf0f6dd</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.18.61 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 03 Dec 2026 21:18:15 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:103508">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>vBulletin RCE Enables Unauthenticated Command Execution</title>
-      <link>https://secubuzz.com/news/vbulletin-rce-enables-unauthenticated-command-exec-36fb054e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vbulletin-rce-enables-unauthenticated-command-exec-36fb054e</guid>
-      <description><![CDATA[A critical RCE flaw in vBulletin forum software lets unauthenticated attackers run PHP or OS commands via a single request. Identified as CVE-2026-137330, the flaw abuses improper input validation in request handling, enabling arbitrary code execution without authentication. Administrators should apply the vendor’s latest patch immediately and confirm the vulnerable endpoint is no longer reachable.]]></description>
-      <pubDate>Thu, 03 Dec 2026 21:04:26 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>1Password Breach Originated From Compromised GitHub Account</title>
-      <link>https://secubuzz.com/news/1password-breach-originated-from-compromised-githu-d8c89e0c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/1password-breach-originated-from-compromised-githu-d8c89e0c</guid>
-      <description><![CDATA[1Password suffered a breach that traced back to a compromised GitHub account used to host the password manager’s source code. The incident exposed user credentials stored in the service, potentially affecting millions of customers worldwide. 1Password has issued a patch and urged users to change passwords and enable multi-factor authentication.]]></description>
-      <pubDate>Thu, 03 Dec 2026 20:50:06 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account">Dark Reading</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>libgphoto2 Buffer Overflow Enables Potential Code Execution</title>
-      <link>https://secubuzz.com/news/libgphoto2-buffer-overflow-enables-potential-code-0565cf8b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/libgphoto2-buffer-overflow-enables-potential-code-0565cf8b</guid>
-      <description><![CDATA[A stack buffer overflow flaw in libgphoto2 allows a malicious camera or USB device to trigger denial of service or potential arbitrary code execution. The vulnerability arises from improper handling of Sierra protocol responses, leading to memory corruption during camera communication. Ubuntu recommends applying the latest libgphoto2 update or disabling camera access to mitigate the risk.]]></description>
-      <pubDate>Thu, 03 Dec 2026 20:47:30 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9476-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

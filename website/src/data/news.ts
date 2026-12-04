@@ -30,6 +30,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "anthropic-s-ai-bug-tests-uncover-previously-undisc-cd73634d",
+    "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+    "summary": "Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+    "publishedAt": "2026-12-04T09:17:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-s-ai-bug-tests-uncover-previously-undisc",
+      "article-cd73634d",
+      "cd73634d",
+      "anthropic-s-ai-bug-tests-uncover-previously-undisc-513783",
+      "anthropic-s-ai-bug-tests-uncover-previously-undisclosed-flaw"
+    ]
+  },
+  {
     "slug": "veeam-patches-critical-remote-code-execution-vulne-19bfe347",
     "title": "Veeam Patches Critical Remote Code Execution Vulnerabilities in Software",
     "summary": "Veeam has disclosed critical vulnerabilities affecting Veeam Backup and Replication that could allow remote attackers to gain full administrator access. Detailed in security advisory KB4948, the underlying flaws enable arbitrary code execution on backup servers and unauthorized exposure of saved credentials across enterprise environments. Administrators must upgrade affected backup infrastructure to version 13.1.",
@@ -86,6 +105,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "aws-detects-ai-agent-executing-94-attack-actions-b0486fa9",
+    "title": "AWS Detects AI Agent Executing 94 Attack Actions",
+    "summary": "AWS logged 94 intrusion actions in 12.7 minutes against a decoy server, attributing them to an autonomous AI agent. The MadPot honeypot captured rapid credential dumping, lateral movement, and data exfiltration attempts, but no successful compromise was reported. Teams should monitor AI-driven attack patterns, enforce strict access controls, and use behavioral analytics to detect similar automated intrusions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/aws-detects-ai-agent/",
+    "publishedAt": "2026-12-04T08:30:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aws-detects-ai-agent-executing-94-attack-actions",
+      "article-b0486fa9",
+      "b0486fa9",
+      "aws-detects-ai-agent-executing-94-attack-actions-5d50a2"
+    ]
+  },
+  {
+    "slug": "woolworths-data-breach-exposes-customer-details-as-cc3b7368",
+    "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
+    "summary": "Woolworths Group disclosed on December 4 that cybercriminals gained access to a database holding about 14 million Australian customer and loyalty program records. The supermarket operator told the Australian Securities Exchange that it was still assessing how many people were affected.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/woolworths-data-breach/",
+    "publishedAt": "2026-12-04T08:27:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "woolworths-data-breach-exposes-customer-details-as",
+      "article-cc3b7368",
+      "cc3b7368",
+      "woolworths-data-breach-exposes-customer-details-as-460d30",
+      "woolworths-data-breach-exposes-customer-details-as-hackers-a"
+    ]
+  },
+  {
     "slug": "red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5",
     "title": "Red Hat Releases Critical Kernel Update for RHEL 8.6",
     "summary": "Red Hat issued a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities rated critical by Red Hat Product Security, with CVSS base scores available via CVE references, potentially enabling privilege escalation. Administrators should apply the RHSA-2026:108619 update immediately to mitigate the critical security impact.",
@@ -123,6 +179,24 @@ export const news: NewsBrief[] = [
       "488f3fd9",
       "acronis-backup-plugin-zero-day-exploited-for-data-3ec2b0",
       "acronis-backup-plugin-zero-day-exploited-for-data-theft"
+    ]
+  },
+  {
+    "slug": "fake-unoplay-installer-disguises-irahook-rat-dc66a01c",
+    "title": "Fake UnoPlay Installer Disguises IRAHook RAT",
+    "summary": "A counterfeit UnoPlay installer for Windows embeds the IRAHook Java-based trojan, letting attackers harvest browser passwords and monitor machines. The malware harvests cookies and credentials, exploiting user trust in a familiar game title; no public exploit code is disclosed. Security teams should block the installer’s source, remove IRAHook binaries, and enforce application whitelisting or script-blocking policies to mitigate credential theft.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/irahook-malware-in-fake-unoplay-game/",
+    "publishedAt": "2026-12-04T07:39:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-unoplay-installer-disguises-irahook-rat",
+      "article-dc66a01c",
+      "dc66a01c",
+      "fake-unoplay-installer-disguises-irahook-rat-5c780f"
     ]
   },
   {
@@ -9455,83 +9529,6 @@ export const news: NewsBrief[] = [
       "article-cccc1c9e",
       "cccc1c9e",
       "isc-director-ullrich-to-step-down-end-2026-57dd81"
-    ]
-  },
-  {
-    "slug": "cisa-orders-federal-agencies-to-patch-hfs-servers-8198b44d",
-    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. The vulnerability is tracked as CVE-2026-61500.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-    "publishedAt": "2026-12-01T13:08:08.000Z",
-    "cves": [
-      "CVE-2026-61500"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-orders-federal-agencies-to-patch-hfs-servers",
-      "article-8198b44d",
-      "8198b44d",
-      "cisa-orders-federal-agencies-to-patch-hfs-servers-14630f",
-      "cisa-orders-federal-agencies-to-patch-hfs-servers-by-thursda"
-    ]
-  },
-  {
-    "slug": "hackers-trick-gta-vi-players-into-installing-fake-66bdb76e",
-    "title": "Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords and Crypto Data",
-    "summary": "A fake Grand Theft Auto VI streaming app is targeting Windows users looking for a way to play Rockstar Games’ title on a PC. The app, marketed as GTA6Cloud, claims to stream the game from an Xbox or PlayStation console.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-trick-gta-vi-players/",
-    "publishedAt": "2026-12-01T13:07:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-trick-gta-vi-players-into-installing-fake",
-      "article-66bdb76e",
-      "66bdb76e",
-      "hackers-trick-gta-vi-players-into-installing-fake-3e4d3f",
-      "hackers-trick-gta-vi-players-into-installing-fake-game-app-t"
-    ]
-  },
-  {
-    "slug": "wiz-green-agent-ga-enables-rapid-risk-remediation-ef1fe53a",
-    "title": "Wiz Green Agent GA Enables Rapid Risk Remediation",
-    "summary": "Wiz announced the general availability of Green Agent, an autonomous tool that accelerates the remediation cycle from detection to verified fix. The agent reduces the time to remediate vulnerabilities by automating investigation, patching, and validation, allowing teams to maintain continuous security posture. Users should deploy Green Agent within their infrastructure and configure desired autonomy levels to achieve rapid, verified fixes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-green-agent-generally-available",
-    "publishedAt": "2026-12-01T13:00:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-green-agent-ga-enables-rapid-risk-remediation",
-      "article-ef1fe53a",
-      "ef1fe53a",
-      "wiz-green-agent-ga-enables-rapid-risk-remediation-49c878"
-    ]
-  },
-  {
-    "slug": "anthropic-ai-finds-potential-weakness-in-post-quan-3b6316cf",
-    "title": "Anthropic AI Finds Potential Weakness in Post-Quantum Encryption",
-    "summary": "Anthropic researchers claim that an AI model discovered a potential weakness in post-quantum encryption schemes, raising questions about future-proof cryptography. The study suggests that certain lattice-based algorithms may be vulnerable to novel quantum-aware attacks, though the practical feasibility remains unverified. Security teams should monitor emerging research and assess the resilience of their post-quantum key management before widespread deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found",
-    "publishedAt": "2026-12-01T12:51:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-ai-finds-potential-weakness-in-post-quan",
-      "article-3b6316cf",
-      "3b6316cf",
-      "anthropic-ai-finds-potential-weakness-in-post-quan-193dc5",
-      "anthropic-ai-finds-potential-weakness-in-post-quantum-encryp"
     ]
   }
 ];
