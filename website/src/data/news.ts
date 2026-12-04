@@ -11,6 +11,65 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "exposing-a-vulnerable-keycloak-server-to-the-inter-26209877",
+    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+    "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23;x26;&#x23;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33576",
+    "publishedAt": "2026-12-04T17:26:31.000Z",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "exposing-a-vulnerable-keycloak-server-to-the-inter",
+      "article-26209877",
+      "26209877",
+      "exposing-a-vulnerable-keycloak-server-to-the-inter-57dd82",
+      "exposing-a-vulnerable-keycloak-server-to-the-internet-fri-de"
+    ]
+  },
+  {
+    "slug": "outages-reveal-vulnerability-of-authorized-network-87a31b0c",
+    "title": "Outages Reveal Vulnerability of Authorized Network Changes",
+    "summary": "A series of outages across FAA and Microsoft systems in November were caused by misconfigured authorized updates, exposing network fragility. The failures stemmed from improperly validated configuration changes that triggered cascading service disruptions, with no known public exploit but significant downtime for critical infrastructure. Both organizations have issued corrective patches and are reviewing change-management processes to prevent future incidents.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+    "publishedAt": "2026-12-04T16:25:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "outages-reveal-vulnerability-of-authorized-network",
+      "article-87a31b0c",
+      "87a31b0c",
+      "outages-reveal-vulnerability-of-authorized-network-5ff5d0",
+      "outages-reveal-vulnerability-of-authorized-network-changes"
+    ]
+  },
+  {
+    "slug": "hackers-target-russia-and-belarus-with-eagerbee-ba-943fccb7",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "publishedAt": "2026-12-04T16:16:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-target-russia-and-belarus-with-eagerbee-ba",
+      "article-943fccb7",
+      "943fccb7",
+      "hackers-target-russia-and-belarus-with-eagerbee-ba-29748f",
+      "hackers-target-russia-and-belarus-with-eagerbee-backdoor-fea"
+    ]
+  },
+  {
     "slug": "extortion-gang-sends-leaked-data-links-to-lifestan-a4ea2316",
     "title": "Extortion Gang Sends Leaked Data Links to LifeStance Patients",
     "summary": "A vendor breach exposed patient data, leading an extortion gang to email LifeStance patients a link to the leaked information. The phishing link could deliver malware or steal credentials, but no confirmed exploitation of LifeStance’s systems has been reported. LifeStance urges patients to avoid the link and monitor accounts while the vendor applies patches and notifies affected parties.",
@@ -1197,6 +1256,25 @@ export const news: NewsBrief[] = [
       "aeb59214",
       "product-showcase-avo-phone-security-checks-iphone-2afd30",
       "product-showcase-avo-phone-security-checks-iphone-settings-a"
+    ]
+  },
+  {
+    "slug": "falcon-exposure-management-adds-compensating-contr-d81dbe87",
+    "title": "Falcon Exposure Management Adds Compensating Control Awareness",
+    "summary": "CrowdStrike’s Falcon Exposure Management now includes compensating control awareness, enhancing risk assessment. The update lets users see when compensating controls are active, providing clearer risk visibility and aiding compliance audits. The feature is available in the latest Falcon Exposure Management release and can be enabled through the console’s settings panel.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
+    "publishedAt": "2026-12-04T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "falcon-exposure-management-adds-compensating-contr",
+      "article-d81dbe87",
+      "d81dbe87",
+      "falcon-exposure-management-adds-compensating-contr-795423",
+      "falcon-exposure-management-adds-compensating-control-awarene"
     ]
   },
   {
@@ -9482,79 +9560,6 @@ export const news: NewsBrief[] = [
       "573ae28d",
       "illinois-alabama-systems-down-after-cyber-incident-29d816",
       "illinois-alabama-systems-down-after-cyber-incidents"
-    ]
-  },
-  {
-    "slug": "usn-9347-1-xmedcon-vulnerability-e01a3d76",
-    "title": "USN-9347-1: XMedCon vulnerability",
-    "summary": "It was discovered that XMedCon incorrectly handled certain DICOM files, leading to an integer underflow. If a user or automated system were tricked into opening a specially crafted DICOM file, an attacker could possibly use this issue to cause XMedCon to crash, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9347-1",
-    "publishedAt": "2026-12-01T18:21:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9347-1-xmedcon-vulnerability",
-      "article-e01a3d76",
-      "e01a3d76",
-      "usn-9347-1-xmedcon-vulnerability-7e5d89"
-    ]
-  },
-  {
-    "slug": "fbi-warns-founders-of-new-crypto-theft-scam-018b0ce6",
-    "title": "FBI Warns Founders of New Crypto Theft Scam",
-    "summary": "FBI warns tech startup founders about a new crypto theft scam that exploits publicly available personal data to gain trust before arranging in-person meetings. The scheme relies on social engineering and credential harvesting, but no confirmed exploitation of software vulnerabilities has been reported. Founders should verify identities, use multi-factor authentication, and avoid sharing sensitive information before meeting.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-    "publishedAt": "2026-12-01T18:09:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-warns-founders-of-new-crypto-theft-scam",
-      "article-018b0ce6",
-      "018b0ce6",
-      "fbi-warns-founders-of-new-crypto-theft-scam-4bddae"
-    ]
-  },
-  {
-    "slug": "canada-export-system-breached-by-ai-attack-2cd18821",
-    "title": "Canada Export System Breached by AI Attack",
-    "summary": "Attackers exploited weaknesses in Canada’s New Export Controls Online (NEXCOL) system using AI-powered tools, breaching the platform and forcing a shutdown. The exploit leveraged undisclosed vulnerabilities that allowed unauthorized access to export permit data, though no exfiltration has been confirmed. The Canadian government has taken NEXCOL offline and is working to apply security fixes and restore service.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-    "publishedAt": "2026-12-01T18:07:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "canada-export-system-breached-by-ai-attack",
-      "article-2cd18821",
-      "2cd18821",
-      "canada-export-system-breached-by-ai-attack-3be787"
-    ]
-  },
-  {
-    "slug": "anthropic-criticized-over-rsa-2048-research-disclo-2c54a38a",
-    "title": "Anthropic Criticized Over RSA-2048 Research Disclosure",
-    "summary": "Anthropic faced backlash after its cryptography study sparked speculation that a frontier model could break RSA-2048 encryption. The claim, lacking peer review, raised concerns about the model’s ability to solve mathematical problems, yet no concrete vulnerability was shown. Anthropic clarified its methodology and urged the community to await formal validation before drawing conclusions, advising security teams to monitor future disclosures.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-    "publishedAt": "2026-12-01T17:50:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-criticized-over-rsa-2048-research-disclo",
-      "article-2c54a38a",
-      "2c54a38a",
-      "anthropic-criticized-over-rsa-2048-research-disclo-323f70",
-      "anthropic-criticized-over-rsa-2048-research-disclosure"
     ]
   }
 ];

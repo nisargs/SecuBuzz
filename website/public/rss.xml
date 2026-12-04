@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:44:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:44:04 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)</title>
+      <link>https://secubuzz.com/news/exposing-a-vulnerable-keycloak-server-to-the-inter-26209877</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/exposing-a-vulnerable-keycloak-server-to-the-inter-26209877</guid>
+      <description><![CDATA[About two weeks ago, the "Java4Shell" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23;x26;&#x23;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed.]]></description>
+      <pubDate>Fri, 04 Dec 2026 17:26:31 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33576">SANS Internet Storm Center</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Outages Reveal Vulnerability of Authorized Network Changes</title>
+      <link>https://secubuzz.com/news/outages-reveal-vulnerability-of-authorized-network-87a31b0c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/outages-reveal-vulnerability-of-authorized-network-87a31b0c</guid>
+      <description><![CDATA[A series of outages across FAA and Microsoft systems in November were caused by misconfigured authorized updates, exposing network fragility. The failures stemmed from improperly validated configuration changes that triggered cascading service disruptions, with no known public exploit but significant downtime for critical infrastructure. Both organizations have issued corrective patches and are reviewing change-management processes to prevent future incidents.]]></description>
+      <pubDate>Fri, 04 Dec 2026 16:25:19 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call">Dark Reading</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</title>
+      <link>https://secubuzz.com/news/hackers-target-russia-and-belarus-with-eagerbee-ba-943fccb7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-russia-and-belarus-with-eagerbee-ba-943fccb7</guid>
+      <description><![CDATA[Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky.]]></description>
+      <pubDate>Fri, 04 Dec 2026 16:16:11 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Extortion Gang Sends Leaked Data Links to LifeStance Patients</title>
       <link>https://secubuzz.com/news/extortion-gang-sends-leaked-data-links-to-lifestan-a4ea2316</link>
@@ -429,33 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 08:30:21 GMT</pubDate>
       <source url="https://cybersecuritynews.com/aws-detects-ai-agent/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database</title>
-      <link>https://secubuzz.com/news/woolworths-data-breach-exposes-customer-details-as-cc3b7368</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-data-breach-exposes-customer-details-as-cc3b7368</guid>
-      <description><![CDATA[Woolworths Group disclosed on December 4 that cybercriminals gained access to a database holding about 14 million Australian customer and loyalty program records. The supermarket operator told the Australian Securities Exchange that it was still assessing how many people were affected.]]></description>
-      <pubDate>Fri, 04 Dec 2026 08:27:16 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/woolworths-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical Kernel Update for RHEL 8.6</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5</guid>
-      <description><![CDATA[Red Hat issued a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities rated critical by Red Hat Product Security, with CVSS base scores available via CVE references, potentially enabling privilege escalation. Administrators should apply the RHSA-2026:108619 update immediately to mitigate the critical security impact.]]></description>
-      <pubDate>Fri, 04 Dec 2026 08:16:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:108619">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Acronis Backup Plugin Zero-Day Exploited for Data Theft</title>
-      <link>https://secubuzz.com/news/acronis-backup-plugin-zero-day-exploited-for-data-488f3fd9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-plugin-zero-day-exploited-for-data-488f3fd9</guid>
-      <description><![CDATA[Acronis Backup plugin suffered a zero-day improper authorization flaw exploited in attacks against backup deployments. The flaw, identified as CVE-2026-87887, allows attackers to bypass authentication and exfiltrate sensitive configuration and backup data, with a high severity rating. Acronis has released an update patching the vulnerability; administrators should apply the fix immediately to prevent data disclosure.]]></description>
-      <pubDate>Fri, 04 Dec 2026 08:02:45 GMT</pubDate>
-      <source url="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">SecurityWeek</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
