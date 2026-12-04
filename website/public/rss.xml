@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:45:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:46:55 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DoorDash Discloses Security Breach Involving AI-Driven Intrusion Tools</title>
+      <link>https://secubuzz.com/news/doordash-discloses-security-breach-involving-ai-dr-13367928</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doordash-discloses-security-breach-involving-ai-dr-13367928</guid>
+      <description><![CDATA[Food delivery platform DoorDash disclosed a security breach after unauthorized threat actors breached internal systems and accessed customer data. Attackers utilized automated artificial intelligence tools during November to gain unauthorized access to corporate environments and compromise user information. The company has initiated incident response procedures while investigating the scope of the unauthorized data access across its international infrastructure.]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:35:54 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Veeam Patches Critical Remote Code Execution Vulnerabilities in Software</title>
+      <link>https://secubuzz.com/news/veeam-patches-critical-remote-code-execution-vulne-19bfe347</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/veeam-patches-critical-remote-code-execution-vulne-19bfe347</guid>
+      <description><![CDATA[Veeam has disclosed critical vulnerabilities affecting Veeam Backup and Replication that could allow remote attackers to gain full administrator access. Detailed in security advisory KB4948, the underlying flaws enable arbitrary code execution on backup servers and unauthorized exposure of saved credentials across enterprise environments. Administrators must upgrade affected backup infrastructure to version 13.1.]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:02:18 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>F5 Acquires Zenity for $700M AI Security</title>
+      <link>https://secubuzz.com/news/f5-acquires-zenity-for-700m-ai-security-994c788f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/f5-acquires-zenity-for-700m-ai-security-994c788f</guid>
+      <description><![CDATA[F5 announced the acquisition of Zenity for $700 million, marking its third AI security purchase in 15 months after acquiring CalypsoAI for $180 million and SurePath AI for $50 million. The deal expands F5's portfolio in AI agent security, positioning it to offer threat detection and response solutions. No immediate technical remediation is required; the acquisition is a strategic investment.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:54:17 GMT</pubDate>
+      <source url="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">SecurityWeek</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Woolworths Breach Exposes 14 Million Australian Customers</title>
       <link>https://secubuzz.com/news/woolworths-breach-exposes-14-million-australian-cu-d2abb65f</link>
@@ -38,7 +65,7 @@
       <title>Acronis Backup Vulnerability CVE-2026-87887 Exploited in Wild, Remote Code Execution Possible</title>
       <link>https://secubuzz.com/news/acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453</link>
       <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453</guid>
-      <description><![CDATA[Acronis Backup’s cPanel, WHM, and Plesk extensions were compromised by CVE-2026-87887, allowing attackers to execute arbitrary code on affected servers. The flaw permits remote code execution through malformed backup requests, exposing systems to high risk and enabling unauthorized data access. Acronis released patches; security teams must apply them immediately, verify backup integrity, and monitor logs for anomalous activity.]]></description>
+      <description><![CDATA[Acronis Backup’s cPanel, WHM, and Plesk extensions were compromised by CVE-2026-87887, exposing servers to remote code execution. The flaw allows attackers to send malformed backup requests that trigger arbitrary code, enabling unauthorized data access and system control. Acronis released patches; security teams must apply them immediately, verify backup integrity, and monitor logs for anomalous activity.]]></description>
       <pubDate>Fri, 04 Dec 2026 07:37:14 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/">BleepingComputer</source>
       <category>CVE</category>
@@ -60,6 +87,24 @@
       <pubDate>Fri, 04 Dec 2026 07:26:58 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Top 10 Cybersecurity Training Platforms Ranked 2026</title>
+      <link>https://secubuzz.com/news/top-10-cybersecurity-training-platforms-ranked-202-78cfe27f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-10-cybersecurity-training-platforms-ranked-202-78cfe27f</guid>
+      <description><![CDATA[The ranking evaluates eleven cybersecurity training and certification platforms for 2026, scoring them on instructional depth, credential recognition, hands-on realism, and value. SANS/GIAC leads the list, followed by (ISC)2 and Offensive Security, reflecting their strong industry reputation and comprehensive learning paths. The assessment helps organizations choose platforms that align with skill development and certification goals.]]></description>
+      <pubDate>Fri, 04 Dec 2026 07:13:59 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-cybersecurity-training-certification/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Top 10 vCISO Consulting Firms Ranked 2026</title>
+      <link>https://secubuzz.com/news/top-10-vciso-consulting-firms-ranked-2026-e7929679</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-10-vciso-consulting-firms-ranked-2026-e7929679</guid>
+      <description><![CDATA[The article ranks the top ten vCISO and cybersecurity consulting firms for 2026, highlighting the growing demand for outsourced CISO-level strategy before committing to hires. Firms range from Big Four transformation practices to boutique vCISO services, differentiated by the depth of personnel offered. The ranking provides organizations with a benchmark for selecting advisory partners based on scope and specialization.]]></description>
+      <pubDate>Fri, 04 Dec 2026 07:10:46 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-vciso-consulting/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>UK Bans Public Sector from Paying Ransomware</title>
@@ -150,6 +195,15 @@
       <pubDate>Fri, 04 Dec 2026 04:22:48 GMT</pubDate>
       <source url="https://cybersecuritynews.com/openvpn-server-crash-vulnerability/">Cyber Security News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ISC Stormcast Released for December 4, 2026</title>
+      <link>https://secubuzz.com/news/isc-stormcast-released-for-december-4-2026-3a274970</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-released-for-december-4-2026-3a274970</guid>
+      <description><![CDATA[The SANS Internet Storm Center released its Friday stormcast for December 4, 2026, providing a daily briefing on emerging threats and trends. The broadcast is distributed under a Creative Commons Attribution-Noncommercial 3.0 United States license, allowing free sharing with attribution. No technical vulnerabilities or incidents are reported in this release.]]></description>
+      <pubDate>Fri, 04 Dec 2026 02:30:12 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33574">SANS Internet Storm Center</source>
+      <category>General</category>
     </item>
     <item>
       <title>DoorDash Breach via AI-Powered Attack</title>
@@ -402,60 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 20:47:30 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9476-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>TeamViewer Affected by Multiple Vulnerabilities Across Versions</title>
-      <link>https://secubuzz.com/news/teamviewer-affected-by-multiple-vulnerabilities-ac-be1cd998</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-affected-by-multiple-vulnerabilities-ac-be1cd998</guid>
-      <description><![CDATA[TeamViewer disclosed vulnerabilities in Full Client, Full Host, Portable, and ITbrain_Backup_Service across Windows, Linux, macOS, and older Windows 7/8 versions. Affected releases precede 15.84 for most products and 26.11.1 for ITbrain_Backup_Service, potentially enabling remote code execution or privilege escalation. Apply the latest TeamViewer updates or upgrade to supported versions to mitigate the risks.]]></description>
-      <pubDate>Thu, 03 Dec 2026 20:20:50 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Meta Fails to Block Scam Ads on Instagram, Facebook</title>
-      <link>https://secubuzz.com/news/meta-fails-to-block-scam-ads-on-instagram-facebook-03530a6b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/meta-fails-to-block-scam-ads-on-instagram-facebook-03530a6b</guid>
-      <description><![CDATA[European regulators determined that Meta repeatedly failed to shield Instagram and Facebook users from scam advertisements. The assessment indicates that Meta’s ad moderation policies and automated detection systems were insufficient, allowing deceptive campaigns to reach millions of users. Meta has pledged to enhance ad verification and improve user reporting tools, but no immediate remediation steps are publicly disclosed.]]></description>
-      <pubDate>Thu, 03 Dec 2026 20:18:00 GMT</pubDate>
-      <source url="https://therecord.media/ec-says-meta-likely-broke-law-scam-ads">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fortra security advisory (AV26-1228)</title>
-      <link>https://secubuzz.com/news/fortra-security-advisory-av26-1228-4c005442</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortra-security-advisory-av26-1228-4c005442</guid>
-      <description><![CDATA[Serial number: AV26-1228 Date: December 3, 2026 As of December 2, 2026, Fortra is affected by a vulnerability in the following product: GoAnywhere MFT Prior to 7.10.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
-      <pubDate>Thu, 03 Dec 2026 20:09:41 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Wiz Releases Tooling for Post-Quantum Cryptography Migration</title>
-      <link>https://secubuzz.com/news/wiz-releases-tooling-for-post-quantum-cryptography-40b52e4d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-releases-tooling-for-post-quantum-cryptography-40b52e4d</guid>
-      <description><![CDATA[Wiz released Wiz for PQC Readiness to assist organizations with post-quantum cryptography migration strategies across cloud environments. The solution provides continuous Cryptographic Bill of Materials inventory capabilities alongside Security Graph risk prioritization to identify vulnerable cryptographic assets. Security teams can implement automated guardrails to enforce post-quantum migration standards across enterprise infrastructure.]]></description>
-      <pubDate>Thu, 03 Dec 2026 20:09:17 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Linux Kernel Flaw Enables Firewall Rule Bypass via IPv6</title>
-      <link>https://secubuzz.com/news/linux-kernel-flaw-enables-firewall-rule-bypass-via-5e5743ea</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-flaw-enables-firewall-rule-bypass-via-5e5743ea</guid>
-      <description><![CDATA[A 21-year-old Linux kernel flaw lets remote attackers bypass firewall rules via crafted IPv6 packets. The flaw exploits kernel IPv6 packet handling, enabling unauthenticated attackers to circumvent network filtering, though no public exploit exists. Linux distributions have issued kernel updates; administrators should apply the latest patches or upgrade to supported kernels.]]></description>
-      <pubDate>Thu, 03 Dec 2026 19:21:39 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Agentic Defense: Practical Guardrails and Deception Tactics</title>
-      <link>https://secubuzz.com/news/agentic-defense-practical-guardrails-and-deception-d22f3140</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/agentic-defense-practical-guardrails-and-deception-d22f3140</guid>
-      <description><![CDATA[Cisco Talos authors Hazel and Nick Biasini illustrate how to apply agentic defense principles to strengthen security posture. They identify practical guardrails and deception tactics that can be integrated into existing workflows to reduce attack surface and improve detection. Security teams should adopt these strategies as part of a layered defense, ensuring continuous monitoring and user education.]]></description>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 GMT</pubDate>
-      <source url="https://blog.talosintelligence.com/the-good-chocolate/">Cisco Talos</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "doordash-discloses-security-breach-involving-ai-dr-13367928",
+    "title": "DoorDash Discloses Security Breach Involving AI-Driven Intrusion Tools",
+    "summary": "Food delivery platform DoorDash disclosed a security breach after unauthorized threat actors breached internal systems and accessed customer data. Attackers utilized automated artificial intelligence tools during November to gain unauthorized access to corporate environments and compromise user information. The company has initiated incident response procedures while investigating the scope of the unauthorized data access across its international infrastructure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+    "publishedAt": "2026-12-04T09:35:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doordash-discloses-security-breach-involving-ai-dr",
+      "article-13367928",
+      "13367928",
+      "doordash-discloses-security-breach-involving-ai-dr-6bf744",
+      "doordash-discloses-security-breach-involving-ai-driven-intru"
+    ]
+  },
+  {
+    "slug": "veeam-patches-critical-remote-code-execution-vulne-19bfe347",
+    "title": "Veeam Patches Critical Remote Code Execution Vulnerabilities in Software",
+    "summary": "Veeam has disclosed critical vulnerabilities affecting Veeam Backup and Replication that could allow remote attackers to gain full administrator access. Detailed in security advisory KB4948, the underlying flaws enable arbitrary code execution on backup servers and unauthorized exposure of saved credentials across enterprise environments. Administrators must upgrade affected backup infrastructure to version 13.1.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/",
+    "publishedAt": "2026-12-04T09:02:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "veeam-patches-critical-remote-code-execution-vulne",
+      "article-19bfe347",
+      "19bfe347",
+      "veeam-patches-critical-remote-code-execution-vulne-4fe688",
+      "veeam-patches-critical-remote-code-execution-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "f5-acquires-zenity-for-700m-ai-security-994c788f",
+    "title": "F5 Acquires Zenity for $700M AI Security",
+    "summary": "F5 announced the acquisition of Zenity for $700 million, marking its third AI security purchase in 15 months after acquiring CalypsoAI for $180 million and SurePath AI for $50 million. The deal expands F5's portfolio in AI agent security, positioning it to offer threat detection and response solutions. No immediate technical remediation is required; the acquisition is a strategic investment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+    "publishedAt": "2026-12-04T08:54:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "f5-acquires-zenity-for-700m-ai-security",
+      "article-994c788f",
+      "994c788f",
+      "f5-acquires-zenity-for-700m-ai-security-1884c4"
+    ]
+  },
+  {
     "slug": "woolworths-breach-exposes-14-million-australian-cu-d2abb65f",
     "title": "Woolworths Breach Exposes 14 Million Australian Customers",
     "summary": "Woolworths Group disclosed a data breach that exposed personal information of 14 million Australians. Attackers accessed a customer database containing names, addresses, phone numbers, and payment details, potentially enabling identity theft and fraud. The company notified affected customers, offered credit monitoring services, and is investigating the breach source while tightening security controls.",
@@ -72,7 +128,7 @@ export const news: NewsBrief[] = [
   {
     "slug": "acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453",
     "title": "Acronis Backup Vulnerability CVE-2026-87887 Exploited in Wild, Remote Code Execution Possible",
-    "summary": "Acronis Backup’s cPanel, WHM, and Plesk extensions were compromised by CVE-2026-87887, allowing attackers to execute arbitrary code on affected servers. The flaw permits remote code execution through malformed backup requests, exposing systems to high risk and enabling unauthorized data access. Acronis released patches; security teams must apply them immediately, verify backup integrity, and monitor logs for anomalous activity.",
+    "summary": "Acronis Backup’s cPanel, WHM, and Plesk extensions were compromised by CVE-2026-87887, exposing servers to remote code execution. The flaw allows attackers to send malformed backup requests that trigger arbitrary code, enabling unauthorized data access and system control. Acronis released patches; security teams must apply them immediately, verify backup integrity, and monitor logs for anomalous activity.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -85,6 +141,10 @@ export const news: NewsBrief[] = [
       {
         "source": "The Hacker News",
         "sourceUrl": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      },
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-acronis-backup-flaw/"
       }
     ],
     "aliases": [
@@ -132,6 +192,43 @@ export const news: NewsBrief[] = [
       "1340b9d9",
       "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-14b58c",
       "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbox-access-e"
+    ]
+  },
+  {
+    "slug": "top-10-cybersecurity-training-platforms-ranked-202-78cfe27f",
+    "title": "Top 10 Cybersecurity Training Platforms Ranked 2026",
+    "summary": "The ranking evaluates eleven cybersecurity training and certification platforms for 2026, scoring them on instructional depth, credential recognition, hands-on realism, and value. SANS/GIAC leads the list, followed by (ISC)2 and Offensive Security, reflecting their strong industry reputation and comprehensive learning paths. The assessment helps organizations choose platforms that align with skill development and certification goals.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-cybersecurity-training-certification/",
+    "publishedAt": "2026-12-04T07:13:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-cybersecurity-training-platforms-ranked-202",
+      "article-78cfe27f",
+      "78cfe27f",
+      "top-10-cybersecurity-training-platforms-ranked-202-6d856e",
+      "top-10-cybersecurity-training-platforms-ranked-2026"
+    ]
+  },
+  {
+    "slug": "top-10-vciso-consulting-firms-ranked-2026-e7929679",
+    "title": "Top 10 vCISO Consulting Firms Ranked 2026",
+    "summary": "The article ranks the top ten vCISO and cybersecurity consulting firms for 2026, highlighting the growing demand for outsourced CISO-level strategy before committing to hires. Firms range from Big Four transformation practices to boutique vCISO services, differentiated by the depth of personnel offered. The ranking provides organizations with a benchmark for selecting advisory partners based on scope and specialization.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-vciso-consulting/",
+    "publishedAt": "2026-12-04T07:10:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-vciso-consulting-firms-ranked-2026",
+      "article-e7929679",
+      "e7929679",
+      "top-10-vciso-consulting-firms-ranked-2026-79459d"
     ]
   },
   {
@@ -317,6 +414,24 @@ export const news: NewsBrief[] = [
       "6746c591",
       "three-openvpn-flaws-let-attackers-crash-vpn-server-4d75e2",
       "three-openvpn-flaws-let-attackers-crash-vpn-servers-and-gain"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-released-for-december-4-2026-3a274970",
+    "title": "ISC Stormcast Released for December 4, 2026",
+    "summary": "The SANS Internet Storm Center released its Friday stormcast for December 4, 2026, providing a daily briefing on emerging threats and trends. The broadcast is distributed under a Creative Commons Attribution-Noncommercial 3.0 United States license, allowing free sharing with attribution. No technical vulnerabilities or incidents are reported in this release.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33574",
+    "publishedAt": "2026-12-04T02:30:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-released-for-december-4-2026",
+      "article-3a274970",
+      "3a274970",
+      "isc-stormcast-released-for-december-4-2026-57dd82"
     ]
   },
   {
@@ -9417,120 +9532,6 @@ export const news: NewsBrief[] = [
       "3b6316cf",
       "anthropic-ai-finds-potential-weakness-in-post-quan-193dc5",
       "anthropic-ai-finds-potential-weakness-in-post-quantum-encryp"
-    ]
-  },
-  {
-    "slug": "usn-9300-1-networkmanager-l2tp-vulnerabilities-ea4c8f90",
-    "title": "USN-9300-1: NetworkManager-l2tp vulnerabilities",
-    "summary": "A local attacker could possibly use this issue to escalate privileges. (CVE-2026-19624) It was discovered that NetworkManager-l2tp did not properly escape the VPN username written to the pppd options file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-75131) It was discovered that NetworkManager-l2tp did not properly validate the MRU and MTU values written to the pppd options file.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9300-1",
-    "publishedAt": "2026-12-01T12:50:36.000Z",
-    "cves": [
-      "CVE-2026-19624",
-      "CVE-2026-75131",
-      "CVE-2026-93337"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9300-1-networkmanager-l2tp-vulnerabilities",
-      "article-ea4c8f90",
-      "ea4c8f90",
-      "usn-9300-1-networkmanager-l2tp-vulnerabilities-7e5f75"
-    ]
-  },
-  {
-    "slug": "spreadsheet-xlsx-vulnerability-enables-arbitrary-c-2873e181",
-    "title": "Spreadsheet::XLSX Vulnerability Enables Arbitrary Code Execution",
-    "summary": "Spreadsheet::XLSX parses number format expressions as Perl code, allowing malicious payloads in XLSX files. Opening a crafted workbook can trigger arbitrary code execution, posing a high-risk RCE vector without authentication, especially in enterprise environments. Apply the latest module update or vendor patch and avoid unknown XLSX files until remediation is confirmed.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9299-1",
-    "publishedAt": "2026-12-01T12:49:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "spreadsheet-xlsx-vulnerability-enables-arbitrary-c",
-      "article-2873e181",
-      "2873e181",
-      "spreadsheet-xlsx-vulnerability-enables-arbitrary-c-7e6953",
-      "spreadsheet-xlsx-vulnerability-enables-arbitrary-code-execut"
-    ]
-  },
-  {
-    "slug": "hypersql-sql-injection-enables-arbitrary-code-exec-f7dabc68",
-    "title": "HyperSQL SQL Injection Enables Arbitrary Code Execution",
-    "summary": "HyperSQL permits SQL statements to invoke any static Java class method on the classpath, enabling arbitrary code execution with untrusted input. The permissive default allows any method call, exposing the database to SQL injection or logic attacks that could compromise the host. Red Hat recommends installing the patched HyperSQL, which limits callable methods to java.lang.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9298-1",
-    "publishedAt": "2026-12-01T12:49:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hypersql-sql-injection-enables-arbitrary-code-exec",
-      "article-f7dabc68",
-      "f7dabc68",
-      "hypersql-sql-injection-enables-arbitrary-code-exec-7e6957",
-      "hypersql-sql-injection-enables-arbitrary-code-execution"
-    ]
-  },
-  {
-    "slug": "usn-9297-1-gorilla-csrf-vulnerability-e4da260d",
-    "title": "USN-9297-1: Gorilla CSRF vulnerability",
-    "summary": "It was discovered that Gorilla CSRF did not properly validate the Origin and Referer headers of cross-origin requests. After this update, Gorilla CSRF treats all requests as HTTPS requests unless the application marks them as plaintext HTTP requests.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9297-1",
-    "publishedAt": "2026-12-01T12:48:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9297-1-gorilla-csrf-vulnerability",
-      "article-e4da260d",
-      "e4da260d",
-      "usn-9297-1-gorilla-csrf-vulnerability-7e695b"
-    ]
-  },
-  {
-    "slug": "usn-9296-1-geographiclib-vulnerability-44635838",
-    "title": "USN-9296-1: GeographicLib vulnerability",
-    "summary": "It was discovered that GeographicLib incorrectly handled parsing certain angles in degrees, minutes, and seconds format, leading to a buffer overflow. An attacker could possibly use this issue to cause GeographicLib to crash, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9296-1",
-    "publishedAt": "2026-12-01T12:48:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9296-1-geographiclib-vulnerability",
-      "article-44635838",
-      "44635838",
-      "usn-9296-1-geographiclib-vulnerability-7e695e"
-    ]
-  },
-  {
-    "slug": "usn-9295-1-apache-commons-vfs-vulnerability-a42cbeff",
-    "title": "USN-9295-1: Apache Commons VFS vulnerability",
-    "summary": "Arnout Engelen discovered that Apache Commons VFS incorrectly handled encoded parent directory references in paths when resolving files within a base directory. An attacker could possibly use this issue to access files outside of the intended directory.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9295-1",
-    "publishedAt": "2026-12-01T12:47:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9295-1-apache-commons-vfs-vulnerability",
-      "article-a42cbeff",
-      "a42cbeff",
-      "usn-9295-1-apache-commons-vfs-vulnerability-7e6962"
     ]
   }
 ];
