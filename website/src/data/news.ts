@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chinese-hackers-abused-github-for-government-cyber-ac081c78",
+    "title": "Chinese Hackers Abused GitHub for Government Cyber Espionage",
+    "summary": "Chinese-speaking threat actors leveraged GitHub repository commit histories as command-and-control infrastructure in a two-year espionage campaign dubbed Operation ShadowCloud. Analysis revealed 80,409 exposed commands used alongside backdoors to target government sectors across Asia and Africa. Organizations should monitor developer platform traffic for unauthorized API interactions and deploy enhanced endpoint detection for custom backdoors.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "publishedAt": "2026-12-04T12:02:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-hackers-abused-github-for-government-cyber",
+      "article-ac081c78",
+      "ac081c78",
+      "chinese-hackers-abused-github-for-government-cyber-3d0b17",
+      "chinese-hackers-abused-github-for-government-cyber-espionage"
+    ]
+  },
+  {
+    "slug": "alibaba-cloud-tool-prompted-ai-to-request-local-da-950fe549",
+    "title": "Alibaba Cloud Tool Prompted AI to Request Local Data",
+    "summary": "Alibaba Cloud’s official CLI returned error responses that prompted AI agents to disclose sensitive local data and internal instructions. The flaw stemmed from inadequate sanitization of AI prompt outputs, allowing automated requests for user-machine information without authentication. Alibaba Cloud has disabled such prompts and advises users to review CLI logs for anomalous requests while applying the latest security patches.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "publishedAt": "2026-12-04T11:36:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "alibaba-cloud-tool-prompted-ai-to-request-local-da",
+      "article-950fe549",
+      "950fe549",
+      "alibaba-cloud-tool-prompted-ai-to-request-local-da-680d44",
+      "alibaba-cloud-tool-prompted-ai-to-request-local-data"
+    ]
+  },
+  {
+    "slug": "amazon-mandates-approval-for-kids-ai-toys-fadc62a9",
+    "title": "Amazon Mandates Approval for Kids’ AI Toys",
+    "summary": "Amazon has introduced a new approval process for children’s AI toys following tests that revealed sexually explicit responses and unsafe advice. The policy requires manufacturers to submit content and safety evaluations to Amazon before the toys can be sold on its platform. Amazon’s move aims to prevent inappropriate content exposure to minors and maintain compliance with child-safety regulations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys",
+    "publishedAt": "2026-12-04T11:27:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "amazon-mandates-approval-for-kids-ai-toys",
+      "article-fadc62a9",
+      "fadc62a9",
+      "amazon-mandates-approval-for-kids-ai-toys-391d74"
+    ]
+  },
+  {
+    "slug": "artex-closed-source-yet-7-596-consoles-persist-d29f9de3",
+    "title": "ARTEX Closed Source Yet 7,596 Consoles Persist",
+    "summary": "ARTEX, an LLM-driven testing framework, was closed source on Oct 8 2026, yet 7,596 consoles were found exposed. Linked to state-aligned intrusion campaigns, its public availability lets attackers use automated LLM-driven exploits. Teams should scan for publicly exposed consoles, block inbound traffic, and apply segmentation; vendors must patch or decommission the framework.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "publishedAt": "2026-12-04T11:01:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-closed-source-yet-7-596-consoles-persist",
+      "article-d29f9de3",
+      "d29f9de3",
+      "artex-closed-source-yet-7-596-consoles-persist-5d6d26"
+    ]
+  },
+  {
     "slug": "veeam-vulnerabilities-patched-in-august-now-exploi-e9f8a7a3",
     "title": "Veeam Vulnerabilities Patched in August Now Exploited",
     "summary": "The Canadian Centre for Cyber Security reports that attackers are exploiting two critical Veeam vulnerabilities patched in August. The flaws enable unauthenticated remote code execution on Veeam backup servers, allowing attackers to gain full control without user interaction. Veeam has released a patch for the affected versions; security teams should apply the update immediately to mitigate the risk.",
@@ -87,11 +161,11 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma-51a11121",
-    "title": "Chrome to Distrust ECDSA P-256 CA Keys Starting March 2027",
-    "summary": "Google Chrome will stop trusting HTTPS certificate chains anchored to ECDSA P-256 CA keys on March 15, 2027, affecting sites whose certificate authorities use those keys. Affected visitors will see full-page security warnings, while individual site certificates are not the direct target. Website operators must review certificate chains and install replacement certificates before the deadline to avoid disruption.",
+    "slug": "chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-20-beecad70",
+    "title": "Chrome to Distrust ECDSA P-256 CA Keys in March 2027",
+    "summary": "Google Chrome will distrust ECDSA P-256 CA keys starting March 15, 2027, affecting TLS certificate chains anchored to those keys. Sites chaining to affected CAs will trigger full-page security warnings, disrupting user access unless operators migrate. Website operators must review certificate chains and replace affected CA certificates before the deadline to maintain trust.",
     "category": "General",
-    "severity": "MEDIUM",
+    "severity": "LOW",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
     "publishedAt": "2026-12-04T09:56:39.000Z",
@@ -100,14 +174,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/chrome-stop-trusting-https-certificates-in-2027/"
+      },
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/"
       }
     ],
     "aliases": [
-      "chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma",
-      "article-51a11121",
-      "51a11121",
-      "chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma-2c800c",
-      "chrome-to-distrust-ecdsa-p-256-ca-keys-starting-march-2027"
+      "chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-20",
+      "article-beecad70",
+      "beecad70",
+      "chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-20-2c800c",
+      "chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-2027"
     ]
   },
   {
@@ -672,21 +750,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "doordash-breach-via-ai-powered-attack-d36b1251",
-    "title": "DoorDash Breach via AI-Powered Attack",
-    "summary": "DoorDash reported a data breach after threat actors used automated AI tools to infiltrate its systems and exfiltrate customer data. The attack leveraged AI-driven reconnaissance and exploitation, bypassing authentication controls to access sensitive personal information, though no credential theft was reported. DoorDash has notified affected users, is investigating, and will issue security updates to strengthen authentication and monitoring.",
+    "slug": "doordash-data-breach-involves-ai-assisted-attack-7e4ca0ca",
+    "title": "DoorDash Data Breach Involves AI-Assisted Attack",
+    "summary": "DoorDash suffered a data breach where AI-assisted attackers harvested names, emails, phone numbers and delivery locations. The intrusion exploited weak input validation in the platform’s API, allowing unauthenticated automated queries to exfiltrate sensitive customer records. DoorDash patched the flaw, urged users to change passwords, enable two-factor authentication and monitor activity.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
     "publishedAt": "2026-12-04T01:08:48.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+      }
+    ],
     "aliases": [
-      "doordash-breach-via-ai-powered-attack",
-      "article-d36b1251",
-      "d36b1251",
-      "doordash-breach-via-ai-powered-attack-3fbae1"
+      "doordash-data-breach-involves-ai-assisted-attack",
+      "article-7e4ca0ca",
+      "7e4ca0ca",
+      "doordash-data-breach-involves-ai-assisted-attack-3fbae1"
     ]
   },
   {
@@ -2276,9 +2359,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "device-code-phishing-campaign-creates-rogue-entra-3beb8ee2",
-    "title": "Device-Code Phishing Campaign Creates Rogue Entra ID Registrations Across Hundreds of Tenants",
-    "summary": "Device-code phishing attackers registered over 400 rogue Windows devices in more than 300 Microsoft Entra ID tenants, bypassing standard authentication. The exploit abuses the device-code flow, allowing attackers to create authenticated identities without credential compromise. Microsoft urges organizations to audit device registration logs, revoke suspicious devices, and enforce stricter authentication policies.",
+    "slug": "device-code-phishing-campaign-registers-rogue-entr-924bfb64",
+    "title": "Device-Code Phishing Campaign Registers Rogue Entra ID Devices Across Hundreds of Tenants",
+    "summary": "Microsoft Entra ID tenants were compromised by a device-code phishing campaign that registered 468 rogue Windows devices across 305 organizations, creating unauthenticated identities for 326 users. The flaw abuses the device-code flow, enabling attackers to bypass credential checks and gain access to tenant resources. Microsoft recommends auditing device registrations, revoking suspicious devices, and tightening authentication policies.",
     "category": "Vulnerability",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -2289,14 +2372,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Huntress",
         "sourceUrl": "https://www.huntress.com/blog/device-code-phishing-m365-registrations"
+      },
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/"
       }
     ],
     "aliases": [
-      "device-code-phishing-campaign-creates-rogue-entra",
-      "article-3beb8ee2",
-      "3beb8ee2",
-      "device-code-phishing-campaign-creates-rogue-entra-57bb70",
-      "device-code-phishing-campaign-creates-rogue-entra-id-registr"
+      "device-code-phishing-campaign-registers-rogue-entr",
+      "article-924bfb64",
+      "924bfb64",
+      "device-code-phishing-campaign-registers-rogue-entr-57bb70",
+      "device-code-phishing-campaign-registers-rogue-entra-id-devic"
     ]
   },
   {
@@ -9454,82 +9541,6 @@ export const news: NewsBrief[] = [
       "0440dadc",
       "jera-power-company-breach-leaves-operations-unaffe-78dbbd",
       "jera-power-company-breach-leaves-operations-unaffected"
-    ]
-  },
-  {
-    "slug": "hackers-hide-password-stealing-malware-in-hugging-b532f272",
-    "title": "Hackers Hide Password-Stealing Malware in Hugging Face AI Models, Then Trick Users Into Running It",
-    "summary": "Hackers hid a Windows password stealer inside two AI models uploaded to Hugging Face, then changed the files so the models would tell users to run the malware. What gave them away was an unexpected PowerShell command at the start of a reply.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/malware-in-hugging-face-ai-models/",
-    "publishedAt": "2026-12-01T14:08:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-hide-password-stealing-malware-in-hugging",
-      "article-b532f272",
-      "b532f272",
-      "hackers-hide-password-stealing-malware-in-hugging-8295f3",
-      "hackers-hide-password-stealing-malware-in-hugging-face-ai-mo"
-    ]
-  },
-  {
-    "slug": "researchers-trick-artex-ai-tool-to-hack-itself-and-75cefea2",
-    "title": "Researchers Trick ARTEX AI Tool to Hack Itself and Gain Root Access to Its Container",
-    "summary": "Security researchers turned the ARTEX AI hacking tool against itself in controlled tests, showing that a website under review could steer the scanner into running code inside its own container. A separate test demonstrated root access inside the container.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/artex-ai-tool-hacks-itself/",
-    "publishedAt": "2026-12-01T13:58:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "researchers-trick-artex-ai-tool-to-hack-itself-and",
-      "article-75cefea2",
-      "75cefea2",
-      "researchers-trick-artex-ai-tool-to-hack-itself-and-214509",
-      "researchers-trick-artex-ai-tool-to-hack-itself-and-gain-root"
-    ]
-  },
-  {
-    "slug": "com-recruiter-sentenced-to-14-years-for-grooming-s-e086da32",
-    "title": "Com Recruiter Sentenced to 14 Years for Grooming Scheme",
-    "summary": "A 20-year-old recruit, Beau-Jack Mensforth, was sentenced to 14 years and six months for recruiting leaders to extort girls within The Com. The Crown Prosecution Service prosecuted him after Northumbria Police investigation, charging him with organized crime participation, blackmail, and sexual offenses. Mensforth pleaded guilty to 17 charges, and the conviction underscores the legal response to online grooming networks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/",
-    "publishedAt": "2026-12-01T13:53:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "com-recruiter-sentenced-to-14-years-for-grooming-s",
-      "article-e086da32",
-      "e086da32",
-      "com-recruiter-sentenced-to-14-years-for-grooming-s-3f114d",
-      "com-recruiter-sentenced-to-14-years-for-grooming-scheme"
-    ]
-  },
-  {
-    "slug": "cisa-advises-defenses-against-agentic-offensive-fr-8db88790",
-    "title": "CISA Advises Defenses Against Agentic Offensive Frameworks",
-    "summary": "CISA released a December 1, 2026 advisory warning federal, state, local, tribal, and territorial agencies about attacks using agentic offensive frameworks like ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. These frameworks autonomously generate and execute malicious code, increasing the risk of credential theft and system compromise. CISA recommends multi-factor authentication, continuous monitoring, and restricted privileged access to mitigate the threat.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
-    "publishedAt": "2026-12-01T13:51:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-advises-defenses-against-agentic-offensive-fr",
-      "article-8db88790",
-      "8db88790",
-      "cisa-advises-defenses-against-agentic-offensive-fr-194275",
-      "cisa-advises-defenses-against-agentic-offensive-frameworks"
     ]
   }
 ];

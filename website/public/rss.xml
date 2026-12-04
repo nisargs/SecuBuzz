@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:47:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:45:33 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chinese Hackers Abused GitHub for Government Cyber Espionage</title>
+      <link>https://secubuzz.com/news/chinese-hackers-abused-github-for-government-cyber-ac081c78</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-hackers-abused-github-for-government-cyber-ac081c78</guid>
+      <description><![CDATA[Chinese-speaking threat actors leveraged GitHub repository commit histories as command-and-control infrastructure in a two-year espionage campaign dubbed Operation ShadowCloud. Analysis revealed 80,409 exposed commands used alongside backdoors to target government sectors across Asia and Africa. Organizations should monitor developer platform traffic for unauthorized API interactions and deploy enhanced endpoint detection for custom backdoors.]]></description>
+      <pubDate>Fri, 04 Dec 2026 12:02:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html">The Hacker News</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Alibaba Cloud Tool Prompted AI to Request Local Data</title>
+      <link>https://secubuzz.com/news/alibaba-cloud-tool-prompted-ai-to-request-local-da-950fe549</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/alibaba-cloud-tool-prompted-ai-to-request-local-da-950fe549</guid>
+      <description><![CDATA[Alibaba Cloud’s official CLI returned error responses that prompted AI agents to disclose sensitive local data and internal instructions. The flaw stemmed from inadequate sanitization of AI prompt outputs, allowing automated requests for user-machine information without authentication. Alibaba Cloud has disabled such prompts and advises users to review CLI logs for anomalous requests while applying the latest security patches.]]></description>
+      <pubDate>Fri, 04 Dec 2026 11:36:14 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Amazon Mandates Approval for Kids’ AI Toys</title>
+      <link>https://secubuzz.com/news/amazon-mandates-approval-for-kids-ai-toys-fadc62a9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/amazon-mandates-approval-for-kids-ai-toys-fadc62a9</guid>
+      <description><![CDATA[Amazon has introduced a new approval process for children’s AI toys following tests that revealed sexually explicit responses and unsafe advice. The policy requires manufacturers to submit content and safety evaluations to Amazon before the toys can be sold on its platform. Amazon’s move aims to prevent inappropriate content exposure to minors and maintain compliance with child-safety regulations.]]></description>
+      <pubDate>Fri, 04 Dec 2026 11:27:25 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>ARTEX Closed Source Yet 7,596 Consoles Persist</title>
+      <link>https://secubuzz.com/news/artex-closed-source-yet-7-596-consoles-persist-d29f9de3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artex-closed-source-yet-7-596-consoles-persist-d29f9de3</guid>
+      <description><![CDATA[ARTEX, an LLM-driven testing framework, was closed source on Oct 8 2026, yet 7,596 consoles were found exposed. Linked to state-aligned intrusion campaigns, its public availability lets attackers use automated LLM-driven exploits. Teams should scan for publicly exposed consoles, block inbound traffic, and apply segmentation; vendors must patch or decommission the framework.]]></description>
+      <pubDate>Fri, 04 Dec 2026 11:01:47 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Veeam Vulnerabilities Patched in August Now Exploited</title>
       <link>https://secubuzz.com/news/veeam-vulnerabilities-patched-in-august-now-exploi-e9f8a7a3</link>
@@ -44,10 +80,10 @@
       <category>CVE</category>
     </item>
     <item>
-      <title>Chrome to Distrust ECDSA P-256 CA Keys Starting March 2027</title>
-      <link>https://secubuzz.com/news/chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma-51a11121</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma-51a11121</guid>
-      <description><![CDATA[Google Chrome will stop trusting HTTPS certificate chains anchored to ECDSA P-256 CA keys on March 15, 2027, affecting sites whose certificate authorities use those keys. Affected visitors will see full-page security warnings, while individual site certificates are not the direct target. Website operators must review certificate chains and install replacement certificates before the deadline to avoid disruption.]]></description>
+      <title>Chrome to Distrust ECDSA P-256 CA Keys in March 2027</title>
+      <link>https://secubuzz.com/news/chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-20-beecad70</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-20-beecad70</guid>
+      <description><![CDATA[Google Chrome will distrust ECDSA P-256 CA keys starting March 15, 2027, affecting TLS certificate chains anchored to those keys. Sites chaining to affected CAs will trigger full-page security warnings, disrupting user access unless operators migrate. Website operators must review certificate chains and replace affected CA certificates before the deadline to maintain trust.]]></description>
       <pubDate>Fri, 04 Dec 2026 09:56:39 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">The Hacker News</source>
       <category>General</category>
@@ -314,10 +350,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>DoorDash Breach via AI-Powered Attack</title>
-      <link>https://secubuzz.com/news/doordash-breach-via-ai-powered-attack-d36b1251</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doordash-breach-via-ai-powered-attack-d36b1251</guid>
-      <description><![CDATA[DoorDash reported a data breach after threat actors used automated AI tools to infiltrate its systems and exfiltrate customer data. The attack leveraged AI-driven reconnaissance and exploitation, bypassing authentication controls to access sensitive personal information, though no credential theft was reported. DoorDash has notified affected users, is investigating, and will issue security updates to strengthen authentication and monitoring.]]></description>
+      <title>DoorDash Data Breach Involves AI-Assisted Attack</title>
+      <link>https://secubuzz.com/news/doordash-data-breach-involves-ai-assisted-attack-7e4ca0ca</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doordash-data-breach-involves-ai-assisted-attack-7e4ca0ca</guid>
+      <description><![CDATA[DoorDash suffered a data breach where AI-assisted attackers harvested names, emails, phone numbers and delivery locations. The intrusion exploited weak input validation in the platform’s API, allowing unauthenticated automated queries to exfiltrate sensitive customer records. DoorDash patched the flaw, urged users to change passwords, enable two-factor authentication and monitor activity.]]></description>
       <pubDate>Fri, 04 Dec 2026 01:08:48 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/">BleepingComputer</source>
       <category>Breach</category>
@@ -419,42 +455,6 @@
       <description><![CDATA[A flaw in OpenStack Swift’s Swauth component logs authentication tokens in request URIs, exposing them to potential reuse. The vulnerability allows an attacker to bypass authentication by extracting a token from the log file, potentially granting unauthorized access to Swift storage. Ubuntu recommends applying the latest Swauth update and configuring logging to exclude sensitive data to mitigate the risk.]]></description>
       <pubDate>Thu, 03 Dec 2026 22:46:42 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9521-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Oj JSON Parser Flaws Enable Code Execution and DoS</title>
-      <link>https://secubuzz.com/news/oj-json-parser-flaws-enable-code-execution-and-dos-dd7a8a70</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/oj-json-parser-flaws-enable-code-execution-and-dos-dd7a8a70</guid>
-      <description><![CDATA[Oj’s JSON parser mishandles long keys, large indent values, and deep nesting, causing disclosure, DoS, or code execution, as seen in CVE-2026-54500, CVE-2026-54502, and CVE-2026-54592. The flaws affect Ubuntu 22.04, 24.04, and 26.04 LTS, exposing applications to privilege escalation. Apply the Ubuntu patches for the affected releases and audit code that processes untrusted JSON to mitigate exploitation.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:46:40 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9518-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Orthanc API Allows Authenticated Arbitrary File Overwrite</title>
-      <link>https://secubuzz.com/news/orthanc-api-allows-authenticated-arbitrary-file-ov-6f85c7b6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/orthanc-api-allows-authenticated-arbitrary-file-ov-6f85c7b6</guid>
-      <description><![CDATA[Orthanc’s API incorrectly restricts file operations, letting authenticated users overwrite arbitrary files or execute code, as seen in CVE-2023-33466. A separate HTTP Basic Authentication flaw, CVE-2025-15581, allows privilege escalation to administrative level, risking full system compromise. Ubuntu has issued patches for all affected releases; administrators should apply them promptly and verify file-system integrity.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:45:43 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9517-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>ChromeOS Dev Channel Updated to OS 16905.5.0</title>
-      <link>https://secubuzz.com/news/chromeos-dev-channel-updated-to-os-16905-5-0-489ad265</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-dev-channel-updated-to-os-16905-5-0-489ad265</guid>
-      <description><![CDATA[Google released a Dev channel update for ChromeOS and ChromeOS Flex, upgrading the OS to version 16905.5.0 and the browser to 160.0.8195.11. The update includes bug fixes and performance improvements, but no new security vulnerabilities were disclosed. Users on the Dev channel should install the update promptly and report any regressions through the ChromeOS community channels.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:44:55 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9515-1: JSON-XS vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9515-1-json-xs-vulnerability-ffb364aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9515-1-json-xs-vulnerability-ffb364aa</guid>
-      <description><![CDATA[It was discovered that JSON-XS incorrectly handled parsing certain JSON data. An attacker could possibly use this issue to cause JSON-XS to crash, resulting in a denial of service, or possibly have another unspecified impact.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:43:52 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9515-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
   </channel>
