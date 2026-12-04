@@ -11,6 +11,78 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ot-devices-now-fastest-attack-vector-55319ea2",
+    "title": "OT Devices Now Fastest Attack Vector",
+    "summary": "A 2026 SANS survey reports internet-reachable OT devices now account for 44% of initial attack vectors, up from 33% in 2025. The study found 39% of respondents saw automated scanning and exploitation of these exposed OT assets, refuting the low-risk assumption. Teams must treat all internet-exposed OT equipment as high-risk and deploy segmentation, monitoring, and automated threat detection.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+    "publishedAt": "2026-12-04T05:30:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ot-devices-now-fastest-attack-vector",
+      "article-55319ea2",
+      "55319ea2",
+      "ot-devices-now-fastest-attack-vector-426364"
+    ]
+  },
+  {
+    "slug": "mcp-flaws-enable-hidden-commands-and-aws-access-30ae2e69",
+    "title": "MCP Flaws Enable Hidden Commands and AWS Access",
+    "summary": "Alt researchers found five high-severity MCP Git server flaws that let status checks trigger server-side commands, potentially exposing AWS resources. The vulnerabilities, spanning three MCP projects, could allow attackers to run arbitrary code on the host, though no active exploitation has been observed. All issues have been patched; administrators should update MCP components and audit command execution permissions.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/mcp-security-flaws/",
+    "publishedAt": "2026-12-04T05:18:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mcp-flaws-enable-hidden-commands-and-aws-access",
+      "article-30ae2e69",
+      "30ae2e69",
+      "mcp-flaws-enable-hidden-commands-and-aws-access-2b0019"
+    ]
+  },
+  {
+    "slug": "internet-society-grants-3-85m-for-cybersecurity-5787fb33",
+    "title": "Internet Society Grants $3.85M for Cybersecurity",
+    "summary": "The Internet Society Foundation announced a $3.85 million grant program to support 14 nonprofits protecting communities and strengthening critical Internet infrastructure. The Common Good Cyber Fund will fund these groups over two years, with recipients in eight countries focused on enhancing cyber resilience. The initiative broadens global cyber defense capabilities and fosters collaboration among civil society, industry, and academia.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/",
+    "publishedAt": "2026-12-04T05:01:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "internet-society-grants-3-85m-for-cybersecurity",
+      "article-5787fb33",
+      "5787fb33",
+      "internet-society-grants-3-85m-for-cybersecurity-19e5c9"
+    ]
+  },
+  {
+    "slug": "rsyslog-log-injection-vulnerabilities-discovered-faf3bb60",
+    "title": "rsyslog Log Injection Vulnerabilities Discovered",
+    "summary": "Rainer Gerhards uncovered rsyslog flaws that fail to sanitize control characters, common names, and rejected messages, enabling log injection and potential privilege escalation on Ubuntu 16.04-26.10. These GHSA-listed issues could let attackers modify logs, spoof peers, or execute arbitrary code, though no active exploitation has been observed.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9527-1",
+    "publishedAt": "2026-12-04T04:31:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rsyslog-log-injection-vulnerabilities-discovered",
+      "article-faf3bb60",
+      "faf3bb60",
+      "rsyslog-log-injection-vulnerabilities-discovered-7e4243"
+    ]
+  },
+  {
     "slug": "doordash-breach-via-ai-powered-attack-d36b1251",
     "title": "DoorDash Breach via AI-Powered Attack",
     "summary": "DoorDash reported a data breach after threat actors used automated AI tools to infiltrate its systems and exfiltrate customer data. The attack leveraged AI-driven reconnaissance and exploitation, bypassing authentication controls to access sensitive personal information, though no credential theft was reported. DoorDash has notified affected users, is investigating, and will issue security updates to strengthen authentication and monitoring.",
@@ -3042,6 +3114,24 @@ export const news: NewsBrief[] = [
       "article-a0d6615c",
       "a0d6615c",
       "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
+    ]
+  },
+  {
+    "slug": "holistic-kubernetes-security-from-logs-to-runtime-d7546b02",
+    "title": "Holistic Kubernetes Security from Logs to Runtime",
+    "summary": "The piece outlines a holistic approach to securing Kubernetes environments, emphasizing controls from audit logs to runtime protection. It highlights the importance of continuous monitoring, policy enforcement, and runtime defense mechanisms to mitigate container-related threats. Readers are encouraged to adopt layered security practices, including log analysis, runtime isolation, and automated compliance checks, to strengthen cluster resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "holistic-kubernetes-security-from-logs-to-runtime",
+      "article-d7546b02",
+      "d7546b02",
+      "holistic-kubernetes-security-from-logs-to-runtime-21a0db"
     ]
   },
   {
@@ -9457,110 +9547,6 @@ export const news: NewsBrief[] = [
       "article-d62b5372",
       "d62b5372",
       "offis-dcmtk-dicom-toolkit-4b2d5f"
-    ]
-  },
-  {
-    "slug": "cve-2026-128050-enables-mitm-via-default-passwords-caaf4557",
-    "title": "CVE-2026-128050 Enables MITM via Default Passwords",
-    "summary": "CVE-2026-128050 in Nextgen Healthcare Mirth Connect and BridgeLink permits arbitrary script execution, credential theft, and server impersonation for MITM attacks. The vulnerability stems from default and weak passwords, granting unauthenticated access with a CVSS score of 9.8 and is actively exploitable. Administrators should apply vendor patches immediately and enforce strong password policies to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-    "publishedAt": "2026-12-01T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-128050"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-128050-enables-mitm-via-default-passwords",
-      "article-caaf4557",
-      "caaf4557",
-      "cve-2026-128050-enables-mitm-via-default-passwords-4b2d5f"
-    ]
-  },
-  {
-    "slug": "wago-os-linux-1f625001",
-    "title": "WAGO OS Linux",
-    "summary": "The following versions of WAGO OS Linux are affected: custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux custom wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux wago_os_linux CVSS Vendor Equipment v3 8.8 WAGO custom wago_os_linux 2 . Expand All + CVE-2026-80466 A vulnerability in the Web-Based Management (WBM) routing configuration allows a low-privileged remote attacker to inject shell commands into routing parameters.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-    "publishedAt": "2026-12-01T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-80466",
-      "CVE-2026-88850"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "wago-os-linux",
-      "article-1f625001",
-      "1f625001",
-      "wago-os-linux-419efe"
-    ]
-  },
-  {
-    "slug": "microsoft-enhances-entra-id-mfa-to-block-automated-49e6db08",
-    "title": "Microsoft Enhances Entra ID MFA to Block Automated Fraud",
-    "summary": "Microsoft is deploying Entra ID MFA checks to counter automated fraud against accounts using telephony-based multifactor authentication. The new checks detect and block credential-guessing attempts that bypass the phone-call verification step, reducing fraud success rates. Administrators should enable the updated MFA checks in Entra ID and monitor authentication logs for suspicious patterns.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-    "publishedAt": "2026-12-01T11:56:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-enhances-entra-id-mfa-to-block-automated",
-      "article-49e6db08",
-      "49e6db08",
-      "microsoft-enhances-entra-id-mfa-to-block-automated-3555df",
-      "microsoft-enhances-entra-id-mfa-to-block-automated-fraud"
-    ]
-  },
-  {
-    "slug": "usn-9293-1-python-vulnerabilities-fe137a8e",
-    "title": "USN-9293-1: Python vulnerabilities",
-    "summary": "It was discovered that Python's ssl module did not reject certificate chains containing known compromised intermediate certificate authority keys. An attacker could possibly use this issue to expose sensitive information over the network. (CVE-2026-115557) It was discovered that Python's tarfile module did not correctly validate hard links that referenced symbolic links when extraction filters were used.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9293-1",
-    "publishedAt": "2026-12-01T11:36:45.000Z",
-    "cves": [
-      "CVE-2026-115557",
-      "CVE-2026-11940",
-      "CVE-2026-11972",
-      "CVE-2026-19445",
-      "CVE-2026-19553",
-      "CVE-2026-7210",
-      "CVE-2026-82049"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9293-1-python-vulnerabilities",
-      "article-fe137a8e",
-      "fe137a8e",
-      "usn-9293-1-python-vulnerabilities-7e696a"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-libgsf-security-update-43a1adfc",
-    "title": "Red Hat Issues Important libgsf Security Update",
-    "summary": "Red Hat released a security update for the libgsf library in RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update fixes multiple vulnerabilities in libgsf, each with a CVSS base score listed in the CVE references, potentially enabling memory corruption or privilege escalation. Apply the update immediately; no additional workarounds are required.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105917",
-    "publishedAt": "2026-12-01T11:36:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-libgsf-security-update",
-      "article-43a1adfc",
-      "43a1adfc",
-      "red-hat-issues-important-libgsf-security-update-2ee2d5"
     ]
   }
 ];

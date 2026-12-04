@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:43:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:43:53 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OT Devices Now Fastest Attack Vector</title>
+      <link>https://secubuzz.com/news/ot-devices-now-fastest-attack-vector-55319ea2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ot-devices-now-fastest-attack-vector-55319ea2</guid>
+      <description><![CDATA[A 2026 SANS survey reports internet-reachable OT devices now account for 44% of initial attack vectors, up from 33% in 2025. The study found 39% of respondents saw automated scanning and exploitation of these exposed OT assets, refuting the low-risk assumption. Teams must treat all internet-exposed OT equipment as high-risk and deploy segmentation, monitoring, and automated threat detection.]]></description>
+      <pubDate>Fri, 04 Dec 2026 05:30:57 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>MCP Flaws Enable Hidden Commands and AWS Access</title>
+      <link>https://secubuzz.com/news/mcp-flaws-enable-hidden-commands-and-aws-access-30ae2e69</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mcp-flaws-enable-hidden-commands-and-aws-access-30ae2e69</guid>
+      <description><![CDATA[Alt researchers found five high-severity MCP Git server flaws that let status checks trigger server-side commands, potentially exposing AWS resources. The vulnerabilities, spanning three MCP projects, could allow attackers to run arbitrary code on the host, though no active exploitation has been observed. All issues have been patched; administrators should update MCP components and audit command execution permissions.]]></description>
+      <pubDate>Fri, 04 Dec 2026 05:18:28 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/mcp-security-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Internet Society Grants $3.85M for Cybersecurity</title>
+      <link>https://secubuzz.com/news/internet-society-grants-3-85m-for-cybersecurity-5787fb33</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/internet-society-grants-3-85m-for-cybersecurity-5787fb33</guid>
+      <description><![CDATA[The Internet Society Foundation announced a $3.85 million grant program to support 14 nonprofits protecting communities and strengthening critical Internet infrastructure. The Common Good Cyber Fund will fund these groups over two years, with recipients in eight countries focused on enhancing cyber resilience. The initiative broadens global cyber defense capabilities and fosters collaboration among civil society, industry, and academia.]]></description>
+      <pubDate>Fri, 04 Dec 2026 05:01:51 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>rsyslog Log Injection Vulnerabilities Discovered</title>
+      <link>https://secubuzz.com/news/rsyslog-log-injection-vulnerabilities-discovered-faf3bb60</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rsyslog-log-injection-vulnerabilities-discovered-faf3bb60</guid>
+      <description><![CDATA[Rainer Gerhards uncovered rsyslog flaws that fail to sanitize control characters, common names, and rejected messages, enabling log injection and potential privilege escalation on Ubuntu 16.04-26.10. These GHSA-listed issues could let attackers modify logs, spoof peers, or execute arbitrary code, though no active exploitation has been observed.]]></description>
+      <pubDate>Fri, 04 Dec 2026 04:31:49 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9527-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>DoorDash Breach via AI-Powered Attack</title>
       <link>https://secubuzz.com/news/doordash-breach-via-ai-powered-attack-d36b1251</link>
@@ -419,42 +455,6 @@
       <description><![CDATA[A flaw in perl-Text-CSV_XS on Red Hat Enterprise Linux 10 has been identified, prompting a vendor-issued security update. Red Hat rates the issue as Important, with a CVSS base score indicating high risk, though no public exploit is known. Apply the latest perl-Text-CSV_XS update via RHEL10 channels to mitigate the vulnerability.]]></description>
       <pubDate>Thu, 03 Dec 2026 17:23:16 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:107908">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues PostgreSQL-ODBC Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-postgresql-odbc-security-update-6b4f90b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-postgresql-odbc-security-update-6b4f90b1</guid>
-      <description><![CDATA[A vulnerability in the postgresql-odbc driver on Red Hat Enterprise Linux 10 has been discovered, leading to a vendor-issued security patch. Red Hat classifies the flaw as Important, assigning a CVSS base score that signals significant exploitation potential, though no active exploit has been reported. Install the latest postgresql-odbc update through RHEL10 update channels to resolve the issue.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:21:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107915">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Zero Trust Security Model Explained</title>
-      <link>https://secubuzz.com/news/zero-trust-security-model-explained-78bf9c38</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zero-trust-security-model-explained-78bf9c38</guid>
-      <description><![CDATA[Zero Trust is a cybersecurity approach that denies implicit trust to users, devices, or applications. It requires continuous verification of identity, device health, and context for each access request, limiting permissions to the minimum necessary and re-evaluating throughout sessions. Organizations should adopt Zero Trust principles by implementing identity-centric access controls, continuous monitoring, and least-privilege enforcement to reduce attack surface.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:20:08 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/glossary/zero-trust/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107906: Important: perl-HTTP-Date security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107906-important-perl-http-date-security-78dcaca5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107906-important-perl-http-date-security-78dcaca5</guid>
-      <description><![CDATA[An update for perl-HTTP-Date is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:18:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107906">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107907: Important: perl-HTTP-Date security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107907-important-perl-http-date-security-03eb7109</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107907-important-perl-http-date-security-03eb7109</guid>
-      <description><![CDATA[An update for perl-HTTP-Date is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:16:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107907">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
