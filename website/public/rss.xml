@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:21:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:47:50 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veeam Vulnerabilities Patched in August Now Exploited</title>
+      <link>https://secubuzz.com/news/veeam-vulnerabilities-patched-in-august-now-exploi-e9f8a7a3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/veeam-vulnerabilities-patched-in-august-now-exploi-e9f8a7a3</guid>
+      <description><![CDATA[The Canadian Centre for Cyber Security reports that attackers are exploiting two critical Veeam vulnerabilities patched in August. The flaws enable unauthenticated remote code execution on Veeam backup servers, allowing attackers to gain full control without user interaction. Veeam has released a patch for the affected versions; security teams should apply the update immediately to mitigate the risk.]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:50:25 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>UK Bans Ransom Payments for Public Sector</title>
+      <link>https://secubuzz.com/news/uk-bans-ransom-payments-for-public-sector-5ef9d82d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-bans-ransom-payments-for-public-sector-5ef9d82d</guid>
+      <description><![CDATA[The UK government has introduced a targeted ban that prohibits public sector organisations and critical infrastructure operators from paying ransoms to cybercriminals. Under the new directive, larger firms are also required to report ransomware incidents to authorities within a specified timeframe. Security teams should review incident response plans and ensure compliance with the updated reporting obligations to avoid regulatory penalties.]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:42:06 GMT</pubDate>
+      <source url="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Method Secures $140M Series B for AI Cyber Defense</title>
+      <link>https://secubuzz.com/news/method-secures-140m-series-b-for-ai-cyber-defense-4eaf13b2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/method-secures-140m-series-b-for-ai-cyber-defense-4eaf13b2</guid>
+      <description><![CDATA[Method Security announced a $140 million Series B round to expand its AI-driven cyber defense platform. The funding, led by Thrive Capital and Elad Gil, will grow engineering and deployment teams to serve organizations tied to U.S. economic and national security. Method’s AI agents aim to enhance defensive capabilities in restricted environments, reflecting a shift toward autonomous cyber protection.]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:24:12 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>React Router Flaw Enables Remote Application Crashes</title>
+      <link>https://secubuzz.com/news/react-router-flaw-enables-remote-application-crash-b1f1c941</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/react-router-flaw-enables-remote-application-crash-b1f1c941</guid>
+      <description><![CDATA[A high-severity flaw in React Router allows remote attackers to crash vulnerable web applications without authentication. The vulnerability, identified as CVE-2026-139995, exploits the server-side route discovery mechanism in the npm package, enabling denial-of-service by exhausting resources; no credential theft is required. Maintainers released patches in React Router 7.18.5 and 8.5.1; users should upgrade immediately to mitigate the denial-of-service risk.]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:05:02 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/react-router-security-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome to Distrust ECDSA P-256 CA Keys Starting March 2027</title>
+      <link>https://secubuzz.com/news/chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma-51a11121</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma-51a11121</guid>
+      <description><![CDATA[Google Chrome will stop trusting HTTPS certificate chains anchored to ECDSA P-256 CA keys on March 15, 2027, affecting sites whose certificate authorities use those keys. Affected visitors will see full-page security warnings, while individual site certificates are not the direct target. Website operators must review certificate chains and install replacement certificates before the deadline to avoid disruption.]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:56:39 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Lunex Malware Steals Credentials and Enables Remote Control</title>
+      <link>https://secubuzz.com/news/lunex-malware-steals-credentials-and-enables-remot-4a6d11b0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lunex-malware-steals-credentials-and-enables-remot-4a6d11b0</guid>
+      <description><![CDATA[A new Lunex malware campaign targets Windows PCs, primarily in European hospitality firms. The malware harvests stored passwords, browser session cookies, and cryptocurrency wallet data, then attempts to install a counterfeit Google Translate extension that grants attackers remote desktop access. Security teams should block the malicious extension, update endpoint protection, and monitor for credential exfiltration to mitigate the threat.]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:52:50 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/lunex-windows-malware/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Meta Faces Fine Over Scam Ads on Facebook, Instagram</title>
+      <link>https://secubuzz.com/news/meta-faces-fine-over-scam-ads-on-facebook-instagra-dbaab04b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/meta-faces-fine-over-scam-ads-on-facebook-instagra-dbaab04b</guid>
+      <description><![CDATA[The European Commission warned Meta it could face a fine of up to 6% of worldwide turnover for failing to protect Facebook and Instagram users from scam ads. The fine reflects Meta's failure to block deceptive ads that generated billions of impressions, exposing users to phishing. Meta must strengthen ad verification and comply with EU rules to avoid the penalty.]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:44:22 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/">BleepingComputer</source>
+      <category>General</category>
+    </item>
     <item>
       <title>DoorDash Discloses Security Breach Involving AI-Driven Intrusion Tools</title>
       <link>https://secubuzz.com/news/doordash-discloses-security-breach-involving-ai-dr-13367928</link>
@@ -15,6 +78,15 @@
       <pubDate>Fri, 04 Dec 2026 09:35:54 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/">Help Net Security</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Critical PLC2Shell Flaw Enables Remote Code on Controllers</title>
+      <link>https://secubuzz.com/news/critical-plc2shell-flaw-enables-remote-code-on-con-0d222c9c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-plc2shell-flaw-enables-remote-code-on-con-0d222c9c</guid>
+      <description><![CDATA[CODESYS Control contains CVE-2026-127148, a flaw that lets attackers run code on industrial controllers over the network without authentication. The flaw has a CVSS score of 9.8, enabling remote code execution that could compromise control systems and disrupt operations. CODESYS released patches for affected Windows products and an update for Linux-based Control SL; operators should apply them immediately.]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:20:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/critical-plc2shell-flaw/">Cyber Security News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust</title>
@@ -98,10 +170,10 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>Acronis Backup Vulnerability CVE-2026-87887 Exploited in Wild, Remote Code Execution Possible</title>
-      <link>https://secubuzz.com/news/acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453</guid>
-      <description><![CDATA[Acronis Backup’s cPanel, WHM, and Plesk extensions were compromised by CVE-2026-87887, exposing servers to remote code execution. The flaw allows attackers to send malformed backup requests that trigger arbitrary code, enabling unauthorized data access and system control. Acronis released patches; security teams must apply them immediately, verify backup integrity, and monitor logs for anomalous activity.]]></description>
+      <title>Acronis Backup Plugin CVE-2026-87887 Exploited in Targeted Attacks</title>
+      <link>https://secubuzz.com/news/acronis-backup-plugin-cve-2026-87887-exploited-in-b7250ab1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/acronis-backup-plugin-cve-2026-87887-exploited-in-b7250ab1</guid>
+      <description><![CDATA[Attackers exploited CVE-2026-87887 in Acronis backup extensions for cPanel, WHM, and Plesk, enabling unauthenticated remote access to vulnerable servers. The improper authorization flaw, CVSS 7.5, permits configuration and credential exposure, with malformed backup requests potentially achieving remote code execution. Acronis released patches; administrators must update immediately, verify backup integrity, and monitor logs for anomalous activity.]]></description>
       <pubDate>Fri, 04 Dec 2026 07:37:14 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/">BleepingComputer</source>
       <category>CVE</category>
@@ -384,78 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 22:43:52 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9515-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>SentinelOne Offers PQC Readiness Dashboard</title>
-      <link>https://secubuzz.com/news/sentinelone-offers-pqc-readiness-dashboard-473ef98b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sentinelone-offers-pqc-readiness-dashboard-473ef98b</guid>
-      <description><![CDATA[SentinelOne introduced a Post-Quantum Cryptography (PQC) Readiness dashboard to help customers identify weak encryption in their environments. The dashboard aggregates data from SentinelOne’s hunt queries, highlighting legacy algorithms that are vulnerable to quantum-era attacks. Clients should run the readiness assessment, replace deprecated ciphers, and monitor the dashboard for ongoing compliance.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:38:51 GMT</pubDate>
-      <source url="https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/">SentinelOne</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9514-1: Eventlet vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9514-1-eventlet-vulnerability-71839103</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9514-1-eventlet-vulnerability-71839103</guid>
-      <description><![CDATA[It was discovered that Eventlet incorrectly handled certain requests. An attacker could possibly use this issue to bypass front-end security controls, launch targeted attacks against active site users, and poison web caches.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:35:38 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9514-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Consumer Devices Found on OT and Healthcare Networks</title>
-      <link>https://secubuzz.com/news/consumer-devices-found-on-ot-and-healthcare-networ-7d1f9cf3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/consumer-devices-found-on-ot-and-healthcare-networ-7d1f9cf3</guid>
-      <description><![CDATA[A recent study identified tens of thousands of consumer game consoles and smartwatches connected to operational technology and healthcare networks. These devices lack hardened security controls, exposing networks to credential theft, lateral movement, and ransomware deployment, creating new attack vectors for adversaries. Security teams should inventory connected consumer devices, enforce network segmentation, and apply hardening policies to mitigate unauthorized access.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:27:31 GMT</pubDate>
-      <source url="https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew</title>
-      <link>https://secubuzz.com/news/cve-2026-144226-incorrect-default-permissions-on-l-7df73393</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-144226-incorrect-default-permissions-on-l-7df73393</guid>
-      <description><![CDATA[Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Windows is not affected.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:14:57 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Fake Meta Ads Manager Apps Steal Facebook Accounts</title>
-      <link>https://secubuzz.com/news/fake-meta-ads-manager-apps-steal-facebook-accounts-7159d0f6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-meta-ads-manager-apps-steal-facebook-accounts-7159d0f6</guid>
-      <description><![CDATA[Apple removed 19 counterfeit Meta Ads Manager apps from the App Store that masqueraded as legitimate tools to harvest Facebook account credentials. The malicious apps used social engineering and embedded credential-stealing code, allowing attackers to access users' Facebook profiles and linked services. Users should delete suspicious Meta-related apps, review account activity, and enable two-factor authentication to protect against credential compromise.]]></description>
-      <pubDate>Thu, 03 Dec 2026 22:14:03 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>ABA Takes Website Offline Amid AI-Powered Attack</title>
-      <link>https://secubuzz.com/news/aba-takes-website-offline-amid-ai-powered-attack-e106fb06</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aba-takes-website-offline-amid-ai-powered-attack-e106fb06</guid>
-      <description><![CDATA[The American Bar Association has taken its website offline in response to an AI-powered malicious activity that disrupted services for over a week. The attack seems to use automated content tools to overwhelm the site, though the exact vector remains unclear. ABA recommends monitoring for similar attacks and ensuring web application firewalls are properly configured.]]></description>
-      <pubDate>Thu, 03 Dec 2026 21:39:06 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107921: Critical: kernel security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107921-critical-kernel-security-update-ebb98e3a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107921-critical-kernel-security-update-ebb98e3a</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 21:27:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107921">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>UK Bans Ransom Payments, Requires Incident Reporting</title>
-      <link>https://secubuzz.com/news/uk-bans-ransom-payments-requires-incident-reportin-0db6d06c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-bans-ransom-payments-requires-incident-reportin-0db6d06c</guid>
-      <description><![CDATA[The United Kingdom will become the first nation to test a ban on ransom payments as part of its new cybercrime strategy. The policy also mandates that organizations report ransomware incidents to authorities, aiming to reduce the incentive for attackers. Lawmakers argue the measure will deter extortion and encourage better security practices, though critics warn it may drive attacks underground.]]></description>
-      <pubDate>Thu, 03 Dec 2026 21:23:04 GMT</pubDate>
-      <source url="https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting">Dark Reading</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

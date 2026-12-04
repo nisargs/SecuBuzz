@@ -11,6 +11,144 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "veeam-vulnerabilities-patched-in-august-now-exploi-e9f8a7a3",
+    "title": "Veeam Vulnerabilities Patched in August Now Exploited",
+    "summary": "The Canadian Centre for Cyber Security reports that attackers are exploiting two critical Veeam vulnerabilities patched in August. The flaws enable unauthenticated remote code execution on Veeam backup servers, allowing attackers to gain full control without user interaction. Veeam has released a patch for the affected versions; security teams should apply the update immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "publishedAt": "2026-12-04T10:50:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "veeam-vulnerabilities-patched-in-august-now-exploi",
+      "article-e9f8a7a3",
+      "e9f8a7a3",
+      "veeam-vulnerabilities-patched-in-august-now-exploi-3b1087",
+      "veeam-vulnerabilities-patched-in-august-now-exploited"
+    ]
+  },
+  {
+    "slug": "uk-bans-ransom-payments-for-public-sector-5ef9d82d",
+    "title": "UK Bans Ransom Payments for Public Sector",
+    "summary": "The UK government has introduced a targeted ban that prohibits public sector organisations and critical infrastructure operators from paying ransoms to cybercriminals. Under the new directive, larger firms are also required to report ransomware incidents to authorities within a specified timeframe. Security teams should review incident response plans and ensure compliance with the updated reporting obligations to avoid regulatory penalties.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+    "publishedAt": "2026-12-04T10:42:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-bans-ransom-payments-for-public-sector",
+      "article-5ef9d82d",
+      "5ef9d82d",
+      "uk-bans-ransom-payments-for-public-sector-72eb64"
+    ]
+  },
+  {
+    "slug": "method-secures-140m-series-b-for-ai-cyber-defense-4eaf13b2",
+    "title": "Method Secures $140M Series B for AI Cyber Defense",
+    "summary": "Method Security announced a $140 million Series B round to expand its AI-driven cyber defense platform. The funding, led by Thrive Capital and Elad Gil, will grow engineering and deployment teams to serve organizations tied to U.S. economic and national security. Method’s AI agents aim to enhance defensive capabilities in restricted environments, reflecting a shift toward autonomous cyber protection.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
+    "publishedAt": "2026-12-04T10:24:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "method-secures-140m-series-b-for-ai-cyber-defense",
+      "article-4eaf13b2",
+      "4eaf13b2",
+      "method-secures-140m-series-b-for-ai-cyber-defense-102575"
+    ]
+  },
+  {
+    "slug": "react-router-flaw-enables-remote-application-crash-b1f1c941",
+    "title": "React Router Flaw Enables Remote Application Crashes",
+    "summary": "A high-severity flaw in React Router allows remote attackers to crash vulnerable web applications without authentication. The vulnerability, identified as CVE-2026-139995, exploits the server-side route discovery mechanism in the npm package, enabling denial-of-service by exhausting resources; no credential theft is required. Maintainers released patches in React Router 7.18.5 and 8.5.1; users should upgrade immediately to mitigate the denial-of-service risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/react-router-security-flaw/",
+    "publishedAt": "2026-12-04T10:05:02.000Z",
+    "cves": [
+      "CVE-2026-139995"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "react-router-flaw-enables-remote-application-crash",
+      "article-b1f1c941",
+      "b1f1c941",
+      "react-router-flaw-enables-remote-application-crash-6a15e1",
+      "react-router-flaw-enables-remote-application-crashes"
+    ]
+  },
+  {
+    "slug": "chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma-51a11121",
+    "title": "Chrome to Distrust ECDSA P-256 CA Keys Starting March 2027",
+    "summary": "Google Chrome will stop trusting HTTPS certificate chains anchored to ECDSA P-256 CA keys on March 15, 2027, affecting sites whose certificate authorities use those keys. Affected visitors will see full-page security warnings, while individual site certificates are not the direct target. Website operators must review certificate chains and install replacement certificates before the deadline to avoid disruption.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "publishedAt": "2026-12-04T09:56:39.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/chrome-stop-trusting-https-certificates-in-2027/"
+      }
+    ],
+    "aliases": [
+      "chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma",
+      "article-51a11121",
+      "51a11121",
+      "chrome-to-distrust-ecdsa-p-256-ca-keys-starting-ma-2c800c",
+      "chrome-to-distrust-ecdsa-p-256-ca-keys-starting-march-2027"
+    ]
+  },
+  {
+    "slug": "lunex-malware-steals-credentials-and-enables-remot-4a6d11b0",
+    "title": "Lunex Malware Steals Credentials and Enables Remote Control",
+    "summary": "A new Lunex malware campaign targets Windows PCs, primarily in European hospitality firms. The malware harvests stored passwords, browser session cookies, and cryptocurrency wallet data, then attempts to install a counterfeit Google Translate extension that grants attackers remote desktop access. Security teams should block the malicious extension, update endpoint protection, and monitor for credential exfiltration to mitigate the threat.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/lunex-windows-malware/",
+    "publishedAt": "2026-12-04T09:52:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lunex-malware-steals-credentials-and-enables-remot",
+      "article-4a6d11b0",
+      "4a6d11b0",
+      "lunex-malware-steals-credentials-and-enables-remot-3c92a4",
+      "lunex-malware-steals-credentials-and-enables-remote-control"
+    ]
+  },
+  {
+    "slug": "meta-faces-fine-over-scam-ads-on-facebook-instagra-dbaab04b",
+    "title": "Meta Faces Fine Over Scam Ads on Facebook, Instagram",
+    "summary": "The European Commission warned Meta it could face a fine of up to 6% of worldwide turnover for failing to protect Facebook and Instagram users from scam ads. The fine reflects Meta's failure to block deceptive ads that generated billions of impressions, exposing users to phishing. Meta must strengthen ad verification and comply with EU rules to avoid the penalty.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "publishedAt": "2026-12-04T09:44:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "meta-faces-fine-over-scam-ads-on-facebook-instagra",
+      "article-dbaab04b",
+      "dbaab04b",
+      "meta-faces-fine-over-scam-ads-on-facebook-instagra-6cf5bf",
+      "meta-faces-fine-over-scam-ads-on-facebook-instagram"
+    ]
+  },
+  {
     "slug": "doordash-discloses-security-breach-involving-ai-dr-13367928",
     "title": "DoorDash Discloses Security Breach Involving AI-Driven Intrusion Tools",
     "summary": "Food delivery platform DoorDash disclosed a security breach after unauthorized threat actors breached internal systems and accessed customer data. Attackers utilized automated artificial intelligence tools during November to gain unauthorized access to corporate environments and compromise user information. The company has initiated incident response procedures while investigating the scope of the unauthorized data access across its international infrastructure.",
@@ -27,6 +165,27 @@ export const news: NewsBrief[] = [
       "13367928",
       "doordash-discloses-security-breach-involving-ai-dr-6bf744",
       "doordash-discloses-security-breach-involving-ai-driven-intru"
+    ]
+  },
+  {
+    "slug": "critical-plc2shell-flaw-enables-remote-code-on-con-0d222c9c",
+    "title": "Critical PLC2Shell Flaw Enables Remote Code on Controllers",
+    "summary": "CODESYS Control contains CVE-2026-127148, a flaw that lets attackers run code on industrial controllers over the network without authentication. The flaw has a CVSS score of 9.8, enabling remote code execution that could compromise control systems and disrupt operations. CODESYS released patches for affected Windows products and an update for Linux-based Control SL; operators should apply them immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-plc2shell-flaw/",
+    "publishedAt": "2026-12-04T09:20:21.000Z",
+    "cves": [
+      "CVE-2026-127148"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "critical-plc2shell-flaw-enables-remote-code-on-con",
+      "article-0d222c9c",
+      "0d222c9c",
+      "critical-plc2shell-flaw-enables-remote-code-on-con-33597f",
+      "critical-plc2shell-flaw-enables-remote-code-on-controllers"
     ]
   },
   {
@@ -200,9 +359,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "acronis-backup-vulnerability-cve-2026-87887-exploi-a9e8e453",
-    "title": "Acronis Backup Vulnerability CVE-2026-87887 Exploited in Wild, Remote Code Execution Possible",
-    "summary": "Acronis Backup’s cPanel, WHM, and Plesk extensions were compromised by CVE-2026-87887, exposing servers to remote code execution. The flaw allows attackers to send malformed backup requests that trigger arbitrary code, enabling unauthorized data access and system control. Acronis released patches; security teams must apply them immediately, verify backup integrity, and monitor logs for anomalous activity.",
+    "slug": "acronis-backup-plugin-cve-2026-87887-exploited-in-b7250ab1",
+    "title": "Acronis Backup Plugin CVE-2026-87887 Exploited in Targeted Attacks",
+    "summary": "Attackers exploited CVE-2026-87887 in Acronis backup extensions for cPanel, WHM, and Plesk, enabling unauthenticated remote access to vulnerable servers. The improper authorization flaw, CVSS 7.5, permits configuration and credential exposure, with malformed backup requests potentially achieving remote code execution. Acronis released patches; administrators must update immediately, verify backup integrity, and monitor logs for anomalous activity.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -219,14 +378,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-acronis-backup-flaw/"
+      },
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
       }
     ],
     "aliases": [
-      "acronis-backup-vulnerability-cve-2026-87887-exploi",
-      "article-a9e8e453",
-      "a9e8e453",
-      "acronis-backup-vulnerability-cve-2026-87887-exploi-2750a1",
-      "acronis-backup-vulnerability-cve-2026-87887-exploited-in-wil"
+      "acronis-backup-plugin-cve-2026-87887-exploited-in",
+      "article-b7250ab1",
+      "b7250ab1",
+      "acronis-backup-plugin-cve-2026-87887-exploited-in-2750a1",
+      "acronis-backup-plugin-cve-2026-87887-exploited-in-targeted-a"
     ]
   },
   {
@@ -1953,23 +2116,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "jetbrains-security-advisory-av26-1224-1afad352",
-    "title": "JetBrains security advisory (AV26-1224)",
-    "summary": "Serial number: AV26-1224 Date: December 2, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. The vulnerability is tracked as CVE-2026-136858.",
+    "slug": "jetbrains-patches-teamcity-cve-2026-136858-enablin-c6831cf3",
+    "title": "JetBrains Patches TeamCity CVE-2026-136858 Enabling Build Agent Impersonation",
+    "summary": "JetBrains disclosed CVE-2026-136858 in TeamCity, tracked by the Canadian Centre for Cyber Security as advisory AV26-1224. The flaw allows attackers to impersonate build agents, intercept assigned builds, modify artifacts, and inject malicious code without user interaction. JetBrains released fixes in TeamCity versions 2026.3, 2026.2.3, and 2026.1.7; administrators should apply the updates immediately.",
     "category": "CVE",
-    "severity": "MEDIUM",
+    "severity": "HIGH",
     "source": "Canadian Centre for Cyber Security",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
     "publishedAt": "2026-12-03T15:01:38.000Z",
     "cves": [
       "CVE-2026-136858"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+      }
+    ],
     "aliases": [
-      "jetbrains-security-advisory-av26-1224",
-      "article-1afad352",
-      "1afad352",
-      "jetbrains-security-advisory-av26-1224-531898"
+      "jetbrains-patches-teamcity-cve-2026-136858-enablin",
+      "article-c6831cf3",
+      "c6831cf3",
+      "jetbrains-patches-teamcity-cve-2026-136858-enablin-531898",
+      "jetbrains-patches-teamcity-cve-2026-136858-enabling-build-ag"
     ]
   },
   {
@@ -2603,24 +2772,6 @@ export const news: NewsBrief[] = [
       "a729f254",
       "chinese-speaking-hackers-using-hidden-backdoors-to-1bfa79",
       "chinese-speaking-hackers-using-hidden-backdoors-to-spy-on-go"
-    ]
-  },
-  {
-    "slug": "uk-bans-ransom-payments-for-public-sector-433b548a",
-    "title": "UK Bans Ransom Payments for Public Sector",
-    "summary": "The UK government announced a ban on ransom payments for public sector organizations and critical national infrastructure providers. The policy aims to deter ransomware actors by removing the financial incentive, but it does not alter existing attack vectors or vulnerabilities. Organizations must adjust incident response plans to comply, ensuring no ransom is paid and focusing on backup and recovery strategies.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-    "publishedAt": "2026-12-03T11:33:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-bans-ransom-payments-for-public-sector",
-      "article-433b548a",
-      "433b548a",
-      "uk-bans-ransom-payments-for-public-sector-592ab0"
     ]
   },
   {
@@ -9379,156 +9530,6 @@ export const news: NewsBrief[] = [
       "8db88790",
       "cisa-advises-defenses-against-agentic-offensive-fr-194275",
       "cisa-advises-defenses-against-agentic-offensive-frameworks"
-    ]
-  },
-  {
-    "slug": "traefik-labs-introduces-policy-aware-ai-grid-failo-9108decb",
-    "title": "Traefik Labs Introduces Policy-Aware AI Grid Failover",
-    "summary": "Traefik Labs unveiled Distributed Intelligent Inference (DII), an architecture that governs AI inference grids with policy-aware failover and audit trails. DII assigns a policy to request sites, using NVIDIA NeMo Switchyard to recommend models based on power availability. Developed with Spectro Cloud, the architecture enables agencies and enterprises to secure AI workloads while ensuring consistent policy enforcement and operational resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/",
-    "publishedAt": "2026-12-01T13:43:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "traefik-labs-introduces-policy-aware-ai-grid-failo",
-      "article-9108decb",
-      "9108decb",
-      "traefik-labs-introduces-policy-aware-ai-grid-failo-406e91",
-      "traefik-labs-introduces-policy-aware-ai-grid-failover"
-    ]
-  },
-  {
-    "slug": "malware-embedded-in-four-microsoft-store-apps-disa-f5288e9b",
-    "title": "Malware Embedded in Four Microsoft Store Apps, Disable Defender",
-    "summary": "Four Microsoft Store applications concealed malware that disabled Windows Defender before installing malicious payloads. The attackers leveraged legitimate app listings to deliver code that suppressed antivirus detection and persisted on infected PCs, enabling further exploitation. Microsoft has issued a security advisory and recommends users uninstall the compromised apps, update Defender, and apply the latest Windows patches.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-store-apps/",
-    "publishedAt": "2026-12-01T13:38:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "malware-embedded-in-four-microsoft-store-apps-disa",
-      "article-f5288e9b",
-      "f5288e9b",
-      "malware-embedded-in-four-microsoft-store-apps-disa-717512",
-      "malware-embedded-in-four-microsoft-store-apps-disable-defend"
-    ]
-  },
-  {
-    "slug": "salesforce-launches-sovereign-ai-platform-for-agen-f17e2795",
-    "title": "Salesforce Launches Sovereign AI Platform for Agencies",
-    "summary": "Salesforce launched Missionforce Foundry, a sovereign AI platform enabling agencies to build mission-ready apps and train autonomous agents with their own data. The solution keeps agencies in full control of model data, weights, and learning loops, satisfying strict compliance requirements. Salesforce recommends adopting Foundry for secure AI development, ensuring all training and deployment remain under organizational oversight.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/",
-    "publishedAt": "2026-12-01T13:36:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "salesforce-launches-sovereign-ai-platform-for-agen",
-      "article-f17e2795",
-      "f17e2795",
-      "salesforce-launches-sovereign-ai-platform-for-agen-1f27ee",
-      "salesforce-launches-sovereign-ai-platform-for-agencies"
-    ]
-  },
-  {
-    "slug": "cobalt-launches-continuous-pentest-with-ai-and-hum-9c9d2270",
-    "title": "Cobalt Launches Continuous Pentest with AI and Human Validation",
-    "summary": "Cobalt launched Continuous Pentest, combining AI scanning with expert validation for ongoing security testing between scheduled engagements. In early access, the service automatically triggers scans as the attack surface changes, delivering real-time coverage and narrowing exploitation windows. Organizations should enable the early-access program and embed the tool into CI/CD pipelines to sustain continuous vulnerability visibility.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
-    "publishedAt": "2026-12-01T13:29:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cobalt-launches-continuous-pentest-with-ai-and-hum",
-      "article-9c9d2270",
-      "9c9d2270",
-      "cobalt-launches-continuous-pentest-with-ai-and-hum-103d3b",
-      "cobalt-launches-continuous-pentest-with-ai-and-human-validat"
-    ]
-  },
-  {
-    "slug": "typo3-path-disclosure-enables-potential-xss-attack-108ff1fe",
-    "title": "Typo3 Path Disclosure Enables Potential XSS Attacks",
-    "summary": "A Typo3 CMS flaw discloses the storage path of files uploaded through forms, exposing server file locations. Attackers can use this data to embed malicious scripts that execute in users’ browsers, enabling stored or reflected XSS. Administrators should apply the latest Typo3 patch or vendor fix to block path disclosure and XSS attacks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-    "publishedAt": "2026-12-01T13:27:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "typo3-path-disclosure-enables-potential-xss-attack",
-      "article-108ff1fe",
-      "108ff1fe",
-      "typo3-path-disclosure-enables-potential-xss-attack-529736",
-      "typo3-path-disclosure-enables-potential-xss-attacks"
-    ]
-  },
-  {
-    "slug": "spectro-cloud-launches-paletteai-agent-launchpad-6628ec41",
-    "title": "Spectro Cloud Launches PaletteAI Agent Launchpad",
-    "summary": "Spectro Cloud introduced PaletteAI Agent Launchpad, a preview tool for deploying and governing AI agents in disconnected, air-gapped, and sovereign environments. The early preview enables faster production rollout of agents, but governance controls lag behind, raising concerns for regulated organizations. Federal agencies and regulated enterprises should evaluate the Launchpad to balance rapid AI deployment with compliance controls.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/",
-    "publishedAt": "2026-12-01T13:20:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "spectro-cloud-launches-paletteai-agent-launchpad",
-      "article-6628ec41",
-      "6628ec41",
-      "spectro-cloud-launches-paletteai-agent-launchpad-4ae05e"
-    ]
-  },
-  {
-    "slug": "anthropic-uncovers-ai-generated-attack-on-ml-kem-m-0be8646e",
-    "title": "Anthropic Uncovers AI-Generated Attack on ML-KEM/ML-DSA",
-    "summary": "Anthropic disclosed an AI-generated theoretical quantum attack targeting the mathematical foundations of NIST post-quantum schemes ML-KEM and ML-DSA. The attack exploits potential lattice-based weaknesses, but remains theoretical; cryptographers warn it signals a looming vulnerability that could undermine PQC deployments. No patch exists yet; teams should monitor NIST PQC updates and evaluate alternative schemes until the threat is validated.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-    "publishedAt": "2026-12-01T13:17:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-uncovers-ai-generated-attack-on-ml-kem-m",
-      "article-0be8646e",
-      "0be8646e",
-      "anthropic-uncovers-ai-generated-attack-on-ml-kem-m-7debfe",
-      "anthropic-uncovers-ai-generated-attack-on-ml-kem-ml-dsa"
-    ]
-  },
-  {
-    "slug": "isc-director-ullrich-to-step-down-end-2026-cccc1c9e",
-    "title": "ISC Director Ullrich to Step Down End-2026",
-    "summary": "Dr. Johannes Ullrich will step down as ISC director at the end of 2026, concluding his tenure. The ISC will release a December diary series featuring reflections from current and former handlers on its history, community, and Ullrich’s impact. These posts aim to preserve ISC heritage and guide the community through the leadership transition.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33564",
-    "publishedAt": "2026-12-01T13:13:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-director-ullrich-to-step-down-end-2026",
-      "article-cccc1c9e",
-      "cccc1c9e",
-      "isc-director-ullrich-to-step-down-end-2026-57dd81"
     ]
   }
 ];
