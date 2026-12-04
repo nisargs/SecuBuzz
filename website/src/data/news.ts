@@ -11,6 +11,154 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "polish-public-health-institute-restricts-it-access-05d6732b",
+    "title": "Polish Public Health Institute Restricts IT Access After Incident",
+    "summary": "On November 30, the National Public Health Institute of Poland disabled connections to certain external services following a cyber incident. The action limited IT access to mitigate potential compromise and prevent further exploitation. No data breach or vulnerability was reported, and the institute has not released further details as of now.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+    "publishedAt": "2026-12-04T14:13:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "polish-public-health-institute-restricts-it-access",
+      "article-05d6732b",
+      "05d6732b",
+      "polish-public-health-institute-restricts-it-access-3105e1",
+      "polish-public-health-institute-restricts-it-access-after-inc"
+    ]
+  },
+  {
+    "slug": "chrome-to-ditch-widely-used-cryptography-as-rumors-b7e27a2e",
+    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+    "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cryptography-google-chrome-security",
+    "publishedAt": "2026-12-04T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-to-ditch-widely-used-cryptography-as-rumors",
+      "article-b7e27a2e",
+      "b7e27a2e",
+      "chrome-to-ditch-widely-used-cryptography-as-rumors-349732",
+      "chrome-to-ditch-widely-used-cryptography-as-rumors-of-break-"
+    ]
+  },
+  {
+    "slug": "clickfix-one-click-incident-response-playbook-bd9121b2",
+    "title": "ClickFix One-Click Incident Response Playbook",
+    "summary": "ClickFix incident response begins with a single click, targeting users who interact with a fake Docker lure. The playbook documents repeated click patterns and the lure's deceptive payload, highlighting how attackers use social engineering to gain initial access. Security teams should follow the provided playbook steps, isolate affected systems, and apply the recommended mitigations.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/clickfix-incident-response",
+    "publishedAt": "2026-12-04T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "clickfix-one-click-incident-response-playbook",
+      "article-bd9121b2",
+      "bd9121b2",
+      "clickfix-one-click-incident-response-playbook-5d41a0"
+    ]
+  },
+  {
+    "slug": "phantomscan-malware-abuses-signed-canon-utility-to-4ccc44cb",
+    "title": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs",
+    "summary": "PhantomScan uses a legitimate, digitally signed Canon scanning utility to run malicious code on 64-bit Windows PCs. The intrusion began with a password-protected RAR attachment sent within an existing business email conversation. Inside was a Windows shortcut disguised as a PDF.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/phantomscan-malware/",
+    "publishedAt": "2026-12-04T13:56:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phantomscan-malware-abuses-signed-canon-utility-to",
+      "article-4ccc44cb",
+      "4ccc44cb",
+      "phantomscan-malware-abuses-signed-canon-utility-to-58f9a0",
+      "phantomscan-malware-abuses-signed-canon-utility-to-execute-m"
+    ]
+  },
+  {
+    "slug": "industry-reacts-to-ai-driven-encryption-warnings-a2e77ad6",
+    "title": "Industry Reacts to AI-Driven Encryption Warnings",
+    "summary": "The NSA has urged a rapid post-quantum transition amid concerns over AI-driven encryption vulnerabilities, prompting industry experts to weigh in. Analysts highlighted Anthropic’s research on quantum-resistant algorithms and the need for agile cryptographic standards to mitigate emerging threats. Organizations should review their encryption stacks, adopt post-quantum primitives, and monitor AI-based cryptanalysis developments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+    "publishedAt": "2026-12-04T13:18:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "industry-reacts-to-ai-driven-encryption-warnings",
+      "article-a2e77ad6",
+      "a2e77ad6",
+      "industry-reacts-to-ai-driven-encryption-warnings-39917e"
+    ]
+  },
+  {
+    "slug": "wiz-launches-fast-cloud-remediation-tool-1492c557",
+    "title": "Wiz Launches Fast Cloud Remediation Tool",
+    "summary": "Wiz has released its Cloud Remediation and Response platform, now generally available, to enable security teams to dismantle attack paths within their cloud environments. The solution applies least-privilege principles and deploys revertible actions, orchestrated through Green Agent and Wiz Workflows, to contain threats. Teams should integrate the tool into their security operations, configure workflows, and monitor remediation outcomes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
+    "publishedAt": "2026-12-04T13:00:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-launches-fast-cloud-remediation-tool",
+      "article-1492c557",
+      "1492c557",
+      "wiz-launches-fast-cloud-remediation-tool-63ae9d"
+    ]
+  },
+  {
+    "slug": "chrome-dev-161-released-for-android-79df0f46",
+    "title": "Chrome Dev 161 Released for Android",
+    "summary": "Google has released Chrome Dev 161 (161.0.8198.0) for Android, adding new features and platform updates. The update includes changes documented in the Git log and enhancements discussed on the Chromium blog, improving performance and security for developers. Users should download the new build from Google Play and report any issues through the bug-tracking system.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update.html",
+    "publishedAt": "2026-12-04T12:13:32.330Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-dev-161-released-for-android",
+      "article-79df0f46",
+      "79df0f46",
+      "chrome-dev-161-released-for-android-60dfa6"
+    ]
+  },
+  {
+    "slug": "android-app-detects-police-vehicles-via-wireless-s-4666c941",
+    "title": "Android App Detects Police Vehicles via Wireless Signal Broadcasting",
+    "summary": "Security researchers highlighted SØPHIA, an Android application designed to detect police vehicles and equipment by monitoring unencrypted Wi-Fi and Bluetooth broadcasts. Modern emergency vehicles continuously emit wireless signals from laptops, dash cams, body cameras, and in-car telematics systems to facilitate device pairing.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+    "publishedAt": "2026-12-04T12:02:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-app-detects-police-vehicles-via-wireless-s",
+      "article-4666c941",
+      "4666c941",
+      "android-app-detects-police-vehicles-via-wireless-s-36ee05",
+      "android-app-detects-police-vehicles-via-wireless-signal-broa"
+    ]
+  },
+  {
     "slug": "chinese-hackers-abused-github-for-government-cyber-ac081c78",
     "title": "Chinese Hackers Abused GitHub for Government Cyber Espionage",
     "summary": "Chinese-speaking threat actors leveraged GitHub repository commit histories as command-and-control infrastructure in a two-year espionage campaign dubbed Operation ShadowCloud. Analysis revealed 80,409 exposed commands used alongside backdoors to target government sectors across Asia and Africa. Organizations should monitor developer platform traffic for unauthorized API interactions and deploy enhanced endpoint detection for custom backdoors.",
@@ -27,6 +175,25 @@ export const news: NewsBrief[] = [
       "ac081c78",
       "chinese-hackers-abused-github-for-government-cyber-3d0b17",
       "chinese-hackers-abused-github-for-government-cyber-espionage"
+    ]
+  },
+  {
+    "slug": "patchwork-hackers-use-compromised-mail-to-deploy-s-890d6873",
+    "title": "Patchwork Hackers Use Compromised Mail to Deploy Spyware",
+    "summary": "Patchwork hackers leveraged compromised enterprise mailboxes and stolen documents to deliver Windows malware targeting Pakistani government agencies, telecoms, and ISPs. The malware captures screenshots, records keystrokes, and exfiltrates files, while phishing campaigns also target recipients in China and Sri Lanka. Security teams should block malicious attachments, enforce mailbox authentication, and deploy endpoint detection to isolate the spyware before data loss.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/",
+    "publishedAt": "2026-12-04T11:51:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "patchwork-hackers-use-compromised-mail-to-deploy-s",
+      "article-890d6873",
+      "890d6873",
+      "patchwork-hackers-use-compromised-mail-to-deploy-s-20db0e",
+      "patchwork-hackers-use-compromised-mail-to-deploy-spyware"
     ]
   },
   {
@@ -140,6 +307,25 @@ export const news: NewsBrief[] = [
       "article-5ef9d82d",
       "5ef9d82d",
       "uk-bans-ransom-payments-for-public-sector-72eb64"
+    ]
+  },
+  {
+    "slug": "let-s-encrypt-accelerates-quantum-resistant-certif-d17f5536",
+    "title": "Let's Encrypt Accelerates Quantum-Resistant Certificate Deployment",
+    "summary": "Certificate authority Let's Encrypt has accelerated development of quantum-resistant HTTPS certificates following official advisories regarding future cryptographic risks. The organization plans to implement Merkle Tree Certificates utilizing the ML-DSA digital signature algorithm to withstand potential decryption from quantum computing systems.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/lets-encrypt-quantum-safe-https-certificates/",
+    "publishedAt": "2026-12-04T10:42:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "let-s-encrypt-accelerates-quantum-resistant-certif",
+      "article-d17f5536",
+      "d17f5536",
+      "let-s-encrypt-accelerates-quantum-resistant-certif-1237ad",
+      "let-s-encrypt-accelerates-quantum-resistant-certificate-depl"
     ]
   },
   {
@@ -799,6 +985,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "trend-micro-report-highlights-ai-and-post-quantum-73886995",
+    "title": "Trend Micro Report Highlights AI and Post-Quantum Security Shift",
+    "summary": "A report from Trend Micro analyzes security challenges driven by the intersection of artificial intelligence, post-quantum cryptography, and digital asset ownership. The research details how rapidly evolving AI deployments combined with emerging cryptographic models are shifting operational requirements around enterprise data governance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Trend Micro Research",
+    "sourceUrl": "https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trend-micro-report-highlights-ai-and-post-quantum",
+      "article-73886995",
+      "73886995",
+      "trend-micro-report-highlights-ai-and-post-quantum-1f9c9d",
+      "trend-micro-report-highlights-ai-and-post-quantum-security-s"
+    ]
+  },
+  {
     "slug": "libwebp-memory-exhaustion-causes-denial-of-service-880dbaac",
     "title": "libwebp Memory Exhaustion Causes Denial of Service",
     "summary": "A memory handling flaw in libwebp lets attackers trigger a denial of service by forcing the library to allocate excessive memory when parsing crafted images. The bug stems from insufficient bounds checking during image decoding, causing uncontrolled allocation and eventual crash. Apply the latest libwebp update or vendor patch to prevent memory exhaustion and service disruption.",
@@ -1192,6 +1397,25 @@ export const news: NewsBrief[] = [
       "article-7159d0f6",
       "7159d0f6",
       "fake-meta-ads-manager-apps-steal-facebook-accounts-587343"
+    ]
+  },
+  {
+    "slug": "aws-expands-enterprise-ai-security-features-at-re-2405cf73",
+    "title": "AWS Expands Enterprise AI Security Features at Re:Invent",
+    "summary": "Amazon Web Services announced new enterprise security features under its Continuum program during the annual AWS Re:Invent conference. The updated capability provides broad enterprise access to specialized artificial intelligence security controls previously restricted to organizations operating within Glasswing or Daybreak frameworks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+    "publishedAt": "2026-12-03T21:47:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aws-expands-enterprise-ai-security-features-at-re",
+      "article-2405cf73",
+      "2405cf73",
+      "aws-expands-enterprise-ai-security-features-at-re-209bc2",
+      "aws-expands-enterprise-ai-security-features-at-re-invent"
     ]
   },
   {
@@ -9325,234 +9549,6 @@ export const news: NewsBrief[] = [
       "21bd2b29",
       "central-banks-warn-ai-attacks-could-disrupt-paymen-70cc8e",
       "central-banks-warn-ai-attacks-could-disrupt-payments"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106008-important-python-markdown-securit-f081d2bb",
-    "title": "RHSA-2026:106008: Important: python-markdown security update",
-    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106008",
-    "publishedAt": "2026-12-01T16:49:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106008-important-python-markdown-securit",
-      "article-f081d2bb",
-      "f081d2bb",
-      "rhsa-2026-106008-important-python-markdown-securit-2ee328",
-      "rhsa-2026-106008-important-python-markdown-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gnome-remotedesktop-security-update-21f19b07",
-    "title": "Red Hat Issues gnome-RemoteDesktop Security Update",
-    "summary": "Red Hat released a security update for gnome-remote-desktop on RHEL 9.6 EUS to fix an important-impact vulnerability. The flaw is referenced by CVE identifiers in the advisory, with a CVSS base score indicating high severity. Security teams should apply the update immediately to mitigate potential exploitation of the remote desktop component.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106004",
-    "publishedAt": "2026-12-01T16:46:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gnome-remotedesktop-security-update",
-      "article-21f19b07",
-      "21f19b07",
-      "red-hat-issues-gnome-remotedesktop-security-update-2ee328"
-    ]
-  },
-  {
-    "slug": "google-anthropic-discover-18-year-old-uefi-secure-72baf050",
-    "title": "Google, Anthropic Discover 18-Year-Old UEFI Secure Boot Flaw",
-    "summary": "An 18-year-old flaw in EDK II’s network-boot code, identified as CVE-2026-97631, was independently discovered by AI models at Google and Anthropic. The vulnerability permits a network-reachable attacker to execute code during pre-OS boot, bypassing Secure Boot protections and enabling arbitrary firmware-level compromise before the operating system loads. Affected firmware vendors should release updates; until then, disabling network boot mitigates risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-    "publishedAt": "2026-12-01T16:31:45.000Z",
-    "cves": [
-      "CVE-2026-97631"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "google-anthropic-discover-18-year-old-uefi-secure",
-      "article-72baf050",
-      "72baf050",
-      "google-anthropic-discover-18-year-old-uefi-secure-31b273",
-      "google-anthropic-discover-18-year-old-uefi-secure-boot-flaw"
-    ]
-  },
-  {
-    "slug": "chinese-speaking-hackers-target-android-phones-in-99d0d855",
-    "title": "Chinese-speaking Hackers Target Android Phones in Romania, UAE",
-    "summary": "ESET researchers identified a group of Chinese-language hackers targeting Android devices in Romania and the UAE. The attackers have deployed new malware with broad capabilities, including data exfiltration and remote control, though no confirmed compromise has been reported. Security teams should monitor for suspicious app installations, enforce device-level encryption, and apply the latest OS patches to mitigate potential threats.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation",
-    "publishedAt": "2026-12-01T16:28:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-speaking-hackers-target-android-phones-in",
-      "article-99d0d855",
-      "99d0d855",
-      "chinese-speaking-hackers-target-android-phones-in-65a1fe",
-      "chinese-speaking-hackers-target-android-phones-in-romania-ua"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-openshift-4-19-57-security-update-2f6da2b8",
-    "title": "Red Hat Releases OpenShift 4.19.57 Security Update",
-    "summary": "Red Hat has issued OpenShift Container Platform 4.19.57, which includes bug fixes and a security update for the 4.19 series. The update addresses multiple vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Administrators should upgrade to 4.19.57 or apply the relevant patches to mitigate the identified security issues.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:102913",
-    "publishedAt": "2026-12-01T16:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-openshift-4-19-57-security-update",
-      "article-2f6da2b8",
-      "2f6da2b8",
-      "red-hat-releases-openshift-4-19-57-security-update-2ee178"
-    ]
-  },
-  {
-    "slug": "google-enables-opt-out-for-ai-training-on-search-h-097ddb7e",
-    "title": "Google Enables Opt-Out for AI Training on Search History",
-    "summary": "Google introduced a new privacy configuration allowing account holders to exclude personal Search activity from generative AI training datasets. The update prevents search interaction data from being ingested into model development pipelines while maintaining active user Search histories. Administrators and individual users can apply the selective privacy setting directly within Google account preferences to restrict data exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-    "publishedAt": "2026-12-01T16:10:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-enables-opt-out-for-ai-training-on-search-h",
-      "article-097ddb7e",
-      "097ddb7e",
-      "google-enables-opt-out-for-ai-training-on-search-h-1f7e68",
-      "google-enables-opt-out-for-ai-training-on-search-history"
-    ]
-  },
-  {
-    "slug": "iranian-group-targets-us-water-systems-across-mult-48ed22b1",
-    "title": "Iranian Group Targets US Water Systems Across Multiple Vendors",
-    "summary": "Iranian-aligned threat group CyberAv3ngers developed an attack platform specifically targeting operational technology deployments across United States water utility systems. The adversary escalated operations beyond external website and display defacements to directly compromise programmable logic controllers from multiple equipment vendors. Operators running industrial control networks must enforce strict network segmentation and isolate programmable logic controllers from public-facing access vectors.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-    "publishedAt": "2026-12-01T15:42:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iranian-group-targets-us-water-systems-across-mult",
-      "article-48ed22b1",
-      "48ed22b1",
-      "iranian-group-targets-us-water-systems-across-mult-6add71",
-      "iranian-group-targets-us-water-systems-across-multiple-vendo"
-    ]
-  },
-  {
-    "slug": "docker-sandboxes-flaw-lets-malicious-ai-agent-kit-3b5d3be1",
-    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-    "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. The vulnerability is tracked as CVE-2026-136998.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-    "publishedAt": "2026-12-01T15:40:23.000Z",
-    "cves": [
-      "CVE-2026-136998"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "docker-sandboxes-flaw-lets-malicious-ai-agent-kit",
-      "article-3b5d3be1",
-      "3b5d3be1",
-      "docker-sandboxes-flaw-lets-malicious-ai-agent-kit-49370c",
-      "docker-sandboxes-flaw-lets-malicious-ai-agent-kit-updates-st"
-    ]
-  },
-  {
-    "slug": "burp-yajl-heap-corruption-vulnerability-e699e893",
-    "title": "Burp YAJL Heap Corruption Vulnerability",
-    "summary": "A YAJL memory allocation flaw in Burp corrupts heap memory when processing oversized inputs, potentially causing denial of service. The flaw lacks remote code execution but can be triggered by attackers who force Burp to handle specially crafted large payloads, leading to crashes. Apply the USN-9304-1 patch or upgrade to the latest Burp version to mitigate the heap corruption risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9304-1",
-    "publishedAt": "2026-12-01T15:07:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "burp-yajl-heap-corruption-vulnerability",
-      "article-e699e893",
-      "e699e893",
-      "burp-yajl-heap-corruption-vulnerability-7e5f66"
-    ]
-  },
-  {
-    "slug": "ai-voice-cloning-undermines-service-desk-identity-710cc675",
-    "title": "AI Voice Cloning Undermines Service Desk Identity Verification",
-    "summary": "AI-powered voice cloning and deepfakes are eroding the reliability of traditional voice-based identity verification used by IT service desks. Specops Software reports that impersonation attacks can now bypass voice authentication, potentially granting attackers access to privileged accounts and sensitive data. The company recommends implementing mandatory identity verification, enhanced account recovery controls, and continuous monitoring to counter deepfake-driven impersonation threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-    "publishedAt": "2026-12-01T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-voice-cloning-undermines-service-desk-identity",
-      "article-710cc675",
-      "710cc675",
-      "ai-voice-cloning-undermines-service-desk-identity-7d5403",
-      "ai-voice-cloning-undermines-service-desk-identity-verificati"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-launches-ai-focused-security-portal-ac266bc0",
-    "title": "Arctic Wolf Launches AI-Focused Security Portal",
-    "summary": "Arctic Wolf launched a new portal for the AI era, helping security teams manage AI risks and benefits. It provides governance, monitoring, and rapid deployment tools for AI agents, addressing operational complexity. Teams should adopt the portal to streamline AI use and enforce controls across cloud and on-premises environments globally.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/meet-the-new-arctic-wolf-portal-built-for-the-ai-era/",
-    "publishedAt": "2026-12-01T15:00:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-launches-ai-focused-security-portal",
-      "article-ac266bc0",
-      "ac266bc0",
-      "arctic-wolf-launches-ai-focused-security-portal-3461d7"
-    ]
-  },
-  {
-    "slug": "huntress-launches-managed-espm-to-detect-remote-ac-5d8b41db",
-    "title": "Huntress Launches Managed ESPM to Detect Remote Access Tools",
-    "summary": "Huntress introduced Managed Endpoint Security Posture Management (ESPM) that scans Windows endpoints for remote access tools. The solution identifies malicious RMM and ClickFix utilities, providing visibility into potential vulnerabilities and preventing unauthorized remote monitoring. Customers can deploy the fully managed ESPM to enforce endpoint hardening, apply patches, and block detected tools, enhancing overall Windows security posture.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/",
-    "publishedAt": "2026-12-01T14:32:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "huntress-launches-managed-espm-to-detect-remote-ac",
-      "article-5d8b41db",
-      "5d8b41db",
-      "huntress-launches-managed-espm-to-detect-remote-ac-329ef1",
-      "huntress-launches-managed-espm-to-detect-remote-access-tools"
     ]
   }
 ];
