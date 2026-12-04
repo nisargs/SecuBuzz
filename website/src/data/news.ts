@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "doordash-breach-via-ai-powered-attack-d36b1251",
+    "title": "DoorDash Breach via AI-Powered Attack",
+    "summary": "DoorDash reported a data breach after threat actors used automated AI tools to infiltrate its systems and exfiltrate customer data. The attack leveraged AI-driven reconnaissance and exploitation, bypassing authentication controls to access sensitive personal information, though no credential theft was reported. DoorDash has notified affected users, is investigating, and will issue security updates to strengthen authentication and monitoring.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "publishedAt": "2026-12-04T01:08:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doordash-breach-via-ai-powered-attack",
+      "article-d36b1251",
+      "d36b1251",
+      "doordash-breach-via-ai-powered-attack-3fbae1"
+    ]
+  },
+  {
     "slug": "libwebp-memory-exhaustion-causes-denial-of-service-880dbaac",
     "title": "libwebp Memory Exhaustion Causes Denial of Service",
     "summary": "A memory handling flaw in libwebp lets attackers trigger a denial of service by forcing the library to allocate excessive memory when parsing crafted images. The bug stems from insufficient bounds checking during image decoding, causing uncontrolled allocation and eventual crash. Apply the latest libwebp update or vendor patch to prevent memory exhaustion and service disruption.",
@@ -105,6 +123,95 @@ export const news: NewsBrief[] = [
       "d65910c5",
       "water-utilities-struggle-amid-attack-pressure-and-1ac4bf",
       "water-utilities-struggle-amid-attack-pressure-and-funding-ga"
+    ]
+  },
+  {
+    "slug": "smb4k-mount-helper-vulnerabilities-expose-privileg-bef311b4",
+    "title": "Smb4K Mount Helper Vulnerabilities Expose Privilege Escalation",
+    "summary": "Smb4K mount helper D-Bus service contains argument handling flaws that let local attackers gain elevated privileges on Ubuntu systems. The flaws, identified as CVE-2017-8849, CVE-2025-66002, and CVE-2025-66003, enable arbitrary unmounts or privilege escalation when untrusted arguments are processed. Ubuntu has released security updates for 16.04 LTS and newer releases; users should apply patches or disable the vulnerable service.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9520-1",
+    "publishedAt": "2026-12-03T22:48:11.000Z",
+    "cves": [
+      "CVE-2017-8849",
+      "CVE-2025-66002",
+      "CVE-2025-66003"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "smb4k-mount-helper-vulnerabilities-expose-privileg",
+      "article-bef311b4",
+      "bef311b4",
+      "smb4k-mount-helper-vulnerabilities-expose-privileg-7e425d",
+      "smb4k-mount-helper-vulnerabilities-expose-privilege-escalati"
+    ]
+  },
+  {
+    "slug": "yubikey-validation-server-vulnerabilities-enable-d-f2f2b4dc",
+    "title": "YubiKey Validation Server Vulnerabilities Enable DoS and Replay",
+    "summary": "YubiKey Validation Server has two remote flaws that let attackers trigger DoS or replay OTPs. CVE-2020-10184 allows unlimited SQL query length in the verify endpoint, exhausting resources, while CVE-2020-10185 permits replay of OTPs via the sync endpoint, potentially bypassing authentication. Security updates are available; users should apply patches and enforce request size limits to mitigate the risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9525-1",
+    "publishedAt": "2026-12-03T22:47:45.000Z",
+    "cves": [
+      "CVE-2020-10184",
+      "CVE-2020-10185"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "yubikey-validation-server-vulnerabilities-enable-d",
+      "article-f2f2b4dc",
+      "f2f2b4dc",
+      "yubikey-validation-server-vulnerabilities-enable-d-7e424a",
+      "yubikey-validation-server-vulnerabilities-enable-dos-and-rep"
+    ]
+  },
+  {
+    "slug": "oj-json-parser-flaws-enable-code-execution-and-dos-dd7a8a70",
+    "title": "Oj JSON Parser Flaws Enable Code Execution and DoS",
+    "summary": "Oj’s JSON parser mishandles long keys, large indent values, and deep nesting, causing disclosure, DoS, or code execution, as seen in CVE-2026-54500, CVE-2026-54502, and CVE-2026-54592. The flaws affect Ubuntu 22.04, 24.04, and 26.04 LTS, exposing applications to privilege escalation. Apply the Ubuntu patches for the affected releases and audit code that processes untrusted JSON to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9518-1",
+    "publishedAt": "2026-12-03T22:46:40.000Z",
+    "cves": [
+      "CVE-2026-54500",
+      "CVE-2026-54502",
+      "CVE-2026-54592"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "oj-json-parser-flaws-enable-code-execution-and-dos",
+      "article-dd7a8a70",
+      "dd7a8a70",
+      "oj-json-parser-flaws-enable-code-execution-and-dos-7e42b3"
+    ]
+  },
+  {
+    "slug": "orthanc-api-allows-authenticated-arbitrary-file-ov-6f85c7b6",
+    "title": "Orthanc API Allows Authenticated Arbitrary File Overwrite",
+    "summary": "Orthanc’s API incorrectly restricts file operations, letting authenticated users overwrite arbitrary files or execute code, as seen in CVE-2023-33466. A separate HTTP Basic Authentication flaw, CVE-2025-15581, allows privilege escalation to administrative level, risking full system compromise. Ubuntu has issued patches for all affected releases; administrators should apply them promptly and verify file-system integrity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9517-1",
+    "publishedAt": "2026-12-03T22:45:43.000Z",
+    "cves": [
+      "CVE-2023-33466",
+      "CVE-2025-15581"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "orthanc-api-allows-authenticated-arbitrary-file-ov",
+      "article-6f85c7b6",
+      "6f85c7b6",
+      "orthanc-api-allows-authenticated-arbitrary-file-ov-7e42b7",
+      "orthanc-api-allows-authenticated-arbitrary-file-overwrite"
     ]
   },
   {
@@ -2831,6 +2938,25 @@ export const news: NewsBrief[] = [
       "article-a0d6615c",
       "a0d6615c",
       "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
+    ]
+  },
+  {
+    "slug": "enterprises-advise-early-post-quantum-cryptography-c2bbc004",
+    "title": "Enterprises Advise Early Post-Quantum Cryptography Adoption",
+    "summary": "The article stresses enterprises must transition to post-quantum cryptographic algorithms before quantum computers become practical. It notes RSA and ECC are vulnerable to Shor’s algorithm and recommends early adoption of lattice-based or hash-based primitives and key-management upgrades. The piece urges organizations to assess algorithm readiness, update libraries, test new crypto stacks, and track NIST PQC standardization.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
+    "publishedAt": "2026-12-03T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "enterprises-advise-early-post-quantum-cryptography",
+      "article-c2bbc004",
+      "c2bbc004",
+      "enterprises-advise-early-post-quantum-cryptography-24e029",
+      "enterprises-advise-early-post-quantum-cryptography-adoption"
     ]
   },
   {
@@ -9423,119 +9549,6 @@ export const news: NewsBrief[] = [
       "article-99211f00",
       "99211f00",
       "boomi-autopilot-maps-enterprise-data-flows-with-ai-6cf281"
-    ]
-  },
-  {
-    "slug": "canadian-government-detects-ai-assisted-cyberattac-7901712b",
-    "title": "Canadian Government Detects AI-Assisted Cyberattack, Warns Service Outages",
-    "summary": "The Canadian Office of the Chief Information Officer reported detecting a suspected AI-assisted cyberattack over several weeks, potentially targeting critical services. The attack’s nature remains unclear, but officials warn that some government services could become unavailable, indicating possible disruption of essential operations. No specific remediation steps are provided; stakeholders should monitor official advisories and prepare contingency plans for service continuity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-    "publishedAt": "2026-12-01T11:11:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "canadian-government-detects-ai-assisted-cyberattac",
-      "article-7901712b",
-      "7901712b",
-      "canadian-government-detects-ai-assisted-cyberattac-32156f",
-      "canadian-government-detects-ai-assisted-cyberattack-warns-se"
-    ]
-  },
-  {
-    "slug": "github-copilot-adds-multiple-ai-reviewers-to-code-21c0f3f3",
-    "title": "GitHub Copilot Adds Multiple AI Reviewers to Code",
-    "summary": "GitHub Copilot now runs several AI reviewers on a single code change, aggregating their findings into one consolidated review. Each reviewer operates independently, allowing distinct models to detect bugs that others might miss, and supports multiple providers for broader coverage. The update introduces Lite, Balanced, and Max tiers, with the Max tier offering the most thorough analysis for enterprise teams.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/",
-    "publishedAt": "2026-12-01T11:03:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-copilot-adds-multiple-ai-reviewers-to-code",
-      "article-21c0f3f3",
-      "21c0f3f3",
-      "github-copilot-adds-multiple-ai-reviewers-to-code-331ced"
-    ]
-  },
-  {
-    "slug": "talos-proposes-continuous-independent-assurance-fo-d2e1f36c",
-    "title": "Talos Proposes Continuous Independent Assurance for AI Era",
-    "summary": "Talos outlines a new continuous independent assurance model for third-party security products as AI capabilities expand. The approach addresses shrinking exploitation windows by recommending ongoing, automated testing cycles that detect vulnerabilities before they are exploited. Security teams should adopt the proposed framework, integrating regular third-party assessments and real-time monitoring to maintain robust defenses.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-    "publishedAt": "2026-12-01T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "talos-proposes-continuous-independent-assurance-fo",
-      "article-d2e1f36c",
-      "d2e1f36c",
-      "talos-proposes-continuous-independent-assurance-fo-3d67ba",
-      "talos-proposes-continuous-independent-assurance-for-ai-era"
-    ]
-  },
-  {
-    "slug": "wp-rocket-vulnerability-exploited-after-patch-0f3de2d8",
-    "title": "WP Rocket Vulnerability Exploited After Patch",
-    "summary": "A critical WP Rocket plugin flaw enabled unauthenticated code execution via insufficient payload download validation. CVE-2026-125812 was patched publicly but remained exploitable for days, allowing attackers to download malicious payloads without authentication. Site owners should confirm the latest WP Rocket update is installed and disable the vulnerable feature until a full patch is applied.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-    "publishedAt": "2026-12-01T10:59:57.000Z",
-    "cves": [
-      "CVE-2026-125812"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "wp-rocket-vulnerability-exploited-after-patch",
-      "article-0f3de2d8",
-      "0f3de2d8",
-      "wp-rocket-vulnerability-exploited-after-patch-170639"
-    ]
-  },
-  {
-    "slug": "turnitin-breach-exposes-user-names-and-emails-1467f6ce",
-    "title": "Turnitin Breach Exposes User Names and Emails",
-    "summary": "Turnitin said attackers exploited software flaws to access systems supporting four academic integrity products from Oct 1 to Nov 23, 2026. The breach may have exposed user names and email addresses, but no data exfiltration beyond the affected systems has been confirmed. Turnitin has applied remediation and advises users to monitor activity and change credentials as a precaution.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-turnitin-flaws/",
-    "publishedAt": "2026-12-01T10:50:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "turnitin-breach-exposes-user-names-and-emails",
-      "article-1467f6ce",
-      "1467f6ce",
-      "turnitin-breach-exposes-user-names-and-emails-28941b"
-    ]
-  },
-  {
-    "slug": "cisa-warns-of-ai-powered-attacks-on-federal-agenci-19302884",
-    "title": "CISA Warns of AI-Powered Attacks on Federal Agencies",
-    "summary": "CISA warned that attackers are using AI tools to target federal agencies' networks. AI-driven techniques accelerate reconnaissance, exploit vulnerabilities, and facilitate credential theft, expanding the attack surface for critical infrastructure. CISA recommends implementing AI-aware monitoring, enforcing strict access controls, and updating security configurations to mitigate emerging threats in the near term.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-    "publishedAt": "2026-12-01T10:47:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-warns-of-ai-powered-attacks-on-federal-agenci",
-      "article-19302884",
-      "19302884",
-      "cisa-warns-of-ai-powered-attacks-on-federal-agenci-41e55b",
-      "cisa-warns-of-ai-powered-attacks-on-federal-agencies"
     ]
   }
 ];

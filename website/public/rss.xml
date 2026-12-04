@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:44:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:31:36 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DoorDash Breach via AI-Powered Attack</title>
+      <link>https://secubuzz.com/news/doordash-breach-via-ai-powered-attack-d36b1251</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doordash-breach-via-ai-powered-attack-d36b1251</guid>
+      <description><![CDATA[DoorDash reported a data breach after threat actors used automated AI tools to infiltrate its systems and exfiltrate customer data. The attack leveraged AI-driven reconnaissance and exploitation, bypassing authentication controls to access sensitive personal information, though no credential theft was reported. DoorDash has notified affected users, is investigating, and will issue security updates to strengthen authentication and monitoring.]]></description>
+      <pubDate>Fri, 04 Dec 2026 01:08:48 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>libwebp Memory Exhaustion Causes Denial of Service</title>
       <link>https://secubuzz.com/news/libwebp-memory-exhaustion-causes-denial-of-service-880dbaac</link>
@@ -51,6 +60,42 @@
       <pubDate>Thu, 03 Dec 2026 22:51:31 GMT</pubDate>
       <source url="https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought">Dark Reading</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Smb4K Mount Helper Vulnerabilities Expose Privilege Escalation</title>
+      <link>https://secubuzz.com/news/smb4k-mount-helper-vulnerabilities-expose-privileg-bef311b4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/smb4k-mount-helper-vulnerabilities-expose-privileg-bef311b4</guid>
+      <description><![CDATA[Smb4K mount helper D-Bus service contains argument handling flaws that let local attackers gain elevated privileges on Ubuntu systems. The flaws, identified as CVE-2017-8849, CVE-2025-66002, and CVE-2025-66003, enable arbitrary unmounts or privilege escalation when untrusted arguments are processed. Ubuntu has released security updates for 16.04 LTS and newer releases; users should apply patches or disable the vulnerable service.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:48:11 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9520-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>YubiKey Validation Server Vulnerabilities Enable DoS and Replay</title>
+      <link>https://secubuzz.com/news/yubikey-validation-server-vulnerabilities-enable-d-f2f2b4dc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/yubikey-validation-server-vulnerabilities-enable-d-f2f2b4dc</guid>
+      <description><![CDATA[YubiKey Validation Server has two remote flaws that let attackers trigger DoS or replay OTPs. CVE-2020-10184 allows unlimited SQL query length in the verify endpoint, exhausting resources, while CVE-2020-10185 permits replay of OTPs via the sync endpoint, potentially bypassing authentication. Security updates are available; users should apply patches and enforce request size limits to mitigate the risks.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:47:45 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9525-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Oj JSON Parser Flaws Enable Code Execution and DoS</title>
+      <link>https://secubuzz.com/news/oj-json-parser-flaws-enable-code-execution-and-dos-dd7a8a70</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/oj-json-parser-flaws-enable-code-execution-and-dos-dd7a8a70</guid>
+      <description><![CDATA[Oj’s JSON parser mishandles long keys, large indent values, and deep nesting, causing disclosure, DoS, or code execution, as seen in CVE-2026-54500, CVE-2026-54502, and CVE-2026-54592. The flaws affect Ubuntu 22.04, 24.04, and 26.04 LTS, exposing applications to privilege escalation. Apply the Ubuntu patches for the affected releases and audit code that processes untrusted JSON to mitigate exploitation.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:46:40 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9518-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Orthanc API Allows Authenticated Arbitrary File Overwrite</title>
+      <link>https://secubuzz.com/news/orthanc-api-allows-authenticated-arbitrary-file-ov-6f85c7b6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/orthanc-api-allows-authenticated-arbitrary-file-ov-6f85c7b6</guid>
+      <description><![CDATA[Orthanc’s API incorrectly restricts file operations, letting authenticated users overwrite arbitrary files or execute code, as seen in CVE-2023-33466. A separate HTTP Basic Authentication flaw, CVE-2025-15581, allows privilege escalation to administrative level, risking full system compromise. Ubuntu has issued patches for all affected releases; administrators should apply them promptly and verify file-system integrity.]]></description>
+      <pubDate>Thu, 03 Dec 2026 22:45:43 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9517-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>ChromeOS Dev Channel Updated to OS 16905.5.0</title>
@@ -411,51 +456,6 @@
       <pubDate>Thu, 03 Dec 2026 16:51:28 GMT</pubDate>
       <source url="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">SecurityWeek</source>
       <category>Ransomware</category>
-    </item>
-    <item>
-      <title>RHSA-2026:107909: Important: perl-Text-CSV_XS security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-107909-important-perl-text-csv-xs-securi-6b2beb47</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-107909-important-perl-text-csv-xs-securi-6b2beb47</guid>
-      <description><![CDATA[An update for perl-Text-CSV_XS is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 03 Dec 2026 16:44:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:107909">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ISC Internship Experience and Honeypot Exploration</title>
-      <link>https://secubuzz.com/news/isc-internship-experience-and-honeypot-exploration-b1e741ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-internship-experience-and-honeypot-exploration-b1e741ed</guid>
-      <description><![CDATA[The author recounts their first interaction with Dr. Ullrich during an internship discussion at the Internet Storm Center. The narrative highlights the ISC’s extensive publications, skilled handlers, and daily Stormcast, and the author’s deep dive into honeypot data. The experience underscores the value of hands-on honeypot analysis for threat intelligence professionals seeking deeper insight into attacker behaviors.]]></description>
-      <pubDate>Thu, 03 Dec 2026 16:26:17 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33568">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Optimizing SOC Efficiency Through Effective Threat Intelligence Utilization</title>
-      <link>https://secubuzz.com/news/optimizing-soc-efficiency-through-effective-threat-a045fe72</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/optimizing-soc-efficiency-through-effective-threat-a045fe72</guid>
-      <description><![CDATA[Security Operations Centers often fail to realize operational efficiency gains despite consuming high volumes of external threat intelligence data. Security analysts continue to expend significant shift hours manually validating indicators, gathering contextual background, and investigating previously documented threats. Organizations require improved operational integration of threat context to minimize manual indicator checking and recover analyst capacity during investigations.]]></description>
-      <pubDate>Thu, 03 Dec 2026 16:20:21 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>BRED Bank Breach Exposes Customer Data, Halts Transactions</title>
-      <link>https://secubuzz.com/news/bred-bank-breach-exposes-customer-data-halts-trans-7a6ed556</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bred-bank-breach-exposes-customer-data-halts-trans-7a6ed556</guid>
-      <description><![CDATA[A cyberattack on French cooperative bank BRED Banque Populaire exposed customers’ personal and banking information, forcing a temporary suspension of online banking services. The attack exploited an undisclosed vulnerability to gain unauthorized access, compromising sensitive data and disrupting transaction processing. BRED applied security patches, enhanced monitoring, and notified affected customers to review account activity and change credentials.]]></description>
-      <pubDate>Thu, 03 Dec 2026 16:15:00 GMT</pubDate>
-      <source url="https://therecord.media/france-cyberattack-bred-breach">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Updates JBoss Apache HTTP Server 2.4.62 SP8</title>
-      <link>https://secubuzz.com/news/red-hat-updates-jboss-apache-http-server-2-4-62-sp-7559babe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-jboss-apache-http-server-2-4-62-sp-7559babe</guid>
-      <description><![CDATA[Red Hat released a security update for JBoss Core Services Apache HTTP Server 2.4.62 SP8, fixing multiple vulnerabilities exploitable by remote attackers. The update is rated Important, with CVSS base scores for each flaw listed in the CVE references, indicating moderate-to-high risk. Apply the patch via Red Hat’s update channels to prevent exploitation.]]></description>
-      <pubDate>Thu, 03 Dec 2026 16:06:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106968">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
