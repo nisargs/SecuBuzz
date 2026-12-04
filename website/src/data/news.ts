@@ -171,6 +171,65 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "w3m-vulnerability-allows-potential-code-execution-4503ddd8",
+    "title": "w3m Vulnerability Allows Potential Code Execution",
+    "summary": "A flaw in w3m’s HTML parser lets attackers supply crafted files that may crash the program or execute code. The issue arises from improper handling of specific HTML elements, enabling unauthenticated remote code execution and denial of service. Ubuntu recommends installing the patched w3m package from the 22.04 LTS repositories and avoiding untrusted HTML files until updated.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9524-1",
+    "publishedAt": "2026-12-03T22:47:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "w3m-vulnerability-allows-potential-code-execution",
+      "article-4503ddd8",
+      "4503ddd8",
+      "w3m-vulnerability-allows-potential-code-execution-7e424e"
+    ]
+  },
+  {
+    "slug": "tcpdf-vulnerabilities-cause-regex-denial-of-servic-dc76466a",
+    "title": "TCPDF Vulnerabilities Cause Regex Denial of Service",
+    "summary": "Multiple CVE-2024-22640, CVE-2024-22641, and CVE-2024-32489 flaws in TCPDF allow attackers to trigger regular expression denial of service by supplying crafted HTML colors, SVG, or syntax. The vulnerabilities affect Ubuntu 14.04 through 22.04 LTS releases and can exhaust CPU resources, potentially disrupting PDF generation services. Ubuntu advises installing the patched TCPDF package and monitoring resource usage to mitigate the denial-of-service risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9522-1",
+    "publishedAt": "2026-12-03T22:47:05.000Z",
+    "cves": [
+      "CVE-2024-22640",
+      "CVE-2024-22641",
+      "CVE-2024-32489"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "tcpdf-vulnerabilities-cause-regex-denial-of-servic",
+      "article-dc76466a",
+      "dc76466a",
+      "tcpdf-vulnerabilities-cause-regex-denial-of-servic-7e4255",
+      "tcpdf-vulnerabilities-cause-regex-denial-of-service"
+    ]
+  },
+  {
+    "slug": "swauth-logs-expose-swift-authentication-tokens-07ec2a59",
+    "title": "Swauth Logs Expose Swift Authentication Tokens",
+    "summary": "A flaw in OpenStack Swift’s Swauth component logs authentication tokens in request URIs, exposing them to potential reuse. The vulnerability allows an attacker to bypass authentication by extracting a token from the log file, potentially granting unauthorized access to Swift storage. Ubuntu recommends applying the latest Swauth update and configuring logging to exclude sensitive data to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9521-1",
+    "publishedAt": "2026-12-03T22:46:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "swauth-logs-expose-swift-authentication-tokens",
+      "article-07ec2a59",
+      "07ec2a59",
+      "swauth-logs-expose-swift-authentication-tokens-7e4259"
+    ]
+  },
+  {
     "slug": "oj-json-parser-flaws-enable-code-execution-and-dos-dd7a8a70",
     "title": "Oj JSON Parser Flaws Enable Code Execution and DoS",
     "summary": "Oj’s JSON parser mishandles long keys, large indent values, and deep nesting, causing disclosure, DoS, or code execution, as seen in CVE-2026-54500, CVE-2026-54502, and CVE-2026-54592. The flaws affect Ubuntu 22.04, 24.04, and 26.04 LTS, exposing applications to privilege escalation. Apply the Ubuntu patches for the affected releases and audit code that processes untrusted JSON to mitigate exploitation.",
@@ -9494,61 +9553,6 @@ export const news: NewsBrief[] = [
       "bb0c4c5c",
       "red-hat-issues-important-libfontenc-security-updat-2ee2d5",
       "red-hat-issues-important-libfontenc-security-update"
-    ]
-  },
-  {
-    "slug": "react2keys-steals-50-000-credentials-via-react2she-5180f5c7",
-    "title": "React2Keys Steals 50,000 Credentials via React2Shell",
-    "summary": "The React2Keys campaign leveraged the React2Shell vulnerability to steal 50,000 high-value credentials from over 400 organizations. Attackers validated and stockpiled the credentials, enabling potential lateral movement and targeted phishing across the victim network. Security teams should apply the vendor-issued patch for React2Shell, enforce multi-factor authentication, and monitor for credential reuse.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-    "publishedAt": "2026-12-01T11:22:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "react2keys-steals-50-000-credentials-via-react2she",
-      "article-5180f5c7",
-      "5180f5c7",
-      "react2keys-steals-50-000-credentials-via-react2she-7366f3",
-      "react2keys-steals-50-000-credentials-via-react2shell"
-    ]
-  },
-  {
-    "slug": "tzrat-steals-android-screens-without-prompt-9df5b641",
-    "title": "TZRat Steals Android Screens Without Prompt",
-    "summary": "TZRat, a new Android malware, secretly streams victims’ screens to remote operators without triggering the screen-sharing prompt. The trojan masquerades as Google Chrome, bypassing notifications, and harvests credentials and lock-screen PINs while providing a live video feed that exposes on-screen activity. No vendor patch is available; security teams should enforce app-store vetting, monitor suspicious Chrome-like processes, and apply device-level controls.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/new-android-malware-3/",
-    "publishedAt": "2026-12-01T11:20:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tzrat-steals-android-screens-without-prompt",
-      "article-9df5b641",
-      "9df5b641",
-      "tzrat-steals-android-screens-without-prompt-bf7e99"
-    ]
-  },
-  {
-    "slug": "boomi-autopilot-maps-enterprise-data-flows-with-ai-99211f00",
-    "title": "Boomi Autopilot Maps Enterprise Data Flows with AI",
-    "summary": "Boomi Autopilot introduces AI agents that map enterprise data flows, enabling automated discovery of vulnerabilities such as stale credentials. The agents operate within the expanded Boomi Data Control Plane, governing data usage and supporting human oversight, reducing unauthorized data access risk. Organizations can adopt Boomi Autopilot to accelerate modernization and AI growth, clearing project backlogs and optimizing integration estates.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/",
-    "publishedAt": "2026-12-01T11:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "boomi-autopilot-maps-enterprise-data-flows-with-ai",
-      "article-99211f00",
-      "99211f00",
-      "boomi-autopilot-maps-enterprise-data-flows-with-ai-6cf281"
     ]
   }
 ];
