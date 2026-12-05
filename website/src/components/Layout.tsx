@@ -7,6 +7,7 @@ import { SmartAppBanner } from './SmartAppBanner';
 import { BottomFeedbackCard } from './BottomFeedbackCard';
 import { FloatingAppToast } from './FloatingAppToast';
 import { MerchToast } from './MerchToast';
+import { RssToast } from './RssToast';
 
 export function Layout() {
   const { pathname } = useLocation();
@@ -36,6 +37,7 @@ export function Layout() {
         aria-label="Bottom actions and dispatches"
         className="fixed bottom-5 left-4 sm:left-6 z-40 flex flex-col gap-2 items-start pointer-events-none"
       >
+        <RssToast />
         <MerchToast />
         <BottomFeedbackCard />
       </aside>

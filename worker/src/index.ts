@@ -2544,9 +2544,48 @@ export default {
         return response;
       }
 
-      // RSS Feed for news briefs
+      // API: Record RSS copy/subscribe telemetry (0 PII)
+      if (url.pathname === '/api/telemetry/rss-click' && request.method === 'POST') {
+        if (env.DB) {
+          try {
+            const body: any = await request.json().catch(() => ({}));
+            const feedType = String(body?.feedType || 'unknown').slice(0, 40);
+            const platform = String(body?.platform || 'unknown').slice(0, 40);
+            const source = String(body?.source || 'unknown').slice(0, 60);
+            const country = request.headers.get('cf-ipcountry') || 'XX';
+            const now = new Date().toISOString();
+            try {
+              await env.DB.prepare(
+                `INSERT INTO rss_clicks (feed_type, platform, source, country, created_at) VALUES (?, ?, ?, ?, ?);`
+              ).bind(feedType, platform, source, country, now).run();
+            } catch (dbErr: any) {
+              if (String(dbErr?.message || '').toLowerCase().includes('no such table')) {
+                await env.DB.prepare(
+                  `CREATE TABLE IF NOT EXISTS rss_clicks (id INTEGER PRIMARY KEY AUTOINCREMENT, feed_type TEXT, platform TEXT, source TEXT, country TEXT, created_at TEXT NOT NULL);`
+                ).run();
+                await env.DB.prepare(
+                  `INSERT INTO rss_clicks (feed_type, platform, source, country, created_at) VALUES (?, ?, ?, ?, ?);`
+                ).bind(feedType, platform, source, country, now).run();
+              }
+            }
+          } catch {}
+        }
+        return jsonResponse({ success: true });
+      }
+
+      // RSS Feed for news briefs (supports optional ?vendors=microsoft,cisco filtering)
       if (url.pathname === '/rss.xml' || url.pathname === '/feed.xml' || url.pathname === '/news/rss.xml') {
-        const articles = await getArticles();
+        let articles = await getArticles();
+        const vendorsParam = (url.searchParams.get('vendors') || '').trim();
+        if (vendorsParam) {
+          const vendorTerms = vendorsParam.split(',').map((v) => v.trim().toLowerCase()).filter(Boolean);
+          if (vendorTerms.length > 0) {
+            articles = articles.filter((a) => {
+              const hay = `${a.headline || a.title || ''} ${a.summary || ''} ${a.source || a.sourceName || ''}`.toLowerCase();
+              return vendorTerms.some((v) => hay.includes(v));
+            });
+          }
+        }
         const rssXml = generateRssXml(articles);
         return new Response(rssXml, {
           status: 200,
@@ -2569,12 +2608,15 @@ export default {
           const yearStart = new Date(Date.UTC(temp.getUTCFullYear(), 0, 1));
           const weekNum = Math.ceil(((temp.getTime() - yearStart.getTime()) / 86400000 + 1) / 7);
           const weekId = `${temp.getUTCFullYear()}-W${String(weekNum).padStart(2, '0')}`;
+          // Deterministic Monday 00:00:00 UTC pubDate for this ISO week so Slack/Teams never re-post
+          const dayOfWeek = d.getUTCDay() || 7;
+          const mondayUtc = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - (dayOfWeek - 1), 0, 0, 0));
           const link = `https://secubuzz.com/digest/${weekId}`;
           items.push(`    <item>
       <title>SecuBuzz Weekly Threat Intelligence Digest — ${weekId}</title>
       <link>${link}</link>
       <guid isPermaLink="true">${link}</guid>
-      <pubDate>${d.toUTCString()}</pubDate>
+      <pubDate>${mondayUtc.toUTCString()}</pubDate>
       <description>Executive weekly synthesis of active zero-days, CISA KEV deadlines, major breaches, and enterprise vendor advisories for ${weekId}.</description>
     </item>`);
         }
@@ -2594,6 +2636,46 @@ ${items.join('\n')}
           headers: {
             'Content-Type': 'application/xml; charset=utf-8',
             'Cache-Control': 'public, max-age=3600, s-maxage=3600',
+            ...CORS_HEADERS,
+          },
+        });
+      }
+
+      // RSS Feed for Threat Advisories (CISA KEV + GitHub)
+      if (url.pathname === '/advisories/rss.xml') {
+        const cisa = await getKevAdvisories();
+        const github = await getGithubAdvisories(cisa);
+        const combined = [...cisa, ...github].slice(0, 50);
+        const items = combined.map((adv: any) => {
+          const cveId = adv.cveID || adv.cve || '';
+          const title = escapeXml(`[${adv.severity || 'HIGH'}] ${cveId} — ${adv.vulnerabilityName || adv.title || adv.product || 'Security Advisory'}`);
+          const link = `https://secubuzz.com/advisories/${encodeURIComponent(cveId.toLowerCase())}`;
+          const desc = escapeXml(adv.shortDescription || adv.summary || '');
+          const pubDate = adv.dateAdded || adv.publishedAt ? new Date(adv.dateAdded || adv.publishedAt).toUTCString() : new Date().toUTCString();
+          return `    <item>
+      <title>${title}</title>
+      <link>${link}</link>
+      <guid isPermaLink="true">${link}</guid>
+      <pubDate>${pubDate}</pubDate>
+      <description>${desc}</description>
+    </item>`;
+        });
+        const advRss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SecuBuzz Threat Advisories (CISA KEV &amp; GitHub)</title>
+    <link>https://secubuzz.com/advisories</link>
+    <description>Real-time CISA Known Exploited Vulnerabilities and GitHub Security Advisories from SecuBuzz.</description>
+    <language>en-us</language>
+    <atom:link href="https://secubuzz.com/advisories/rss.xml" rel="self" type="application/rss+xml" />
+${items.join('\n')}
+  </channel>
+</rss>`;
+        return new Response(advRss, {
+          status: 200,
+          headers: {
+            'Content-Type': 'application/xml; charset=utf-8',
+            'Cache-Control': 'public, max-age=1800, s-maxage=1800',
             ...CORS_HEADERS,
           },
         });

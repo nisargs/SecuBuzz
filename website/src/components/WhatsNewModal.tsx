@@ -19,9 +19,24 @@ interface ReleaseItem {
 
 const RELEASES: ReleaseItem[] = [
   {
+    version: 'Slack & Teams RSS',
+    date: 'December 2026',
+    badge: 'LATEST',
+    tagline: 'Shareable Digest URLs, Weekly Digest RSS & Custom My Stack Feeds',
+    highlights: [
+      {
+        title: 'Slack & Microsoft Teams Feeds',
+        desc: 'Subscribe your team channels directly to /digest/rss.xml or filter /rss.xml?vendors=... from your My Stack sidebar.',
+      },
+      {
+        title: 'Shareable Weekly Digest Links',
+        desc: 'Direct per-week URLs (/digest/2026-W49) with 1-click Share Link copying.',
+      },
+    ],
+  },
+  {
     version: 'v1.2.0',
     date: 'November 2026',
-    badge: 'LATEST',
     tagline: 'Weekly Threat Intelligence Digest, Sticky Navigation & 1-Click Markdown Export',
     highlights: [
       {

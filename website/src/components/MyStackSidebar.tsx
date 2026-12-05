@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { Plus, X, Bookmark, Check, ChevronDown, ExternalLink } from 'lucide-react';
+import { Plus, X, Bookmark, Check, ChevronDown, ExternalLink, Rss } from 'lucide-react';
 import { POPULAR_VENDORS, normalizeCve, isValidVulnerabilityId } from '../data/useMyStack';
 import { getVendorHealth, VENDOR_STATUS_REGISTRY } from '../data/vendorHealth';
 
@@ -166,6 +166,26 @@ export function MyStackSidebar({
     () => displayedIncidents.filter((i) => i.status === 'DEGRADED').length,
     [displayedIncidents]
   );
+
+  const [rssCopied, setRssCopied] = useState(false);
+
+  const handleCopyStackRss = () => {
+    if (selectedVendors.length === 0) return;
+    const vendorsQuery = selectedVendors.map((v) => encodeURIComponent(v.toLowerCase())).join(',');
+    const rssUrl = `https://secubuzz.com/rss.xml?vendors=${vendorsQuery}`;
+    navigator.clipboard.writeText(rssUrl).then(() => {
+      setRssCopied(true);
+      try {
+        const payload = JSON.stringify({ feedType: 'my_stack', platform: 'rss', source: 'my_stack_sidebar' });
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon('/api/telemetry/rss-click', payload);
+        } else {
+          fetch('/api/telemetry/rss-click', { method: 'POST', body: payload, keepalive: true }).catch(() => {});
+        }
+      } catch {}
+      setTimeout(() => setRssCopied(false), 2000);
+    });
+  };
 
   const handleAddCve = (e: React.FormEvent) => {
     e.preventDefault();
@@ -579,6 +599,29 @@ export function MyStackSidebar({
         </div>
       </div>
     )}
+
+      {selectedVendors.length > 0 && (
+        <div className="mt-3 pt-3 border-t border-line/60">
+          <button
+            type="button"
+            onClick={handleCopyStackRss}
+            className="w-full inline-flex items-center justify-center gap-1.5 rounded-md border border-line bg-surface-raised/60 px-2.5 py-1.5 text-[11px] font-medium text-ink transition-colors hover:border-accent/40 hover:text-accent cursor-pointer"
+            title="Copy custom RSS feed URL for your selected My Stack vendors to use in Slack or Microsoft Teams"
+          >
+            {rssCopied ? (
+              <>
+                <Check className="h-3.5 w-3.5 text-emerald-400" />
+                <span className="text-emerald-400 font-semibold">Stack RSS Copied!</span>
+              </>
+            ) : (
+              <>
+                <Rss className="h-3.5 w-3.5 text-accent" />
+                <span>Copy Slack / Teams RSS</span>
+              </>
+            )}
+          </button>
+        </div>
+      )}
     </div>
   );
 }
