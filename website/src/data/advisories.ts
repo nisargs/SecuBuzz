@@ -2,6 +2,33 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-140229",
+    "cveID": "CVE-2026-140229",
+    "slug": "cve-2026-140229",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+    "dateAdded": "2026-12-05",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "The maxDecompressionRatio guard tar added for GHSA-23hp-3jrh-7fpw is evaluated after node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated party who can hand tar.t()/tar.x() an archive can deny service with 65,608 bytes, at stock settings.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9239-v992-p74f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140229"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-139934",
     "slug": "cve-2026-139934",
     "vendor": "Microsoft",
@@ -1395,33 +1422,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141557"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141547",
-    "cveID": "CVE-2026-141547",
-    "slug": "cve-2026-141547",
-    "vendor": "Pip",
-    "product": "pdm",
-    "name": "PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7,
-    "severity": "High",
-    "cwe": "CWE-15",
-    "ransomware": false,
-    "description": "GHSA-qq6c-99pv-prvf was fixed by moving the per-project plugin library out of the project, to <cache_dir>/plugins/<project name>-<hash>. cache_dir is declared global-only, but that is checked only when a value is written.",
-    "requiredAction": "Upgrade pdm to version 2.29.8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fv38-chg5-6pg2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141547"
       }
     ],
     "source": "GITHUB"
