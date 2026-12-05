@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:42:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:45:13 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Kernel Security Update for RHEL 10.2</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-be801080</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-be801080</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 10.2 Extended Update Support, fixing critical vulnerabilities that could enable privilege escalation or remote code execution. The advisory cites CVE links with CVSS scores above 8.0, indicating high-severity memory corruption in the kernel. Apply the patch from the official repository immediately and verify package integrity before installation.]]></description>
+      <pubDate>Sat, 05 Dec 2026 17:29:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109165">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Security Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-bf801213</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-bf801213</guid>
+      <description><![CDATA[Red Hat released a kernel security update for RHEL 10, addressing critical vulnerabilities that could allow privilege escalation or remote code execution. The advisory references CVE identifiers with CVSS scores above 8.0, indicating high-severity kernel memory corruption. Install the patch from the official repository immediately and verify package integrity before deployment.]]></description>
+      <pubDate>Sat, 05 Dec 2026 17:18:00 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109164">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>GL.iNet Used Reverse Shells During Breach Response</title>
       <link>https://secubuzz.com/news/gl-inet-used-reverse-shells-during-breach-response-297dc874</link>
@@ -438,24 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 12:09:36 GMT</pubDate>
       <source url="https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Android App Detects Police Vehicles via Wireless Signal Broadcasting</title>
-      <link>https://secubuzz.com/news/android-app-detects-police-vehicles-via-wireless-s-4666c941</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-app-detects-police-vehicles-via-wireless-s-4666c941</guid>
-      <description><![CDATA[Security researchers highlighted SØPHIA, an Android application designed to detect police vehicles and equipment by monitoring unencrypted Wi-Fi and Bluetooth broadcasts. Modern emergency vehicles continuously emit wireless signals from laptops, dash cams, body cameras, and in-car telematics systems to facilitate device pairing.]]></description>
-      <pubDate>Fri, 04 Dec 2026 12:02:30 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chinese Hackers Abused GitHub for Government Cyber Espionage</title>
-      <link>https://secubuzz.com/news/chinese-hackers-abused-github-for-government-cyber-ac081c78</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chinese-hackers-abused-github-for-government-cyber-ac081c78</guid>
-      <description><![CDATA[Chinese-speaking threat actors leveraged GitHub repository commit histories as command-and-control infrastructure in a two-year espionage campaign dubbed Operation ShadowCloud. Analysis revealed 80,409 exposed commands used alongside backdoors to target government sectors across Asia and Africa. Organizations should monitor developer platform traffic for unauthorized API interactions and deploy enhanced endpoint detection for custom backdoors.]]></description>
-      <pubDate>Fri, 04 Dec 2026 12:02:04 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html">The Hacker News</source>
-      <category>Nation State</category>
     </item>
   </channel>
 </rss>

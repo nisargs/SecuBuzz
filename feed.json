@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:109165",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109165",
+    "title": "Red Hat Issues Kernel Security Update for RHEL 10.2",
+    "headline": "Red Hat Issues Kernel Security Update for RHEL 10.2",
+    "summary": "Red Hat released a kernel security update for RHEL 10.2 Extended Update Support, fixing critical vulnerabilities that could enable privilege escalation or remote code execution. The advisory cites CVE links with CVSS scores above 8.0, indicating high-severity memory corruption in the kernel. Apply the patch from the official repository immediately and verify package integrity before installation.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-05T17:29:25.000Z",
+    "ingestedAt": "2026-12-05T17:43:06.563Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:109165",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:109164",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109164",
+    "title": "Red Hat Issues Kernel Security Update for RHEL 10",
+    "headline": "Red Hat Issues Kernel Security Update for RHEL 10",
+    "summary": "Red Hat released a kernel security update for RHEL 10, addressing critical vulnerabilities that could allow privilege escalation or remote code execution. The advisory references CVE identifiers with CVSS scores above 8.0, indicating high-severity kernel memory corruption. Install the patch from the official repository immediately and verify package integrity before deployment.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-05T17:18:00.000Z",
+    "ingestedAt": "2026-12-05T17:43:06.563Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:109164",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
     "title": "GL.iNet Used Reverse Shells During Breach Response",
@@ -8297,38 +8329,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:106003",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106100",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106100",
-    "title": "Red Hat Releases emacs Patch for Security Flaw",
-    "headline": "Red Hat Releases emacs Patch for Security Flaw",
-    "summary": "A security vulnerability in emacs on Red Hat Enterprise Linux 10 permits potential exploitation, leading Red Hat to issue an Important update. The advisory notes an Important impact and provides CVSS base scores via CVE links, signifying a high-severity risk. Administrators should apply the emacs patch immediately, verify RPM installation, and monitor for anomalous behavior.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T20:48:00.000Z",
-    "ingestedAt": "2026-12-02T04:43:35.773Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:106100",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106001",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106001",
-    "title": "Red Hat Issues gnome-remote-desktop Patch for Remote Exploit",
-    "headline": "Red Hat Issues gnome-remote-desktop Patch for Remote Exploit",
-    "summary": "A flaw in gnome-remote-desktop on Red Hat Enterprise Linux 8.8 allows remote desktop exploitation, prompting an urgent update for SAP and Telecommunications Update Services. Red Hat rates the issue Important, with a CVSS base score accessible via CVE links in the advisory, indicating high-severity risk. Apply the gnome-remote-desktop patch immediately; verify RPM installation and monitor remote sessions for anomalies.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T20:44:08.000Z",
-    "ingestedAt": "2026-12-02T04:43:35.773Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:106001",
     "additionalSources": []
   }
 ]

@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-kernel-security-update-for-rhel-10-be801080",
+    "title": "Red Hat Issues Kernel Security Update for RHEL 10.2",
+    "summary": "Red Hat released a kernel security update for RHEL 10.2 Extended Update Support, fixing critical vulnerabilities that could enable privilege escalation or remote code execution. The advisory cites CVE links with CVSS scores above 8.0, indicating high-severity memory corruption in the kernel. Apply the patch from the official repository immediately and verify package integrity before installation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109165",
+    "publishedAt": "2026-12-05T17:29:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-security-update-for-rhel-10",
+      "article-be801080",
+      "be801080",
+      "red-hat-issues-kernel-security-update-for-rhel-10-2ee489",
+      "red-hat-issues-kernel-security-update-for-rhel-10-2"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-security-update-for-rhel-10-bf801213",
+    "title": "Red Hat Issues Kernel Security Update for RHEL 10",
+    "summary": "Red Hat released a kernel security update for RHEL 10, addressing critical vulnerabilities that could allow privilege escalation or remote code execution. The advisory references CVE identifiers with CVSS scores above 8.0, indicating high-severity kernel memory corruption. Install the patch from the official repository immediately and verify package integrity before deployment.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109164",
+    "publishedAt": "2026-12-05T17:18:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-security-update-for-rhel-10",
+      "article-bf801213",
+      "bf801213",
+      "red-hat-issues-kernel-security-update-for-rhel-10-2ee489"
+    ]
+  },
+  {
     "slug": "gl-inet-used-reverse-shells-during-breach-response-297dc874",
     "title": "GL.iNet Used Reverse Shells During Breach Response",
     "summary": "GL.iNet confirmed reverse-shell connections to customer routers during its November breach response, using an IP address previously flagged by researchers as suspicious. The reverse shells enabled remote command execution on affected devices, exposing them to potential unauthorized control until containment. GL.iNet acknowledged the activity and will review response procedures, but no public patch or firmware update has been released.",
@@ -9517,43 +9554,6 @@ export const news: NewsBrief[] = [
       "abc27642",
       "red-hat-issues-python-markdown-update-for-rhel-10-2ee328",
       "red-hat-issues-python-markdown-update-for-rhel-10-0"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-emacs-patch-for-security-flaw-74373094",
-    "title": "Red Hat Releases emacs Patch for Security Flaw",
-    "summary": "A security vulnerability in emacs on Red Hat Enterprise Linux 10 permits potential exploitation, leading Red Hat to issue an Important update. The advisory notes an Important impact and provides CVSS base scores via CVE links, signifying a high-severity risk. Administrators should apply the emacs patch immediately, verify RPM installation, and monitor for anomalous behavior.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106100",
-    "publishedAt": "2026-12-01T20:48:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-emacs-patch-for-security-flaw",
-      "article-74373094",
-      "74373094",
-      "red-hat-releases-emacs-patch-for-security-flaw-2ee32b"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gnome-remote-desktop-patch-for-remo-413b0253",
-    "title": "Red Hat Issues gnome-remote-desktop Patch for Remote Exploit",
-    "summary": "A flaw in gnome-remote-desktop on Red Hat Enterprise Linux 8.8 allows remote desktop exploitation, prompting an urgent update for SAP and Telecommunications Update Services. Red Hat rates the issue Important, with a CVSS base score accessible via CVE links in the advisory, indicating high-severity risk. Apply the gnome-remote-desktop patch immediately; verify RPM installation and monitor remote sessions for anomalies.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106001",
-    "publishedAt": "2026-12-01T20:44:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gnome-remote-desktop-patch-for-remo",
-      "article-413b0253",
-      "413b0253",
-      "red-hat-issues-gnome-remote-desktop-patch-for-remo-2ee328",
-      "red-hat-issues-gnome-remote-desktop-patch-for-remote-exploit"
     ]
   }
 ];
