@@ -7730,5 +7730,7 @@
   "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
   "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
   "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-  "https://www.huntress.com/blog/huntress-blue-team-resilient-si"
+  "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558"
 ]
