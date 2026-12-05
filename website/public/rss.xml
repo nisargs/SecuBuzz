@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:43:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:39:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mixpanel Reports Unauthorized Access Breach</title>
+      <link>https://secubuzz.com/news/mixpanel-reports-unauthorized-access-breach-67e65e9d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mixpanel-reports-unauthorized-access-breach-67e65e9d</guid>
+      <description><![CDATA[Mixpanel disclosed a breach after threat actors exploited a third-party software vulnerability to gain unauthorized access to its systems. The vulnerability allowed attackers to bypass authentication controls, potentially exposing customer data and analytics configurations, though no exfiltration was confirmed. Mixpanel recommends customers review access logs, apply vendor patches for the affected third-party component, and enforce stricter authentication policies.]]></description>
+      <pubDate>Sat, 05 Dec 2026 20:33:30 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>OpenAI and Anthropic Identify Critical Cryptographic Weaknesses Threatening TLS Security</title>
       <link>https://secubuzz.com/news/openai-and-anthropic-identify-critical-cryptograph-2a0bb9f4</link>
@@ -44,10 +53,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>Red Hat Issues Kernel Security Update for RHEL 10</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-bf801213</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-bf801213</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 10, addressing critical vulnerabilities that could allow privilege escalation or remote code execution. The advisory references CVE identifiers with CVSS scores above 8.0, indicating high-severity kernel memory corruption. Install the patch from the official repository immediately and verify package integrity before deployment.]]></description>
+      <title>Red Hat Releases Critical Kernel Update for RHEL 10.0</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-1-26fdb422</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-1-26fdb422</guid>
+      <description><![CDATA[Red Hat issued a critical kernel update for RHEL 10.0, addressing multiple high-severity vulnerabilities that could enable privilege escalation or remote code execution. The patch fixes several CVEs with CVSS scores above 8.0, eliminating memory corruption flaws that could compromise system integrity. Administrators should apply the update immediately from the official repository and verify package integrity to maintain security.]]></description>
       <pubDate>Sat, 05 Dec 2026 17:18:00 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109164">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 13:27:46 GMT</pubDate>
       <source url="https://cybersecuritynews.com/new-linux-backdoor/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Industry Reacts to AI-Driven Encryption Warnings</title>
-      <link>https://secubuzz.com/news/industry-reacts-to-ai-driven-encryption-warnings-a2e77ad6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/industry-reacts-to-ai-driven-encryption-warnings-a2e77ad6</guid>
-      <description><![CDATA[The NSA has urged a rapid post-quantum transition amid concerns over AI-driven encryption vulnerabilities, prompting industry experts to weigh in. Analysts highlighted Anthropic’s research on quantum-resistant algorithms and the need for agile cryptographic standards to mitigate emerging threats. Organizations should review their encryption stacks, adopt post-quantum primitives, and monitor AI-based cryptanalysis developments.]]></description>
-      <pubDate>Fri, 04 Dec 2026 13:18:36 GMT</pubDate>
-      <source url="https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/">SecurityWeek</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

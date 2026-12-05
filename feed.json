@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "title": "Mixpanel Reports Unauthorized Access Breach",
+    "headline": "Mixpanel Reports Unauthorized Access Breach",
+    "summary": "Mixpanel disclosed a breach after threat actors exploited a third-party software vulnerability to gain unauthorized access to its systems. The vulnerability allowed attackers to bypass authentication controls, potentially exposing customer data and analytics configurations, though no exfiltration was confirmed. Mixpanel recommends customers review access logs, apply vendor patches for the affected third-party component, and enforce stricter authentication policies.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-05T20:33:30.000Z",
+    "ingestedAt": "2026-12-05T20:39:07.543Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
     "title": "OpenAI and Anthropic Identify Critical Cryptographic Weaknesses Threatening TLS Security",
@@ -75,18 +91,23 @@
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:109164",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109164",
-    "title": "Red Hat Issues Kernel Security Update for RHEL 10",
-    "headline": "Red Hat Issues Kernel Security Update for RHEL 10",
-    "summary": "Red Hat released a kernel security update for RHEL 10, addressing critical vulnerabilities that could allow privilege escalation or remote code execution. The advisory references CVE identifiers with CVSS scores above 8.0, indicating high-severity kernel memory corruption. Install the patch from the official repository immediately and verify package integrity before deployment.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
+    "title": "Red Hat Releases Critical Kernel Update for RHEL 10.0",
+    "headline": "Red Hat Releases Critical Kernel Update for RHEL 10.0",
+    "summary": "Red Hat issued a critical kernel update for RHEL 10.0, addressing multiple high-severity vulnerabilities that could enable privilege escalation or remote code execution. The patch fixes several CVEs with CVSS scores above 8.0, eliminating memory corruption flaws that could compromise system integrity. Administrators should apply the update immediately from the official repository and verify package integrity to maintain security.",
+    "category": "CVE",
+    "severity": "CRITICAL",
     "source": "Red Hat Security Advisories",
     "publishedAt": "2026-12-05T17:18:00.000Z",
     "ingestedAt": "2026-12-05T17:43:06.563Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:109164",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109167"
+      }
+    ]
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
@@ -8313,23 +8334,6 @@
     "source": "Red Hat Security Advisories",
     "publishedAt": "2026-12-01T21:03:05.000Z",
     "ingestedAt": "2026-12-02T06:43:09.785Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106101",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106101",
-    "title": "RHSA-2026:106101: Important: gnome-remote-desktop security update",
-    "headline": "RHSA-2026:106101: Important: gnome-remote-desktop security update",
-    "summary": "An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T21:01:30.000Z",
-    "ingestedAt": "2026-12-02T07:43:03.153Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "cves": [],

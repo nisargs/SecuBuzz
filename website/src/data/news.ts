@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "mixpanel-reports-unauthorized-access-breach-67e65e9d",
+    "title": "Mixpanel Reports Unauthorized Access Breach",
+    "summary": "Mixpanel disclosed a breach after threat actors exploited a third-party software vulnerability to gain unauthorized access to its systems. The vulnerability allowed attackers to bypass authentication controls, potentially exposing customer data and analytics configurations, though no exfiltration was confirmed. Mixpanel recommends customers review access logs, apply vendor patches for the affected third-party component, and enforce stricter authentication policies.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "publishedAt": "2026-12-05T20:33:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mixpanel-reports-unauthorized-access-breach",
+      "article-67e65e9d",
+      "67e65e9d",
+      "mixpanel-reports-unauthorized-access-breach-5bc46a"
+    ]
+  },
+  {
     "slug": "openai-and-anthropic-identify-critical-cryptograph-2a0bb9f4",
     "title": "OpenAI and Anthropic Identify Critical Cryptographic Weaknesses Threatening TLS Security",
     "summary": "OpenAI and Anthropic researchers discovered critical mathematical weaknesses in core internet cryptographic algorithms during AI model testing, potentially undermining TLS security. These inherent flaws could allow adversaries to compromise secure communications if weaponized, though no active exploitation has been observed. Affected vendors are evaluating the findings and preparing mitigation guidance, with potential patches forthcoming to address the vulnerabilities.",
@@ -95,21 +113,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-issues-kernel-security-update-for-rhel-10-bf801213",
-    "title": "Red Hat Issues Kernel Security Update for RHEL 10",
-    "summary": "Red Hat released a kernel security update for RHEL 10, addressing critical vulnerabilities that could allow privilege escalation or remote code execution. The advisory references CVE identifiers with CVSS scores above 8.0, indicating high-severity kernel memory corruption. Install the patch from the official repository immediately and verify package integrity before deployment.",
+    "slug": "red-hat-releases-critical-kernel-update-for-rhel-1-26fdb422",
+    "title": "Red Hat Releases Critical Kernel Update for RHEL 10.0",
+    "summary": "Red Hat issued a critical kernel update for RHEL 10.0, addressing multiple high-severity vulnerabilities that could enable privilege escalation or remote code execution. The patch fixes several CVEs with CVSS scores above 8.0, eliminating memory corruption flaws that could compromise system integrity. Administrators should apply the update immediately from the official repository and verify package integrity to maintain security.",
     "category": "Vulnerability",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Red Hat Security Advisories",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109164",
     "publishedAt": "2026-12-05T17:18:00.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109167"
+      }
+    ],
     "aliases": [
-      "red-hat-issues-kernel-security-update-for-rhel-10",
-      "article-bf801213",
-      "bf801213",
-      "red-hat-issues-kernel-security-update-for-rhel-10-2ee489"
+      "red-hat-releases-critical-kernel-update-for-rhel-1",
+      "article-26fdb422",
+      "26fdb422",
+      "red-hat-releases-critical-kernel-update-for-rhel-1-2ee489",
+      "red-hat-releases-critical-kernel-update-for-rhel-10-0"
     ]
   },
   {
@@ -9544,25 +9568,6 @@ export const news: NewsBrief[] = [
       "beba4f0a",
       "rhsa-2026-106000-important-libreoffice-security-up-2ee328",
       "rhsa-2026-106000-important-libreoffice-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106101-important-gnome-remote-desktop-se-7d35ca12",
-    "title": "RHSA-2026:106101: Important: gnome-remote-desktop security update",
-    "summary": "An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106101",
-    "publishedAt": "2026-12-01T21:01:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106101-important-gnome-remote-desktop-se",
-      "article-7d35ca12",
-      "7d35ca12",
-      "rhsa-2026-106101-important-gnome-remote-desktop-se-2ee32b",
-      "rhsa-2026-106101-important-gnome-remote-desktop-security-upd"
     ]
   }
 ];
