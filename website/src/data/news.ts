@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "jetbrains-teamcity-flaw-exploited-to-hijack-build-07e22d76",
+    "title": "JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
+    "summary": "Attackers exploit CVE-2026-136858 in JetBrains TeamCity On-Premises, enabling impersonation of build agents without a TeamCity account. The flaw permits unauthorized build-agent control, letting attackers run arbitrary scripts and exfiltrate code, with exploitation observed on December 3 2026 by watchTowr’s Attacker Eye network.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+    "publishedAt": "2026-12-05T11:52:13.000Z",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "jetbrains-teamcity-flaw-exploited-to-hijack-build",
+      "article-07e22d76",
+      "07e22d76",
+      "jetbrains-teamcity-flaw-exploited-to-hijack-build-226f7c",
+      "jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+    ]
+  },
+  {
     "slug": "ai-cloud-expand-attack-surface-driving-sophisticat-c56490a4",
     "title": "AI, Cloud Expand Attack Surface, Driving Sophisticated Exploitation",
     "summary": "The article explains how AI and cloud expansion enlarge the attack surface in the digital era, driving more sophisticated exploitation. Attackers now use advanced identity theft, vulnerability exploitation, and visibility gaps to compromise interconnected systems across digital assets. Organizations must improve visibility, adopt AI-driven defenses, and prioritize identity protection to counter emerging threats in the evolving threat landscape.",
@@ -9532,25 +9553,6 @@ export const news: NewsBrief[] = [
       "article-7b90ea98",
       "7b90ea98",
       "gnome-remote-desktop-update-fixes-security-issue-2ee329"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106006-important-python-markdown-securit-96893e17",
-    "title": "RHSA-2026:106006: Important: python-markdown security update",
-    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106006",
-    "publishedAt": "2026-12-01T20:39:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106006-important-python-markdown-securit",
-      "article-96893e17",
-      "96893e17",
-      "rhsa-2026-106006-important-python-markdown-securit-2ee328",
-      "rhsa-2026-106006-important-python-markdown-security-update"
     ]
   }
 ];

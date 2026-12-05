@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+    "sourceUrl": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+    "title": "JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
+    "headline": "JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
+    "summary": "Attackers exploit CVE-2026-136858 in JetBrains TeamCity On-Premises, enabling impersonation of build agents without a TeamCity account. The flaw permits unauthorized build-agent control, letting attackers run arbitrary scripts and exfiltrate code, with exploitation observed on December 3 2026 by watchTowr’s Attacker Eye network.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-05T11:52:13.000Z",
+    "ingestedAt": "2026-12-05T13:43:05.089Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
     "sourceUrl": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
     "title": "AI, Cloud Expand Attack Surface, Driving Sophisticated Exploitation",
@@ -8314,22 +8330,5 @@
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:106098",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106006",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106006",
-    "title": "RHSA-2026:106006: Important: python-markdown security update",
-    "headline": "RHSA-2026:106006: Important: python-markdown security update",
-    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T20:39:11.000Z",
-    "ingestedAt": "2026-12-02T02:43:40.956Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]
