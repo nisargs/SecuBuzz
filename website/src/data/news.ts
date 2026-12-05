@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-cloud-expand-attack-surface-driving-sophisticat-c56490a4",
+    "title": "AI, Cloud Expand Attack Surface, Driving Sophisticated Exploitation",
+    "summary": "The article explains how AI and cloud expansion enlarge the attack surface in the digital era, driving more sophisticated exploitation. Attackers now use advanced identity theft, vulnerability exploitation, and visibility gaps to compromise interconnected systems across digital assets. Organizations must improve visibility, adopt AI-driven defenses, and prioritize identity protection to counter emerging threats in the evolving threat landscape.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "publishedAt": "2026-12-05T11:16:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-cloud-expand-attack-surface-driving-sophisticat",
+      "article-c56490a4",
+      "c56490a4",
+      "ai-cloud-expand-attack-surface-driving-sophisticat-5def14",
+      "ai-cloud-expand-attack-surface-driving-sophisticated-exploit"
+    ]
+  },
+  {
     "slug": "nist-accelerates-quantum-safe-encryption-rollout-4318ca9b",
     "title": "NIST Accelerates Quantum-Safe Encryption Rollout",
     "summary": "NIST announced a rapid phase-out of cryptographic algorithms vulnerable to quantum attacks. The directive follows Anthropic AI research highlighting potential quantum threats, urging organizations to prioritize post-quantum cryptography for their highest-risk systems. NIST will release a tighter schedule soon, and agencies are advised to begin migrating to quantum-safe algorithms immediately.",
@@ -1026,22 +1045,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "veeam-vulnerabilities-patched-in-august-now-exploi-e9f8a7a3",
-    "title": "Veeam Vulnerabilities Patched in August Now Exploited",
-    "summary": "The Canadian Centre for Cyber Security reports that attackers are exploiting two critical Veeam vulnerabilities patched in August. The flaws enable unauthenticated remote code execution on Veeam backup servers, allowing attackers to gain full control without user interaction. Veeam has released a patch for the affected versions; security teams should apply the update immediately to mitigate the risk.",
-    "category": "Vulnerability",
+    "slug": "veeam-vulnerabilities-exploited-after-august-patch-4186ec47",
+    "title": "Veeam Vulnerabilities Exploited After August Patch",
+    "summary": "In August 2026, attackers exploited a patched flaw in Veeam Service Provider Console, targeting Veeam backup servers worldwide. The vulnerability, CVE-2026-58072, permits arbitrary file writes and remote code execution, enabling attackers to overwrite critical configuration files and gain full control. Veeam released patch v9.3.0.35057 in August; security teams must apply it immediately and verify configuration integrity to mitigate the risk.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
     "publishedAt": "2026-12-04T10:50:25.000Z",
-    "cves": [],
-    "additionalSources": [],
+    "cves": [
+      "CVE-2026-58072"
+    ],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+      }
+    ],
     "aliases": [
-      "veeam-vulnerabilities-patched-in-august-now-exploi",
-      "article-e9f8a7a3",
-      "e9f8a7a3",
-      "veeam-vulnerabilities-patched-in-august-now-exploi-3b1087",
-      "veeam-vulnerabilities-patched-in-august-now-exploited"
+      "veeam-vulnerabilities-exploited-after-august-patch",
+      "article-4186ec47",
+      "4186ec47",
+      "veeam-vulnerabilities-exploited-after-august-patch-3b1087"
     ]
   },
   {
@@ -9526,25 +9551,6 @@ export const news: NewsBrief[] = [
       "96893e17",
       "rhsa-2026-106006-important-python-markdown-securit-2ee328",
       "rhsa-2026-106006-important-python-markdown-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-xfsprogs-security-updat-0ec55a80",
-    "title": "Red Hat Releases Important xfsprogs Security Update",
-    "summary": "Red Hat issued an Important security update for the xfsprogs package in Linux 9.6 Update Support on December 1, 2026. The update addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, with CVSS scores available via referenced CVE links.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106284",
-    "publishedAt": "2026-12-01T20:36:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-xfsprogs-security-updat",
-      "article-0ec55a80",
-      "0ec55a80",
-      "red-hat-releases-important-xfsprogs-security-updat-2ee330",
-      "red-hat-releases-important-xfsprogs-security-update"
     ]
   }
 ];

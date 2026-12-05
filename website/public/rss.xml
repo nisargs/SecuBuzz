@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:43:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:43:23 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI, Cloud Expand Attack Surface, Driving Sophisticated Exploitation</title>
+      <link>https://secubuzz.com/news/ai-cloud-expand-attack-surface-driving-sophisticat-c56490a4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-cloud-expand-attack-surface-driving-sophisticat-c56490a4</guid>
+      <description><![CDATA[The article explains how AI and cloud expansion enlarge the attack surface in the digital era, driving more sophisticated exploitation. Attackers now use advanced identity theft, vulnerability exploitation, and visibility gaps to compromise interconnected systems across digital assets. Organizations must improve visibility, adopt AI-driven defenses, and prioritize identity protection to counter emerging threats in the evolving threat landscape.]]></description>
+      <pubDate>Sat, 05 Dec 2026 11:16:48 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>NIST Accelerates Quantum-Safe Encryption Rollout</title>
       <link>https://secubuzz.com/news/nist-accelerates-quantum-safe-encryption-rollout-4318ca9b</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 11:36:14 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Acquia Breach Forces Credential Revocation</title>
-      <link>https://secubuzz.com/news/acquia-breach-forces-credential-revocation-0d03a132</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/acquia-breach-forces-credential-revocation-0d03a132</guid>
-      <description><![CDATA[Acquia disclosed a breach exposing customer credentials stored in its environments and pipelines. The compromise likely involved unauthorized access to API keys and deployment tokens, risking data exposure across connected services. Acquia recommends immediate revocation and reissuance of all affected credentials, along with a review of access controls and audit logs.]]></description>
-      <pubDate>Fri, 04 Dec 2026 11:34:01 GMT</pubDate>
-      <source url="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/">SecurityWeek</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
