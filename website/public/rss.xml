@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:30:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:43:13 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>G.SKILL Website Hijacked to Deliver Windows Malware</title>
+      <link>https://secubuzz.com/news/g-skill-website-hijacked-to-deliver-windows-malwar-6989fc18</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/g-skill-website-hijacked-to-deliver-windows-malwar-6989fc18</guid>
+      <description><![CDATA[Attackers hijacked G.SKILL’s official website, redirecting Trident Z Lighting Control download links to a lookalike domain that served malicious Windows installers. The compromise exploited a site-level domain spoofing flaw, allowing users to unknowingly install malware that could execute arbitrary code and exfiltrate data. G.]]></description>
+      <pubDate>Sat, 05 Dec 2026 02:12:14 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/g-skills-official-website-hacked/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>G.SKILL Site Compromised, Malware Distributed via Downloads</title>
       <link>https://secubuzz.com/news/g-skill-site-compromised-malware-distributed-via-d-7da9f983</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 10:50:25 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/">BleepingComputer</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>UK Bans Ransom Payments for Public Sector</title>
-      <link>https://secubuzz.com/news/uk-bans-ransom-payments-for-public-sector-5ef9d82d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-bans-ransom-payments-for-public-sector-5ef9d82d</guid>
-      <description><![CDATA[The UK government has introduced a targeted ban that prohibits public sector organisations and critical infrastructure operators from paying ransoms to cybercriminals. Under the new directive, larger firms are also required to report ransomware incidents to authorities within a specified timeframe. Security teams should review incident response plans and ensure compliance with the updated reporting obligations to avoid regulatory penalties.]]></description>
-      <pubDate>Fri, 04 Dec 2026 10:42:06 GMT</pubDate>
-      <source url="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/">SecurityWeek</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

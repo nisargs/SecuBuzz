@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "g-skill-website-hijacked-to-deliver-windows-malwar-6989fc18",
+    "title": "G.SKILL Website Hijacked to Deliver Windows Malware",
+    "summary": "Attackers hijacked G.SKILL’s official website, redirecting Trident Z Lighting Control download links to a lookalike domain that served malicious Windows installers. The compromise exploited a site-level domain spoofing flaw, allowing users to unknowingly install malware that could execute arbitrary code and exfiltrate data. G.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
+    "publishedAt": "2026-12-05T02:12:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "g-skill-website-hijacked-to-deliver-windows-malwar",
+      "article-6989fc18",
+      "6989fc18",
+      "g-skill-website-hijacked-to-deliver-windows-malwar-756864",
+      "g-skill-website-hijacked-to-deliver-windows-malware"
+    ]
+  },
+  {
     "slug": "g-skill-site-compromised-malware-distributed-via-d-7da9f983",
     "title": "G.SKILL Site Compromised, Malware Distributed via Downloads",
     "summary": "The G.SKILL official website was compromised, and threat actors altered software download links to deliver a Windows backdoor. The malicious payload functions as a stealthy backdoor, enabling remote persistence and credential theft on infected systems. Site administrators should restore original download links, deploy anti-malware scans, and verify integrity of distribution files to prevent further compromise.",
@@ -9520,25 +9539,6 @@ export const news: NewsBrief[] = [
       "article-26935dff",
       "26935dff",
       "rhsa-2026-106286-important-rsyslog-security-update-2ee330"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106276-important-postgresql-security-upd-0a1590c4",
-    "title": "RHSA-2026:106276: Important: postgresql security update",
-    "summary": "An update for postgresql is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106276",
-    "publishedAt": "2026-12-01T20:32:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106276-important-postgresql-security-upd",
-      "article-0a1590c4",
-      "0a1590c4",
-      "rhsa-2026-106276-important-postgresql-security-upd-2ee330",
-      "rhsa-2026-106276-important-postgresql-security-update"
     ]
   }
 ];
