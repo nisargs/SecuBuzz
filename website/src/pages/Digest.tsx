@@ -24,6 +24,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
   const { period, narrative, cisaKevs } = digest;
   const { cveItems, newsItems } = narrative;
   const [copied, setCopied] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
 
   const handleCopy = () => {
     const md = formatDigestMarkdown(digest);
@@ -31,6 +32,15 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
       setCopied(true);
       trackDigestEvent('copy_markdown', digest.period.id, 'button');
       setTimeout(() => setCopied(false), 2000);
+    });
+  };
+
+  const handleCopyLink = () => {
+    const shareUrl = `https://secubuzz.com/digest/${period.id}`;
+    navigator.clipboard.writeText(shareUrl).then(() => {
+      setLinkCopied(true);
+      trackDigestEvent('copy_link', digest.period.id, 'button');
+      setTimeout(() => setLinkCopied(false), 2000);
     });
   };
 
@@ -57,25 +67,44 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
           </p>
         </div>
 
-        {/* Copy Markdown Button */}
-        <button
-          type="button"
-          onClick={handleCopy}
-          className="inline-flex h-8 items-center gap-1.5 rounded-md border border-line bg-surface px-3 text-xs font-medium text-ink transition-colors hover:border-accent/40 hover:text-accent cursor-pointer"
-          title="Copy formatted newsletter markdown for Slack, Teams, or Substack"
-        >
-          {copied ? (
-            <>
-              <CheckIcon className="h-3.5 w-3.5 text-emerald-400" />
-              <span className="text-emerald-400 font-semibold">Copied Summary!</span>
-            </>
-          ) : (
-            <>
-              <CopyIcon className="h-3.5 w-3.5 text-muted" />
-              <span>Copy Markdown</span>
-            </>
-          )}
-        </button>
+        <div className="flex items-center gap-2">
+          {/* Copy Shareable Week Link */}
+          <button
+            type="button"
+            onClick={handleCopyLink}
+            className="inline-flex h-8 items-center gap-1.5 rounded-md border border-line bg-surface px-3 text-xs font-medium text-ink transition-colors hover:border-accent/40 hover:text-accent cursor-pointer"
+            title={`Copy direct link to ${period.id}`}
+          >
+            {linkCopied ? (
+              <>
+                <CheckIcon className="h-3.5 w-3.5 text-emerald-400" />
+                <span className="text-emerald-400 font-semibold">Link Copied!</span>
+              </>
+            ) : (
+              <span>Share Link</span>
+            )}
+          </button>
+
+          {/* Copy Markdown Button */}
+          <button
+            type="button"
+            onClick={handleCopy}
+            className="inline-flex h-8 items-center gap-1.5 rounded-md border border-line bg-surface px-3 text-xs font-medium text-ink transition-colors hover:border-accent/40 hover:text-accent cursor-pointer"
+            title="Copy formatted newsletter markdown for Slack, Teams, or Substack"
+          >
+            {copied ? (
+              <>
+                <CheckIcon className="h-3.5 w-3.5 text-emerald-400" />
+                <span className="text-emerald-400 font-semibold">Copied Summary!</span>
+              </>
+            ) : (
+              <>
+                <CopyIcon className="h-3.5 w-3.5 text-muted" />
+                <span>Copy Markdown</span>
+              </>
+            )}
+          </button>
+        </div>
       </div>
 
       {/* Week Intro / Tempo Sentence */}

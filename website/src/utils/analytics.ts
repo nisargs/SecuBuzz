@@ -15,7 +15,7 @@ export function trackModalOpen(modal: string, source: string = 'unknown') {
 }
 
 export function trackDigestEvent(
-  eventType: 'view' | 'copy_markdown',
+  eventType: 'view' | 'copy_markdown' | 'copy_link',
   weekId?: string,
   source: string = 'digest_page'
 ) {

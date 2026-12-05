@@ -1144,6 +1144,8 @@ function isKnownSpaRoute(pathname: string, articlesList: ArticleItem[], advisori
 
   if (STATIC_ROUTES.has(clean)) return true;
 
+  if (/^\/digest\/20\d{2}-w\d{2}$/i.test(clean)) return true;
+
   if (clean.startsWith('/news/')) {
     const rawSlug = clean.slice('/news/'.length).toLowerCase();
     const slug = decodeURIComponent(rawSlug).replace(/\.html?$/i, '');
@@ -2551,6 +2553,47 @@ export default {
           headers: {
             'Content-Type': 'application/xml; charset=utf-8',
             'Cache-Control': 'public, max-age=1800',
+            ...CORS_HEADERS,
+          },
+        });
+      }
+
+      // RSS Feed for Weekly Threat Intelligence Digest
+      if (url.pathname === '/digest/rss.xml') {
+        const now = new Date();
+        const items: string[] = [];
+        for (let i = 0; i < 8; i++) {
+          const d = new Date(now.getTime() - i * 7 * 86400000);
+          const temp = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()));
+          temp.setUTCDate(temp.getUTCDate() + 4 - (temp.getUTCDay() || 7));
+          const yearStart = new Date(Date.UTC(temp.getUTCFullYear(), 0, 1));
+          const weekNum = Math.ceil(((temp.getTime() - yearStart.getTime()) / 86400000 + 1) / 7);
+          const weekId = `${temp.getUTCFullYear()}-W${String(weekNum).padStart(2, '0')}`;
+          const link = `https://secubuzz.com/digest/${weekId}`;
+          items.push(`    <item>
+      <title>SecuBuzz Weekly Threat Intelligence Digest — ${weekId}</title>
+      <link>${link}</link>
+      <guid isPermaLink="true">${link}</guid>
+      <pubDate>${d.toUTCString()}</pubDate>
+      <description>Executive weekly synthesis of active zero-days, CISA KEV deadlines, major breaches, and enterprise vendor advisories for ${weekId}.</description>
+    </item>`);
+        }
+        const digestRss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SecuBuzz Weekly Threat Intelligence Digest</title>
+    <link>https://secubuzz.com/digest</link>
+    <description>Weekly executive cybersecurity intelligence briefings from SecuBuzz.</description>
+    <language>en-us</language>
+    <atom:link href="https://secubuzz.com/digest/rss.xml" rel="self" type="application/rss+xml" />
+${items.join('\n')}
+  </channel>
+</rss>`;
+        return new Response(digestRss, {
+          status: 200,
+          headers: {
+            'Content-Type': 'application/xml; charset=utf-8',
+            'Cache-Control': 'public, max-age=3600, s-maxage=3600',
             ...CORS_HEADERS,
           },
         });
