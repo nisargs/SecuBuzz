@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "title": "GL.iNet Used Reverse Shells During Breach Response",
+    "headline": "GL.iNet Used Reverse Shells During Breach Response",
+    "summary": "GL.iNet confirmed reverse-shell connections to customer routers during its November breach response, using an IP address previously flagged by researchers as suspicious. The reverse shells enabled remote command execution on affected devices, exposing them to potential unauthorized control until containment. GL.iNet acknowledged the activity and will review response procedures, but no public patch or firmware update has been released.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-05T15:05:15.000Z",
+    "ingestedAt": "2026-12-05T15:43:05.779Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
     "title": "CTM360 Distributes Casino Scam Apps via Fake Play Pages",
@@ -8313,22 +8329,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:106001",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106102",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106102",
-    "title": "Python-Markdown Update Addresses Security Flaw",
-    "headline": "Python-Markdown Update Addresses Security Flaw",
-    "summary": "Red Hat released a python-markdown update for RHEL 9.4 SAP that fixes a code-execution flaw triggered by malformed markdown. The vulnerability stems from inadequate sanitization of markdown input, allowing arbitrary code execution when rendered, though no public exploit exists. Apply the patch via yum or dnf; it is included in the RHEL 9.4 SAP update stream.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T20:42:03.000Z",
-    "ingestedAt": "2026-12-01T20:43:13.587Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:106102",
     "additionalSources": []
   }
 ]

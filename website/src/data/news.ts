@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "gl-inet-used-reverse-shells-during-breach-response-297dc874",
+    "title": "GL.iNet Used Reverse Shells During Breach Response",
+    "summary": "GL.iNet confirmed reverse-shell connections to customer routers during its November breach response, using an IP address previously flagged by researchers as suspicious. The reverse shells enabled remote command execution on affected devices, exposing them to potential unauthorized control until containment. GL.iNet acknowledged the activity and will review response procedures, but no public patch or firmware update has been released.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "publishedAt": "2026-12-05T15:05:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gl-inet-used-reverse-shells-during-breach-response",
+      "article-297dc874",
+      "297dc874",
+      "gl-inet-used-reverse-shells-during-breach-response-155f08"
+    ]
+  },
+  {
     "slug": "ctm360-distributes-casino-scam-apps-via-fake-play-a02a1214",
     "title": "CTM360 Distributes Casino Scam Apps via Fake Play Pages",
     "summary": "CTM360 has deployed counterfeit Google Play and App Store pages that lure users into downloading casino-style scam applications. The malicious apps embed phishing mechanisms that harvest login credentials and payment details, exploiting users’ trust in official app marketplaces. Security teams should block the counterfeit URLs, enforce app-store verification, and educate users to verify publisher authenticity before installation.",
@@ -9536,24 +9554,6 @@ export const news: NewsBrief[] = [
       "413b0253",
       "red-hat-issues-gnome-remote-desktop-patch-for-remo-2ee328",
       "red-hat-issues-gnome-remote-desktop-patch-for-remote-exploit"
-    ]
-  },
-  {
-    "slug": "python-markdown-update-addresses-security-flaw-608d3286",
-    "title": "Python-Markdown Update Addresses Security Flaw",
-    "summary": "Red Hat released a python-markdown update for RHEL 9.4 SAP that fixes a code-execution flaw triggered by malformed markdown. The vulnerability stems from inadequate sanitization of markdown input, allowing arbitrary code execution when rendered, though no public exploit exists. Apply the patch via yum or dnf; it is included in the RHEL 9.4 SAP update stream.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106102",
-    "publishedAt": "2026-12-01T20:42:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "python-markdown-update-addresses-security-flaw",
-      "article-608d3286",
-      "608d3286",
-      "python-markdown-update-addresses-security-flaw-2ee32b"
     ]
   }
 ];
