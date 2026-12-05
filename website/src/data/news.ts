@@ -11,6 +11,49 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "google-fixes-215-android-flaws-in-november-2026-bu-5b974df7",
+    "title": "Google Fixes 215 Android Flaws in November 2026 Bulletin",
+    "summary": "Google released the November 2026 Android Security Bulletin, addressing 215 vulnerabilities across core Android Framework, System, and vendor components. The bulletin details 23 Critical flaws, including CVE-2026-58868, CVE-2026-58876, CVE-2026-58936, CVE-2026-55275, and CVE-2026-55283, which enable remote code execution or elevation of privilege. Devices must install the 2026-11-05 security patch level or vendor firmware updates to fully remediate the disclosed flaws.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Android Security Bulletin",
+    "sourceUrl": "https://source.android.com/docs/security/bulletin/2026/2026-11-01",
+    "publishedAt": "2026-12-05T23:48:01.075Z",
+    "cves": [
+      "CVE-2026-58868",
+      "CVE-2026-58876",
+      "CVE-2026-58936",
+      "CVE-2026-55275",
+      "CVE-2026-55283",
+      "CVE-2026-58984",
+      "CVE-2026-58814",
+      "CVE-2026-58882",
+      "CVE-2026-53256",
+      "CVE-2026-59044",
+      "CVE-2026-59045",
+      "CVE-2026-80604",
+      "CVE-2026-89774",
+      "CVE-2026-59048",
+      "CVE-2026-20499",
+      "CVE-2026-20519",
+      "CVE-2026-20520",
+      "CVE-2026-20545",
+      "CVE-2026-20546",
+      "CVE-2026-20547",
+      "CVE-2026-20548",
+      "CVE-2026-20549",
+      "CVE-2026-25285"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "google-fixes-215-android-flaws-in-november-2026-bu",
+      "article-5b974df7",
+      "5b974df7",
+      "google-fixes-215-android-flaws-in-november-2026-bu-1d65bf",
+      "google-fixes-215-android-flaws-in-november-2026-bulletin"
+    ]
+  },
+  {
     "slug": "mixpanel-reports-unauthorized-access-breach-67e65e9d",
     "title": "Mixpanel Reports Unauthorized Access Breach",
     "summary": "Mixpanel disclosed a breach after threat actors exploited a third-party software vulnerability to gain unauthorized access to its systems. The vulnerability allowed attackers to bypass authentication controls, potentially exposing customer data and analytics configurations, though no exfiltration was confirmed. Mixpanel recommends customers review access logs, apply vendor patches for the affected third-party component, and enforce stricter authentication policies.",
@@ -9549,25 +9592,6 @@ export const news: NewsBrief[] = [
       "article-0cbe1323",
       "0cbe1323",
       "red-hat-issues-emacs-update-for-rhel-10-2-2ee329"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106000-important-libreoffice-security-up-beba4f0a",
-    "title": "RHSA-2026:106000: Important: libreoffice security update",
-    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106000",
-    "publishedAt": "2026-12-01T21:03:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106000-important-libreoffice-security-up",
-      "article-beba4f0a",
-      "beba4f0a",
-      "rhsa-2026-106000-important-libreoffice-security-up-2ee328",
-      "rhsa-2026-106000-important-libreoffice-security-update"
     ]
   }
 ];
