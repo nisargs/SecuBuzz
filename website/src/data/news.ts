@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cisa-flags-three-active-exploited-pingidm-azure-fl-7337bbe8",
+    "title": "CISA Flags Three Active Exploited PingIDM, Azure Flaws",
+    "summary": "CISA added three exploitation vulnerabilities to its KEV catalog, targeting Ping Identity PingIDM and Microsoft Azure API Management via code execution. The flaw CVE-2026-80325, rated CVSS 9.3, allows unauthenticated attackers to execute arbitrary code on affected services, compromising federal agency data. CISA recommends patching by December 7, 2026, and urges immediate deployment of vendor releases or mitigations to prevent exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "publishedAt": "2026-12-05T05:51:09.000Z",
+    "cves": [
+      "CVE-2026-80325"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-flags-three-active-exploited-pingidm-azure-fl",
+      "article-7337bbe8",
+      "7337bbe8",
+      "cisa-flags-three-active-exploited-pingidm-azure-fl-5d19e6",
+      "cisa-flags-three-active-exploited-pingidm-azure-flaws"
+    ]
+  },
+  {
     "slug": "g-skill-website-hijacked-to-deliver-windows-malwar-6989fc18",
     "title": "G.SKILL Website Hijacked to Deliver Windows Malware",
     "summary": "Attackers hijacked G.SKILL’s official website, redirecting Trident Z Lighting Control download links to a lookalike domain that served malicious Windows installers. The compromise exploited a site-level domain spoofing flaw, allowing users to unknowingly install malware that could execute arbitrary code and exfiltrate data. G.",
@@ -9521,24 +9542,6 @@ export const news: NewsBrief[] = [
       "ffcb096e",
       "rhsa-2026-106002-important-gnome-remote-desktop-se-2ee328",
       "rhsa-2026-106002-important-gnome-remote-desktop-security-upd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106286-important-rsyslog-security-update-26935dff",
-    "title": "RHSA-2026:106286: Important: rsyslog security update",
-    "summary": "An update for rsyslog is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106286",
-    "publishedAt": "2026-12-01T20:32:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106286-important-rsyslog-security-update",
-      "article-26935dff",
-      "26935dff",
-      "rhsa-2026-106286-important-rsyslog-security-update-2ee330"
     ]
   }
 ];
