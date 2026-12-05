@@ -2643,14 +2643,15 @@ ${items.join('\n')}
 
       // RSS Feed for Threat Advisories (CISA KEV + GitHub)
       if (url.pathname === '/advisories/rss.xml') {
+        const esc = (s: string) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
         const cisa = await getKevAdvisories();
         const github = await getGithubAdvisories(cisa);
         const combined = [...cisa, ...github].slice(0, 50);
         const items = combined.map((adv: any) => {
           const cveId = adv.cveID || adv.cve || '';
-          const title = escapeXml(`[${adv.severity || 'HIGH'}] ${cveId} — ${adv.vulnerabilityName || adv.title || adv.product || 'Security Advisory'}`);
+          const title = esc(`[${adv.severity || 'HIGH'}] ${cveId} — ${adv.vulnerabilityName || adv.title || adv.product || 'Security Advisory'}`);
           const link = `https://secubuzz.com/advisories/${encodeURIComponent(cveId.toLowerCase())}`;
-          const desc = escapeXml(adv.shortDescription || adv.summary || '');
+          const desc = esc(adv.shortDescription || adv.summary || '');
           const pubDate = adv.dateAdded || adv.publishedAt ? new Date(adv.dateAdded || adv.publishedAt).toUTCString() : new Date().toUTCString();
           return `    <item>
       <title>${title}</title>
