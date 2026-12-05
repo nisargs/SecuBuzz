@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:43:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:43:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI and Anthropic Identify Critical Cryptographic Weaknesses Threatening TLS Security</title>
+      <link>https://secubuzz.com/news/openai-and-anthropic-identify-critical-cryptograph-2a0bb9f4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openai-and-anthropic-identify-critical-cryptograph-2a0bb9f4</guid>
+      <description><![CDATA[OpenAI and Anthropic researchers discovered critical mathematical weaknesses in core internet cryptographic algorithms during AI model testing, potentially undermining TLS security. These inherent flaws could allow adversaries to compromise secure communications if weaponized, though no active exploitation has been observed. Affected vendors are evaluating the findings and preparing mitigation guidance, with potential patches forthcoming to address the vulnerabilities.]]></description>
+      <pubDate>Sat, 05 Dec 2026 19:29:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>UK Spy Chief Warns of AI Catastrophic Risks</title>
+      <link>https://secubuzz.com/news/uk-spy-chief-warns-of-ai-catastrophic-risks-af6aad66</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-spy-chief-warns-of-ai-catastrophic-risks-af6aad66</guid>
+      <description><![CDATA[The UK’s chief of intelligence warned that artificial intelligence poses catastrophic risks and could disrupt cyber operations worldwide. She urged developers to keep human oversight in AI labs and to open technologies for rigorous testing before deployment. The statement serves as a call for policy makers to enforce safeguards and for security teams to prepare for potential AI-driven threats.]]></description>
+      <pubDate>Sat, 05 Dec 2026 18:48:22 GMT</pubDate>
+      <source url="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/">SecurityWeek</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Issues Kernel Security Update for RHEL 10.2</title>
       <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-be801080</link>
@@ -161,6 +179,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Frontier AI Models Reshape Cybersecurity, Fundamentals Persist</title>
+      <link>https://secubuzz.com/news/frontier-ai-models-reshape-cybersecurity-fundament-db1db0c8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/frontier-ai-models-reshape-cybersecurity-fundament-db1db0c8</guid>
+      <description><![CDATA[Frontier AI models are reshaping cybersecurity operations, yet core defensive principles remain unchanged. The article examines how generative models can both automate threat detection and introduce new attack vectors, but notes that existing security controls still apply. Security teams should integrate AI tools while maintaining traditional safeguards and continuous monitoring.]]></description>
+      <pubDate>Fri, 04 Dec 2026 18:59:17 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Releases Critical Kernel Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-35ccbcb9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-35ccbcb9</guid>
@@ -185,6 +212,15 @@
       <description><![CDATA[FBI launches Countershift to counter AI-speed attacks targeting federal agencies. Agentic attack frameworks exploit accelerated AI to breach systems, while NSA warns that existing cryptography is vulnerable to quantum attacks, urging immediate post-quantum migration. Countershift offers mitigation guidance; agencies should adopt post-quantum algorithms and monitor for AI-driven exploitation in 2026.]]></description>
       <pubDate>Fri, 04 Dec 2026 18:30:09 GMT</pubDate>
       <source url="https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/">SentinelOne</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Frontier AI Claims Reviewed, No Immediate Threat</title>
+      <link>https://secubuzz.com/news/frontier-ai-claims-reviewed-no-immediate-threat-2207af17</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/frontier-ai-claims-reviewed-no-immediate-threat-2207af17</guid>
+      <description><![CDATA[The article reviews prevailing claims that frontier AI models will generate new cybersecurity challenges. It argues that while additional vulnerabilities may emerge, current defensive practices remain effective and no immediate existential threat is evident. Practitioners should monitor developments but continue to rely on established threat-detection frameworks in the near term.]]></description>
+      <pubDate>Fri, 04 Dec 2026 18:15:04 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation">Dark Reading</source>
       <category>General</category>
     </item>
     <item>
@@ -419,42 +455,6 @@
       <description><![CDATA[The NSA has urged a rapid post-quantum transition amid concerns over AI-driven encryption vulnerabilities, prompting industry experts to weigh in. Analysts highlighted Anthropic’s research on quantum-resistant algorithms and the need for agile cryptographic standards to mitigate emerging threats. Organizations should review their encryption stacks, adopt post-quantum primitives, and monitor AI-based cryptanalysis developments.]]></description>
       <pubDate>Fri, 04 Dec 2026 13:18:36 GMT</pubDate>
       <source url="https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chinese Hackers Target Russian, Belarusian Organizations</title>
-      <link>https://secubuzz.com/news/chinese-hackers-target-russian-belarusian-organiza-7395a5c3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chinese-hackers-target-russian-belarusian-organiza-7395a5c3</guid>
-      <description><![CDATA[Chinese-speaking hackers targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, according to Kaspersky researchers. The operation likely involved credential theft and data exfiltration, though specific techniques remain undisclosed. Kaspersky recommends monitoring for suspicious lateral movement and strengthening MFA on critical systems.]]></description>
-      <pubDate>Fri, 04 Dec 2026 13:15:00 GMT</pubDate>
-      <source url="https://therecord.media/china-hackers-russia-belarus">The Record</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>OpenEMR Vulnerabilities Exploited for Credential Theft</title>
-      <link>https://secubuzz.com/news/openemr-vulnerabilities-exploited-for-credential-t-b797bf64</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openemr-vulnerabilities-exploited-for-credential-t-b797bf64</guid>
-      <description><![CDATA[Threat actors exploited multiple OpenEMR vulnerabilities within 24 hours of disclosure to harvest user credentials. The flaws allowed unauthenticated remote code execution via malformed database queries, enabling attackers to read session tokens and login credentials, potentially compromising patient data. OpenEMR maintainers released patches for the affected modules; administrators should apply the latest updates and enforce strict access controls.]]></description>
-      <pubDate>Fri, 04 Dec 2026 13:05:24 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Wiz Launches Fast Cloud Remediation Tool</title>
-      <link>https://secubuzz.com/news/wiz-launches-fast-cloud-remediation-tool-1492c557</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-launches-fast-cloud-remediation-tool-1492c557</guid>
-      <description><![CDATA[Wiz has released its Cloud Remediation and Response platform, now generally available, to enable security teams to dismantle attack paths within their cloud environments. The solution applies least-privilege principles and deploys revertible actions, orchestrated through Green Agent and Wiz Workflows, to contain threats. Teams should integrate the tool into their security operations, configure workflows, and monitor remediation outcomes.]]></description>
-      <pubDate>Fri, 04 Dec 2026 13:00:01 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Dev 161 Released for Android</title>
-      <link>https://secubuzz.com/news/chrome-dev-161-released-for-android-79df0f46</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-161-released-for-android-79df0f46</guid>
-      <description><![CDATA[Google has released Chrome Dev 161 (161.0.8198.0) for Android, adding new features and platform updates. The update includes changes documented in the Git log and enhancements discussed on the Chromium blog, improving performance and security for developers. Users should download the new build from Google Play and report any issues through the bug-tracking system.]]></description>
-      <pubDate>Fri, 04 Dec 2026 12:13:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update.html">Google Chrome Releases</source>
       <category>General</category>
     </item>
   </channel>

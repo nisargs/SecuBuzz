@@ -11,6 +11,52 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "openai-and-anthropic-identify-critical-cryptograph-2a0bb9f4",
+    "title": "OpenAI and Anthropic Identify Critical Cryptographic Weaknesses Threatening TLS Security",
+    "summary": "OpenAI and Anthropic researchers discovered critical mathematical weaknesses in core internet cryptographic algorithms during AI model testing, potentially undermining TLS security. These inherent flaws could allow adversaries to compromise secure communications if weaponized, though no active exploitation has been observed. Affected vendors are evaluating the findings and preparing mitigation guidance, with potential patches forthcoming to address the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "publishedAt": "2026-12-05T19:29:11.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/"
+      },
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      }
+    ],
+    "aliases": [
+      "openai-and-anthropic-identify-critical-cryptograph",
+      "article-2a0bb9f4",
+      "2a0bb9f4",
+      "openai-and-anthropic-identify-critical-cryptograph-4a7d7e",
+      "openai-and-anthropic-identify-critical-cryptographic-weaknes"
+    ]
+  },
+  {
+    "slug": "uk-spy-chief-warns-of-ai-catastrophic-risks-af6aad66",
+    "title": "UK Spy Chief Warns of AI Catastrophic Risks",
+    "summary": "The UK’s chief of intelligence warned that artificial intelligence poses catastrophic risks and could disrupt cyber operations worldwide. She urged developers to keep human oversight in AI labs and to open technologies for rigorous testing before deployment. The statement serves as a call for policy makers to enforce safeguards and for security teams to prepare for potential AI-driven threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "publishedAt": "2026-12-05T18:48:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-spy-chief-warns-of-ai-catastrophic-risks",
+      "article-af6aad66",
+      "af6aad66",
+      "uk-spy-chief-warns-of-ai-catastrophic-risks-362964"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-security-update-for-rhel-10-be801080",
     "title": "Red Hat Issues Kernel Security Update for RHEL 10.2",
     "summary": "Red Hat released a kernel security update for RHEL 10.2 Extended Update Support, fixing critical vulnerabilities that could enable privilege escalation or remote code execution. The advisory cites CVE links with CVSS scores above 8.0, indicating high-severity memory corruption in the kernel. Apply the patch from the official repository immediately and verify package integrity before installation.",
@@ -341,6 +387,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "frontier-ai-models-reshape-cybersecurity-fundament-db1db0c8",
+    "title": "Frontier AI Models Reshape Cybersecurity, Fundamentals Persist",
+    "summary": "Frontier AI models are reshaping cybersecurity operations, yet core defensive principles remain unchanged. The article examines how generative models can both automate threat detection and introduce new attack vectors, but notes that existing security controls still apply. Security teams should integrate AI tools while maintaining traditional safeguards and continuous monitoring.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+    "publishedAt": "2026-12-04T18:59:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "frontier-ai-models-reshape-cybersecurity-fundament",
+      "article-db1db0c8",
+      "db1db0c8",
+      "frontier-ai-models-reshape-cybersecurity-fundament-58a49f",
+      "frontier-ai-models-reshape-cybersecurity-fundamentals-persis"
+    ]
+  },
+  {
     "slug": "red-hat-releases-critical-kernel-security-update-35ccbcb9",
     "title": "Red Hat Releases Critical Kernel Security Update",
     "summary": "Red Hat released a critical kernel security update for RHEL 8.4 AMCS and EUS LLA. The update patches multiple kernel flaws rated CVSS 9.0-10.0, each identified by a CVE reference. Apply the update immediately; verify CVE links for detailed impact and ensure kernel version compliance to maintain critical security posture.",
@@ -393,6 +458,24 @@ export const news: NewsBrief[] = [
       "6aafbfa4",
       "fbi-countershift-agentic-attacks-nsa-post-quantum-71fb0b",
       "fbi-countershift-agentic-attacks-nsa-post-quantum-urgency"
+    ]
+  },
+  {
+    "slug": "frontier-ai-claims-reviewed-no-immediate-threat-2207af17",
+    "title": "Frontier AI Claims Reviewed, No Immediate Threat",
+    "summary": "The article reviews prevailing claims that frontier AI models will generate new cybersecurity challenges. It argues that while additional vulnerabilities may emerge, current defensive practices remain effective and no immediate existential threat is evident. Practitioners should monitor developments but continue to rely on established threat-detection frameworks in the near term.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+    "publishedAt": "2026-12-04T18:15:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "frontier-ai-claims-reviewed-no-immediate-threat",
+      "article-2207af17",
+      "2207af17",
+      "frontier-ai-claims-reviewed-no-immediate-threat-463445"
     ]
   },
   {
@@ -9480,80 +9563,6 @@ export const news: NewsBrief[] = [
       "7d35ca12",
       "rhsa-2026-106101-important-gnome-remote-desktop-se-2ee32b",
       "rhsa-2026-106101-important-gnome-remote-desktop-security-upd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106007-important-python-markdown-securit-e6b6307b",
-    "title": "RHSA-2026:106007: Important: python-markdown security update",
-    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106007",
-    "publishedAt": "2026-12-01T21:00:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106007-important-python-markdown-securit",
-      "article-e6b6307b",
-      "e6b6307b",
-      "rhsa-2026-106007-important-python-markdown-securit-2ee328",
-      "rhsa-2026-106007-important-python-markdown-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106287-important-rsyslog-security-update-e41b594b",
-    "title": "RHSA-2026:106287: Important: rsyslog security update",
-    "summary": "An update for rsyslog is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106287",
-    "publishedAt": "2026-12-01T20:57:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106287-important-rsyslog-security-update",
-      "article-e41b594b",
-      "e41b594b",
-      "rhsa-2026-106287-important-rsyslog-security-update-2ee330"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106290-important-gdb-security-update-050419af",
-    "title": "RHSA-2026:106290: Important: gdb security update",
-    "summary": "An update for gdb is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106290",
-    "publishedAt": "2026-12-01T20:51:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106290-important-gdb-security-update",
-      "article-050419af",
-      "050419af",
-      "rhsa-2026-106290-important-gdb-security-update-2ee330"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106104-important-python-markdown-securit-c3e12047",
-    "title": "RHSA-2026:106104: Important: python-markdown security update",
-    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106104",
-    "publishedAt": "2026-12-01T20:51:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106104-important-python-markdown-securit",
-      "article-c3e12047",
-      "c3e12047",
-      "rhsa-2026-106104-important-python-markdown-securit-2ee32b",
-      "rhsa-2026-106104-important-python-markdown-security-update"
     ]
   }
 ];
