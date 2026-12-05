@@ -580,7 +580,7 @@ export function buildWeeklyDigest(
   // Detect major enterprise cloud/vendor outages & service disruptions
   const OUTAGE_REGEX = /\b(outage|outages|offline|downtime|service disruption|major disruption|system crash)\b/i;
   const VENDOR_TARGET_REGEX = /\b(microsoft|azure|m365|aws|amazon|cloudflare|google cloud|gcp|crowdstrike|okta|n-able|cisco|salesforce|github|atlassian|slack)\b/i;
-  const NON_CYBER_FILTER = /\b(economic factors|stock market|shares|revenue|quarterly earnings|ceo resignation|market cap|financial results)\b/i;
+  const NON_CYBER_FILTER = /\b(economic factors|stock market|shares|revenue|quarterly earnings|ceo resignation|market cap|financial results|no downtime|zero downtime|without downtime)\b/i;
 
   const outageBriefs = weekBriefs.filter((b) => {
     const text = `${b.title} ${b.summary}`;

@@ -800,5 +800,7 @@ As of November 30, 2026 (Release v1.2.0), the SecuBuzz web companion (`https://s
   - **Weekly Digest Archive `allow for <noun>` Grammar Fix (Dec 1, 2026 / Worker Version `d0e4ab12-581b-4dfb-9270-4b48a9b15b67` / Bundle `index-L-f6Hc5v.js`)**:
     - **Root Cause**: CISA KEV descriptions using `"allow for <noun phrase>"` (without a verb after `"to"`) produced `"to for authentication bypass"` (`CVE-2026-123158`), `"to for unintended modification..."` (`CVE-2026-46300`), and `"to for remote code execution"` (`CVE-2021-3199`).
     - **Fix**: Updated `cleanFlawDescription()` across `website/src/utils/digestEngine.ts`, `scripts/rebuild_archive.mjs`, and `scripts/archive_weekly_digest.mjs` with `allowForMatch` (`allow (?:for )?...`) + semantic noun-to-verb mapping (`bypass authentication`, `execute arbitrary code on affected systems`, `modify ...`) and leading preposition stripping. Rebuilt `website/src/data/archivedDigests.json` and verified zero `"to for"` / `"to to"` phrases remain.
+  - **Soft-404 `/news/` SSR Fix & Digest Outage Filter (Dec 4, 2026 / Worker Version `03f5ce72-c874-46cb-9d2a-283552619449` / Bundle `index-Cw7OhxOm.js`)**:
+    - **Fixes**: (1) Removed the `slugClean.length >= 15` fallback in `isKnownSpaRoute()` (`worker/src/index.ts`) so non-existent `/news/<slug>` URLs not in active feed or D1 return `HTTP 404` instead of soft-`200`. (2) Added `no downtime|zero downtime|without downtime` to `NON_CYBER_FILTER` in `website/src/utils/digestEngine.ts` so `"No Downtime Expected"` forecasts are excluded from outage impacts.
 
 

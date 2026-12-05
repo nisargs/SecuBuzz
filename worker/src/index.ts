@@ -1166,9 +1166,8 @@ function isKnownSpaRoute(pathname: string, articlesList: ArticleItem[], advisori
     });
     if (inFeed) return true;
 
-    // 2) Any valid article slug format (alphanumeric with hyphens, >= 15 chars) is a valid SPA article route
-    // This allows crawlers, link previews, and historical links to serve the SPA shell with HTTP 200
-    return slugClean.length >= 15;
+    // 2) If not in active feed (and not matched in D1 via isArchivedMatch), return false so fake slugs 404
+    return false;
   }
 
   if (clean.startsWith('/advisories/')) {
