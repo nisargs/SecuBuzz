@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nist-accelerates-quantum-safe-encryption-rollout-4318ca9b",
+    "title": "NIST Accelerates Quantum-Safe Encryption Rollout",
+    "summary": "NIST announced a rapid phase-out of cryptographic algorithms vulnerable to quantum attacks. The directive follows Anthropic AI research highlighting potential quantum threats, urging organizations to prioritize post-quantum cryptography for their highest-risk systems. NIST will release a tighter schedule soon, and agencies are advised to begin migrating to quantum-safe algorithms immediately.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
+    "publishedAt": "2026-12-05T06:47:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nist-accelerates-quantum-safe-encryption-rollout",
+      "article-4318ca9b",
+      "4318ca9b",
+      "nist-accelerates-quantum-safe-encryption-rollout-425258"
+    ]
+  },
+  {
+    "slug": "italian-spyware-ultramob-evaded-apple-store-for-si-57c0b91b",
+    "title": "Italian Spyware UltraMob Evaded Apple Store for Six Months",
+    "summary": "Italian spyware vendor Robco SpA deployed UltraMob, a malicious iOS app, on Apple’s App Store targeting iPhone users in Italy. Disguised as MySupport, the app evaded detection for six months, enabling covert data exfiltration and compromising user privacy. Security teams should remove the app, update iOS, and monitor devices for unusual traffic from UltraMob.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "publishedAt": "2026-12-05T05:55:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "italian-spyware-ultramob-evaded-apple-store-for-si",
+      "article-57c0b91b",
+      "57c0b91b",
+      "italian-spyware-ultramob-evaded-apple-store-for-si-6879f6",
+      "italian-spyware-ultramob-evaded-apple-store-for-six-months"
+    ]
+  },
+  {
     "slug": "cisa-flags-three-active-exploited-pingidm-azure-fl-7337bbe8",
     "title": "CISA Flags Three Active Exploited PingIDM, Azure Flaws",
     "summary": "CISA added three exploitation vulnerabilities to its KEV catalog, targeting Ping Identity PingIDM and Microsoft Azure API Management via code execution. The flaw CVE-2026-80325, rated CVSS 9.3, allows unauthenticated attackers to execute arbitrary code on affected services, compromising federal agency data. CISA recommends patching by December 7, 2026, and urges immediate deployment of vendor releases or mitigations to prevent exploitation.",
@@ -70,6 +107,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "huntress-chosen-as-tsa-blue-team-partner-c30a4b25",
+    "title": "Huntress Chosen as TSA Blue Team Partner",
+    "summary": "Huntress has been selected as a Blue Team provider for the TSA’s Resilient SI initiative, joining CrowdStrike, Palo Alto Networks, and Cloudflare. The partnership aims to deliver continuous 24/7 cybersecurity monitoring and incident response for U.S. critical infrastructure assets. Stakeholders should integrate Huntress’s services into their security operations to enhance detection, containment, and recovery capabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+    "publishedAt": "2026-12-04T21:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-chosen-as-tsa-blue-team-partner",
+      "article-c30a4b25",
+      "c30a4b25",
+      "huntress-chosen-as-tsa-blue-team-partner-6d9bec"
+    ]
+  },
+  {
     "slug": "aba-site-down-ten-days-from-ai-attacks-021b982b",
     "title": "ABA Site Down Ten Days from AI Attacks",
     "summary": "The American Bar Association website has been non-operational for ten days after sustained AI-powered malicious activity began on November 24. The attack traffic includes high-volume automated requests that overwhelm the site, indicating a distributed denial-of-service or bot-based exploitation. Administrators should implement rate-limiting, deploy WAF rules, and monitor traffic patterns to mitigate further disruption while restoring service.",
@@ -106,24 +161,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-azure-api-management-elevation-vulnerabi-2a6263d4",
-    "title": "Microsoft Azure API Management Elevation Vulnerability CVE-2026-139934",
-    "summary": "Microsoft issued a security advisory for Azure API Management, identifying an elevation of privilege flaw (CVE-2026-139934). The vulnerability allows attackers to gain higher privileges within the APIM service, potentially enabling unauthorized configuration changes; CISA listed it as a known exploited vulnerability. Microsoft recommends applying the latest APIM patch; administrators should review the advisory links for update instructions.",
+    "slug": "microsoft-azure-api-management-vulnerability-cve-2-a8891c94",
+    "title": "Microsoft Azure API Management Vulnerability CVE-2026-139934 Enables Privilege Escalation",
+    "summary": "Microsoft Azure API Management users, including federal agencies, are exposed to a critical flaw (CVE-2026-139934) that permits unauthorized administrative actions. The vulnerability bypasses authentication, allowing attackers to elevate privileges and modify configuration settings across the service. CISA mandates immediate patching by December 7, urging affected organizations to apply Microsoft’s fix and conduct forensic investigations.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
     "publishedAt": "2026-12-04T19:26:37.000Z",
     "cves": [
       "CVE-2026-139934"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
+      }
+    ],
     "aliases": [
-      "microsoft-azure-api-management-elevation-vulnerabi",
-      "article-2a6263d4",
-      "2a6263d4",
-      "microsoft-azure-api-management-elevation-vulnerabi-71afcc",
-      "microsoft-azure-api-management-elevation-vulnerability-cve-2"
+      "microsoft-azure-api-management-vulnerability-cve-2",
+      "article-a8891c94",
+      "a8891c94",
+      "microsoft-azure-api-management-vulnerability-cve-2-71afcc",
+      "microsoft-azure-api-management-vulnerability-cve-2026-139934"
     ]
   },
   {
@@ -9485,63 +9545,6 @@ export const news: NewsBrief[] = [
       "0ec55a80",
       "red-hat-releases-important-xfsprogs-security-updat-2ee330",
       "red-hat-releases-important-xfsprogs-security-update"
-    ]
-  },
-  {
-    "slug": "microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-69da9291",
-    "title": "Microsoft Store Fake 2FA and AI Apps Hide Backdoors",
-    "summary": "Between September and November, Microsoft Store hosted fake Windows apps masquerading as two-factor authentication tools and an AI image upscaler. The binaries contained hidden backdoors enabling remote code execution and credential theft, exploiting user trust and the store’s distribution chain. Security teams should remove the apps, verify publisher certificates, and Microsoft must revoke offending certificates and tighten store vetting.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-    "publishedAt": "2026-12-01T20:35:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-store-fake-2fa-and-ai-apps-hide-backdoor",
-      "article-69da9291",
-      "69da9291",
-      "microsoft-store-fake-2fa-and-ai-apps-hide-backdoor-4f081d",
-      "microsoft-store-fake-2fa-and-ai-apps-hide-backdoors"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106282-important-xfsprogs-security-updat-1c5c4077",
-    "title": "RHSA-2026:106282: Important: xfsprogs security update",
-    "summary": "An update for xfsprogs is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106282",
-    "publishedAt": "2026-12-01T20:34:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106282-important-xfsprogs-security-updat",
-      "article-1c5c4077",
-      "1c5c4077",
-      "rhsa-2026-106282-important-xfsprogs-security-updat-2ee330",
-      "rhsa-2026-106282-important-xfsprogs-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106002-important-gnome-remote-desktop-se-ffcb096e",
-    "title": "RHSA-2026:106002: Important: gnome-remote-desktop security update",
-    "summary": "An update for gnome-remote-desktop is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106002",
-    "publishedAt": "2026-12-01T20:34:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106002-important-gnome-remote-desktop-se",
-      "article-ffcb096e",
-      "ffcb096e",
-      "rhsa-2026-106002-important-gnome-remote-desktop-se-2ee328",
-      "rhsa-2026-106002-important-gnome-remote-desktop-security-upd"
     ]
   }
 ];

@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:43:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:43:41 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NIST Accelerates Quantum-Safe Encryption Rollout</title>
+      <link>https://secubuzz.com/news/nist-accelerates-quantum-safe-encryption-rollout-4318ca9b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nist-accelerates-quantum-safe-encryption-rollout-4318ca9b</guid>
+      <description><![CDATA[NIST announced a rapid phase-out of cryptographic algorithms vulnerable to quantum attacks. The directive follows Anthropic AI research highlighting potential quantum threats, urging organizations to prioritize post-quantum cryptography for their highest-risk systems. NIST will release a tighter schedule soon, and agencies are advised to begin migrating to quantum-safe algorithms immediately.]]></description>
+      <pubDate>Sat, 05 Dec 2026 06:47:40 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Italian Spyware UltraMob Evaded Apple Store for Six Months</title>
+      <link>https://secubuzz.com/news/italian-spyware-ultramob-evaded-apple-store-for-si-57c0b91b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/italian-spyware-ultramob-evaded-apple-store-for-si-57c0b91b</guid>
+      <description><![CDATA[Italian spyware vendor Robco SpA deployed UltraMob, a malicious iOS app, on Apple’s App Store targeting iPhone users in Italy. Disguised as MySupport, the app evaded detection for six months, enabling covert data exfiltration and compromising user privacy. Security teams should remove the app, update iOS, and monitor devices for unusual traffic from UltraMob.]]></description>
+      <pubDate>Sat, 05 Dec 2026 05:55:22 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>CISA Flags Three Active Exploited PingIDM, Azure Flaws</title>
       <link>https://secubuzz.com/news/cisa-flags-three-active-exploited-pingidm-azure-fl-7337bbe8</link>
@@ -35,6 +53,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Huntress Chosen as TSA Blue Team Partner</title>
+      <link>https://secubuzz.com/news/huntress-chosen-as-tsa-blue-team-partner-c30a4b25</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/huntress-chosen-as-tsa-blue-team-partner-c30a4b25</guid>
+      <description><![CDATA[Huntress has been selected as a Blue Team provider for the TSA’s Resilient SI initiative, joining CrowdStrike, Palo Alto Networks, and Cloudflare. The partnership aims to deliver continuous 24/7 cybersecurity monitoring and incident response for U.S. critical infrastructure assets. Stakeholders should integrate Huntress’s services into their security operations to enhance detection, containment, and recovery capabilities.]]></description>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/huntress-blue-team-resilient-si">Huntress</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>ABA Site Down Ten Days from AI Attacks</title>
       <link>https://secubuzz.com/news/aba-site-down-ten-days-from-ai-attacks-021b982b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/aba-site-down-ten-days-from-ai-attacks-021b982b</guid>
@@ -53,10 +80,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Microsoft Azure API Management Elevation Vulnerability CVE-2026-139934</title>
-      <link>https://secubuzz.com/news/microsoft-azure-api-management-elevation-vulnerabi-2a6263d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-azure-api-management-elevation-vulnerabi-2a6263d4</guid>
-      <description><![CDATA[Microsoft issued a security advisory for Azure API Management, identifying an elevation of privilege flaw (CVE-2026-139934). The vulnerability allows attackers to gain higher privileges within the APIM service, potentially enabling unauthorized configuration changes; CISA listed it as a known exploited vulnerability. Microsoft recommends applying the latest APIM patch; administrators should review the advisory links for update instructions.]]></description>
+      <title>Microsoft Azure API Management Vulnerability CVE-2026-139934 Enables Privilege Escalation</title>
+      <link>https://secubuzz.com/news/microsoft-azure-api-management-vulnerability-cve-2-a8891c94</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-azure-api-management-vulnerability-cve-2-a8891c94</guid>
+      <description><![CDATA[Microsoft Azure API Management users, including federal agencies, are exposed to a critical flaw (CVE-2026-139934) that permits unauthorized administrative actions. The vulnerability bypasses authentication, allowing attackers to elevate privileges and modify configuration settings across the service. CISA mandates immediate patching by December 7, urging affected organizations to apply Microsoft’s fix and conduct forensic investigations.]]></description>
       <pubDate>Fri, 04 Dec 2026 19:26:37 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
@@ -429,33 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 11:34:01 GMT</pubDate>
       <source url="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/">SecurityWeek</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks</title>
-      <link>https://secubuzz.com/news/hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wo-cdf5946e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wo-cdf5946e</guid>
-      <description><![CDATA[Hackers tracked as UAT-10147 used artificial intelligence to adapt tools for attacks on CyberPanel, cPanel and WordPress servers. Files recovered from the group’s exposed infrastructure showed target lists and scanning activity associated with 656,857 internet-facing systems worldwide, with much of the activity concentrated in the Asia-Pacific region. The flaw is tracked as CVE-2026-87887.]]></description>
-      <pubDate>Fri, 04 Dec 2026 11:28:58 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-use-ai-to-exploit/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Amazon Mandates Approval for Kids’ AI Toys</title>
-      <link>https://secubuzz.com/news/amazon-mandates-approval-for-kids-ai-toys-fadc62a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/amazon-mandates-approval-for-kids-ai-toys-fadc62a9</guid>
-      <description><![CDATA[Amazon has introduced a new approval process for children’s AI toys following tests that revealed sexually explicit responses and unsafe advice. The policy requires manufacturers to submit content and safety evaluations to Amazon before the toys can be sold on its platform. Amazon’s move aims to prevent inappropriate content exposure to minors and maintain compliance with child-safety regulations.]]></description>
-      <pubDate>Fri, 04 Dec 2026 11:27:25 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ARTEX Closed Source Yet 7,596 Consoles Persist</title>
-      <link>https://secubuzz.com/news/artex-closed-source-yet-7-596-consoles-persist-d29f9de3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artex-closed-source-yet-7-596-consoles-persist-d29f9de3</guid>
-      <description><![CDATA[ARTEX, an LLM-driven testing framework, was closed source on Oct 8 2026, yet 7,596 consoles were found exposed. Linked to state-aligned intrusion campaigns, its public availability lets attackers use automated LLM-driven exploits. Teams should scan for publicly exposed consoles, block inbound traffic, and apply segmentation; vendors must patch or decommission the framework.]]></description>
-      <pubDate>Fri, 04 Dec 2026 11:01:47 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html">The Hacker News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
