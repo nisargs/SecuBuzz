@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:45:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:43:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CTM360 Distributes Casino Scam Apps via Fake Play Pages</title>
+      <link>https://secubuzz.com/news/ctm360-distributes-casino-scam-apps-via-fake-play-a02a1214</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ctm360-distributes-casino-scam-apps-via-fake-play-a02a1214</guid>
+      <description><![CDATA[CTM360 has deployed counterfeit Google Play and App Store pages that lure users into downloading casino-style scam applications. The malicious apps embed phishing mechanisms that harvest login credentials and payment details, exploiting users’ trust in official app marketplaces. Security teams should block the counterfeit URLs, enforce app-store verification, and educate users to verify publisher authenticity before installation.]]></description>
+      <pubDate>Sat, 05 Dec 2026 14:10:19 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/">BleepingComputer</source>
+      <category>General</category>
+    </item>
     <item>
       <title>JetBrains TeamCity Flaw Exploited to Hijack Build Agents</title>
       <link>https://secubuzz.com/news/jetbrains-teamcity-flaw-exploited-to-hijack-build-07e22d76</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
       <source url="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Patchwork Hackers Use Compromised Mail to Deploy Spyware</title>
-      <link>https://secubuzz.com/news/patchwork-hackers-use-compromised-mail-to-deploy-s-890d6873</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/patchwork-hackers-use-compromised-mail-to-deploy-s-890d6873</guid>
-      <description><![CDATA[Patchwork hackers leveraged compromised enterprise mailboxes and stolen documents to deliver Windows malware targeting Pakistani government agencies, telecoms, and ISPs. The malware captures screenshots, records keystrokes, and exfiltrates files, while phishing campaigns also target recipients in China and Sri Lanka. Security teams should block malicious attachments, enforce mailbox authentication, and deploy endpoint detection to isolate the spyware before data loss.]]></description>
-      <pubDate>Fri, 04 Dec 2026 11:51:30 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

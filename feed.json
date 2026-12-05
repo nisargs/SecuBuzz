@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "title": "CTM360 Distributes Casino Scam Apps via Fake Play Pages",
+    "headline": "CTM360 Distributes Casino Scam Apps via Fake Play Pages",
+    "summary": "CTM360 has deployed counterfeit Google Play and App Store pages that lure users into downloading casino-style scam applications. The malicious apps embed phishing mechanisms that harvest login credentials and payment details, exploiting users’ trust in official app marketplaces. Security teams should block the counterfeit URLs, enforce app-store verification, and educate users to verify publisher authenticity before installation.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-05T14:10:19.000Z",
+    "ingestedAt": "2026-12-05T14:43:06.788Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
     "sourceUrl": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
     "title": "JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
@@ -8313,22 +8329,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:106102",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106098",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106098",
-    "title": "Gnome-Remote-Desktop Update Fixes Security Issue",
-    "headline": "Gnome-Remote-Desktop Update Fixes Security Issue",
-    "summary": "Red Hat released a gnome-remote-desktop patch for RHEL 9.2 SAP that fixes a remote code execution flaw triggered by malformed session data. The issue arises from insufficient validation of remote desktop packets, allowing an attacker to execute arbitrary code on the host. Apply the update via yum or dnf; it is included in the RHEL 9.2 SAP update stream.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T20:41:33.000Z",
-    "ingestedAt": "2026-12-01T20:43:13.588Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:106098",
     "additionalSources": []
   }
 ]

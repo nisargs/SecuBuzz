@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ctm360-distributes-casino-scam-apps-via-fake-play-a02a1214",
+    "title": "CTM360 Distributes Casino Scam Apps via Fake Play Pages",
+    "summary": "CTM360 has deployed counterfeit Google Play and App Store pages that lure users into downloading casino-style scam applications. The malicious apps embed phishing mechanisms that harvest login credentials and payment details, exploiting users’ trust in official app marketplaces. Security teams should block the counterfeit URLs, enforce app-store verification, and educate users to verify publisher authenticity before installation.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "publishedAt": "2026-12-05T14:10:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ctm360-distributes-casino-scam-apps-via-fake-play",
+      "article-a02a1214",
+      "a02a1214",
+      "ctm360-distributes-casino-scam-apps-via-fake-play-12e61a",
+      "ctm360-distributes-casino-scam-apps-via-fake-play-pages"
+    ]
+  },
+  {
     "slug": "jetbrains-teamcity-flaw-exploited-to-hijack-build-07e22d76",
     "title": "JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
     "summary": "Attackers exploit CVE-2026-136858 in JetBrains TeamCity On-Premises, enabling impersonation of build agents without a TeamCity account. The flaw permits unauthorized build-agent control, letting attackers run arbitrary scripts and exfiltrate code, with exploitation observed on December 3 2026 by watchTowr’s Attacker Eye network.",
@@ -9535,24 +9554,6 @@ export const news: NewsBrief[] = [
       "article-608d3286",
       "608d3286",
       "python-markdown-update-addresses-security-flaw-2ee32b"
-    ]
-  },
-  {
-    "slug": "gnome-remote-desktop-update-fixes-security-issue-7b90ea98",
-    "title": "Gnome-Remote-Desktop Update Fixes Security Issue",
-    "summary": "Red Hat released a gnome-remote-desktop patch for RHEL 9.2 SAP that fixes a remote code execution flaw triggered by malformed session data. The issue arises from insufficient validation of remote desktop packets, allowing an attacker to execute arbitrary code on the host. Apply the update via yum or dnf; it is included in the RHEL 9.2 SAP update stream.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106098",
-    "publishedAt": "2026-12-01T20:41:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gnome-remote-desktop-update-fixes-security-issue",
-      "article-7b90ea98",
-      "7b90ea98",
-      "gnome-remote-desktop-update-fixes-security-issue-2ee329"
     ]
   }
 ];
