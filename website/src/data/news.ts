@@ -30,6 +30,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fbi-alerts-on-ai-driven-attacks-targeting-governme-32fe7c51",
+    "title": "FBI Alerts on AI-Driven Attacks Targeting Government",
+    "summary": "Hackers employ autonomous AI frameworks to infiltrate government, law enforcement, and critical infrastructure systems worldwide. The AI tools automate reconnaissance, exploitation, and data exfiltration steps, yet remain under human control, enabling persistent, scalable attacks. Security teams should enhance AI-behavior monitoring, enforce strict access controls, and adopt threat-intel sharing to detect and mitigate these autonomous campaigns.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "publishedAt": "2026-12-05T17:28:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-alerts-on-ai-driven-attacks-targeting-governme",
+      "article-32fe7c51",
+      "32fe7c51",
+      "fbi-alerts-on-ai-driven-attacks-targeting-governme-77af12",
+      "fbi-alerts-on-ai-driven-attacks-targeting-government"
+    ]
+  },
+  {
     "slug": "red-hat-issues-kernel-security-update-for-rhel-10-bf801213",
     "title": "Red Hat Issues Kernel Security Update for RHEL 10",
     "summary": "Red Hat released a kernel security update for RHEL 10, addressing critical vulnerabilities that could allow privilege escalation or remote code execution. The advisory references CVE identifiers with CVSS scores above 8.0, indicating high-severity kernel memory corruption. Install the patch from the official repository immediately and verify package integrity before deployment.",
@@ -9535,25 +9554,6 @@ export const news: NewsBrief[] = [
       "c3e12047",
       "rhsa-2026-106104-important-python-markdown-securit-2ee32b",
       "rhsa-2026-106104-important-python-markdown-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-python-markdown-update-for-rhel-10-abc27642",
-    "title": "Red Hat Issues Python-Markdown Update for RHEL 10.0",
-    "summary": "Red Hat released a security update for the python-markdown package on Red Hat Enterprise Linux 10.0 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security; CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately; no additional workarounds are provided.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106003",
-    "publishedAt": "2026-12-01T20:48:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-python-markdown-update-for-rhel-10",
-      "article-abc27642",
-      "abc27642",
-      "red-hat-issues-python-markdown-update-for-rhel-10-2ee328",
-      "red-hat-issues-python-markdown-update-for-rhel-10-0"
     ]
   }
 ];

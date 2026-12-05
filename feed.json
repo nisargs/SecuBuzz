@@ -16,6 +16,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "title": "FBI Alerts on AI-Driven Attacks Targeting Government",
+    "headline": "FBI Alerts on AI-Driven Attacks Targeting Government",
+    "summary": "Hackers employ autonomous AI frameworks to infiltrate government, law enforcement, and critical infrastructure systems worldwide. The AI tools automate reconnaissance, exploitation, and data exfiltration steps, yet remain under human control, enabling persistent, scalable attacks. Security teams should enhance AI-behavior monitoring, enforce strict access controls, and adopt threat-intel sharing to detect and mitigate these autonomous campaigns.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-05T17:28:53.000Z",
+    "ingestedAt": "2026-12-05T18:43:08.180Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:109164",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109164",
     "title": "Red Hat Issues Kernel Security Update for RHEL 10",
@@ -8314,21 +8330,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106003",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106003",
-    "title": "Red Hat Issues Python-Markdown Update for RHEL 10.0",
-    "headline": "Red Hat Issues Python-Markdown Update for RHEL 10.0",
-    "summary": "Red Hat released a security update for the python-markdown package on Red Hat Enterprise Linux 10.0 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security; CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately; no additional workarounds are provided.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T20:48:20.000Z",
-    "ingestedAt": "2026-12-02T05:43:18.093Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:106003",
-    "additionalSources": []
   }
 ]
