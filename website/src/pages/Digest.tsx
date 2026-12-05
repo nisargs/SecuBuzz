@@ -155,7 +155,10 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
               <p className="text-[15px] leading-relaxed text-muted mb-4">
                 CISA also mandated urgent remediation for{' '}
                 <strong className="text-ink font-semibold">
-                  {narrative.remainingKevGroups.reduce((sum, g) => sum + g.items.length, 0)} additional zero-day flaws
+                  {(() => {
+                    const count = narrative.remainingKevGroups.reduce((sum, g) => sum + g.items.length, 0);
+                    return `${count} additional zero-day flaw${count === 1 ? '' : 's'}`;
+                  })()}
                 </strong>{' '}
                 added to the KEV catalog this week across{' '}
                 {narrative.remainingKevGroups.map((g, gIdx, gArr) => (
