@@ -11,6 +11,107 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chromium-integer-overflow-cve-2026-91728-b954a998",
+    "title": "Chromium Integer Overflow CVE-2026-91728",
+    "summary": "Chromium disclosed an integer overflow flaw, CVE-2026-91728, that can corrupt memory during URL parsing. The vulnerability arises from unchecked arithmetic in the URL parser, potentially enabling local privilege escalation if exploited by a malicious web page. Chromium recommends updating to the latest stable release and disabling unsafe features to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
+    "publishedAt": "2026-12-06T09:31:54.000Z",
+    "cves": [
+      "CVE-2026-91728"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-integer-overflow-cve-2026-91728",
+      "article-b954a998",
+      "b954a998",
+      "chromium-integer-overflow-cve-2026-91728-7433b4"
+    ]
+  },
+  {
+    "slug": "microsoft-net-core-remote-code-execution-cve-2021-dc1287af",
+    "title": "Microsoft .NET Core Remote Code Execution CVE-2021-24112",
+    "summary": "Microsoft disclosed a remote code execution flaw in .NET Core, identified as CVE-2021-24112, exploitable via malformed runtime input. The flaw arises from unchecked buffer handling, enabling unauthenticated code execution; no public exploit exists yet, but the risk is high. Microsoft recommends installing the latest .NET Core update and validating input to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+    "publishedAt": "2026-12-06T09:18:01.000Z",
+    "cves": [
+      "CVE-2021-24112"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-net-core-remote-code-execution-cve-2021",
+      "article-dc1287af",
+      "dc1287af",
+      "microsoft-net-core-remote-code-execution-cve-2021-7d143a",
+      "microsoft-net-core-remote-code-execution-cve-2021-24112"
+    ]
+  },
+  {
+    "slug": "github-container-breakout-via-process-cwd-exploit-493ca929",
+    "title": "GitHub Container Breakout via process.cwd Exploit",
+    "summary": "CVE-2024-21626 enables attackers to escape GitHub-hosted containers by manipulating process.cwd and leaking file descriptors. The flaw allows arbitrary code execution outside the container, granting full host access; a public PoC demonstrates the exploit. GitHub has issued a patch that validates process.cwd paths and closes leaked descriptors; users should update immediately to prevent breakout.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+    "publishedAt": "2026-12-06T09:10:05.000Z",
+    "cves": [
+      "CVE-2024-21626"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "github-container-breakout-via-process-cwd-exploit",
+      "article-493ca929",
+      "493ca929",
+      "github-container-breakout-via-process-cwd-exploit-219d2d"
+    ]
+  },
+  {
+    "slug": "dnssec-complexity-exploitation-stalls-dns-resolver-dc22e358",
+    "title": "DNSSEC Complexity Exploitation Stalls DNS Resolvers",
+    "summary": "CVE-2023-50387 lets attackers trigger DNSSEC verification complexity against DNS resolver software. The flaw forces excessive CPU usage, causing denial of service when resolvers handle crafted DNSSEC records; no code execution occurs. Microsoft released a patch limiting verification depth; administrators should apply it immediately and monitor resolver performance to mitigate impact.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+    "publishedAt": "2026-12-06T09:07:57.000Z",
+    "cves": [
+      "CVE-2023-50387"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "dnssec-complexity-exploitation-stalls-dns-resolver",
+      "article-dc22e358",
+      "dc22e358",
+      "dnssec-complexity-exploitation-stalls-dns-resolver-131f46",
+      "dnssec-complexity-exploitation-stalls-dns-resolvers"
+    ]
+  },
+  {
+    "slug": "sap-github-breach-review-and-patch-tuesday-forecas-335862ae",
+    "title": "SAP GitHub Breach Review and Patch Tuesday Forecast",
+    "summary": "Help Net Security published a week-in-review covering SAP’s silence over a GitHub environment breach and upcoming Patch Tuesday updates. It also covers Zurich’s CISO on Microsoft 365, rogue AI projects, and 3 a.m. incidents, providing context for security trends. Readers are encouraged to review the detailed analysis and apply relevant Patch Tuesday advisories to maintain system resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+    "publishedAt": "2026-12-06T09:00:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sap-github-breach-review-and-patch-tuesday-forecas",
+      "article-335862ae",
+      "335862ae",
+      "sap-github-breach-review-and-patch-tuesday-forecas-6053ed",
+      "sap-github-breach-review-and-patch-tuesday-forecast"
+    ]
+  },
+  {
     "slug": "fbi-alerts-artex-ai-fuels-automated-attacks-e5d8faf7",
     "title": "FBI Alerts: ARTEX AI Fuels Automated Attacks",
     "summary": "The FBI warned that threat actors use ARTEX AI to automate attacks on U.S. government agencies and private firms. ARTEX leverages machine-learning to generate phishing, credential-stealing, and malware scripts, enabling attackers to scale operations without manual coding. Security teams should monitor AI-generated anomalies, enforce strict email filtering, and enable multi-factor authentication to mitigate automated attacks.",
@@ -26,6 +127,24 @@ export const news: NewsBrief[] = [
       "article-e5d8faf7",
       "e5d8faf7",
       "fbi-alerts-artex-ai-fuels-automated-attacks-190f54"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-kernel-security-update-276a75d9",
+    "title": "Red Hat Releases Critical Kernel Security Update",
+    "summary": "Red Hat issued a critical kernel security update for Enterprise Linux 9.6 Extended Update Support, addressing multiple high-impact vulnerabilities. The update mitigates CVEs that allow unauthenticated local privilege escalation and kernel memory corruption, with CVSS scores ranging from 7.5 to 9.0. Administrators should apply the RHSA-2026:109177 package immediately and verify kernel integrity to ensure system security.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109177",
+    "publishedAt": "2026-12-06T04:41:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-security-update",
+      "article-276a75d9",
+      "276a75d9",
+      "red-hat-releases-critical-kernel-security-update-2ee489"
     ]
   },
   {
@@ -544,24 +663,6 @@ export const news: NewsBrief[] = [
       "db1db0c8",
       "frontier-ai-models-reshape-cybersecurity-fundament-58a49f",
       "frontier-ai-models-reshape-cybersecurity-fundamentals-persis"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-security-update-35ccbcb9",
-    "title": "Red Hat Releases Critical Kernel Security Update",
-    "summary": "Red Hat released a critical kernel security update for RHEL 8.4 AMCS and EUS LLA. The update patches multiple kernel flaws rated CVSS 9.0-10.0, each identified by a CVE reference. Apply the update immediately; verify CVE links for detailed impact and ensure kernel version compliance to maintain critical security posture.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:108721",
-    "publishedAt": "2026-12-04T18:45:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-security-update",
-      "article-35ccbcb9",
-      "35ccbcb9",
-      "red-hat-releases-critical-kernel-security-update-2ee42b"
     ]
   },
   {
@@ -9468,130 +9569,6 @@ export const news: NewsBrief[] = [
       "article-97b7be4b",
       "97b7be4b",
       "usn-9364-1-rubyzip-vulnerabilities-7e5cab"
-    ]
-  },
-  {
-    "slug": "nokogiri-suffers-multiple-cve-vulnerabilities-dad7ee8a",
-    "title": "Nokogiri Suffers Multiple CVE Vulnerabilities",
-    "summary": "The Nokogiri Ruby library contains several vulnerabilities, including an inefficient regular expression that can trigger denial of service (CVE-2022-24836). Additional flaws involve out-of-bounds reads (CVE-2026-57235), use-after-free crashes that may expose sensitive data (CVE-2026-57236), and another use-after-free during XML attribute replacement. Red Hat and Ubuntu advise applying the latest Nokogiri patches via package managers; no workarounds are available.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9363-1",
-    "publishedAt": "2026-12-01T21:12:19.000Z",
-    "cves": [
-      "CVE-2022-24836",
-      "CVE-2026-57235",
-      "CVE-2026-57236"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nokogiri-suffers-multiple-cve-vulnerabilities",
-      "article-dad7ee8a",
-      "dad7ee8a",
-      "nokogiri-suffers-multiple-cve-vulnerabilities-7e5caf"
-    ]
-  },
-  {
-    "slug": "aws-language-servers-patch-consent-and-boundary-fl-5ba6960e",
-    "title": "AWS Language Servers Patch Consent and Boundary Flaws",
-    "summary": "AWS disclosed five vulnerabilities in its Language Servers for AWS, affecting MCP consent checks, code review, and workspace boundary enforcement for symbolic links. The flaws, identified as CVE-2026-137931 through CVE-2026-137935, allow attackers to bypass consent or manipulate workspace boundaries, enabling code execution. AWS recommends upgrading to Language Servers 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130) and restarting the IDE; no workarounds exist.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
-    "publishedAt": "2026-12-01T21:12:05.000Z",
-    "cves": [
-      "CVE-2026-137931",
-      "CVE-2026-137935"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aws-language-servers-patch-consent-and-boundary-fl",
-      "article-5ba6960e",
-      "5ba6960e",
-      "aws-language-servers-patch-consent-and-boundary-fl-4bf14d",
-      "aws-language-servers-patch-consent-and-boundary-flaws"
-    ]
-  },
-  {
-    "slug": "rtpengine-vulnerability-allows-remote-media-inject-81fbf053",
-    "title": "RTPengine Vulnerability Allows Remote Media Injection",
-    "summary": "The rtpengine media server fails to validate RTP packet sources during endpoint learning, enabling remote attackers to inject or intercept RTP and SRTP streams. This flaw permits unauthorized manipulation of real-time communications, potentially compromising confidentiality and integrity of voice and video traffic. Users should upgrade to the latest rtpengine release via package managers; no temporary mitigations are documented.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9362-1",
-    "publishedAt": "2026-12-01T21:11:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rtpengine-vulnerability-allows-remote-media-inject",
-      "article-81fbf053",
-      "81fbf053",
-      "rtpengine-vulnerability-allows-remote-media-inject-7e5cb3",
-      "rtpengine-vulnerability-allows-remote-media-injection"
-    ]
-  },
-  {
-    "slug": "usn-9361-1-qbittorrent-vulnerabilities-b2823854",
-    "title": "USN-9361-1: qBittorrent vulnerabilities",
-    "summary": "This issue only affected Ubuntu 16.04 LTS. (CVE-2017-6503) It was discovered that the Web UI in qBittorrent did not set the X-Frame-Options header. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-6504) It was discovered that qBittorrent did not properly sanitize torrent names and tracker addresses passed to the external program run on torrent completion.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9361-1",
-    "publishedAt": "2026-12-01T21:11:18.000Z",
-    "cves": [
-      "CVE-2017-6503",
-      "CVE-2017-6504",
-      "CVE-2019-13640",
-      "CVE-2024-51774",
-      "CVE-2025-54310"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9361-1-qbittorrent-vulnerabilities",
-      "article-b2823854",
-      "b2823854",
-      "usn-9361-1-qbittorrent-vulnerabilities-7e5cb7"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106005-important-python-markdown-securit-e59ffab7",
-    "title": "RHSA-2026:106005: Important: python-markdown security update",
-    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106005",
-    "publishedAt": "2026-12-01T21:11:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106005-important-python-markdown-securit",
-      "article-e59ffab7",
-      "e59ffab7",
-      "rhsa-2026-106005-important-python-markdown-securit-2ee328",
-      "rhsa-2026-106005-important-python-markdown-security-update"
-    ]
-  },
-  {
-    "slug": "usn-9360-1-pgpdump-vulnerability-42e9f009",
-    "title": "USN-9360-1: pgpdump vulnerability",
-    "summary": "It was discovered that pgpdump incorrectly handled certain inputs, which could result in an infinite loop. An attacker could possibly use this issue to cause pgpdump to use excessive resources, leading to a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9360-1",
-    "publishedAt": "2026-12-01T21:10:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9360-1-pgpdump-vulnerability",
-      "article-42e9f009",
-      "42e9f009",
-      "usn-9360-1-pgpdump-vulnerability-7e5cba"
     ]
   }
 ];

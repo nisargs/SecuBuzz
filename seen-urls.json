@@ -8571,5 +8571,11 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+  "https://access.redhat.com/errata/RHSA-2026:109177",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
+  "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626"
 ]
