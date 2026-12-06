@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "doordash-breach-ai-tools-steal-addresses-phone-num-7cade5dc",
+    "title": "DoorDash Breach: AI Tools Steal Addresses, Phone Numbers",
+    "summary": "DoorDash disclosed a breach on 3, 2026, where attackers used AI tools to access phone numbers and addresses. The incident exploited an undisclosed flaw in DoorDash’s data-access controls, enabling unauthorized extraction of personal data. DoorDash shut down affected systems, applied patches, launched an investigation, but has not disclosed impacted user count.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+    "publishedAt": "2026-12-06T12:56:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doordash-breach-ai-tools-steal-addresses-phone-num",
+      "article-7cade5dc",
+      "7cade5dc",
+      "doordash-breach-ai-tools-steal-addresses-phone-num-25c73d",
+      "doordash-breach-ai-tools-steal-addresses-phone-numbers"
+    ]
+  },
+  {
     "slug": "chromium-integer-overflow-cve-2026-91728-b954a998",
     "title": "Chromium Integer Overflow CVE-2026-91728",
     "summary": "Chromium disclosed an integer overflow flaw, CVE-2026-91728, that can corrupt memory during URL parsing. The vulnerability arises from unchecked arithmetic in the URL parser, potentially enabling local privilege escalation if exploited by a malicious web page. Chromium recommends updating to the latest stable release and disabling unsafe features to mitigate the risk.",
@@ -9546,25 +9565,6 @@ export const news: NewsBrief[] = [
       "75d3c87f",
       "ai-accelerates-cyberattacks-unit-42-calls-for-defe-2604e4",
       "ai-accelerates-cyberattacks-unit-42-calls-for-defenses"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-containernetworking-plugins-securit-062afba8",
-    "title": "Red Hat Issues Containernetworking-Plugins Security Update",
-    "summary": "Red Hat released a security update for the containernetworking-plugins package on RHEL 9.2, addressing vulnerabilities that could compromise network plugin integrity. The advisory references several CVE identifiers with CVSS scores indicating moderate to high risk, but no active exploitation has been observed. Red Hat recommends applying the update immediately via standard RHEL update channels; no workarounds are provided.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106337",
-    "publishedAt": "2026-12-01T21:45:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-containernetworking-plugins-securit",
-      "article-062afba8",
-      "062afba8",
-      "red-hat-issues-containernetworking-plugins-securit-2ee333",
-      "red-hat-issues-containernetworking-plugins-security-update"
     ]
   }
 ];

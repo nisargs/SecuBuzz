@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:43:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:43:08 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DoorDash Breach: AI Tools Steal Addresses, Phone Numbers</title>
+      <link>https://secubuzz.com/news/doordash-breach-ai-tools-steal-addresses-phone-num-7cade5dc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doordash-breach-ai-tools-steal-addresses-phone-num-7cade5dc</guid>
+      <description><![CDATA[DoorDash disclosed a breach on 3, 2026, where attackers used AI tools to access phone numbers and addresses. The incident exploited an undisclosed flaw in DoorDash’s data-access controls, enabling unauthorized extraction of personal data. DoorDash shut down affected systems, applied patches, launched an investigation, but has not disclosed impacted user count.]]></description>
+      <pubDate>Sun, 06 Dec 2026 12:56:50 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Chromium Integer Overflow CVE-2026-91728</title>
       <link>https://secubuzz.com/news/chromium-integer-overflow-cve-2026-91728-b954a998</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 16:25:19 GMT</pubDate>
       <source url="https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call">Dark Reading</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</title>
-      <link>https://secubuzz.com/news/hackers-target-russia-and-belarus-with-eagerbee-ba-943fccb7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-target-russia-and-belarus-with-eagerbee-ba-943fccb7</guid>
-      <description><![CDATA[Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky.]]></description>
-      <pubDate>Fri, 04 Dec 2026 16:16:11 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html">The Hacker News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

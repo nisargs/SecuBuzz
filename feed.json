@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+    "title": "DoorDash Breach: AI Tools Steal Addresses, Phone Numbers",
+    "headline": "DoorDash Breach: AI Tools Steal Addresses, Phone Numbers",
+    "summary": "DoorDash disclosed a breach on 3, 2026, where attackers used AI tools to access phone numbers and addresses. The incident exploited an undisclosed flaw in DoorDash’s data-access controls, enabling unauthorized extraction of personal data. DoorDash shut down affected systems, applied patches, launched an investigation, but has not disclosed impacted user count.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-06T12:56:50.000Z",
+    "ingestedAt": "2026-12-06T14:43:03.293Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+    "additionalSources": []
+  },
+  {
     "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
     "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
     "title": "Chromium Integer Overflow CVE-2026-91728",
@@ -8312,22 +8328,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://unit42.paloaltonetworks.com/black-october/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106337",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106337",
-    "title": "Red Hat Issues Containernetworking-Plugins Security Update",
-    "headline": "Red Hat Issues Containernetworking-Plugins Security Update",
-    "summary": "Red Hat released a security update for the containernetworking-plugins package on RHEL 9.2, addressing vulnerabilities that could compromise network plugin integrity. The advisory references several CVE identifiers with CVSS scores indicating moderate to high risk, but no active exploitation has been observed. Red Hat recommends applying the update immediately via standard RHEL update channels; no workarounds are provided.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T21:45:17.000Z",
-    "ingestedAt": "2026-12-02T02:43:07.299Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:106337",
     "additionalSources": []
   }
 ]
