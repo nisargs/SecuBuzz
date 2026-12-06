@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:43:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:43:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Monash IVF Breach Exposes Patient Fertility Data</title>
+      <link>https://secubuzz.com/news/monash-ivf-breach-exposes-patient-fertility-data-f617e781</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/monash-ivf-breach-exposes-patient-fertility-data-f617e781</guid>
+      <description><![CDATA[Monash IVF Group suffered a network breach that exposed patient fertility and health treatment data. Attackers accessed confidential records through an unauthorized intrusion, compromising sensitive medical information but no financial data was reported. The company has notified affected patients, engaged forensic investigators, and is applying security hardening measures to prevent recurrence.]]></description>
+      <pubDate>Sun, 06 Dec 2026 15:13:25 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>DoorDash Breach: AI Tools Steal Addresses, Phone Numbers</title>
       <link>https://secubuzz.com/news/doordash-breach-ai-tools-steal-addresses-phone-num-7cade5dc</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 16:47:00 GMT</pubDate>
       <source url="https://therecord.media/doordash-data-breach-used-ai-tools">The Record</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Outages Reveal Vulnerability of Authorized Network Changes</title>
-      <link>https://secubuzz.com/news/outages-reveal-vulnerability-of-authorized-network-87a31b0c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/outages-reveal-vulnerability-of-authorized-network-87a31b0c</guid>
-      <description><![CDATA[A series of outages across FAA and Microsoft systems in November were caused by misconfigured authorized updates, exposing network fragility. The failures stemmed from improperly validated configuration changes that triggered cascading service disruptions, with no known public exploit but significant downtime for critical infrastructure. Both organizations have issued corrective patches and are reviewing change-management processes to prevent future incidents.]]></description>
-      <pubDate>Fri, 04 Dec 2026 16:25:19 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call">Dark Reading</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "monash-ivf-breach-exposes-patient-fertility-data-f617e781",
+    "title": "Monash IVF Breach Exposes Patient Fertility Data",
+    "summary": "Monash IVF Group suffered a network breach that exposed patient fertility and health treatment data. Attackers accessed confidential records through an unauthorized intrusion, compromising sensitive medical information but no financial data was reported. The company has notified affected patients, engaged forensic investigators, and is applying security hardening measures to prevent recurrence.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "publishedAt": "2026-12-06T15:13:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "monash-ivf-breach-exposes-patient-fertility-data",
+      "article-f617e781",
+      "f617e781",
+      "monash-ivf-breach-exposes-patient-fertility-data-3dc421"
+    ]
+  },
+  {
     "slug": "doordash-breach-ai-tools-steal-addresses-phone-num-7cade5dc",
     "title": "DoorDash Breach: AI Tools Steal Addresses, Phone Numbers",
     "summary": "DoorDash disclosed a breach on 3, 2026, where attackers used AI tools to access phone numbers and addresses. The incident exploited an undisclosed flaw in DoorDash’s data-access controls, enabling unauthorized extraction of personal data. DoorDash shut down affected systems, applied patches, launched an investigation, but has not disclosed impacted user count.",
@@ -9546,25 +9564,6 @@ export const news: NewsBrief[] = [
       "article-b80d6625",
       "b80d6625",
       "ai-accelerates-attacks-demands-faster-response-a37619"
-    ]
-  },
-  {
-    "slug": "ai-accelerates-cyberattacks-unit-42-calls-for-defe-75d3c87f",
-    "title": "AI Accelerates Cyberattacks, Unit 42 Calls for Defenses",
-    "summary": "Unit 42 highlighted that artificial intelligence is amplifying the speed and volume of cyberattacks worldwide. The trend enables attackers to launch automated, large-scale campaigns with minimal human oversight, increasing the likelihood of successful breaches across diverse sectors. Organizations are urged to adopt AI-powered defensive tools and autonomous containment strategies to mitigate the escalating threat landscape.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/black-october/",
-    "publishedAt": "2026-12-01T21:45:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-accelerates-cyberattacks-unit-42-calls-for-defe",
-      "article-75d3c87f",
-      "75d3c87f",
-      "ai-accelerates-cyberattacks-unit-42-calls-for-defe-2604e4",
-      "ai-accelerates-cyberattacks-unit-42-calls-for-defenses"
     ]
   }
 ];

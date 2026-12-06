@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "title": "Monash IVF Breach Exposes Patient Fertility Data",
+    "headline": "Monash IVF Breach Exposes Patient Fertility Data",
+    "summary": "Monash IVF Group suffered a network breach that exposed patient fertility and health treatment data. Attackers accessed confidential records through an unauthorized intrusion, compromising sensitive medical information but no financial data was reported. The company has notified affected patients, engaged forensic investigators, and is applying security hardening measures to prevent recurrence.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-06T15:13:25.000Z",
+    "ingestedAt": "2026-12-06T15:43:03.023Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
     "sourceUrl": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
     "title": "DoorDash Breach: AI Tools Steal Addresses, Phone Numbers",
@@ -8312,22 +8328,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://unit42.paloaltonetworks.com/black-october/",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/black-october/",
-    "title": "AI Accelerates Cyberattacks, Unit 42 Calls for Defenses",
-    "headline": "AI Accelerates Cyberattacks, Unit 42 Calls for Defenses",
-    "summary": "Unit 42 highlighted that artificial intelligence is amplifying the speed and volume of cyberattacks worldwide. The trend enables attackers to launch automated, large-scale campaigns with minimal human oversight, increasing the likelihood of successful breaches across diverse sectors. Organizations are urged to adopt AI-powered defensive tools and autonomous containment strategies to mitigate the escalating threat landscape.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "publishedAt": "2026-12-01T21:45:59.000Z",
-    "ingestedAt": "2026-12-01T22:44:05.672Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://unit42.paloaltonetworks.com/black-october/",
     "additionalSources": []
   }
 ]
