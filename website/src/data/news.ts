@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-critical-kernel-update-for-rhel-9-2-5ddf5199",
+    "title": "Red Hat Issues Critical Kernel Update for RHEL 9.2",
+    "summary": "Red Hat issued a critical kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing multiple kernel flaws. The vulnerabilities could enable privilege escalation or denial of service; Red Hat Product Security rated the impact as Critical, with CVSS base scores for each CVE. Apply the RHSA-2026:109179 update immediately and consult the CVE references for patch details.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109179",
+    "publishedAt": "2026-12-06T03:30:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-update-for-rhel-9-2",
+      "article-5ddf5199",
+      "5ddf5199",
+      "red-hat-issues-critical-kernel-update-for-rhel-9-2-2ee489"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-kernel-rt-update-for-rhel-a8c0d9cc",
+    "title": "Red Hat Issues Critical Kernel-RT Update for RHEL 9.2",
+    "summary": "Red Hat released a critical kernel-rt security update for RHEL 9.2 Update Services for SAP Solutions, addressing kernel-rt vulnerabilities. The flaws could allow privilege escalation or denial of service; the update is rated Critical by Red Hat Product Security, with CVSS base scores per CVE. Install RHSA-2026:109178 immediately and review the CVE references for detailed patch information.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109178",
+    "publishedAt": "2026-12-06T03:01:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-rt-update-for-rhel",
+      "article-a8c0d9cc",
+      "a8c0d9cc",
+      "red-hat-issues-critical-kernel-rt-update-for-rhel-2ee489",
+      "red-hat-issues-critical-kernel-rt-update-for-rhel-9-2"
+    ]
+  },
+  {
+    "slug": "woolworths-breach-exposes-14-million-customer-reco-7e8fd265",
+    "title": "Woolworths Breach Exposes 14 Million Customer Records",
+    "summary": "Woolworths Group confirmed that attackers accessed a database containing about 14 million Australian customer and Everyday Rewards member records. The breach exposed personal data, including contact details and loyalty information, potentially enabling credential theft or phishing campaigns. Woolworths notified customers via email and is investigating the incident while advising affected users to monitor accounts for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+    "publishedAt": "2026-12-06T02:34:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "woolworths-breach-exposes-14-million-customer-reco",
+      "article-7e8fd265",
+      "7e8fd265",
+      "woolworths-breach-exposes-14-million-customer-reco-87e20d",
+      "woolworths-breach-exposes-14-million-customer-records"
+    ]
+  },
+  {
     "slug": "google-fixes-215-android-flaws-in-november-2026-bu-5b974df7",
     "title": "Google Fixes 215 Android Flaws in November 2026 Bulletin",
     "summary": "Google released the November 2026 Android Security Bulletin, addressing 215 vulnerabilities across core Android Framework, System, and vendor components. The bulletin details 23 Critical flaws, including CVE-2026-58868, CVE-2026-58876, CVE-2026-58936, CVE-2026-55275, and CVE-2026-55283, which enable remote code execution or elevation of privilege. Devices must install the 2026-11-05 security patch level or vendor firmware updates to fully remediate the disclosed flaws.",
@@ -9536,62 +9592,6 @@ export const news: NewsBrief[] = [
       "article-7b26ebb4",
       "7b26ebb4",
       "usn-9359-1-pgagent-vulnerability-7e5d0d"
-    ]
-  },
-  {
-    "slug": "artexpot-deploys-honeypot-to-hijack-malicious-arte-4253f2df",
-    "title": "ArtexPot Deploys Honeypot to Hijack Malicious Artex Agents",
-    "summary": "Researchers released ArtexPot, a honeypot system that targets malicious Artex agents running inside containerized environments. The tool intercepts and hijacks Artex malware by exploiting its container escape logic, preventing lateral movement and data exfiltration. Security teams should deploy ArtexPot as a defensive layer, monitoring captured traffic for indicators of compromise and updating container policies accordingly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-    "publishedAt": "2026-12-01T21:09:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artexpot-deploys-honeypot-to-hijack-malicious-arte",
-      "article-4253f2df",
-      "4253f2df",
-      "artexpot-deploys-honeypot-to-hijack-malicious-arte-63e133",
-      "artexpot-deploys-honeypot-to-hijack-malicious-artex-agents"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106103-important-python-markdown-securit-d88f9b17",
-    "title": "RHSA-2026:106103: Important: python-markdown security update",
-    "summary": "An update for python-markdown is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106103",
-    "publishedAt": "2026-12-01T21:04:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106103-important-python-markdown-securit",
-      "article-d88f9b17",
-      "d88f9b17",
-      "rhsa-2026-106103-important-python-markdown-securit-2ee32b",
-      "rhsa-2026-106103-important-python-markdown-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-emacs-update-for-rhel-10-2-0cbe1323",
-    "title": "Red Hat Issues Emacs Update for RHEL 10.2",
-    "summary": "Red Hat released a security update for the Emacs editor on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses vulnerabilities rated Important by Red Hat Product Security, but specific CVE identifiers and CVSS scores are not disclosed. Red Hat recommends applying the update immediately to mitigate potential exploitation; no additional workarounds are listed.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106099",
-    "publishedAt": "2026-12-01T21:03:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-emacs-update-for-rhel-10-2",
-      "article-0cbe1323",
-      "0cbe1323",
-      "red-hat-issues-emacs-update-for-rhel-10-2-2ee329"
     ]
   }
 ];
