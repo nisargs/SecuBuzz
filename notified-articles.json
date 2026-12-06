@@ -7752,5 +7752,9 @@
   "https://access.redhat.com/errata/RHSA-2026:109179",
   "https://access.redhat.com/errata/RHSA-2026:109178",
   "https://cybersecuritynews.com/woolworths-data-breach-2/",
-  "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/"
+  "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058"
 ]
