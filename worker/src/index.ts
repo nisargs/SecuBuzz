@@ -2653,7 +2653,7 @@ ${items.join('\n')}
           const link = `https://secubuzz.com/advisories/${encodeURIComponent(cveId.toLowerCase())}`;
           const rawDesc = String(adv.shortDescription || adv.summary || '').trim();
           const teaser = rawDesc.length > 120
-            ? rawDesc.slice(0, 120).replace(/\s+\S*$/, '') + '… Read brief on SecuBuzz'
+            ? rawDesc.slice(0, 120).replace(/\s+\S*$/, '') + '…'
             : rawDesc;
           const desc = esc(teaser);
           const pubDate = adv.dateAdded || adv.publishedAt ? new Date(adv.dateAdded || adv.publishedAt).toUTCString() : new Date().toUTCString();

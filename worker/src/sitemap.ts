@@ -635,7 +635,7 @@ export function generateRssXml(articles: ArticleItem[] = []): string {
     const pubDate = art.publishedAt ? new Date(art.publishedAt).toUTCString() : buildDate;
     const rawSummary = (art.summary || '').replace(/[\x00-\x1F\x7F]/g, '').trim();
     const cleanSummary = rawSummary.length > 120
-      ? rawSummary.slice(0, 120).replace(/\s+\S*$/, '') + '… Read brief on SecuBuzz'
+      ? rawSummary.slice(0, 120).replace(/\s+\S*$/, '') + '…'
       : rawSummary;
 
     return `    <item>
