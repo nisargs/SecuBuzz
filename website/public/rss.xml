@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:43:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:43:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Chromium Integer Overflow CVE-2026-91728</title>
@@ -32,6 +32,42 @@
       <description><![CDATA[Chromium’s V8 engine contains a type-confusion bug that misinterprets object types during script evaluation. CVE-2026-87612 could allow attackers to trigger memory corruption and potentially execute arbitrary code, though no active exploitation has been observed. The patch adds type-validation checks that prevent the confusion, and users should update to the latest Chromium release.]]></description>
       <pubDate>Sun, 06 Dec 2026 09:28:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chromium Race Condition in V8 Engine</title>
+      <link>https://secubuzz.com/news/chromium-race-condition-in-v8-engine-eb65d995</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-race-condition-in-v8-engine-eb65d995</guid>
+      <description><![CDATA[A race condition in Chromium’s V8 engine, CVE-2026-87601, permits concurrent threads to corrupt internal state. The flaw stems from unsynchronized access to shared data during script parsing, enabling memory corruption and potential arbitrary code execution. Microsoft and Chromium have issued patches in Chrome 120; users should update immediately to mitigate the issue.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:27:55 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chromium Use-After-Free in V8 Engine</title>
+      <link>https://secubuzz.com/news/chromium-use-after-free-in-v8-engine-ba1e527e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-use-after-free-in-v8-engine-ba1e527e</guid>
+      <description><![CDATA[A use-after-free vulnerability in Chromium’s V8 engine, CVE-2026-87587, allows attackers to free an object and subsequently access it. The flaw occurs when the garbage collector releases a script object while a pending callback still references it, potentially enabling arbitrary code execution. Chromium has released a patch in Chrome 120; users should upgrade to the latest version to eliminate the risk.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:27:49 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chromium V8 Use-After-Free Vulnerability</title>
+      <link>https://secubuzz.com/news/chromium-v8-use-after-free-vulnerability-554b6a20</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-v8-use-after-free-vulnerability-554b6a20</guid>
+      <description><![CDATA[Chromium’s V8 engine contains a use-after-free flaw, CVE-2026-87536, that can be exploited after an object is freed. The defect occurs when a callback retains a reference to a deallocated object, enabling attackers to trigger arbitrary code execution. Chromium released a patch in Chrome 120; users should install the latest update to mitigate the vulnerability.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:27:43 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chromium Memory Corruption in V8</title>
+      <link>https://secubuzz.com/news/chromium-memory-corruption-in-v8-f7682d8a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-memory-corruption-in-v8-f7682d8a</guid>
+      <description><![CDATA[Chromium’s V8 engine suffers a memory corruption flaw, CVE-2026-87489, that can be triggered by malformed JavaScript input. The vulnerability arises from improper bounds checking during tokenization, allowing attackers to overwrite adjacent memory and potentially execute arbitrary code. Microsoft and Chromium have issued patches in Chrome 120; updating to the latest release will resolve the issue.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:27:37 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
     <item>
@@ -419,42 +455,6 @@
       <description><![CDATA[Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky.]]></description>
       <pubDate>Fri, 04 Dec 2026 16:16:11 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Extortion Gang Sends Leaked Data Links to LifeStance Patients</title>
-      <link>https://secubuzz.com/news/extortion-gang-sends-leaked-data-links-to-lifestan-a4ea2316</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/extortion-gang-sends-leaked-data-links-to-lifestan-a4ea2316</guid>
-      <description><![CDATA[A vendor breach exposed patient data, leading an extortion gang to email LifeStance patients a link to the leaked information. The phishing link could deliver malware or steal credentials, but no confirmed exploitation of LifeStance’s systems has been reported. LifeStance urges patients to avoid the link and monitor accounts while the vendor applies patches and notifies affected parties.]]></description>
-      <pubDate>Fri, 04 Dec 2026 15:52:15 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Google Chrome Vulnerability Affects Versions Before 158.0.8127.107</title>
-      <link>https://secubuzz.com/news/google-chrome-vulnerability-affects-versions-befor-02da9f0d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-chrome-vulnerability-affects-versions-befor-02da9f0d</guid>
-      <description><![CDATA[A vulnerability in Google Chrome channel versions prior to 158.0.8127.107/108 for Windows/Mac and 158.0.8127.107 for Linux was identified. The flaw permits potential exploitation of browser code, yet no active exploitation has been reported and no CVE or CVSS score is disclosed. Google advises users and administrators to review the advisory link and apply updates as they become available.]]></description>
-      <pubDate>Fri, 04 Dec 2026 15:18:38 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Veeam Bugs, AI Linux Hacking, PLC2Shell Vulnerabilities</title>
-      <link>https://secubuzz.com/news/veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit-91d8d516</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit-91d8d516</guid>
-      <description><![CDATA[The advisory highlights exploited Veeam backup bugs, AI-assisted Linux hacking attempts, and PLC2Shell vulnerabilities affecting industrial control systems. These flaws allow attackers to gain unauthorized access or execute code, though no CVE identifiers or CVSS scores are disclosed. Affected vendors should review advisories, apply patches, and monitor for suspicious activity to mitigate exploitation.]]></description>
-      <pubDate>Fri, 04 Dec 2026 15:13:53 GMT</pubDate>
-      <source url="https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Lowers Barriers to Device Hacking</title>
-      <link>https://secubuzz.com/news/ai-lowers-barriers-to-device-hacking-c0f99644</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-lowers-barriers-to-device-hacking-c0f99644</guid>
-      <description><![CDATA[AI-assisted 'vibe hacking' enables individuals to modify devices and launch attacks with reduced technical skill. The trend leverages generative models to automate firmware exploitation, increasing the frequency and scale of potential breaches. Security teams should monitor AI agent behavior, enforce strict access controls, and adopt defensive tooling to mitigate emerging threats.]]></description>
-      <pubDate>Fri, 04 Dec 2026 15:00:10 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/">BleepingComputer</source>
       <category>General</category>
     </item>
   </channel>

@@ -71,6 +71,86 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-race-condition-in-v8-engine-eb65d995",
+    "title": "Chromium Race Condition in V8 Engine",
+    "summary": "A race condition in Chromium’s V8 engine, CVE-2026-87601, permits concurrent threads to corrupt internal state. The flaw stems from unsynchronized access to shared data during script parsing, enabling memory corruption and potential arbitrary code execution. Microsoft and Chromium have issued patches in Chrome 120; users should update immediately to mitigate the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601",
+    "publishedAt": "2026-12-06T09:27:55.000Z",
+    "cves": [
+      "CVE-2026-87601"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-race-condition-in-v8-engine",
+      "article-eb65d995",
+      "eb65d995",
+      "chromium-race-condition-in-v8-engine-743f15"
+    ]
+  },
+  {
+    "slug": "chromium-use-after-free-in-v8-engine-ba1e527e",
+    "title": "Chromium Use-After-Free in V8 Engine",
+    "summary": "A use-after-free vulnerability in Chromium’s V8 engine, CVE-2026-87587, allows attackers to free an object and subsequently access it. The flaw occurs when the garbage collector releases a script object while a pending callback still references it, potentially enabling arbitrary code execution. Chromium has released a patch in Chrome 120; users should upgrade to the latest version to eliminate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587",
+    "publishedAt": "2026-12-06T09:27:49.000Z",
+    "cves": [
+      "CVE-2026-87587"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-use-after-free-in-v8-engine",
+      "article-ba1e527e",
+      "ba1e527e",
+      "chromium-use-after-free-in-v8-engine-743f18"
+    ]
+  },
+  {
+    "slug": "chromium-v8-use-after-free-vulnerability-554b6a20",
+    "title": "Chromium V8 Use-After-Free Vulnerability",
+    "summary": "Chromium’s V8 engine contains a use-after-free flaw, CVE-2026-87536, that can be exploited after an object is freed. The defect occurs when a callback retains a reference to a deallocated object, enabling attackers to trigger arbitrary code execution. Chromium released a patch in Chrome 120; users should install the latest update to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536",
+    "publishedAt": "2026-12-06T09:27:43.000Z",
+    "cves": [
+      "CVE-2026-87536"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-v8-use-after-free-vulnerability",
+      "article-554b6a20",
+      "554b6a20",
+      "chromium-v8-use-after-free-vulnerability-743f18"
+    ]
+  },
+  {
+    "slug": "chromium-memory-corruption-in-v8-f7682d8a",
+    "title": "Chromium Memory Corruption in V8",
+    "summary": "Chromium’s V8 engine suffers a memory corruption flaw, CVE-2026-87489, that can be triggered by malformed JavaScript input. The vulnerability arises from improper bounds checking during tokenization, allowing attackers to overwrite adjacent memory and potentially execute arbitrary code. Microsoft and Chromium have issued patches in Chrome 120; updating to the latest release will resolve the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489",
+    "publishedAt": "2026-12-06T09:27:37.000Z",
+    "cves": [
+      "CVE-2026-87489"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-memory-corruption-in-v8",
+      "article-f7682d8a",
+      "f7682d8a",
+      "chromium-memory-corruption-in-v8-743f1b"
+    ]
+  },
+  {
     "slug": "microsoft-net-core-remote-code-execution-cve-2021-dc1287af",
     "title": "Microsoft .NET Core Remote Code Execution CVE-2021-24112",
     "summary": "Microsoft disclosed a remote code execution flaw in .NET Core, identified as CVE-2021-24112, exploitable via malformed runtime input. The flaw arises from unchecked buffer handling, enabling unauthenticated code execution; no public exploit exists yet, but the risk is high. Microsoft recommends installing the latest .NET Core update and validating input to mitigate the vulnerability.",
@@ -9485,80 +9565,6 @@ export const news: NewsBrief[] = [
       "062afba8",
       "red-hat-issues-containernetworking-plugins-securit-2ee333",
       "red-hat-issues-containernetworking-plugins-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106330-important-crun-security-update-d82d2332",
-    "title": "RHSA-2026:106330: Important: crun security update",
-    "summary": "An update for crun is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106330",
-    "publishedAt": "2026-12-01T21:42:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106330-important-crun-security-update",
-      "article-d82d2332",
-      "d82d2332",
-      "rhsa-2026-106330-important-crun-security-update-2ee333"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106332-important-container-tools-rhel8-s-18d20e1c",
-    "title": "RHSA-2026:106332: Important: container-tools:rhel8 security update",
-    "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106332",
-    "publishedAt": "2026-12-01T21:34:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106332-important-container-tools-rhel8-s",
-      "article-18d20e1c",
-      "18d20e1c",
-      "rhsa-2026-106332-important-container-tools-rhel8-s-2ee333",
-      "rhsa-2026-106332-important-container-tools-rhel8-security-up"
-    ]
-  },
-  {
-    "slug": "canada-detects-ai-enabled-attacks-on-government-sy-ecc0805b",
-    "title": "Canada Detects AI-Enabled Attacks on Government Systems",
-    "summary": "Canadian officials have identified AI-enabled attacks targeting government networks, prompting precautionary website shutdowns. The attacks employ automated phishing and credential-guessing scripts, exploiting publicly available login portals to gain unauthorized access. Governments should enforce multi-factor authentication, monitor anomalous login attempts, and temporarily suspend exposed services until mitigations are applied in the near term.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-    "publishedAt": "2026-12-01T21:33:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "canada-detects-ai-enabled-attacks-on-government-sy",
-      "article-ecc0805b",
-      "ecc0805b",
-      "canada-detects-ai-enabled-attacks-on-government-sy-6d562b",
-      "canada-detects-ai-enabled-attacks-on-government-systems"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106331-important-crun-security-update-68d04330",
-    "title": "RHSA-2026:106331: Important: crun security update",
-    "summary": "An update for crun is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106331",
-    "publishedAt": "2026-12-01T21:27:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106331-important-crun-security-update",
-      "article-68d04330",
-      "68d04330",
-      "rhsa-2026-106331-important-crun-security-update-2ee333"
     ]
   }
 ];
