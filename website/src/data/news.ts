@@ -31,6 +31,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chromium-v8-use-after-free-cve-2026-87625-eacf5d85",
+    "title": "Chromium V8 Use-After-Free CVE-2026-87625",
+    "summary": "A use-after-free flaw in Chromium’s V8 JavaScript engine allows memory corruption when executing malformed scripts. The vulnerability, identified as CVE-2026-87625, could enable remote code execution if an attacker supplies crafted input, but no public exploit has been reported. Microsoft recommends applying the latest Chromium update, which includes a bounds-check patch that eliminates the use-after-free path.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625",
+    "publishedAt": "2026-12-06T09:28:06.000Z",
+    "cves": [
+      "CVE-2026-87625"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-v8-use-after-free-cve-2026-87625",
+      "article-eacf5d85",
+      "eacf5d85",
+      "chromium-v8-use-after-free-cve-2026-87625-743f15"
+    ]
+  },
+  {
+    "slug": "chromium-v8-type-confusion-cve-2026-87612-49bd1f11",
+    "title": "Chromium V8 Type Confusion CVE-2026-87612",
+    "summary": "Chromium’s V8 engine contains a type-confusion bug that misinterprets object types during script evaluation. CVE-2026-87612 could allow attackers to trigger memory corruption and potentially execute arbitrary code, though no active exploitation has been observed. The patch adds type-validation checks that prevent the confusion, and users should update to the latest Chromium release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
+    "publishedAt": "2026-12-06T09:28:00.000Z",
+    "cves": [
+      "CVE-2026-87612"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-v8-type-confusion-cve-2026-87612",
+      "article-49bd1f11",
+      "49bd1f11",
+      "chromium-v8-type-confusion-cve-2026-87612-743f15"
+    ]
+  },
+  {
     "slug": "microsoft-net-core-remote-code-execution-cve-2021-dc1287af",
     "title": "Microsoft .NET Core Remote Code Execution CVE-2021-24112",
     "summary": "Microsoft disclosed a remote code execution flaw in .NET Core, identified as CVE-2021-24112, exploitable via malformed runtime input. The flaw arises from unchecked buffer handling, enabling unauthenticated code execution; no public exploit exists yet, but the risk is high. Microsoft recommends installing the latest .NET Core update and validating input to mitigate the vulnerability.",
@@ -49,6 +89,47 @@ export const news: NewsBrief[] = [
       "dc1287af",
       "microsoft-net-core-remote-code-execution-cve-2021-7d143a",
       "microsoft-net-core-remote-code-execution-cve-2021-24112"
+    ]
+  },
+  {
+    "slug": "chromium-angle-use-after-free-cve-2024-4558-f2dcfa86",
+    "title": "Chromium ANGLE Use-After-Free CVE-2024-4558",
+    "summary": "Chromium’s ANGLE graphics layer contains a use-after-free bug that can corrupt memory during shader compilation. CVE-2024-4558 could enable remote code execution if an attacker supplies crafted graphics commands, yet no active exploits are known. The fix introduces bounds checks in the shader compiler; users should update Chromium to the latest release to mitigate the flaw.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
+    "publishedAt": "2026-12-06T09:14:56.000Z",
+    "cves": [
+      "CVE-2024-4558"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-angle-use-after-free-cve-2024-4558",
+      "article-f2dcfa86",
+      "f2dcfa86",
+      "chromium-angle-use-after-free-cve-2024-4558-432711"
+    ]
+  },
+  {
+    "slug": "newtonsoft-json-improper-exception-handling-cve-20-c0ef77dd",
+    "title": "Newtonsoft.Json Improper Exception Handling CVE-2024-21907",
+    "summary": "Newtonsoft.Json suffers from improper handling of exceptional conditions that can lead to uncontrolled recursion during deserialization. CVE-2024-21907 may allow attackers to cause a stack overflow or denial of service, but no exploitation evidence exists. Microsoft advises installing the updated Newtonsoft.Json library, which includes a guard against recursive calls, and reviewing deserialization settings.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+    "publishedAt": "2026-12-06T09:10:11.000Z",
+    "cves": [
+      "CVE-2024-21907"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "newtonsoft-json-improper-exception-handling-cve-20",
+      "article-c0ef77dd",
+      "c0ef77dd",
+      "newtonsoft-json-improper-exception-handling-cve-20-219d38",
+      "newtonsoft-json-improper-exception-handling-cve-2024-21907"
     ]
   },
   {
@@ -9478,97 +9559,6 @@ export const news: NewsBrief[] = [
       "article-68d04330",
       "68d04330",
       "rhsa-2026-106331-important-crun-security-update-2ee333"
-    ]
-  },
-  {
-    "slug": "zvbi-memory-flaws-could-enable-denial-or-code-exec-c2157711",
-    "title": "zvbi Memory Flaws Could Enable Denial or Code Execution",
-    "summary": "Memory handling flaws in the zvbi library could let attackers trigger denial of service or arbitrary code execution via crafted input. The issues, CVE-2025-2173 through CVE-2025-2177, arise from improper bounds checks during user data processing and have not been seen in the wild. Ubuntu advises installing the latest security updates that patch these CVEs; no interim workarounds exist.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9367-1",
-    "publishedAt": "2026-12-01T21:13:47.000Z",
-    "cves": [
-      "CVE-2025-2173",
-      "CVE-2025-2177"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zvbi-memory-flaws-could-enable-denial-or-code-exec",
-      "article-c2157711",
-      "c2157711",
-      "zvbi-memory-flaws-could-enable-denial-or-code-exec-7e5ca0",
-      "zvbi-memory-flaws-could-enable-denial-or-code-execution"
-    ]
-  },
-  {
-    "slug": "usbguard-d-bus-interface-allows-unrestricted-usb-c-d853458b",
-    "title": "USBGuard D-Bus Interface Allows Unrestricted USB Connections",
-    "summary": "A flaw in USBGuard’s D-Bus interface fails to enforce access controls, enabling local attackers to connect any USB device. The vulnerability, present in usbguard-dbus daemon versions prior to the latest release, could allow malicious peripherals to bypass security policies without requiring elevated privileges. Users should update to the newest USBGuard package and verify D-Bus permissions; no temporary workaround is available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9366-1",
-    "publishedAt": "2026-12-01T21:13:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usbguard-d-bus-interface-allows-unrestricted-usb-c",
-      "article-d853458b",
-      "d853458b",
-      "usbguard-d-bus-interface-allows-unrestricted-usb-c-7e5ca4",
-      "usbguard-d-bus-interface-allows-unrestricted-usb-connections"
-    ]
-  },
-  {
-    "slug": "usn-9365-1-the-sleuth-kit-vulnerabilities-a3ff27fe",
-    "title": "USN-9365-1: The Sleuth Kit vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2017-13756) It was discovered that The Sleuth Kit incorrectly handled certain exFAT file system images. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-13760) It was discovered that The Sleuth Kit incorrectly handled reading certain raw disk images, leading to an out-of-bounds read.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9365-1",
-    "publishedAt": "2026-12-01T21:13:17.000Z",
-    "cves": [
-      "CVE-2017-13756",
-      "CVE-2017-13760",
-      "CVE-2018-11739",
-      "CVE-2018-19497",
-      "CVE-2019-1010065",
-      "CVE-2019-14532",
-      "CVE-2020-10232",
-      "CVE-2020-10233",
-      "CVE-2026-40024",
-      "CVE-2026-40026"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9365-1-the-sleuth-kit-vulnerabilities",
-      "article-a3ff27fe",
-      "a3ff27fe",
-      "usn-9365-1-the-sleuth-kit-vulnerabilities-7e5ca8"
-    ]
-  },
-  {
-    "slug": "usn-9364-1-rubyzip-vulnerabilities-97b7be4b",
-    "title": "USN-9364-1: rubyzip vulnerabilities",
-    "summary": "If a user or automated system were tricked into extracting a specially crafted ZIP archive, an attacker could possibly use this issue to write arbitrary files outside the destination directory. (CVE-2017-5946) It was discovered that rubyzip did not properly handle symbolic links and absolute paths in ZIP archives.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9364-1",
-    "publishedAt": "2026-12-01T21:12:30.000Z",
-    "cves": [
-      "CVE-2017-5946",
-      "CVE-2018-1000544"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9364-1-rubyzip-vulnerabilities",
-      "article-97b7be4b",
-      "97b7be4b",
-      "usn-9364-1-rubyzip-vulnerabilities-7e5cab"
     ]
   }
 ];

@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:44:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:43:31 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Chromium Integer Overflow CVE-2026-91728</title>
@@ -17,12 +17,48 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Chromium V8 Use-After-Free CVE-2026-87625</title>
+      <link>https://secubuzz.com/news/chromium-v8-use-after-free-cve-2026-87625-eacf5d85</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-v8-use-after-free-cve-2026-87625-eacf5d85</guid>
+      <description><![CDATA[A use-after-free flaw in Chromium’s V8 JavaScript engine allows memory corruption when executing malformed scripts. The vulnerability, identified as CVE-2026-87625, could enable remote code execution if an attacker supplies crafted input, but no public exploit has been reported. Microsoft recommends applying the latest Chromium update, which includes a bounds-check patch that eliminates the use-after-free path.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:28:06 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chromium V8 Type Confusion CVE-2026-87612</title>
+      <link>https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87612-49bd1f11</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87612-49bd1f11</guid>
+      <description><![CDATA[Chromium’s V8 engine contains a type-confusion bug that misinterprets object types during script evaluation. CVE-2026-87612 could allow attackers to trigger memory corruption and potentially execute arbitrary code, though no active exploitation has been observed. The patch adds type-validation checks that prevent the confusion, and users should update to the latest Chromium release.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:28:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Microsoft .NET Core Remote Code Execution CVE-2021-24112</title>
       <link>https://secubuzz.com/news/microsoft-net-core-remote-code-execution-cve-2021-dc1287af</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-net-core-remote-code-execution-cve-2021-dc1287af</guid>
       <description><![CDATA[Microsoft disclosed a remote code execution flaw in .NET Core, identified as CVE-2021-24112, exploitable via malformed runtime input. The flaw arises from unchecked buffer handling, enabling unauthenticated code execution; no public exploit exists yet, but the risk is high. Microsoft recommends installing the latest .NET Core update and validating input to mitigate the vulnerability.]]></description>
       <pubDate>Sun, 06 Dec 2026 09:18:01 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chromium ANGLE Use-After-Free CVE-2024-4558</title>
+      <link>https://secubuzz.com/news/chromium-angle-use-after-free-cve-2024-4558-f2dcfa86</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromium-angle-use-after-free-cve-2024-4558-f2dcfa86</guid>
+      <description><![CDATA[Chromium’s ANGLE graphics layer contains a use-after-free bug that can corrupt memory during shader compilation. CVE-2024-4558 could enable remote code execution if an attacker supplies crafted graphics commands, yet no active exploits are known. The fix introduces bounds checks in the shader compiler; users should update Chromium to the latest release to mitigate the flaw.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:14:56 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Newtonsoft.Json Improper Exception Handling CVE-2024-21907</title>
+      <link>https://secubuzz.com/news/newtonsoft-json-improper-exception-handling-cve-20-c0ef77dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/newtonsoft-json-improper-exception-handling-cve-20-c0ef77dd</guid>
+      <description><![CDATA[Newtonsoft.Json suffers from improper handling of exceptional conditions that can lead to uncontrolled recursion during deserialization. CVE-2024-21907 may allow attackers to cause a stack overflow or denial of service, but no exploitation evidence exists. Microsoft advises installing the updated Newtonsoft.Json library, which includes a guard against recursive calls, and reviewing deserialization settings.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:10:11 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
     <item>
@@ -419,42 +455,6 @@
       <description><![CDATA[AI-assisted 'vibe hacking' enables individuals to modify devices and launch attacks with reduced technical skill. The trend leverages generative models to automate firmware exploitation, increasing the frequency and scale of potential breaches. Security teams should monitor AI agent behavior, enforce strict access controls, and adopt defensive tooling to mitigate emerging threats.]]></description>
       <pubDate>Fri, 04 Dec 2026 15:00:10 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Texas Agency Faces Cyberattack Causing Office Outages</title>
-      <link>https://secubuzz.com/news/texas-agency-faces-cyberattack-causing-office-outa-4e4721dd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/texas-agency-faces-cyberattack-causing-office-outa-4e4721dd</guid>
-      <description><![CDATA[Texas officials investigate a cyberattack on the Texas Commission on Environmental Quality that has disrupted office operations. The attack likely involved unauthorized access or denial-of-service tactics, though specific techniques remain under investigation. Agencies are advised to review network segmentation, apply recent patches, and monitor for anomalous traffic and alerts daily.]]></description>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
-      <source url="https://therecord.media/texas-cyberattack-environmental-outage">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI Agents Require Clear Accountability Before Deployment</title>
-      <link>https://secubuzz.com/news/ai-agents-require-clear-accountability-before-depl-2fa4c973</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-require-clear-accountability-before-depl-2fa4c973</guid>
-      <description><![CDATA[The article warns that AI agents in networks must have clear authorization, change control, stoppage procedures, and accountability. Without governance, AI agents can make unauthorized changes and remain undetected, increasing risk. Teams should enforce strict access controls, audit trails, and incident response plans to manage AI agent risks comprehensively daily.]]></description>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Acronis Vulnerability CVE-2026-87887 Exposes Sensitive Data</title>
-      <link>https://secubuzz.com/news/acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3</guid>
-      <description><![CDATA[Acronis Backup plugin for cPanel/WHM and Plesk extensions are vulnerable to CVE-2026-87887, a sensitive information disclosure flaw due to improper authorization. The flaw permits unauthenticated attackers to read protected data, and CISA has added it to the Known Exploited Vulnerabilities catalog. Administrators should apply the latest plugin or extension updates and enforce strict access controls to mitigate exposure.]]></description>
-      <pubDate>Fri, 04 Dec 2026 14:59:35 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Socket Zero Automates GitHub Vulnerability Remediation</title>
-      <link>https://secubuzz.com/news/socket-zero-automates-github-vulnerability-remedia-1870018b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/socket-zero-automates-github-vulnerability-remedia-1870018b</guid>
-      <description><![CDATA[Socket Zero launches a service that automatically generates pull requests to remediate vulnerabilities in GitHub repositories. The tool applies patches and performs intelligent dependency upgrades, reducing manual effort and ensuring timely fixes for known security issues. Developers can integrate Socket Zero into CI/CD pipelines to maintain secure codebases without manual intervention.]]></description>
-      <pubDate>Fri, 04 Dec 2026 14:43:37 GMT</pubDate>
-      <source url="https://socket.dev/blog/automated-remediation-prs">Socket.dev</source>
       <category>General</category>
     </item>
   </channel>
