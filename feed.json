@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "title": "FBI Calls for Automated Defenses vs AI Cyberattacks",
+    "headline": "FBI Calls for Automated Defenses vs AI Cyberattacks",
+    "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide. These AI-powered attacks accelerate cycles, enabling rapid exploitation of vulnerabilities and bypassing manual defenses, raising breach scale. The FBI recommends automated incident response platforms, AI-driven detection, and security orchestration to match attack velocity.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-06T17:23:14.000Z",
+    "ingestedAt": "2026-12-06T17:43:05.885Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
     "title": "Monash IVF Breach Exposes Patient Fertility Data",
@@ -8312,22 +8328,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:106333",
-    "additionalSources": []
-  },
-  {
-    "id": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-    "title": "AI Accelerates Attacks, Demands Faster Response",
-    "headline": "AI Accelerates Attacks, Demands Faster Response",
-    "summary": "AI is accelerating cyberattacks, increasing speed and volume, forcing incident response teams to make faster decisions. Unit 42 highlights that agentic attacks, driven by autonomous systems, can overwhelm traditional response workflows, exposing gaps in detection and containment. The report urges organizations to adopt AI-powered defenses and autonomous containment solutions to keep pace with evolving threat actors.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "publishedAt": "2026-12-01T21:45:59.000Z",
-    "ingestedAt": "2026-12-04T00:43:27.299Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
     "additionalSources": []
   }
 ]
