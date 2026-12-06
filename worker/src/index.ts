@@ -2651,7 +2651,11 @@ ${items.join('\n')}
           const cveId = adv.cveID || adv.cve || '';
           const title = esc(`[${adv.severity || 'HIGH'}] ${cveId} — ${adv.vulnerabilityName || adv.title || adv.product || 'Security Advisory'}`);
           const link = `https://secubuzz.com/advisories/${encodeURIComponent(cveId.toLowerCase())}`;
-          const desc = esc(adv.shortDescription || adv.summary || '');
+          const rawDesc = String(adv.shortDescription || adv.summary || '').trim();
+          const teaser = rawDesc.length > 120
+            ? rawDesc.slice(0, 120).replace(/\s+\S*$/, '') + '… Read brief on SecuBuzz'
+            : rawDesc;
+          const desc = esc(teaser);
           const pubDate = adv.dateAdded || adv.publishedAt ? new Date(adv.dateAdded || adv.publishedAt).toUTCString() : new Date().toUTCString();
           return `    <item>
       <title>${title}</title>

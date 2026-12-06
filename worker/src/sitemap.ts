@@ -633,7 +633,10 @@ export function generateRssXml(articles: ArticleItem[] = []): string {
     const slug = createSlug(headline, art.id);
     const link = `https://secubuzz.com/news/${slug}`;
     const pubDate = art.publishedAt ? new Date(art.publishedAt).toUTCString() : buildDate;
-    const cleanSummary = (art.summary || '').replace(/[\x00-\x1F\x7F]/g, '');
+    const rawSummary = (art.summary || '').replace(/[\x00-\x1F\x7F]/g, '').trim();
+    const cleanSummary = rawSummary.length > 120
+      ? rawSummary.slice(0, 120).replace(/\s+\S*$/, '') + '… Read brief on SecuBuzz'
+      : rawSummary;
 
     return `    <item>
       <title><![CDATA[${headline}]]></title>
