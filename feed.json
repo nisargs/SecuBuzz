@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "title": "Principal Financial Group Systems Taken Offline by Cyberattack",
+    "headline": "Principal Financial Group Systems Taken Offline by Cyberattack",
+    "summary": "Principal Financial Group suffered a security breach that forced the company to shut down all internal systems, disrupting customer services for several days. Attackers exploited an undisclosed network vulnerability to gain unauthorized access and interrupt critical operations. The firm isolated affected segments, applied emergency containment, and is deploying a patch to restore services.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-06T18:36:49.000Z",
+    "ingestedAt": "2026-12-06T18:43:04.236Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
     "title": "FBI Calls for Automated Defenses vs AI Cyberattacks",
@@ -8313,21 +8329,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106333",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106333",
-    "title": "Red Hat Issues Container-Tools RHEL8 Security Update",
-    "headline": "Red Hat Issues Container-Tools RHEL8 Security Update",
-    "summary": "Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.6, addressing vulnerabilities that could affect container runtime security. The update cites multiple CVE identifiers with CVSS scores indicating moderate to high risk, though no active exploitation has been reported. Red Hat advises applying the patch immediately via standard RHEL update channels; no workarounds are available.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T21:47:22.000Z",
-    "ingestedAt": "2026-12-02T02:43:07.299Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:106333",
-    "additionalSources": []
   }
 ]

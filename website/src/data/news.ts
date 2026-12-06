@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "principal-financial-group-systems-taken-offline-by-fbdcf53d",
+    "title": "Principal Financial Group Systems Taken Offline by Cyberattack",
+    "summary": "Principal Financial Group suffered a security breach that forced the company to shut down all internal systems, disrupting customer services for several days. Attackers exploited an undisclosed network vulnerability to gain unauthorized access and interrupt critical operations. The firm isolated affected segments, applied emergency containment, and is deploying a patch to restore services.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "publishedAt": "2026-12-06T18:36:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "principal-financial-group-systems-taken-offline-by",
+      "article-fbdcf53d",
+      "fbdcf53d",
+      "principal-financial-group-systems-taken-offline-by-7ac233",
+      "principal-financial-group-systems-taken-offline-by-cyberatta"
+    ]
+  },
+  {
     "slug": "fbi-calls-for-automated-defenses-vs-ai-cyberattack-cd94780b",
     "title": "FBI Calls for Automated Defenses vs AI Cyberattacks",
     "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide. These AI-powered attacks accelerate cycles, enabling rapid exploitation of vulnerabilities and bypassing manual defenses, raising breach scale. The FBI recommends automated incident response platforms, AI-driven detection, and security orchestration to match attack velocity.",
@@ -9546,25 +9565,6 @@ export const news: NewsBrief[] = [
       "1f0f326c",
       "rhsa-2026-106334-important-container-tools-rhel8-s-2ee333",
       "rhsa-2026-106334-important-container-tools-rhel8-security-up"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-container-tools-rhel8-security-upda-fd20e9d1",
-    "title": "Red Hat Issues Container-Tools RHEL8 Security Update",
-    "summary": "Red Hat released a security update for the container-tools:rhel8 module on RHEL 8.6, addressing vulnerabilities that could affect container runtime security. The update cites multiple CVE identifiers with CVSS scores indicating moderate to high risk, though no active exploitation has been reported. Red Hat advises applying the patch immediately via standard RHEL update channels; no workarounds are available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106333",
-    "publishedAt": "2026-12-01T21:47:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-container-tools-rhel8-security-upda",
-      "article-fd20e9d1",
-      "fd20e9d1",
-      "red-hat-issues-container-tools-rhel8-security-upda-2ee333",
-      "red-hat-issues-container-tools-rhel8-security-update"
     ]
   }
 ];
