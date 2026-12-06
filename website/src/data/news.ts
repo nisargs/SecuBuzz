@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "artexpot-exploits-artex-ai-flaw-to-hack-back-7c5949c5",
+    "title": "ArtexPot Exploits ARTEX AI Flaw to Hack Back",
+    "summary": "ArtexPot, an open-source honeypot, exploited a flaw in the ARTEX AI pentesting framework to compromise the attacker’s environment. The vulnerability allowed unauthorized code execution within ARTEX AI’s sandbox, enabling the honeypot to reverse-engineer and issue malicious commands to the attacker’s host. No vendor patch is available; operators should isolate ARTEX AI instances and monitor for anomalous outbound traffic.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "publishedAt": "2026-12-06T21:27:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artexpot-exploits-artex-ai-flaw-to-hack-back",
+      "article-7c5949c5",
+      "7c5949c5",
+      "artexpot-exploits-artex-ai-flaw-to-hack-back-4661c7"
+    ]
+  },
+  {
+    "slug": "wireshark-releases-major-version-5-0-0-e965d0c6",
+    "title": "Wireshark Releases Major Version 5.0.0",
+    "summary": "Wireshark has released version 5.0.0, a major update to its network protocol analyzer. The new release includes updated dissectors, performance improvements, and several bug fixes that enhance packet capture accuracy. Users should download and install Wireshark 5.0.0 from the official site to benefit from the latest features and security patches.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33578",
+    "publishedAt": "2026-12-06T21:21:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wireshark-releases-major-version-5-0-0",
+      "article-e965d0c6",
+      "e965d0c6",
+      "wireshark-releases-major-version-5-0-0-57dd82"
+    ]
+  },
+  {
+    "slug": "liberty-mutual-investigates-third-party-breach-by-55bb071c",
+    "title": "Liberty Mutual Investigates Third-Party Breach by Redwire",
+    "summary": "Liberty Mutual investigates a breach linked to a third-party vendor after Redwire emailed customers, claiming stolen data. The breach likely involved credential theft or data exfiltration, exposing customer information that could fuel phishing. Liberty Mutual has requested a detailed incident report from the vendor and is working with law enforcement.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "publishedAt": "2026-12-06T21:01:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "liberty-mutual-investigates-third-party-breach-by",
+      "article-55bb071c",
+      "55bb071c",
+      "liberty-mutual-investigates-third-party-breach-by-332c38",
+      "liberty-mutual-investigates-third-party-breach-by-redwire"
+    ]
+  },
+  {
     "slug": "principal-financial-group-systems-taken-offline-by-fbdcf53d",
     "title": "Principal Financial Group Systems Taken Offline by Cyberattack",
     "summary": "Principal Financial Group suffered a security breach that forced the company to shut down all internal systems, disrupting customer services for several days. Attackers exploited an undisclosed network vulnerability to gain unauthorized access and interrupt critical operations. The firm isolated affected segments, applied emergency containment, and is deploying a patch to restore services.",
@@ -9510,61 +9565,6 @@ export const news: NewsBrief[] = [
       "2a4d0499",
       "docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-7477fc",
       "docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-up"
-    ]
-  },
-  {
-    "slug": "rhel-8-4-receives-rpm-security-update-2e9a3f4f",
-    "title": "RHEL 8.4 Receives RPM Security Update",
-    "summary": "Red Hat released a security update for the rpm package on RHEL 8.4 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple vulnerabilities, each with a CVSS base score available via referenced CVE links, and is rated moderate. Users should install the rpm update to maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106338",
-    "publishedAt": "2026-12-01T21:56:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel-8-4-receives-rpm-security-update",
-      "article-2e9a3f4f",
-      "2e9a3f4f",
-      "rhel-8-4-receives-rpm-security-update-2ee333"
-    ]
-  },
-  {
-    "slug": "rhel-9-6-receives-container-networking-update-c423f005",
-    "title": "RHEL 9.6 Receives Container Networking Update",
-    "summary": "Red Hat released a security update for containernetworking-plugins on RHEL 9.6 Extended Update Support. The update addresses several vulnerabilities, each with a CVSS base score available via referenced CVE links, and is rated as Important. Users should apply the containernetworking-plugins update to ensure secure container networking operations in production environments.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106335",
-    "publishedAt": "2026-12-01T21:53:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel-9-6-receives-container-networking-update",
-      "article-c423f005",
-      "c423f005",
-      "rhel-9-6-receives-container-networking-update-2ee333"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106334-important-container-tools-rhel8-s-1f0f326c",
-    "title": "RHSA-2026:106334: Important: container-tools:rhel8 security update",
-    "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106334",
-    "publishedAt": "2026-12-01T21:50:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106334-important-container-tools-rhel8-s",
-      "article-1f0f326c",
-      "1f0f326c",
-      "rhsa-2026-106334-important-container-tools-rhel8-s-2ee333",
-      "rhsa-2026-106334-important-container-tools-rhel8-security-up"
     ]
   }
 ];

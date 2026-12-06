@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:54:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:43:51 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ArtexPot Exploits ARTEX AI Flaw to Hack Back</title>
+      <link>https://secubuzz.com/news/artexpot-exploits-artex-ai-flaw-to-hack-back-7c5949c5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artexpot-exploits-artex-ai-flaw-to-hack-back-7c5949c5</guid>
+      <description><![CDATA[ArtexPot, an open-source honeypot, exploited a flaw in the ARTEX AI pentesting framework to compromise the attacker’s environment. The vulnerability allowed unauthorized code execution within ARTEX AI’s sandbox, enabling the honeypot to reverse-engineer and issue malicious commands to the attacker’s host. No vendor patch is available; operators should isolate ARTEX AI instances and monitor for anomalous outbound traffic.]]></description>
+      <pubDate>Sun, 06 Dec 2026 21:27:55 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Wireshark Releases Major Version 5.0.0</title>
+      <link>https://secubuzz.com/news/wireshark-releases-major-version-5-0-0-e965d0c6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wireshark-releases-major-version-5-0-0-e965d0c6</guid>
+      <description><![CDATA[Wireshark has released version 5.0.0, a major update to its network protocol analyzer. The new release includes updated dissectors, performance improvements, and several bug fixes that enhance packet capture accuracy. Users should download and install Wireshark 5.0.0 from the official site to benefit from the latest features and security patches.]]></description>
+      <pubDate>Sun, 06 Dec 2026 21:21:01 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33578">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Liberty Mutual Investigates Third-Party Breach by Redwire</title>
+      <link>https://secubuzz.com/news/liberty-mutual-investigates-third-party-breach-by-55bb071c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/liberty-mutual-investigates-third-party-breach-by-55bb071c</guid>
+      <description><![CDATA[Liberty Mutual investigates a breach linked to a third-party vendor after Redwire emailed customers, claiming stolen data. The breach likely involved credential theft or data exfiltration, exposing customer information that could fuel phishing. Liberty Mutual has requested a detailed incident report from the vendor and is working with law enforcement.]]></description>
+      <pubDate>Sun, 06 Dec 2026 21:01:30 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Principal Financial Group Systems Taken Offline by Cyberattack</title>
       <link>https://secubuzz.com/news/principal-financial-group-systems-taken-offline-by-fbdcf53d</link>
@@ -428,33 +455,6 @@
       <description><![CDATA[The article reviews prevailing claims that frontier AI models will generate new cybersecurity challenges. It argues that while additional vulnerabilities may emerge, current defensive practices remain effective and no immediate existential threat is evident. Practitioners should monitor developments but continue to rely on established threat-detection frameworks in the near term.]]></description>
       <pubDate>Fri, 04 Dec 2026 18:15:04 GMT</pubDate>
       <source url="https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Dev Channel Updated to 161.0.8198.0</title>
-      <link>https://secubuzz.com/news/chrome-dev-channel-updated-to-161-0-8198-0-c43c8a50</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-channel-updated-to-161-0-8198-0-c43c8a50</guid>
-      <description><![CDATA[Google released a new version of Chrome Dev for Desktop, updating the channel to 161.0.8198.0 across Windows, Mac, and Linux. The update includes various bug fixes and performance improvements, with a partial list of changes documented in the Git log. Users can switch release channels or report new issues via the Chrome Release Team or community help forum.]]></description>
-      <pubDate>Fri, 04 Dec 2026 18:13:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Blocks ECDSA P-256 CA Certificates</title>
-      <link>https://secubuzz.com/news/chrome-blocks-ecdsa-p-256-ca-certificates-c9ce73fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-blocks-ecdsa-p-256-ca-certificates-c9ce73fb</guid>
-      <description><![CDATA[Google Chrome will discontinue trust in certificates issued by CAs using ECDSA P-256 keys, effective March 2027. The change addresses cryptographic weaknesses exposed by quantum threats and mitigates potential exploitation of ECDSA P-256 signatures. Chrome will enforce the update; users should migrate to post-quantum compatible certificates and verify certificate chains in 2026.]]></description>
-      <pubDate>Fri, 04 Dec 2026 18:09:49 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>DOJ Clarifies AI Guidance, Not General Regulator</title>
-      <link>https://secubuzz.com/news/doj-clarifies-ai-guidance-not-general-regulator-7de9a0ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doj-clarifies-ai-guidance-not-general-regulator-7de9a0ad</guid>
-      <description><![CDATA[The Department of Justice released guidance for corporations on AI deployment compliance with existing laws. The guidance clarifies DOJ will not serve as a general regulator, focusing instead on enforcement of current statutes. Companies should review the guidance, align AI practices with applicable regulations, and document compliance today in 2026.]]></description>
-      <pubDate>Fri, 04 Dec 2026 17:30:00 GMT</pubDate>
-      <source url="https://therecord.media/artificial-intelligence-doj-regulation">The Record</source>
       <category>General</category>
     </item>
   </channel>
