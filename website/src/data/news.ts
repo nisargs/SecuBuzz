@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fbi-alerts-artex-ai-fuels-automated-attacks-e5d8faf7",
+    "title": "FBI Alerts: ARTEX AI Fuels Automated Attacks",
+    "summary": "The FBI warned that threat actors use ARTEX AI to automate attacks on U.S. government agencies and private firms. ARTEX leverages machine-learning to generate phishing, credential-stealing, and malware scripts, enabling attackers to scale operations without manual coding. Security teams should monitor AI-generated anomalies, enforce strict email filtering, and enable multi-factor authentication to mitigate automated attacks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+    "publishedAt": "2026-12-06T06:08:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-alerts-artex-ai-fuels-automated-attacks",
+      "article-e5d8faf7",
+      "e5d8faf7",
+      "fbi-alerts-artex-ai-fuels-automated-attacks-190f54"
+    ]
+  },
+  {
     "slug": "red-hat-issues-critical-kernel-update-for-rhel-9-2-5ddf5199",
     "title": "Red Hat Issues Critical Kernel Update for RHEL 9.2",
     "summary": "Red Hat issued a critical kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing multiple kernel flaws. The vulnerabilities could enable privilege escalation or denial of service; Red Hat Product Security rated the impact as Critical, with CVSS base scores for each CVE. Apply the RHSA-2026:109179 update immediately and consult the CVE references for patch details.",
@@ -9574,24 +9592,6 @@ export const news: NewsBrief[] = [
       "article-42e9f009",
       "42e9f009",
       "usn-9360-1-pgpdump-vulnerability-7e5cba"
-    ]
-  },
-  {
-    "slug": "usn-9359-1-pgagent-vulnerability-7b26ebb4",
-    "title": "USN-9359-1: pgAgent vulnerability",
-    "summary": "It was discovered that pgAgent used an insufficiently seeded random number generator when creating the temporary directory for batch job scripts. A local attacker could possibly use this issue to pre-create the directory and prevent pgAgent from running jobs, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9359-1",
-    "publishedAt": "2026-12-01T21:10:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9359-1-pgagent-vulnerability",
-      "article-7b26ebb4",
-      "7b26ebb4",
-      "usn-9359-1-pgagent-vulnerability-7e5d0d"
     ]
   }
 ];

@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:43:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:43:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FBI Alerts: ARTEX AI Fuels Automated Attacks</title>
+      <link>https://secubuzz.com/news/fbi-alerts-artex-ai-fuels-automated-attacks-e5d8faf7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fbi-alerts-artex-ai-fuels-automated-attacks-e5d8faf7</guid>
+      <description><![CDATA[The FBI warned that threat actors use ARTEX AI to automate attacks on U.S. government agencies and private firms. ARTEX leverages machine-learning to generate phishing, credential-stealing, and malware scripts, enabling attackers to scale operations without manual coding. Security teams should monitor AI-generated anomalies, enforce strict email filtering, and enable multi-factor authentication to mitigate automated attacks.]]></description>
+      <pubDate>Sun, 06 Dec 2026 06:08:51 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Issues Critical Kernel Update for RHEL 9.2</title>
       <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-2-5ddf5199</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 14:10:29 GMT</pubDate>
       <source url="https://cybersecuritynews.com/4everable2shell-flaw/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DeepSeek May Withhold AI Models Over Cyberattack Risks</title>
-      <link>https://secubuzz.com/news/deepseek-may-withhold-ai-models-over-cyberattack-r-90816859</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/deepseek-may-withhold-ai-models-over-cyberattack-r-90816859</guid>
-      <description><![CDATA[DeepSeek may withhold downloads of its advanced AI models if internal testing fails to show a sufficient safety margin against large-scale cyberattacks. The December policy sets conditions for model release but does not halt open-source distribution, allowing developers to access models that meet safety criteria. Security teams should monitor DeepSeek’s policy updates and evaluate model usage for potential attack vectors.]]></description>
-      <pubDate>Fri, 04 Dec 2026 14:04:12 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
