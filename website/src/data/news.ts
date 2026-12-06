@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "parrotos-7-5-releases-updated-security-tool-stack-793006df",
+    "title": "ParrotOS 7.5 Releases Updated Security Tool Stack",
+    "summary": "ParrotOS 7.5 moves APT repository settings into a dedicated deb822 file and adds a tiling Hyprland desktop. It also fixes OpenVAS/GVM installation failures on Echo, updates Metasploit and Burp Suite, and allows in-place upgrades from 7.4 via sudo parrot-upgrade. Users with custom mirrors should verify repository settings after upgrading, as the new file resides at /etc/apt/sources.list.d/parrot.sources to maintain package integrity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
+    "publishedAt": "2026-12-06T23:15:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "parrotos-7-5-releases-updated-security-tool-stack",
+      "article-793006df",
+      "793006df",
+      "parrotos-7-5-releases-updated-security-tool-stack-798f70"
+    ]
+  },
+  {
     "slug": "artexpot-exploits-artex-ai-flaw-to-hack-back-7c5949c5",
     "title": "ArtexPot Exploits ARTEX AI Flaw to Hack Back",
     "summary": "ArtexPot, an open-source honeypot, exploited a flaw in the ARTEX AI pentesting framework to compromise the attacker’s environment. The vulnerability allowed unauthorized code execution within ARTEX AI’s sandbox, enabling the honeypot to reverse-engineer and issue malicious commands to the attacker’s host. No vendor patch is available; operators should isolate ARTEX AI instances and monitor for anomalous outbound traffic.",
@@ -9544,27 +9562,6 @@ export const news: NewsBrief[] = [
       "article-f983ec96",
       "f983ec96",
       "rhsa-2026-106339-moderate-rpm-security-update-2ee333"
-    ]
-  },
-  {
-    "slug": "docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-2a4d0499",
-    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-    "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. The vulnerability is tracked as CVE-2026-136998.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-    "publishedAt": "2026-12-01T21:59:05.000Z",
-    "cves": [
-      "CVE-2026-136998"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "docker-sandboxes-bug-could-leak-ai-api-keys-via-ma",
-      "article-2a4d0499",
-      "2a4d0499",
-      "docker-sandboxes-bug-could-leak-ai-api-keys-via-ma-7477fc",
-      "docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-up"
     ]
   }
 ];

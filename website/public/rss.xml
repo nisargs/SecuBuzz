@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:43:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:43:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ParrotOS 7.5 Releases Updated Security Tool Stack</title>
+      <link>https://secubuzz.com/news/parrotos-7-5-releases-updated-security-tool-stack-793006df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/parrotos-7-5-releases-updated-security-tool-stack-793006df</guid>
+      <description><![CDATA[ParrotOS 7.5 moves APT repository settings into a dedicated deb822 file and adds a tiling Hyprland desktop. It also fixes OpenVAS/GVM installation failures on Echo, updates Metasploit and Burp Suite, and allows in-place upgrades from 7.4 via sudo parrot-upgrade. Users with custom mirrors should verify repository settings after upgrading, as the new file resides at /etc/apt/sources.list.d/parrot.sources to maintain package integrity.]]></description>
+      <pubDate>Sun, 06 Dec 2026 23:15:50 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>ArtexPot Exploits ARTEX AI Flaw to Hack Back</title>
       <link>https://secubuzz.com/news/artexpot-exploits-artex-ai-flaw-to-hack-back-7c5949c5</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[FBI launches Countershift to counter AI-speed attacks targeting federal agencies. Agentic attack frameworks exploit accelerated AI to breach systems, while NSA warns that existing cryptography is vulnerable to quantum attacks, urging immediate post-quantum migration. Countershift offers mitigation guidance; agencies should adopt post-quantum algorithms and monitor for AI-driven exploitation in 2026.]]></description>
       <pubDate>Fri, 04 Dec 2026 18:30:09 GMT</pubDate>
       <source url="https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/">SentinelOne</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Frontier AI Claims Reviewed, No Immediate Threat</title>
-      <link>https://secubuzz.com/news/frontier-ai-claims-reviewed-no-immediate-threat-2207af17</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/frontier-ai-claims-reviewed-no-immediate-threat-2207af17</guid>
-      <description><![CDATA[The article reviews prevailing claims that frontier AI models will generate new cybersecurity challenges. It argues that while additional vulnerabilities may emerge, current defensive practices remain effective and no immediate existential threat is evident. Practitioners should monitor developments but continue to rely on established threat-detection frameworks in the near term.]]></description>
-      <pubDate>Fri, 04 Dec 2026 18:15:04 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation">Dark Reading</source>
       <category>General</category>
     </item>
   </channel>
