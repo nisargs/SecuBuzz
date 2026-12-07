@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-krb5-security-update-44b1f647",
+    "title": "Red Hat Releases krb5 Security Update",
+    "summary": "Red Hat issued a krb5 security update for RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via CVE references, but no active exploitation reported. Customers should apply the patch through standard update channels to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109200",
+    "publishedAt": "2026-12-07T00:35:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-krb5-security-update",
+      "article-44b1f647",
+      "44b1f647",
+      "red-hat-releases-krb5-security-update-2ee48c"
+    ]
+  },
+  {
     "slug": "parrotos-7-5-releases-updated-security-tool-stack-793006df",
     "title": "ParrotOS 7.5 Releases Updated Security Tool Stack",
     "summary": "ParrotOS 7.5 moves APT repository settings into a dedicated deb822 file and adds a tiling Hyprland desktop. It also fixes OpenVAS/GVM installation failures on Echo, updates Metasploit and Burp Suite, and allows in-place upgrades from 7.4 via sudo parrot-upgrade. Users with custom mirrors should verify repository settings after upgrading, as the new file resides at /etc/apt/sources.list.d/parrot.sources to maintain package integrity.",
@@ -9544,24 +9562,6 @@ export const news: NewsBrief[] = [
       "article-4e26eea6",
       "4e26eea6",
       "red-hat-releases-moderate-rpm-security-update-2ee333"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106339-moderate-rpm-security-update-f983ec96",
-    "title": "RHSA-2026:106339: Moderate: rpm security update",
-    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106339",
-    "publishedAt": "2026-12-01T22:00:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106339-moderate-rpm-security-update",
-      "article-f983ec96",
-      "f983ec96",
-      "rhsa-2026-106339-moderate-rpm-security-update-2ee333"
     ]
   }
 ];

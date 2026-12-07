@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:109200",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109200",
+    "title": "Red Hat Releases krb5 Security Update",
+    "headline": "Red Hat Releases krb5 Security Update",
+    "summary": "Red Hat issued a krb5 security update for RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via CVE references, but no active exploitation reported. Customers should apply the patch through standard update channels to mitigate the identified weaknesses.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-07T00:35:14.000Z",
+    "ingestedAt": "2026-12-07T00:43:02.433Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:109200",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
     "title": "ParrotOS 7.5 Releases Updated Security Tool Stack",
@@ -8308,22 +8324,5 @@
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:106340",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106339",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106339",
-    "title": "RHSA-2026:106339: Moderate: rpm security update",
-    "headline": "RHSA-2026:106339: Moderate: rpm security update",
-    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-01T22:00:24.000Z",
-    "ingestedAt": "2026-12-01T22:43:52.790Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]
