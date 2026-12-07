@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:46:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:46:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Enterprise Linux 9 zstd Update Addresses Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-enterprise-linux-9-zstd-update-addresses-vulne-343c4c4c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-enterprise-linux-9-zstd-update-addresses-vulne-343c4c4c</guid>
+      <description><![CDATA[Red Enterprise Linux 9 users must update the zstd compression library to patch multiple vulnerabilities that could enable arbitrary code execution. The flaws carry an Important impact rating; CVSS base scores are listed in the CVE references, indicating moderate to high exploitability. Red Hat advises installing the latest RHEL 9 zstd packages immediately and verifying package integrity before deployment.]]></description>
+      <pubDate>Mon, 07 Dec 2026 22:38:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109348">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Enterprise Linux 10.2 Update for iscsi-initiator-utils</title>
+      <link>https://secubuzz.com/news/red-enterprise-linux-10-2-update-for-iscsi-initiat-e5d3652e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-enterprise-linux-10-2-update-for-iscsi-initiat-e5d3652e</guid>
+      <description><![CDATA[Red Enterprise Linux 10.2 Extended Update Support users need to patch iscsi-initiator-utils to fix vulnerabilities that could allow attackers to gain unauthorized access. The issues are rated Moderate, with CVSS base scores provided via CVE links, suggesting low to moderate exploitability. Red Hat recommends applying the iscsi-initiator-utils update promptly; users should download the latest RHEL 10.2 packages and verify integrity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 22:36:35 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109885">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitHub Fake Repos Spread Infostealers</title>
+      <link>https://secubuzz.com/news/github-fake-repos-spread-infostealers-749192c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-fake-repos-spread-infostealers-749192c3</guid>
+      <description><![CDATA[Hackers are flooding GitHub with fake repositories that masquerade as popular Windows applications to deliver information-stealing malware via ClickFix attacks. The malicious repos exploit users’ trust in official software, enabling credential theft and data exfiltration without requiring privileged access. Security teams should verify repository authenticity, use signed code, and monitor for suspicious downloads; GitHub can enforce stricter vetting.]]></description>
+      <pubDate>Mon, 07 Dec 2026 22:32:02 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>NVIDIA Driver Flaws Compromise NHN Cloud</title>
+      <link>https://secubuzz.com/news/nvidia-driver-flaws-compromise-nhn-cloud-b3c41a49</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-driver-flaws-compromise-nhn-cloud-b3c41a49</guid>
+      <description><![CDATA[Hackers compromised NHN Cloud’s infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers used within its hypervisor environment. The driver flaws allowed unauthenticated remote code execution, granting attackers full control over virtual machines and enabling data exfiltration. NHN Cloud has applied vendor patches and is conducting a forensic investigation; security teams should update GPU drivers and monitor for anomalous activity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 22:15:18 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>FBI Advises Automated Credential Revocation for Artex Attacks</title>
+      <link>https://secubuzz.com/news/fbi-advises-automated-credential-revocation-for-ar-096e085a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fbi-advises-automated-credential-revocation-for-ar-096e085a</guid>
+      <description><![CDATA[The FBI issued an advisory warning that Artex, a credential-stealing tool, can rapidly exfiltrate credentials, outpacing manual containment. Artex abuses weak authentication and session hijacking to harvest credentials from compromised systems, potentially enabling widespread lateral movement. The advisory recommends automated credential revocation, rapid system isolation, and continuous monitoring to mitigate the high-speed attack vector.]]></description>
+      <pubDate>Mon, 07 Dec 2026 21:35:47 GMT</pubDate>
+      <source url="https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Meta Removes 1.5 Million Under-16 Accounts</title>
       <link>https://secubuzz.com/news/meta-removes-1-5-million-under-16-accounts-72d5dca3</link>
@@ -42,6 +87,15 @@
       <pubDate>Mon, 07 Dec 2026 20:05:35 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33582">SANS Internet Storm Center</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Ubuntu Qt Denial-of-Service Vulnerabilities Fixed</title>
+      <link>https://secubuzz.com/news/ubuntu-qt-denial-of-service-vulnerabilities-fixed-f1e3e9ef</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-qt-denial-of-service-vulnerabilities-fixed-f1e3e9ef</guid>
+      <description><![CDATA[Ubuntu Qt, Qt6Base, and Qt5Compat users face denial-of-service vulnerabilities from malformed XML and HTTP headers. CVE-2026-11573, CVE-2026-19248, and CVE-2026-76151 expose parsing logic that can exhaust memory or crash the application, affecting Ubuntu 18.04, 20.04, 22.04, 24.04, and 26.04 LTS releases. Canonical has released security updates for all affected releases; users should apply the latest packages to mitigate the denial-of-service risk.]]></description>
+      <pubDate>Mon, 07 Dec 2026 19:58:58 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9721-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>USN-9584-1: ICU vulnerability</title>
@@ -89,6 +143,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>USN-9718-1: ncurses vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9718-1-ncurses-vulnerability-e9bdc58b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9718-1-ncurses-vulnerability-e9bdc58b</guid>
+      <description><![CDATA[USN-6684-1 fixed a vulnerability in ncurses for Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. This update provides the corresponding update for Ubuntu 22.04 LTS. A local attacker could possibly use this issue to cause ncurses to crash, resulting in a denial of service.]]></description>
+      <pubDate>Mon, 07 Dec 2026 19:04:31 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9718-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Quantum Security Debate Intensifies Amid RSA-2048 Rumors</title>
       <link>https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</guid>
@@ -96,6 +159,15 @@
       <pubDate>Mon, 07 Dec 2026 18:59:12 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/">Arctic Wolf</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>USN-9649-1: OpenSSH vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9649-1-openssh-vulnerabilities-37462524</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9649-1-openssh-vulnerabilities-37462524</guid>
+      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS. (CVE-2023-48795) It was discovered that OpenSSH incorrectly handled the DisableForwarding directive. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2026-35388) It was discovered that the security fix in USN-8804-1 introduced a pointer truncation on 64-bit systems in the OpenSSH server when handling GSSAPI authentication errors.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:48:21 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9649-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Polkit Agent Helper Crash Vulnerability Discovered</title>
@@ -114,6 +186,15 @@
       <pubDate>Mon, 07 Dec 2026 18:20:28 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk">Dark Reading</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>PostgreSQL RCE Vulnerabilities Discovered in Multiple CVEs</title>
+      <link>https://secubuzz.com/news/postgresql-rce-vulnerabilities-discovered-in-multi-ed3a7c86</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/postgresql-rce-vulnerabilities-discovered-in-multi-ed3a7c86</guid>
+      <description><![CDATA[PostgreSQL servers face multiple vulnerabilities enabling arbitrary code execution or crashes. CVE-2026-6460, CVE-2026-116306, and CVE-2026-16237 stem from improper handling of composite types, concurrent row changes, and view visibility, allowing unauthenticated or authenticated RCE and potential denial of service. Apply the latest PostgreSQL patch set immediately to eliminate the exploitation risk.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:11:59 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9533-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Xcode 27.3 RC Released</title>
@@ -375,87 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 14:22:58 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x">Malwarebytes Labs</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Stolen Payment Certificate Used for $265k Fraudulent Payouts</title>
-      <link>https://secubuzz.com/news/stolen-payment-certificate-used-for-265k-fraudulen-9b36d911</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/stolen-payment-certificate-used-for-265k-fraudulen-9b36d911</guid>
-      <description><![CDATA[Hackers used a stolen Chilean logistics company’s payment certificate and private key to submit 49 fraudulent payouts totaling 249 million Chilean pesos, about $265,000, within an hour. The payment provider accepted the instructions and processed the funds, demonstrating a credential-based fraud exploit. Teams should revoke the certificate, enforce key-rotation, and monitor payout activity to mitigate similar credential-exploitation attacks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:20:55 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/payment-certificate/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Netwrix 1Secure Expands to Track AI Agent Identities</title>
-      <link>https://secubuzz.com/news/netwrix-1secure-expands-to-track-ai-agent-identiti-c4797e78</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/netwrix-1secure-expands-to-track-ai-agent-identiti-c4797e78</guid>
-      <description><![CDATA[Netwrix announced a beta extension to 1Secure that discovers and maps AI agents operating within corporate environments. The new feature identifies ownership gaps and the sensitive data each agent can access, addressing blind spots in traditional IAM visibility. Security teams should enable the beta, review discovered agent credentials, and enforce least-privilege policies to mitigate data exposure risks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:15:17 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AppViewX Expands Leadership with Former CyberArk Exec</title>
-      <link>https://secubuzz.com/news/appviewx-expands-leadership-with-former-cyberark-e-2f5711c4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/appviewx-expands-leadership-with-former-cyberark-e-2f5711c4</guid>
-      <description><![CDATA[AppViewX announced new board appointments, adding former CyberArk executive Vasu Jakkal, to bolster its machine and agent identity security strategy. The leadership expansion follows a year of growth and product expansion, positioning the company for AI and quantum enterprise markets. Stakeholders should monitor upcoming releases and strategic initiatives as the company scales its identity security solutions.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:14:58 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure</title>
-      <link>https://secubuzz.com/news/panorays-research-94-of-enterprises-still-have-ven-ec850dd4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/panorays-research-94-of-enterprises-still-have-ven-ec850dd4</guid>
-      <description><![CDATA[NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote code execution vulnerabilities affecting the widely used PHP programming language.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:12:58 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ARTEX Intrusions Reveal 270+ Commands in One Hour</title>
-      <link>https://secubuzz.com/news/artex-intrusions-reveal-270-commands-in-one-hour-44321ae1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artex-intrusions-reveal-270-commands-in-one-hour-44321ae1</guid>
-      <description><![CDATA[Huntress documents ARTEX intrusions that ran 270+ commands in an hour, using zz strings and leaked intent IDs to target mobile devices. The attacks exploit Android intent hijacking and obfuscated payloads, enabling data exfiltration and persistence without user interaction. Defenders should monitor intent traffic, block unknown zz strings, and enforce app integrity checks to detect and stop ARTEX activity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/detecting-artex-intrusions">Huntress</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>FIDO Alliance Launches Phishing-Resistant Phone Verification</title>
-      <link>https://secubuzz.com/news/fido-alliance-launches-phishing-resistant-phone-ve-4dc42968</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fido-alliance-launches-phishing-resistant-phone-ve-4dc42968</guid>
-      <description><![CDATA[The FIDO Alliance introduced a Phone Number Possession Verification (PNPV) standard to counter SMS OTP phishing. PNPV builds on cryptographic phone-number verification concepts and a phone-number possession API, aiming to provide a globally interoperable, privacy-preserving authentication layer. Security teams should adopt the standard once published, integrate it with existing FIDO2 credentials, and monitor for implementation gaps.]]></description>
-      <pubDate>Mon, 07 Dec 2026 13:57:26 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Attackers Exploit Detection Gaps</title>
-      <link>https://secubuzz.com/news/ai-attackers-exploit-detection-gaps-5de56ab6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-attackers-exploit-detection-gaps-5de56ab6</guid>
-      <description><![CDATA[Attackers using AI can bypass detection by altering tactics, exposing a gap in AI SOCs that rely on isolated indicators. The flaw lets attackers move low and slow or spread activity across alerts analysts cannot review in time, creating a threat surface. Teams should redesign detection logic to correlate behaviors across alerts and adopt holistic analytics to close the gap.]]></description>
-      <pubDate>Mon, 07 Dec 2026 13:44:30 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>DOJ Defines AI Safeguard Assessment Criteria</title>
-      <link>https://secubuzz.com/news/doj-defines-ai-safeguard-assessment-criteria-ea9be33a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doj-defines-ai-safeguard-assessment-criteria-ea9be33a</guid>
-      <description><![CDATA[The Department of Justice will evaluate corporate AI programs by assessing access controls, third-party risk, record retention, and security testing as part of compliance reviews. These criteria aim to ensure that AI systems meet federal security standards before prosecutors can impose penalties for non-compliance. Companies should review their AI governance frameworks to align with the DOJ’s forthcoming assessment guidelines.]]></description>
-      <pubDate>Mon, 07 Dec 2026 13:25:47 GMT</pubDate>
-      <source url="https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap</title>
-      <link>https://secubuzz.com/news/telegram-voice-message-flaw-lets-attackers-hack-de-492c3e29</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/telegram-voice-message-flaw-lets-attackers-hack-de-492c3e29</guid>
-      <description><![CDATA[Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build released before the fix, on iOS, Android, and desktop.]]></description>
-      <pubDate>Mon, 07 Dec 2026 13:22:54 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/telegram-voice-message-flaw/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

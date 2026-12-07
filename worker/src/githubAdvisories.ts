@@ -1,5 +1,140 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-64853",
+    "cveID": "CVE-2026-64853",
+    "slug": "cve-2026-64853",
+    "vendor": "Go",
+    "product": "versitygw · versity",
+    "name": "Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "versitygw validates the X-Amz-Copy-Source header with one parser (utils.ValidateCopySource) but the POSIX/ScoutFS storage backend re-parses the very same header with a different parser (backend.ParseCopySource) before joining it onto the on-disk path.",
+    "requiredAction": "Upgrade versitygw · versity to version 1.7.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4j3m-92w4-89g3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64853"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-62375",
+    "cveID": "CVE-2026-62375",
+    "slug": "cve-2026-62375",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.opendj:opendj-server-legacy",
+    "name": "OpenDJ Unbounded VLV offset array allocation → memory-exhaustion DoS",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-190",
+    "ransomware": false,
+    "description": "A VLV by-offset request carries attacker-controlled beforeCount, afterCount and offset integers. VLVRequestControl.decode reads them with no range validation, and the by-offset evaluation computes count = 1 + beforeCount + afterCount and allocates new long[count] without clamping it to the actual list size.",
+    "requiredAction": "Upgrade org.openidentityplatform.opendj:opendj-server-legacy to version 5.1.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q4wx-wj4j-4657"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62375"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-62373",
+    "cveID": "CVE-2026-62373",
+    "slug": "cve-2026-62373",
+    "vendor": "Java (Maven)",
+    "product": "org.openidentityplatform.opendj:opendj-server-legacy",
+    "name": "OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 6.6,
+    "severity": "Medium",
+    "cwe": "CWE-502",
+    "ransomware": false,
+    "description": "The CVE-2026-46495 fix scoped its JEP 290 deserialization filter to the JMX authentication credentials only (jmx.remote.rmi.server.credentials.filter.pattern). No connector-wide jmx.remote.rmi.server.serial.filter.pattern and no JVM-wide jdk.serialFilter are configured.",
+    "requiredAction": "Upgrade org.openidentityplatform.opendj:opendj-server-legacy to version 5.1.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qj63-3vrg-vcfx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62373"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-77304",
+    "cveID": "CVE-2026-77304",
+    "slug": "cve-2026-77304",
+    "vendor": "Pip",
+    "product": "llm-council-core",
+    "name": "LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "llm-council-core's verify() assembles a prompt from file contents read out of a git snapshot and sends it to the configured third-party LLM provider(s) (OpenRouter, Anthropic, OpenAI, …). Two independent defects caused committed credential files to be included in that prompt, and therefore transmitted off-machine (CWE-200). 1. target_paths=None bypassed all filtering (#543).",
+    "requiredAction": "Upgrade llm-council-core to version 0.39.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-59972",
+    "cveID": "CVE-2026-59972",
+    "slug": "cve-2026-59972",
+    "vendor": "npm",
+    "product": "unzipper",
+    "name": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "A path traversal vulnerability exists in unzipper (latest version 0.12.3) that allows ZIP archive entries to be written outside the intended extraction directory. Although CVE-2018-1002203 addressed classic ../../ traversal attacks, the current protection relies on a string-prefix check that does not enforce directory boundaries.",
+    "requiredAction": "Upgrade unzipper to version 0.12.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2756-j7rr-9464"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59972"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-115875",
     "cveID": "CVE-2026-115875",
     "slug": "cve-2026-115875",
@@ -1210,141 +1345,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144417"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145364",
-    "cveID": "CVE-2026-145364",
-    "slug": "cve-2026-145364",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-693",
-    "ransomware": false,
-    "description": "A boolean operator-precedence bug in convertPeerAuthentication() (pilot/pkg/serviceregistry/ambient/authorization.go) makes Istio ambient mode silently drop per-port STRICT mTLS enforcement. The mesh-level check is missing the \"workload-level policy is unset\" guard, so the port is wrongly treated as already covered by the mesh-wide STRICT policy.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261106211527-30de921835cb or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rr2c-p22p-6r9r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145364"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144293",
-    "cveID": "CVE-2026-144293",
-    "slug": "cve-2026-144293",
-    "vendor": "RubyGems",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "A server running websocket-driver can be made to buffer data in excess of max_length and potentially run out of memory by a client sending a non-terminated stream of message data.",
-    "requiredAction": "Upgrade websocket-driver to version 0.9.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q3c8-h5pg-2836"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144293"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144294",
-    "cveID": "CVE-2026-144294",
-    "slug": "cve-2026-144294",
-    "vendor": "RubyGems",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "A WebSocket server built using websocket-driver can be made to buffer data from the client beyond the limit set by max_length, if it attempts to close the socket but the client ignores this request and continues to send data on a half-open socket.",
-    "requiredAction": "Upgrade websocket-driver to version 0.9.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xr87-hm5c-qpwp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144294"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144303",
-    "cveID": "CVE-2026-144303",
-    "slug": "cve-2026-144303",
-    "vendor": "npm",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "A WebSocket server implemented using websocket-driver can be made to crash by a remote client sending WebSocket message data in the TCP chunk as its handshake request headers.",
-    "requiredAction": "Upgrade websocket-driver to version 0.8.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144303"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144302",
-    "cveID": "CVE-2026-144302",
-    "slug": "cve-2026-144302",
-    "vendor": "npm",
-    "product": "websocket-driver",
-    "name": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "A WebSocket server built using websocket-driver can be made to buffer data from the client beyond the limit set by maxLength, if it attempts to close the socket but the client ignores this request and continues to send data on a half-open socket.",
-    "requiredAction": "Upgrade websocket-driver to version 0.8.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144302"
       }
     ],
     "source": "GITHUB"

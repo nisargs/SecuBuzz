@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-enterprise-linux-9-zstd-update-addresses-vulne-343c4c4c",
+    "title": "Red Enterprise Linux 9 zstd Update Addresses Vulnerabilities",
+    "summary": "Red Enterprise Linux 9 users must update the zstd compression library to patch multiple vulnerabilities that could enable arbitrary code execution. The flaws carry an Important impact rating; CVSS base scores are listed in the CVE references, indicating moderate to high exploitability. Red Hat advises installing the latest RHEL 9 zstd packages immediately and verifying package integrity before deployment.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109348",
+    "publishedAt": "2026-12-07T22:38:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-enterprise-linux-9-zstd-update-addresses-vulne",
+      "article-343c4c4c",
+      "343c4c4c",
+      "red-enterprise-linux-9-zstd-update-addresses-vulne-2ee490",
+      "red-enterprise-linux-9-zstd-update-addresses-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "red-enterprise-linux-10-2-update-for-iscsi-initiat-e5d3652e",
+    "title": "Red Enterprise Linux 10.2 Update for iscsi-initiator-utils",
+    "summary": "Red Enterprise Linux 10.2 Extended Update Support users need to patch iscsi-initiator-utils to fix vulnerabilities that could allow attackers to gain unauthorized access. The issues are rated Moderate, with CVSS base scores provided via CVE links, suggesting low to moderate exploitability. Red Hat recommends applying the iscsi-initiator-utils update promptly; users should download the latest RHEL 10.2 packages and verify integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109885",
+    "publishedAt": "2026-12-07T22:36:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-enterprise-linux-10-2-update-for-iscsi-initiat",
+      "article-e5d3652e",
+      "e5d3652e",
+      "red-enterprise-linux-10-2-update-for-iscsi-initiat-2ee4a4",
+      "red-enterprise-linux-10-2-update-for-iscsi-initiator-utils"
+    ]
+  },
+  {
+    "slug": "github-fake-repos-spread-infostealers-749192c3",
+    "title": "GitHub Fake Repos Spread Infostealers",
+    "summary": "Hackers are flooding GitHub with fake repositories that masquerade as popular Windows applications to deliver information-stealing malware via ClickFix attacks. The malicious repos exploit users’ trust in official software, enabling credential theft and data exfiltration without requiring privileged access. Security teams should verify repository authenticity, use signed code, and monitor for suspicious downloads; GitHub can enforce stricter vetting.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "publishedAt": "2026-12-07T22:32:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-fake-repos-spread-infostealers",
+      "article-749192c3",
+      "749192c3",
+      "github-fake-repos-spread-infostealers-4ee30b"
+    ]
+  },
+  {
+    "slug": "nvidia-driver-flaws-compromise-nhn-cloud-b3c41a49",
+    "title": "NVIDIA Driver Flaws Compromise NHN Cloud",
+    "summary": "Hackers compromised NHN Cloud’s infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers used within its hypervisor environment. The driver flaws allowed unauthenticated remote code execution, granting attackers full control over virtual machines and enabling data exfiltration. NHN Cloud has applied vendor patches and is conducting a forensic investigation; security teams should update GPU drivers and monitor for anomalous activity.",
+    "category": "Breach",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "publishedAt": "2026-12-07T22:15:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nvidia-driver-flaws-compromise-nhn-cloud",
+      "article-b3c41a49",
+      "b3c41a49",
+      "nvidia-driver-flaws-compromise-nhn-cloud-109dde"
+    ]
+  },
+  {
+    "slug": "fbi-advises-automated-credential-revocation-for-ar-096e085a",
+    "title": "FBI Advises Automated Credential Revocation for Artex Attacks",
+    "summary": "The FBI issued an advisory warning that Artex, a credential-stealing tool, can rapidly exfiltrate credentials, outpacing manual containment. Artex abuses weak authentication and session hijacking to harvest credentials from compromised systems, potentially enabling widespread lateral movement. The advisory recommends automated credential revocation, rapid system isolation, and continuous monitoring to mitigate the high-speed attack vector.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+    "publishedAt": "2026-12-07T21:35:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-advises-automated-credential-revocation-for-ar",
+      "article-096e085a",
+      "096e085a",
+      "fbi-advises-automated-credential-revocation-for-ar-7a8d60",
+      "fbi-advises-automated-credential-revocation-for-artex-attack"
+    ]
+  },
+  {
     "slug": "meta-removes-1-5-million-under-16-accounts-72d5dca3",
     "title": "Meta Removes 1.5 Million Under-16 Accounts",
     "summary": "Meta says it has deleted more than 1.5 million under-16 accounts after Australian regulatory pressure. The move follows Australia’s ban on social media use for minors under 16, aiming to enforce age restrictions. Meta has not detailed enforcement methods, but the deletion reflects compliance with the law and a broader industry trend toward age verification.",
@@ -84,6 +177,28 @@ export const news: NewsBrief[] = [
       "article-d6b48cd0",
       "d6b48cd0",
       "avoid-panic-over-autonomous-ai-attackers-57dd82"
+    ]
+  },
+  {
+    "slug": "ubuntu-qt-denial-of-service-vulnerabilities-fixed-f1e3e9ef",
+    "title": "Ubuntu Qt Denial-of-Service Vulnerabilities Fixed",
+    "summary": "Ubuntu Qt, Qt6Base, and Qt5Compat users face denial-of-service vulnerabilities from malformed XML and HTTP headers. CVE-2026-11573, CVE-2026-19248, and CVE-2026-76151 expose parsing logic that can exhaust memory or crash the application, affecting Ubuntu 18.04, 20.04, 22.04, 24.04, and 26.04 LTS releases. Canonical has released security updates for all affected releases; users should apply the latest packages to mitigate the denial-of-service risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9721-1",
+    "publishedAt": "2026-12-07T19:58:58.000Z",
+    "cves": [
+      "CVE-2026-11573",
+      "CVE-2026-19248",
+      "CVE-2026-76151"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-qt-denial-of-service-vulnerabilities-fixed",
+      "article-f1e3e9ef",
+      "f1e3e9ef",
+      "ubuntu-qt-denial-of-service-vulnerabilities-fixed-7e262a"
     ]
   },
   {
@@ -182,6 +297,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9718-1-ncurses-vulnerability-e9bdc58b",
+    "title": "USN-9718-1: ncurses vulnerability",
+    "summary": "USN-6684-1 fixed a vulnerability in ncurses for Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. This update provides the corresponding update for Ubuntu 22.04 LTS. A local attacker could possibly use this issue to cause ncurses to crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9718-1",
+    "publishedAt": "2026-12-07T19:04:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9718-1-ncurses-vulnerability",
+      "article-e9bdc58b",
+      "e9bdc58b",
+      "usn-9718-1-ncurses-vulnerability-7e2684"
+    ]
+  },
+  {
     "slug": "quantum-security-debate-intensifies-amid-rsa-2048-2719190f",
     "title": "Quantum Security Debate Intensifies Amid RSA-2048 Rumors",
     "summary": "Rumors on X claimed AI could break RSA-2048, a widely used public-key encryption standard. The claim was unfounded, but the discussion highlighted the urgency of post-quantum cryptography research, as Anthropic released four papers and the NSA urged industry to prepare. Security teams should monitor emerging post-quantum algorithms and assess transition plans, but no immediate patch or vulnerability exists.",
@@ -198,6 +331,31 @@ export const news: NewsBrief[] = [
       "2719190f",
       "quantum-security-debate-intensifies-amid-rsa-2048-61b153",
       "quantum-security-debate-intensifies-amid-rsa-2048-rumors"
+    ]
+  },
+  {
+    "slug": "usn-9649-1-openssh-vulnerabilities-37462524",
+    "title": "USN-9649-1: OpenSSH vulnerabilities",
+    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2023-48795) It was discovered that OpenSSH incorrectly handled the DisableForwarding directive. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2026-35388) It was discovered that the security fix in USN-8804-1 introduced a pointer truncation on 64-bit systems in the OpenSSH server when handling GSSAPI authentication errors.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9649-1",
+    "publishedAt": "2026-12-07T18:48:21.000Z",
+    "cves": [
+      "CVE-2023-48795",
+      "CVE-2026-35388",
+      "CVE-2021-41617",
+      "CVE-2025-32728",
+      "CVE-2025-61984",
+      "CVE-2026-60000"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9649-1-openssh-vulnerabilities",
+      "article-37462524",
+      "37462524",
+      "usn-9649-1-openssh-vulnerabilities-7e333b"
     ]
   },
   {
@@ -234,6 +392,29 @@ export const news: NewsBrief[] = [
       "article-9ced0190",
       "9ced0190",
       "access-reviews-focused-on-compliance-not-risk-4ac6d4"
+    ]
+  },
+  {
+    "slug": "postgresql-rce-vulnerabilities-discovered-in-multi-ed3a7c86",
+    "title": "PostgreSQL RCE Vulnerabilities Discovered in Multiple CVEs",
+    "summary": "PostgreSQL servers face multiple vulnerabilities enabling arbitrary code execution or crashes. CVE-2026-6460, CVE-2026-116306, and CVE-2026-16237 stem from improper handling of composite types, concurrent row changes, and view visibility, allowing unauthenticated or authenticated RCE and potential denial of service. Apply the latest PostgreSQL patch set immediately to eliminate the exploitation risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9533-1",
+    "publishedAt": "2026-12-07T18:11:59.000Z",
+    "cves": [
+      "CVE-2026-6460",
+      "CVE-2026-116306",
+      "CVE-2026-16237"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "postgresql-rce-vulnerabilities-discovered-in-multi",
+      "article-ed3a7c86",
+      "ed3a7c86",
+      "postgresql-rce-vulnerabilities-discovered-in-multi-7e41dd",
+      "postgresql-rce-vulnerabilities-discovered-in-multiple-cves"
     ]
   },
   {
@@ -2098,6 +2279,87 @@ export const news: NewsBrief[] = [
       "article-b84524e7",
       "b84524e7",
       "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "mlflow-spark-rce-vulnerability-discovered-1bd19615",
+    "title": "MLflow Spark RCE Vulnerability Discovered",
+    "summary": "MLflow installations are vulnerable to a code injection flaw in the Spark _load_spark_connect_model function, allowing remote attackers to execute arbitrary code. The vulnerability, identified as CVE-2026-134000, requires user interaction to trigger and carries a CVSS score of 7.8, indicating high exploitation potential. Administrators should apply the vendor-issued patch or upgrade to the latest MLflow release to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1204/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-134000"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mlflow-spark-rce-vulnerability-discovered",
+      "article-1bd19615",
+      "1bd19615",
+      "mlflow-spark-rce-vulnerability-discovered-77f421"
+    ]
+  },
+  {
+    "slug": "mlflow-pyfunc-rce-vulnerability-identified-ec8cd1a5",
+    "title": "MLflow PyFunc RCE Vulnerability Identified",
+    "summary": "MLflow PyFunc components are susceptible to a code injection flaw in the _load_context_model_and_signature method, enabling remote code execution. CVE-2026-133999 requires user interaction and has a CVSS score of 7.8, reflecting a high exploitation risk. Apply the vendor patch or upgrade to the latest MLflow release immediately to eliminate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1203/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-133999"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mlflow-pyfunc-rce-vulnerability-identified",
+      "article-ec8cd1a5",
+      "ec8cd1a5",
+      "mlflow-pyfunc-rce-vulnerability-identified-77f421"
+    ]
+  },
+  {
+    "slug": "mlflow-llamaindex-rce-vulnerability-reported-25cf0d70",
+    "title": "MLflow LlamaIndex RCE Vulnerability Reported",
+    "summary": "MLflow LlamaIndex components contain a code injection flaw in the load_model function, permitting remote attackers to execute arbitrary code. CVE-2026-133998 demands user interaction and carries a CVSS score of 7.8, indicating a high exploitation potential. Apply the vendor-issued patch or upgrade to the latest MLflow release immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1202/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-133998"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mlflow-llamaindex-rce-vulnerability-reported",
+      "article-25cf0d70",
+      "25cf0d70",
+      "mlflow-llamaindex-rce-vulnerability-reported-77f421"
+    ]
+  },
+  {
+    "slug": "mlflow-pyfunc-loader-module-code-injection-vulnera-f3e523ea",
+    "title": "MLflow PyFunc Loader Module Code Injection Vulnerability",
+    "summary": "A code injection flaw in MLflow’s PyFunc Model loader_module permits remote attackers to execute arbitrary code when a user opens a malicious file. The vulnerability, rated CVSS 7.8 and assigned CVE-2026-133997, requires user interaction and is not currently exploited in the wild. Until a patch is released, users should avoid opening malicious files and monitor MLflow’s security advisories for updates.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1201/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-133997"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mlflow-pyfunc-loader-module-code-injection-vulnera",
+      "article-f3e523ea",
+      "f3e523ea",
+      "mlflow-pyfunc-loader-module-code-injection-vulnera-77f421",
+      "mlflow-pyfunc-loader-module-code-injection-vulnerability"
     ]
   },
   {
@@ -9280,278 +9542,6 @@ export const news: NewsBrief[] = [
       "d51cd60c",
       "osaic-wealth-breach-exposes-3-3-million-personal-r-13fd65",
       "osaic-wealth-breach-exposes-3-3-million-personal-records"
-    ]
-  },
-  {
-    "slug": "usn-9451-1-nasm-vulnerabilities-1a230db7",
-    "title": "USN-9451-1: NASM vulnerabilities",
-    "summary": "This issue only affected Ubuntu 22.04 LTS. (CVE-2020-21528) It was discovered that NASM did not properly handle relocations for which no suitable symbol could be found when generating a.out object output, leading to a NULL pointer dereference. This issue only affected Ubuntu 22.04 LTS. (CVE-2022-46457) It was discovered that NASM incorrectly handled invalid radix specifiers in macro parameters, leading to a NULL pointer dereference.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9451-1",
-    "publishedAt": "2026-12-02T22:08:23.000Z",
-    "cves": [
-      "CVE-2020-21528",
-      "CVE-2022-46457",
-      "CVE-2022-44369",
-      "CVE-2022-44370",
-      "CVE-2025-8844",
-      "CVE-2026-6067",
-      "CVE-2026-6068"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9451-1-nasm-vulnerabilities",
-      "article-1a230db7",
-      "1a230db7",
-      "usn-9451-1-nasm-vulnerabilities-7e4f14"
-    ]
-  },
-  {
-    "slug": "hugging-face-removes-3-500-pages-of-fake-game-chea-49418da7",
-    "title": "Hugging Face Removes 3,500 Pages of Fake Game Cheats",
-    "summary": "Hugging Face removed 3,500 pages that distributed fake game cheat tools. The pages contained links that redirected users to download information-stealing malware masquerading as game cheats, compromising personal data of unsuspecting gamers. The platform has purged the malicious content, issued a warning to users, and is monitoring for similar phishing attempts.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-    "publishedAt": "2026-12-02T21:57:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hugging-face-removes-3-500-pages-of-fake-game-chea",
-      "article-49418da7",
-      "49418da7",
-      "hugging-face-removes-3-500-pages-of-fake-game-chea-1ad77a",
-      "hugging-face-removes-3-500-pages-of-fake-game-cheats"
-    ]
-  },
-  {
-    "slug": "cve-2026-142134-uncontrolled-search-path-element-i-f162cd54",
-    "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
-    "summary": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/",
-    "publishedAt": "2026-12-02T21:36:14.000Z",
-    "cves": [
-      "CVE-2026-142134"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-142134-uncontrolled-search-path-element-i",
-      "article-f162cd54",
-      "f162cd54",
-      "cve-2026-142134-uncontrolled-search-path-element-i-48879c",
-      "cve-2026-142134-uncontrolled-search-path-element-in-the-work"
-    ]
-  },
-  {
-    "slug": "flock-cuts-28-staff-over-alpr-backlash-499ff8b1",
-    "title": "Flock Cuts 28% Staff Over ALPR Backlash",
-    "summary": "Flock Safety announced a 28% workforce reduction as it confronts mounting public backlash over its automated license plate reader cameras. The layoffs, affecting roughly 28% of employees, aim to stabilize the company amid regulatory scrutiny and consumer privacy concerns. Stakeholders should monitor Flock's compliance updates and assess the impact on its ALPR service offerings.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/flock-safety-cameras-layoffs",
-    "publishedAt": "2026-12-02T21:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "flock-cuts-28-staff-over-alpr-backlash",
-      "article-499ff8b1",
-      "499ff8b1",
-      "flock-cuts-28-staff-over-alpr-backlash-54795d"
-    ]
-  },
-  {
-    "slug": "puma-vulnerabilities-enable-denial-of-service-and-09957e02",
-    "title": "Puma Vulnerabilities Enable Denial of Service and IP Spoofing",
-    "summary": "Puma web server with PROXY protocol support has flaws that let remote attackers exhaust memory or spoof source IPs. CVE-2026-47736 and CVE-2026-47737 arise from improper memory limits and header parsing, enabling DoS and IP spoofing. Puma has issued recent patches; administrators should upgrade or apply workarounds to mitigate the vulnerabilities.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9464-1",
-    "publishedAt": "2026-12-02T21:27:55.000Z",
-    "cves": [
-      "CVE-2026-47736",
-      "CVE-2026-47737"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "puma-vulnerabilities-enable-denial-of-service-and",
-      "article-09957e02",
-      "09957e02",
-      "puma-vulnerabilities-enable-denial-of-service-and-7e4e94",
-      "puma-vulnerabilities-enable-denial-of-service-and-ip-spoofin"
-    ]
-  },
-  {
-    "slug": "usn-9463-1-cyrus-sasl-vulnerability-79afdd86",
-    "title": "USN-9463-1: Cyrus SASL vulnerability",
-    "summary": "It was discovered that Cyrus SASL incorrectly handled certain channel binding data during SCRAM authentication. A remote attacker could possibly use this issue to cause Cyrus SASL to crash, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9463-1",
-    "publishedAt": "2026-12-02T21:27:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9463-1-cyrus-sasl-vulnerability",
-      "article-79afdd86",
-      "79afdd86",
-      "usn-9463-1-cyrus-sasl-vulnerability-7e4e98"
-    ]
-  },
-  {
-    "slug": "usn-9462-1-alsa-lib-vulnerability-a26dbb69",
-    "title": "USN-9462-1: alsa-lib vulnerability",
-    "summary": "It was discovered that ALSA did not properly validate certain configuration data. If a user or automated system were tricked into using a specially crafted ALSA configuration file, an attacker could possibly use this issue to cause ALSA to crash, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9462-1",
-    "publishedAt": "2026-12-02T21:26:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9462-1-alsa-lib-vulnerability",
-      "article-a26dbb69",
-      "a26dbb69",
-      "usn-9462-1-alsa-lib-vulnerability-7e4e9b"
-    ]
-  },
-  {
-    "slug": "chrome-early-stable-desktop-update-released-717058e0",
-    "title": "Chrome Early Stable Desktop Update Released",
-    "summary": "Google Chrome released an early stable desktop update, version 159.0.8154.58/.59, for Windows and macOS to a small percentage of users. The update includes minor bug fixes and performance improvements, with a full changelog available in the release notes. Users are encouraged to enable early stable channel or manually install the build to benefit from the latest fixes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop.html",
-    "publishedAt": "2026-12-02T21:25:44.709Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-early-stable-desktop-update-released",
-      "article-717058e0",
-      "717058e0",
-      "chrome-early-stable-desktop-update-released-6fad06"
-    ]
-  },
-  {
-    "slug": "zoneminder-directory-traversal-and-file-path-flaws-45c21da2",
-    "title": "ZoneMinder Directory Traversal and File Path Flaws Exposed",
-    "summary": "ZoneMinder's bundled Apache configuration allowed unauthenticated directory traversal, enabling attackers to view camera images. The flaw, identified as CVE-2016-10140, and a separate file path validation issue, CVE-2017-5595, let attackers read arbitrary files when authenticated, exposing sensitive data. Ubuntu Security Advisories recommend installing the latest ZoneMinder update that patches both CVEs, and administrators should restrict web access to camera directories.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9461-1",
-    "publishedAt": "2026-12-02T21:17:26.000Z",
-    "cves": [
-      "CVE-2016-10140",
-      "CVE-2017-5595"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zoneminder-directory-traversal-and-file-path-flaws",
-      "article-45c21da2",
-      "45c21da2",
-      "zoneminder-directory-traversal-and-file-path-flaws-7e4e9f",
-      "zoneminder-directory-traversal-and-file-path-flaws-exposed"
-    ]
-  },
-  {
-    "slug": "usn-9460-1-xterm-vulnerability-82cfbbf2",
-    "title": "USN-9460-1: xterm vulnerability",
-    "summary": "It was discovered that xterm incorrectly handled certain graphics sequences when Sixel support was enabled. An attacker could possibly use this issue to cause xterm to crash, resulting in a denial of service, or possibly execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9460-1",
-    "publishedAt": "2026-12-02T21:17:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9460-1-xterm-vulnerability",
-      "article-82cfbbf2",
-      "82cfbbf2",
-      "usn-9460-1-xterm-vulnerability-7e4ea3"
-    ]
-  },
-  {
-    "slug": "ubuntu-patches-sqlite-flaws-in-24-04-lts-e4b831c8",
-    "title": "Ubuntu Patches SQLite Flaws in 24.04 LTS",
-    "summary": "Ubuntu issued USN-9259-2 to fix SQLite flaws affecting Ubuntu 24.04 LTS. CVE-2026-119371 permits denial-of-service crashes through excessive common table expression depth, while CVE-2026-119372 causes use-after-free in FTS3/FTS4 snippet() queries, potentially exposing sensitive data; an FTS5 prefix query heap buffer overflow was also addressed. Administrators should apply the corresponding Ubuntu updates promptly to mitigate crashes and information disclosure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9259-2",
-    "publishedAt": "2026-12-02T21:16:43.000Z",
-    "cves": [
-      "CVE-2026-119371",
-      "CVE-2026-119372"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-patches-sqlite-flaws-in-24-04-lts",
-      "article-e4b831c8",
-      "e4b831c8",
-      "ubuntu-patches-sqlite-flaws-in-24-04-lts-7e6b25"
-    ]
-  },
-  {
-    "slug": "usn-9459-1-radare2-vulnerabilities-a9f9da1d",
-    "title": "USN-9459-1: Radare2 vulnerabilities",
-    "summary": "If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause radare2 to crash, resulting in a denial of service. (CVE-2017-6197) It was discovered that radare2 incorrectly handled certain DEX files.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9459-1",
-    "publishedAt": "2026-12-02T21:16:17.000Z",
-    "cves": [
-      "CVE-2017-6197",
-      "CVE-2017-6448",
-      "CVE-2017-10929"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9459-1-radare2-vulnerabilities",
-      "article-a9f9da1d",
-      "a9f9da1d",
-      "usn-9459-1-radare2-vulnerabilities-7e4ef6"
-    ]
-  },
-  {
-    "slug": "usn-9458-1-pymongo-vulnerabilities-f0fb27d5",
-    "title": "USN-9458-1: PyMongo vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2024-5629) It was discovered that PyMongo incorrectly handled file identifiers in GridFS, which could cause them to be interpreted as query conditions. This issue only affected Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-96747) It was discovered that PyMongo incorrectly parsed connection strings.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9458-1",
-    "publishedAt": "2026-12-02T21:16:04.000Z",
-    "cves": [
-      "CVE-2024-5629",
-      "CVE-2026-96747",
-      "CVE-2026-88029",
-      "CVE-2026-96748",
-      "CVE-2026-96749",
-      "CVE-2026-106435",
-      "CVE-2026-129926",
-      "CVE-2026-129927",
-      "CVE-2026-135146",
-      "CVE-2026-135898"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9458-1-pymongo-vulnerabilities",
-      "article-f0fb27d5",
-      "f0fb27d5",
-      "usn-9458-1-pymongo-vulnerabilities-7e4ef9"
     ]
   }
 ];
