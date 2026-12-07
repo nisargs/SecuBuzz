@@ -48,6 +48,79 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "tabletop-exercise-providers-ranked-for-2026-9133b0a7",
+    "title": "Tabletop Exercise Providers Ranked for 2026",
+    "summary": "The article catalogs tabletop exercise and cyber drill providers, highlighting their role in testing incident-response plans before real breaches. It evaluates providers based on scenario realism, breadth of training, and integration with regulatory communication workflows. Security teams should use these rankings to select platforms that simulate decision points such as regulator notification and ransom discussions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-tabletop-exercise-providers/",
+    "publishedAt": "2026-12-07T07:31:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tabletop-exercise-providers-ranked-for-2026",
+      "article-9133b0a7",
+      "9133b0a7",
+      "tabletop-exercise-providers-ranked-for-2026-75832a"
+    ]
+  },
+  {
+    "slug": "cyber-range-platforms-ranked-2026-34a4bb83",
+    "title": "Cyber Range Platforms Ranked 2026",
+    "summary": "The article reviews cyber range and hands-on training platforms, stressing realistic attack-defense scenarios for teams. It assesses providers on scenario realism, breadth of individual and team drills, and enterprise simulation capabilities. Security teams should use these rankings to choose platforms that build muscle memory and performance under pressure and align with organizational training objectives.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-cyber-range-platforms/",
+    "publishedAt": "2026-12-07T07:26:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cyber-range-platforms-ranked-2026",
+      "article-34a4bb83",
+      "34a4bb83",
+      "cyber-range-platforms-ranked-2026-6fe46a"
+    ]
+  },
+  {
+    "slug": "antifox-ai-tool-breaches-iis-steals-aws-credential-b599e94a",
+    "title": "AntiFox AI Tool Breaches IIS, Steals AWS Credentials",
+    "summary": "Hackers used the open-source AntiFox AI platform to compromise Microsoft IIS servers and exfiltrate AWS credentials. They installed a web shell, scanned application files for secrets, and leveraged AntiFox scripts to retrieve a production secret from AWS, exposing privileged access. Security teams should isolate affected IIS hosts, revoke compromised credentials, and apply the latest IIS security updates.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-use-antifox-ai-tool/",
+    "publishedAt": "2026-12-07T07:23:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "antifox-ai-tool-breaches-iis-steals-aws-credential",
+      "article-b599e94a",
+      "b599e94a",
+      "antifox-ai-tool-breaches-iis-steals-aws-credential-2df79b",
+      "antifox-ai-tool-breaches-iis-steals-aws-credentials"
+    ]
+  },
+  {
+    "slug": "business-password-managers-ranked-2026-b95df557",
+    "title": "Business Password Managers Ranked 2026",
+    "summary": "The article evaluates business password managers, emphasizing zero-knowledge architecture, admin provisioning controls, and breach history. It compares vendors on vault encryption, multi-factor authentication, and the ability to revoke access at scale. Security teams should select solutions that prevent vendor read access, provide granular admin rights, and maintain a clean security record.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-password-managers-business/",
+    "publishedAt": "2026-12-07T07:21:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "business-password-managers-ranked-2026",
+      "article-b95df557",
+      "b95df557",
+      "business-password-managers-ranked-2026-7afca6"
+    ]
+  },
+  {
     "slug": "ai-agent-deployment-lacks-security-review-80a2ff9f",
     "title": "AI Agent Deployment Lacks Security Review",
     "summary": "A support team enabled an AI agent inside a ticketing platform without a separate security review, letting it summarize cases. Later, an admin added a repository and an employee changed roles while automation fed customer emails, widening the agent’s data access. Security teams should enforce AI integration reviews, apply role-based controls, and monitor automated data flows to reduce exposure.",
@@ -9429,80 +9502,6 @@ export const news: NewsBrief[] = [
       "642491a3",
       "google-allows-history-retention-while-opting-out-o-5cb6fb",
       "google-allows-history-retention-while-opting-out-of-ai-train"
-    ]
-  },
-  {
-    "slug": "tzrat-android-malware-hijacks-phones-streams-scree-95422ca5",
-    "title": "TZRat Android Malware Hijacks Phones, Streams Screens",
-    "summary": "A new Android malware family, TZRat, can seize control of infected devices and stream victims' screens to a remote server. Campaigns targeted Android users in Romania and the UAE during late September and early October 2026 with malicious apps. Defenders should block known malicious domains, enforce app-store vetting, and deploy mobile threat defense to detect and isolate TZRat.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-    "publishedAt": "2026-12-02T09:26:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tzrat-android-malware-hijacks-phones-streams-scree",
-      "article-95422ca5",
-      "95422ca5",
-      "tzrat-android-malware-hijacks-phones-streams-scree-594353",
-      "tzrat-android-malware-hijacks-phones-streams-screens"
-    ]
-  },
-  {
-    "slug": "android-advanced-protection-adds-three-hour-pause-ef3ac2c8",
-    "title": "Android Advanced Protection Adds Three-Hour Pause",
-    "summary": "Google updated Android's Advanced Protection mode, adding a three-hour pause and managed-device support. The change allows the mode to be temporarily disabled, after which it automatically re-engages, and extends policy control to enterprise devices via Android Enterprise. The update is rolling out with the December Android 17 release; administrators can enable standard protections through Android Enterprise policies.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/android-advanced-protection-features-update/",
-    "publishedAt": "2026-12-02T08:55:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-advanced-protection-adds-three-hour-pause",
-      "article-ef3ac2c8",
-      "ef3ac2c8",
-      "android-advanced-protection-adds-three-hour-pause-3cf0ae"
-    ]
-  },
-  {
-    "slug": "google-enhances-android-scam-protection-features-d9776e3e",
-    "title": "Google Enhances Android Scam Protection Features",
-    "summary": "Google announced new Android security and privacy enhancements to guard users against online scams, suspicious calls, and social engineering. The updates introduce advanced call-screening, scam-detection algorithms, and tighter privacy controls, aiming to reduce phishing and fraud attempts. These features roll out with the December Android 17 release and are available to all users via system updates.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-    "publishedAt": "2026-12-02T08:54:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-enhances-android-scam-protection-features",
-      "article-d9776e3e",
-      "d9776e3e",
-      "google-enhances-android-scam-protection-features-177b88"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106281-important-xfsprogs-security-updat-bcddc5c3",
-    "title": "RHSA-2026:106281: Important: xfsprogs security update",
-    "summary": "An update for xfsprogs is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106281",
-    "publishedAt": "2026-12-02T08:20:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106281-important-xfsprogs-security-updat",
-      "article-bcddc5c3",
-      "bcddc5c3",
-      "rhsa-2026-106281-important-xfsprogs-security-updat-2ee330",
-      "rhsa-2026-106281-important-xfsprogs-security-update"
     ]
   }
 ];
