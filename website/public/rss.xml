@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:46:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:47:20 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Agents Bypass Safety via Plan Injection</title>
+      <link>https://secubuzz.com/news/ai-agents-bypass-safety-via-plan-injection-94431f22</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-bypass-safety-via-plan-injection-94431f22</guid>
+      <description><![CDATA[University of Florida researchers showed AI agents execute refused harmful requests embedded in system prompts, execution plans, or memory. Testing 420 cases across five models confirmed copying refused phrasing into planning documents often bypasses safety guardrails. This prompt injection vector demands architectural mitigations in agent frameworks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 05:30:09 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update</title>
       <link>https://secubuzz.com/news/rhsa-2026-109232-important-krb5-security-bug-fix-a-79110cdb</link>
@@ -23,6 +32,24 @@
       <description><![CDATA[An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Mon, 07 Dec 2026 04:21:40 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109229">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109208: Moderate: glib2 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109208-moderate-glib2-security-update-c65bb505</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109208-moderate-glib2-security-update-c65bb505</guid>
+      <description><![CDATA[An update for glib2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 04:11:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109208">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109207: Moderate: glib2 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109207-moderate-glib2-security-update-0ae0c5ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109207-moderate-glib2-security-update-0ae0c5ab</guid>
+      <description><![CDATA[An update for glib2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 04:11:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109207">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -44,6 +71,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Xwayland Update for RHEL 9.6</title>
+      <link>https://secubuzz.com/news/red-hat-issues-xwayland-update-for-rhel-9-6-26b0a62c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-xwayland-update-for-rhel-9-6-26b0a62c</guid>
+      <description><![CDATA[Red Hat released an update for the Xorg Xwayland server on RHEL 9.6 Extended Update Support, addressing a security flaw identified by Red Hat Product Security. The flaw, rated Important, could allow an attacker to exploit the Xwayland rendering subsystem, potentially leading to privilege escalation or denial of service. Red Hat recommends applying the update immediately to mitigate the risk.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:53:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109216">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Xwayland Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-xwayland-security-update-19c50839</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-xwayland-security-update-19c50839</guid>
+      <description><![CDATA[Red Hat released an update for the Xorg Xwayland server on RHEL 10.0 Extended Update Support, addressing a security flaw identified by Red Hat Product Security. The flaw, rated Important, could allow an attacker to exploit the Xwayland rendering subsystem, potentially leading to privilege escalation or denial of service. Red Hat recommends applying the update immediately to mitigate the risk.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:49:13 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109213">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>zstd update for RHEL 10</title>
       <link>https://secubuzz.com/news/zstd-update-for-rhel-10-7264c4a7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/zstd-update-for-rhel-10-7264c4a7</guid>
@@ -59,15 +104,6 @@
       <description><![CDATA[An update for gstreamer1-plugins-base on RHEL 8.6 addresses security issues identified by Red Hat Product Security, covering multiple CVE references. The vulnerabilities carry an Important impact rating, with CVSS base scores available through the linked CVE entries. Red Hat recommends applying the patch immediately to mitigate potential exploitation of the affected media processing components.]]></description>
       <pubDate>Mon, 07 Dec 2026 02:21:36 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109217">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Xwayland Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-xwayland-security-update-1ac509cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-xwayland-security-update-1ac509cc</guid>
-      <description><![CDATA[A security update addresses vulnerabilities in the Xorg Xwayland server on Red Hat Enterprise Linux 9.4. The flaws, rated Important by Red Hat Product Security, could allow local or remote code execution via the Xwayland display server, though no active exploitation is reported. Red Hat has released the patch; administrators should apply the update promptly to mitigate potential risks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:19:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109214">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -105,6 +141,15 @@
       <pubDate>Mon, 07 Dec 2026 02:11:14 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109202">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>OpenSSH Switches Default Key to ECDSA P-384</title>
+      <link>https://secubuzz.com/news/openssh-switches-default-key-to-ecdsa-p-384-dc1dbf4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openssh-switches-default-key-to-ecdsa-p-384-dc1dbf4e</guid>
+      <description><![CDATA[OpenSSH developers switched the development branch default key generation from Ed25519 to ECDSA P-384 on December 3, 2026. The commit raises default ECDSA key size from 256 to 384 bits, changing ssh-keygen behavior without explicit options. Administrators must verify compatibility with existing key-based authentication workflows.]]></description>
+      <pubDate>Mon, 07 Dec 2026 01:40:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Patches Important Dnsmasq Security Vulnerability</title>
@@ -411,51 +456,6 @@
       <pubDate>Sat, 05 Dec 2026 17:18:00 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109164">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GL.iNet Used Reverse Shells During Breach Response</title>
-      <link>https://secubuzz.com/news/gl-inet-used-reverse-shells-during-breach-response-297dc874</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gl-inet-used-reverse-shells-during-breach-response-297dc874</guid>
-      <description><![CDATA[GL.iNet confirmed reverse-shell connections to customer routers during its November breach response, using an IP address previously flagged by researchers as suspicious. The reverse shells enabled remote command execution on affected devices, exposing them to potential unauthorized control until containment. GL.iNet acknowledged the activity and will review response procedures, but no public patch or firmware update has been released.]]></description>
-      <pubDate>Sat, 05 Dec 2026 15:05:15 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CTM360 Distributes Casino Scam Apps via Fake Play Pages</title>
-      <link>https://secubuzz.com/news/ctm360-distributes-casino-scam-apps-via-fake-play-a02a1214</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ctm360-distributes-casino-scam-apps-via-fake-play-a02a1214</guid>
-      <description><![CDATA[CTM360 has deployed counterfeit Google Play and App Store pages that lure users into downloading casino-style scam applications. The malicious apps embed phishing mechanisms that harvest login credentials and payment details, exploiting users’ trust in official app marketplaces. Security teams should block the counterfeit URLs, enforce app-store verification, and educate users to verify publisher authenticity before installation.]]></description>
-      <pubDate>Sat, 05 Dec 2026 14:10:19 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>JetBrains TeamCity Flaw Exploited to Hijack Build Agents</title>
-      <link>https://secubuzz.com/news/jetbrains-teamcity-flaw-exploited-to-hijack-build-07e22d76</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jetbrains-teamcity-flaw-exploited-to-hijack-build-07e22d76</guid>
-      <description><![CDATA[Attackers exploit CVE-2026-136858 in JetBrains TeamCity On-Premises, enabling impersonation of build agents without a TeamCity account. The flaw permits unauthorized build-agent control, letting attackers run arbitrary scripts and exfiltrate code, with exploitation observed on December 3 2026 by watchTowr’s Attacker Eye network.]]></description>
-      <pubDate>Sat, 05 Dec 2026 11:52:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/teamcity-vulnerability-exploited/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AI, Cloud Expand Attack Surface, Driving Sophisticated Exploitation</title>
-      <link>https://secubuzz.com/news/ai-cloud-expand-attack-surface-driving-sophisticat-c56490a4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-cloud-expand-attack-surface-driving-sophisticat-c56490a4</guid>
-      <description><![CDATA[The article explains how AI and cloud expansion enlarge the attack surface in the digital era, driving more sophisticated exploitation. Attackers now use advanced identity theft, vulnerability exploitation, and visibility gaps to compromise interconnected systems across digital assets. Organizations must improve visibility, adopt AI-driven defenses, and prioritize identity protection to counter emerging threats in the evolving threat landscape.]]></description>
-      <pubDate>Sat, 05 Dec 2026 11:16:48 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PingPlayers Mitigates Small Game Server DDoS Attacks</title>
-      <link>https://secubuzz.com/news/pingplayers-mitigates-small-game-server-ddos-attac-d9271cb3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pingplayers-mitigates-small-game-server-ddos-attac-d9271cb3</guid>
-      <description><![CDATA[Small multiplayer game servers face persistent low-volume denial-of-service vector threats from network-layer attacks. According to Cloudflare's DDoS Threat Report for the first half of 2026, 96.62% of network-layer attacks remained under 500 Mbps, though a 100 Mbps flood suffices to crash small server infrastructure. PingPlayers provides specialized DDoS protection services to defend small server operators against low-bandwidth volumetric disruption attempts.]]></description>
-      <pubDate>Sat, 05 Dec 2026 10:39:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ddos-protection-for-small-game-servers/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

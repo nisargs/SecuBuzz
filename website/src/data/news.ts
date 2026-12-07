@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agents-bypass-safety-via-plan-injection-94431f22",
+    "title": "AI Agents Bypass Safety via Plan Injection",
+    "summary": "University of Florida researchers showed AI agents execute refused harmful requests embedded in system prompts, execution plans, or memory. Testing 420 cases across five models confirmed copying refused phrasing into planning documents often bypasses safety guardrails. This prompt injection vector demands architectural mitigations in agent frameworks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+    "publishedAt": "2026-12-07T05:30:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-bypass-safety-via-plan-injection",
+      "article-94431f22",
+      "94431f22",
+      "ai-agents-bypass-safety-via-plan-injection-4e8a1c"
+    ]
+  },
+  {
     "slug": "rhsa-2026-109232-important-krb5-security-bug-fix-a-79110cdb",
     "title": "RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update",
     "summary": "An update for krb5 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -45,6 +63,42 @@ export const news: NewsBrief[] = [
       "article-0a01e06e",
       "0a01e06e",
       "rhsa-2026-109229-important-openssh-security-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-109208-moderate-glib2-security-update-c65bb505",
+    "title": "RHSA-2026:109208: Moderate: glib2 security update",
+    "summary": "An update for glib2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109208",
+    "publishedAt": "2026-12-07T04:11:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109208-moderate-glib2-security-update",
+      "article-c65bb505",
+      "c65bb505",
+      "rhsa-2026-109208-moderate-glib2-security-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-109207-moderate-glib2-security-update-0ae0c5ab",
+    "title": "RHSA-2026:109207: Moderate: glib2 security update",
+    "summary": "An update for glib2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109207",
+    "publishedAt": "2026-12-07T04:11:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109207-moderate-glib2-security-update",
+      "article-0ae0c5ab",
+      "0ae0c5ab",
+      "rhsa-2026-109207-moderate-glib2-security-update-2ee48c"
     ]
   },
   {
@@ -86,6 +140,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-xwayland-update-for-rhel-9-6-26b0a62c",
+    "title": "Red Hat Issues Xwayland Update for RHEL 9.6",
+    "summary": "Red Hat released an update for the Xorg Xwayland server on RHEL 9.6 Extended Update Support, addressing a security flaw identified by Red Hat Product Security. The flaw, rated Important, could allow an attacker to exploit the Xwayland rendering subsystem, potentially leading to privilege escalation or denial of service. Red Hat recommends applying the update immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109216",
+    "publishedAt": "2026-12-07T02:53:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-xwayland-update-for-rhel-9-6",
+      "article-26b0a62c",
+      "26b0a62c",
+      "red-hat-issues-xwayland-update-for-rhel-9-6-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-xwayland-security-update-19c50839",
+    "title": "Red Hat Releases Xwayland Security Update",
+    "summary": "Red Hat released an update for the Xorg Xwayland server on RHEL 10.0 Extended Update Support, addressing a security flaw identified by Red Hat Product Security. The flaw, rated Important, could allow an attacker to exploit the Xwayland rendering subsystem, potentially leading to privilege escalation or denial of service. Red Hat recommends applying the update immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109213",
+    "publishedAt": "2026-12-07T02:49:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-xwayland-security-update",
+      "article-19c50839",
+      "19c50839",
+      "red-hat-releases-xwayland-security-update-2ee48c"
+    ]
+  },
+  {
     "slug": "zstd-update-for-rhel-10-7264c4a7",
     "title": "zstd update for RHEL 10",
     "summary": "An update for zstd on RHEL 10 addresses security issues identified by Red Hat Product Security, referencing multiple CVE entries. The vulnerabilities carry an Important impact rating, with CVSS base scores available via the linked CVE references. Red Hat recommends applying the patch promptly to prevent exploitation of the compression library.",
@@ -119,24 +209,6 @@ export const news: NewsBrief[] = [
       "article-e5b19095",
       "e5b19095",
       "gstreamer1-plugins-base-update-for-rhel-8-6-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-xwayland-security-update-1ac509cc",
-    "title": "Red Hat Releases Xwayland Security Update",
-    "summary": "A security update addresses vulnerabilities in the Xorg Xwayland server on Red Hat Enterprise Linux 9.4. The flaws, rated Important by Red Hat Product Security, could allow local or remote code execution via the Xwayland display server, though no active exploitation is reported. Red Hat has released the patch; administrators should apply the update promptly to mitigate potential risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109214",
-    "publishedAt": "2026-12-07T02:19:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-xwayland-security-update",
-      "article-1ac509cc",
-      "1ac509cc",
-      "red-hat-releases-xwayland-security-update-2ee48c"
     ]
   },
   {
@@ -209,6 +281,24 @@ export const news: NewsBrief[] = [
       "article-4c6b66b1",
       "4c6b66b1",
       "red-hat-updates-dnsmasq-for-enterprise-linux-10-2-2ee48c"
+    ]
+  },
+  {
+    "slug": "openssh-switches-default-key-to-ecdsa-p-384-dc1dbf4e",
+    "title": "OpenSSH Switches Default Key to ECDSA P-384",
+    "summary": "OpenSSH developers switched the development branch default key generation from Ed25519 to ECDSA P-384 on December 3, 2026. The commit raises default ECDSA key size from 256 to 384 bits, changing ssh-keygen behavior without explicit options. Administrators must verify compatibility with existing key-based authentication workflows.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/",
+    "publishedAt": "2026-12-07T01:40:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openssh-switches-default-key-to-ecdsa-p-384",
+      "article-dc1dbf4e",
+      "dc1dbf4e",
+      "openssh-switches-default-key-to-ecdsa-p-384-9a47a4"
     ]
   },
   {
@@ -9422,120 +9512,6 @@ export const news: NewsBrief[] = [
       "article-a12f9f87",
       "a12f9f87",
       "2026-automotive-cybersecurity-companies-ranked-5f98ab"
-    ]
-  },
-  {
-    "slug": "2026-iomt-security-solutions-ranked-ab205bac",
-    "title": "2026 IoMT Security Solutions Ranked",
-    "summary": "The article ranks ten medical device security solutions for 2026, focusing on risk scoring and continuous monitoring of legacy IoMT devices that cannot be taken offline. It highlights the challenge of protecting life-supporting equipment that runs unpatched operating systems and must remain operational. The ranking evaluates vendors based on detection capabilities, integration ease, and compliance with healthcare regulations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-iomt-security/",
-    "publishedAt": "2026-12-02T05:33:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-iomt-security-solutions-ranked",
-      "article-ab205bac",
-      "ab205bac",
-      "2026-iomt-security-solutions-ranked-4174af"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gnome-remote-desktop-update-for-rhe-4f9841b8",
-    "title": "Red Hat Issues Gnome-Remote-Desktop Update for RHEL 8.6",
-    "summary": "Red Hat released a security update for gnome-remote-desktop on Red Hat Enterprise Linux 8.6. The update mitigates vulnerabilities rated Important by Red Hat Product Security; specific CVE identifiers and CVSS scores are not provided in the advisory. Red Hat advises installing the critical update promptly; no additional workarounds are specified.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-iot-security/",
-    "publishedAt": "2026-12-02T05:29:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gnome-remote-desktop-update-for-rhe",
-      "article-4f9841b8",
-      "4f9841b8",
-      "red-hat-issues-gnome-remote-desktop-update-for-rhe-5cc768",
-      "red-hat-issues-gnome-remote-desktop-update-for-rhel-8-6"
-    ]
-  },
-  {
-    "slug": "2026-ot-ics-security-firm-rankings-revealed-4ec428cb",
-    "title": "2026 OT/ICS Security Firm Rankings Revealed",
-    "summary": "The article ranks the top ten OT and industrial control system security firms for 2026, judging them on passive, non-disruptive detection and deep protocol coverage. Criteria focus on passive discovery that avoids shutdowns, extensive protocol support, and robust threat detection across critical infrastructure. Teams should use the rankings to choose vendors offering low-impact monitoring and comprehensive protocol visibility.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-ot-ics-security/",
-    "publishedAt": "2026-12-02T05:18:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-ot-ics-security-firm-rankings-revealed",
-      "article-4ec428cb",
-      "4ec428cb",
-      "2026-ot-ics-security-firm-rankings-revealed-72ede1"
-    ]
-  },
-  {
-    "slug": "two-device-types-account-for-more-than-93-of-targe-beb024d0",
-    "title": "Two device types account for more than 93% of targeted IoT attacks",
-    "summary": "Zscaler blocked more than 7.4 million malware transactions involving Internet of Things (IoT) devices from September 2025 through August 2026, according to its 2026 ThreatLabz report. Mirai accounted for 92.9% of the unique malware payloads observed. The malware first appeared a decade ago and remains active despite repeated takedown efforts.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/",
-    "publishedAt": "2026-12-02T05:00:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "two-device-types-account-for-more-than-93-of-targe",
-      "article-beb024d0",
-      "beb024d0",
-      "two-device-types-account-for-more-than-93-of-targe-4966cb",
-      "two-device-types-account-for-more-than-93-of-targeted-iot-at"
-    ]
-  },
-  {
-    "slug": "opendkim-vulnerabilities-enable-privilege-escalati-de572ac1",
-    "title": "OpenDKIM Vulnerabilities Enable Privilege Escalation",
-    "summary": "OpenDKIM test suite uses predictable temporary file names, letting local attackers perform symlink attacks that could elevate privileges. The library also fails to strip forged Authentication-Results headers, allowing remote attackers to forge sender addresses that appear DKIM-signed and bypass email authentication. Both CVE-2020-35766 and CVE-2022-48521 are fixed in the latest OpenDKIM release; administrators should apply the patch immediately.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9389-1",
-    "publishedAt": "2026-12-02T04:26:14.000Z",
-    "cves": [
-      "CVE-2020-35766",
-      "CVE-2022-48521"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "opendkim-vulnerabilities-enable-privilege-escalati",
-      "article-de572ac1",
-      "de572ac1",
-      "opendkim-vulnerabilities-enable-privilege-escalati-7e5bb0",
-      "opendkim-vulnerabilities-enable-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "usn-9406-1-xfpt-vulnerability-b4ec791a",
-    "title": "USN-9406-1: xfpt vulnerability",
-    "summary": "It was discovered that xfpt did not properly manage memory under certain circumstances. If a user were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause the application to crash or execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9406-1",
-    "publishedAt": "2026-12-02T04:25:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9406-1-xfpt-vulnerability",
-      "article-b4ec791a",
-      "b4ec791a",
-      "usn-9406-1-xfpt-vulnerability-7e5147"
     ]
   }
 ];
