@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:45:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:46:13 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft Exchange OWA Zero-Day CVE-2026-145693 Unpatched</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-un-59bd475f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-un-59bd475f</guid>
+      <description><![CDATA[Microsoft Exchange Server on-premises installations are affected by the critical zero-day CVE-2026-145693 in Outlook Web Access. An unauthenticated cross-site scripting flaw lets attackers execute arbitrary JavaScript when users open malicious emails, enabling remote code execution. Microsoft has not released a patch, so administrators must apply interim mitigations and monitor for the official fix.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:40:49 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Opal Zero Introduces AI Agent Kill Switch</title>
+      <link>https://secubuzz.com/news/opal-zero-introduces-ai-agent-kill-switch-48bbac2c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/opal-zero-introduces-ai-agent-kill-switch-48bbac2c</guid>
+      <description><![CDATA[Opal Security launched Runtime Agent Steering in Opal Zero, adding a kill switch that evaluates AI agent calls before execution. The feature links agents to owners and governs access on a just-in-time basis, allowing organizations to block, redirect, or approve tool calls. Security teams should integrate the new steering module to enforce real-time AI governance and reduce unintended agent activity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:37:44 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Greece’s Tax Portal Offline During Cyberattack Probe</title>
+      <link>https://secubuzz.com/news/greece-s-tax-portal-offline-during-cyberattack-pro-b4a763c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/greece-s-tax-portal-offline-during-cyberattack-pro-b4a763c3</guid>
+      <description><![CDATA[Greece’s online tax portal myAADE was taken offline for nearly three hours amid a cyberattack investigation. Investigators found no evidence of personal data leakage, indicating the attack likely targeted system availability rather than data exfiltration. Authorities recommend monitoring for further disruptions and implementing robust incident response protocols to mitigate future outages.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:32:00 GMT</pubDate>
+      <source url="https://therecord.media/greece-tax-portal-myaade-disruption">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Reddit Accepts £19M Fine for Child Safety Violations</title>
+      <link>https://secubuzz.com/news/reddit-accepts-19m-fine-for-child-safety-violation-88cd85dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/reddit-accepts-19m-fine-for-child-safety-violation-88cd85dd</guid>
+      <description><![CDATA[Reddit agreed to abandon its appeal and accept a nearly $19 million fine imposed by the U.K. data protection regulator for alleged child safety violations. The penalty follows findings that Reddit failed to implement adequate safeguards against child exploitation content and user harm. The settlement underscores the importance of robust child protection policies and compliance with international data protection standards.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://therecord.media/reddit-online-safety-uk-fine">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Banks Leak Hashed SSNs to Reddit and X</title>
+      <link>https://secubuzz.com/news/banks-leak-hashed-ssns-to-reddit-and-x-0de004e4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/banks-leak-hashed-ssns-to-reddit-and-x-0de004e4</guid>
+      <description><![CDATA[Eight banks and credit unions inadvertently transmitted hashed Social Security numbers from unfinished forms to Reddit and X platforms. The incident exposes potential privacy risks, as hashed SSNs can be vulnerable to de-hashing attacks or used for identity fraud. Financial institutions should audit data handling practices, enforce strict access controls, and notify affected customers to mitigate potential misuse.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:22:58 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Netwrix 1Secure Expands to Track AI Agent Identities</title>
+      <link>https://secubuzz.com/news/netwrix-1secure-expands-to-track-ai-agent-identiti-c4797e78</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/netwrix-1secure-expands-to-track-ai-agent-identiti-c4797e78</guid>
+      <description><![CDATA[Netwrix announced a beta extension to 1Secure that discovers and maps AI agents operating within corporate environments. The new feature identifies ownership gaps and the sensitive data each agent can access, addressing blind spots in traditional IAM visibility. Security teams should enable the beta, review discovered agent credentials, and enforce least-privilege policies to mitigate data exposure risks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:15:17 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>FIDO Alliance Launches Phishing-Resistant Phone Verification</title>
+      <link>https://secubuzz.com/news/fido-alliance-launches-phishing-resistant-phone-ve-4dc42968</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fido-alliance-launches-phishing-resistant-phone-ve-4dc42968</guid>
+      <description><![CDATA[The FIDO Alliance introduced a Phone Number Possession Verification (PNPV) standard to counter SMS OTP phishing. PNPV builds on cryptographic phone-number verification concepts and a phone-number possession API, aiming to provide a globally interoperable, privacy-preserving authentication layer. Security teams should adopt the standard once published, integrate it with existing FIDO2 credentials, and monitor for implementation gaps.]]></description>
+      <pubDate>Mon, 07 Dec 2026 13:57:26 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>DOJ Defines AI Safeguard Assessment Criteria</title>
       <link>https://secubuzz.com/news/doj-defines-ai-safeguard-assessment-criteria-ea9be33a</link>
@@ -168,6 +231,15 @@
       <pubDate>Mon, 07 Dec 2026 11:18:27 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Expat Hash Salt Entropy Vulnerability Causes Denial of Service</title>
+      <link>https://secubuzz.com/news/expat-hash-salt-entropy-vulnerability-causes-denia-d38ca186</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/expat-hash-salt-entropy-vulnerability-causes-denia-d38ca186</guid>
+      <description><![CDATA[Expat XML parser generates hash salt values with insufficient entropy, creating a vulnerability in its internal hash tables. An attacker can craft XML to trigger hash flooding, forcing Expat to consume excessive resources and causing denial of service. Apply the vendor patch or upgrade to a newer Expat release that fixes the entropy flaw to mitigate resource exhaustion.]]></description>
+      <pubDate>Mon, 07 Dec 2026 11:14:21 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9530-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>PingIDM Vulnerabilities Enable Privilege Escalation</title>
@@ -383,78 +455,6 @@
       <description><![CDATA[The article ranks the leading 5G security solutions for 2026, emphasizing the expanded attack surface of software-defined, cloud-native networks. It covers protection across the signaling core, radio access network, network slices, and private-5G deployments in factories and ports. Readers should evaluate vendors based on performance, integration ease, and compliance with evolving 5G security standards.]]></description>
       <pubDate>Mon, 07 Dec 2026 07:35:19 GMT</pubDate>
       <source url="https://cybersecuritynews.com/best-5g-security-solutions/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Tabletop Exercise Providers Ranked for 2026</title>
-      <link>https://secubuzz.com/news/tabletop-exercise-providers-ranked-for-2026-9133b0a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/tabletop-exercise-providers-ranked-for-2026-9133b0a7</guid>
-      <description><![CDATA[The article catalogs tabletop exercise and cyber drill providers, highlighting their role in testing incident-response plans before real breaches. It evaluates providers based on scenario realism, breadth of training, and integration with regulatory communication workflows. Security teams should use these rankings to select platforms that simulate decision points such as regulator notification and ransom discussions.]]></description>
-      <pubDate>Mon, 07 Dec 2026 07:31:05 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-tabletop-exercise-providers/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cyber Range Platforms Ranked 2026</title>
-      <link>https://secubuzz.com/news/cyber-range-platforms-ranked-2026-34a4bb83</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cyber-range-platforms-ranked-2026-34a4bb83</guid>
-      <description><![CDATA[The article reviews cyber range and hands-on training platforms, stressing realistic attack-defense scenarios for teams. It assesses providers on scenario realism, breadth of individual and team drills, and enterprise simulation capabilities. Security teams should use these rankings to choose platforms that build muscle memory and performance under pressure and align with organizational training objectives.]]></description>
-      <pubDate>Mon, 07 Dec 2026 07:26:49 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-cyber-range-platforms/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AntiFox AI Tool Breaches IIS, Steals AWS Credentials</title>
-      <link>https://secubuzz.com/news/antifox-ai-tool-breaches-iis-steals-aws-credential-b599e94a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/antifox-ai-tool-breaches-iis-steals-aws-credential-b599e94a</guid>
-      <description><![CDATA[Hackers used the open-source AntiFox AI platform to compromise Microsoft IIS servers and exfiltrate AWS credentials. They installed a web shell, scanned application files for secrets, and leveraged AntiFox scripts to retrieve a production secret from AWS, exposing privileged access. Security teams should isolate affected IIS hosts, revoke compromised credentials, and apply the latest IIS security updates.]]></description>
-      <pubDate>Mon, 07 Dec 2026 07:23:36 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-use-antifox-ai-tool/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Business Password Managers Ranked 2026</title>
-      <link>https://secubuzz.com/news/business-password-managers-ranked-2026-b95df557</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/business-password-managers-ranked-2026-b95df557</guid>
-      <description><![CDATA[The article evaluates business password managers, emphasizing zero-knowledge architecture, admin provisioning controls, and breach history. It compares vendors on vault encryption, multi-factor authentication, and the ability to revoke access at scale. Security teams should select solutions that prevent vendor read access, provide granular admin rights, and maintain a clean security record.]]></description>
-      <pubDate>Mon, 07 Dec 2026 07:21:02 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-password-managers-business/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agent Deployment Lacks Security Review</title>
-      <link>https://secubuzz.com/news/ai-agent-deployment-lacks-security-review-80a2ff9f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-deployment-lacks-security-review-80a2ff9f</guid>
-      <description><![CDATA[A support team enabled an AI agent inside a ticketing platform without a separate security review, letting it summarize cases. Later, an admin added a repository and an employee changed roles while automation fed customer emails, widening the agent’s data access. Security teams should enforce AI integration reviews, apply role-based controls, and monitor automated data flows to reduce exposure.]]></description>
-      <pubDate>Mon, 07 Dec 2026 07:00:40 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Freerdp Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-freerdp-security-update-5ff0b9f5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-freerdp-security-update-5ff0b9f5</guid>
-      <description><![CDATA[Red Hat issued a security update for freerdp on RHEL 9.8 EUS, addressing multiple vulnerabilities identified by CVE references. The update carries an Important impact rating and includes fixes for critical flaws that could allow remote code execution or privilege escalation. Security teams should apply the update immediately to mitigate the identified risks and maintain system integrity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 06:32:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109222">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases osbuild-composer Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-osbuild-composer-security-update-ab7dd705</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-osbuild-composer-security-update-ab7dd705</guid>
-      <description><![CDATA[Red Hat released a security update for osbuild-composer on RHEL 9.8 EUS, fixing vulnerabilities that could enable exploitation. The update addresses multiple flaws rated Important, with CVSS base scores linked via CVE references, indicating high potential for unauthorized code execution. Apply the patch immediately and verify installation to protect systems from the identified weaknesses.]]></description>
-      <pubDate>Mon, 07 Dec 2026 06:31:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109210">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>CISO Board Reporting Must Address Strategy, Exposure, Budget</title>
-      <link>https://secubuzz.com/news/ciso-board-reporting-must-address-strategy-exposur-d473d0ef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ciso-board-reporting-must-address-strategy-exposur-d473d0ef</guid>
-      <description><![CDATA[The video explains how CISO board reporting should focus on strategy, exposure, and budget decisions. It demonstrates rebuilding failed slides by applying a maturity score of 2.14/5 to generate key risk indicators linked to business goals. Security teams should adopt this slide framework to ensure board decisions align with measurable risk metrics and recovery objectives.]]></description>
-      <pubDate>Mon, 07 Dec 2026 06:30:37 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>

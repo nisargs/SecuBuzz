@@ -11,6 +11,144 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-exchange-owa-zero-day-cve-2026-145693-un-59bd475f",
+    "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Unpatched",
+    "summary": "Microsoft Exchange Server on-premises installations are affected by the critical zero-day CVE-2026-145693 in Outlook Web Access. An unauthenticated cross-site scripting flaw lets attackers execute arbitrary JavaScript when users open malicious emails, enabling remote code execution. Microsoft has not released a patch, so administrators must apply interim mitigations and monitor for the official fix.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+    "publishedAt": "2026-12-07T14:40:49.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [
+      {
+        "source": "CERT-EU Security Advisories",
+        "sourceUrl": "https://cert.europa.eu/publications/security-advisories/2026-023/"
+      }
+    ],
+    "aliases": [
+      "microsoft-exchange-owa-zero-day-cve-2026-145693-un",
+      "article-59bd475f",
+      "59bd475f",
+      "microsoft-exchange-owa-zero-day-cve-2026-145693-un-47e9ec",
+      "microsoft-exchange-owa-zero-day-cve-2026-145693-unpatched"
+    ]
+  },
+  {
+    "slug": "opal-zero-introduces-ai-agent-kill-switch-48bbac2c",
+    "title": "Opal Zero Introduces AI Agent Kill Switch",
+    "summary": "Opal Security launched Runtime Agent Steering in Opal Zero, adding a kill switch that evaluates AI agent calls before execution. The feature links agents to owners and governs access on a just-in-time basis, allowing organizations to block, redirect, or approve tool calls. Security teams should integrate the new steering module to enforce real-time AI governance and reduce unintended agent activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+    "publishedAt": "2026-12-07T14:37:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "opal-zero-introduces-ai-agent-kill-switch",
+      "article-48bbac2c",
+      "48bbac2c",
+      "opal-zero-introduces-ai-agent-kill-switch-dd1335"
+    ]
+  },
+  {
+    "slug": "greece-s-tax-portal-offline-during-cyberattack-pro-b4a763c3",
+    "title": "Greece’s Tax Portal Offline During Cyberattack Probe",
+    "summary": "Greece’s online tax portal myAADE was taken offline for nearly three hours amid a cyberattack investigation. Investigators found no evidence of personal data leakage, indicating the attack likely targeted system availability rather than data exfiltration. Authorities recommend monitoring for further disruptions and implementing robust incident response protocols to mitigate future outages.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/greece-tax-portal-myaade-disruption",
+    "publishedAt": "2026-12-07T14:32:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "greece-s-tax-portal-offline-during-cyberattack-pro",
+      "article-b4a763c3",
+      "b4a763c3",
+      "greece-s-tax-portal-offline-during-cyberattack-pro-7a5ab0",
+      "greece-s-tax-portal-offline-during-cyberattack-probe"
+    ]
+  },
+  {
+    "slug": "reddit-accepts-19m-fine-for-child-safety-violation-88cd85dd",
+    "title": "Reddit Accepts £19M Fine for Child Safety Violations",
+    "summary": "Reddit agreed to abandon its appeal and accept a nearly $19 million fine imposed by the U.K. data protection regulator for alleged child safety violations. The penalty follows findings that Reddit failed to implement adequate safeguards against child exploitation content and user harm. The settlement underscores the importance of robust child protection policies and compliance with international data protection standards.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/reddit-online-safety-uk-fine",
+    "publishedAt": "2026-12-07T14:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "reddit-accepts-19m-fine-for-child-safety-violation",
+      "article-88cd85dd",
+      "88cd85dd",
+      "reddit-accepts-19m-fine-for-child-safety-violation-6c4f72",
+      "reddit-accepts-19m-fine-for-child-safety-violations"
+    ]
+  },
+  {
+    "slug": "banks-leak-hashed-ssns-to-reddit-and-x-0de004e4",
+    "title": "Banks Leak Hashed SSNs to Reddit and X",
+    "summary": "Eight banks and credit unions inadvertently transmitted hashed Social Security numbers from unfinished forms to Reddit and X platforms. The incident exposes potential privacy risks, as hashed SSNs can be vulnerable to de-hashing attacks or used for identity fraud. Financial institutions should audit data handling practices, enforce strict access controls, and notify affected customers to mitigate potential misuse.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x",
+    "publishedAt": "2026-12-07T14:22:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "banks-leak-hashed-ssns-to-reddit-and-x",
+      "article-0de004e4",
+      "0de004e4",
+      "banks-leak-hashed-ssns-to-reddit-and-x-4c81eb"
+    ]
+  },
+  {
+    "slug": "netwrix-1secure-expands-to-track-ai-agent-identiti-c4797e78",
+    "title": "Netwrix 1Secure Expands to Track AI Agent Identities",
+    "summary": "Netwrix announced a beta extension to 1Secure that discovers and maps AI agents operating within corporate environments. The new feature identifies ownership gaps and the sensitive data each agent can access, addressing blind spots in traditional IAM visibility. Security teams should enable the beta, review discovered agent credentials, and enforce least-privilege policies to mitigate data exposure risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+    "publishedAt": "2026-12-07T14:15:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "netwrix-1secure-expands-to-track-ai-agent-identiti",
+      "article-c4797e78",
+      "c4797e78",
+      "netwrix-1secure-expands-to-track-ai-agent-identiti-32875a",
+      "netwrix-1secure-expands-to-track-ai-agent-identities"
+    ]
+  },
+  {
+    "slug": "fido-alliance-launches-phishing-resistant-phone-ve-4dc42968",
+    "title": "FIDO Alliance Launches Phishing-Resistant Phone Verification",
+    "summary": "The FIDO Alliance introduced a Phone Number Possession Verification (PNPV) standard to counter SMS OTP phishing. PNPV builds on cryptographic phone-number verification concepts and a phone-number possession API, aiming to provide a globally interoperable, privacy-preserving authentication layer. Security teams should adopt the standard once published, integrate it with existing FIDO2 credentials, and monitor for implementation gaps.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
+    "publishedAt": "2026-12-07T13:57:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fido-alliance-launches-phishing-resistant-phone-ve",
+      "article-4dc42968",
+      "4dc42968",
+      "fido-alliance-launches-phishing-resistant-phone-ve-2412cf",
+      "fido-alliance-launches-phishing-resistant-phone-verification"
+    ]
+  },
+  {
     "slug": "doj-defines-ai-safeguard-assessment-criteria-ea9be33a",
     "title": "DOJ Defines AI Safeguard Assessment Criteria",
     "summary": "The Department of Justice will evaluate corporate AI programs by assessing access controls, third-party risk, record retention, and security testing as part of compliance reviews. These criteria aim to ensure that AI systems meet federal security standards before prosecutors can impose penalties for non-compliance. Companies should review their AI governance frameworks to align with the DOJ’s forthcoming assessment guidelines.",
@@ -337,6 +475,25 @@ export const news: NewsBrief[] = [
       "article-05a55215",
       "05a55215",
       "nrg-energy-exposes-customer-data-2e73d3"
+    ]
+  },
+  {
+    "slug": "expat-hash-salt-entropy-vulnerability-causes-denia-d38ca186",
+    "title": "Expat Hash Salt Entropy Vulnerability Causes Denial of Service",
+    "summary": "Expat XML parser generates hash salt values with insufficient entropy, creating a vulnerability in its internal hash tables. An attacker can craft XML to trigger hash flooding, forcing Expat to consume excessive resources and causing denial of service. Apply the vendor patch or upgrade to a newer Expat release that fixes the entropy flaw to mitigate resource exhaustion.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9530-1",
+    "publishedAt": "2026-12-07T11:14:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "expat-hash-salt-entropy-vulnerability-causes-denia",
+      "article-d38ca186",
+      "d38ca186",
+      "expat-hash-salt-entropy-vulnerability-causes-denia-7e41e9",
+      "expat-hash-salt-entropy-vulnerability-causes-denial-of-servi"
     ]
   },
   {
@@ -973,6 +1130,24 @@ export const news: NewsBrief[] = [
       "article-b84524e7",
       "b84524e7",
       "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "llm-assisted-attack-targets-apereo-cas-5b64ce9d",
+    "title": "LLM-Assisted Attack Targets Apereo CAS",
+    "summary": "An LLM-driven campaign exploited weaknesses in Apereo CAS authentication to gain unauthorized access. Attackers used iterative prompt engineering to bypass multi-factor checks, revealing AI-assisted credential abuse; the flaw permits remote code execution via crafted authentication requests. Apereo released a patch tightening input validation and recommends disabling legacy authentication endpoints; teams should apply the update and monitor for anomalous login patterns.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "llm-assisted-attack-targets-apereo-cas",
+      "article-5b64ce9d",
+      "5b64ce9d",
+      "llm-assisted-attack-targets-apereo-cas-73ef46"
     ]
   },
   {
@@ -3499,21 +3674,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "method-secures-140m-series-b-for-ai-cyber-defense-4eaf13b2",
-    "title": "Method Secures $140M Series B for AI Cyber Defense",
-    "summary": "Method Security announced a $140 million Series B round to expand its AI-driven cyber defense platform. The funding, led by Thrive Capital and Elad Gil, will grow engineering and deployment teams to serve organizations tied to U.S. economic and national security. Method’s AI agents aim to enhance defensive capabilities in restricted environments, reflecting a shift toward autonomous cyber protection.",
+    "slug": "method-security-secures-140m-series-b-to-expand-ai-308bc39b",
+    "title": "Method Security Secures $140M Series B to Expand AI Cyber Defense",
+    "summary": "Method Security announced a $140 million Series B funding round, valuing the company at $1.4 billion. The capital will expand engineering and deployment teams to serve U.S. economic and national security organizations with AI-driven cyber defense. Investors include Thrive Capital and Elad Gil, positioning Method to accelerate product development and broaden market penetration in critical infrastructure sectors.",
     "category": "General",
     "severity": "LOW",
     "source": "Help Net Security",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
     "publishedAt": "2026-12-04T10:24:12.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
+      }
+    ],
     "aliases": [
-      "method-secures-140m-series-b-for-ai-cyber-defense",
-      "article-4eaf13b2",
-      "4eaf13b2",
-      "method-secures-140m-series-b-for-ai-cyber-defense-102575"
+      "method-security-secures-140m-series-b-to-expand-ai",
+      "article-308bc39b",
+      "308bc39b",
+      "method-security-secures-140m-series-b-to-expand-ai-102575",
+      "method-security-secures-140m-series-b-to-expand-ai-cyber-def"
     ]
   },
   {
@@ -9299,181 +9480,6 @@ export const news: NewsBrief[] = [
       "871037a7",
       "ai-powered-rat-targets-scada-systems-with-ransomwa-50e46c",
       "ai-powered-rat-targets-scada-systems-with-ransomware"
-    ]
-  },
-  {
-    "slug": "hpe-cop-vulnerabilities-expose-remote-code-executi-912eee3d",
-    "title": "HPE COP Vulnerabilities Expose Remote Code Execution Risk",
-    "summary": "Hewlett Packard Enterprise's Central On-Premises (COP) appliance is affected by critical vulnerabilities that allow attackers to gain full control of the device. The flaws, including a hard-coded credential flaw and malformed packet handling, enable remote code execution and unauthorized data access. Administrators should immediately apply the released patches, verify firmware integrity, and review HPE's security bulletin for detailed remediation steps.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-    "publishedAt": "2026-12-02T14:57:04.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Canadian Centre for Cyber Security",
-        "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220"
-      }
-    ],
-    "aliases": [
-      "hpe-cop-vulnerabilities-expose-remote-code-executi",
-      "article-912eee3d",
-      "912eee3d",
-      "hpe-cop-vulnerabilities-expose-remote-code-executi-17caae",
-      "hpe-cop-vulnerabilities-expose-remote-code-execution-risk"
-    ]
-  },
-  {
-    "slug": "mcp-oauth-flaws-could-let-hackers-hijack-ai-connec-df4c2fe4",
-    "title": "MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click",
-    "summary": "Security flaws in three major online services could have let attackers gain access to AI-connected accounts after a signed-in user clicked a single malicious link. The findings cover a cloud collaboration platform, a social network’s advertising tools, and an online payments provider’s merchant tools.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/mcp-oauth-flaws/",
-    "publishedAt": "2026-12-02T14:52:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mcp-oauth-flaws-could-let-hackers-hijack-ai-connec",
-      "article-df4c2fe4",
-      "df4c2fe4",
-      "mcp-oauth-flaws-could-let-hackers-hijack-ai-connec-1798a0",
-      "mcp-oauth-flaws-could-let-hackers-hijack-ai-connected-accoun"
-    ]
-  },
-  {
-    "slug": "artex-prompt-injection-enables-shell-commands-1c242cd3",
-    "title": "Artex Prompt Injection Enables Shell Commands",
-    "summary": "A prompt-injection flaw in Artex’s AI penetration testing tool lets attackers embed malicious instructions on a website, enabling shell command execution. The issue stems from inadequate sanitization of user-supplied prompts, potentially allowing remote code execution on the host running the tool. No vendor patch is available; users should disable the tool or apply a fix when released to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-    "publishedAt": "2026-12-02T14:46:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-prompt-injection-enables-shell-commands",
-      "article-1c242cd3",
-      "1c242cd3",
-      "artex-prompt-injection-enables-shell-commands-3dd7ae"
-    ]
-  },
-  {
-    "slug": "usn-9415-1-gpgme-vulnerability-457c246e",
-    "title": "USN-9415-1: GPGME vulnerability",
-    "summary": "Johan Carlsson discovered that GPGME incorrectly handled memory reallocation when reading status and colon-delimited lines. An attacker could possibly use this issue to cause applications using GPGME to crash, resulting in a denial of service, or execute arbitrary code.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9415-1",
-    "publishedAt": "2026-12-02T14:44:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9415-1-gpgme-vulnerability",
-      "article-457c246e",
-      "457c246e",
-      "usn-9415-1-gpgme-vulnerability-7e50d6"
-    ]
-  },
-  {
-    "slug": "whatsapp-logs-out-iphones-on-outdated-ios-df6b0253",
-    "title": "WhatsApp Logs Out iPhones on Outdated iOS",
-    "summary": "WhatsApp warned that opening an infected website can compromise iPhones on older iOS versions without app downloads or extra clicks. The flaw in legacy iOS allows remote code execution via web content, forcing account logout and requiring an OS update. WhatsApp is applying mitigations; users on vulnerable iOS should update to the latest release and monitor for forced logouts.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware/",
-    "publishedAt": "2026-12-02T14:42:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "whatsapp-logs-out-iphones-on-outdated-ios",
-      "article-df6b0253",
-      "df6b0253",
-      "whatsapp-logs-out-iphones-on-outdated-ios-39098c"
-    ]
-  },
-  {
-    "slug": "rival-security-launches-with-10m-pay-for-results-m-bab8cf87",
-    "title": "Rival Security Launches with $10M Pay-for-Results Model",
-    "summary": "Rival Security, a stealth-born startup, has secured $10 million in funding and introduced a pay-for-results pricing model. The company deploys over 100 AI agents to automate cybersecurity tasks, promising cost efficiency by charging only for successful outcomes. The announcement positions Rival Security among emerging AI-driven security firms, though no product release or patch is currently available.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-    "publishedAt": "2026-12-02T14:40:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rival-security-launches-with-10m-pay-for-results-m",
-      "article-bab8cf87",
-      "bab8cf87",
-      "rival-security-launches-with-10m-pay-for-results-m-74d428",
-      "rival-security-launches-with-10m-pay-for-results-model"
-    ]
-  },
-  {
-    "slug": "google-gemini-cli-vulnerability-enables-remote-com-4e3582a6",
-    "title": "Google Gemini CLI Vulnerability Enables Remote Command Execution",
-    "summary": "A critical flaw in Google Gemini CLI’s legacy GitHub Actions workflows lets unauthenticated attackers run arbitrary commands and read files via crafted issue text. Tracked as CVE-2026-85259, the vulnerability bypasses validation in the run-gemini-cli action, enabling remote code execution without login.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/gemini-cli-security-flaw/",
-    "publishedAt": "2026-12-02T14:34:46.000Z",
-    "cves": [
-      "CVE-2026-85259"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "google-gemini-cli-vulnerability-enables-remote-com",
-      "article-4e3582a6",
-      "4e3582a6",
-      "google-gemini-cli-vulnerability-enables-remote-com-5f9d2b",
-      "google-gemini-cli-vulnerability-enables-remote-command-execu"
-    ]
-  },
-  {
-    "slug": "mint-security-secures-35m-funding-for-ai-agent-pla-02642787",
-    "title": "Mint Security Secures $35M Funding for AI Agent Platform",
-    "summary": "Mint Security, a stealth-born startup, has raised $35 million to develop a unified platform securing AI agents across enterprise environments. The platform aims to provide centralized governance, monitoring, and threat detection for AI workloads, addressing emerging security gaps in automated systems. No product release or patch is announced yet, but the funding signals growing investor interest in AI security solutions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-    "publishedAt": "2026-12-02T14:24:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mint-security-secures-35m-funding-for-ai-agent-pla",
-      "article-02642787",
-      "02642787",
-      "mint-security-secures-35m-funding-for-ai-agent-pla-38dbee",
-      "mint-security-secures-35m-funding-for-ai-agent-platform"
-    ]
-  },
-  {
-    "slug": "uk-institute-finds-ai-models-solve-cyber-challenge-8b1dda10",
-    "title": "UK Institute Finds AI Models Solve Cyber Challenges",
-    "summary": "Britain’s AI Security Institute evaluated OpenAI's GPT-6 Astra and GPT-6.2 Astra models within its cyber range. Both models successfully solved the challenge in every completed run, indicating increased capability of AI in adversarial scenarios. The findings suggest that AI systems can now consistently navigate complex security exercises, raising concerns for defensive preparedness.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
-    "publishedAt": "2026-12-02T14:02:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-institute-finds-ai-models-solve-cyber-challenge",
-      "article-8b1dda10",
-      "8b1dda10",
-      "uk-institute-finds-ai-models-solve-cyber-challenge-743b6f",
-      "uk-institute-finds-ai-models-solve-cyber-challenges"
     ]
   }
 ];
