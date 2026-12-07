@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "title": "Patchwork Targets 123 Organizations with BADNEWS Backdoor",
+    "headline": "Patchwork Targets 123 Organizations with BADNEWS Backdoor",
+    "summary": "Patchwork, an India-based threat actor, spear-phished 123 organizations in Pakistan, China, and Sri Lanka, installing the BADNEWS backdoor. The backdoor grants persistent remote access, enabling credential theft and data exfiltration from government and telecom targets, though no public exploit is known. Defenders should block BADNEWS indicators, enforce MFA, monitor outbound traffic, and apply vendor security patches to mitigate the threat.",
+    "category": "NATION_STATE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-07T08:28:10.000Z",
+    "ingestedAt": "2026-12-07T08:43:09.731Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6",
+    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6",
+    "title": "Weekly Security Topics Overview",
+    "headline": "Weekly Security Topics Overview",
+    "summary": "Malwarebytes Labs released a weekly roundup covering security developments from November 30 to December 6, 2026. The report summarizes emerging threats, vulnerability disclosures, and defensive best practices observed during that period. Readers can use the overview to stay informed about recent cybersecurity trends.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "publishedAt": "2026-12-07T08:01:00.000Z",
+    "ingestedAt": "2026-12-07T08:43:09.733Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
     "title": "AI Agent Deployment Lacks Security Review",
@@ -262,9 +294,9 @@
   {
     "id": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
     "sourceUrl": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
-    "title": "Microsoft Exchange Zero-Day Exploited for Outlook Webmail",
-    "headline": "Microsoft Exchange Zero-Day Exploited for Outlook Webmail",
-    "summary": "Attackers exploit a critical Microsoft Exchange flaw (CVE-2026-145693) that lets them read or send email via a victim’s Outlook Webmail session. The flaw scores 9.3 on CVSS, is actively used, and grants unauthenticated remote code execution within the webmail interface. Microsoft issued an emergency mitigation and is developing a full patch; apply the update immediately to stop the exploit.",
+    "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Enables Remote Code Execution via Outlook Web Access",
+    "headline": "Microsoft Exchange Zero-Day CVE-2026-145693 Enables Remote Code Execution via Outlook Web Access",
+    "summary": "Microsoft Exchange Server suffered a zero-day vulnerability (CVE-2026-145693) that allows unauthenticated attackers to read or send email via Outlook Web Access. The flaw exploits a message-handling logic error, enabling remote code execution and cross-site scripting that can steal session cookies. Microsoft released emergency mitigations and a full patch; administrators must apply updates immediately to prevent exploitation.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
@@ -273,7 +305,15 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-145693"
+    ]
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:109211",
@@ -8277,37 +8317,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-    "sourceUrl": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-    "title": "Osaic Wealth Breach Exposes 3.3 Million Records",
-    "headline": "Osaic Wealth Breach Exposes 3.3 Million Records",
-    "summary": "A data breach at Osaic Wealth exposed personal data of 3.3 million individuals. Attackers accessed names, SSNs, account numbers, and other sensitive information, indicating a successful compromise of the company’s data storage systems. Osaic has notified affected customers and is conducting a forensic investigation while urging users to monitor accounts for suspicious activity.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-02T08:15:56.000Z",
-    "ingestedAt": "2026-12-02T08:43:09.565Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:106280",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106280",
-    "title": "Red Hat Releases xfsprogs Security Update",
-    "headline": "Red Hat Releases xfsprogs Security Update",
-    "summary": "Red Hat issued a security update for the xfsprogs package on RHEL 8.6 and RHEL 8.6 Extended Update Support. The update addresses multiple vulnerabilities rated as Important, with CVSS scores available via referenced CVE links, mitigating potential exploitation of the XFS filesystem utilities. Administrators should apply the RHSA-2026:106280 update promptly to ensure protection against the identified flaws.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-02T08:14:35.000Z",
-    "ingestedAt": "2026-12-02T08:43:09.566Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:106280",
-    "additionalSources": []
   }
 ]

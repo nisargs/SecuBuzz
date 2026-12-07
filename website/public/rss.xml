@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:45:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:45:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Patchwork Targets 123 Organizations with BADNEWS Backdoor</title>
+      <link>https://secubuzz.com/news/patchwork-targets-123-organizations-with-badnews-b-43f8a92b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/patchwork-targets-123-organizations-with-badnews-b-43f8a92b</guid>
+      <description><![CDATA[Patchwork, an India-based threat actor, spear-phished 123 organizations in Pakistan, China, and Sri Lanka, installing the BADNEWS backdoor. The backdoor grants persistent remote access, enabling credential theft and data exfiltration from government and telecom targets, though no public exploit is known. Defenders should block BADNEWS indicators, enforce MFA, monitor outbound traffic, and apply vendor security patches to mitigate the threat.]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:28:10 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/patchwork-hackers-target-123.html">The Hacker News</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Weekly Security Topics Overview</title>
+      <link>https://secubuzz.com/news/weekly-security-topics-overview-79d68ae9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/weekly-security-topics-overview-79d68ae9</guid>
+      <description><![CDATA[Malwarebytes Labs released a weekly roundup covering security developments from November 30 to December 6, 2026. The report summarizes emerging threats, vulnerability disclosures, and defensive best practices observed during that period. Readers can use the overview to stay informed about recent cybersecurity trends.]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:01:00 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AI Agent Deployment Lacks Security Review</title>
       <link>https://secubuzz.com/news/ai-agent-deployment-lacks-security-review-80a2ff9f</link>
@@ -152,10 +170,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Microsoft Exchange Zero-Day Exploited for Outlook Webmail</title>
-      <link>https://secubuzz.com/news/microsoft-exchange-zero-day-exploited-for-outlook-1c85a7d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-zero-day-exploited-for-outlook-1c85a7d4</guid>
-      <description><![CDATA[Attackers exploit a critical Microsoft Exchange flaw (CVE-2026-145693) that lets them read or send email via a victim’s Outlook Webmail session. The flaw scores 9.3 on CVSS, is actively used, and grants unauthenticated remote code execution within the webmail interface. Microsoft issued an emergency mitigation and is developing a full patch; apply the update immediately to stop the exploit.]]></description>
+      <title>Microsoft Exchange Zero-Day CVE-2026-145693 Enables Remote Code Execution via Outlook Web Access</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-zero-day-cve-2026-145693-enable-cc866894</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-zero-day-cve-2026-145693-enable-cc866894</guid>
+      <description><![CDATA[Microsoft Exchange Server suffered a zero-day vulnerability (CVE-2026-145693) that allows unauthenticated attackers to read or send email via Outlook Web Access. The flaw exploits a message-handling logic error, enabling remote code execution and cross-site scripting that can steal session cookies. Microsoft released emergency mitigations and a full patch; administrators must apply updates immediately to prevent exploitation.]]></description>
       <pubDate>Mon, 07 Dec 2026 03:55:05 GMT</pubDate>
       <source url="https://cybersecuritynews.com/exchange-server-0-day-exploited/">Cyber Security News</source>
       <category>CVE</category>
@@ -437,24 +455,6 @@
       <description><![CDATA[Microsoft disclosed a remote code execution flaw in .NET Core, identified as CVE-2021-24112, exploitable via malformed runtime input. The flaw arises from unchecked buffer handling, enabling unauthenticated code execution; no public exploit exists yet, but the risk is high. Microsoft recommends installing the latest .NET Core update and validating input to mitigate the vulnerability.]]></description>
       <pubDate>Sun, 06 Dec 2026 09:18:01 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chromium ANGLE Use-After-Free CVE-2024-4558</title>
-      <link>https://secubuzz.com/news/chromium-angle-use-after-free-cve-2024-4558-f2dcfa86</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-angle-use-after-free-cve-2024-4558-f2dcfa86</guid>
-      <description><![CDATA[Chromium’s ANGLE graphics layer contains a use-after-free bug that can corrupt memory during shader compilation. CVE-2024-4558 could enable remote code execution if an attacker supplies crafted graphics commands, yet no active exploits are known. The fix introduces bounds checks in the shader compiler; users should update Chromium to the latest release to mitigate the flaw.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:14:56 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Newtonsoft.Json Improper Exception Handling CVE-2024-21907</title>
-      <link>https://secubuzz.com/news/newtonsoft-json-improper-exception-handling-cve-20-c0ef77dd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/newtonsoft-json-improper-exception-handling-cve-20-c0ef77dd</guid>
-      <description><![CDATA[Newtonsoft.Json suffers from improper handling of exceptional conditions that can lead to uncontrolled recursion during deserialization. CVE-2024-21907 may allow attackers to cause a stack overflow or denial of service, but no exploitation evidence exists. Microsoft advises installing the updated Newtonsoft.Json library, which includes a guard against recursive calls, and reviewing deserialization settings.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:10:11 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
   </channel>
