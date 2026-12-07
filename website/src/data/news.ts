@@ -11,6 +11,97 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "quantum-security-debate-intensifies-amid-rsa-2048-2719190f",
+    "title": "Quantum Security Debate Intensifies Amid RSA-2048 Rumors",
+    "summary": "Rumors on X claimed AI could break RSA-2048, a widely used public-key encryption standard. The claim was unfounded, but the discussion highlighted the urgency of post-quantum cryptography research, as Anthropic released four papers and the NSA urged industry to prepare. Security teams should monitor emerging post-quantum algorithms and assess transition plans, but no immediate patch or vulnerability exists.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/",
+    "publishedAt": "2026-12-07T18:59:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "quantum-security-debate-intensifies-amid-rsa-2048",
+      "article-2719190f",
+      "2719190f",
+      "quantum-security-debate-intensifies-amid-rsa-2048-61b153",
+      "quantum-security-debate-intensifies-amid-rsa-2048-rumors"
+    ]
+  },
+  {
+    "slug": "access-reviews-focused-on-compliance-not-risk-9ced0190",
+    "title": "Access Reviews Focused on Compliance, Not Risk",
+    "summary": "Many organizations conduct access reviews primarily to satisfy compliance requirements rather than to mitigate real security risk. The article argues that effective reviews should prioritize risk-based controls, continuous monitoring, and role-based access adjustments. Security teams should adopt dynamic review frameworks and integrate automated tooling to ensure access aligns with current threat posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+    "publishedAt": "2026-12-07T18:20:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "access-reviews-focused-on-compliance-not-risk",
+      "article-9ced0190",
+      "9ced0190",
+      "access-reviews-focused-on-compliance-not-risk-4ac6d4"
+    ]
+  },
+  {
+    "slug": "xcode-27-3-rc-released-4515c5df",
+    "title": "Xcode 27.3 RC Released",
+    "summary": "Apple released Xcode 27.3 RC (27C47) as a pre-release version. The release includes updated toolchains, new Swift language features, and bug fixes, but no security advisories are associated with this version. Developers should download the RC from the official Apple Developer portal and test compatibility before deploying to production today.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207h/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "xcode-27-3-rc-released",
+      "article-4515c5df",
+      "4515c5df",
+      "xcode-27-3-rc-released-288a9d"
+    ]
+  },
+  {
+    "slug": "ios-27-3-rc-released-383b25d4",
+    "title": "iOS 27.3 RC Released",
+    "summary": "Apple released iOS 27.3 RC (24C65) as a pre-release version for developers. The release contains new features, performance improvements, and bug fixes, but no security advisories are linked to this version. Developers should download the RC from the official Apple Developer portal, test device compatibility, and avoid deploying to production until the final release.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207g/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ios-27-3-rc-released",
+      "article-383b25d4",
+      "383b25d4",
+      "ios-27-3-rc-released-288a9d"
+    ]
+  },
+  {
+    "slug": "ipados-27-3-rc-released-7d70ebcc",
+    "title": "iPadOS 27.3 RC Released",
+    "summary": "Apple released the iPadOS 27.3 release candidate (24C65) as part of its ongoing OS updates. The candidate includes minor bug fixes and performance improvements, but no security vulnerabilities or patches are disclosed in the release notes. Users should download the RC to test new features and report any issues before the final stable release.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207f/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ipados-27-3-rc-released",
+      "article-7d70ebcc",
+      "7d70ebcc",
+      "ipados-27-3-rc-released-288a9d"
+    ]
+  },
+  {
     "slug": "ai-assisted-attack-steals-9-000-apereo-mfa-secrets-74188ef3",
     "title": "AI-Assisted Attack Steals 9,000 Apereo MFA Secrets",
     "summary": "An unknown threat actor used a large-language-model assisted workflow to compromise Apereo CAS servers, extracting roughly 9,000 MFA secrets. The attack leveraged automated credential-stealing scripts, bypassing standard authentication; no evidence of active exploitation beyond secret theft. Apereo should revoke compromised MFA secrets, enforce multi-factor enforcement, and review server hardening to mitigate future LLM-guided attacks.",
@@ -26,6 +117,25 @@ export const news: NewsBrief[] = [
       "article-74188ef3",
       "74188ef3",
       "ai-assisted-attack-steals-9-000-apereo-mfa-secrets-24f249"
+    ]
+  },
+  {
+    "slug": "aws-re-invent-highlights-key-security-announcement-4692f263",
+    "title": "AWS re:Invent Highlights Key Security Announcements 2026",
+    "summary": "AWS re:Invent 2026 presented a series of security-focused announcements relevant to security teams. Key topics included updates to cloud security controls, new threat detection services, and enhancements to compliance tooling, though no specific CVE or exploit was disclosed. Security teams should review the new releases, apply any available patches, and update monitoring configurations accordingly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026",
+    "publishedAt": "2026-12-07T17:22:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aws-re-invent-highlights-key-security-announcement",
+      "article-4692f263",
+      "4692f263",
+      "aws-re-invent-highlights-key-security-announcement-3d4ba2",
+      "aws-re-invent-highlights-key-security-announcements-2026"
     ]
   },
   {
@@ -45,6 +155,26 @@ export const news: NewsBrief[] = [
       "c161f698",
       "red-hat-issues-advisory-for-multiple-product-vulne-cc2dd6",
       "red-hat-issues-advisory-for-multiple-product-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "usn-9149-2-minimagick-regression-45a07642",
+    "title": "USN-9149-2: MiniMagick regression",
+    "summary": "USN-9149-1 fixed a vulnerability in MiniMagick. Unfortunately, the fix for CVE-2019-13574 caused MiniMagick to fail to open local files whose names contained spaces, percent signs, non-ASCII characters, or colons. This update also provides the fix for Ubuntu 16.04 LTS.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9149-2",
+    "publishedAt": "2026-12-07T16:59:40.000Z",
+    "cves": [
+      "CVE-2019-13574"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9149-2-minimagick-regression",
+      "article-45a07642",
+      "45a07642",
+      "usn-9149-2-minimagick-regression-7e79b0"
     ]
   },
   {
@@ -104,6 +234,71 @@ export const news: NewsBrief[] = [
       "d139a76d",
       "dell-secure-connect-gateway-vulnerabilities-adviso-699b87",
       "dell-secure-connect-gateway-vulnerabilities-advisory"
+    ]
+  },
+  {
+    "slug": "usn-9663-1-mongodb-php-driver-vulnerabilities-a8f234c8",
+    "title": "USN-9663-1: MongoDB PHP driver vulnerabilities",
+    "summary": "It was discovered that the MongoDB PHP driver did not limit the nesting depth when encoding and decoding BSON documents. An attacker could possibly use this issue to cause the MongoDB PHP driver to crash, resulting in a denial of service, or cause encoded documents to omit fields. (CVE-2026-106436) In addition, this update fixes the MongoDB extension failing to load on Ubuntu 22.04 LTS.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9663-1",
+    "publishedAt": "2026-12-07T16:35:07.000Z",
+    "cves": [
+      "CVE-2026-106436",
+      "CVE-2026-6811",
+      "CVE-2026-112368",
+      "CVE-2026-84968",
+      "CVE-2026-106432"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9663-1-mongodb-php-driver-vulnerabilities",
+      "article-a8f234c8",
+      "a8f234c8",
+      "usn-9663-1-mongodb-php-driver-vulnerabilities-7e3269"
+    ]
+  },
+  {
+    "slug": "ubuntu-reports-upx-heap-overflow-vulnerability-c653d44e",
+    "title": "Ubuntu Reports UPX Heap Overflow Vulnerability",
+    "summary": "Ubuntu Security Notice USN-9707-1 reports a heap-based buffer overflow in UPX due to incorrect handling of TMT executables. An attacker could craft a file to trigger the overflow, potentially crashing UPX and causing denial of service, though no exploitation has been observed. Users should update to the patched UPX release and avoid untrusted packed files until fixed.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9707-1",
+    "publishedAt": "2026-12-07T16:25:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-reports-upx-heap-overflow-vulnerability",
+      "article-c653d44e",
+      "c653d44e",
+      "ubuntu-reports-upx-heap-overflow-vulnerability-7e26fc"
+    ]
+  },
+  {
+    "slug": "ubuntu-discloses-undertow-cves-enabling-request-sm-deece341",
+    "title": "Ubuntu Discloses Undertow CVEs Enabling Request Smuggling",
+    "summary": "Ubuntu Security Notice USN-9706-1 discloses three Undertow CVEs that enable HTTP request smuggling when used behind certain proxy servers. CVE-2026-28367, CVE-2026-28368, and CVE-2026-28369 arise from improper header parsing, leading to potential request manipulation and denial of service, though no active exploitation has been reported. Ubuntu recommends upgrading to the patched Undertow version and reviewing proxy configurations to mitigate smuggling risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9706-1",
+    "publishedAt": "2026-12-07T16:24:56.000Z",
+    "cves": [
+      "CVE-2026-28367",
+      "CVE-2026-28368",
+      "CVE-2026-28369"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-discloses-undertow-cves-enabling-request-sm",
+      "article-deece341",
+      "deece341",
+      "ubuntu-discloses-undertow-cves-enabling-request-sm-7e2700",
+      "ubuntu-discloses-undertow-cves-enabling-request-smuggling"
     ]
   },
   {
@@ -9301,174 +9496,6 @@ export const news: NewsBrief[] = [
       "86c42850",
       "agentic-penetration-frameworks-accelerate-internet-1dee89",
       "agentic-penetration-frameworks-accelerate-internet-facing-at"
-    ]
-  },
-  {
-    "slug": "nso-group-had-full-access-to-data-collected-throug-79fd1ee1",
-    "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-    "summary": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/spyware-pegasus-poland-israel",
-    "publishedAt": "2026-12-02T19:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nso-group-had-full-access-to-data-collected-throug",
-      "article-79fd1ee1",
-      "79fd1ee1",
-      "nso-group-had-full-access-to-data-collected-throug-2ae035",
-      "nso-group-had-full-access-to-data-collected-through-spyware-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106877-important-mstflint-security-updat-858ffe06",
-    "title": "RHSA-2026:106877: Important: mstflint security update",
-    "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106877",
-    "publishedAt": "2026-12-02T19:09:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106877-important-mstflint-security-updat",
-      "article-858ffe06",
-      "858ffe06",
-      "rhsa-2026-106877-important-mstflint-security-updat-2ee346",
-      "rhsa-2026-106877-important-mstflint-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-insights-core-update-fixes-security-issues-de8c7d54",
-    "title": "Red Hat Insights-Core Update Fixes Security Issues",
-    "summary": "An update for the insights-core component on Red Hat Enterprise Linux 9 addresses multiple security issues. The patch fixes several vulnerabilities rated as Moderate by Red Hat Product Security, reducing the risk of unauthorized data exposure. Red Hat advises installing the update promptly; no additional mitigations are required to ensure system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106861",
-    "publishedAt": "2026-12-02T19:08:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-insights-core-update-fixes-security-issues",
-      "article-de8c7d54",
-      "de8c7d54",
-      "red-hat-insights-core-update-fixes-security-issues-2ee346"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106878-important-mstflint-security-updat-b36e342a",
-    "title": "RHSA-2026:106878: Important: mstflint security update",
-    "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106878",
-    "publishedAt": "2026-12-02T19:08:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106878-important-mstflint-security-updat",
-      "article-b36e342a",
-      "b36e342a",
-      "rhsa-2026-106878-important-mstflint-security-updat-2ee347",
-      "rhsa-2026-106878-important-mstflint-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-haproxy-update-for-rhel-9-8-eus-886e0ea0",
-    "title": "Red Hat Releases haproxy Update for RHEL 9.8 EUS",
-    "summary": "A haproxy update for RHEL 9.8 EUS fixes vulnerabilities that could enable remote code execution or privilege escalation. Red Hat rates the update as Important and lists CVSS scores for each flaw via CVE links, indicating high exploitability. The patch is available through standard RHEL update channels; administrators should apply it promptly to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106834",
-    "publishedAt": "2026-12-02T18:58:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-haproxy-update-for-rhel-9-8-eus",
-      "article-886e0ea0",
-      "886e0ea0",
-      "red-hat-releases-haproxy-update-for-rhel-9-8-eus-2ee346"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106835-important-freerdp-security-bug-fi-b974ab81",
-    "title": "RHSA-2026:106835: Important: freerdp security, bug fix, and enhancement update",
-    "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106835",
-    "publishedAt": "2026-12-02T18:58:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106835-important-freerdp-security-bug-fi",
-      "article-b974ab81",
-      "b974ab81",
-      "rhsa-2026-106835-important-freerdp-security-bug-fi-2ee346",
-      "rhsa-2026-106835-important-freerdp-security-bug-fix-and-enha"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106879-important-mstflint-security-updat-2f650f8a",
-    "title": "RHSA-2026:106879: Important: mstflint security update",
-    "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106879",
-    "publishedAt": "2026-12-02T18:57:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106879-important-mstflint-security-updat",
-      "article-2f650f8a",
-      "2f650f8a",
-      "rhsa-2026-106879-important-mstflint-security-updat-2ee347",
-      "rhsa-2026-106879-important-mstflint-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106875-important-curl-security-update-d2b4e8aa",
-    "title": "RHSA-2026:106875: Important: curl security update",
-    "summary": "An update for curl is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106875",
-    "publishedAt": "2026-12-02T18:54:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106875-important-curl-security-update",
-      "article-d2b4e8aa",
-      "d2b4e8aa",
-      "rhsa-2026-106875-important-curl-security-update-2ee346"
-    ]
-  },
-  {
-    "slug": "autonomous-soc-platforms-require-data-visibility-v-e3aef6f2",
-    "title": "Autonomous SOC Platforms Require Data Visibility, Verdict Justification",
-    "summary": "SecOps teams evaluating autonomous SOC platforms must assess data ownership, verdict transparency, and response boundaries. The article outlines three critical questions: how data is accessed, how decisions are justified, and what limits are enforced on automated actions. Adopting platforms that provide clear visibility, explainable verdicts, and configurable limits enhances trust and operational control.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/",
-    "publishedAt": "2026-12-02T18:42:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "autonomous-soc-platforms-require-data-visibility-v",
-      "article-e3aef6f2",
-      "e3aef6f2",
-      "autonomous-soc-platforms-require-data-visibility-v-277846",
-      "autonomous-soc-platforms-require-data-visibility-verdict-jus"
     ]
   }
 ];

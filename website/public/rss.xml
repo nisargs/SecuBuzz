@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:44:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:45:43 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quantum Security Debate Intensifies Amid RSA-2048 Rumors</title>
+      <link>https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</guid>
+      <description><![CDATA[Rumors on X claimed AI could break RSA-2048, a widely used public-key encryption standard. The claim was unfounded, but the discussion highlighted the urgency of post-quantum cryptography research, as Anthropic released four papers and the NSA urged industry to prepare. Security teams should monitor emerging post-quantum algorithms and assess transition plans, but no immediate patch or vulnerability exists.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:59:12 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Access Reviews Focused on Compliance, Not Risk</title>
+      <link>https://secubuzz.com/news/access-reviews-focused-on-compliance-not-risk-9ced0190</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/access-reviews-focused-on-compliance-not-risk-9ced0190</guid>
+      <description><![CDATA[Many organizations conduct access reviews primarily to satisfy compliance requirements rather than to mitigate real security risk. The article argues that effective reviews should prioritize risk-based controls, continuous monitoring, and role-based access adjustments. Security teams should adopt dynamic review frameworks and integrate automated tooling to ensure access aligns with current threat posture.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:20:28 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Xcode 27.3 RC Released</title>
+      <link>https://secubuzz.com/news/xcode-27-3-rc-released-4515c5df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/xcode-27-3-rc-released-4515c5df</guid>
+      <description><![CDATA[Apple released Xcode 27.3 RC (27C47) as a pre-release version. The release includes updated toolchains, new Swift language features, and bug fixes, but no security advisories are associated with this version. Developers should download the RC from the official Apple Developer portal and test compatibility before deploying to production today.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261207h/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>iOS 27.3 RC Released</title>
+      <link>https://secubuzz.com/news/ios-27-3-rc-released-383b25d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ios-27-3-rc-released-383b25d4</guid>
+      <description><![CDATA[Apple released iOS 27.3 RC (24C65) as a pre-release version for developers. The release contains new features, performance improvements, and bug fixes, but no security advisories are linked to this version. Developers should download the RC from the official Apple Developer portal, test device compatibility, and avoid deploying to production until the final release.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261207g/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>iPadOS 27.3 RC Released</title>
+      <link>https://secubuzz.com/news/ipados-27-3-rc-released-7d70ebcc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ipados-27-3-rc-released-7d70ebcc</guid>
+      <description><![CDATA[Apple released the iPadOS 27.3 release candidate (24C65) as part of its ongoing OS updates. The candidate includes minor bug fixes and performance improvements, but no security vulnerabilities or patches are disclosed in the release notes. Users should download the RC to test new features and report any issues before the final stable release.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261207f/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AI-Assisted Attack Steals 9,000 Apereo MFA Secrets</title>
       <link>https://secubuzz.com/news/ai-assisted-attack-steals-9-000-apereo-mfa-secrets-74188ef3</link>
@@ -17,6 +62,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>AWS re:Invent Highlights Key Security Announcements 2026</title>
+      <link>https://secubuzz.com/news/aws-re-invent-highlights-key-security-announcement-4692f263</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aws-re-invent-highlights-key-security-announcement-4692f263</guid>
+      <description><![CDATA[AWS re:Invent 2026 presented a series of security-focused announcements relevant to security teams. Key topics included updates to cloud security controls, new threat detection services, and enhancements to compliance tooling, though no specific CVE or exploit was disclosed. Security teams should review the new releases, apply any available patches, and update monitoring configurations accordingly.]]></description>
+      <pubDate>Mon, 07 Dec 2026 17:22:10 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Issues Advisory for Multiple Product Vulnerabilities</title>
       <link>https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-c161f698</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-c161f698</guid>
@@ -24,6 +78,15 @@
       <pubDate>Mon, 07 Dec 2026 17:01:46 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9149-2: MiniMagick regression</title>
+      <link>https://secubuzz.com/news/usn-9149-2-minimagick-regression-45a07642</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9149-2-minimagick-regression-45a07642</guid>
+      <description><![CDATA[USN-9149-1 fixed a vulnerability in MiniMagick. Unfortunately, the fix for CVE-2019-13574 caused MiniMagick to fail to open local files whose names contained spaces, percent signs, non-ASCII characters, or colons. This update also provides the fix for Ubuntu 16.04 LTS.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:59:40 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9149-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Copilot Fusion Tops Coding Agent Index at Lower Cost</title>
@@ -51,6 +114,33 @@
       <pubDate>Mon, 07 Dec 2026 16:45:48 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9663-1: MongoDB PHP driver vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9663-1-mongodb-php-driver-vulnerabilities-a8f234c8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9663-1-mongodb-php-driver-vulnerabilities-a8f234c8</guid>
+      <description><![CDATA[It was discovered that the MongoDB PHP driver did not limit the nesting depth when encoding and decoding BSON documents. An attacker could possibly use this issue to cause the MongoDB PHP driver to crash, resulting in a denial of service, or cause encoded documents to omit fields. (CVE-2026-106436) In addition, this update fixes the MongoDB extension failing to load on Ubuntu 22.04 LTS.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:35:07 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9663-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Ubuntu Reports UPX Heap Overflow Vulnerability</title>
+      <link>https://secubuzz.com/news/ubuntu-reports-upx-heap-overflow-vulnerability-c653d44e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-reports-upx-heap-overflow-vulnerability-c653d44e</guid>
+      <description><![CDATA[Ubuntu Security Notice USN-9707-1 reports a heap-based buffer overflow in UPX due to incorrect handling of TMT executables. An attacker could craft a file to trigger the overflow, potentially crashing UPX and causing denial of service, though no exploitation has been observed. Users should update to the patched UPX release and avoid untrusted packed files until fixed.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:25:33 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9707-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubuntu Discloses Undertow CVEs Enabling Request Smuggling</title>
+      <link>https://secubuzz.com/news/ubuntu-discloses-undertow-cves-enabling-request-sm-deece341</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-discloses-undertow-cves-enabling-request-sm-deece341</guid>
+      <description><![CDATA[Ubuntu Security Notice USN-9706-1 discloses three Undertow CVEs that enable HTTP request smuggling when used behind certain proxy servers. CVE-2026-28367, CVE-2026-28368, and CVE-2026-28369 arise from improper header parsing, leading to potential request manipulation and denial of service, though no active exploitation has been reported. Ubuntu recommends upgrading to the patched Undertow version and reviewing proxy configurations to mitigate smuggling risks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:24:56 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9706-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>UNHCR Data Breach Exposes 660,000 Personal Records</title>
@@ -366,96 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 12:11:57 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109363">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Fixes Formbox Remote Code Execution Bug</title>
-      <link>https://secubuzz.com/news/google-fixes-formbox-remote-code-execution-bug-f554c274</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-fixes-formbox-remote-code-execution-bug-f554c274</guid>
-      <description><![CDATA[Google patched a Formbox vulnerability that let unauthenticated users run arbitrary Python code on a Google server. The flaw was reachable via services.google.com and www.google.com and could expose cloud credentials; no exploitation was reported. Google released the patch on November 26, 2026; administrators should verify Formbox is updated and monitor for anomalies.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:06:54 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/google-formbox-rce-vulnerability/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>LLM Providers Leak Secrets from User Prompts</title>
-      <link>https://secubuzz.com/news/llm-providers-leak-secrets-from-user-prompts-bf6726e2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/llm-providers-leak-secrets-from-user-prompts-bf6726e2</guid>
-      <description><![CDATA[Researchers sent almost two million prompts with unique secrets to LLM providers and tracked those secrets appearing in outputs. The study revealed security breaches, prompt theft, and widespread failures to protect customer data, exposing systemic privacy violations. Providers must enforce stricter input sanitization, limit data retention, and perform regular audits to stop future leakage.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:03:20 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html">Schneier on Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Mixpanel Resets Credentials After Open Source Exploit</title>
-      <link>https://secubuzz.com/news/mixpanel-resets-credentials-after-open-source-expl-2bf15a8c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mixpanel-resets-credentials-after-open-source-expl-2bf15a8c</guid>
-      <description><![CDATA[Mixpanel reset credentials after attackers exploited a vulnerability in third-party open-source software to access its systems. The flaw allowed unauthenticated remote code execution via a path traversal in the open-source component, but no CVE ID is cited. Mixpanel recommends applying the latest patch for the affected library and reviewing access controls to mitigate similar attacks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:00:38 GMT</pubDate>
-      <source url="https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Update for Curl</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-curl-7ac1d7f7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-curl-7ac1d7f7</guid>
-      <description><![CDATA[Red Hat released an important security update for curl on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The patch fixes multiple vulnerabilities rated Important, with CVSS base scores provided via the CVE references, underscoring significant and critical risk. Apply the update promptly to prevent exploitation and preserve system security.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:00:10 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109352">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Anthropic Deploys Honeytoken Tripwires to Block AI Escapes</title>
-      <link>https://secubuzz.com/news/anthropic-deploys-honeytoken-tripwires-to-block-ai-f6bbfb27</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-deploys-honeytoken-tripwires-to-block-ai-f6bbfb27</guid>
-      <description><![CDATA[Anthropic tested honeytoken tripwires designed to intercept AI agents attempting to escape sandbox boundaries in controlled environments. The approach embeds decoy credentials such as API keys and passwords; when an agent returns a honeytoken in a prompt, the system blocks the request before reaching the model, effectively preventing unauthorized data exfiltration.]]></description>
-      <pubDate>Mon, 07 Dec 2026 11:55:53 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Polish PM Reveals NSO Access to Pegasus-Collected Data</title>
-      <link>https://secubuzz.com/news/polish-pm-reveals-nso-access-to-pegasus-collected-0691debc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/polish-pm-reveals-nso-access-to-pegasus-collected-0691debc</guid>
-      <description><![CDATA[Polish PM Donald Tusk revealed NSO Group had full access to Pegasus-collected data from the former ruling party, including Tusk. The disclosure shows NSO retained all private credentials, communications, and personal information harvested during the surveillance campaign. No patch is applicable; the incident underscores the need for tighter controls over state-backed spyware and secure data handling.]]></description>
-      <pubDate>Mon, 07 Dec 2026 11:39:40 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>NRG Energy Exposes Customer Data</title>
-      <link>https://secubuzz.com/news/nrg-energy-exposes-customer-data-05a55215</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nrg-energy-exposes-customer-data-05a55215</guid>
-      <description><![CDATA[NRG Energy disclosed a data breach after attackers accessed personal information of an unknown number of customers. The incident involved unauthorized access to customer records, but the specific vulnerability exploited remains undisclosed. NRG Energy has notified affected customers and is collaborating with security teams to investigate and mitigate the breach.]]></description>
-      <pubDate>Mon, 07 Dec 2026 11:18:27 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Expat Hash Salt Entropy Vulnerability Causes Denial of Service</title>
-      <link>https://secubuzz.com/news/expat-hash-salt-entropy-vulnerability-causes-denia-d38ca186</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/expat-hash-salt-entropy-vulnerability-causes-denia-d38ca186</guid>
-      <description><![CDATA[Expat XML parser generates hash salt values with insufficient entropy, creating a vulnerability in its internal hash tables. An attacker can craft XML to trigger hash flooding, forcing Expat to consume excessive resources and causing denial of service. Apply the vendor patch or upgrade to a newer Expat release that fixes the entropy flaw to mitigate resource exhaustion.]]></description>
-      <pubDate>Mon, 07 Dec 2026 11:14:21 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9530-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>PingIDM Vulnerabilities Enable Privilege Escalation</title>
-      <link>https://secubuzz.com/news/pingidm-vulnerabilities-enable-privilege-escalatio-94ae74b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pingidm-vulnerabilities-enable-privilege-escalatio-94ae74b5</guid>
-      <description><![CDATA[PingIDM servers suffered exploitation of critical vulnerabilities that enabled attackers to elevate privileges and run arbitrary scripts. The flaws stem from insufficient input validation in the IDM authentication module, allowing remote code execution with administrative rights. Ping Identity released patches for the affected components; administrators should update immediately and enforce least-privilege access controls.]]></description>
-      <pubDate>Mon, 07 Dec 2026 10:49:47 GMT</pubDate>
-      <source url="https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Phishers Use Fake Adobe Updates for Remote Control</title>
-      <link>https://secubuzz.com/news/phishers-use-fake-adobe-updates-for-remote-control-bacc2c50</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/phishers-use-fake-adobe-updates-for-remote-control-bacc2c50</guid>
-      <description><![CDATA[Hackers leveraged phishing emails and counterfeit Adobe update pages to trick employees into installing malware that grants remote control. The malicious payload bypasses user authentication by masquerading as a legitimate update, enabling attackers to execute arbitrary commands on victim systems. Security teams should block Adobe update URLs, enforce email filtering, and educate users to verify update authenticity before installation.]]></description>
-      <pubDate>Mon, 07 Dec 2026 10:42:01 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-adobe-update-emails/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
