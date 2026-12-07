@@ -2611,13 +2611,16 @@ export default {
           // Deterministic Monday 00:00:00 UTC pubDate for this ISO week so Slack/Teams never re-post
           const dayOfWeek = d.getUTCDay() || 7;
           const mondayUtc = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - (dayOfWeek - 1), 0, 0, 0));
+          const sundayUtc = new Date(mondayUtc.getTime() + 6 * 86400000);
+          const fmt = (dt: Date) => dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+          const dateRange = `${fmt(mondayUtc)} – ${fmt(sundayUtc)}, ${sundayUtc.getUTCFullYear()}`;
           const link = `https://secubuzz.com/digest/${weekId}`;
           items.push(`    <item>
-      <title>SecuBuzz Weekly Threat Intelligence Digest — ${weekId}</title>
+      <title>SecuBuzz Weekly Threat Intelligence Digest — ${weekId} (${dateRange})</title>
       <link>${link}</link>
       <guid isPermaLink="true">${link}</guid>
       <pubDate>${mondayUtc.toUTCString()}</pubDate>
-      <description>Executive weekly synthesis of active zero-days, CISA KEV deadlines, major breaches, and enterprise vendor advisories for ${weekId}.</description>
+      <description>Executive weekly synthesis of active zero-days, CISA KEV deadlines, major breaches, and enterprise vendor advisories for ${weekId} (${dateRange}).</description>
     </item>`);
         }
         const digestRss = `<?xml version="1.0" encoding="UTF-8"?>
