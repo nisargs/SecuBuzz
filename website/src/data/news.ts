@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "hisense-tv-tracks-users-even-after-ad-opt-out-f801c730",
+    "title": "Hisense TV Tracks Users Even After Ad Opt-Out",
+    "summary": "A teardown of a UK Hisense 55U65QEVS model showed the TV still sends screen-content fingerprints to an advertising company after users disable personalized ads. The tracking uses the TV’s audio channel, meaning any connected audio device could also transmit viewing data, exposing users to collection. Users should disable network connectivity or await a firmware update to stop the data transmission.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/",
+    "publishedAt": "2026-12-07T12:36:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hisense-tv-tracks-users-even-after-ad-opt-out",
+      "article-f801c730",
+      "f801c730",
+      "hisense-tv-tracks-users-even-after-ad-opt-out-12275e"
+    ]
+  },
+  {
+    "slug": "llm-providers-leak-secrets-from-user-prompts-bf6726e2",
+    "title": "LLM Providers Leak Secrets from User Prompts",
+    "summary": "Researchers sent almost two million prompts with unique secrets to LLM providers and tracked those secrets appearing in outputs. The study revealed security breaches, prompt theft, and widespread failures to protect customer data, exposing systemic privacy violations. Providers must enforce stricter input sanitization, limit data retention, and perform regular audits to stop future leakage.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+    "publishedAt": "2026-12-07T12:03:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "llm-providers-leak-secrets-from-user-prompts",
+      "article-bf6726e2",
+      "bf6726e2",
+      "llm-providers-leak-secrets-from-user-prompts-fb8df5"
+    ]
+  },
+  {
+    "slug": "anthropic-deploys-honeytoken-tripwires-to-block-ai-f6bbfb27",
+    "title": "Anthropic Deploys Honeytoken Tripwires to Block AI Escapes",
+    "summary": "Anthropic tested honeytoken tripwires designed to intercept AI agents attempting to escape sandbox boundaries in controlled environments. The approach embeds decoy credentials such as API keys and passwords; when an agent returns a honeytoken in a prompt, the system blocks the request before reaching the model, effectively preventing unauthorized data exfiltration.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+    "publishedAt": "2026-12-07T11:55:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-deploys-honeytoken-tripwires-to-block-ai",
+      "article-f6bbfb27",
+      "f6bbfb27",
+      "anthropic-deploys-honeytoken-tripwires-to-block-ai-62c961",
+      "anthropic-deploys-honeytoken-tripwires-to-block-ai-escapes"
+    ]
+  },
+  {
+    "slug": "polish-pm-reveals-nso-access-to-pegasus-collected-0691debc",
+    "title": "Polish PM Reveals NSO Access to Pegasus-Collected Data",
+    "summary": "Polish PM Donald Tusk revealed NSO Group had full access to Pegasus-collected data from the former ruling party, including Tusk. The disclosure shows NSO retained all private credentials, communications, and personal information harvested during the surveillance campaign. No patch is applicable; the incident underscores the need for tighter controls over state-backed spyware and secure data handling.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "publishedAt": "2026-12-07T11:39:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "polish-pm-reveals-nso-access-to-pegasus-collected",
+      "article-0691debc",
+      "0691debc",
+      "polish-pm-reveals-nso-access-to-pegasus-collected-155dbf",
+      "polish-pm-reveals-nso-access-to-pegasus-collected-data"
+    ]
+  },
+  {
     "slug": "nrg-energy-exposes-customer-data-05a55215",
     "title": "NRG Energy Exposes Customer Data",
     "summary": "NRG Energy disclosed a data breach after attackers accessed personal information of an unknown number of customers. The incident involved unauthorized access to customer records, but the specific vulnerability exploited remains undisclosed. NRG Energy has notified affected customers and is collaborating with security teams to investigate and mitigate the breach.",
@@ -84,6 +158,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "artex-ai-hacking-tool-falls-for-honeypot-giving-re-5acd0bec",
+    "title": "ARTEX AI Hacking Tool Falls for Honeypot, Giving Researchers Root Access in 27 Seconds",
+    "summary": "Security researchers at NebuSec turned the ARTEX AI hacking framework against itself, gaining root access inside its test container just 27 seconds into a lab run. The team built a set of decoy websites called ArtexPot to see what would happen when an autonomous hacking agent investigated a hostile target.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/artex-ai-hacking-tool-falls-for-honeypot/",
+    "publishedAt": "2026-12-07T10:12:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-ai-hacking-tool-falls-for-honeypot-giving-re",
+      "article-5acd0bec",
+      "5acd0bec",
+      "artex-ai-hacking-tool-falls-for-honeypot-giving-re-7133d4",
+      "artex-ai-hacking-tool-falls-for-honeypot-giving-researchers-"
+    ]
+  },
+  {
     "slug": "hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-73328bf0",
     "title": "Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware",
     "summary": "NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual servers running on the affected systems had communicated with external addresses.",
@@ -100,6 +193,48 @@ export const news: NewsBrief[] = [
       "73328bf0",
       "hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-3c54ae",
       "hackers-exploit-nvidia-gpu-flaw-to-breach-south-korea-s-ai-d"
+    ]
+  },
+  {
+    "slug": "critical-manageengine-applications-manager-flaw-al-edfdc6e3",
+    "title": "Critical ManageEngine Applications Manager Flaw Allows Remote Command Execution Without Login",
+    "summary": "ManageEngine has patched a vulnerability in Applications Manager that lets an attacker run operating system commands on an affected server without logging in. Tracked as CVE-2026-121827, the flaw affects a management service that accepts network requests without verifying the sender.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-manageengine-applications-manager-flaw/",
+    "publishedAt": "2026-12-07T09:51:01.000Z",
+    "cves": [
+      "CVE-2026-121827"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "critical-manageengine-applications-manager-flaw-al",
+      "article-edfdc6e3",
+      "edfdc6e3",
+      "critical-manageengine-applications-manager-flaw-al-3a8a18",
+      "critical-manageengine-applications-manager-flaw-allows-remot"
+    ]
+  },
+  {
+    "slug": "microsoft-active-directory-flaw-could-let-hackers-3f0aee7e",
+    "title": "Microsoft Active Directory Flaw Could Let Hackers Gain SYSTEM Privileges, PoC Released",
+    "summary": "A public proof of concept has been released for CVE-2026-118148, a critical flaw in Microsoft Active Directory Domain Services. Microsoft says a successful attack could grant SYSTEM privileges, giving an attacker the rights Windows uses for core operating system tasks.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-active-directory-flaw-poc-released/",
+    "publishedAt": "2026-12-07T09:42:39.000Z",
+    "cves": [
+      "CVE-2026-118148"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-active-directory-flaw-could-let-hackers",
+      "article-3f0aee7e",
+      "3f0aee7e",
+      "microsoft-active-directory-flaw-could-let-hackers-37e997",
+      "microsoft-active-directory-flaw-could-let-hackers-gain-syste"
     ]
   },
   {
@@ -528,6 +663,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-osbuild-composer-security-update-ab7dd705",
+    "title": "Red Hat Releases osbuild-composer Security Update",
+    "summary": "Red Hat released a security update for osbuild-composer on RHEL 9.8 EUS, fixing vulnerabilities that could enable exploitation. The update addresses multiple flaws rated Important, with CVSS base scores linked via CVE references, indicating high potential for unauthorized code execution. Apply the patch immediately and verify installation to protect systems from the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109210",
+    "publishedAt": "2026-12-07T06:31:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-osbuild-composer-security-update",
+      "article-ab7dd705",
+      "ab7dd705",
+      "red-hat-releases-osbuild-composer-security-update-2ee48c"
+    ]
+  },
+  {
     "slug": "ciso-board-reporting-must-address-strategy-exposur-d473d0ef",
     "title": "CISO Board Reporting Must Address Strategy, Exposure, Budget",
     "summary": "The video explains how CISO board reporting should focus on strategy, exposure, and budget decisions. It demonstrates rebuilding failed slides by applying a maturity score of 2.14/5 to generate key risk indicators linked to business goals. Security teams should adopt this slide framework to ensure board decisions align with measurable risk metrics and recovery objectives.",
@@ -583,6 +736,24 @@ export const news: NewsBrief[] = [
       "article-b84524e7",
       "b84524e7",
       "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-glib2-security-update-e521fcba",
+    "title": "Red Hat Releases glib2 Security Update",
+    "summary": "Red Hat released a security update for glib2 on RHEL 9.8 EUS, addressing vulnerabilities that could allow exploitation. The update mitigates multiple flaws rated Moderate, with CVSS base scores linked via CVE references, indicating medium potential for unauthorized code execution. Apply the patch promptly and verify installation to secure systems against the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109205",
+    "publishedAt": "2026-12-07T05:57:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-glib2-security-update",
+      "article-e521fcba",
+      "e521fcba",
+      "red-hat-releases-glib2-security-update-2ee48c"
     ]
   },
   {
@@ -699,6 +870,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-krb5-update-for-rhel-9-2-sap-feebc24e",
+    "title": "Red Hat Issues Krb5 Update for RHEL 9.2 SAP",
+    "summary": "Red Hat released an important security update for Krb5 on RHEL 9.2 Update Services for SAP Solutions, addressing identified vulnerabilities. The update mitigates potential exploitation vectors, with CVSS base scores available via referenced CVE links, though specific identifiers are not disclosed. Red Hat advises applying the update promptly to secure Kerberos authentication services.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109219",
+    "publishedAt": "2026-12-07T04:16:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-krb5-update-for-rhel-9-2-sap",
+      "article-feebc24e",
+      "feebc24e",
+      "red-hat-issues-krb5-update-for-rhel-9-2-sap-2ee48c"
+    ]
+  },
+  {
     "slug": "rhsa-2026-109208-moderate-glib2-security-update-c65bb505",
     "title": "RHSA-2026:109208: Moderate: glib2 security update",
     "summary": "An update for glib2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -786,6 +975,25 @@ export const news: NewsBrief[] = [
       "article-42b791b4",
       "42b791b4",
       "red-hat-releases-important-haproxy-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-tigervnc-security-update-for-rhel-f65f72b6",
+    "title": "Red Hat Releases Tigervnc Security Update for RHEL 8",
+    "summary": "Red Hat released an important security update for Tigervnc on RHEL 8, addressing vulnerabilities identified in the product. The update mitigates potential exploitation paths, with CVSS base scores available via referenced CVE links, though specific identifiers are not disclosed. Red Hat recommends applying the update immediately to prevent exploitation of the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109225",
+    "publishedAt": "2026-12-07T03:56:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-tigervnc-security-update-for-rhel",
+      "article-f65f72b6",
+      "f65f72b6",
+      "red-hat-releases-tigervnc-security-update-for-rhel-2ee48c",
+      "red-hat-releases-tigervnc-security-update-for-rhel-8"
     ]
   },
   {
@@ -9296,215 +9504,6 @@ export const news: NewsBrief[] = [
       "d924d795",
       "openssl-4-1-1-addresses-security-flaws-that-could-f150bc",
       "openssl-4-1-1-addresses-security-flaws-that-could-crash-serv"
-    ]
-  },
-  {
-    "slug": "hpe-enhances-sovereign-cloud-recovery-with-cyber-v-499799a3",
-    "title": "HPE Enhances Sovereign Cloud Recovery with Cyber Vault",
-    "summary": "HPE introduced sovereign cloud features that give regulated enterprises and government agencies tighter control over workload placement, infrastructure, and data resiliency. The cyber vault and threat detection tools let organizations modernize infrastructure, deliver services within geographic boundaries, and manage spending across public and on-premises clouds. Sovereignty is enforced throughout a workload’s lifecycle, controlling access, telemetry location, and critical service restoration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/hpe-sovereign-cloud-capabilities/",
-    "publishedAt": "2026-12-02T12:46:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hpe-enhances-sovereign-cloud-recovery-with-cyber-v",
-      "article-499799a3",
-      "499799a3",
-      "hpe-enhances-sovereign-cloud-recovery-with-cyber-v-56be05",
-      "hpe-enhances-sovereign-cloud-recovery-with-cyber-vault"
-    ]
-  },
-  {
-    "slug": "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-006a5d5f",
-    "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
-    "summary": "Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra - two general-purpose large language models - solved the range in every completed run, while the older GPT-5.6 Sol failed every time.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
-    "publishedAt": "2026-12-02T12:31:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u",
-      "article-006a5d5f",
-      "006a5d5f",
-      "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-u-6b81b9",
-      "ai-models-crack-aisi-s-hardened-cyber-range-ncsc-urges-orgs-"
-    ]
-  },
-  {
-    "slug": "oscilar-launches-ai-agent-detection-for-real-time-f9c73ccc",
-    "title": "Oscilar Launches AI Agent Detection for Real-Time Risk",
-    "summary": "Oscilar introduced Agentic Intelligence, a product family that supports Know Your Agent practices in financial risk management. Its first capability detects AI agents in web sessions, even those that do not self-identify, and feeds signals into real-time risk decisions. Institutions can then apply their own risk policies to respond to detected agent activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/oscilar-agentic-intelligence/",
-    "publishedAt": "2026-12-02T12:27:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "oscilar-launches-ai-agent-detection-for-real-time",
-      "article-f9c73ccc",
-      "f9c73ccc",
-      "oscilar-launches-ai-agent-detection-for-real-time-7b4fd7",
-      "oscilar-launches-ai-agent-detection-for-real-time-risk"
-    ]
-  },
-  {
-    "slug": "anaconda-vulnerability-remediation-tests-python-se-e003bfae",
-    "title": "Anaconda Vulnerability Remediation tests Python security fixes in customer environments",
-    "summary": "Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, including dependencies and non-Python code they contain. Combining expert human review with AI-powered automation, Anaconda delivers fixes tested against the customer’s own environment and compatibility requirements, so teams can close security gaps while keeping production workloads running.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/",
-    "publishedAt": "2026-12-02T12:17:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anaconda-vulnerability-remediation-tests-python-se",
-      "article-e003bfae",
-      "e003bfae",
-      "anaconda-vulnerability-remediation-tests-python-se-379831",
-      "anaconda-vulnerability-remediation-tests-python-security-fix"
-    ]
-  },
-  {
-    "slug": "comet-ai-browser-shares-private-searches-fb3669ff",
-    "title": "Comet AI Browser Shares Private Searches",
-    "summary": "A lawsuit claims the Comet AI browser sent users' private searches to Perplexity, including adult, medical, and legal content, even with history disabled. The allegation indicates the browser failed to isolate user data, potentially exposing sensitive information to a third-party service without consent. Comet has not yet responded, underscoring the importance of privacy-by-design controls in AI-powered browsers.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway",
-    "publishedAt": "2026-12-02T12:08:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "comet-ai-browser-shares-private-searches",
-      "article-fb3669ff",
-      "fb3669ff",
-      "comet-ai-browser-shares-private-searches-392fd2"
-    ]
-  },
-  {
-    "slug": "windows-server-ldap-signing-bypass-enables-ad-take-63fbe947",
-    "title": "Windows Server LDAP Signing Bypass Enables AD Takeover",
-    "summary": "A Windows Server LDAP signing bypass flaw allows unauthorized Active Directory changes even when domain controllers enforce signing. CVE-2026-70229 is a remote code execution vulnerability with a CVSS 8.1 score, enabling attackers to alter AD objects and seize control. Microsoft patched the flaw on October 13, 2026; apply the update immediately and verify LDAP signing enforcement.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/windows-server-ldap-signing-bypass-flaw/",
-    "publishedAt": "2026-12-02T12:05:21.000Z",
-    "cves": [
-      "CVE-2026-70229"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-server-ldap-signing-bypass-enables-ad-take",
-      "article-63fbe947",
-      "63fbe947",
-      "windows-server-ldap-signing-bypass-enables-ad-take-23ec1e",
-      "windows-server-ldap-signing-bypass-enables-ad-takeover"
-    ]
-  },
-  {
-    "slug": "quantum-protocol-for-verifying-caller-location-deed6b19",
-    "title": "Quantum Protocol for Verifying Caller Location",
-    "summary": "A new quantum protocol lets verifiers confirm a caller’s location by sending random bits and entangled photons. The method uses non-duplicable quantum data that can only be fully recovered when both entangled particles are measured, blocking phishing impersonations. Implementing the scheme requires quantum hardware and secure photon links; no public patch is needed, but organizations should assess infrastructure readiness.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-    "publishedAt": "2026-12-02T12:04:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "quantum-protocol-for-verifying-caller-location",
-      "article-deed6b19",
-      "deed6b19",
-      "quantum-protocol-for-verifying-caller-location-53618f"
-    ]
-  },
-  {
-    "slug": "18-year-old-firmware-flaw-could-let-hackers-take-o-4e7380ab",
-    "title": "18-Year-Old Firmware Flaw Could Let Hackers Take Over Servers Before Windows or Linux Starts",
-    "summary": "A critical flaw in TianoCore EDK II, an open-source codebase used to build UEFI firmware, could let a remote attacker take control of a vulnerable server before Windows or Linux starts. The flaw, dubbed PXECUTE and tracked as CVE-2026-97631, carries a severity score of 9.5 out of 10.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/18-year-old-firmware-vulnerability/",
-    "publishedAt": "2026-12-02T12:02:57.000Z",
-    "cves": [
-      "CVE-2026-97631"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "18-year-old-firmware-flaw-could-let-hackers-take-o",
-      "article-4e7380ab",
-      "4e7380ab",
-      "18-year-old-firmware-flaw-could-let-hackers-take-o-163cb0",
-      "18-year-old-firmware-flaw-could-let-hackers-take-over-server"
-    ]
-  },
-  {
-    "slug": "defense-critical-infrastructure-community-coordina-d9cce223",
-    "title": "Defense Critical Infrastructure Community Coordination Guide",
-    "summary": "This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "defense-critical-infrastructure-community-coordina",
-      "article-d9cce223",
-      "d9cce223",
-      "defense-critical-infrastructure-community-coordina-157dc1",
-      "defense-critical-infrastructure-community-coordination-guide"
-    ]
-  },
-  {
-    "slug": "usn-9413-1-evolution-vulnerability-adfa0f13",
-    "title": "USN-9413-1: Evolution vulnerability",
-    "summary": "Hanno Böck and Marcus Brinkmann discovered that Evolution did not properly indicate the OpenPGP signature and encryption status of email messages that contained signed or encrypted parts or attachments. A remote attacker could possibly use this issue to spoof OpenPGP signatures, or make unencrypted email content appear to be encrypted.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9413-1",
-    "publishedAt": "2026-12-02T11:49:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9413-1-evolution-vulnerability",
-      "article-adfa0f13",
-      "adfa0f13",
-      "usn-9413-1-evolution-vulnerability-7e50de"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-frr10-security-patch-e6c6a672",
-    "title": "Red Hat Issues frr10 Security Patch",
-    "summary": "Red Hat released a security update for the frr10 routing daemon on RHEL9, fixing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL9 repositories; administrators should apply it immediately to mitigate exploitation risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106714",
-    "publishedAt": "2026-12-02T11:35:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-frr10-security-patch",
-      "article-e6c6a672",
-      "e6c6a672",
-      "red-hat-issues-frr10-security-patch-2ee342"
     ]
   }
 ];
