@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:45:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:45:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Advisory for Multiple Product Vulnerabilities</title>
+      <link>https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-c161f698</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-c161f698</guid>
+      <description><![CDATA[Red Hat released advisory AV26-1235 addressing vulnerabilities in RHEL 10/8/9, Hardened Images, and OpenShift Container Platform 4/5. The flaws involve insufficient input validation and privilege escalation paths that could allow local attackers to gain elevated privileges. Administrators should apply the vendor patches as soon as available and review system hardening guidelines to mitigate potential exploitation.]]></description>
+      <pubDate>Mon, 07 Dec 2026 17:01:46 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Copilot Fusion Tops Coding Agent Index at Lower Cost</title>
+      <link>https://secubuzz.com/news/copilot-fusion-tops-coding-agent-index-at-lower-co-05ef3fe3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/copilot-fusion-tops-coding-agent-index-at-lower-co-05ef3fe3</guid>
+      <description><![CDATA[GitHub introduced Copilot Fusion, an agentic coding tool that selects models, workflow, and reasoning for each coding turn. The system achieved first place on the Artificial Analysis Coding Agent Index, outperforming competitors while reducing cost to one-third of alternatives. Developers can adopt Copilot Fusion to accelerate coding tasks and lower expenses, though performance may vary with project complexity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
+      <source url="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apache Polaris Vulnerability CVE-2026-129974 Exploits Authorization</title>
+      <link>https://secubuzz.com/news/apache-polaris-vulnerability-cve-2026-129974-explo-5eb06e88</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-polaris-vulnerability-cve-2026-129974-explo-5eb06e88</guid>
+      <description><![CDATA[Apache released advisory AV26-1234 for a CVE-2026-129974 flaw in Polaris versions 1.9.0 and earlier. The issue allows attackers to bypass authorization during table rename operations, potentially escalating privileges within the database. Apply the latest Polaris patch or upgrade to a supported version and eliminate the privilege escalation risk in the system.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:52:56 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Dell Secure Connect Gateway Vulnerabilities Advisory</title>
+      <link>https://secubuzz.com/news/dell-secure-connect-gateway-vulnerabilities-adviso-d139a76d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/dell-secure-connect-gateway-vulnerabilities-adviso-d139a76d</guid>
+      <description><![CDATA[Dell has issued a security advisory for the Secure Connect Gateway - Virtual Edition, affecting versions prior to 5.36.00.16. The advisory lists multiple vulnerabilities that could allow attackers to gain unauthorized access or disrupt gateway services, though no exploitation evidence is reported. Administrators should review the Dell Security Advisory DSA-2026-507, apply the latest firmware updates, and verify connectivity after patching.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:45:48 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>UNHCR Data Breach Exposes 660,000 Personal Records</title>
       <link>https://secubuzz.com/news/unhcr-data-breach-exposes-660-000-personal-records-b3554132</link>
@@ -15,6 +51,15 @@
       <pubDate>Mon, 07 Dec 2026 16:22:00 GMT</pubDate>
       <source url="https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>NuGet Introduces Staged Publishing for Package Releases</title>
+      <link>https://secubuzz.com/news/nuget-introduces-staged-publishing-for-package-rel-911fb3bc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nuget-introduces-staged-publishing-for-package-rel-911fb3bc</guid>
+      <description><![CDATA[NuGet has added staged publishing to its package distribution system, targeting .NET developers and CI/CD pipelines. The new controls enforce incremental release approvals and automated security scans, reducing malicious or vulnerable packages reaching production. Developers should adopt the staged publishing workflow and configure pipelines to enforce the new checks; NuGet will update the CLI and registry soon.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:17:48 GMT</pubDate>
+      <source url="https://socket.dev/blog/nuget-staged-publishing">Socket.dev</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHEL 7 ELS Releases Important krb5 Security Update</title>
@@ -32,6 +77,15 @@
       <description><![CDATA[A cyberattack on Canada’s Nexcol export system exposed 125,000 files and affected about 4,600 entities. The breach likely involved credential compromise or unauthorized access, though the exploitation vector was not disclosed, raising concerns over sensitive military export data. Security teams should audit access controls, enforce MFA, and monitor for anomalous activity on Nexcol and related systems.]]></description>
       <pubDate>Mon, 07 Dec 2026 15:08:54 GMT</pubDate>
       <source url="https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/">Check Point Research</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>GTA VI Drives Infostealer and Remote Access Malware Distribution</title>
+      <link>https://secubuzz.com/news/gta-vi-drives-infostealer-and-remote-access-malwar-679bbe07</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gta-vi-drives-infostealer-and-remote-access-malwar-679bbe07</guid>
+      <description><![CDATA[Cybercriminals use the hype around GTA VI to lure victims into installing infostealers and remote access malware. The malware harvests payment information, steals corporate credentials, and establishes persistent remote control over compromised gaming PCs. Security teams should enforce strict download policies, monitor for credential theft, and isolate affected systems to prevent lateral movement.]]></description>
+      <pubDate>Mon, 07 Dec 2026 15:00:10 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/">BleepingComputer</source>
       <category>Breach</category>
     </item>
     <item>
@@ -53,10 +107,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>Microsoft Exchange OWA Zero-Day CVE-2026-145693 Enables Session Hijacking and Remote Code Execution</title>
-      <link>https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-en-4a9fd8af</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-en-4a9fd8af</guid>
-      <description><![CDATA[Microsoft Exchange Server's Outlook Web Access (OWA) was compromised by the zero-day CVE-2026-145693, allowing attackers to hijack user sessions and execute arbitrary code. The flaw, an unauthenticated cross-site scripting vulnerability, lets malicious scripts run when users open emails, facilitating lateral movement and data exfiltration. Microsoft has released a patch; administrators must apply it immediately and verify session integrity.]]></description>
+      <title>Microsoft Exchange CVE-2026-145693 Zero-Day Enables Remote Code Execution and Session Hijacking</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-cve-2026-145693-zero-day-enable-2f1ab911</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-cve-2026-145693-zero-day-enable-2f1ab911</guid>
+      <description><![CDATA[Microsoft Exchange Server was compromised by the CVE-2026-145693 zero-day, enabling attackers to hijack user sessions and execute arbitrary code. The flaw, an unauthenticated cross-site scripting vulnerability triggered by malicious email attachments, allows remote code execution without user interaction. Microsoft has released a patch; administrators must apply it immediately, verify session integrity, and monitor for suspicious activity.]]></description>
       <pubDate>Mon, 07 Dec 2026 14:40:49 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/">Help Net Security</source>
       <category>CVE</category>
@@ -104,6 +158,15 @@
       <description><![CDATA[Eight banks and credit unions inadvertently transmitted hashed Social Security numbers from unfinished forms to Reddit and X platforms. The incident exposes potential privacy risks, as hashed SSNs can be vulnerable to de-hashing attacks or used for identity fraud. Financial institutions should audit data handling practices, enforce strict access controls, and notify affected customers to mitigate potential misuse.]]></description>
       <pubDate>Mon, 07 Dec 2026 14:22:58 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Stolen Payment Certificate Used for $265k Fraudulent Payouts</title>
+      <link>https://secubuzz.com/news/stolen-payment-certificate-used-for-265k-fraudulen-9b36d911</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/stolen-payment-certificate-used-for-265k-fraudulen-9b36d911</guid>
+      <description><![CDATA[Hackers used a stolen Chilean logistics company’s payment certificate and private key to submit 49 fraudulent payouts totaling 249 million Chilean pesos, about $265,000, within an hour. The payment provider accepted the instructions and processed the funds, demonstrating a credential-based fraud exploit. Teams should revoke the certificate, enforce key-rotation, and monitor payout activity to mitigate similar credential-exploitation attacks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:20:55 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/payment-certificate/">Cyber Security News</source>
       <category>Breach</category>
     </item>
     <item>
@@ -251,6 +314,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Red Hat Releases MariaDB 10.11 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-mariadb-10-11-security-update-985b27ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-mariadb-10-11-security-update-985b27ed</guid>
+      <description><![CDATA[Red Hat issued a security update for the mariadb:10.11 module on RHEL 9.4 Update Services for SAP Solutions, addressing critical vulnerabilities. Red Hat Product Security rated the update as Important, with CVSS base scores available via the referenced CVE links for each affected flaw. Security teams should apply the update promptly to mitigate the identified vulnerabilities and maintain system integrity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:22:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109355">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>TeamViewer Issues Patch for Critical CVE-2026-125690 Remote Code Execution Vulnerability</title>
       <link>https://secubuzz.com/news/teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741</link>
       <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741</guid>
@@ -276,6 +348,15 @@
       <pubDate>Mon, 07 Dec 2026 12:13:44 GMT</pubDate>
       <source url="https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Krb5 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-krb5-security-update-59156757</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-krb5-security-update-59156757</guid>
+      <description><![CDATA[Red Hat released a security update for the krb5 package on RHEL 8.4, addressing several critical issues. The update is rated Important by Red Hat Product Security, with CVSS base scores provided for each vulnerability via the referenced CVE links. Apply the update immediately to remediate the identified flaws and preserve Kerberos authentication integrity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:11:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109363">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Google Fixes Formbox Remote Code Execution Bug</title>
@@ -374,87 +455,6 @@
       <description><![CDATA[Red Hat released an important security update for gstreamer1-plugins-base on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via the referenced CVE links, indicating significant risk. Security teams should apply the patch immediately to mitigate potential exploitation and maintain system integrity.]]></description>
       <pubDate>Mon, 07 Dec 2026 10:32:28 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109339">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NVIDIA Kernel Update Addresses Critical Vulnerability</title>
-      <link>https://secubuzz.com/news/nvidia-kernel-update-addresses-critical-vulnerabil-c9294034</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-kernel-update-addresses-critical-vulnerabil-c9294034</guid>
-      <description><![CDATA[Red Hat released a critical kernel security update for NVIDIA drivers on RHEL 10. The update patches a kernel vulnerability that could allow privilege escalation or denial of service, with CVSS base score indicating critical severity. Apply the RHSA-2026:109343 update immediately to mitigate the risk and ensure kernel integrity today.]]></description>
-      <pubDate>Mon, 07 Dec 2026 10:13:28 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109343">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Android 18 Beta Adds NFC Payment Fraud Safeguards</title>
-      <link>https://secubuzz.com/news/android-18-beta-adds-nfc-payment-fraud-safeguards-2d2a6e12</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/android-18-beta-adds-nfc-payment-fraud-safeguards-2d2a6e12</guid>
-      <description><![CDATA[Android 18 Beta 1 adds separate NFC permissions for apps that read contactless payment cards and services that emulate them, targeting relay phishing. The change aims to prevent fraudulent transactions at payment terminals and NFC-enabled ATMs by restricting unauthorized card-reading or emulation.]]></description>
-      <pubDate>Mon, 07 Dec 2026 10:12:35 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ARTEX AI Hacking Tool Falls for Honeypot, Giving Researchers Root Access in 27 Seconds</title>
-      <link>https://secubuzz.com/news/artex-ai-hacking-tool-falls-for-honeypot-giving-re-5acd0bec</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artex-ai-hacking-tool-falls-for-honeypot-giving-re-5acd0bec</guid>
-      <description><![CDATA[Security researchers at NebuSec turned the ARTEX AI hacking framework against itself, gaining root access inside its test container just 27 seconds into a lab run. The team built a set of decoy websites called ArtexPot to see what would happen when an autonomous hacking agent investigated a hostile target.]]></description>
-      <pubDate>Mon, 07 Dec 2026 10:12:03 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/artex-ai-hacking-tool-falls-for-honeypot/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware</title>
-      <link>https://secubuzz.com/news/hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-73328bf0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-73328bf0</guid>
-      <description><![CDATA[NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual servers running on the affected systems had communicated with external addresses.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:54:03 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Critical ManageEngine Applications Manager Flaw Allows Remote Command Execution Without Login</title>
-      <link>https://secubuzz.com/news/critical-manageengine-applications-manager-flaw-al-edfdc6e3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-manageengine-applications-manager-flaw-al-edfdc6e3</guid>
-      <description><![CDATA[ManageEngine has patched a vulnerability in Applications Manager that lets an attacker run operating system commands on an affected server without logging in. Tracked as CVE-2026-121827, the flaw affects a management service that accepts network requests without verifying the sender.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:51:01 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-manageengine-applications-manager-flaw/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Active Directory Flaw Could Let Hackers Gain SYSTEM Privileges, PoC Released</title>
-      <link>https://secubuzz.com/news/microsoft-active-directory-flaw-could-let-hackers-3f0aee7e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-active-directory-flaw-could-let-hackers-3f0aee7e</guid>
-      <description><![CDATA[A public proof of concept has been released for CVE-2026-118148, a critical flaw in Microsoft Active Directory Domain Services. Microsoft says a successful attack could grant SYSTEM privileges, giving an attacker the rights Windows uses for core operating system tasks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:42:39 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-active-directory-flaw-poc-released/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:109324: Important: libreoffice security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-109324-important-libreoffice-security-up-eaf8adbe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109324-important-libreoffice-security-up-eaf8adbe</guid>
-      <description><![CDATA[An update for libreoffice is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:40:52 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109324">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>German Police Shut Down SEVA Crypto Laundering Service</title>
-      <link>https://secubuzz.com/news/german-police-shut-down-seva-crypto-laundering-ser-13f6ca78</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/german-police-shut-down-seva-crypto-laundering-ser-13f6ca78</guid>
-      <description><![CDATA[German authorities dismantled the SEVA cryptocurrency laundering service, which served Conti, Rhysida, and other cybercrime groups. The platform, operating since at least 2015, offered money-laundering as a service primarily to Russian-speaking customers and facilitated the movement of over €270 million. Four individuals were arrested, and the seized assets were frozen; law enforcement continues to investigate the broader network.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:38:55 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Synology Exposes NAS Files via CMS Flaws</title>
-      <link>https://secubuzz.com/news/synology-exposes-nas-files-via-cms-flaws-177e61e0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/synology-exposes-nas-files-via-cms-flaws-177e61e0</guid>
-      <description><![CDATA[Synology disclosed eight vulnerabilities in its Central Management System package for NAS devices. The flaws enable remote attackers to read or alter files, with several capable of disrupting service; one bug requires no authentication. Synology marked the issues as resolved in its December 3, 2026 advisory and recommends installing the latest firmware updates.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:37:45 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-synology-nas-flaws/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
   </channel>

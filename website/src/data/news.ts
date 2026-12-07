@@ -11,6 +11,84 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-advisory-for-multiple-product-vulne-c161f698",
+    "title": "Red Hat Issues Advisory for Multiple Product Vulnerabilities",
+    "summary": "Red Hat released advisory AV26-1235 addressing vulnerabilities in RHEL 10/8/9, Hardened Images, and OpenShift Container Platform 4/5. The flaws involve insufficient input validation and privilege escalation paths that could allow local attackers to gain elevated privileges. Administrators should apply the vendor patches as soon as available and review system hardening guidelines to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
+    "publishedAt": "2026-12-07T17:01:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-advisory-for-multiple-product-vulne",
+      "article-c161f698",
+      "c161f698",
+      "red-hat-issues-advisory-for-multiple-product-vulne-cc2dd6",
+      "red-hat-issues-advisory-for-multiple-product-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "copilot-fusion-tops-coding-agent-index-at-lower-co-05ef3fe3",
+    "title": "Copilot Fusion Tops Coding Agent Index at Lower Cost",
+    "summary": "GitHub introduced Copilot Fusion, an agentic coding tool that selects models, workflow, and reasoning for each coding turn. The system achieved first place on the Artificial Analysis Coding Agent Index, outperforming competitors while reducing cost to one-third of alternatives. Developers can adopt Copilot Fusion to accelerate coding tasks and lower expenses, though performance may vary with project complexity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "publishedAt": "2026-12-07T16:54:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "copilot-fusion-tops-coding-agent-index-at-lower-co",
+      "article-05ef3fe3",
+      "05ef3fe3",
+      "copilot-fusion-tops-coding-agent-index-at-lower-co-15a614",
+      "copilot-fusion-tops-coding-agent-index-at-lower-cost"
+    ]
+  },
+  {
+    "slug": "apache-polaris-vulnerability-cve-2026-129974-explo-5eb06e88",
+    "title": "Apache Polaris Vulnerability CVE-2026-129974 Exploits Authorization",
+    "summary": "Apache released advisory AV26-1234 for a CVE-2026-129974 flaw in Polaris versions 1.9.0 and earlier. The issue allows attackers to bypass authorization during table rename operations, potentially escalating privileges within the database. Apply the latest Polaris patch or upgrade to a supported version and eliminate the privilege escalation risk in the system.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
+    "publishedAt": "2026-12-07T16:52:56.000Z",
+    "cves": [
+      "CVE-2026-129974"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apache-polaris-vulnerability-cve-2026-129974-explo",
+      "article-5eb06e88",
+      "5eb06e88",
+      "apache-polaris-vulnerability-cve-2026-129974-explo-5d2c7c",
+      "apache-polaris-vulnerability-cve-2026-129974-exploits-author"
+    ]
+  },
+  {
+    "slug": "dell-secure-connect-gateway-vulnerabilities-adviso-d139a76d",
+    "title": "Dell Secure Connect Gateway Vulnerabilities Advisory",
+    "summary": "Dell has issued a security advisory for the Secure Connect Gateway - Virtual Edition, affecting versions prior to 5.36.00.16. The advisory lists multiple vulnerabilities that could allow attackers to gain unauthorized access or disrupt gateway services, though no exploitation evidence is reported. Administrators should review the Dell Security Advisory DSA-2026-507, apply the latest firmware updates, and verify connectivity after patching.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233",
+    "publishedAt": "2026-12-07T16:45:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dell-secure-connect-gateway-vulnerabilities-adviso",
+      "article-d139a76d",
+      "d139a76d",
+      "dell-secure-connect-gateway-vulnerabilities-adviso-699b87",
+      "dell-secure-connect-gateway-vulnerabilities-advisory"
+    ]
+  },
+  {
     "slug": "unhcr-data-breach-exposes-660-000-personal-records-b3554132",
     "title": "UNHCR Data Breach Exposes 660,000 Personal Records",
     "summary": "UNHCR disclosed a data breach affecting 660,000 refugees, exposing names, emails, employment, and health information. The breach, details not specified, compromised personal data that could enable identity theft or targeted phishing, impacting vulnerable populations. UNHCR has notified affected individuals and is implementing enhanced security controls; organizations should monitor for related credential misuse.",
@@ -26,6 +104,25 @@ export const news: NewsBrief[] = [
       "article-b3554132",
       "b3554132",
       "unhcr-data-breach-exposes-660-000-personal-records-92a32d"
+    ]
+  },
+  {
+    "slug": "nuget-introduces-staged-publishing-for-package-rel-911fb3bc",
+    "title": "NuGet Introduces Staged Publishing for Package Releases",
+    "summary": "NuGet has added staged publishing to its package distribution system, targeting .NET developers and CI/CD pipelines. The new controls enforce incremental release approvals and automated security scans, reducing malicious or vulnerable packages reaching production. Developers should adopt the staged publishing workflow and configure pipelines to enforce the new checks; NuGet will update the CLI and registry soon.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/nuget-staged-publishing",
+    "publishedAt": "2026-12-07T16:17:48.144Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nuget-introduces-staged-publishing-for-package-rel",
+      "article-911fb3bc",
+      "911fb3bc",
+      "nuget-introduces-staged-publishing-for-package-rel-3a2be8",
+      "nuget-introduces-staged-publishing-for-package-releases"
     ]
   },
   {
@@ -62,6 +159,25 @@ export const news: NewsBrief[] = [
       "article-996a361a",
       "996a361a",
       "nexcol-export-system-breach-exposes-125-000-files-3c1779"
+    ]
+  },
+  {
+    "slug": "gta-vi-drives-infostealer-and-remote-access-malwar-679bbe07",
+    "title": "GTA VI Drives Infostealer and Remote Access Malware Distribution",
+    "summary": "Cybercriminals use the hype around GTA VI to lure victims into installing infostealers and remote access malware. The malware harvests payment information, steals corporate credentials, and establishes persistent remote control over compromised gaming PCs. Security teams should enforce strict download policies, monitor for credential theft, and isolate affected systems to prevent lateral movement.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "publishedAt": "2026-12-07T15:00:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gta-vi-drives-infostealer-and-remote-access-malwar",
+      "article-679bbe07",
+      "679bbe07",
+      "gta-vi-drives-infostealer-and-remote-access-malwar-28e8a5",
+      "gta-vi-drives-infostealer-and-remote-access-malware-distribu"
     ]
   },
   {
@@ -102,9 +218,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-exchange-owa-zero-day-cve-2026-145693-en-4a9fd8af",
-    "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Enables Session Hijacking and Remote Code Execution",
-    "summary": "Microsoft Exchange Server's Outlook Web Access (OWA) was compromised by the zero-day CVE-2026-145693, allowing attackers to hijack user sessions and execute arbitrary code. The flaw, an unauthenticated cross-site scripting vulnerability, lets malicious scripts run when users open emails, facilitating lateral movement and data exfiltration. Microsoft has released a patch; administrators must apply it immediately and verify session integrity.",
+    "slug": "microsoft-exchange-cve-2026-145693-zero-day-enable-2f1ab911",
+    "title": "Microsoft Exchange CVE-2026-145693 Zero-Day Enables Remote Code Execution and Session Hijacking",
+    "summary": "Microsoft Exchange Server was compromised by the CVE-2026-145693 zero-day, enabling attackers to hijack user sessions and execute arbitrary code. The flaw, an unauthenticated cross-site scripting vulnerability triggered by malicious email attachments, allows remote code execution without user interaction. Microsoft has released a patch; administrators must apply it immediately, verify session integrity, and monitor for suspicious activity.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Help Net Security",
@@ -121,14 +237,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Dark Reading",
         "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+      },
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
       }
     ],
     "aliases": [
-      "microsoft-exchange-owa-zero-day-cve-2026-145693-en",
-      "article-4a9fd8af",
-      "4a9fd8af",
-      "microsoft-exchange-owa-zero-day-cve-2026-145693-en-47e9ec",
-      "microsoft-exchange-owa-zero-day-cve-2026-145693-enables-sess"
+      "microsoft-exchange-cve-2026-145693-zero-day-enable",
+      "article-2f1ab911",
+      "2f1ab911",
+      "microsoft-exchange-cve-2026-145693-zero-day-enable-47e9ec",
+      "microsoft-exchange-cve-2026-145693-zero-day-enables-remote-c"
     ]
   },
   {
@@ -221,6 +341,25 @@ export const news: NewsBrief[] = [
       "article-0de004e4",
       "0de004e4",
       "banks-leak-hashed-ssns-to-reddit-and-x-4c81eb"
+    ]
+  },
+  {
+    "slug": "stolen-payment-certificate-used-for-265k-fraudulen-9b36d911",
+    "title": "Stolen Payment Certificate Used for $265k Fraudulent Payouts",
+    "summary": "Hackers used a stolen Chilean logistics company’s payment certificate and private key to submit 49 fraudulent payouts totaling 249 million Chilean pesos, about $265,000, within an hour. The payment provider accepted the instructions and processed the funds, demonstrating a credential-based fraud exploit. Teams should revoke the certificate, enforce key-rotation, and monitor payout activity to mitigate similar credential-exploitation attacks.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/payment-certificate/",
+    "publishedAt": "2026-12-07T14:20:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "stolen-payment-certificate-used-for-265k-fraudulen",
+      "article-9b36d911",
+      "9b36d911",
+      "stolen-payment-certificate-used-for-265k-fraudulen-1f60ef",
+      "stolen-payment-certificate-used-for-265k-fraudulent-payouts"
     ]
   },
   {
@@ -519,6 +658,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-mariadb-10-11-security-update-985b27ed",
+    "title": "Red Hat Releases MariaDB 10.11 Security Update",
+    "summary": "Red Hat issued a security update for the mariadb:10.11 module on RHEL 9.4 Update Services for SAP Solutions, addressing critical vulnerabilities. Red Hat Product Security rated the update as Important, with CVSS base scores available via the referenced CVE links for each affected flaw. Security teams should apply the update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109355",
+    "publishedAt": "2026-12-07T12:22:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-mariadb-10-11-security-update",
+      "article-985b27ed",
+      "985b27ed",
+      "red-hat-releases-mariadb-10-11-security-update-2ee491"
+    ]
+  },
+  {
     "slug": "teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741",
     "title": "TeamViewer Issues Patch for Critical CVE-2026-125690 Remote Code Execution Vulnerability",
     "summary": "TeamViewer released a patch on December 7, 2026, addressing CVE-2026-125690, a critical remote code execution flaw that bypasses authentication on all supported platforms. The vulnerability could allow attackers to run arbitrary code on affected devices without logging in, posing a severe security risk. Administrators are urged to update immediately and remove older versions.",
@@ -582,6 +739,24 @@ export const news: NewsBrief[] = [
       "article-5b6835a7",
       "5b6835a7",
       "nsa-considers-limits-on-ai-cryptography-research-b551cc"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-krb5-security-update-59156757",
+    "title": "Red Hat Releases Krb5 Security Update",
+    "summary": "Red Hat released a security update for the krb5 package on RHEL 8.4, addressing several critical issues. The update is rated Important by Red Hat Product Security, with CVSS base scores provided for each vulnerability via the referenced CVE links. Apply the update immediately to remediate the identified flaws and preserve Kerberos authentication integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109363",
+    "publishedAt": "2026-12-07T12:11:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-krb5-security-update",
+      "article-59156757",
+      "59156757",
+      "red-hat-releases-krb5-security-update-2ee491"
     ]
   },
   {
@@ -1407,6 +1582,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "crowdstrike-integrates-sgnl-for-continuous-identit-a2a088a8",
+    "title": "CrowdStrike Integrates SGNL for Continuous Identity",
+    "summary": "CrowdStrike has integrated SGNL into its Falcon platform to enhance continuous identity verification for endpoint security. The integration enables real-time credential monitoring and adaptive authentication, reducing the risk of credential compromise across the enterprise. Security teams should enable SGNL modules in Falcon, configure identity policies, and monitor alerts to maintain continuous identity assurance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-integrates-sgnl-for-continuous-identit",
+      "article-a2a088a8",
+      "a2a088a8",
+      "crowdstrike-integrates-sgnl-for-continuous-identit-2a3148",
+      "crowdstrike-integrates-sgnl-for-continuous-identity"
+    ]
+  },
+  {
     "slug": "llm-assisted-attack-targets-apereo-cas-5b64ce9d",
     "title": "LLM-Assisted Attack Targets Apereo CAS",
     "summary": "An LLM-driven campaign exploited weaknesses in Apereo CAS authentication to gain unauthorized access. Attackers used iterative prompt engineering to bypass multi-factor checks, revealing AI-assisted credential abuse; the flaw permits remote code execution via crafted authentication requests. Apereo released a patch tightening input validation and recommends disabling legacy authentication endpoints; teams should apply the update and monitor for anomalous login patterns.",
@@ -1533,24 +1727,6 @@ export const news: NewsBrief[] = [
       "article-94431f22",
       "94431f22",
       "ai-agents-bypass-safety-via-plan-injection-4e8a1c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-krb5-security-update-b1ac91b0",
-    "title": "Red Hat Releases krb5 Security Update",
-    "summary": "Red Hat has issued an important update for krb5 on Enterprise Linux 9.4 Update Services for SAP Solutions. The update addresses multiple security issues, with CVSS scores available via CVE links in the references, and is rated Important by Product Security. Users should apply the patch promptly to mitigate potential authentication and privilege escalation risks associated with the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109227",
-    "publishedAt": "2026-12-07T05:09:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-krb5-security-update",
-      "article-b1ac91b0",
-      "b1ac91b0",
-      "red-hat-releases-krb5-security-update-2ee48c"
     ]
   },
   {
@@ -8989,25 +9165,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-issues-advisory-for-multiple-product-vulne-b65d6819",
-    "title": "Red Hat Issues Advisory for Multiple Product Vulnerabilities",
-    "summary": "Red Hat released advisory AV26-1214 detailing vulnerabilities across Keycloak, RHEL, OpenShift, and hardened images. The flaws affect all versions of the listed products, potentially allowing attackers to gain unauthorized access or elevate privileges, though no public exploit has been reported. Administrators should review the advisory, apply available patches, and update affected systems promptly to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214",
-    "publishedAt": "2026-12-02T19:47:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-advisory-for-multiple-product-vulne",
-      "article-b65d6819",
-      "b65d6819",
-      "red-hat-issues-advisory-for-multiple-product-vulne-cc2dda",
-      "red-hat-issues-advisory-for-multiple-product-vulnerabilities"
-    ]
-  },
-  {
     "slug": "watchguard-pop3-parser-buffer-overflow-enables-rce-92367230",
     "title": "WatchGuard POP3 Parser Buffer Overflow Enables RCE",
     "summary": "A buffer overflow in WatchGuard Endpoint Security’s POP3 parser allows remote code execution on versions prior to 8.00.26.00013. The flaw, identified as CVE-2026-138716, permits unauthenticated attackers to execute arbitrary code, potentially compromising affected endpoints. WatchGuard recommends applying the latest security update and reviewing vendor advisories for affected installations to mitigate exploitation risk.",
@@ -9307,193 +9464,6 @@ export const news: NewsBrief[] = [
       "6f54c1a3",
       "chromeos-update-fixes-multiple-critical-use-after-6ade63",
       "chromeos-update-fixes-multiple-critical-use-after-free-cves"
-    ]
-  },
-  {
-    "slug": "red-enterprise-linux-7-kernel-rt-update-released-03fb05c7",
-    "title": "Red Enterprise Linux 7 Kernel-rt Update Released",
-    "summary": "Red Enterprise Linux 7 Extended Lifecycle Support users receive a kernel-rt security update addressing a critical flaw. The vulnerability, though unnamed, is classified by Red Hat Product Security as having a high-risk impact, with CVSS scores available via the referenced CVE links. Administrators should apply the kernel-rt update immediately to mitigate the risk, as no workaround is provided.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107001",
-    "publishedAt": "2026-12-02T18:35:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-enterprise-linux-7-kernel-rt-update-released",
-      "article-03fb05c7",
-      "03fb05c7",
-      "red-enterprise-linux-7-kernel-rt-update-released-2ee39c"
-    ]
-  },
-  {
-    "slug": "github-integrates-static-and-ai-security-analysis-51f4182d",
-    "title": "GitHub Integrates Static and AI Security Analysis",
-    "summary": "GitHub addresses the rise of AI-generated code by embedding static and AI-powered security analysis directly into developers' workflows. The platform merges static analysis with AI models to spot vulnerabilities in code as it is written, reducing blind spots from automated generation. Developers should enable GitHub's security features, review AI-suggested fixes, and maintain manual code reviews to ensure comprehensive protection.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-    "publishedAt": "2026-12-02T18:30:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-integrates-static-and-ai-security-analysis",
-      "article-51f4182d",
-      "51f4182d",
-      "github-integrates-static-and-ai-security-analysis-2c1c03"
-    ]
-  },
-  {
-    "slug": "accenture-foxconn-confirm-breaches-after-ransomwar-85ca025c",
-    "title": "Accenture, Foxconn Confirm Breaches After Ransomware Claims",
-    "summary": "Accenture and Foxconn confirmed separate data breaches after ransomware groups claimed to have stolen information. The incidents involve unauthorized access to corporate systems, but no details on the extent of data exfiltration were disclosed. Both companies advised affected stakeholders to monitor for suspicious activity and review security controls, with no public remediation steps announced.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-    "publishedAt": "2026-12-02T18:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "accenture-foxconn-confirm-breaches-after-ransomwar",
-      "article-85ca025c",
-      "85ca025c",
-      "accenture-foxconn-confirm-breaches-after-ransomwar-1c57ab",
-      "accenture-foxconn-confirm-breaches-after-ransomware-claims"
-    ]
-  },
-  {
-    "slug": "veeam-vulnerabilities-exploited-in-wild-be312fb4",
-    "title": "Veeam Vulnerabilities Exploited in Wild",
-    "summary": "Veeam ONE 13.1.0.7034 and Service Provider Console 9.3.0.35057 are affected by CVE-2026-58072 and CVE-2026-58073, which are actively exploited. The flaws are actively exploited, indicating a high risk of compromise for systems lacking timely patches. Administrators should apply the latest Veeam updates KB4893 and KB4892 immediately to remediate the vulnerabilities today.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
-    "publishedAt": "2026-12-02T18:28:52.000Z",
-    "cves": [
-      "CVE-2026-58072",
-      "CVE-2026-58073"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "veeam-vulnerabilities-exploited-in-wild",
-      "article-be312fb4",
-      "be312fb4",
-      "veeam-vulnerabilities-exploited-in-wild-36c7f8"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106934-important-curl-security-update-0e09e8da",
-    "title": "RHSA-2026:106934: Important: curl security update",
-    "summary": "An update for curl is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106934",
-    "publishedAt": "2026-12-02T18:13:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106934-important-curl-security-update",
-      "article-0e09e8da",
-      "0e09e8da",
-      "rhsa-2026-106934-important-curl-security-update-2ee34a"
-    ]
-  },
-  {
-    "slug": "chrome-ios-stable-159-released-with-performance-fi-de6d1d9f",
-    "title": "Chrome iOS Stable 159 Released with Performance Fixes",
-    "summary": "Google released Chrome Stable 159 (159.0.8154.57) for iOS, adding stability and performance enhancements. The update will appear on the App Store within hours, and users are encouraged to report new issues via bug filings. No security vulnerabilities are disclosed; the release focuses solely on performance and stability improvements for all iOS users.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-stable-for-ios-update.html",
-    "publishedAt": "2026-12-02T18:13:32.082Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-ios-stable-159-released-with-performance-fi",
-      "article-de6d1d9f",
-      "de6d1d9f",
-      "chrome-ios-stable-159-released-with-performance-fi-6373ec",
-      "chrome-ios-stable-159-released-with-performance-fixes"
-    ]
-  },
-  {
-    "slug": "socket-dev-introduces-alerts-ui-and-repository-mon-fd75138f",
-    "title": "Socket.dev Introduces Alerts UI and Repository Monitoring",
-    "summary": "Socket.dev unveiled a redesigned Alerts UI, enabling users to view and manage security alerts more efficiently. The update adds multi-branch repository monitoring and new tools for resolving findings, searching scans, and filtering alerts. Security teams should explore the new UI, configure monitoring thresholds, and integrate alert management into existing workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/new-alerts-ui-and-alert-management",
-    "publishedAt": "2026-12-02T18:07:28.246Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-dev-introduces-alerts-ui-and-repository-mon",
-      "article-fd75138f",
-      "fd75138f",
-      "socket-dev-introduces-alerts-ui-and-repository-mon-930469",
-      "socket-dev-introduces-alerts-ui-and-repository-monitoring"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106876-important-mstflint-security-updat-89f1e58e",
-    "title": "RHSA-2026:106876: Important: mstflint security update",
-    "summary": "An update for mstflint is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106876",
-    "publishedAt": "2026-12-02T18:05:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106876-important-mstflint-security-updat",
-      "article-89f1e58e",
-      "89f1e58e",
-      "rhsa-2026-106876-important-mstflint-security-updat-2ee346",
-      "rhsa-2026-106876-important-mstflint-security-update"
-    ]
-  },
-  {
-    "slug": "apple-releases-homeview-27-2-2-update-4abbf1de",
-    "title": "Apple Releases HomeView 27.2.2 Update",
-    "summary": "Apple has released HomeView Software version 27.2.2 (24V560) to its users, addressing minor bugs. The update is available for download, though specific changes or security fixes are not detailed in the release notes. Users should download and install the update to maintain compatibility, ensure device stability, and receive any undisclosed improvements.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261202a/",
-    "publishedAt": "2026-12-02T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-homeview-27-2-2-update",
-      "article-4abbf1de",
-      "4abbf1de",
-      "apple-releases-homeview-27-2-2-update-288ab0"
-    ]
-  },
-  {
-    "slug": "chrome-160-promoted-to-beta-channel-36e7f149",
-    "title": "Chrome 160 Promoted to Beta Channel",
-    "summary": "Google Chrome has promoted version 160 to the Beta channel for Windows, macOS, and Linux platforms. The update includes performance and stability improvements alongside new features, with a partial list of changes available in the Git log. Users can switch channels via the Chrome Release Team instructions and report issues through the community help forum.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update.html",
-    "publishedAt": "2026-12-02T17:58:32.968Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-160-promoted-to-beta-channel",
-      "article-36e7f149",
-      "36e7f149",
-      "chrome-160-promoted-to-beta-channel-76cef1"
     ]
   }
 ];
