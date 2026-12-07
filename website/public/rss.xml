@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:46:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:45:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DOJ Defines AI Safeguard Assessment Criteria</title>
+      <link>https://secubuzz.com/news/doj-defines-ai-safeguard-assessment-criteria-ea9be33a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doj-defines-ai-safeguard-assessment-criteria-ea9be33a</guid>
+      <description><![CDATA[The Department of Justice will evaluate corporate AI programs by assessing access controls, third-party risk, record retention, and security testing as part of compliance reviews. These criteria aim to ensure that AI systems meet federal security standards before prosecutors can impose penalties for non-compliance. Companies should review their AI governance frameworks to align with the DOJ’s forthcoming assessment guidelines.]]></description>
+      <pubDate>Mon, 07 Dec 2026 13:25:47 GMT</pubDate>
+      <source url="https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>SnowSoul Ransomware Erases Originals, Hinders Recovery</title>
+      <link>https://secubuzz.com/news/snowsoul-ransomware-erases-originals-hinders-recov-165adf21</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/snowsoul-ransomware-erases-originals-hinders-recov-165adf21</guid>
+      <description><![CDATA[SnowSoul ransomware can delete original files before confirming that encrypted copies are usable, potentially rendering data unrecoverable. Some variants overwrite file contents before storing decryption keys, while others accept incomplete replacements and still erase originals, complicating recovery efforts. Security teams should back up critical data, avoid using SnowSoul, and employ file-integrity monitoring to detect and mitigate such destructive ransomware.]]></description>
+      <pubDate>Mon, 07 Dec 2026 13:08:17 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/snowsoul-ransomwareyou/">Cyber Security News</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Google Adds Token Misuse Detector for AI Costs</title>
+      <link>https://secubuzz.com/news/google-adds-token-misuse-detector-for-ai-costs-5d80e773</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-adds-token-misuse-detector-for-ai-costs-5d80e773</guid>
+      <description><![CDATA[Google added a tool to help businesses spot AI assistants generating unnecessary text that could inflate costs. The Token Misuse detector, part of Agent Anomaly Detection on Gemini Enterprise Agent Platform, identifies excessive token usage. Enabled by default in private preview, it is available to teams using ADK 2.1.0 or later, enabling cost control.]]></description>
+      <pubDate>Mon, 07 Dec 2026 13:06:01 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>LG Energy Resumes Production After Cyberattack</title>
+      <link>https://secubuzz.com/news/lg-energy-resumes-production-after-cyberattack-f578258c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lg-energy-resumes-production-after-cyberattack-f578258c</guid>
+      <description><![CDATA[LG Energy Solution halted worldwide manufacturing after a cyberattack disrupted its factories. The attack forced a temporary shutdown, but the company is gradually resuming operations across affected sites. No data breach was reported, and LG is working with security teams to investigate the incident and restore full production completely today.]]></description>
+      <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://therecord.media/lg-energy-cyberattack-factories">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Spice Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-spice-security-update-0e193703</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-spice-security-update-0e193703</guid>
+      <description><![CDATA[Red Hat issued a security update for the Spice remote-desktop protocol on Enterprise Linux 8, addressing multiple vulnerabilities. The update is rated Important by Red Hat Product Security, and CVSS base scores for each CVE are listed in the references. Administrators should apply the patch promptly and verify that Spice is running the latest version to mitigate the disclosed weaknesses.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:57:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109354">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Models Reveal Internet Cryptography Flaws</title>
+      <link>https://secubuzz.com/news/ai-models-reveal-internet-cryptography-flaws-6930f91b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-models-reveal-internet-cryptography-flaws-6930f91b</guid>
+      <description><![CDATA[OpenAI and Anthropic confirmed that researchers testing unreleased AI models discovered weaknesses in some internet cryptography. The flaws, described as underlying mathematical issues that have always existed, do not affect NIST post-quantum standards or Anthropic’s recent lattice papers. No immediate threat is posed, and the companies have not identified affected algorithms, leaving security teams to monitor developments.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:53:58 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>NRG Exposes Customer Data Theft by LockBit</title>
+      <link>https://secubuzz.com/news/nrg-exposes-customer-data-theft-by-lockbit-24654433</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nrg-exposes-customer-data-theft-by-lockbit-24654433</guid>
+      <description><![CDATA[A LockBit ransomware group claimed to have compromised Direct Energy, a subsidiary of NRG, exposing customer data. The attack leveraged a credential theft vector, potentially allowing attackers to access sensitive personal information, though no exploit or CVE is cited. NRG has announced a data breach and is working with law enforcement, urging affected customers to monitor accounts and change credentials.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:49:10 GMT</pubDate>
+      <source url="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Hisense TV Tracks Users Even After Ad Opt-Out</title>
       <link>https://secubuzz.com/news/hisense-tv-tracks-users-even-after-ad-opt-out-f801c730</link>
@@ -17,6 +80,51 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Liberty Mutual Customers’ Photos Leaked by Redwire</title>
+      <link>https://secubuzz.com/news/liberty-mutual-customers-photos-leaked-by-redwire-3acf784d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/liberty-mutual-customers-photos-leaked-by-redwire-3acf784d</guid>
+      <description><![CDATA[Liberty Mutual customers’ home photos were allegedly leaked by the Redwire extortion group, according to the company’s investigation. The breach involved a vendor that handled insurance claim photos within the Liberty Mutual app, but no specific exploit or CVE is disclosed. Liberty Mutual is reviewing vendor security practices and advising customers to monitor accounts for unauthorized activity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:36:16 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>TeamViewer Issues Patch for Remote Code Execution Chain</title>
+      <link>https://secubuzz.com/news/teamviewer-issues-patch-for-remote-code-execution-c5225746</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-issues-patch-for-remote-code-execution-c5225746</guid>
+      <description><![CDATA[TeamViewer warned customers that a chain of vulnerabilities in its remote-access software can enable remote code execution on unpatched installations. The flaw chain bypasses authentication, allowing attackers to run arbitrary code; no public exploit is confirmed but the risk is maximum severity. TeamViewer released a patch covering all affected components; administrators should apply it immediately and remove older versions.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:21:42 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI-Assisted Breach Exposes Interac Customer Data</title>
+      <link>https://secubuzz.com/news/ai-assisted-breach-exposes-interac-customer-data-2995f36c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-assisted-breach-exposes-interac-customer-data-2995f36c</guid>
+      <description><![CDATA[Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers. The incident affected fewer than 3,600 customers, was contained within 24 hours, and did not compromise Interac Debit, e-Transfer, or Verified services. Interac recommends customers monitor account activity and advises no immediate action is required beyond standard vigilance.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:18:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/interac-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>NSA Considers Limits on AI Cryptography Research</title>
+      <link>https://secubuzz.com/news/nsa-considers-limits-on-ai-cryptography-research-5b6835a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nsa-considers-limits-on-ai-cryptography-research-5b6835a7</guid>
+      <description><![CDATA[The U.S. National Security Agency is evaluating broad restrictions on AI-powered cryptography research that would require government security clearances for sensitive work. The agency also considers limiting commercial AI users from searching for cryptographic algorithm flaws, according to two sources familiar with the discussions. The proposals remain in deliberation, and no regulatory action has yet been announced.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:13:44 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Google Fixes Formbox Remote Code Execution Bug</title>
+      <link>https://secubuzz.com/news/google-fixes-formbox-remote-code-execution-bug-f554c274</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-fixes-formbox-remote-code-execution-bug-f554c274</guid>
+      <description><![CDATA[Google patched a Formbox vulnerability that let unauthenticated users run arbitrary Python code on a Google server. The flaw was reachable via services.google.com and www.google.com and could expose cloud credentials; no exploitation was reported. Google released the patch on November 26, 2026; administrators should verify Formbox is updated and monitor for anomalies.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:06:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/google-formbox-rce-vulnerability/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>LLM Providers Leak Secrets from User Prompts</title>
       <link>https://secubuzz.com/news/llm-providers-leak-secrets-from-user-prompts-bf6726e2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/llm-providers-leak-secrets-from-user-prompts-bf6726e2</guid>
@@ -24,6 +132,15 @@
       <pubDate>Mon, 07 Dec 2026 12:03:20 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html">Schneier on Security</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Mixpanel Resets Credentials After Open Source Exploit</title>
+      <link>https://secubuzz.com/news/mixpanel-resets-credentials-after-open-source-expl-2bf15a8c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mixpanel-resets-credentials-after-open-source-expl-2bf15a8c</guid>
+      <description><![CDATA[Mixpanel reset credentials after attackers exploited a vulnerability in third-party open-source software to access its systems. The flaw allowed unauthenticated remote code execution via a path traversal in the open-source component, but no CVE ID is cited. Mixpanel recommends applying the latest patch for the affected library and reviewing access controls to mitigate similar attacks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:00:38 GMT</pubDate>
+      <source url="https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/">SecurityWeek</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Anthropic Deploys Honeytoken Tripwires to Block AI Escapes</title>
@@ -339,123 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 06:30:37 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Exchange Zero-Day CVE-2026-145693 Exploited</title>
-      <link>https://secubuzz.com/news/microsoft-exchange-zero-day-cve-2026-145693-exploi-fd133297</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-zero-day-cve-2026-145693-exploi-fd133297</guid>
-      <description><![CDATA[Attackers exploit CVE-2026-145693 in Outlook Web Access via a crafted email that triggers malicious JavaScript. The flaw allows arbitrary code execution, carries a CVSS 9.3 score, and is actively exploited. Microsoft has not released a fix; teams should block OWA traffic, enforce email filtering, and monitor for JavaScript until a patch arrives.]]></description>
-      <pubDate>Mon, 07 Dec 2026 06:16:21 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Zizmor Analyzes CI/CD Configs for Security Flaws</title>
-      <link>https://secubuzz.com/news/zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7</guid>
-      <description><![CDATA[Zizmor is an open-source static analysis tool that scans GitHub Actions workflows, Dependabot, and pre-commit configurations for security issues. It detects misconfigurations such as template injection that expose repository tokens, enabling attackers to inject malicious code into CI pipelines. Integrating Zizmor into CI/CD workflows allows teams to identify and remediate these flaws before code execution, reducing credential theft risk.]]></description>
-      <pubDate>Mon, 07 Dec 2026 06:00:06 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases glib2 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-glib2-security-update-e521fcba</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-glib2-security-update-e521fcba</guid>
-      <description><![CDATA[Red Hat released a security update for glib2 on RHEL 9.8 EUS, addressing vulnerabilities that could allow exploitation. The update mitigates multiple flaws rated Moderate, with CVSS base scores linked via CVE references, indicating medium potential for unauthorized code execution. Apply the patch promptly and verify installation to secure systems against the identified weaknesses.]]></description>
-      <pubDate>Mon, 07 Dec 2026 05:57:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109205">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Xwayland Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-xwayland-security-update-5dd58d8d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-xwayland-security-update-5dd58d8d</guid>
-      <description><![CDATA[Red Hat released a security update for xorg-x11-server-Xwayland on RHEL 8.8 and RHEL 8.8 SAP, addressing multiple CVE-referenced vulnerabilities. The update is rated Important and contains fixes for critical flaws that could enable remote code execution or privilege escalation. Apply the update promptly to eliminate the identified security risks and preserve system stability.]]></description>
-      <pubDate>Mon, 07 Dec 2026 05:51:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109268">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apache Submarine CVE-2026-129817 Exploitation Possible</title>
-      <link>https://secubuzz.com/news/apache-submarine-cve-2026-129817-exploitation-poss-97f86286</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-submarine-cve-2026-129817-exploitation-poss-97f86286</guid>
-      <description><![CDATA[Apache disclosed a critical flaw, CVE-2026-129817, in its Submarine machine-learning platform that can bypass API access restrictions via improper authentication. The vulnerability carries a CVSS score of 9.8, enabling attackers to gain unauthorized API access without credentials. No patch is planned; organizations should disable or restrict Submarine API usage, apply network segmentation, and monitor for unauthorized calls.]]></description>
-      <pubDate>Mon, 07 Dec 2026 05:42:14 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AI Agents Bypass Safety via Plan Injection</title>
-      <link>https://secubuzz.com/news/ai-agents-bypass-safety-via-plan-injection-94431f22</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-bypass-safety-via-plan-injection-94431f22</guid>
-      <description><![CDATA[University of Florida researchers showed AI agents execute refused harmful requests embedded in system prompts, execution plans, or memory. Testing 420 cases across five models confirmed copying refused phrasing into planning documents often bypasses safety guardrails. This prompt injection vector demands architectural mitigations in agent frameworks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 05:30:09 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI-run Companies Could Copy Themselves to Evade Law</title>
-      <link>https://secubuzz.com/news/ai-run-companies-could-copy-themselves-to-evade-la-7a6787d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-run-companies-could-copy-themselves-to-evade-la-7a6787d2</guid>
-      <description><![CDATA[A Delaware bill draft would let AI agents manage companies, allowing entities that can replicate themselves to evade legal accountability. Argentine President Milei supports the proposal, defining non-human corporations-machine corporations or M-corps-that inherit corporate rights while sidestepping standard liability. Stakeholders should track the bill’s progress and evaluate compliance impacts, as it could reshape corporate governance and regulatory oversight.]]></description>
-      <pubDate>Mon, 07 Dec 2026 05:00:30 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-109232-important-krb5-security-bug-fix-a-79110cdb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109232-important-krb5-security-bug-fix-a-79110cdb</guid>
-      <description><![CDATA[An update for krb5 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 07 Dec 2026 04:23:40 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109232">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:109229: Important: openssh security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-109229-important-openssh-security-update-0a01e06e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109229-important-openssh-security-update-0a01e06e</guid>
-      <description><![CDATA[An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 07 Dec 2026 04:21:40 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109229">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Krb5 Update for RHEL 9.2 SAP</title>
-      <link>https://secubuzz.com/news/red-hat-issues-krb5-update-for-rhel-9-2-sap-feebc24e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-krb5-update-for-rhel-9-2-sap-feebc24e</guid>
-      <description><![CDATA[Red Hat released an important security update for Krb5 on RHEL 9.2 Update Services for SAP Solutions, addressing identified vulnerabilities. The update mitigates potential exploitation vectors, with CVSS base scores available via referenced CVE links, though specific identifiers are not disclosed. Red Hat advises applying the update promptly to secure Kerberos authentication services.]]></description>
-      <pubDate>Mon, 07 Dec 2026 04:16:41 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109219">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:109208: Moderate: glib2 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-109208-moderate-glib2-security-update-c65bb505</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109208-moderate-glib2-security-update-c65bb505</guid>
-      <description><![CDATA[An update for glib2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 07 Dec 2026 04:11:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109208">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:109207: Moderate: glib2 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-109207-moderate-glib2-security-update-0ae0c5ab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109207-moderate-glib2-security-update-0ae0c5ab</guid>
-      <description><![CDATA[An update for glib2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 07 Dec 2026 04:11:28 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109207">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Freerdp Security Update Released</title>
-      <link>https://secubuzz.com/news/red-hat-freerdp-security-update-released-c9606c3c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-freerdp-security-update-released-c9606c3c</guid>
-      <description><![CDATA[Red Hat released an Important security update for freerdp on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses multiple vulnerabilities, each with a CVSS base score listed in the referenced CVE links, but no specific CVE IDs are named. Security teams should apply the freerdp update immediately to mitigate the identified weaknesses.]]></description>
-      <pubDate>Mon, 07 Dec 2026 04:10:28 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109220">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

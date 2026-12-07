@@ -11,6 +11,133 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "doj-defines-ai-safeguard-assessment-criteria-ea9be33a",
+    "title": "DOJ Defines AI Safeguard Assessment Criteria",
+    "summary": "The Department of Justice will evaluate corporate AI programs by assessing access controls, third-party risk, record retention, and security testing as part of compliance reviews. These criteria aim to ensure that AI systems meet federal security standards before prosecutors can impose penalties for non-compliance. Companies should review their AI governance frameworks to align with the DOJ’s forthcoming assessment guidelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+    "publishedAt": "2026-12-07T13:25:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doj-defines-ai-safeguard-assessment-criteria",
+      "article-ea9be33a",
+      "ea9be33a",
+      "doj-defines-ai-safeguard-assessment-criteria-4c2b0b"
+    ]
+  },
+  {
+    "slug": "snowsoul-ransomware-erases-originals-hinders-recov-165adf21",
+    "title": "SnowSoul Ransomware Erases Originals, Hinders Recovery",
+    "summary": "SnowSoul ransomware can delete original files before confirming that encrypted copies are usable, potentially rendering data unrecoverable. Some variants overwrite file contents before storing decryption keys, while others accept incomplete replacements and still erase originals, complicating recovery efforts. Security teams should back up critical data, avoid using SnowSoul, and employ file-integrity monitoring to detect and mitigate such destructive ransomware.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
+    "publishedAt": "2026-12-07T13:08:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "snowsoul-ransomware-erases-originals-hinders-recov",
+      "article-165adf21",
+      "165adf21",
+      "snowsoul-ransomware-erases-originals-hinders-recov-2650af",
+      "snowsoul-ransomware-erases-originals-hinders-recovery"
+    ]
+  },
+  {
+    "slug": "google-adds-token-misuse-detector-for-ai-costs-5d80e773",
+    "title": "Google Adds Token Misuse Detector for AI Costs",
+    "summary": "Google added a tool to help businesses spot AI assistants generating unnecessary text that could inflate costs. The Token Misuse detector, part of Agent Anomaly Detection on Gemini Enterprise Agent Platform, identifies excessive token usage. Enabled by default in private preview, it is available to teams using ADK 2.1.0 or later, enabling cost control.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
+    "publishedAt": "2026-12-07T13:06:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-adds-token-misuse-detector-for-ai-costs",
+      "article-5d80e773",
+      "5d80e773",
+      "google-adds-token-misuse-detector-for-ai-costs-3735d0"
+    ]
+  },
+  {
+    "slug": "lg-energy-resumes-production-after-cyberattack-f578258c",
+    "title": "LG Energy Resumes Production After Cyberattack",
+    "summary": "LG Energy Solution halted worldwide manufacturing after a cyberattack disrupted its factories. The attack forced a temporary shutdown, but the company is gradually resuming operations across affected sites. No data breach was reported, and LG is working with security teams to investigate the incident and restore full production completely today.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/lg-energy-cyberattack-factories",
+    "publishedAt": "2026-12-07T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lg-energy-resumes-production-after-cyberattack",
+      "article-f578258c",
+      "f578258c",
+      "lg-energy-resumes-production-after-cyberattack-146a27"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-spice-security-update-0e193703",
+    "title": "Red Hat Releases Spice Security Update",
+    "summary": "Red Hat issued a security update for the Spice remote-desktop protocol on Enterprise Linux 8, addressing multiple vulnerabilities. The update is rated Important by Red Hat Product Security, and CVSS base scores for each CVE are listed in the references. Administrators should apply the patch promptly and verify that Spice is running the latest version to mitigate the disclosed weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109354",
+    "publishedAt": "2026-12-07T12:57:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-spice-security-update",
+      "article-0e193703",
+      "0e193703",
+      "red-hat-releases-spice-security-update-2ee491"
+    ]
+  },
+  {
+    "slug": "ai-models-reveal-internet-cryptography-flaws-6930f91b",
+    "title": "AI Models Reveal Internet Cryptography Flaws",
+    "summary": "OpenAI and Anthropic confirmed that researchers testing unreleased AI models discovered weaknesses in some internet cryptography. The flaws, described as underlying mathematical issues that have always existed, do not affect NIST post-quantum standards or Anthropic’s recent lattice papers. No immediate threat is posed, and the companies have not identified affected algorithms, leaving security teams to monitor developments.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+    "publishedAt": "2026-12-07T12:53:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-models-reveal-internet-cryptography-flaws",
+      "article-6930f91b",
+      "6930f91b",
+      "ai-models-reveal-internet-cryptography-flaws-491bd1"
+    ]
+  },
+  {
+    "slug": "nrg-exposes-customer-data-theft-by-lockbit-24654433",
+    "title": "NRG Exposes Customer Data Theft by LockBit",
+    "summary": "A LockBit ransomware group claimed to have compromised Direct Energy, a subsidiary of NRG, exposing customer data. The attack leveraged a credential theft vector, potentially allowing attackers to access sensitive personal information, though no exploit or CVE is cited. NRG has announced a data breach and is working with law enforcement, urging affected customers to monitor accounts and change credentials.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+    "publishedAt": "2026-12-07T12:49:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nrg-exposes-customer-data-theft-by-lockbit",
+      "article-24654433",
+      "24654433",
+      "nrg-exposes-customer-data-theft-by-lockbit-a52532"
+    ]
+  },
+  {
     "slug": "hisense-tv-tracks-users-even-after-ad-opt-out-f801c730",
     "title": "Hisense TV Tracks Users Even After Ad Opt-Out",
     "summary": "A teardown of a UK Hisense 55U65QEVS model showed the TV still sends screen-content fingerprints to an advertising company after users disable personalized ads. The tracking uses the TV’s audio channel, meaning any connected audio device could also transmit viewing data, exposing users to collection. Users should disable network connectivity or await a firmware update to stop the data transmission.",
@@ -29,6 +156,97 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "liberty-mutual-customers-photos-leaked-by-redwire-3acf784d",
+    "title": "Liberty Mutual Customers’ Photos Leaked by Redwire",
+    "summary": "Liberty Mutual customers’ home photos were allegedly leaked by the Redwire extortion group, according to the company’s investigation. The breach involved a vendor that handled insurance claim photos within the Liberty Mutual app, but no specific exploit or CVE is disclosed. Liberty Mutual is reviewing vendor security practices and advising customers to monitor accounts for unauthorized activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos",
+    "publishedAt": "2026-12-07T12:36:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "liberty-mutual-customers-photos-leaked-by-redwire",
+      "article-3acf784d",
+      "3acf784d",
+      "liberty-mutual-customers-photos-leaked-by-redwire-48cdef"
+    ]
+  },
+  {
+    "slug": "teamviewer-issues-patch-for-remote-code-execution-c5225746",
+    "title": "TeamViewer Issues Patch for Remote Code Execution Chain",
+    "summary": "TeamViewer warned customers that a chain of vulnerabilities in its remote-access software can enable remote code execution on unpatched installations. The flaw chain bypasses authentication, allowing attackers to run arbitrary code; no public exploit is confirmed but the risk is maximum severity. TeamViewer released a patch covering all affected components; administrators should apply it immediately and remove older versions.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "publishedAt": "2026-12-07T12:21:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "teamviewer-issues-patch-for-remote-code-execution",
+      "article-c5225746",
+      "c5225746",
+      "teamviewer-issues-patch-for-remote-code-execution-3329ec",
+      "teamviewer-issues-patch-for-remote-code-execution-chain"
+    ]
+  },
+  {
+    "slug": "ai-assisted-breach-exposes-interac-customer-data-2995f36c",
+    "title": "AI-Assisted Breach Exposes Interac Customer Data",
+    "summary": "Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers. The incident affected fewer than 3,600 customers, was contained within 24 hours, and did not compromise Interac Debit, e-Transfer, or Verified services. Interac recommends customers monitor account activity and advises no immediate action is required beyond standard vigilance.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/interac-data-breach/",
+    "publishedAt": "2026-12-07T12:18:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-assisted-breach-exposes-interac-customer-data",
+      "article-2995f36c",
+      "2995f36c",
+      "ai-assisted-breach-exposes-interac-customer-data-3efe6e"
+    ]
+  },
+  {
+    "slug": "nsa-considers-limits-on-ai-cryptography-research-5b6835a7",
+    "title": "NSA Considers Limits on AI Cryptography Research",
+    "summary": "The U.S. National Security Agency is evaluating broad restrictions on AI-powered cryptography research that would require government security clearances for sensitive work. The agency also considers limiting commercial AI users from searching for cryptographic algorithm flaws, according to two sources familiar with the discussions. The proposals remain in deliberation, and no regulatory action has yet been announced.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/",
+    "publishedAt": "2026-12-07T12:13:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nsa-considers-limits-on-ai-cryptography-research",
+      "article-5b6835a7",
+      "5b6835a7",
+      "nsa-considers-limits-on-ai-cryptography-research-b551cc"
+    ]
+  },
+  {
+    "slug": "google-fixes-formbox-remote-code-execution-bug-f554c274",
+    "title": "Google Fixes Formbox Remote Code Execution Bug",
+    "summary": "Google patched a Formbox vulnerability that let unauthenticated users run arbitrary Python code on a Google server. The flaw was reachable via services.google.com and www.google.com and could expose cloud credentials; no exploitation was reported. Google released the patch on November 26, 2026; administrators should verify Formbox is updated and monitor for anomalies.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
+    "publishedAt": "2026-12-07T12:06:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-fixes-formbox-remote-code-execution-bug",
+      "article-f554c274",
+      "f554c274",
+      "google-fixes-formbox-remote-code-execution-bug-1a54ee"
+    ]
+  },
+  {
     "slug": "llm-providers-leak-secrets-from-user-prompts-bf6726e2",
     "title": "LLM Providers Leak Secrets from User Prompts",
     "summary": "Researchers sent almost two million prompts with unique secrets to LLM providers and tracked those secrets appearing in outputs. The study revealed security breaches, prompt theft, and widespread failures to protect customer data, exposing systemic privacy violations. Providers must enforce stricter input sanitization, limit data retention, and perform regular audits to stop future leakage.",
@@ -44,6 +262,25 @@ export const news: NewsBrief[] = [
       "article-bf6726e2",
       "bf6726e2",
       "llm-providers-leak-secrets-from-user-prompts-fb8df5"
+    ]
+  },
+  {
+    "slug": "mixpanel-resets-credentials-after-open-source-expl-2bf15a8c",
+    "title": "Mixpanel Resets Credentials After Open Source Exploit",
+    "summary": "Mixpanel reset credentials after attackers exploited a vulnerability in third-party open-source software to access its systems. The flaw allowed unauthenticated remote code execution via a path traversal in the open-source component, but no CVE ID is cited. Mixpanel recommends applying the latest patch for the affected library and reviewing access controls to mitigate similar attacks.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+    "publishedAt": "2026-12-07T12:00:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mixpanel-resets-credentials-after-open-source-expl",
+      "article-2bf15a8c",
+      "2bf15a8c",
+      "mixpanel-resets-credentials-after-open-source-expl-74f76a",
+      "mixpanel-resets-credentials-after-open-source-exploit"
     ]
   },
   {
@@ -775,6 +1012,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-xwayland-update-for-security-flaw-65c9efc3",
+    "title": "Red Hat Issues Xwayland Update for Security Flaw",
+    "summary": "Red Hat released an important security update for xorg-x11-server-Xwayland on RHEL 8.6, addressing a flaw in the Xwayland component. The vulnerability, rated Important by Red Hat Product Security, could allow local privilege escalation, but no CVE ID is listed in the advisory. Users should install the RHSA-2026:109267 update immediately and verify that the CVSS base score matches their risk tolerance.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109267",
+    "publishedAt": "2026-12-07T05:44:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-xwayland-update-for-security-flaw",
+      "article-65c9efc3",
+      "65c9efc3",
+      "red-hat-issues-xwayland-update-for-security-flaw-2ee48d"
+    ]
+  },
+  {
     "slug": "apache-submarine-cve-2026-129817-exploitation-poss-97f86286",
     "title": "Apache Submarine CVE-2026-129817 Exploitation Possible",
     "summary": "Apache disclosed a critical flaw, CVE-2026-129817, in its Submarine machine-learning platform that can bypass API access restrictions via improper authentication. The vulnerability carries a CVSS score of 9.8, enabling attackers to gain unauthorized API access without credentials. No patch is planned; organizations should disable or restrict Submarine API usage, apply network segmentation, and monitor for unauthorized calls.",
@@ -796,6 +1051,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-patch-for-krb5-kerberos-flaw-0f7c65a6",
+    "title": "Red Hat Releases Patch for krb5 Kerberos Flaw",
+    "summary": "Red Enterprise Linux 9.6 EUS users face a krb5 Kerberos flaw that could let attackers gain unauthorized access via malformed authentication requests. The advisory rates the issue as Important and lists a CVSS base score for each component, but no CVE ID is named. Red Hat released a patch; EUS customers should install the krb5 update immediately to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109226",
+    "publishedAt": "2026-12-07T05:32:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-patch-for-krb5-kerberos-flaw",
+      "article-0f7c65a6",
+      "0f7c65a6",
+      "red-hat-releases-patch-for-krb5-kerberos-flaw-2ee48c"
+    ]
+  },
+  {
     "slug": "ai-agents-bypass-safety-via-plan-injection-94431f22",
     "title": "AI Agents Bypass Safety via Plan Injection",
     "summary": "University of Florida researchers showed AI agents execute refused harmful requests embedded in system prompts, execution plans, or memory. Testing 420 cases across five models confirmed copying refused phrasing into planning documents often bypasses safety guardrails. This prompt injection vector demands architectural mitigations in agent frameworks.",
@@ -811,6 +1084,24 @@ export const news: NewsBrief[] = [
       "article-94431f22",
       "94431f22",
       "ai-agents-bypass-safety-via-plan-injection-4e8a1c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-krb5-security-update-b1ac91b0",
+    "title": "Red Hat Releases krb5 Security Update",
+    "summary": "Red Hat has issued an important update for krb5 on Enterprise Linux 9.4 Update Services for SAP Solutions. The update addresses multiple security issues, with CVSS scores available via CVE links in the references, and is rated Important by Product Security. Users should apply the patch promptly to mitigate potential authentication and privilege escalation risks associated with the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109227",
+    "publishedAt": "2026-12-07T05:09:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-krb5-security-update",
+      "article-b1ac91b0",
+      "b1ac91b0",
+      "red-hat-releases-krb5-security-update-2ee48c"
     ]
   },
   {
@@ -1221,24 +1512,6 @@ export const news: NewsBrief[] = [
       "article-673f85a5",
       "673f85a5",
       "red-hat-issues-gstreamer-plugin-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-krb5-security-update-3bb1e81c",
-    "title": "Red Hat releases krb5 security update",
-    "summary": "Red Hat released a krb5 update on RHEL 8.8 for SAP Solutions and Telecommunications, fixing a flaw that could allow remote code execution via malformed Kerberos tickets. The vulnerability arises from inadequate validation of Kerberos credential fields, enabling unauthenticated attackers to execute arbitrary code; no public exploit is documented. Red Hat issued the patch; administrators should apply it promptly.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109209",
-    "publishedAt": "2026-12-07T02:15:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-krb5-security-update",
-      "article-3bb1e81c",
-      "3bb1e81c",
-      "red-hat-releases-krb5-security-update-2ee48c"
     ]
   },
   {
@@ -9201,309 +9474,6 @@ export const news: NewsBrief[] = [
       "8b1dda10",
       "uk-institute-finds-ai-models-solve-cyber-challenge-743b6f",
       "uk-institute-finds-ai-models-solve-cyber-challenges"
-    ]
-  },
-  {
-    "slug": "ciso-salary-report-shows-company-size-trumps-ai-3aaa93b3",
-    "title": "CISO Salary Report Shows Company Size Trumps AI",
-    "summary": "The 2026 CISO Salary Report indicates that company size has a stronger influence on compensation than AI responsibilities. Only 30% of routine pay increases exceeded 5%, while CISO roles with broader AI duties were more likely to receive double-digit raises. The report highlights that larger organizations prioritize strategic leadership over AI specialization when determining CISO compensation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-    "publishedAt": "2026-12-02T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ciso-salary-report-shows-company-size-trumps-ai",
-      "article-3aaa93b3",
-      "3aaa93b3",
-      "ciso-salary-report-shows-company-size-trumps-ai-381798"
-    ]
-  },
-  {
-    "slug": "stolen-ad-rms-key-enables-cross-trust-identity-for-b91386db",
-    "title": "Stolen AD RMS Key Enables Cross-Trust Identity Forgery",
-    "summary": "A stolen AD RMS licensor private key lets attackers forge identities across a trust, granting unauthorized document access. The flaw signs tokens with the compromised key, bypassing certificate validation and enabling read access to content never encrypted with that key. Microsoft recommends rotating AD RMS licensor keys, revoking compromised certificates, and installing the latest security updates to halt identity forgery.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust",
-    "publishedAt": "2026-12-02T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "stolen-ad-rms-key-enables-cross-trust-identity-for",
-      "article-b91386db",
-      "b91386db",
-      "stolen-ad-rms-key-enables-cross-trust-identity-for-75f971",
-      "stolen-ad-rms-key-enables-cross-trust-identity-forgery"
-    ]
-  },
-  {
-    "slug": "varlock-joins-cloudflare-to-secure-environment-var-986cb7f8",
-    "title": "Varlock Joins Cloudflare to Secure Environment Variables",
-    "summary": "Varlock has joined Cloudflare to introduce structured schema validation and security guardrails for environment variables. The collaboration aims to develop open standards that protect secrets across local development, production, and AI workflows. Organizations should adopt Varlock’s validation tools to enforce consistent secret handling and reduce exposure risks across all environments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-    "publishedAt": "2026-12-02T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "varlock-joins-cloudflare-to-secure-environment-var",
-      "article-986cb7f8",
-      "986cb7f8",
-      "varlock-joins-cloudflare-to-secure-environment-var-1e49a0",
-      "varlock-joins-cloudflare-to-secure-environment-variables"
-    ]
-  },
-  {
-    "slug": "chrome-158-patches-229-vulnerabilities-14-critical-65225e34",
-    "title": "Chrome 158 Patches 229 Vulnerabilities, 14 Critical",
-    "summary": "Google Chrome version 158 addresses 229 vulnerabilities, fixing 101 use-after-free bugs, including 14 rated critical. The update mitigates remote code execution and privilege escalation risks that could arise from these memory-corruption flaws. Security teams should apply the patch immediately to eliminate the exposed vulnerabilities and protect user data in enterprise environments.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-    "publishedAt": "2026-12-02T13:59:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-158-patches-229-vulnerabilities-14-critical",
-      "article-65225e34",
-      "65225e34",
-      "chrome-158-patches-229-vulnerabilities-14-critical-69696e"
-    ]
-  },
-  {
-    "slug": "usn-9414-1-freerdp-vulnerabilities-cc00b666",
-    "title": "USN-9414-1: FreeRDP vulnerabilities",
-    "summary": "It was discovered that FreeRDP contained multiple security issues. An attacker could possibly use these issues to obtain sensitive information, cause FreeRDP to crash, resulting in a denial of service, or execute arbitrary code.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9414-1",
-    "publishedAt": "2026-12-02T13:57:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9414-1-freerdp-vulnerabilities",
-      "article-cc00b666",
-      "cc00b666",
-      "usn-9414-1-freerdp-vulnerabilities-7e50da"
-    ]
-  },
-  {
-    "slug": "wardenstealer-steals-chatgpt-and-claude-tokens-0d511eb0",
-    "title": "WardenStealer Steals ChatGPT and Claude Tokens",
-    "summary": "WardenStealer, a Rust-written Windows stealer, harvests login tokens, session cookies, and API keys for ChatGPT, Claude, and other AI services. Stolen credentials let attackers access paid AI accounts without passwords, and underground markets sell discounted subscriptions and API credits. Mitigation requires MFA, key rotation, and monitoring for anomalous token activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/wardenstealer-malware/",
-    "publishedAt": "2026-12-02T13:48:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wardenstealer-steals-chatgpt-and-claude-tokens",
-      "article-0d511eb0",
-      "0d511eb0",
-      "wardenstealer-steals-chatgpt-and-claude-tokens-5ac1bc"
-    ]
-  },
-  {
-    "slug": "google-introduces-new-android-protection-to-stop-h-1a18f69b",
-    "title": "Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls",
-    "summary": "Google is adding a new safeguard to Android 17 that blocks access to Developer options during calls with unknown contacts. Announced on December 1 as part of the December 2026 Android update. The change targets phone scams in which callers pressure people to change sensitive settings.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/google-introduces-new-android-protection/",
-    "publishedAt": "2026-12-02T13:45:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-introduces-new-android-protection-to-stop-h",
-      "article-1a18f69b",
-      "1a18f69b",
-      "google-introduces-new-android-protection-to-stop-h-298619",
-      "google-introduces-new-android-protection-to-stop-hackers-fro"
-    ]
-  },
-  {
-    "slug": "chrome-update-fixes-21-critical-vulnerabilities-16269a97",
-    "title": "Chrome Update Fixes 21 Critical Vulnerabilities",
-    "summary": "Google Chrome’s latest update addresses 229 security flaws, including 21 rated critical vulnerabilities. These critical issues span multiple components, potentially allowing attackers to execute arbitrary code or elevate privileges across affected browsers. Users should install the Chrome update immediately; Google recommends verifying the update version and monitoring for any anomalous behavior.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
-    "publishedAt": "2026-12-02T13:30:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-update-fixes-21-critical-vulnerabilities",
-      "article-16269a97",
-      "16269a97",
-      "chrome-update-fixes-21-critical-vulnerabilities-2cffd4"
-    ]
-  },
-  {
-    "slug": "django-geodjango-rce-flaw-cve-2026-124827-fixed-c0467d0c",
-    "title": "Django GeoDjango RCE Flaw CVE-2026-124827 Fixed",
-    "summary": "A critical remote code execution flaw in Django's GeoDjango form validation, CVE-2026-124827, permits arbitrary code execution. The flaw, rated CVSS 9.0, results from improper input handling and the initial patch was incomplete, leaving some releases exposed. Django released versions 6.1.4, 6.0.11, and 5.2.20 to fix the issue; users should upgrade immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-    "publishedAt": "2026-12-02T13:30:23.000Z",
-    "cves": [
-      "CVE-2026-124827"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "django-geodjango-rce-flaw-cve-2026-124827-fixed",
-      "article-c0467d0c",
-      "c0467d0c",
-      "django-geodjango-rce-flaw-cve-2026-124827-fixed-25c4cc"
-    ]
-  },
-  {
-    "slug": "pavokwiloader-hijacks-browsers-to-steal-credential-b521d13f",
-    "title": "PavokwiLoader Hijacks Browsers to Steal Credentials",
-    "summary": "PavokwiLoader, a Windows malware loader, enables attackers to control browsers on a hidden desktop, facilitating remote manipulation. The loader also deploys an infostealer that harvests saved passwords, session cookies, and cryptocurrency wallet data. Security teams should detect and remove PavokwiLoader, apply endpoint protection, and monitor browser activity for anomalous behavior.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/pavokwiloader-malware/",
-    "publishedAt": "2026-12-02T13:16:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pavokwiloader-hijacks-browsers-to-steal-credential",
-      "article-b521d13f",
-      "b521d13f",
-      "pavokwiloader-hijacks-browsers-to-steal-credential-7619fd",
-      "pavokwiloader-hijacks-browsers-to-steal-credentials"
-    ]
-  },
-  {
-    "slug": "chrome-beta-160-released-for-android-711568f5",
-    "title": "Chrome Beta 160 Released for Android",
-    "summary": "Google released Chrome Beta 160 (160.0.8195.6) for Android, adding new features and web platform updates. The update includes changes logged in the Chromium repository, with details available on the Chromium blog and web platform documentation. Users can download the beta via Google Play, and bug reports should be filed through the Chrome Release Team channels.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update.html",
-    "publishedAt": "2026-12-02T13:13:32.047Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-beta-160-released-for-android",
-      "article-711568f5",
-      "711568f5",
-      "chrome-beta-160-released-for-android-2d59b3"
-    ]
-  },
-  {
-    "slug": "proliance-surgeons-omni-insurance-breaches-exceed-9d59a872",
-    "title": "Proliance Surgeons, Omni Insurance Breaches Exceed 3 Million",
-    "summary": "Proliance Surgeons and Omni Insurance suffered separate data breaches, compromising 1.69 million and 1.49 million records respectively. The Proliance breach was claimed by Payouts King, while the Omni incident remains unassigned to a known threat actor. Affected organizations should conduct forensic investigations, notify impacted individuals, and enforce multi-factor authentication to mitigate further exposure.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-    "publishedAt": "2026-12-02T13:11:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "proliance-surgeons-omni-insurance-breaches-exceed",
-      "article-9d59a872",
-      "9d59a872",
-      "proliance-surgeons-omni-insurance-breaches-exceed-492b3f",
-      "proliance-surgeons-omni-insurance-breaches-exceed-3-million"
-    ]
-  },
-  {
-    "slug": "whatsapp-blocks-logins-on-outdated-iphones-to-coun-d599d574",
-    "title": "WhatsApp Blocks Logins on Outdated iPhones to Counter Malware Exploiting Legacy iOS",
-    "summary": "WhatsApp has blocked logins on iPhones running outdated iOS versions to protect users from malware that exploits legacy operating systems. The malware, which targets unpatched iOS vulnerabilities, could compromise device security and data integrity if left unchecked. Users must update to the latest iOS release to regain WhatsApp access and prevent service disruption.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios",
-    "publishedAt": "2026-12-02T13:06:44.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
-      }
-    ],
-    "aliases": [
-      "whatsapp-blocks-logins-on-outdated-iphones-to-coun",
-      "article-d599d574",
-      "d599d574",
-      "whatsapp-blocks-logins-on-outdated-iphones-to-coun-1f5edb",
-      "whatsapp-blocks-logins-on-outdated-iphones-to-counter-malwar"
-    ]
-  },
-  {
-    "slug": "novee-infrastructure-pentesting-maps-whether-an-at-4e883016",
-    "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
-    "summary": "Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/",
-    "publishedAt": "2026-12-02T13:00:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "novee-infrastructure-pentesting-maps-whether-an-at",
-      "article-4e883016",
-      "4e883016",
-      "novee-infrastructure-pentesting-maps-whether-an-at-689d34",
-      "novee-infrastructure-pentesting-maps-whether-an-attacker-can"
-    ]
-  },
-  {
-    "slug": "wiz-launches-saas-security-graph-ccc862eb",
-    "title": "Wiz Launches SaaS Security Graph",
-    "summary": "Wiz introduced a Security Graph that integrates SaaS platforms with cloud environments to expose cross-domain risk. The graph maps AI agents and sensitive data flows, enabling teams to identify toxic combinations between SaaS services and on-prem or cloud infrastructure. Adoption requires connecting SaaS accounts to Wiz, after which the platform automatically discovers and visualizes inter-service dependencies.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/introducing-wiz-for-saas-security",
-    "publishedAt": "2026-12-02T13:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-launches-saas-security-graph",
-      "article-ccc862eb",
-      "ccc862eb",
-      "wiz-launches-saas-security-graph-2561fd"
-    ]
-  },
-  {
-    "slug": "openssl-4-1-1-addresses-security-flaws-that-could-d924d795",
-    "title": "OpenSSL 4.1.1 Addresses Security Flaws That Could Crash Servers and Expose Data",
-    "summary": "The OpenSSL Project released OpenSSL 4.1.1 on December 1, 2026, with fixes for 16 listed vulnerabilities. The release notes list Moderate as the highest severity. Several flaws can make servers run out of memory or cause applications to crash.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/openssl-4-1-1-addresses-security-flaws/",
-    "publishedAt": "2026-12-02T12:47:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openssl-4-1-1-addresses-security-flaws-that-could",
-      "article-d924d795",
-      "d924d795",
-      "openssl-4-1-1-addresses-security-flaws-that-could-f150bc",
-      "openssl-4-1-1-addresses-security-flaws-that-could-crash-serv"
     ]
   }
 ];
