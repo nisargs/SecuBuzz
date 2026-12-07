@@ -11,21 +11,75 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
-    "slug": "red-hat-releases-krb5-security-update-44b1f647",
-    "title": "Red Hat Releases krb5 Security Update",
-    "summary": "Red Hat issued a krb5 security update for RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via CVE references, but no active exploitation reported. Customers should apply the patch through standard update channels to mitigate the identified weaknesses.",
+    "slug": "red-hat-releases-xwayland-security-update-1ac509cc",
+    "title": "Red Hat Releases Xwayland Security Update",
+    "summary": "A security update addresses vulnerabilities in the Xorg Xwayland server on Red Hat Enterprise Linux 9.4. The flaws, rated Important by Red Hat Product Security, could allow local or remote code execution via the Xwayland display server, though no active exploitation is reported. Red Hat has released the patch; administrators should apply the update promptly to mitigate potential risks.",
     "category": "Vulnerability",
     "severity": "MEDIUM",
     "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109200",
-    "publishedAt": "2026-12-07T00:35:14.000Z",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109214",
+    "publishedAt": "2026-12-07T02:19:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-xwayland-security-update",
+      "article-1ac509cc",
+      "1ac509cc",
+      "red-hat-releases-xwayland-security-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gstreamer-plugin-update-673f85a5",
+    "title": "Red Hat Issues GStreamer Plugin Update",
+    "summary": "A security update addresses vulnerabilities in the gstreamer1-plugins-base package on Red Hat Enterprise Linux 8.4. The flaws, rated Important by Red Hat Product Security, could enable local or remote code execution via media processing, though no active exploitation has been observed. Red Hat has issued the patch; administrators should apply it promptly to prevent potential compromise.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109218",
+    "publishedAt": "2026-12-07T02:17:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gstreamer-plugin-update",
+      "article-673f85a5",
+      "673f85a5",
+      "red-hat-issues-gstreamer-plugin-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-krb5-security-update-3bb1e81c",
+    "title": "Red Hat releases krb5 security update",
+    "summary": "Red Hat released a krb5 update on RHEL 8.8 for SAP Solutions and Telecommunications, fixing a flaw that could allow remote code execution via malformed Kerberos tickets. The vulnerability arises from inadequate validation of Kerberos credential fields, enabling unauthenticated attackers to execute arbitrary code; no public exploit is documented. Red Hat issued the patch; administrators should apply it promptly.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109209",
+    "publishedAt": "2026-12-07T02:15:53.000Z",
     "cves": [],
     "additionalSources": [],
     "aliases": [
       "red-hat-releases-krb5-security-update",
-      "article-44b1f647",
-      "44b1f647",
+      "article-3bb1e81c",
+      "3bb1e81c",
       "red-hat-releases-krb5-security-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-freerdp-security-update-86fa22c7",
+    "title": "Red Hat releases freerdp security update",
+    "summary": "Red Hat released a freerdp update on RHEL 9.2 for SAP Solutions, fixing a flaw that could allow remote code execution via malformed RDP packets. The flaw is due to insufficient input validation in the RDP parser, enabling unauthenticated code execution; no public exploit is known. Red Hat issued the patch; administrators should apply it promptly.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109204",
+    "publishedAt": "2026-12-07T02:15:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-freerdp-security-update",
+      "article-86fa22c7",
+      "86fa22c7",
+      "red-hat-releases-freerdp-security-update-2ee48c"
     ]
   },
   {
@@ -9489,79 +9543,6 @@ export const news: NewsBrief[] = [
       "article-21c0276f",
       "21c0276f",
       "artex-campaign-compromises-over-100-organizations-352fe2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106406-moderate-rpm-security-update-9a51b0e4",
-    "title": "RHSA-2026:106406: Moderate: rpm security update",
-    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106406",
-    "publishedAt": "2026-12-01T23:42:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106406-moderate-rpm-security-update",
-      "article-9a51b0e4",
-      "9a51b0e4",
-      "rhsa-2026-106406-moderate-rpm-security-update-2ee337"
-    ]
-  },
-  {
-    "slug": "pplhost-poc-enables-edr-bypass-after-admin-comprom-17fa13ca",
-    "title": "PPLhost PoC Enables EDR Bypass After Admin Compromise",
-    "summary": "Unit 42 demonstrated PPLhost, a proof-of-concept that uses BYOVSDLL and custom service routines to bypass Windows Protected Process Light after admin compromise. The technique exploits a flaw in PPL’s enforcement of process isolation, allowing tampering with security monitoring components and evading detection. Security teams should harden PPL settings, restrict DLL loading, and monitor for service creation to mitigate this bypass.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-    "publishedAt": "2026-12-01T23:00:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pplhost-poc-enables-edr-bypass-after-admin-comprom",
-      "article-17fa13ca",
-      "17fa13ca",
-      "pplhost-poc-enables-edr-bypass-after-admin-comprom-15cadc",
-      "pplhost-poc-enables-edr-bypass-after-admin-compromise"
-    ]
-  },
-  {
-    "slug": "ai-assisted-attacks-target-linux-servers-de43b1b1",
-    "title": "AI-Assisted Attacks Target Linux Servers",
-    "summary": "AI-assisted attacks accelerated intrusions into Linux servers, exploiting automated reconnaissance and exploitation scripts. The framework leverages machine-learning models to identify vulnerable services and generate payloads, enabling attackers to bypass manual checks and increase attack speed. Defenders should monitor for anomalous scanning patterns, apply timely security updates, and deploy intrusion detection systems tuned to AI-generated signatures.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-    "publishedAt": "2026-12-01T22:34:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-assisted-attacks-target-linux-servers",
-      "article-de43b1b1",
-      "de43b1b1",
-      "ai-assisted-attacks-target-linux-servers-66229e"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-rpm-security-update-4e26eea6",
-    "title": "Red Hat Releases Moderate rpm Security Update",
-    "summary": "Red Hat has issued a moderate security update for rpm affecting RHEL 8.8 Update Services for SAP Solutions and RHEL 8.8 Telecommunications Update Service. The update addresses multiple vulnerabilities with a CVSS base score listed in the CVE references, but no single CVE ID is highlighted. Security teams should apply the rpm update promptly to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106340",
-    "publishedAt": "2026-12-01T22:11:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-rpm-security-update",
-      "article-4e26eea6",
-      "4e26eea6",
-      "red-hat-releases-moderate-rpm-security-update-2ee333"
     ]
   }
 ];

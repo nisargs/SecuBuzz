@@ -5,15 +5,42 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:43:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:40:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Red Hat Releases krb5 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-krb5-security-update-44b1f647</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-krb5-security-update-44b1f647</guid>
-      <description><![CDATA[Red Hat issued a krb5 security update for RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via CVE references, but no active exploitation reported. Customers should apply the patch through standard update channels to mitigate the identified weaknesses.]]></description>
-      <pubDate>Mon, 07 Dec 2026 00:35:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109200">Red Hat Security Advisories</source>
+      <title>Red Hat Releases Xwayland Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-xwayland-security-update-1ac509cc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-xwayland-security-update-1ac509cc</guid>
+      <description><![CDATA[A security update addresses vulnerabilities in the Xorg Xwayland server on Red Hat Enterprise Linux 9.4. The flaws, rated Important by Red Hat Product Security, could allow local or remote code execution via the Xwayland display server, though no active exploitation is reported. Red Hat has released the patch; administrators should apply the update promptly to mitigate potential risks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:19:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109214">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues GStreamer Plugin Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-gstreamer-plugin-update-673f85a5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gstreamer-plugin-update-673f85a5</guid>
+      <description><![CDATA[A security update addresses vulnerabilities in the gstreamer1-plugins-base package on Red Hat Enterprise Linux 8.4. The flaws, rated Important by Red Hat Product Security, could enable local or remote code execution via media processing, though no active exploitation has been observed. Red Hat has issued the patch; administrators should apply it promptly to prevent potential compromise.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:17:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109218">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat releases krb5 security update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-krb5-security-update-3bb1e81c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-krb5-security-update-3bb1e81c</guid>
+      <description><![CDATA[Red Hat released a krb5 update on RHEL 8.8 for SAP Solutions and Telecommunications, fixing a flaw that could allow remote code execution via malformed Kerberos tickets. The vulnerability arises from inadequate validation of Kerberos credential fields, enabling unauthenticated attackers to execute arbitrary code; no public exploit is documented. Red Hat issued the patch; administrators should apply it promptly.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:15:53 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109209">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat releases freerdp security update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-freerdp-security-update-86fa22c7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-freerdp-security-update-86fa22c7</guid>
+      <description><![CDATA[Red Hat released a freerdp update on RHEL 9.2 for SAP Solutions, fixing a flaw that could allow remote code execution via malformed RDP packets. The flaw is due to insufficient input validation in the RDP parser, enabling unauthenticated code execution; no public exploit is known. Red Hat issued the patch; administrators should apply it promptly.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:15:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109204">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -429,33 +456,6 @@
       <pubDate>Fri, 04 Dec 2026 19:26:37 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>JetBrains TeamCity Build Agent Hijack via CVE-2026-136858</title>
-      <link>https://secubuzz.com/news/jetbrains-teamcity-build-agent-hijack-via-cve-2026-00432aae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/jetbrains-teamcity-build-agent-hijack-via-cve-2026-00432aae</guid>
-      <description><![CDATA[Hackers exploited a critical flaw (CVE-2026-136858) in JetBrains TeamCity On-Premises to hijack build agents. The vulnerability permits attackers to take control of build agents, enabling arbitrary code execution and credential theft within the CI environment. JetBrains recommends applying the latest security patch; administrators should update TeamCity and monitor agent activity for signs of compromise.]]></description>
-      <pubDate>Fri, 04 Dec 2026 19:18:19 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Frontier AI Models Reshape Cybersecurity, Fundamentals Persist</title>
-      <link>https://secubuzz.com/news/frontier-ai-models-reshape-cybersecurity-fundament-db1db0c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/frontier-ai-models-reshape-cybersecurity-fundament-db1db0c8</guid>
-      <description><![CDATA[Frontier AI models are reshaping cybersecurity operations, yet core defensive principles remain unchanged. The article examines how generative models can both automate threat detection and introduce new attack vectors, but notes that existing security controls still apply. Security teams should integrate AI tools while maintaining traditional safeguards and continuous monitoring.]]></description>
-      <pubDate>Fri, 04 Dec 2026 18:59:17 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel Update for RHEL7</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel7-e04159c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel7-e04159c8</guid>
-      <description><![CDATA[Red Hat released a kernel security update for Red Hat Enterprise Linux 7 Extended Lifecycle Support, addressing critical kernel flaws. The update mitigates vulnerabilities that could enable privilege escalation or remote code execution, with CVSS scores indicating a critical impact, though CVE IDs are not listed. Red Hat recommends applying the update; advisory links provide CVE details for assessment.]]></description>
-      <pubDate>Fri, 04 Dec 2026 18:45:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:108700">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
