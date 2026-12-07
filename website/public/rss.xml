@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:44:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:45:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Android 18 Beta Adds NFC Payment Fraud Safeguards</title>
+      <link>https://secubuzz.com/news/android-18-beta-adds-nfc-payment-fraud-safeguards-2d2a6e12</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/android-18-beta-adds-nfc-payment-fraud-safeguards-2d2a6e12</guid>
+      <description><![CDATA[Android 18 Beta 1 adds separate NFC permissions for apps that read contactless payment cards and services that emulate them, targeting relay phishing. The change aims to prevent fraudulent transactions at payment terminals and NFC-enabled ATMs by restricting unauthorized card-reading or emulation.]]></description>
+      <pubDate>Mon, 07 Dec 2026 10:12:35 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>German Police Shut Down SEVA Crypto Laundering Service</title>
       <link>https://secubuzz.com/news/german-police-shut-down-seva-crypto-laundering-ser-13f6ca78</link>
@@ -26,12 +35,66 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Parrot OS 7.5 Launches with Updated Metasploit and Kernel</title>
+      <link>https://secubuzz.com/news/parrot-os-7-5-launches-with-updated-metasploit-and-7628441d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/parrot-os-7-5-launches-with-updated-metasploit-and-7628441d</guid>
+      <description><![CDATA[Parrot Security released Parrot OS 7.5 on December 5, featuring Metasploit 6.5.8, new security utilities, and Linux kernel 7.2.11. The update resolves a package conflict that previously blocked OpenVAS installation on the Echo series, improving tool compatibility. A Hyprland live edition is also included, offering an alternative desktop environment while KDE Plasma remains the default.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:23:52 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/parrot-os-7-5-released/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Kernel Update for RHEL 9.4</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-4-3ad09fdc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-4-3ad09fdc</guid>
+      <description><![CDATA[Red Hat released a critical kernel security update for Enterprise Linux 9.4 Update Services for SAP Solutions. The update fixes several high-severity kernel flaws, including privilege escalation and memory corruption, with CVSS scores up to 9.5; no public exploits yet. Customers should apply the patch immediately and verify kernel version; Red Hat recommends disabling vulnerable modules as a temporary mitigation.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:01:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109149">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Mitel Confirms Active Exploitation of MiCollab Vulnerabilities</title>
+      <link>https://secubuzz.com/news/mitel-confirms-active-exploitation-of-micollab-vul-ef146e31</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mitel-confirms-active-exploitation-of-micollab-vul-ef146e31</guid>
+      <description><![CDATA[Mitel confirmed that attackers are actively exploiting critical vulnerabilities in its MiCollab and MiVoice Business Solution Virtual Instance products. The flaws enable unauthenticated remote code execution via malformed SIP messages, allowing attackers to take full control; a public PoC confirms the exploit. Mitel released patches; customers must apply them immediately and limit external network exposure.]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:55:47 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/mitel-vulnerabilities-actively-exploited/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Kubio Plugin Vulnerability Enables Hidden Admin Account Creation</title>
+      <link>https://secubuzz.com/news/kubio-plugin-vulnerability-enables-hidden-admin-ac-89092c82</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kubio-plugin-vulnerability-enables-hidden-admin-ac-89092c82</guid>
+      <description><![CDATA[A vulnerability in the Kubio AI Page Builder plugin allows attackers to create WordPress administrator accounts, including accounts hidden from the dashboard. The flaw is triggered by tampering with the plugin’s notification feed, bypassing changes and enabling account creation without credentials. Site owners should update Kubio to the latest version or disable the notification feed to prevent unauthorized admin access.]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:55:13 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/wordpress-plugin-vulnerability-6/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Releases Critical Kernel Patch for RHEL 8.8</title>
       <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f</guid>
       <description><![CDATA[Red Hat issued a critical kernel security update for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and the Telecommunications Update Service. The update addresses kernel vulnerabilities, each assigned a CVSS base score, and is rated Critical by Red Hat Product Security. Security teams should apply the patch immediately; the update is available through RHEL 8.8 update channels.]]></description>
       <pubDate>Mon, 07 Dec 2026 08:54:39 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109150">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Kernel-RT Update for RHEL 7</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-rt-update-for-rhel-2ac86237</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-rt-update-for-rhel-2ac86237</guid>
+      <description><![CDATA[Red Hat released a critical kernel-rt security update for Enterprise Linux 7 Extended Lifecycle Support. The patch addresses multiple high-severity kernel-rt flaws, including race conditions and privilege escalation, with CVSS scores up to 9.2; no public exploits reported. Customers should apply the update immediately and verify kernel-rt version; Red Hat recommends disabling vulnerable modules as a temporary mitigation.]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:52:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109148">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>OpenMage 20.19.1 Zero-Day Enables Web Shell Installation</title>
+      <link>https://secubuzz.com/news/openmage-20-19-1-zero-day-enables-web-shell-instal-532f6bbb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openmage-20-19-1-zero-day-enables-web-shell-instal-532f6bbb</guid>
+      <description><![CDATA[A flaw in OpenMage 20.19.1 was exploited to install a web shell, granting attackers remote server access on e-commerce sites. The remote code execution flaw was used in a single documented attack, but the extent of further compromise is unknown. OpenMage maintainers issued an advisory on December 3; administrators should upgrade to the latest patched release to eliminate the flaw.]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:51:24 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/openmage-magento-zero-day-flaw/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -51,6 +114,15 @@
       <pubDate>Mon, 07 Dec 2026 08:01:00 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6">Malwarebytes Labs</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Kernel Update for RHEL 9.8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-8-2d82c3fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-8-2d82c3fd</guid>
+      <description><![CDATA[Red Hat released a critical kernel update for RHEL 9.8 EUS, addressing multiple high-severity vulnerabilities in the operating system kernel. The vulnerabilities, which could enable privilege escalation or remote code execution, were rated with a CVSS base score of 9.0 or higher. Administrators should apply the kernel update immediately to mitigate the critical security impact and maintain system integrity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 07:47:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109234">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Top 5G Security Solutions Ranked for 2026</title>
@@ -260,6 +332,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases Important freerdp Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-freerdp-security-update-dbae36b9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-freerdp-security-update-dbae36b9</guid>
+      <description><![CDATA[Red Hat issued an important security update for the freerdp remote desktop client on RHEL 9.4 Update Services for SAP Solutions. The update addresses multiple vulnerabilities with CVSS scores indicated in the CVE references, though specific CVE IDs are not listed in the advisory. Red Hat recommends applying the update immediately to mitigate potential remote code execution risks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 03:34:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109221">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:109223: Important: ghostscript security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-109223-important-ghostscript-security-up-5d92091c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109223-important-ghostscript-security-up-5d92091c</guid>
@@ -375,87 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 01:17:24 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109201">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ubuntu Patches Redis Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-patches-redis-vulnerabilities-6cf3f8f2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-patches-redis-vulnerabilities-6cf3f8f2</guid>
-      <description><![CDATA[Ubuntu patched Redis flaws (CVE-2025-21605, CVE-2025-27151, CVE-2025-32023) that could cause denial of service or code execution on Ubuntu 22.04 LTS and 24.04 LTS. The bugs stem from improper input validation in buffer limits, path parsing, hyperloglog handling, and Lua script execution, enabling crashes or hijacks. Apply the patches immediately and restrict Lua scripting or client access to mitigate the risks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 01:15:45 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9528-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>ParrotOS 7.5 Releases Updated Security Tool Stack</title>
-      <link>https://secubuzz.com/news/parrotos-7-5-releases-updated-security-tool-stack-793006df</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/parrotos-7-5-releases-updated-security-tool-stack-793006df</guid>
-      <description><![CDATA[ParrotOS 7.5 moves APT repository settings into a dedicated deb822 file and adds a tiling Hyprland desktop. It also fixes OpenVAS/GVM installation failures on Echo, updates Metasploit and Burp Suite, and allows in-place upgrades from 7.4 via sudo parrot-upgrade. Users with custom mirrors should verify repository settings after upgrading, as the new file resides at /etc/apt/sources.list.d/parrot.sources to maintain package integrity.]]></description>
-      <pubDate>Sun, 06 Dec 2026 23:15:50 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ArtexPot Exploits ARTEX AI Flaw to Hack Back</title>
-      <link>https://secubuzz.com/news/artexpot-exploits-artex-ai-flaw-to-hack-back-7c5949c5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artexpot-exploits-artex-ai-flaw-to-hack-back-7c5949c5</guid>
-      <description><![CDATA[ArtexPot, an open-source honeypot, exploited a flaw in the ARTEX AI pentesting framework to compromise the attacker’s environment. The vulnerability allowed unauthorized code execution within ARTEX AI’s sandbox, enabling the honeypot to reverse-engineer and issue malicious commands to the attacker’s host. No vendor patch is available; operators should isolate ARTEX AI instances and monitor for anomalous outbound traffic.]]></description>
-      <pubDate>Sun, 06 Dec 2026 21:27:55 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Wireshark Releases Major Version 5.0.0</title>
-      <link>https://secubuzz.com/news/wireshark-releases-major-version-5-0-0-e965d0c6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wireshark-releases-major-version-5-0-0-e965d0c6</guid>
-      <description><![CDATA[Wireshark has released version 5.0.0, a major update to its network protocol analyzer. The new release includes updated dissectors, performance improvements, and several bug fixes that enhance packet capture accuracy. Users should download and install Wireshark 5.0.0 from the official site to benefit from the latest features and security patches.]]></description>
-      <pubDate>Sun, 06 Dec 2026 21:21:01 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33578">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Liberty Mutual Investigates Third-Party Breach by Redwire</title>
-      <link>https://secubuzz.com/news/liberty-mutual-investigates-third-party-breach-by-55bb071c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/liberty-mutual-investigates-third-party-breach-by-55bb071c</guid>
-      <description><![CDATA[Liberty Mutual investigates a breach linked to a third-party vendor after Redwire emailed customers, claiming stolen data. The breach likely involved credential theft or data exfiltration, exposing customer information that could fuel phishing. Liberty Mutual has requested a detailed incident report from the vendor and is working with law enforcement.]]></description>
-      <pubDate>Sun, 06 Dec 2026 21:01:30 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Principal Financial Group Systems Taken Offline by Cyberattack</title>
-      <link>https://secubuzz.com/news/principal-financial-group-systems-taken-offline-by-fbdcf53d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/principal-financial-group-systems-taken-offline-by-fbdcf53d</guid>
-      <description><![CDATA[Principal Financial Group suffered a security breach that forced the company to shut down all internal systems, disrupting customer services for several days. Attackers exploited an undisclosed network vulnerability to gain unauthorized access and interrupt critical operations. The firm isolated affected segments, applied emergency containment, and is deploying a patch to restore services.]]></description>
-      <pubDate>Sun, 06 Dec 2026 18:36:49 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>FBI Calls for Automated Defenses vs AI Cyberattacks</title>
-      <link>https://secubuzz.com/news/fbi-calls-for-automated-defenses-vs-ai-cyberattack-cd94780b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-calls-for-automated-defenses-vs-ai-cyberattack-cd94780b</guid>
-      <description><![CDATA[The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide. These AI-powered attacks accelerate cycles, enabling rapid exploitation of vulnerabilities and bypassing manual defenses, raising breach scale. The FBI recommends automated incident response platforms, AI-driven detection, and security orchestration to match attack velocity.]]></description>
-      <pubDate>Sun, 06 Dec 2026 17:23:14 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Monash IVF Breach Exposes Patient Fertility Data</title>
-      <link>https://secubuzz.com/news/monash-ivf-breach-exposes-patient-fertility-data-f617e781</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/monash-ivf-breach-exposes-patient-fertility-data-f617e781</guid>
-      <description><![CDATA[Monash IVF Group suffered a network breach that exposed patient fertility and health treatment data. Attackers accessed confidential records through an unauthorized intrusion, compromising sensitive medical information but no financial data was reported. The company has notified affected patients, engaged forensic investigators, and is applying security hardening measures to prevent recurrence.]]></description>
-      <pubDate>Sun, 06 Dec 2026 15:13:25 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>DoorDash Breach: AI Tools Steal Addresses, Phone Numbers</title>
-      <link>https://secubuzz.com/news/doordash-breach-ai-tools-steal-addresses-phone-num-7cade5dc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doordash-breach-ai-tools-steal-addresses-phone-num-7cade5dc</guid>
-      <description><![CDATA[DoorDash disclosed a breach on 3, 2026, where attackers used AI tools to access phone numbers and addresses. The incident exploited an undisclosed flaw in DoorDash’s data-access controls, enabling unauthorized extraction of personal data. DoorDash shut down affected systems, applied patches, launched an investigation, but has not disclosed impacted user count.]]></description>
-      <pubDate>Sun, 06 Dec 2026 12:56:50 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

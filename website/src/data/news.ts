@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "android-18-beta-adds-nfc-payment-fraud-safeguards-2d2a6e12",
+    "title": "Android 18 Beta Adds NFC Payment Fraud Safeguards",
+    "summary": "Android 18 Beta 1 adds separate NFC permissions for apps that read contactless payment cards and services that emulate them, targeting relay phishing. The change aims to prevent fraudulent transactions at payment terminals and NFC-enabled ATMs by restricting unauthorized card-reading or emulation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/",
+    "publishedAt": "2026-12-07T10:12:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-18-beta-adds-nfc-payment-fraud-safeguards",
+      "article-2d2a6e12",
+      "2d2a6e12",
+      "android-18-beta-adds-nfc-payment-fraud-safeguards-491f84"
+    ]
+  },
+  {
     "slug": "german-police-shut-down-seva-crypto-laundering-ser-13f6ca78",
     "title": "German Police Shut Down SEVA Crypto Laundering Service",
     "summary": "German authorities dismantled the SEVA cryptocurrency laundering service, which served Conti, Rhysida, and other cybercrime groups. The platform, operating since at least 2015, offered money-laundering as a service primarily to Russian-speaking customers and facilitated the movement of over €270 million. Four individuals were arrested, and the seized assets were frozen; law enforcement continues to investigate the broader network.",
@@ -48,6 +66,81 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "parrot-os-7-5-launches-with-updated-metasploit-and-7628441d",
+    "title": "Parrot OS 7.5 Launches with Updated Metasploit and Kernel",
+    "summary": "Parrot Security released Parrot OS 7.5 on December 5, featuring Metasploit 6.5.8, new security utilities, and Linux kernel 7.2.11. The update resolves a package conflict that previously blocked OpenVAS installation on the Echo series, improving tool compatibility. A Hyprland live edition is also included, offering an alternative desktop environment while KDE Plasma remains the default.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/parrot-os-7-5-released/",
+    "publishedAt": "2026-12-07T09:23:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "parrot-os-7-5-launches-with-updated-metasploit-and",
+      "article-7628441d",
+      "7628441d",
+      "parrot-os-7-5-launches-with-updated-metasploit-and-4ca8b5",
+      "parrot-os-7-5-launches-with-updated-metasploit-and-kernel"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-kernel-update-for-rhel-9-4-3ad09fdc",
+    "title": "Red Hat Issues Critical Kernel Update for RHEL 9.4",
+    "summary": "Red Hat released a critical kernel security update for Enterprise Linux 9.4 Update Services for SAP Solutions. The update fixes several high-severity kernel flaws, including privilege escalation and memory corruption, with CVSS scores up to 9.5; no public exploits yet. Customers should apply the patch immediately and verify kernel version; Red Hat recommends disabling vulnerable modules as a temporary mitigation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109149",
+    "publishedAt": "2026-12-07T09:01:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-update-for-rhel-9-4",
+      "article-3ad09fdc",
+      "3ad09fdc",
+      "red-hat-issues-critical-kernel-update-for-rhel-9-4-2ee489"
+    ]
+  },
+  {
+    "slug": "mitel-confirms-active-exploitation-of-micollab-vul-ef146e31",
+    "title": "Mitel Confirms Active Exploitation of MiCollab Vulnerabilities",
+    "summary": "Mitel confirmed that attackers are actively exploiting critical vulnerabilities in its MiCollab and MiVoice Business Solution Virtual Instance products. The flaws enable unauthenticated remote code execution via malformed SIP messages, allowing attackers to take full control; a public PoC confirms the exploit. Mitel released patches; customers must apply them immediately and limit external network exposure.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/mitel-vulnerabilities-actively-exploited/",
+    "publishedAt": "2026-12-07T08:55:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mitel-confirms-active-exploitation-of-micollab-vul",
+      "article-ef146e31",
+      "ef146e31",
+      "mitel-confirms-active-exploitation-of-micollab-vul-4e7569",
+      "mitel-confirms-active-exploitation-of-micollab-vulnerabiliti"
+    ]
+  },
+  {
+    "slug": "kubio-plugin-vulnerability-enables-hidden-admin-ac-89092c82",
+    "title": "Kubio Plugin Vulnerability Enables Hidden Admin Account Creation",
+    "summary": "A vulnerability in the Kubio AI Page Builder plugin allows attackers to create WordPress administrator accounts, including accounts hidden from the dashboard. The flaw is triggered by tampering with the plugin’s notification feed, bypassing changes and enabling account creation without credentials. Site owners should update Kubio to the latest version or disable the notification feed to prevent unauthorized admin access.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/wordpress-plugin-vulnerability-6/",
+    "publishedAt": "2026-12-07T08:55:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kubio-plugin-vulnerability-enables-hidden-admin-ac",
+      "article-89092c82",
+      "89092c82",
+      "kubio-plugin-vulnerability-enables-hidden-admin-ac-42e37a",
+      "kubio-plugin-vulnerability-enables-hidden-admin-account-crea"
+    ]
+  },
+  {
     "slug": "red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f",
     "title": "Red Hat Releases Critical Kernel Patch for RHEL 8.8",
     "summary": "Red Hat issued a critical kernel security update for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and the Telecommunications Update Service. The update addresses kernel vulnerabilities, each assigned a CVSS base score, and is rated Critical by Red Hat Product Security. Security teams should apply the patch immediately; the update is available through RHEL 8.8 update channels.",
@@ -64,6 +157,44 @@ export const news: NewsBrief[] = [
       "fa5d488f",
       "red-hat-releases-critical-kernel-patch-for-rhel-8-2ee489",
       "red-hat-releases-critical-kernel-patch-for-rhel-8-8"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-kernel-rt-update-for-rhel-2ac86237",
+    "title": "Red Hat Issues Critical Kernel-RT Update for RHEL 7",
+    "summary": "Red Hat released a critical kernel-rt security update for Enterprise Linux 7 Extended Lifecycle Support. The patch addresses multiple high-severity kernel-rt flaws, including race conditions and privilege escalation, with CVSS scores up to 9.2; no public exploits reported. Customers should apply the update immediately and verify kernel-rt version; Red Hat recommends disabling vulnerable modules as a temporary mitigation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109148",
+    "publishedAt": "2026-12-07T08:52:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-rt-update-for-rhel",
+      "article-2ac86237",
+      "2ac86237",
+      "red-hat-issues-critical-kernel-rt-update-for-rhel-2ee489",
+      "red-hat-issues-critical-kernel-rt-update-for-rhel-7"
+    ]
+  },
+  {
+    "slug": "openmage-20-19-1-zero-day-enables-web-shell-instal-532f6bbb",
+    "title": "OpenMage 20.19.1 Zero-Day Enables Web Shell Installation",
+    "summary": "A flaw in OpenMage 20.19.1 was exploited to install a web shell, granting attackers remote server access on e-commerce sites. The remote code execution flaw was used in a single documented attack, but the extent of further compromise is unknown. OpenMage maintainers issued an advisory on December 3; administrators should upgrade to the latest patched release to eliminate the flaw.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/openmage-magento-zero-day-flaw/",
+    "publishedAt": "2026-12-07T08:51:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openmage-20-19-1-zero-day-enables-web-shell-instal",
+      "article-532f6bbb",
+      "532f6bbb",
+      "openmage-20-19-1-zero-day-enables-web-shell-instal-690394",
+      "openmage-20-19-1-zero-day-enables-web-shell-installation"
     ]
   },
   {
@@ -101,6 +232,24 @@ export const news: NewsBrief[] = [
       "article-79d68ae9",
       "79d68ae9",
       "weekly-security-topics-overview-3ee986"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-kernel-update-for-rhel-9-8-2d82c3fd",
+    "title": "Red Hat Issues Critical Kernel Update for RHEL 9.8",
+    "summary": "Red Hat released a critical kernel update for RHEL 9.8 EUS, addressing multiple high-severity vulnerabilities in the operating system kernel. The vulnerabilities, which could enable privilege escalation or remote code execution, were rated with a CVSS base score of 9.0 or higher. Administrators should apply the kernel update immediately to mitigate the critical security impact and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109234",
+    "publishedAt": "2026-12-07T07:47:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-kernel-update-for-rhel-9-8",
+      "article-2d82c3fd",
+      "2d82c3fd",
+      "red-hat-issues-critical-kernel-update-for-rhel-9-8-2ee48d"
     ]
   },
   {
@@ -534,6 +683,24 @@ export const news: NewsBrief[] = [
       "4aea3131",
       "rhsa-2026-109212-important-xorg-x11-server-xwaylan-2ee48c",
       "rhsa-2026-109212-important-xorg-x11-server-xwayland-security"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-freerdp-security-update-dbae36b9",
+    "title": "Red Hat Releases Important freerdp Security Update",
+    "summary": "Red Hat issued an important security update for the freerdp remote desktop client on RHEL 9.4 Update Services for SAP Solutions. The update addresses multiple vulnerabilities with CVSS scores indicated in the CVE references, though specific CVE IDs are not listed in the advisory. Red Hat recommends applying the update immediately to mitigate potential remote code execution risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109221",
+    "publishedAt": "2026-12-07T03:34:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-freerdp-security-update",
+      "article-dbae36b9",
+      "dbae36b9",
+      "red-hat-releases-important-freerdp-security-update-2ee48c"
     ]
   },
   {
@@ -1712,9 +1879,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-azure-api-management-vulnerability-cve-2-a8891c94",
-    "title": "Microsoft Azure API Management Vulnerability CVE-2026-139934 Enables Privilege Escalation",
-    "summary": "Microsoft Azure API Management users, including federal agencies, are exposed to a critical flaw (CVE-2026-139934) that permits unauthorized administrative actions. The vulnerability bypasses authentication, allowing attackers to elevate privileges and modify configuration settings across the service. CISA mandates immediate patching by December 7, urging affected organizations to apply Microsoft’s fix and conduct forensic investigations.",
+    "slug": "microsoft-azure-api-management-cve-2026-139934-vul-c318e6e9",
+    "title": "Microsoft Azure API Management CVE-2026-139934 Vulnerability Forces Immediate Patch by CISA",
+    "summary": "Microsoft Azure API Management suffered a critical flaw (CVE-2026-139934) that allows unauthenticated attackers to read or modify API keys, enabling credential theft and potential lateral movement. The vulnerability bypasses authentication, permitting attackers to elevate privileges and alter configuration settings across the service. CISA ordered federal agencies to apply Microsoft’s out-of-band patch immediately and restrict API access, urging forensic investigations.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
@@ -1727,14 +1894,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
+      },
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
       }
     ],
     "aliases": [
-      "microsoft-azure-api-management-vulnerability-cve-2",
-      "article-a8891c94",
-      "a8891c94",
-      "microsoft-azure-api-management-vulnerability-cve-2-71afcc",
-      "microsoft-azure-api-management-vulnerability-cve-2026-139934"
+      "microsoft-azure-api-management-cve-2026-139934-vul",
+      "article-c318e6e9",
+      "c318e6e9",
+      "microsoft-azure-api-management-cve-2026-139934-vul-71afcc",
+      "microsoft-azure-api-management-cve-2026-139934-vulnerability"
     ]
   },
   {
@@ -9327,180 +9498,6 @@ export const news: NewsBrief[] = [
       "article-db55f75f",
       "db55f75f",
       "openai-models-beat-uk-ai-security-institute-test-67b4a6"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-insights-core-bug-fix-for-rhel-10-1e187ec1",
-    "title": "Red Hat Releases Insights-Core Bug Fix for RHEL 10",
-    "summary": "Red Hat released a moderate update for the insights-core component on Red Enterprise Linux 10 to address a bug. The fix resolves an internal flaw that could have permitted unauthorized access to system metrics, though no public exploit or CVE is cited. Administrators should apply the RHSA-2026:106707 update immediately to maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106707",
-    "publishedAt": "2026-12-02T10:40:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-insights-core-bug-fix-for-rhel-10",
-      "article-1e187ec1",
-      "1e187ec1",
-      "red-hat-releases-insights-core-bug-fix-for-rhel-10-2ee342"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106705-important-libreoffice-security-up-ab3d53ee",
-    "title": "RHSA-2026:106705: Important: libreoffice security update",
-    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106705",
-    "publishedAt": "2026-12-02T10:34:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106705-important-libreoffice-security-up",
-      "article-ab3d53ee",
-      "ab3d53ee",
-      "rhsa-2026-106705-important-libreoffice-security-up-2ee342",
-      "rhsa-2026-106705-important-libreoffice-security-update"
-    ]
-  },
-  {
-    "slug": "fbi-warns-of-fake-european-investors-targeting-u-s-5cb2476f",
-    "title": "FBI Warns of Fake European Investors Targeting U.S. Startups to Steal Crypto",
-    "summary": "The FBI warned that scammers impersonate European venture capitalists to target U.S. technology startups through unsolicited emails. Attackers exploit public investment data and conference listings, conduct prolonged negotiations, then steal cryptocurrency or sensitive information before verification. Startups should independently verify investor identities, use secure channels, monitor wallet addresses, filter email, and enable multi-factor authentication.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-    "publishedAt": "2026-12-02T10:16:28.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/fbi-warns-fake-european-investors/"
-      }
-    ],
-    "aliases": [
-      "fbi-warns-of-fake-european-investors-targeting-u-s",
-      "article-5cb2476f",
-      "5cb2476f",
-      "fbi-warns-of-fake-european-investors-targeting-u-s-4ae7ab",
-      "fbi-warns-of-fake-european-investors-targeting-u-s-startups-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106697-important-libfontenc-security-upd-48bf7f7c",
-    "title": "RHSA-2026:106697: Important: libfontenc security update",
-    "summary": "An update for libfontenc is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106697",
-    "publishedAt": "2026-12-02T10:15:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106697-important-libfontenc-security-upd",
-      "article-48bf7f7c",
-      "48bf7f7c",
-      "rhsa-2026-106697-important-libfontenc-security-upd-2ee33f",
-      "rhsa-2026-106697-important-libfontenc-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106696-important-opentelemetry-collector-4d6c3f60",
-    "title": "RHSA-2026:106696: Important: opentelemetry-collector security update",
-    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106696",
-    "publishedAt": "2026-12-02T10:11:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106696-important-opentelemetry-collector",
-      "article-4d6c3f60",
-      "4d6c3f60",
-      "rhsa-2026-106696-important-opentelemetry-collector-2ee33f",
-      "rhsa-2026-106696-important-opentelemetry-collector-security-"
-    ]
-  },
-  {
-    "slug": "us-startups-lured-by-fake-european-vcs-lose-crypto-fc753cd0",
-    "title": "US startups lured by fake European VCs, lose crypto",
-    "summary": "Criminals posing as European venture capitalists target U.S. tech startups, luring them into months-long investment negotiations. The scheme culminates in the theft of cryptocurrency after signing nondisclosure agreements and other contractual documents. Startups should verify identities through independent channels, avoid sharing wallet details before due diligence, and employ email authentication protocols.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/",
-    "publishedAt": "2026-12-02T09:56:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "us-startups-lured-by-fake-european-vcs-lose-crypto",
-      "article-fc753cd0",
-      "fc753cd0",
-      "us-startups-lured-by-fake-european-vcs-lose-crypto-7fc355"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106695-important-opentelemetry-collector-0291a560",
-    "title": "RHSA-2026:106695: Important: opentelemetry-collector security update",
-    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106695",
-    "publishedAt": "2026-12-02T09:53:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106695-important-opentelemetry-collector",
-      "article-0291a560",
-      "0291a560",
-      "rhsa-2026-106695-important-opentelemetry-collector-2ee33f",
-      "rhsa-2026-106695-important-opentelemetry-collector-security-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106693-important-opentelemetry-collector-d0a66068",
-    "title": "RHSA-2026:106693: Important: opentelemetry-collector security update",
-    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106693",
-    "publishedAt": "2026-12-02T09:51:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106693-important-opentelemetry-collector",
-      "article-d0a66068",
-      "d0a66068",
-      "rhsa-2026-106693-important-opentelemetry-collector-2ee33f",
-      "rhsa-2026-106693-important-opentelemetry-collector-security-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106692-important-opentelemetry-collector-45d2fba0",
-    "title": "RHSA-2026:106692: Important: opentelemetry-collector security update",
-    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106692",
-    "publishedAt": "2026-12-02T09:50:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106692-important-opentelemetry-collector",
-      "article-45d2fba0",
-      "45d2fba0",
-      "rhsa-2026-106692-important-opentelemetry-collector-2ee33f",
-      "rhsa-2026-106692-important-opentelemetry-collector-security-"
     ]
   }
 ];
