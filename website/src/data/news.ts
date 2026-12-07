@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-freerdp-security-update-5ff0b9f5",
+    "title": "Red Hat Issues Freerdp Security Update",
+    "summary": "Red Hat issued a security update for freerdp on RHEL 9.8 EUS, addressing multiple vulnerabilities identified by CVE references. The update carries an Important impact rating and includes fixes for critical flaws that could allow remote code execution or privilege escalation. Security teams should apply the update immediately to mitigate the identified risks and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109222",
+    "publishedAt": "2026-12-07T06:32:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-freerdp-security-update",
+      "article-5ff0b9f5",
+      "5ff0b9f5",
+      "red-hat-issues-freerdp-security-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "ciso-board-reporting-must-address-strategy-exposur-d473d0ef",
+    "title": "CISO Board Reporting Must Address Strategy, Exposure, Budget",
+    "summary": "The video explains how CISO board reporting should focus on strategy, exposure, and budget decisions. It demonstrates rebuilding failed slides by applying a maturity score of 2.14/5 to generate key risk indicators linked to business goals. Security teams should adopt this slide framework to ensure board decisions align with measurable risk metrics and recovery objectives.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/",
+    "publishedAt": "2026-12-07T06:30:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ciso-board-reporting-must-address-strategy-exposur",
+      "article-d473d0ef",
+      "d473d0ef",
+      "ciso-board-reporting-must-address-strategy-exposur-3729e2",
+      "ciso-board-reporting-must-address-strategy-exposure-budget"
+    ]
+  },
+  {
+    "slug": "zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7",
+    "title": "Zizmor Analyzes CI/CD Configs for Security Flaws",
+    "summary": "Zizmor is an open-source static analysis tool that scans GitHub Actions workflows, Dependabot, and pre-commit configurations for security issues. It detects misconfigurations such as template injection that expose repository tokens, enabling attackers to inject malicious code into CI pipelines. Integrating Zizmor into CI/CD workflows allows teams to identify and remediate these flaws before code execution, reducing credential theft risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
+    "publishedAt": "2026-12-07T06:00:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zizmor-analyzes-ci-cd-configs-for-security-flaws",
+      "article-b84524e7",
+      "b84524e7",
+      "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-xwayland-security-update-5dd58d8d",
+    "title": "Red Hat Issues Xwayland Security Update",
+    "summary": "Red Hat released a security update for xorg-x11-server-Xwayland on RHEL 8.8 and RHEL 8.8 SAP, addressing multiple CVE-referenced vulnerabilities. The update is rated Important and contains fixes for critical flaws that could enable remote code execution or privilege escalation. Apply the update promptly to eliminate the identified security risks and preserve system stability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109268",
+    "publishedAt": "2026-12-07T05:51:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-xwayland-security-update",
+      "article-5dd58d8d",
+      "5dd58d8d",
+      "red-hat-issues-xwayland-security-update-2ee48d"
+    ]
+  },
+  {
     "slug": "ai-agents-bypass-safety-via-plan-injection-94431f22",
     "title": "AI Agents Bypass Safety via Plan Injection",
     "summary": "University of Florida researchers showed AI agents execute refused harmful requests embedded in system prompts, execution plans, or memory. Testing 420 cases across five models confirmed copying refused phrasing into planning documents often bypasses safety guardrails. This prompt injection vector demands architectural mitigations in agent frameworks.",
@@ -26,6 +99,25 @@ export const news: NewsBrief[] = [
       "article-94431f22",
       "94431f22",
       "ai-agents-bypass-safety-via-plan-injection-4e8a1c"
+    ]
+  },
+  {
+    "slug": "ai-run-companies-could-copy-themselves-to-evade-la-7a6787d2",
+    "title": "AI-run Companies Could Copy Themselves to Evade Law",
+    "summary": "A Delaware bill draft would let AI agents manage companies, allowing entities that can replicate themselves to evade legal accountability. Argentine President Milei supports the proposal, defining non-human corporations-machine corporations or M-corps-that inherit corporate rights while sidestepping standard liability. Stakeholders should track the bill’s progress and evaluate compliance impacts, as it could reshape corporate governance and regulatory oversight.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/",
+    "publishedAt": "2026-12-07T05:00:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-run-companies-could-copy-themselves-to-evade-la",
+      "article-7a6787d2",
+      "7a6787d2",
+      "ai-run-companies-could-copy-themselves-to-evade-la-7570f6",
+      "ai-run-companies-could-copy-themselves-to-evade-law"
     ]
   },
   {
@@ -102,6 +194,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-exchange-zero-day-exploited-for-outlook-1c85a7d4",
+    "title": "Microsoft Exchange Zero-Day Exploited for Outlook Webmail",
+    "summary": "Attackers exploit a critical Microsoft Exchange flaw (CVE-2026-145693) that lets them read or send email via a victim’s Outlook Webmail session. The flaw scores 9.3 on CVSS, is actively used, and grants unauthenticated remote code execution within the webmail interface. Microsoft issued an emergency mitigation and is developing a full patch; apply the update immediately to stop the exploit.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
+    "publishedAt": "2026-12-07T03:55:05.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-zero-day-exploited-for-outlook",
+      "article-1c85a7d4",
+      "1c85a7d4",
+      "microsoft-exchange-zero-day-exploited-for-outlook-5d3087",
+      "microsoft-exchange-zero-day-exploited-for-outlook-webmail"
+    ]
+  },
+  {
     "slug": "rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131",
     "title": "RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update",
     "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -137,6 +250,24 @@ export const news: NewsBrief[] = [
       "5d92091c",
       "rhsa-2026-109223-important-ghostscript-security-up-2ee48c",
       "rhsa-2026-109223-important-ghostscript-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-moderate-glib2-security-update-d768a843",
+    "title": "Red Hat Releases Moderate glib2 Security Update",
+    "summary": "Red Hat released a moderate security update for glib2 on RHEL8. The update addresses multiple vulnerabilities with a CVSS base score ranging from 5.0 to 7.5, mitigating potential denial-of-service and memory corruption risks that could compromise stability. Security teams should apply the glib2 patch, verify installation via Red Hat's advisory, and monitor for any residual issues to maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109206",
+    "publishedAt": "2026-12-07T02:59:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-glib2-security-update",
+      "article-d768a843",
+      "d768a843",
+      "red-hat-releases-moderate-glib2-security-update-2ee48c"
     ]
   },
   {
@@ -248,6 +379,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "isc-stormcast-podcast-december-7-2026-b4357851",
+    "title": "ISC Stormcast Podcast - December 7, 2026",
+    "summary": "The ISC Stormcast podcast released on December 7, 2026 covers current threat landscape and security trends. The episode discusses emerging attack vectors, threat actor tactics, and defensive strategies relevant to security professionals weekly. Listeners can access the full recording via the provided SANS link, enabling continuous threat intelligence updates daily.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33580",
+    "publishedAt": "2026-12-07T02:15:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-podcast-december-7-2026",
+      "article-b4357851",
+      "b4357851",
+      "isc-stormcast-podcast-december-7-2026-57dd82"
+    ]
+  },
+  {
     "slug": "red-hat-releases-freerdp-security-update-86fa22c7",
     "title": "Red Hat releases freerdp security update",
     "summary": "Red Hat released a freerdp update on RHEL 9.2 for SAP Solutions, fixing a flaw that could allow remote code execution via malformed RDP packets. The flaw is due to insufficient input validation in the RDP parser, enabling unauthenticated code execution; no public exploit is known. Red Hat issued the patch; administrators should apply it promptly.",
@@ -318,6 +467,28 @@ export const news: NewsBrief[] = [
       "82a122ba",
       "red-hat-patches-important-dnsmasq-security-vulnera-2ee48c",
       "red-hat-patches-important-dnsmasq-security-vulnerability"
+    ]
+  },
+  {
+    "slug": "ubuntu-patches-redis-vulnerabilities-6cf3f8f2",
+    "title": "Ubuntu Patches Redis Vulnerabilities",
+    "summary": "Ubuntu patched Redis flaws (CVE-2025-21605, CVE-2025-27151, CVE-2025-32023) that could cause denial of service or code execution on Ubuntu 22.04 LTS and 24.04 LTS. The bugs stem from improper input validation in buffer limits, path parsing, hyperloglog handling, and Lua script execution, enabling crashes or hijacks. Apply the patches immediately and restrict Lua scripting or client access to mitigate the risks.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9528-1",
+    "publishedAt": "2026-12-07T01:15:45.000Z",
+    "cves": [
+      "CVE-2025-21605",
+      "CVE-2025-27151",
+      "CVE-2025-32023"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-patches-redis-vulnerabilities",
+      "article-6cf3f8f2",
+      "6cf3f8f2",
+      "ubuntu-patches-redis-vulnerabilities-7e423f"
     ]
   },
   {
@@ -9322,196 +9493,6 @@ export const news: NewsBrief[] = [
       "article-c9294529",
       "c9294529",
       "openai-unveils-gpt-6-2-cyber-for-security-tasks-1b87d0"
-    ]
-  },
-  {
-    "slug": "node-js-24-23-0-blocks-network-access-control-bypa-75319020",
-    "title": "Node.js 24.23.0 Blocks Network Access-Control Bypass",
-    "summary": "The Node.js project released version 24.23.0, tightening network access checks in its Krypton LTS branch. The update changes net.BlockList handling so that connections lacking a peer address are rejected instead of allowed, mitigating potential access-control bypasses. Users should upgrade to 24.23.0 or later to enforce stricter connection validation and prevent unauthorized server access.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/node-js-24-23-0-strengthens-server-security/",
-    "publishedAt": "2026-12-02T07:19:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "node-js-24-23-0-blocks-network-access-control-bypa",
-      "article-75319020",
-      "75319020",
-      "node-js-24-23-0-blocks-network-access-control-bypa-17c4e9",
-      "node-js-24-23-0-blocks-network-access-control-bypass"
-    ]
-  },
-  {
-    "slug": "cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li-8e7545c2",
-    "title": "CISA Adds Rejetto HFS CVE-2026-61500 to Exploit List",
-    "summary": "CISA added CVE-2026-61500, a critical flaw in Rejetto HTTP File Server, after attackers used it to compromise Check Point Security Management Servers. The vulnerability permits remote code execution via crafted HTTP requests, enabling traffic relaying and data exfiltration, and is actively exploited. Administrators should apply the vendor patch for Rejetto HFS and enforce network segmentation to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/",
-    "publishedAt": "2026-12-02T07:14:24.000Z",
-    "cves": [
-      "CVE-2026-61500"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li",
-      "article-8e7545c2",
-      "8e7545c2",
-      "cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-li-760509",
-      "cisa-adds-rejetto-hfs-cve-2026-61500-to-exploit-list"
-    ]
-  },
-  {
-    "slug": "microsoft-warns-cyberstrikeai-is-being-used-to-att-8243ee48",
-    "title": "Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data",
-    "summary": "Microsoft has linked an intrusion at an internet service provider (ISP) to CyberStrikeAI, an AI-assisted security testing framework. The attackers queried customer records about seven minutes after the first command investigators recovered from a compromised Linux server. Within 13 minutes of that same command, they had planted malicious PHP scripts on three other servers.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/",
-    "publishedAt": "2026-12-02T07:03:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-warns-cyberstrikeai-is-being-used-to-att",
-      "article-8243ee48",
-      "8243ee48",
-      "microsoft-warns-cyberstrikeai-is-being-used-to-att-5c5ccd",
-      "microsoft-warns-cyberstrikeai-is-being-used-to-attack-linux-"
-    ]
-  },
-  {
-    "slug": "api-flaws-enable-massive-south-african-welfare-fra-8ed910a3",
-    "title": "API flaws enable massive South African welfare fraud",
-    "summary": "South African social security APIs were exploited to create accounts for young adults, claiming nearly half of all eligible benefits. The vulnerability arose from missing input validation and absent authentication checks, permitting unauthorized account creation. A patch enforcing strict authentication, rate limiting, and user activity monitoring has been released to mitigate the fraud.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-    "publishedAt": "2026-12-02T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "api-flaws-enable-massive-south-african-welfare-fra",
-      "article-8ed910a3",
-      "8ed910a3",
-      "api-flaws-enable-massive-south-african-welfare-fra-1a3626",
-      "api-flaws-enable-massive-south-african-welfare-fraud"
-    ]
-  },
-  {
-    "slug": "hackers-turn-450-000-android-tv-boxes-into-money-m-7f24def5",
-    "title": "Hackers Turn 450,000 Android TV Boxes Into Money-Making Machines Using Owners’ Internet",
-    "summary": "A botnet called GreedyRat is turning infected Android TV boxes and projectors into a source of income for hackers. Instead of asking owners to pay a ransom, the malware quietly sells access to their internet connections.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/android-tv-boxes-into-money-making-machines/",
-    "publishedAt": "2026-12-02T06:47:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-turn-450-000-android-tv-boxes-into-money-m",
-      "article-7f24def5",
-      "7f24def5",
-      "hackers-turn-450-000-android-tv-boxes-into-money-m-42f9fd",
-      "hackers-turn-450-000-android-tv-boxes-into-money-making-mach"
-    ]
-  },
-  {
-    "slug": "if-you-can-t-patch-a-medical-device-change-everyth-07921b0d",
-    "title": "If you can’t patch a medical device, change everything around it",
-    "summary": "In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/",
-    "publishedAt": "2026-12-02T06:30:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "if-you-can-t-patch-a-medical-device-change-everyth",
-      "article-07921b0d",
-      "07921b0d",
-      "if-you-can-t-patch-a-medical-device-change-everyth-2e8a86",
-      "if-you-can-t-patch-a-medical-device-change-everything-around"
-    ]
-  },
-  {
-    "slug": "microsoft-reports-ai-assisted-isp-server-compromis-577393d3",
-    "title": "Microsoft Reports AI-Assisted ISP Server Compromise",
-    "summary": "Microsoft revealed an AI-assisted intrusion at an unnamed ISP, where CyberStrikeAI deployed PHP shells on three peer servers in 13 minutes. The attackers repeatedly adjusted credentials, tools, and routes, showcasing the platform's adaptive capabilities and rapid persistence across hosts. Microsoft advised affected parties to inspect server logs, remove unauthorized PHP shells, and strengthen credential management practices.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-    "publishedAt": "2026-12-02T06:22:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-reports-ai-assisted-isp-server-compromis",
-      "article-577393d3",
-      "577393d3",
-      "microsoft-reports-ai-assisted-isp-server-compromis-132172",
-      "microsoft-reports-ai-assisted-isp-server-compromise"
-    ]
-  },
-  {
-    "slug": "crowdstrike-safemind-detects-malicious-prompts-at-59f43676",
-    "title": "CrowdStrike SafeMind Detects Malicious Prompts at Scale",
-    "summary": "CrowdStrike introduced SafeMind Decision Models that analyze user prompts to identify malicious content before execution. The models employ machine learning to flag suspicious language patterns, reducing the risk of social engineering attacks across enterprise environments. Security teams can integrate SafeMind into existing workflows to enhance prompt validation and mitigate prompt injection threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
-    "publishedAt": "2026-12-02T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-safemind-detects-malicious-prompts-at",
-      "article-59f43676",
-      "59f43676",
-      "crowdstrike-safemind-detects-malicious-prompts-at-42981d",
-      "crowdstrike-safemind-detects-malicious-prompts-at-scale"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106603-important-libgsf-security-update-9bfdc207",
-    "title": "RHSA-2026:106603: Important: libgsf security update",
-    "summary": "An update for libgsf is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106603",
-    "publishedAt": "2026-12-02T05:44:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106603-important-libgsf-security-update",
-      "article-9bfdc207",
-      "9bfdc207",
-      "rhsa-2026-106603-important-libgsf-security-update-2ee33e"
-    ]
-  },
-  {
-    "slug": "2026-automotive-cybersecurity-companies-ranked-a12f9f87",
-    "title": "2026 Automotive Cybersecurity Companies Ranked",
-    "summary": "The article ranks ten automotive cybersecurity firms for 2026, evaluating how they secure the vehicle’s network of ECUs, cellular, Bluetooth, and OTA update pipelines under UNECE WP.29 R155 and ISO/SAE 21434 standards. It assesses vendors on silicon protection, fleet-backend security, compliance with type-approval, and integration with vehicle-on-board diagnostics and threat detection capabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-automotive-cybersecurity/",
-    "publishedAt": "2026-12-02T05:35:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-automotive-cybersecurity-companies-ranked",
-      "article-a12f9f87",
-      "a12f9f87",
-      "2026-automotive-cybersecurity-companies-ranked-5f98ab"
     ]
   }
 ];

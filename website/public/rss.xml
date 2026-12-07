@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:47:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:44:52 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Freerdp Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-freerdp-security-update-5ff0b9f5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-freerdp-security-update-5ff0b9f5</guid>
+      <description><![CDATA[Red Hat issued a security update for freerdp on RHEL 9.8 EUS, addressing multiple vulnerabilities identified by CVE references. The update carries an Important impact rating and includes fixes for critical flaws that could allow remote code execution or privilege escalation. Security teams should apply the update immediately to mitigate the identified risks and maintain system integrity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 06:32:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109222">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CISO Board Reporting Must Address Strategy, Exposure, Budget</title>
+      <link>https://secubuzz.com/news/ciso-board-reporting-must-address-strategy-exposur-d473d0ef</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ciso-board-reporting-must-address-strategy-exposur-d473d0ef</guid>
+      <description><![CDATA[The video explains how CISO board reporting should focus on strategy, exposure, and budget decisions. It demonstrates rebuilding failed slides by applying a maturity score of 2.14/5 to generate key risk indicators linked to business goals. Security teams should adopt this slide framework to ensure board decisions align with measurable risk metrics and recovery objectives.]]></description>
+      <pubDate>Mon, 07 Dec 2026 06:30:37 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Zizmor Analyzes CI/CD Configs for Security Flaws</title>
+      <link>https://secubuzz.com/news/zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7</guid>
+      <description><![CDATA[Zizmor is an open-source static analysis tool that scans GitHub Actions workflows, Dependabot, and pre-commit configurations for security issues. It detects misconfigurations such as template injection that expose repository tokens, enabling attackers to inject malicious code into CI pipelines. Integrating Zizmor into CI/CD workflows allows teams to identify and remediate these flaws before code execution, reducing credential theft risk.]]></description>
+      <pubDate>Mon, 07 Dec 2026 06:00:06 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Xwayland Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-xwayland-security-update-5dd58d8d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-xwayland-security-update-5dd58d8d</guid>
+      <description><![CDATA[Red Hat released a security update for xorg-x11-server-Xwayland on RHEL 8.8 and RHEL 8.8 SAP, addressing multiple CVE-referenced vulnerabilities. The update is rated Important and contains fixes for critical flaws that could enable remote code execution or privilege escalation. Apply the update promptly to eliminate the identified security risks and preserve system stability.]]></description>
+      <pubDate>Mon, 07 Dec 2026 05:51:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109268">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>AI Agents Bypass Safety via Plan Injection</title>
       <link>https://secubuzz.com/news/ai-agents-bypass-safety-via-plan-injection-94431f22</link>
@@ -15,6 +51,15 @@
       <pubDate>Mon, 07 Dec 2026 05:30:09 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/">Help Net Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI-run Companies Could Copy Themselves to Evade Law</title>
+      <link>https://secubuzz.com/news/ai-run-companies-could-copy-themselves-to-evade-la-7a6787d2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-run-companies-could-copy-themselves-to-evade-la-7a6787d2</guid>
+      <description><![CDATA[A Delaware bill draft would let AI agents manage companies, allowing entities that can replicate themselves to evade legal accountability. Argentine President Milei supports the proposal, defining non-human corporations-machine corporations or M-corps-that inherit corporate rights while sidestepping standard liability. Stakeholders should track the bill’s progress and evaluate compliance impacts, as it could reshape corporate governance and regulatory oversight.]]></description>
+      <pubDate>Mon, 07 Dec 2026 05:00:30 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/">Help Net Security</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update</title>
@@ -53,6 +98,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Microsoft Exchange Zero-Day Exploited for Outlook Webmail</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-zero-day-exploited-for-outlook-1c85a7d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-zero-day-exploited-for-outlook-1c85a7d4</guid>
+      <description><![CDATA[Attackers exploit a critical Microsoft Exchange flaw (CVE-2026-145693) that lets them read or send email via a victim’s Outlook Webmail session. The flaw scores 9.3 on CVSS, is actively used, and grants unauthenticated remote code execution within the webmail interface. Microsoft issued an emergency mitigation and is developing a full patch; apply the update immediately to stop the exploit.]]></description>
+      <pubDate>Mon, 07 Dec 2026 03:55:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/exchange-server-0-day-exploited/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131</guid>
@@ -68,6 +122,15 @@
       <description><![CDATA[An update for ghostscript is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Mon, 07 Dec 2026 03:20:43 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109223">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Moderate glib2 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-moderate-glib2-security-update-d768a843</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-glib2-security-update-d768a843</guid>
+      <description><![CDATA[Red Hat released a moderate security update for glib2 on RHEL8. The update addresses multiple vulnerabilities with a CVSS base score ranging from 5.0 to 7.5, mitigating potential denial-of-service and memory corruption risks that could compromise stability. Security teams should apply the glib2 patch, verify installation via Red Hat's advisory, and monitor for any residual issues to maintain system integrity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:59:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109206">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -125,6 +188,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>ISC Stormcast Podcast - December 7, 2026</title>
+      <link>https://secubuzz.com/news/isc-stormcast-podcast-december-7-2026-b4357851</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-december-7-2026-b4357851</guid>
+      <description><![CDATA[The ISC Stormcast podcast released on December 7, 2026 covers current threat landscape and security trends. The episode discusses emerging attack vectors, threat actor tactics, and defensive strategies relevant to security professionals weekly. Listeners can access the full recording via the provided SANS link, enabling continuous threat intelligence updates daily.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:15:11 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33580">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat releases freerdp security update</title>
       <link>https://secubuzz.com/news/red-hat-releases-freerdp-security-update-86fa22c7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-freerdp-security-update-86fa22c7</guid>
@@ -159,6 +231,15 @@
       <pubDate>Mon, 07 Dec 2026 01:17:24 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109201">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubuntu Patches Redis Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-patches-redis-vulnerabilities-6cf3f8f2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-patches-redis-vulnerabilities-6cf3f8f2</guid>
+      <description><![CDATA[Ubuntu patched Redis flaws (CVE-2025-21605, CVE-2025-27151, CVE-2025-32023) that could cause denial of service or code execution on Ubuntu 22.04 LTS and 24.04 LTS. The bugs stem from improper input validation in buffer limits, path parsing, hyperloglog handling, and Lua script execution, enabling crashes or hijacks. Apply the patches immediately and restrict Lua scripting or client access to mitigate the risks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 01:15:45 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9528-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>ParrotOS 7.5 Releases Updated Security Tool Stack</title>
@@ -374,87 +455,6 @@
       <description><![CDATA[Red Hat issued a critical kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing multiple kernel flaws. The vulnerabilities could enable privilege escalation or denial of service; Red Hat Product Security rated the impact as Critical, with CVSS base scores for each CVE. Apply the RHSA-2026:109179 update immediately and consult the CVE references for patch details.]]></description>
       <pubDate>Sun, 06 Dec 2026 03:30:09 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109179">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel-RT Update for RHEL 9.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-rt-update-for-rhel-a8c0d9cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-rt-update-for-rhel-a8c0d9cc</guid>
-      <description><![CDATA[Red Hat released a critical kernel-rt security update for RHEL 9.2 Update Services for SAP Solutions, addressing kernel-rt vulnerabilities. The flaws could allow privilege escalation or denial of service; the update is rated Critical by Red Hat Product Security, with CVSS base scores per CVE. Install RHSA-2026:109178 immediately and review the CVE references for detailed patch information.]]></description>
-      <pubDate>Sun, 06 Dec 2026 03:01:09 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109178">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Woolworths Breach Exposes 14 Million Customer Records</title>
-      <link>https://secubuzz.com/news/woolworths-breach-exposes-14-million-customer-reco-7e8fd265</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-breach-exposes-14-million-customer-reco-7e8fd265</guid>
-      <description><![CDATA[Woolworths Group confirmed that attackers accessed a database containing about 14 million Australian customer and Everyday Rewards member records. The breach exposed personal data, including contact details and loyalty information, potentially enabling credential theft or phishing campaigns. Woolworths notified customers via email and is investigating the incident while advising affected users to monitor accounts for suspicious activity.]]></description>
-      <pubDate>Sun, 06 Dec 2026 02:34:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/woolworths-data-breach-2/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Google Fixes 215 Android Flaws in November 2026 Bulletin</title>
-      <link>https://secubuzz.com/news/google-fixes-215-android-flaws-in-november-2026-bu-5b974df7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-fixes-215-android-flaws-in-november-2026-bu-5b974df7</guid>
-      <description><![CDATA[Google released the November 2026 Android Security Bulletin, addressing 215 vulnerabilities across core Android Framework, System, and vendor components. The bulletin details 23 Critical flaws, including CVE-2026-58868, CVE-2026-58876, CVE-2026-58936, CVE-2026-55275, and CVE-2026-55283, which enable remote code execution or elevation of privilege. Devices must install the 2026-11-05 security patch level or vendor firmware updates to fully remediate the disclosed flaws.]]></description>
-      <pubDate>Sat, 05 Dec 2026 23:48:01 GMT</pubDate>
-      <source url="https://source.android.com/docs/security/bulletin/2026/2026-11-01">Android Security Bulletin</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Mixpanel Reports Unauthorized Access Breach</title>
-      <link>https://secubuzz.com/news/mixpanel-reports-unauthorized-access-breach-67e65e9d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mixpanel-reports-unauthorized-access-breach-67e65e9d</guid>
-      <description><![CDATA[Mixpanel disclosed a breach after threat actors exploited a third-party software vulnerability to gain unauthorized access to its systems. The vulnerability allowed attackers to bypass authentication controls, potentially exposing customer data and analytics configurations, though no exfiltration was confirmed. Mixpanel recommends customers review access logs, apply vendor patches for the affected third-party component, and enforce stricter authentication policies.]]></description>
-      <pubDate>Sat, 05 Dec 2026 20:33:30 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic Identify Critical Cryptographic Weaknesses Threatening TLS Security</title>
-      <link>https://secubuzz.com/news/openai-and-anthropic-identify-critical-cryptograph-2a0bb9f4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openai-and-anthropic-identify-critical-cryptograph-2a0bb9f4</guid>
-      <description><![CDATA[OpenAI and Anthropic researchers discovered critical mathematical weaknesses in core internet cryptographic algorithms during AI model testing, potentially undermining TLS security. These inherent flaws could allow adversaries to compromise secure communications if weaponized, though no active exploitation has been observed. Affected vendors are evaluating the findings and preparing mitigation guidance, with potential patches forthcoming to address the vulnerabilities.]]></description>
-      <pubDate>Sat, 05 Dec 2026 19:29:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>UK Spy Chief Warns of AI Catastrophic Risks</title>
-      <link>https://secubuzz.com/news/uk-spy-chief-warns-of-ai-catastrophic-risks-af6aad66</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-spy-chief-warns-of-ai-catastrophic-risks-af6aad66</guid>
-      <description><![CDATA[The UK’s chief of intelligence warned that artificial intelligence poses catastrophic risks and could disrupt cyber operations worldwide. She urged developers to keep human oversight in AI labs and to open technologies for rigorous testing before deployment. The statement serves as a call for policy makers to enforce safeguards and for security teams to prepare for potential AI-driven threats.]]></description>
-      <pubDate>Sat, 05 Dec 2026 18:48:22 GMT</pubDate>
-      <source url="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Security Update for RHEL 10.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-be801080</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-10-be801080</guid>
-      <description><![CDATA[Red Hat released a kernel security update for RHEL 10.2 Extended Update Support, fixing critical vulnerabilities that could enable privilege escalation or remote code execution. The advisory cites CVE links with CVSS scores above 8.0, indicating high-severity memory corruption in the kernel. Apply the patch from the official repository immediately and verify package integrity before installation.]]></description>
-      <pubDate>Sat, 05 Dec 2026 17:29:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109165">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FBI Alerts on AI-Driven Attacks Targeting Government</title>
-      <link>https://secubuzz.com/news/fbi-alerts-on-ai-driven-attacks-targeting-governme-32fe7c51</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-alerts-on-ai-driven-attacks-targeting-governme-32fe7c51</guid>
-      <description><![CDATA[Hackers employ autonomous AI frameworks to infiltrate government, law enforcement, and critical infrastructure systems worldwide. The AI tools automate reconnaissance, exploitation, and data exfiltration steps, yet remain under human control, enabling persistent, scalable attacks. Security teams should enhance AI-behavior monitoring, enforce strict access controls, and adopt threat-intel sharing to detect and mitigate these autonomous campaigns.]]></description>
-      <pubDate>Sat, 05 Dec 2026 17:28:53 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical Kernel Update for RHEL 10.0</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-1-26fdb422</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-update-for-rhel-1-26fdb422</guid>
-      <description><![CDATA[Red Hat issued a critical kernel update for RHEL 10.0, addressing multiple high-severity vulnerabilities that could enable privilege escalation or remote code execution. The patch fixes several CVEs with CVSS scores above 8.0, eliminating memory corruption flaws that could compromise system integrity. Administrators should apply the update immediately from the official repository and verify package integrity to maintain security.]]></description>
-      <pubDate>Sat, 05 Dec 2026 17:18:00 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109164">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
