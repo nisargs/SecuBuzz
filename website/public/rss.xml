@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:57:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:44:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>German Police Shut Down SEVA Crypto Laundering Service</title>
+      <link>https://secubuzz.com/news/german-police-shut-down-seva-crypto-laundering-ser-13f6ca78</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/german-police-shut-down-seva-crypto-laundering-ser-13f6ca78</guid>
+      <description><![CDATA[German authorities dismantled the SEVA cryptocurrency laundering service, which served Conti, Rhysida, and other cybercrime groups. The platform, operating since at least 2015, offered money-laundering as a service primarily to Russian-speaking customers and facilitated the movement of over €270 million. Four individuals were arrested, and the seized assets were frozen; law enforcement continues to investigate the broader network.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:38:55 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>OpenAI, Anthropic Find Flaws in P-256 Cryptography</title>
+      <link>https://secubuzz.com/news/openai-anthropic-find-flaws-in-p-256-cryptography-c9640f65</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openai-anthropic-find-flaws-in-p-256-cryptography-c9640f65</guid>
+      <description><![CDATA[OpenAI and Anthropic models detected mathematical flaws in the P-256 elliptic-curve algorithm as browsers plan to phase it out. The vulnerabilities stem from weaknesses in the curve’s underlying math, potentially weakening key exchange and digital signature security. No public exploits are known; developers should monitor browser updates and consider alternative curves for cryptographic operations.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:35:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Critical Kernel Patch for RHEL 8.8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f</guid>
+      <description><![CDATA[Red Hat issued a critical kernel security update for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and the Telecommunications Update Service. The update addresses kernel vulnerabilities, each assigned a CVSS base score, and is rated Critical by Red Hat Product Security. Security teams should apply the patch immediately; the update is available through RHEL 8.8 update channels.]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:54:39 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109150">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Patchwork Targets 123 Organizations with BADNEWS Backdoor</title>
       <link>https://secubuzz.com/news/patchwork-targets-123-organizations-with-badnews-b-43f8a92b</link>
@@ -23,6 +50,15 @@
       <description><![CDATA[Malwarebytes Labs released a weekly roundup covering security developments from November 30 to December 6, 2026. The report summarizes emerging threats, vulnerability disclosures, and defensive best practices observed during that period. Readers can use the overview to stay informed about recent cybersecurity trends.]]></description>
       <pubDate>Mon, 07 Dec 2026 08:01:00 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Top 5G Security Solutions Ranked for 2026</title>
+      <link>https://secubuzz.com/news/top-5g-security-solutions-ranked-for-2026-07a107c7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-5g-security-solutions-ranked-for-2026-07a107c7</guid>
+      <description><![CDATA[The article ranks the leading 5G security solutions for 2026, emphasizing the expanded attack surface of software-defined, cloud-native networks. It covers protection across the signaling core, radio access network, network slices, and private-5G deployments in factories and ports. Readers should evaluate vendors based on performance, integration ease, and compliance with evolving 5G security standards.]]></description>
+      <pubDate>Mon, 07 Dec 2026 07:35:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-5g-security-solutions/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -420,42 +456,6 @@
       <pubDate>Sun, 06 Dec 2026 12:56:50 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/">Cyber Security News</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Chromium Integer Overflow CVE-2026-91728</title>
-      <link>https://secubuzz.com/news/chromium-integer-overflow-cve-2026-91728-b954a998</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-integer-overflow-cve-2026-91728-b954a998</guid>
-      <description><![CDATA[Chromium disclosed an integer overflow flaw, CVE-2026-91728, that can corrupt memory during URL parsing. The vulnerability arises from unchecked arithmetic in the URL parser, potentially enabling local privilege escalation if exploited by a malicious web page. Chromium recommends updating to the latest stable release and disabling unsafe features to mitigate the risk.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:31:54 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chromium V8 Use-After-Free CVE-2026-87625</title>
-      <link>https://secubuzz.com/news/chromium-v8-use-after-free-cve-2026-87625-eacf5d85</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-v8-use-after-free-cve-2026-87625-eacf5d85</guid>
-      <description><![CDATA[A use-after-free flaw in Chromium’s V8 JavaScript engine allows memory corruption when executing malformed scripts. The vulnerability, identified as CVE-2026-87625, could enable remote code execution if an attacker supplies crafted input, but no public exploit has been reported. Microsoft recommends applying the latest Chromium update, which includes a bounds-check patch that eliminates the use-after-free path.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:28:06 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chromium V8 Type Confusion CVE-2026-87612</title>
-      <link>https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87612-49bd1f11</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-v8-type-confusion-cve-2026-87612-49bd1f11</guid>
-      <description><![CDATA[Chromium’s V8 engine contains a type-confusion bug that misinterprets object types during script evaluation. CVE-2026-87612 could allow attackers to trigger memory corruption and potentially execute arbitrary code, though no active exploitation has been observed. The patch adds type-validation checks that prevent the confusion, and users should update to the latest Chromium release.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:28:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chromium Race Condition in V8 Engine</title>
-      <link>https://secubuzz.com/news/chromium-race-condition-in-v8-engine-eb65d995</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromium-race-condition-in-v8-engine-eb65d995</guid>
-      <description><![CDATA[A race condition in Chromium’s V8 engine, CVE-2026-87601, permits concurrent threads to corrupt internal state. The flaw stems from unsynchronized access to shared data during script parsing, enabling memory corruption and potential arbitrary code execution. Microsoft and Chromium have issued patches in Chrome 120; users should update immediately to mitigate the issue.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:27:55 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601">Microsoft MSRC</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

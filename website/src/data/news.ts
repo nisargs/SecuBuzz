@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "german-police-shut-down-seva-crypto-laundering-ser-13f6ca78",
+    "title": "German Police Shut Down SEVA Crypto Laundering Service",
+    "summary": "German authorities dismantled the SEVA cryptocurrency laundering service, which served Conti, Rhysida, and other cybercrime groups. The platform, operating since at least 2015, offered money-laundering as a service primarily to Russian-speaking customers and facilitated the movement of over €270 million. Four individuals were arrested, and the seized assets were frozen; law enforcement continues to investigate the broader network.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/",
+    "publishedAt": "2026-12-07T09:38:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "german-police-shut-down-seva-crypto-laundering-ser",
+      "article-13f6ca78",
+      "13f6ca78",
+      "german-police-shut-down-seva-crypto-laundering-ser-5c08de",
+      "german-police-shut-down-seva-crypto-laundering-service"
+    ]
+  },
+  {
+    "slug": "openai-anthropic-find-flaws-in-p-256-cryptography-c9640f65",
+    "title": "OpenAI, Anthropic Find Flaws in P-256 Cryptography",
+    "summary": "OpenAI and Anthropic models detected mathematical flaws in the P-256 elliptic-curve algorithm as browsers plan to phase it out. The vulnerabilities stem from weaknesses in the curve’s underlying math, potentially weakening key exchange and digital signature security. No public exploits are known; developers should monitor browser updates and consider alternative curves for cryptographic operations.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+    "publishedAt": "2026-12-07T09:35:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openai-anthropic-find-flaws-in-p-256-cryptography",
+      "article-c9640f65",
+      "c9640f65",
+      "openai-anthropic-find-flaws-in-p-256-cryptography-17e717"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f",
+    "title": "Red Hat Releases Critical Kernel Patch for RHEL 8.8",
+    "summary": "Red Hat issued a critical kernel security update for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and the Telecommunications Update Service. The update addresses kernel vulnerabilities, each assigned a CVSS base score, and is rated Critical by Red Hat Product Security. Security teams should apply the patch immediately; the update is available through RHEL 8.8 update channels.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109150",
+    "publishedAt": "2026-12-07T08:54:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-patch-for-rhel-8",
+      "article-fa5d488f",
+      "fa5d488f",
+      "red-hat-releases-critical-kernel-patch-for-rhel-8-2ee489",
+      "red-hat-releases-critical-kernel-patch-for-rhel-8-8"
+    ]
+  },
+  {
     "slug": "patchwork-targets-123-organizations-with-badnews-b-43f8a92b",
     "title": "Patchwork Targets 123 Organizations with BADNEWS Backdoor",
     "summary": "Patchwork, an India-based threat actor, spear-phished 123 organizations in Pakistan, China, and Sri Lanka, installing the BADNEWS backdoor. The backdoor grants persistent remote access, enabling credential theft and data exfiltration from government and telecom targets, though no public exploit is known. Defenders should block BADNEWS indicators, enforce MFA, monitor outbound traffic, and apply vendor security patches to mitigate the threat.",
@@ -45,6 +101,24 @@ export const news: NewsBrief[] = [
       "article-79d68ae9",
       "79d68ae9",
       "weekly-security-topics-overview-3ee986"
+    ]
+  },
+  {
+    "slug": "top-5g-security-solutions-ranked-for-2026-07a107c7",
+    "title": "Top 5G Security Solutions Ranked for 2026",
+    "summary": "The article ranks the leading 5G security solutions for 2026, emphasizing the expanded attack surface of software-defined, cloud-native networks. It covers protection across the signaling core, radio access network, network slices, and private-5G deployments in factories and ports. Readers should evaluate vendors based on performance, integration ease, and compliance with evolving 5G security standards.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-5g-security-solutions/",
+    "publishedAt": "2026-12-07T07:35:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-5g-security-solutions-ranked-for-2026",
+      "article-07a107c7",
+      "07a107c7",
+      "top-5g-security-solutions-ranked-for-2026-1ad4cd"
     ]
   },
   {
@@ -9427,81 +9501,6 @@ export const news: NewsBrief[] = [
       "45d2fba0",
       "rhsa-2026-106692-important-opentelemetry-collector-2ee33f",
       "rhsa-2026-106692-important-opentelemetry-collector-security-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106691-important-opentelemetry-collector-228c5a30",
-    "title": "RHSA-2026:106691: Important: opentelemetry-collector security update",
-    "summary": "An update for opentelemetry-collector is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106691",
-    "publishedAt": "2026-12-02T09:50:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106691-important-opentelemetry-collector",
-      "article-228c5a30",
-      "228c5a30",
-      "rhsa-2026-106691-important-opentelemetry-collector-2ee33f",
-      "rhsa-2026-106691-important-opentelemetry-collector-security-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106694-important-gstreamer1-plugins-base-2d06306b",
-    "title": "RHSA-2026:106694: Important: gstreamer1-plugins-base security update",
-    "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106694",
-    "publishedAt": "2026-12-02T09:45:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106694-important-gstreamer1-plugins-base",
-      "article-2d06306b",
-      "2d06306b",
-      "rhsa-2026-106694-important-gstreamer1-plugins-base-2ee33f",
-      "rhsa-2026-106694-important-gstreamer1-plugins-base-security-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106699-moderate-clevis-security-update-3605c643",
-    "title": "RHSA-2026:106699: Moderate: clevis security update",
-    "summary": "An update for clevis is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106699",
-    "publishedAt": "2026-12-02T09:30:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106699-moderate-clevis-security-update",
-      "article-3605c643",
-      "3605c643",
-      "rhsa-2026-106699-moderate-clevis-security-update-2ee33f"
-    ]
-  },
-  {
-    "slug": "google-allows-history-retention-while-opting-out-o-642491a3",
-    "title": "Google allows history retention while opting out of AI training",
-    "summary": "Google announced a new setting that permits users to keep their search history while opting out of AI training data usage. The change addresses privacy concerns by separating search history retention from the data used to train machine-learning models. Users can enable the setting in account preferences, and Google will continue to collect anonymized data for other services.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training",
-    "publishedAt": "2026-12-02T09:30:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-allows-history-retention-while-opting-out-o",
-      "article-642491a3",
-      "642491a3",
-      "google-allows-history-retention-while-opting-out-o-5cb6fb",
-      "google-allows-history-retention-while-opting-out-of-ai-train"
     ]
   }
 ];
