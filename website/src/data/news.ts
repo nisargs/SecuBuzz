@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nexcol-export-system-breach-exposes-125-000-files-996a361a",
+    "title": "Nexcol Export System Breach Exposes 125,000 Files",
+    "summary": "A cyberattack on Canada’s Nexcol export system exposed 125,000 files and affected about 4,600 entities. The breach likely involved credential compromise or unauthorized access, though the exploitation vector was not disclosed, raising concerns over sensitive military export data. Security teams should audit access controls, enforce MFA, and monitor for anomalous activity on Nexcol and related systems.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Check Point Research",
+    "sourceUrl": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/",
+    "publishedAt": "2026-12-07T15:08:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nexcol-export-system-breach-exposes-125-000-files",
+      "article-996a361a",
+      "996a361a",
+      "nexcol-export-system-breach-exposes-125-000-files-3c1779"
+    ]
+  },
+  {
+    "slug": "doordash-hack-exposes-274-million-email-addresses-f9d9e28f",
+    "title": "DoorDash Hack Exposes 274 Million Email Addresses",
+    "summary": "A DoorDash hack allegedly exposed 274 million unique email addresses, as reported by Have I Been Pwned. The breach involved credential data, potentially enabling phishing or credential stuffing attacks, though no confirmation of active exploitation was reported. Security teams should verify compromised accounts, enforce multi-factor authentication, and monitor for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "publishedAt": "2026-12-07T14:51:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doordash-hack-exposes-274-million-email-addresses",
+      "article-f9d9e28f",
+      "f9d9e28f",
+      "doordash-hack-exposes-274-million-email-addresses-6ed491"
+    ]
+  },
+  {
     "slug": "microsoft-exchange-owa-zero-day-cve-2026-145693-un-59bd475f",
     "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Unpatched",
     "summary": "Microsoft Exchange Server on-premises installations are affected by the critical zero-day CVE-2026-145693 in Outlook Web Access. An unauthenticated cross-site scripting flaw lets attackers execute arbitrary JavaScript when users open malicious emails, enabling remote code execution. Microsoft has not released a patch, so administrators must apply interim mitigations and monitor for the official fix.",
@@ -93,6 +129,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "saviynt-launches-ai-agent-identity-authority-af8f532c",
+    "title": "Saviynt Launches AI Agent Identity Authority",
+    "summary": "Saviynt announced the general availability of Agent Identity Authority, an IDP designed for AI agents and non-human identities, within its Zuma platform. The solution establishes verifiable identities for AI agents, links their actions to authorizing humans or systems, and preserves delegated authority across agents. Organizations should integrate Agent Identity Authority to enforce authentication, authorization, and audit trails for AI-driven processes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+    "publishedAt": "2026-12-07T14:27:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "saviynt-launches-ai-agent-identity-authority",
+      "article-af8f532c",
+      "af8f532c",
+      "saviynt-launches-ai-agent-identity-authority-503501"
+    ]
+  },
+  {
     "slug": "banks-leak-hashed-ssns-to-reddit-and-x-0de004e4",
     "title": "Banks Leak Hashed SSNs to Reddit and X",
     "summary": "Eight banks and credit unions inadvertently transmitted hashed Social Security numbers from unfinished forms to Reddit and X platforms. The incident exposes potential privacy risks, as hashed SSNs can be vulnerable to de-hashing attacks or used for identity fraud. Financial institutions should audit data handling practices, enforce strict access controls, and notify affected customers to mitigate potential misuse.",
@@ -127,6 +181,25 @@ export const news: NewsBrief[] = [
       "c4797e78",
       "netwrix-1secure-expands-to-track-ai-agent-identiti-32875a",
       "netwrix-1secure-expands-to-track-ai-agent-identities"
+    ]
+  },
+  {
+    "slug": "panorays-research-94-of-enterprises-still-have-ven-ec850dd4",
+    "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
+    "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote code execution vulnerabilities affecting the widely used PHP programming language.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
+    "publishedAt": "2026-12-07T14:12:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "panorays-research-94-of-enterprises-still-have-ven",
+      "article-ec850dd4",
+      "ec850dd4",
+      "panorays-research-94-of-enterprises-still-have-ven-c4c455",
+      "panorays-research-94-of-enterprises-still-have-vendors-expos"
     ]
   },
   {
@@ -167,6 +240,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "telegram-voice-message-flaw-lets-attackers-hack-de-492c3e29",
+    "title": "Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap",
+    "summary": "Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build released before the fix, on iOS, Android, and desktop.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/telegram-voice-message-flaw/",
+    "publishedAt": "2026-12-07T13:22:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "telegram-voice-message-flaw-lets-attackers-hack-de",
+      "article-492c3e29",
+      "492c3e29",
+      "telegram-voice-message-flaw-lets-attackers-hack-de-69a826",
+      "telegram-voice-message-flaw-lets-attackers-hack-devices-with"
+    ]
+  },
+  {
     "slug": "snowsoul-ransomware-erases-originals-hinders-recov-165adf21",
     "title": "SnowSoul Ransomware Erases Originals, Hinders Recovery",
     "summary": "SnowSoul ransomware can delete original files before confirming that encrypted copies are usable, potentially rendering data unrecoverable. Some variants overwrite file contents before storing decryption keys, while others accept incomplete replacements and still erase originals, complicating recovery efforts. Security teams should back up critical data, avoid using SnowSoul, and employ file-integrity monitoring to detect and mitigate such destructive ransomware.",
@@ -201,6 +293,25 @@ export const news: NewsBrief[] = [
       "article-5d80e773",
       "5d80e773",
       "google-adds-token-misuse-detector-for-ai-costs-3735d0"
+    ]
+  },
+  {
+    "slug": "ubuntu-updates-mysql-to-address-multiple-vulnerabi-87b9571c",
+    "title": "Ubuntu Updates MySQL to Address Multiple Vulnerabilities",
+    "summary": "Ubuntu updated MySQL to 8.4.13.1 and 9.7.4.1 to fix multiple security issues. The patches address unspecified vulnerabilities, likely involving authentication or privilege escalation, but no CVE IDs or public exploits were disclosed. Users should upgrade to the latest MySQL packages and review release notes for compatibility changes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9532-1",
+    "publishedAt": "2026-12-07T13:04:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-updates-mysql-to-address-multiple-vulnerabi",
+      "article-87b9571c",
+      "87b9571c",
+      "ubuntu-updates-mysql-to-address-multiple-vulnerabi-7e41e1",
+      "ubuntu-updates-mysql-to-address-multiple-vulnerabilities"
     ]
   },
   {
@@ -312,22 +423,33 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "teamviewer-issues-patch-for-remote-code-execution-c5225746",
-    "title": "TeamViewer Issues Patch for Remote Code Execution Chain",
-    "summary": "TeamViewer warned customers that a chain of vulnerabilities in its remote-access software can enable remote code execution on unpatched installations. The flaw chain bypasses authentication, allowing attackers to run arbitrary code; no public exploit is confirmed but the risk is maximum severity. TeamViewer released a patch covering all affected components; administrators should apply it immediately and remove older versions.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
+    "slug": "teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741",
+    "title": "TeamViewer Issues Patch for Critical CVE-2026-125690 Remote Code Execution Vulnerability",
+    "summary": "TeamViewer released a patch on December 7, 2026, addressing CVE-2026-125690, a critical remote code execution flaw that bypasses authentication on all supported platforms. The vulnerability could allow attackers to run arbitrary code on affected devices without logging in, posing a severe security risk. Administrators are urged to update immediately and remove older versions.",
+    "category": "CVE",
+    "severity": "CRITICAL",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
     "publishedAt": "2026-12-07T12:21:42.000Z",
-    "cves": [],
-    "additionalSources": [],
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+      },
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/teamviewer-remote-code-execution/"
+      }
+    ],
     "aliases": [
-      "teamviewer-issues-patch-for-remote-code-execution",
-      "article-c5225746",
-      "c5225746",
-      "teamviewer-issues-patch-for-remote-code-execution-3329ec",
-      "teamviewer-issues-patch-for-remote-code-execution-chain"
+      "teamviewer-issues-patch-for-critical-cve-2026-1256",
+      "article-dc1a7741",
+      "dc1a7741",
+      "teamviewer-issues-patch-for-critical-cve-2026-1256-3329ec",
+      "teamviewer-issues-patch-for-critical-cve-2026-125690-remote-"
     ]
   },
   {
@@ -9369,117 +9491,6 @@ export const news: NewsBrief[] = [
       "article-2c00f6a4",
       "2c00f6a4",
       "pcloud-password-vaults-exposed-to-hackers-5b2ec9"
-    ]
-  },
-  {
-    "slug": "node-js-issues-security-alert-over-high-severity-f-9a12d9a2",
-    "title": "Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions",
-    "summary": "The Node.js project has issued a security alert for its 26.x, 24.x, and 22.x release lines. Maintainers plan to publish updates on or shortly after Wednesday, December 9, 2026. The advance security notice, updated December 2, says the highest severity rating is High for each of the three lines.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/node-js-issues-security-alert/",
-    "publishedAt": "2026-12-02T15:56:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "node-js-issues-security-alert-over-high-severity-f",
-      "article-9a12d9a2",
-      "9a12d9a2",
-      "node-js-issues-security-alert-over-high-severity-f-5c46ae",
-      "node-js-issues-security-alert-over-high-severity-flaws-affec"
-    ]
-  },
-  {
-    "slug": "russian-hackers-target-kyiv-power-utility-site-03ab58f0",
-    "title": "Russian Hackers Target Kyiv Power Utility Site",
-    "summary": "Russian threat actors launched a cyberattack against the website of Kyiv’s electricity distribution company during ongoing power outages. The attack aimed to disrupt online services used by residents to navigate outages, potentially compromising service availability and user trust. Security teams should monitor web traffic, apply web application firewall rules, and coordinate with local authorities to mitigate further disruptions.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-    "publishedAt": "2026-12-02T15:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "russian-hackers-target-kyiv-power-utility-site",
-      "article-03ab58f0",
-      "03ab58f0",
-      "russian-hackers-target-kyiv-power-utility-site-1f2a28"
-    ]
-  },
-  {
-    "slug": "django-advises-patch-for-multiple-vulnerabilities-1bf4cdb8",
-    "title": "Django Advises Patch for Multiple Vulnerabilities",
-    "summary": "Django has disclosed multiple vulnerabilities affecting versions before 5.2.20, 6.0.11, and 6.1.4, exploitable through crafted HTTP requests. The flaws lack public CVE IDs but could enable unauthorized code execution or data leakage, though no active exploitation has been observed. Security releases 5.2.20, 6.0.11, and 6.1.4 are available; administrators should apply them promptly to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219",
-    "publishedAt": "2026-12-02T15:36:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "django-advises-patch-for-multiple-vulnerabilities",
-      "article-1bf4cdb8",
-      "1bf4cdb8",
-      "django-advises-patch-for-multiple-vulnerabilities-5c0fc3"
-    ]
-  },
-  {
-    "slug": "google-fixes-android-video-decoder-and-ims-flaws-t-20224f0f",
-    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-    "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-    "publishedAt": "2026-12-02T15:30:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-fixes-android-video-decoder-and-ims-flaws-t",
-      "article-20224f0f",
-      "20224f0f",
-      "google-fixes-android-video-decoder-and-ims-flaws-t-31cd49",
-      "google-fixes-android-video-decoder-and-ims-flaws-that-could-"
-    ]
-  },
-  {
-    "slug": "idscan-net-breach-spurs-legislative-scrutiny-1c9cce4e",
-    "title": "IDScan.net Breach Spurs Legislative Scrutiny",
-    "summary": "IDScan.net exposed digital scans of over 153 million U.S. and Canadian driver licenses, prompting congressional scrutiny of ID verification firms. The breach reveals industry gaps in image handling and retention, with many vendors lacking public disclosures and delegating policy decisions to customers. Regulators urge mandatory security controls and transparent data practices; firms must strengthen privacy safeguards to prevent similar exposures.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Krebs on Security",
-    "sourceUrl": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-    "publishedAt": "2026-12-02T15:17:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "idscan-net-breach-spurs-legislative-scrutiny",
-      "article-1c9cce4e",
-      "1c9cce4e",
-      "idscan-net-breach-spurs-legislative-scrutiny-2a59a9"
-    ]
-  },
-  {
-    "slug": "ai-powered-rat-targets-scada-systems-with-ransomwa-871037a7",
-    "title": "AI-Powered RAT Targets SCADA Systems with Ransomware",
-    "summary": "Neural Override is an AI-driven Windows RAT that uses Telegram to launch ransomware, DDoS, credential theft, and SCADA commands. It employs machine-learning models to autonomously plan attacks, allowing it to adapt tactics and target industrial control systems. Defenders should block Telegram command channels, monitor for anomalous traffic, and use endpoint detection to isolate Neural Override activity.",
-    "category": "Ransomware",
-    "severity": "MEDIUM",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-    "publishedAt": "2026-12-02T15:00:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-powered-rat-targets-scada-systems-with-ransomwa",
-      "article-871037a7",
-      "871037a7",
-      "ai-powered-rat-targets-scada-systems-with-ransomwa-50e46c",
-      "ai-powered-rat-targets-scada-systems-with-ransomware"
     ]
   }
 ];

@@ -2,6 +2,60 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-140119",
+    "cveID": "CVE-2026-140119",
+    "slug": "cve-2026-140119",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "node-tar's default asynchronous extractor (tar.extract({file}) and the Unpack stream) serializes overlapping filesystem operations through a PathReservations system.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140119"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-140118",
+    "cveID": "CVE-2026-140118",
+    "slug": "cve-2026-140118",
+    "vendor": "npm",
+    "product": "tar",
+    "name": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "tar's asynchronous extract path (tar.x, tar.extract, new Unpack()) runs an uncapped, quadratic PathReservations.getDirs() over entry.linkpath.",
+    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-343g-5v7x-x325"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140118"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-140229",
     "cveID": "CVE-2026-140229",
     "slug": "cve-2026-140229",
@@ -1368,60 +1422,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141514"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141548",
-    "cveID": "CVE-2026-141548",
-    "slug": "cve-2026-141548",
-    "vendor": "Pip",
-    "product": "pymonocypher",
-    "name": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.3,
-    "severity": "Low",
-    "cwe": "CWE-190",
-    "ransomware": false,
-    "description": "On builds where size_t is 32 bits, argon2i_32() computes the size of the Argon2 work area as nb_blocks * 1024 in size_t, and the product wraps for nb_blocks >= 222. malloc is then asked for a much smaller buffer (8 KiB for nb_blocks = 222 + 8), while crypto_argon2() still fills about nb_blocks blocks of 1 KiB (it rounds the count down to a multiple of 4).",
-    "requiredAction": "Upgrade pymonocypher to version 4.0.3.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q7gf-2v9f-xq2p"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141548"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141557",
-    "cveID": "CVE-2026-141557",
-    "slug": "cve-2026-141557",
-    "vendor": "Pip",
-    "product": "potato-annotation",
-    "name": "Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "When a task config uses the web_agent_trace or web_agent_recorder display type, Potato registers a web proxy at /api/web_agent/proxy/<url> for logged-in annotators. The proxy is meant to refuse private and loopback addresses, and it does return 403 for Two kinds of input get past that check, and the proxy returns the internal response to the caller: 1.",
-    "requiredAction": "Upgrade potato-annotation to version 2.14.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hh7f-fmp2-c679"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141557"
       }
     ],
     "source": "GITHUB"

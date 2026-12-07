@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:46:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:47:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nexcol Export System Breach Exposes 125,000 Files</title>
+      <link>https://secubuzz.com/news/nexcol-export-system-breach-exposes-125-000-files-996a361a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nexcol-export-system-breach-exposes-125-000-files-996a361a</guid>
+      <description><![CDATA[A cyberattack on Canada’s Nexcol export system exposed 125,000 files and affected about 4,600 entities. The breach likely involved credential compromise or unauthorized access, though the exploitation vector was not disclosed, raising concerns over sensitive military export data. Security teams should audit access controls, enforce MFA, and monitor for anomalous activity on Nexcol and related systems.]]></description>
+      <pubDate>Mon, 07 Dec 2026 15:08:54 GMT</pubDate>
+      <source url="https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/">Check Point Research</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>DoorDash Hack Exposes 274 Million Email Addresses</title>
+      <link>https://secubuzz.com/news/doordash-hack-exposes-274-million-email-addresses-f9d9e28f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doordash-hack-exposes-274-million-email-addresses-f9d9e28f</guid>
+      <description><![CDATA[A DoorDash hack allegedly exposed 274 million unique email addresses, as reported by Have I Been Pwned. The breach involved credential data, potentially enabling phishing or credential stuffing attacks, though no confirmation of active exploitation was reported. Security teams should verify compromised accounts, enforce multi-factor authentication, and monitor for suspicious activity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:51:42 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Microsoft Exchange OWA Zero-Day CVE-2026-145693 Unpatched</title>
       <link>https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-un-59bd475f</link>
@@ -44,6 +62,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Saviynt Launches AI Agent Identity Authority</title>
+      <link>https://secubuzz.com/news/saviynt-launches-ai-agent-identity-authority-af8f532c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/saviynt-launches-ai-agent-identity-authority-af8f532c</guid>
+      <description><![CDATA[Saviynt announced the general availability of Agent Identity Authority, an IDP designed for AI agents and non-human identities, within its Zuma platform. The solution establishes verifiable identities for AI agents, links their actions to authorizing humans or systems, and preserves delegated authority across agents. Organizations should integrate Agent Identity Authority to enforce authentication, authorization, and audit trails for AI-driven processes.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:27:32 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Banks Leak Hashed SSNs to Reddit and X</title>
       <link>https://secubuzz.com/news/banks-leak-hashed-ssns-to-reddit-and-x-0de004e4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/banks-leak-hashed-ssns-to-reddit-and-x-0de004e4</guid>
@@ -60,6 +87,15 @@
       <pubDate>Mon, 07 Dec 2026 14:15:17 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure</title>
+      <link>https://secubuzz.com/news/panorays-research-94-of-enterprises-still-have-ven-ec850dd4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/panorays-research-94-of-enterprises-still-have-ven-ec850dd4</guid>
+      <description><![CDATA[NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote code execution vulnerabilities affecting the widely used PHP programming language.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:12:58 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>FIDO Alliance Launches Phishing-Resistant Phone Verification</title>
@@ -80,6 +116,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap</title>
+      <link>https://secubuzz.com/news/telegram-voice-message-flaw-lets-attackers-hack-de-492c3e29</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/telegram-voice-message-flaw-lets-attackers-hack-de-492c3e29</guid>
+      <description><![CDATA[Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build released before the fix, on iOS, Android, and desktop.]]></description>
+      <pubDate>Mon, 07 Dec 2026 13:22:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/telegram-voice-message-flaw/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>SnowSoul Ransomware Erases Originals, Hinders Recovery</title>
       <link>https://secubuzz.com/news/snowsoul-ransomware-erases-originals-hinders-recov-165adf21</link>
       <guid isPermaLink="true">https://secubuzz.com/news/snowsoul-ransomware-erases-originals-hinders-recov-165adf21</guid>
@@ -96,6 +141,15 @@
       <pubDate>Mon, 07 Dec 2026 13:06:01 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Ubuntu Updates MySQL to Address Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-updates-mysql-to-address-multiple-vulnerabi-87b9571c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-updates-mysql-to-address-multiple-vulnerabi-87b9571c</guid>
+      <description><![CDATA[Ubuntu updated MySQL to 8.4.13.1 and 9.7.4.1 to fix multiple security issues. The patches address unspecified vulnerabilities, likely involving authentication or privilege escalation, but no CVE IDs or public exploits were disclosed. Users should upgrade to the latest MySQL packages and review release notes for compatibility changes.]]></description>
+      <pubDate>Mon, 07 Dec 2026 13:04:14 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9532-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>LG Energy Resumes Production After Cyberattack</title>
@@ -152,13 +206,13 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>TeamViewer Issues Patch for Remote Code Execution Chain</title>
-      <link>https://secubuzz.com/news/teamviewer-issues-patch-for-remote-code-execution-c5225746</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-issues-patch-for-remote-code-execution-c5225746</guid>
-      <description><![CDATA[TeamViewer warned customers that a chain of vulnerabilities in its remote-access software can enable remote code execution on unpatched installations. The flaw chain bypasses authentication, allowing attackers to run arbitrary code; no public exploit is confirmed but the risk is maximum severity. TeamViewer released a patch covering all affected components; administrators should apply it immediately and remove older versions.]]></description>
+      <title>TeamViewer Issues Patch for Critical CVE-2026-125690 Remote Code Execution Vulnerability</title>
+      <link>https://secubuzz.com/news/teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741</guid>
+      <description><![CDATA[TeamViewer released a patch on December 7, 2026, addressing CVE-2026-125690, a critical remote code execution flaw that bypasses authentication on all supported platforms. The vulnerability could allow attackers to run arbitrary code on affected devices without logging in, posing a severe security risk. Administrators are urged to update immediately and remove older versions.]]></description>
       <pubDate>Mon, 07 Dec 2026 12:21:42 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/">BleepingComputer</source>
-      <category>Vulnerability</category>
+      <category>CVE</category>
     </item>
     <item>
       <title>AI-Assisted Breach Exposes Interac Customer Data</title>
@@ -402,60 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 08:54:39 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109150">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel-RT Update for RHEL 7</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-rt-update-for-rhel-2ac86237</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-rt-update-for-rhel-2ac86237</guid>
-      <description><![CDATA[Red Hat released a critical kernel-rt security update for Enterprise Linux 7 Extended Lifecycle Support. The patch addresses multiple high-severity kernel-rt flaws, including race conditions and privilege escalation, with CVSS scores up to 9.2; no public exploits reported. Customers should apply the update immediately and verify kernel-rt version; Red Hat recommends disabling vulnerable modules as a temporary mitigation.]]></description>
-      <pubDate>Mon, 07 Dec 2026 08:52:46 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109148">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OpenMage 20.19.1 Zero-Day Enables Web Shell Installation</title>
-      <link>https://secubuzz.com/news/openmage-20-19-1-zero-day-enables-web-shell-instal-532f6bbb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openmage-20-19-1-zero-day-enables-web-shell-instal-532f6bbb</guid>
-      <description><![CDATA[A flaw in OpenMage 20.19.1 was exploited to install a web shell, granting attackers remote server access on e-commerce sites. The remote code execution flaw was used in a single documented attack, but the extent of further compromise is unknown. OpenMage maintainers issued an advisory on December 3; administrators should upgrade to the latest patched release to eliminate the flaw.]]></description>
-      <pubDate>Mon, 07 Dec 2026 08:51:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/openmage-magento-zero-day-flaw/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Patchwork Targets 123 Organizations with BADNEWS Backdoor</title>
-      <link>https://secubuzz.com/news/patchwork-targets-123-organizations-with-badnews-b-43f8a92b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/patchwork-targets-123-organizations-with-badnews-b-43f8a92b</guid>
-      <description><![CDATA[Patchwork, an India-based threat actor, spear-phished 123 organizations in Pakistan, China, and Sri Lanka, installing the BADNEWS backdoor. The backdoor grants persistent remote access, enabling credential theft and data exfiltration from government and telecom targets, though no public exploit is known. Defenders should block BADNEWS indicators, enforce MFA, monitor outbound traffic, and apply vendor security patches to mitigate the threat.]]></description>
-      <pubDate>Mon, 07 Dec 2026 08:28:10 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/patchwork-hackers-target-123.html">The Hacker News</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Weekly Security Topics Overview</title>
-      <link>https://secubuzz.com/news/weekly-security-topics-overview-79d68ae9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/weekly-security-topics-overview-79d68ae9</guid>
-      <description><![CDATA[Malwarebytes Labs released a weekly roundup covering security developments from November 30 to December 6, 2026. The report summarizes emerging threats, vulnerability disclosures, and defensive best practices observed during that period. Readers can use the overview to stay informed about recent cybersecurity trends.]]></description>
-      <pubDate>Mon, 07 Dec 2026 08:01:00 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel Update for RHEL 9.8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-8-2d82c3fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-8-2d82c3fd</guid>
-      <description><![CDATA[Red Hat released a critical kernel update for RHEL 9.8 EUS, addressing multiple high-severity vulnerabilities in the operating system kernel. The vulnerabilities, which could enable privilege escalation or remote code execution, were rated with a CVSS base score of 9.0 or higher. Administrators should apply the kernel update immediately to mitigate the critical security impact and maintain system integrity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 07:47:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109234">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Top 5G Security Solutions Ranked for 2026</title>
-      <link>https://secubuzz.com/news/top-5g-security-solutions-ranked-for-2026-07a107c7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-5g-security-solutions-ranked-for-2026-07a107c7</guid>
-      <description><![CDATA[The article ranks the leading 5G security solutions for 2026, emphasizing the expanded attack surface of software-defined, cloud-native networks. It covers protection across the signaling core, radio access network, network slices, and private-5G deployments in factories and ports. Readers should evaluate vendors based on performance, integration ease, and compliance with evolving 5G security standards.]]></description>
-      <pubDate>Mon, 07 Dec 2026 07:35:19 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/best-5g-security-solutions/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
