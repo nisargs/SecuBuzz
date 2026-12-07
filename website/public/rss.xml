@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:45:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:44:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI-Assisted Attack Steals 9,000 Apereo MFA Secrets</title>
+      <link>https://secubuzz.com/news/ai-assisted-attack-steals-9-000-apereo-mfa-secrets-74188ef3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-assisted-attack-steals-9-000-apereo-mfa-secrets-74188ef3</guid>
+      <description><![CDATA[An unknown threat actor used a large-language-model assisted workflow to compromise Apereo CAS servers, extracting roughly 9,000 MFA secrets. The attack leveraged automated credential-stealing scripts, bypassing standard authentication; no evidence of active exploitation beyond secret theft. Apereo should revoke compromised MFA secrets, enforce multi-factor enforcement, and review server hardening to mitigate future LLM-guided attacks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 17:50:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Red Hat Issues Advisory for Multiple Product Vulnerabilities</title>
       <link>https://secubuzz.com/news/red-hat-issues-advisory-for-multiple-product-vulne-c161f698</link>
@@ -98,13 +107,13 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious</title>
-      <link>https://secubuzz.com/news/hackers-steal-hashicorp-release-keys-that-could-tu-3b010bb9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-steal-hashicorp-release-keys-that-could-tu-3b010bb9</guid>
-      <description><![CDATA[Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could let attackers sign and distribute tampered Vault or Terraform provider updates that pass routine signature checks.]]></description>
+      <title>HashiCorp Release Keys Stolen via Compromised Bot Accounts</title>
+      <link>https://secubuzz.com/news/hashicorp-release-keys-stolen-via-compromised-bot-92e53827</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-release-keys-stolen-via-compromised-bot-92e53827</guid>
+      <description><![CDATA[HashiCorp suffered a GitHub breach where attackers compromised two automation bot accounts, harvesting credentials from 12 repositories, including Vault and Terraform providers. The stolen credentials likely included release-signing keys, enabling attackers to sign and distribute malicious updates that could bypass signature verification. HashiCorp must revoke bot tokens, rotate signing keys, and audit repository access controls.]]></description>
       <pubDate>Mon, 07 Dec 2026 14:41:58 GMT</pubDate>
       <source url="https://cybersecuritynews.com/steal-hashicorp-release-keys/">Cyber Security News</source>
-      <category>General</category>
+      <category>Breach</category>
     </item>
     <item>
       <title>Microsoft Exchange CVE-2026-145693 Zero-Day Enables Remote Code Execution and Session Hijacking</title>
@@ -447,15 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 10:42:01 GMT</pubDate>
       <source url="https://cybersecuritynews.com/fake-adobe-update-emails/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Update for GStreamer Plugins</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-gstreamer-plug-ba080d1b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-gstreamer-plug-ba080d1b</guid>
-      <description><![CDATA[Red Hat released an important security update for gstreamer1-plugins-base on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via the referenced CVE links, indicating significant risk. Security teams should apply the patch immediately to mitigate potential exploitation and maintain system integrity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 10:32:28 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109339">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

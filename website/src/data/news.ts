@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-assisted-attack-steals-9-000-apereo-mfa-secrets-74188ef3",
+    "title": "AI-Assisted Attack Steals 9,000 Apereo MFA Secrets",
+    "summary": "An unknown threat actor used a large-language-model assisted workflow to compromise Apereo CAS servers, extracting roughly 9,000 MFA secrets. The attack leveraged automated credential-stealing scripts, bypassing standard authentication; no evidence of active exploitation beyond secret theft. Apereo should revoke compromised MFA secrets, enforce multi-factor enforcement, and review server hardening to mitigate future LLM-guided attacks.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "publishedAt": "2026-12-07T17:50:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-assisted-attack-steals-9-000-apereo-mfa-secrets",
+      "article-74188ef3",
+      "74188ef3",
+      "ai-assisted-attack-steals-9-000-apereo-mfa-secrets-24f249"
+    ]
+  },
+  {
     "slug": "red-hat-issues-advisory-for-multiple-product-vulne-c161f698",
     "title": "Red Hat Issues Advisory for Multiple Product Vulnerabilities",
     "summary": "Red Hat released advisory AV26-1235 addressing vulnerabilities in RHEL 10/8/9, Hardened Images, and OpenShift Container Platform 4/5. The flaws involve insufficient input validation and privilege escalation paths that could allow local attackers to gain elevated privileges. Administrators should apply the vendor patches as soon as available and review system hardening guidelines to mitigate potential exploitation.",
@@ -199,22 +217,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "hackers-steal-hashicorp-release-keys-that-could-tu-3b010bb9",
-    "title": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious",
-    "summary": "Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could let attackers sign and distribute tampered Vault or Terraform provider updates that pass routine signature checks.",
-    "category": "General",
-    "severity": "MEDIUM",
+    "slug": "hashicorp-release-keys-stolen-via-compromised-bot-92e53827",
+    "title": "HashiCorp Release Keys Stolen via Compromised Bot Accounts",
+    "summary": "HashiCorp suffered a GitHub breach where attackers compromised two automation bot accounts, harvesting credentials from 12 repositories, including Vault and Terraform providers. The stolen credentials likely included release-signing keys, enabling attackers to sign and distribute malicious updates that could bypass signature verification. HashiCorp must revoke bot tokens, rotate signing keys, and audit repository access controls.",
+    "category": "Breach",
+    "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
     "publishedAt": "2026-12-07T14:41:58.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+      }
+    ],
     "aliases": [
-      "hackers-steal-hashicorp-release-keys-that-could-tu",
-      "article-3b010bb9",
-      "3b010bb9",
-      "hackers-steal-hashicorp-release-keys-that-could-tu-33b350",
-      "hackers-steal-hashicorp-release-keys-that-could-turn-trusted"
+      "hashicorp-release-keys-stolen-via-compromised-bot",
+      "article-92e53827",
+      "92e53827",
+      "hashicorp-release-keys-stolen-via-compromised-bot-33b350",
+      "hashicorp-release-keys-stolen-via-compromised-bot-accounts"
     ]
   },
   {
@@ -3171,8 +3194,8 @@ export const news: NewsBrief[] = [
   },
   {
     "slug": "cisa-mandates-immediate-patch-for-azure-api-manage-e43f46a8",
-    "title": "CISA Mandates Immediate Patch for Azure API Management CVE-2026-139934 Vulnerability",
-    "summary": "Microsoft Azure API Management suffered a critical flaw (CVE-2026-139934) that allows unauthenticated attackers to gain admin control over API services. The vulnerability bypasses authentication, enabling attackers to read or modify API keys, elevate privileges, and alter configuration settings. CISA ordered federal agencies to apply Microsoft’s out-of-band patch immediately, restrict API access, and conduct forensic investigations.",
+    "title": "CISA Mandates Immediate Patch for Azure API Management CVE-2026-139934",
+    "summary": "Microsoft Azure API Management suffered a critical flaw (CVE-2026-139934) that allows unauthenticated attackers to bypass authentication and gain admin control over API services, enabling credential exfiltration and configuration changes. The vulnerability permits unauthorized API key access and privilege escalation, threatening federal agency data integrity. CISA ordered immediate patch deployment, API key rotation, and forensic investigations to mitigate the risk.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
@@ -3193,6 +3216,10 @@ export const news: NewsBrief[] = [
       {
         "source": "SecurityWeek",
         "sourceUrl": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+      },
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
       }
     ],
     "aliases": [
@@ -9442,28 +9469,6 @@ export const news: NewsBrief[] = [
       "e3aef6f2",
       "autonomous-soc-platforms-require-data-visibility-v-277846",
       "autonomous-soc-platforms-require-data-visibility-verdict-jus"
-    ]
-  },
-  {
-    "slug": "chromeos-update-fixes-multiple-critical-use-after-6f54c1a3",
-    "title": "ChromeOS Update Fixes Multiple Critical Use-After-Free CVEs",
-    "summary": "ChromeOS stable channel update to OS version 16868.37.0 includes patches for several critical use-after-free vulnerabilities. The update addresses CVE-2026-141839, CVE-2026-141903, and other high-severity CVEs that could allow arbitrary code execution via IndexedDB, Paint, and other components. Users should upgrade to the latest ChromeOS release; no workarounds are available for the affected components.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html",
-    "publishedAt": "2026-12-02T18:36:50.990Z",
-    "cves": [
-      "CVE-2026-141839",
-      "CVE-2026-141903"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromeos-update-fixes-multiple-critical-use-after",
-      "article-6f54c1a3",
-      "6f54c1a3",
-      "chromeos-update-fixes-multiple-critical-use-after-6ade63",
-      "chromeos-update-fixes-multiple-critical-use-after-free-cves"
     ]
   }
 ];

@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "title": "AI-Assisted Attack Steals 9,000 Apereo MFA Secrets",
+    "headline": "AI-Assisted Attack Steals 9,000 Apereo MFA Secrets",
+    "summary": "An unknown threat actor used a large-language-model assisted workflow to compromise Apereo CAS servers, extracting roughly 9,000 MFA secrets. The attack leveraged automated credential-stealing scripts, bypassing standard authentication; no evidence of active exploitation beyond secret theft. Apereo should revoke compromised MFA secrets, enforce multi-factor enforcement, and review server hardening to mitigate future LLM-guided attacks.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-07T17:50:04.000Z",
+    "ingestedAt": "2026-12-07T18:43:15.206Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
     "title": "Red Hat Issues Advisory for Multiple Product Vulnerabilities",
@@ -162,18 +178,23 @@
   {
     "id": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
     "sourceUrl": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
-    "title": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious",
-    "headline": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious",
-    "summary": "Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could let attackers sign and distribute tampered Vault or Terraform provider updates that pass routine signature checks.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
+    "title": "HashiCorp Release Keys Stolen via Compromised Bot Accounts",
+    "headline": "HashiCorp Release Keys Stolen via Compromised Bot Accounts",
+    "summary": "HashiCorp suffered a GitHub breach where attackers compromised two automation bot accounts, harvesting credentials from 12 repositories, including Vault and Terraform providers. The stolen credentials likely included release-signing keys, enabling attackers to sign and distribute malicious updates that could bypass signature verification. HashiCorp must revoke bot tokens, rotate signing keys, and audit repository access controls.",
+    "category": "BREACH",
+    "severity": "HIGH",
     "source": "Cyber Security News",
     "publishedAt": "2026-12-07T14:41:58.000Z",
     "ingestedAt": "2026-12-07T16:43:58.797Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+      }
+    ],
     "isFallback": true
   },
   {
@@ -2813,9 +2834,9 @@
   {
     "id": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
-    "title": "CISA Mandates Immediate Patch for Azure API Management CVE-2026-139934 Vulnerability",
-    "headline": "CISA Mandates Immediate Patch for Azure API Management CVE-2026-139934 Vulnerability",
-    "summary": "Microsoft Azure API Management suffered a critical flaw (CVE-2026-139934) that allows unauthenticated attackers to gain admin control over API services. The vulnerability bypasses authentication, enabling attackers to read or modify API keys, elevate privileges, and alter configuration settings. CISA ordered federal agencies to apply Microsoft’s out-of-band patch immediately, restrict API access, and conduct forensic investigations.",
+    "title": "CISA Mandates Immediate Patch for Azure API Management CVE-2026-139934",
+    "headline": "CISA Mandates Immediate Patch for Azure API Management CVE-2026-139934",
+    "summary": "Microsoft Azure API Management suffered a critical flaw (CVE-2026-139934) that allows unauthenticated attackers to bypass authentication and gain admin control over API services, enabling credential exfiltration and configuration changes. The vulnerability permits unauthorized API key access and privilege escalation, threatening federal agency data integrity. CISA ordered immediate patch deployment, API key rotation, and forensic investigations to mitigate the risk.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
@@ -2836,6 +2857,10 @@
       {
         "source": "SecurityWeek",
         "sourceUrl": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+      },
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
       }
     ],
     "cves": [
@@ -8305,22 +8330,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html",
-    "title": "ChromeOS Update Fixes Multiple Critical Use-After-Free CVEs",
-    "headline": "ChromeOS Update Fixes Multiple Critical Use-After-Free CVEs",
-    "summary": "ChromeOS stable channel update to OS version 16868.37.0 includes patches for several critical use-after-free vulnerabilities. The update addresses CVE-2026-141839, CVE-2026-141903, and other high-severity CVEs that could allow arbitrary code execution via IndexedDB, Paint, and other components. Users should upgrade to the latest ChromeOS release; no workarounds are available for the affected components.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Google Chrome Releases",
-    "publishedAt": "2026-12-02T18:36:50.990Z",
-    "ingestedAt": "2026-12-02T20:43:18.492Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html",
     "additionalSources": []
   }
 ]
