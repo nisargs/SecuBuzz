@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:47:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:46:31 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta Removes 1.5 Million Under-16 Accounts</title>
+      <link>https://secubuzz.com/news/meta-removes-1-5-million-under-16-accounts-72d5dca3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/meta-removes-1-5-million-under-16-accounts-72d5dca3</guid>
+      <description><![CDATA[Meta says it has deleted more than 1.5 million under-16 accounts after Australian regulatory pressure. The move follows Australia’s ban on social media use for minors under 16, aiming to enforce age restrictions. Meta has not detailed enforcement methods, but the deletion reflects compliance with the law and a broader industry trend toward age verification.]]></description>
+      <pubDate>Mon, 07 Dec 2026 20:44:00 GMT</pubDate>
+      <source url="https://therecord.media/australia-under-16-social-media-ban-meta">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>OpenStack Neutron Multiple Vulnerabilities Exploitable by Authenticated Users</title>
+      <link>https://secubuzz.com/news/openstack-neutron-multiple-vulnerabilities-exploit-adfeaaa9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openstack-neutron-multiple-vulnerabilities-exploit-adfeaaa9</guid>
+      <description><![CDATA[OpenStack Neutron includes authentication-based flaws, such as CVE-2021-40085, that mishandle extra_dhcp_opts values. These flaws let privileged users reconfigure dnsmasq, bypass anti-spoofing and security groups, and alter subnets on shared networks, creating a high-severity risk. Ubuntu recommends applying the latest Neutron patches or upgrading to supported releases to mitigate the configuration-bypass vulnerabilities.]]></description>
+      <pubDate>Mon, 07 Dec 2026 20:32:10 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9638-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>OpenJPEG Vulnerability Causes Out-of-Bounds Read/Write</title>
+      <link>https://secubuzz.com/news/openjpeg-vulnerability-causes-out-of-bounds-read-w-1c79794d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openjpeg-vulnerability-causes-out-of-bounds-read-w-1c79794d</guid>
+      <description><![CDATA[OpenJPEG mishandles images with empty resolution levels, enabling an attacker to trigger an out-of-bounds read and write during encoding. The memory corruption can crash the library, causing denial of service; no remote code execution is confirmed, and exploitation requires local image processing. Ubuntu issued USN-9722-1; users should update OpenJPEG to the latest release or apply the patch to avoid crashes.]]></description>
+      <pubDate>Mon, 07 Dec 2026 20:22:34 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9722-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Avoid Panic Over Autonomous AI Attackers</title>
       <link>https://secubuzz.com/news/avoid-panic-over-autonomous-ai-attackers-d6b48cd0</link>
@@ -53,6 +80,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Microsoft Exchange Spoofing Vulnerability CVE-2026-145693</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-spoofing-vulnerability-cve-2026-848384d7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-spoofing-vulnerability-cve-2026-848384d7</guid>
+      <description><![CDATA[Microsoft Exchange Server Subscription Edition RTM contains a spoofing flaw (CVE-2026-145693) that lets attackers forge user identities during mail processing. The flaw can enable credential theft or unauthorized mailbox access; CISA lists it as a known exploited vulnerability, indicating active exploitation. Microsoft has released a patch; administrators should apply the update immediately and verify configuration changes to mitigate spoofing.]]></description>
+      <pubDate>Mon, 07 Dec 2026 19:12:19 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Quantum Security Debate Intensifies Amid RSA-2048 Rumors</title>
       <link>https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</guid>
@@ -60,6 +96,15 @@
       <pubDate>Mon, 07 Dec 2026 18:59:12 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/">Arctic Wolf</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Polkit Agent Helper Crash Vulnerability Discovered</title>
+      <link>https://secubuzz.com/news/polkit-agent-helper-crash-vulnerability-discovered-0bde8745</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/polkit-agent-helper-crash-vulnerability-discovered-0bde8745</guid>
+      <description><![CDATA[A local attacker could exploit a flaw in Ubuntu's polkit-agent-helper-1 to crash the polkit service. The flaw stems from improper handling of excessively long input, causing a denial-of-service; no remote code execution is possible, and the CVSS score is moderate. Ubuntu released an update that validates input length; administrators should apply the patch or restart polkit to mitigate the issue.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:36:16 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9669-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Access Reviews Focused on Compliance, Not Risk</title>
@@ -105,6 +150,15 @@
       <pubDate>Mon, 07 Dec 2026 17:50:04 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">The Hacker News</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Eye of GNOME PNG Vulnerabilities Enable Arbitrary Code Execution</title>
+      <link>https://secubuzz.com/news/eye-of-gnome-png-vulnerabilities-enable-arbitrary-5626f8c0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/eye-of-gnome-png-vulnerabilities-enable-arbitrary-5626f8c0</guid>
+      <description><![CDATA[Eye of GNOME has two PNG parsing flaws that let attackers crash or run code when a user opens a image. The first flaw (CVE-2026-107651) fails to track parser state across metadata chunks; the second (CVE-2026-118475) ignores color profile validation, enabling remote code execution. GNOME released patches for both CVEs; users should update Eye of GNOME promptly to mitigate exploitation.]]></description>
+      <pubDate>Mon, 07 Dec 2026 17:32:08 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9554-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>AWS re:Invent Highlights Key Security Announcements 2026</title>
@@ -401,60 +455,6 @@
       <description><![CDATA[Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build released before the fix, on iOS, Android, and desktop.]]></description>
       <pubDate>Mon, 07 Dec 2026 13:22:54 GMT</pubDate>
       <source url="https://cybersecuritynews.com/telegram-voice-message-flaw/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>SnowSoul Ransomware Erases Originals, Hinders Recovery</title>
-      <link>https://secubuzz.com/news/snowsoul-ransomware-erases-originals-hinders-recov-165adf21</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/snowsoul-ransomware-erases-originals-hinders-recov-165adf21</guid>
-      <description><![CDATA[SnowSoul ransomware can delete original files before confirming that encrypted copies are usable, potentially rendering data unrecoverable. Some variants overwrite file contents before storing decryption keys, while others accept incomplete replacements and still erase originals, complicating recovery efforts. Security teams should back up critical data, avoid using SnowSoul, and employ file-integrity monitoring to detect and mitigate such destructive ransomware.]]></description>
-      <pubDate>Mon, 07 Dec 2026 13:08:17 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/snowsoul-ransomwareyou/">Cyber Security News</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Google Adds Token Misuse Detector for AI Costs</title>
-      <link>https://secubuzz.com/news/google-adds-token-misuse-detector-for-ai-costs-5d80e773</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-adds-token-misuse-detector-for-ai-costs-5d80e773</guid>
-      <description><![CDATA[Google added a tool to help businesses spot AI assistants generating unnecessary text that could inflate costs. The Token Misuse detector, part of Agent Anomaly Detection on Gemini Enterprise Agent Platform, identifies excessive token usage. Enabled by default in private preview, it is available to teams using ADK 2.1.0 or later, enabling cost control.]]></description>
-      <pubDate>Mon, 07 Dec 2026 13:06:01 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu Updates MySQL to Address Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-updates-mysql-to-address-multiple-vulnerabi-87b9571c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-updates-mysql-to-address-multiple-vulnerabi-87b9571c</guid>
-      <description><![CDATA[Ubuntu updated MySQL to 8.4.13.1 and 9.7.4.1 to fix multiple security issues. The patches address unspecified vulnerabilities, likely involving authentication or privilege escalation, but no CVE IDs or public exploits were disclosed. Users should upgrade to the latest MySQL packages and review release notes for compatibility changes.]]></description>
-      <pubDate>Mon, 07 Dec 2026 13:04:14 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9532-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>LG Energy Solution Halts Production After Cyberattack</title>
-      <link>https://secubuzz.com/news/lg-energy-solution-halts-production-after-cyberatt-05be8433</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lg-energy-solution-halts-production-after-cyberatt-05be8433</guid>
-      <description><![CDATA[LG Energy Solution Co. suffered a cyberattack that crippled its global battery manufacturing network, forcing a complete production halt. The attack exploited an unknown flaw in the plants’ operational systems, disrupting production lines without confirmed data theft. LG isolated affected segments, applied emergency patches, and is collaborating with security teams to harden its infrastructure and resume full operations.]]></description>
-      <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://therecord.media/lg-energy-cyberattack-factories">The Record</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Spice Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-spice-security-update-0e193703</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-spice-security-update-0e193703</guid>
-      <description><![CDATA[Red Hat issued a security update for the Spice remote-desktop protocol on Enterprise Linux 8, addressing multiple vulnerabilities. The update is rated Important by Red Hat Product Security, and CVSS base scores for each CVE are listed in the references. Administrators should apply the patch promptly and verify that Spice is running the latest version to mitigate the disclosed weaknesses.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:57:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109354">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Models Reveal Internet Cryptography Flaws</title>
-      <link>https://secubuzz.com/news/ai-models-reveal-internet-cryptography-flaws-6930f91b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-models-reveal-internet-cryptography-flaws-6930f91b</guid>
-      <description><![CDATA[OpenAI and Anthropic confirmed that researchers testing unreleased AI models discovered weaknesses in some internet cryptography. The flaws, described as underlying mathematical issues that have always existed, do not affect NIST post-quantum standards or Anthropic’s recent lattice papers. No immediate threat is posed, and the companies have not identified affected algorithms, leaving security teams to monitor developments.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:53:58 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/">Help Net Security</source>
       <category>Vulnerability</category>
     </item>
   </channel>

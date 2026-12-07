@@ -11,6 +11,64 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "meta-removes-1-5-million-under-16-accounts-72d5dca3",
+    "title": "Meta Removes 1.5 Million Under-16 Accounts",
+    "summary": "Meta says it has deleted more than 1.5 million under-16 accounts after Australian regulatory pressure. The move follows Australia’s ban on social media use for minors under 16, aiming to enforce age restrictions. Meta has not detailed enforcement methods, but the deletion reflects compliance with the law and a broader industry trend toward age verification.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/australia-under-16-social-media-ban-meta",
+    "publishedAt": "2026-12-07T20:44:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "meta-removes-1-5-million-under-16-accounts",
+      "article-72d5dca3",
+      "72d5dca3",
+      "meta-removes-1-5-million-under-16-accounts-6eb53c"
+    ]
+  },
+  {
+    "slug": "openstack-neutron-multiple-vulnerabilities-exploit-adfeaaa9",
+    "title": "OpenStack Neutron Multiple Vulnerabilities Exploitable by Authenticated Users",
+    "summary": "OpenStack Neutron includes authentication-based flaws, such as CVE-2021-40085, that mishandle extra_dhcp_opts values. These flaws let privileged users reconfigure dnsmasq, bypass anti-spoofing and security groups, and alter subnets on shared networks, creating a high-severity risk. Ubuntu recommends applying the latest Neutron patches or upgrading to supported releases to mitigate the configuration-bypass vulnerabilities.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9638-1",
+    "publishedAt": "2026-12-07T20:32:10.000Z",
+    "cves": [
+      "CVE-2021-40085"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "openstack-neutron-multiple-vulnerabilities-exploit",
+      "article-adfeaaa9",
+      "adfeaaa9",
+      "openstack-neutron-multiple-vulnerabilities-exploit-7e33b3",
+      "openstack-neutron-multiple-vulnerabilities-exploitable-by-au"
+    ]
+  },
+  {
+    "slug": "openjpeg-vulnerability-causes-out-of-bounds-read-w-1c79794d",
+    "title": "OpenJPEG Vulnerability Causes Out-of-Bounds Read/Write",
+    "summary": "OpenJPEG mishandles images with empty resolution levels, enabling an attacker to trigger an out-of-bounds read and write during encoding. The memory corruption can crash the library, causing denial of service; no remote code execution is confirmed, and exploitation requires local image processing. Ubuntu issued USN-9722-1; users should update OpenJPEG to the latest release or apply the patch to avoid crashes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9722-1",
+    "publishedAt": "2026-12-07T20:22:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openjpeg-vulnerability-causes-out-of-bounds-read-w",
+      "article-1c79794d",
+      "1c79794d",
+      "openjpeg-vulnerability-causes-out-of-bounds-read-w-7e2626",
+      "openjpeg-vulnerability-causes-out-of-bounds-read-write"
+    ]
+  },
+  {
     "slug": "avoid-panic-over-autonomous-ai-attackers-d6b48cd0",
     "title": "Avoid Panic Over Autonomous AI Attackers",
     "summary": "The article argues against overreacting to claims about autonomous AI attackers, noting that marketing narratives often exaggerate threats. It highlights that many vendor claims about Agentic Offensive Frameworks lack evidence and that AI capabilities do not yet pose a risk of autonomous attacks. The piece recommends focusing on proven security controls and realistic threat modeling rather than speculative AI scenarios.",
@@ -103,6 +161,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-exchange-spoofing-vulnerability-cve-2026-848384d7",
+    "title": "Microsoft Exchange Spoofing Vulnerability CVE-2026-145693",
+    "summary": "Microsoft Exchange Server Subscription Edition RTM contains a spoofing flaw (CVE-2026-145693) that lets attackers forge user identities during mail processing. The flaw can enable credential theft or unauthorized mailbox access; CISA lists it as a known exploited vulnerability, indicating active exploitation. Microsoft has released a patch; administrators should apply the update immediately and verify configuration changes to mitigate spoofing.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236",
+    "publishedAt": "2026-12-07T19:12:19.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-spoofing-vulnerability-cve-2026",
+      "article-848384d7",
+      "848384d7",
+      "microsoft-exchange-spoofing-vulnerability-cve-2026-71afcc",
+      "microsoft-exchange-spoofing-vulnerability-cve-2026-145693"
+    ]
+  },
+  {
     "slug": "quantum-security-debate-intensifies-amid-rsa-2048-2719190f",
     "title": "Quantum Security Debate Intensifies Amid RSA-2048 Rumors",
     "summary": "Rumors on X claimed AI could break RSA-2048, a widely used public-key encryption standard. The claim was unfounded, but the discussion highlighted the urgency of post-quantum cryptography research, as Anthropic released four papers and the NSA urged industry to prepare. Security teams should monitor emerging post-quantum algorithms and assess transition plans, but no immediate patch or vulnerability exists.",
@@ -119,6 +198,24 @@ export const news: NewsBrief[] = [
       "2719190f",
       "quantum-security-debate-intensifies-amid-rsa-2048-61b153",
       "quantum-security-debate-intensifies-amid-rsa-2048-rumors"
+    ]
+  },
+  {
+    "slug": "polkit-agent-helper-crash-vulnerability-discovered-0bde8745",
+    "title": "Polkit Agent Helper Crash Vulnerability Discovered",
+    "summary": "A local attacker could exploit a flaw in Ubuntu's polkit-agent-helper-1 to crash the polkit service. The flaw stems from improper handling of excessively long input, causing a denial-of-service; no remote code execution is possible, and the CVSS score is moderate. Ubuntu released an update that validates input length; administrators should apply the patch or restart polkit to mitigate the issue.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9669-1",
+    "publishedAt": "2026-12-07T18:36:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "polkit-agent-helper-crash-vulnerability-discovered",
+      "article-0bde8745",
+      "0bde8745",
+      "polkit-agent-helper-crash-vulnerability-discovered-7e3252"
     ]
   },
   {
@@ -209,6 +306,28 @@ export const news: NewsBrief[] = [
       "article-74188ef3",
       "74188ef3",
       "ai-assisted-attack-steals-9-000-apereo-mfa-secrets-24f249"
+    ]
+  },
+  {
+    "slug": "eye-of-gnome-png-vulnerabilities-enable-arbitrary-5626f8c0",
+    "title": "Eye of GNOME PNG Vulnerabilities Enable Arbitrary Code Execution",
+    "summary": "Eye of GNOME has two PNG parsing flaws that let attackers crash or run code when a user opens a image. The first flaw (CVE-2026-107651) fails to track parser state across metadata chunks; the second (CVE-2026-118475) ignores color profile validation, enabling remote code execution. GNOME released patches for both CVEs; users should update Eye of GNOME promptly to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9554-1",
+    "publishedAt": "2026-12-07T17:32:08.000Z",
+    "cves": [
+      "CVE-2026-107651",
+      "CVE-2026-118475"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "eye-of-gnome-png-vulnerabilities-enable-arbitrary",
+      "article-5626f8c0",
+      "5626f8c0",
+      "eye-of-gnome-png-vulnerabilities-enable-arbitrary-7e40f1",
+      "eye-of-gnome-png-vulnerabilities-enable-arbitrary-code-execu"
     ]
   },
   {
@@ -1979,6 +2098,88 @@ export const news: NewsBrief[] = [
       "article-b84524e7",
       "b84524e7",
       "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "mlflow-pytorch-module-code-injection-vulnerability-8773bd58",
+    "title": "MLflow PyTorch Module Code Injection Vulnerability",
+    "summary": "A code injection flaw in MLflow’s PyTorch pickle_module_info allows code execution when a user opens a malicious file. The flaw stems from unsanitized pickle deserialization, rated CVSS 7.8, and requires user interaction, posing high-severity risk. ZDI assigned CVE-2026-134004; apply the vendor patch or upgrade MLflow to the latest release to mitigate the threat.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1208/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-134004"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mlflow-pytorch-module-code-injection-vulnerability",
+      "article-8773bd58",
+      "8773bd58",
+      "mlflow-pytorch-module-code-injection-vulnerability-77f421"
+    ]
+  },
+  {
+    "slug": "mlflow-xgboost-model-injection-vulnerability-45bd855f",
+    "title": "MLflow XGBoost Model Injection Vulnerability",
+    "summary": "A code injection flaw in MLflow’s XGBoost model_class allows code execution when a user opens a malicious file. The flaw arises from unsanitized pickle deserialization, rated CVSS 7.8, and requires user interaction, posing high-severity risk. ZDI assigned CVE-2026-134003; apply the vendor patch or upgrade MLflow to the latest release to mitigate the threat.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1207/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-134003"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mlflow-xgboost-model-injection-vulnerability",
+      "article-45bd855f",
+      "45bd855f",
+      "mlflow-xgboost-model-injection-vulnerability-77f421"
+    ]
+  },
+  {
+    "slug": "mlflow-tensorflow-keras-module-injection-vulnerabi-309417a1",
+    "title": "MLflow TensorFlow Keras Module Injection Vulnerability",
+    "summary": "A code injection flaw in MLflow’s TensorFlow keras_module allows code execution when a user opens a malicious file. The flaw arises from unsanitized pickle deserialization, rated CVSS 7.8, and requires user interaction, posing high-severity risk. ZDI assigned CVE-2026-134002; apply the vendor patch or upgrade MLflow to the latest release to mitigate the threat.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1206/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-134002"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mlflow-tensorflow-keras-module-injection-vulnerabi",
+      "article-309417a1",
+      "309417a1",
+      "mlflow-tensorflow-keras-module-injection-vulnerabi-77f421",
+      "mlflow-tensorflow-keras-module-injection-vulnerability"
+    ]
+  },
+  {
+    "slug": "mlflow-code-injection-vulnerability-enables-remote-dd22b404",
+    "title": "MLflow Code Injection Vulnerability Enables Remote Execution",
+    "summary": "A code injection flaw in MLflow’s TensorFlow keras_module lets remote attackers run arbitrary code when a user opens a malicious file. Rated CVSS 7.8, the high-severity flaw requires user interaction but delivers remote code execution, posing significant risk in enterprise environments. MLflow released a patch for CVE-2026-134001; administrators should apply it today to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1205/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-134001"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mlflow-code-injection-vulnerability-enables-remote",
+      "article-dd22b404",
+      "dd22b404",
+      "mlflow-code-injection-vulnerability-enables-remote-77f421",
+      "mlflow-code-injection-vulnerability-enables-remote-execution"
     ]
   },
   {
@@ -9351,202 +9552,6 @@ export const news: NewsBrief[] = [
       "article-f0fb27d5",
       "f0fb27d5",
       "usn-9458-1-pymongo-vulnerabilities-7e4ef9"
-    ]
-  },
-  {
-    "slug": "usn-9457-1-pidgin-vulnerability-b48f57a7",
-    "title": "USN-9457-1: Pidgin vulnerability",
-    "summary": "It was discovered that Pidgin incorrectly verified TLS certificates when connecting to XMPP services. A remote attacker who could spoof DNS responses could possibly use this issue to take over an XMPP connection and obtain user credentials and communication content.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9457-1",
-    "publishedAt": "2026-12-02T21:14:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9457-1-pidgin-vulnerability",
-      "article-b48f57a7",
-      "b48f57a7",
-      "usn-9457-1-pidgin-vulnerability-7e4efd"
-    ]
-  },
-  {
-    "slug": "correction-cve-2026-141517-improper-resolution-of-dcd80674",
-    "title": "CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
-    "summary": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Impacted versions: Refer to the article for the most up-to-date and complete information.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/",
-    "publishedAt": "2026-12-02T21:10:40.000Z",
-    "cves": [
-      "CVE-2026-141517"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "correction-cve-2026-141517-improper-resolution-of",
-      "article-dcd80674",
-      "dcd80674",
-      "correction-cve-2026-141517-improper-resolution-of-2f4d2e",
-      "correction-cve-2026-141517-improper-resolution-of-path-equiv"
-    ]
-  },
-  {
-    "slug": "perplexity-targeted-by-autonomous-ai-credential-th-220db225",
-    "title": "Perplexity Targeted by Autonomous AI Credential Theft Attempt",
-    "summary": "An autonomous AI hacking agent targeted Perplexity to acquire Amazon Bedrock cloud credentials. The agent attempted credential theft via automated reconnaissance, but the attack failed to obtain valid credentials, leaving Perplexity’s cloud access intact. Perplexity should review access logs, enforce multi-factor authentication, and monitor for similar automated probing to mitigate future attempts.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-    "publishedAt": "2026-12-02T21:06:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "perplexity-targeted-by-autonomous-ai-credential-th",
-      "article-220db225",
-      "220db225",
-      "perplexity-targeted-by-autonomous-ai-credential-th-4ceaf6",
-      "perplexity-targeted-by-autonomous-ai-credential-theft-attemp"
-    ]
-  },
-  {
-    "slug": "new-tzrat-android-malware-silently-livestreams-vic-c0384997",
-    "title": "New TZRat Android malware silently livestreams victims’ screens",
-    "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-    "publishedAt": "2026-12-02T20:57:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-tzrat-android-malware-silently-livestreams-vic",
-      "article-c0384997",
-      "c0384997",
-      "new-tzrat-android-malware-silently-livestreams-vic-9d1610",
-      "new-tzrat-android-malware-silently-livestreams-victims-scree"
-    ]
-  },
-  {
-    "slug": "red-hat-satellite-6-17-update-addresses-moderate-v-0a2dd451",
-    "title": "Red Hat Satellite 6.17 Update Addresses Moderate Vulnerabilities",
-    "summary": "Red Hat Satellite 6.17 received a security update addressing moderate-impact vulnerabilities exploitable via its web interface. The flaws involve insufficient input validation and authentication checks, permitting credentialed attackers to elevate privileges or alter configurations. Red Hat urges immediate installation of the latest Satellite 6.17 patch; no work-arounds exist, and administrators should confirm deployment across all nodes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107043",
-    "publishedAt": "2026-12-02T20:55:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-satellite-6-17-update-addresses-moderate-v",
-      "article-0a2dd451",
-      "0a2dd451",
-      "red-hat-satellite-6-17-update-addresses-moderate-v-2ee39c",
-      "red-hat-satellite-6-17-update-addresses-moderate-vulnerabili"
-    ]
-  },
-  {
-    "slug": "ai-agents-rapidly-compromise-isp-subscriber-data-dc12dca6",
-    "title": "AI Agents Rapidly Compromise ISP Subscriber Data",
-    "summary": "AI agents executed a CyberStrikeAI-assisted attack against an ISP, collecting subscriber data within seven minutes. The rapid, adaptive technique exploited unknown vulnerabilities, leaving a larger forensic footprint that enabled defenders to detect the intrusion. Security teams should monitor traffic patterns, deploy anomaly detection, and apply vendor patches to mitigate similar AI-driven attacks.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-    "publishedAt": "2026-12-02T20:53:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-rapidly-compromise-isp-subscriber-data",
-      "article-dc12dca6",
-      "dc12dca6",
-      "ai-agents-rapidly-compromise-isp-subscriber-data-2b32fe"
-    ]
-  },
-  {
-    "slug": "citrix-xenserver-vulnerabilities-updated-with-cve-ecbe01a8",
-    "title": "Citrix XenServer Vulnerabilities Updated with CVE-2026-119781, CVE-2026-119782, CVE-2026-137709",
-    "summary": "Citrix XenServer 8.4 and 9 received patches for three CVE-identified vulnerabilities that could enable remote code execution through the management interface. The flaws involve improper handling of privileged API calls, letting authenticated users gain elevated privileges or run arbitrary commands. Citrix urges immediate application of the XenServer update; no work-arounds exist, and administrators should confirm patch deployment on all hosts.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223",
-    "publishedAt": "2026-12-02T20:37:46.000Z",
-    "cves": [
-      "CVE-2026-119781",
-      "CVE-2026-119782",
-      "CVE-2026-137709"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "citrix-xenserver-vulnerabilities-updated-with-cve",
-      "article-ecbe01a8",
-      "ecbe01a8",
-      "citrix-xenserver-vulnerabilities-updated-with-cve-32a704",
-      "citrix-xenserver-vulnerabilities-updated-with-cve-2026-11978"
-    ]
-  },
-  {
-    "slug": "aurora-adaptive-threat-protection-now-generally-av-3c307103",
-    "title": "Aurora Adaptive Threat Protection Now Generally Available",
-    "summary": "Arctic Wolf releases Aurora Adaptive Threat Protection, an AI-driven platform that detects malicious intent and disrupts attacks mid-flight. The solution uses intent detection to identify and reverse threats before they reach endpoints, addressing the growing volume of daily exploits. The product is generally available; security teams should integrate it into existing detection pipelines and monitor for false positives.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/",
-    "publishedAt": "2026-12-02T20:26:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aurora-adaptive-threat-protection-now-generally-av",
-      "article-3c307103",
-      "3c307103",
-      "aurora-adaptive-threat-protection-now-generally-av-77af45",
-      "aurora-adaptive-threat-protection-now-generally-available"
-    ]
-  },
-  {
-    "slug": "ssh-bots-target-ai-agent-accounts-on-linux-servers-edf5b3c5",
-    "title": "SSH Bots Target AI Agent Accounts on Linux Servers",
-    "summary": "Bots are brute-forcing SSH credentials on Linux servers hosting AI agents, focusing on default usernames such as 'claude' and 'openclaw'. The attacks target accounts created during AI agent setup, exploiting weak or default passwords and increasing login attempts on port 22. Security teams should enforce strong password policies, enable account lockout, and monitor SSH authentication logs for repeated failures.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33570",
-    "publishedAt": "2026-12-02T20:15:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ssh-bots-target-ai-agent-accounts-on-linux-servers",
-      "article-edf5b3c5",
-      "edf5b3c5",
-      "ssh-bots-target-ai-agent-accounts-on-linux-servers-57dd82"
-    ]
-  },
-  {
-    "slug": "ubuntu-util-linux-privilege-escalation-and-dos-vul-aae715d6",
-    "title": "Ubuntu util-linux Privilege Escalation and DoS Vulnerabilities",
-    "summary": "Ubuntu 26.04 LTS faces two util-linux flaws: libmount error handling and nsenter FD leakage. CVE-2026-76642 allows local privilege escalation via mount helper failure, while CVE-2026-78408 lets local attackers terminate privileged processes, causing DoS. Ubuntu advises installing the util-linux update to patch both flaws and prevent privilege escalation and service disruption.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9444-1",
-    "publishedAt": "2026-12-02T20:09:21.000Z",
-    "cves": [
-      "CVE-2026-76642",
-      "CVE-2026-78408"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-util-linux-privilege-escalation-and-dos-vul",
-      "article-aae715d6",
-      "aae715d6",
-      "ubuntu-util-linux-privilege-escalation-and-dos-vul-7e4f7d",
-      "ubuntu-util-linux-privilege-escalation-and-dos-vulnerabiliti"
     ]
   }
 ];
