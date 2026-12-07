@@ -11,6 +11,65 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "palo-alto-ai-papers-accepted-to-neurips-2026-517eec55",
+    "title": "Palo Alto AI Papers Accepted to NeurIPS 2026",
+    "summary": "Palo Alto Networks presented two original AI security papers at the NeurIPS 2026 main conference. The research introduces novel methods for testing model alignment and safeguarding AI evaluators against misalignment risks. The acceptance highlights Palo Alto’s commitment to advancing AI security research within the academic community, reinforcing industry-academic collaboration globally.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+    "publishedAt": "2026-12-07T23:00:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-ai-papers-accepted-to-neurips-2026",
+      "article-517eec55",
+      "517eec55",
+      "palo-alto-ai-papers-accepted-to-neurips-2026-28dacd"
+    ]
+  },
+  {
+    "slug": "cisa-catalogs-critical-azure-api-vulnerability-6380c80f",
+    "title": "CISA Catalogs Critical Azure API Vulnerability",
+    "summary": "CISA added a critical Azure API flaw to its KEV catalog, flagging a high-risk vulnerability in Microsoft Azure services. Microsoft issued a platform-side fix in November, yet detailed information about the flaw remains unavailable, limiting public insight. Administrators should apply the latest Microsoft patches, review Azure API configurations, and monitor for anomalous activity to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+    "publishedAt": "2026-12-07T22:53:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-catalogs-critical-azure-api-vulnerability",
+      "article-6380c80f",
+      "6380c80f",
+      "cisa-catalogs-critical-azure-api-vulnerability-1f58ae"
+    ]
+  },
+  {
+    "slug": "git-lfs-vulnerabilities-enable-command-execution-ee835736",
+    "title": "Git LFS Vulnerabilities Enable Command Execution",
+    "summary": "Git LFS incorrectly parsed .lfsconfig values, enabling a malicious repository to execute commands during fetch or add operations. The flaw, listed as CVE-2026-105802, CVE-2026-105803, CVE-2026-69260, and CVE-2026-69261, also allows shell metacharacter exploitation via SSH URLs and sensitive data leakage through forwarded Cookie headers. Ubuntu’s USN-9723-1 update patches the parsing logic, SSH command construction, and header forwarding to prevent code execution.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9723-1",
+    "publishedAt": "2026-12-07T22:45:46.000Z",
+    "cves": [
+      "CVE-2026-105802",
+      "CVE-2026-105803",
+      "CVE-2026-69260",
+      "CVE-2026-69261"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "git-lfs-vulnerabilities-enable-command-execution",
+      "article-ee835736",
+      "ee835736",
+      "git-lfs-vulnerabilities-enable-command-execution-7e2623"
+    ]
+  },
+  {
     "slug": "red-enterprise-linux-9-zstd-update-addresses-vulne-343c4c4c",
     "title": "Red Enterprise Linux 9 zstd Update Addresses Vulnerabilities",
     "summary": "Red Enterprise Linux 9 users must update the zstd compression library to patch multiple vulnerabilities that could enable arbitrary code execution. The flaws carry an Important impact rating; CVSS base scores are listed in the CVE references, indicating moderate to high exploitability. Red Hat advises installing the latest RHEL 9 zstd packages immediately and verifying package integrity before deployment.",
@@ -297,6 +356,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "expat-xml-parsing-flaws-cause-denial-of-service-002e80c0",
+    "title": "Expat XML Parsing Flaws Cause Denial of Service",
+    "summary": "Expat’s insufficient entropy in hash salt generation and inefficient handling of many-attribute elements let a crafted XML document trigger hash flooding or excessive resource consumption, causing denial of service. The flaws, CVE-2026-139881, CVE-2026-141595, and CVE-2026-141596, also risk crashes when parsing CDATA sections from internal entities. Ubuntu’s USN-9720-1 update patches hash generation, attribute handling, and CDATA parsing to prevent denial-of-service attacks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9720-1",
+    "publishedAt": "2026-12-07T19:07:08.000Z",
+    "cves": [
+      "CVE-2026-139881",
+      "CVE-2026-141595",
+      "CVE-2026-141596"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "expat-xml-parsing-flaws-cause-denial-of-service",
+      "article-002e80c0",
+      "002e80c0",
+      "expat-xml-parsing-flaws-cause-denial-of-service-7e262e"
+    ]
+  },
+  {
     "slug": "usn-9718-1-ncurses-vulnerability-e9bdc58b",
     "title": "USN-9718-1: ncurses vulnerability",
     "summary": "USN-6684-1 fixed a vulnerability in ncurses for Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. This update provides the corresponding update for Ubuntu 22.04 LTS. A local attacker could possibly use this issue to cause ncurses to crash, resulting in a denial of service.",
@@ -415,6 +496,60 @@ export const news: NewsBrief[] = [
       "ed3a7c86",
       "postgresql-rce-vulnerabilities-discovered-in-multi-7e41dd",
       "postgresql-rce-vulnerabilities-discovered-in-multiple-cves"
+    ]
+  },
+  {
+    "slug": "apple-releases-macos-27-3-release-candidate-a35b0fd0",
+    "title": "Apple Releases macOS 27.3 Release Candidate",
+    "summary": "Apple released the macOS 27.3 release candidate, targeting macOS users seeking early access. The candidate incorporates minor bug fixes and performance tweaks, with no disclosed security vulnerabilities or CVEs. Security teams should download the RC from Apple’s official site, validate in a staging environment, and monitor for any unexpected behavior before production rollout.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207e/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-macos-27-3-release-candidate",
+      "article-a35b0fd0",
+      "a35b0fd0",
+      "apple-releases-macos-27-3-release-candidate-288a9d"
+    ]
+  },
+  {
+    "slug": "apple-releases-tvos-27-3-rc-1e5e1c9c",
+    "title": "Apple Releases tvOS 27.3 RC",
+    "summary": "Apple released the tvOS 27.3 release candidate, offering early access to the latest tvOS features. The candidate contains minor bug fixes and performance improvements, with no publicly disclosed security issues or CVEs. Users should download the RC from Apple’s official site, test in a controlled environment, and verify stability before deployment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207d/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-tvos-27-3-rc",
+      "article-1e5e1c9c",
+      "1e5e1c9c",
+      "apple-releases-tvos-27-3-rc-288a9d"
+    ]
+  },
+  {
+    "slug": "apple-releases-visionos-27-3-rc-6fb37771",
+    "title": "Apple Releases visionOS 27.3 RC",
+    "summary": "Apple released the visionOS 27.3 release candidate, giving developers early access to the latest visionOS features. The candidate includes minor bug fixes and performance improvements, with no publicly disclosed security vulnerabilities or CVEs. Users should download the RC from Apple’s official site, test in a staging environment, and verify stability before production deployment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207c/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-visionos-27-3-rc",
+      "article-6fb37771",
+      "6fb37771",
+      "apple-releases-visionos-27-3-rc-288a9d"
     ]
   },
   {
@@ -2279,6 +2414,86 @@ export const news: NewsBrief[] = [
       "article-b84524e7",
       "b84524e7",
       "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "infiniflow-ragflow-lacks-authentication-enabling-r-f723a6a7",
+    "title": "InfiniFlow RAGFlow Lacks Authentication, Enabling Remote RCE",
+    "summary": "A missing authentication flaw in InfiniFlow RAGFlow Sandbox Executor Manager permits remote attackers to run arbitrary code on affected installations. The vulnerability, rated CVSS 7.3, requires no credentials and is exploitable via unauthenticated network traffic, enabling full system compromise. InfiniFlow has released a patch; administrators should apply the update immediately and verify configuration changes to enforce authentication.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1200/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "infiniflow-ragflow-lacks-authentication-enabling-r",
+      "article-f723a6a7",
+      "f723a6a7",
+      "infiniflow-ragflow-lacks-authentication-enabling-r-77f420",
+      "infiniflow-ragflow-lacks-authentication-enabling-remote-rce"
+    ]
+  },
+  {
+    "slug": "infiniflow-ragflow-stringtransform-satisfies-authe-9059cbbe",
+    "title": "InfiniFlow RAGFlow StringTransform Satisfies Authenticated RCE",
+    "summary": "A server-side template injection flaw in InfiniFlow RAGFlow StringTransform allows authenticated attackers to execute arbitrary code on affected systems. The flaw, identified as CVE-2026-28797 and CVE-2026-45312, carries a CVSS score of 8.8 and requires valid credentials to exploit, enabling full system compromise. InfiniFlow has issued a patch; security teams should apply the update promptly and enforce least-privilege access controls.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1199/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-28797",
+      "CVE-2026-45312"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "infiniflow-ragflow-stringtransform-satisfies-authe",
+      "article-9059cbbe",
+      "9059cbbe",
+      "infiniflow-ragflow-stringtransform-satisfies-authe-77f3cf",
+      "infiniflow-ragflow-stringtransform-satisfies-authenticated-r"
+    ]
+  },
+  {
+    "slug": "nvidia-nvtabular-unsafe-reflection-enables-remote-09c46327",
+    "title": "NVIDIA NVTabular Unsafe Reflection Enables Remote RCE",
+    "summary": "An unsafe reflection flaw in NVIDIA NVTabular Workflow allows remote attackers to run arbitrary code when a user opens a malicious file or visits a malicious page. The flaw, CVE-2026-100961, carries a CVSS 7.8 score and requires user interaction, enabling full system compromise. NVIDIA has issued a patch; administrators should update NVTabular and disable unsafe reflection to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1198/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-100961"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nvidia-nvtabular-unsafe-reflection-enables-remote",
+      "article-09c46327",
+      "09c46327",
+      "nvidia-nvtabular-unsafe-reflection-enables-remote-77f3cf",
+      "nvidia-nvtabular-unsafe-reflection-enables-remote-rce"
+    ]
+  },
+  {
+    "slug": "netdata-agent-ebpf-plugin-privilege-escalation-31d02b76",
+    "title": "Netdata Agent ebpf.plugin Privilege Escalation",
+    "summary": "Netdata Agent’s ebpf.plugin has an untrusted search path flaw that local attackers can exploit to elevate privileges. The flaw requires initial low-privilege code execution and allows arbitrary code execution with system rights; CVSS is 7.8. Netdata advises installing the latest patch that corrects the search path handling or disabling the ebpf.plugin until the fix is available.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1196/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "netdata-agent-ebpf-plugin-privilege-escalation",
+      "article-31d02b76",
+      "31d02b76",
+      "netdata-agent-ebpf-plugin-privilege-escalation-77f3cf"
     ]
   },
   {
@@ -9327,221 +9542,6 @@ export const news: NewsBrief[] = [
       "article-e2a10a4a",
       "e2a10a4a",
       "netkit-telnet-cve-enables-root-access-6b4e1d"
-    ]
-  },
-  {
-    "slug": "shell-probes-reveal-honeypot-fingerprint-4e572257",
-    "title": "Shell Probes Reveal Honeypot Fingerprint",
-    "summary": "Shell probes exposed a potential honeypot fingerprint, revealing that attackers were probing for decoy systems across the network. The detection indicates that the honeypot's signature was visible through shell activity, potentially compromising its stealth and undermining its effectiveness. Security teams should review probe patterns, refine detection rules, and adjust honeypot configurations to mitigate exposure and preserve deception.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33546",
-    "publishedAt": "2026-12-03T03:17:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "shell-probes-reveal-honeypot-fingerprint",
-      "article-4e572257",
-      "4e572257",
-      "shell-probes-reveal-honeypot-fingerprint-57dd81"
-    ]
-  },
-  {
-    "slug": "openssh-warns-of-future-quantum-decryption-risk-2dedbde5",
-    "title": "OpenSSH Warns of Future Quantum Decryption Risk",
-    "summary": "OpenSSH 10.1 alerts that quantum computers could later decrypt recorded SSH traffic when legacy key-exchange protocols are used. The warning underscores that current Diffie-Hellman or ECDH exchanges may become vulnerable to quantum attacks, exposing session keys and compromising confidentiality. Users should upgrade to the latest OpenSSH release and migrate to quantum-resistant key-exchange algorithms.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/openssh-post-quantum-cryptography/",
-    "publishedAt": "2026-12-03T02:42:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openssh-warns-of-future-quantum-decryption-risk",
-      "article-2dedbde5",
-      "2dedbde5",
-      "openssh-warns-of-future-quantum-decryption-risk-3249e8"
-    ]
-  },
-  {
-    "slug": "microsoft-investigates-python-rat-supply-chain-att-b4b1895d",
-    "title": "Microsoft Investigates Python RAT Supply-Chain Attack",
-    "summary": "Microsoft discovered tampered Q-Dir and DesktopOK installers that embedded a Python RAT, granting attackers persistent remote access to Windows systems. The backdoor operates natively on Windows, allowing credential theft, lateral movement, and stealth persistence without user interaction. Microsoft recommends verifying installer signatures, disabling unused services, and applying the latest security updates to mitigate the compromise.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-    "publishedAt": "2026-12-03T02:34:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-investigates-python-rat-supply-chain-att",
-      "article-b4b1895d",
-      "b4b1895d",
-      "microsoft-investigates-python-rat-supply-chain-att-5b5444",
-      "microsoft-investigates-python-rat-supply-chain-attack"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-podcast-released-for-december-3-2026-8ee46196",
-    "title": "ISC Stormcast Podcast Released for December 3, 2026",
-    "summary": "The SANS Internet Storm Center published its weekly Stormcast podcast for Thursday, December 3, 2026. The episode covers recent threat intelligence trends, emerging attack techniques, and comprehensive defensive best practices for security professionals. Listeners can access the recording via the ISC website and benefit from the latest insights into the threat landscape.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33572",
-    "publishedAt": "2026-12-03T02:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-podcast-released-for-december-3-2026",
-      "article-8ee46196",
-      "8ee46196",
-      "isc-stormcast-podcast-released-for-december-3-2026-57dd82"
-    ]
-  },
-  {
-    "slug": "emacs-symbol-shorthand-exploit-enables-arbitrary-c-eaf3ee47",
-    "title": "Emacs Symbol Shorthand Exploit Enables Arbitrary Code",
-    "summary": "A flaw in Emacs misinterprets symbol shorthands in opened files, letting attackers trigger arbitrary code if a user opens a crafted file. The issue stems from improper handling of shorthand syntax, potentially enabling remote code execution without authentication; no public exploit yet. Ubuntu released a security update; users should install the latest Emacs package to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9467-1",
-    "publishedAt": "2026-12-03T01:13:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "emacs-symbol-shorthand-exploit-enables-arbitrary-c",
-      "article-eaf3ee47",
-      "eaf3ee47",
-      "emacs-symbol-shorthand-exploit-enables-arbitrary-c-7e4e89",
-      "emacs-symbol-shorthand-exploit-enables-arbitrary-code"
-    ]
-  },
-  {
-    "slug": "openssl-vulnerabilities-threaten-denial-of-service-517743d9",
-    "title": "OpenSSL Vulnerabilities Threaten Denial of Service and RCE",
-    "summary": "OpenSSL in Ubuntu 26.04 LTS contains memory handling flaws that may let remote attackers trigger denial of service or execute code. Identified as CVE-2026-107493, CVE-2026-107494, CVE-2026-107496, and CVE-2026-121482, the bugs arise from improper memory and frame queue handling. Ubuntu has issued patches; administrators should apply updates immediately to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9466-1",
-    "publishedAt": "2026-12-03T00:59:31.000Z",
-    "cves": [
-      "CVE-2026-107493",
-      "CVE-2026-107494",
-      "CVE-2026-107496",
-      "CVE-2026-121482"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "openssl-vulnerabilities-threaten-denial-of-service",
-      "article-517743d9",
-      "517743d9",
-      "openssl-vulnerabilities-threaten-denial-of-service-7e4e8c",
-      "openssl-vulnerabilities-threaten-denial-of-service-and-rce"
-    ]
-  },
-  {
-    "slug": "chrome-159-released-for-android-0778abb8",
-    "title": "Chrome 159 Released for Android",
-    "summary": "Google released Chrome 159 for Android to a small subset of users. The update focuses on stability and performance enhancements, with no security vulnerabilities disclosed. Users can install the update via Google Play within the next few days; bug reports should be filed through the Chrome bug tracker in the near future.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_02017500733.html",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-159-released-for-android",
-      "article-0778abb8",
-      "0778abb8",
-      "chrome-159-released-for-android-57bffb"
-    ]
-  },
-  {
-    "slug": "spice-gtk-vulnerabilities-enable-server-side-explo-942ad68c",
-    "title": "spice-gtk Vulnerabilities Enable Server-Side Exploits",
-    "summary": "spice-gtk failed to validate message sizes during demarshalling, letting a malicious authenticated server crash the client or possibly execute code. The flaw, CVE-2018-10873, and a separate QUIC image decoding issue (CVE-2020-14355) could cause denial of service or remote code execution on Ubuntu 16.04 and 18.04. Ubuntu patched both CVEs; users should update spice-gtk to the latest version.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9465-1",
-    "publishedAt": "2026-12-02T23:39:23.000Z",
-    "cves": [
-      "CVE-2018-10873",
-      "CVE-2020-14355"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "spice-gtk-vulnerabilities-enable-server-side-explo",
-      "article-942ad68c",
-      "942ad68c",
-      "spice-gtk-vulnerabilities-enable-server-side-explo-7e4e90",
-      "spice-gtk-vulnerabilities-enable-server-side-exploits"
-    ]
-  },
-  {
-    "slug": "quantum-threats-demand-crypto-agility-shift-a3fe44e0",
-    "title": "Quantum Threats Demand Crypto-Agility Shift",
-    "summary": "Quantum computing threatens single-algorithm encryption, prompting security experts to advocate for crypto-agility. Threat actors are already preparing to exploit legacy ciphers, making the transition to multi-algorithm schemes urgent. Organizations should adopt modular cryptographic libraries, conduct cipher-strength assessments, and plan phased migrations to mitigate future quantum risks and ensure backward compatibility during the rollout.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
-    "publishedAt": "2026-12-02T23:00:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "quantum-threats-demand-crypto-agility-shift",
-      "article-a3fe44e0",
-      "a3fe44e0",
-      "quantum-threats-demand-crypto-agility-shift-7b581b"
-    ]
-  },
-  {
-    "slug": "usn-9450-1-matio-vulnerabilities-fdc84804",
-    "title": "USN-9450-1: matio vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. (CVE-2022-1515) It was discovered that matio did not properly handle certain MAT files. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-2337) It was discovered that matio did not properly handle certain MAT files.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9450-1",
-    "publishedAt": "2026-12-02T22:37:57.000Z",
-    "cves": [
-      "CVE-2022-1515",
-      "CVE-2025-2337",
-      "CVE-2025-2338"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9450-1-matio-vulnerabilities",
-      "article-fdc84804",
-      "fdc84804",
-      "usn-9450-1-matio-vulnerabilities-7e4f17"
-    ]
-  },
-  {
-    "slug": "osaic-wealth-breach-exposes-3-3-million-personal-r-d51cd60c",
-    "title": "Osaic Wealth Breach Exposes 3.3 Million Personal Records",
-    "summary": "A data breach at Osaic Wealth exposed sensitive personal information of 3.3 million customers. The breach resulted from unauthorized access to the broker-dealer’s customer database, compromising names, addresses, SSNs, and account details, though no financial data was reported. Osaic Wealth notified affected clients, advised monitoring, and is working with security teams to investigate the intrusion and strengthen access controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-    "publishedAt": "2026-12-02T22:32:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "osaic-wealth-breach-exposes-3-3-million-personal-r",
-      "article-d51cd60c",
-      "d51cd60c",
-      "osaic-wealth-breach-exposes-3-3-million-personal-r-13fd65",
-      "osaic-wealth-breach-exposes-3-3-million-personal-records"
     ]
   }
 ];

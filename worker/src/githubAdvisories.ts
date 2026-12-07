@@ -1,5 +1,248 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-97379",
+    "cveID": "CVE-2026-97379",
+    "slug": "cve-2026-97379",
+    "vendor": "RubyGems",
+    "product": "dragonfly",
+    "name": "Dragonfly: Content-Disposition CRLF Header Injection",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 6,
+    "severity": "Medium",
+    "cwe": "CWE-113",
+    "ransomware": false,
+    "description": "Malicious users could potentially upload files with filenames containing \\r\\n characters. If Dragonfly happens to be running in a server that is not checking/sanitizing headers for CRLF characters then it could be used to inject new headers, given that responses from Dragonfly include the header Content-Disposition: filename=\"FILENAME\".",
+    "requiredAction": "Upgrade dragonfly to version 1.4.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m823-94r5-rmmj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97379"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-84991",
+    "cveID": "CVE-2026-84991",
+    "slug": "cve-2026-84991",
+    "vendor": "npm",
+    "product": "whatsapp-api-js",
+    "name": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "The whatsapp-api-js library's built-in node:http and vercel webhook middlewares buffer the entire HTTP POST body into server memory before verifying the WhatsApp x-hub-signature-256 signature. An unauthenticated remote attacker can POST an arbitrarily large body to the webhook endpoint, exhausting the server process's memory and causing a denial of service.",
+    "requiredAction": "Upgrade whatsapp-api-js to version 6.2.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-647v-fx48-f595"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84991"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85281",
+    "cveID": "CVE-2026-85281",
+    "slug": "cve-2026-85281",
+    "vendor": "npm",
+    "product": "express-restify-mongoose",
+    "name": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-943",
+    "ransomware": false,
+    "description": "express-restify-mongoose accepts arbitrary MongoDB query operators from HTTP query parameters without sanitization. An unauthenticated remote attacker can inject $where (or $function/$accumulator in aggregate contexts) to execute server-side JavaScript on the MongoDB instance, enabling denial of service via sleep(), boolean-based data exfiltration of any field value, and authentication bypass.",
+    "requiredAction": "Upgrade express-restify-mongoose to version 9.0.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85281"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-81492",
+    "cveID": "CVE-2026-81492",
+    "slug": "cve-2026-81492",
+    "vendor": "Go",
+    "product": "phonenumbers · nyaruka",
+    "name": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "GetNationalSignificantNumber() allocates a byte slice whose length is taken directly from the number_of_leading_zeros field of the PhoneNumber protobuf message, with no upper bound. This function is called transitively by Format, FormatByPattern, IsValidNumber, GetNumberType, GetRegionCodeForNumber, IsPossibleNumber, GetTimezonesForNumber and others.",
+    "requiredAction": "Upgrade phonenumbers · nyaruka to version 1.8.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81492"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-81193",
+    "cveID": "CVE-2026-81193",
+    "slug": "cve-2026-81193",
+    "vendor": "Go",
+    "product": "phonenumbers · nyaruka",
+    "name": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-248",
+    "ransomware": false,
+    "description": "phonenumbers.Parse() panics with slice bounds out of range when given an RFC3966-style string in which the literal tel: appears after the ;phone-context= parameter.",
+    "requiredAction": "Upgrade phonenumbers · nyaruka to version 1.8.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-374v-j3m9-frpm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81193"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-77284",
+    "cveID": "CVE-2026-77284",
+    "slug": "cve-2026-77284",
+    "vendor": "Pip",
+    "product": "morgan",
+    "name": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "Morgan's mirror command trusts the filename and url fields returned by a package index without validation. A malicious or compromised index — or a network attacker able to tamper with index responses — can supply a filename containing path separators or .., or a non-HTTP download URL, causing Morgan to write attacker-controlled content to arbitrary locations outside the index directory.",
+    "requiredAction": "Upgrade morgan to version 0.15.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77284"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-63008",
+    "cveID": "CVE-2026-63008",
+    "slug": "cve-2026-63008",
+    "vendor": "Composer",
+    "product": "kimai/kimai",
+    "name": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "The SearchHelper class in Kimai interpolates user-controlled meta-field names from search terms directly into DQL (Doctrine Query Language) queries without sanitization. When a search term is formatted as FIELDNAME:VALUE, the FIELDNAME portion is parsed by SearchTermPart and used as-is to construct DQL subquery aliases via string concatenation in sprintf().",
+    "requiredAction": "Upgrade kimai/kimai to version 2.60.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9cxw-hp3c-637x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63008"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-62970",
+    "cveID": "CVE-2026-62970",
+    "slug": "cve-2026-62970",
+    "vendor": "Pip",
+    "product": "nextcloud-mcp-server",
+    "name": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-306",
+    "ransomware": false,
+    "description": "The management endpoints PATCH /api/v1/users/{user_id}/scopes and GET /api/v1/users/{user_id}/access authenticate via _extract_basic_auth, which validates only that the Basic-auth username equals the {user_id} path segment — the password is never checked.",
+    "requiredAction": "Upgrade nextcloud-mcp-server to version 0.126.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-64854",
+    "cveID": "CVE-2026-64854",
+    "slug": "cve-2026-64854",
+    "vendor": "Go",
+    "product": "versitygw · versity",
+    "name": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 9.8,
+    "severity": "Critical",
+    "cwe": "CWE-90",
+    "ransomware": false,
+    "description": "A pre-authentication LDAP filter injection in the LDAP IAM backend allows any unauthenticated network attacker to extract the S3 secret key of any LDAP-backed user (including admin-role users) via a blind boolean oracle, and subsequently authenticate to the gateway as that user with full privileges.",
+    "requiredAction": "Upgrade versitygw · versity to version 1.7.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-64853",
     "cveID": "CVE-2026-64853",
     "slug": "cve-2026-64853",
@@ -1102,249 +1345,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144404"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144405",
-    "cveID": "CVE-2026-144405",
-    "slug": "cve-2026-144405",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-667",
-    "ransomware": false,
-    "description": "On Unix, FileLock locks a regular file that already exists at the lock path, including one another local account created. Under a sticky directory such as /tmp that account owns the file and may remove it while a process holds the lock. The next process to acquire the lock creates and locks a new file at the same path, so two processes hold the same exclusive lock.",
-    "requiredAction": "Upgrade filelock to version 4.2.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-386w-3w6q-9c53"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144405"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144406",
-    "cveID": "CVE-2026-144406",
-    "slug": "cve-2026-144406",
-    "vendor": "npm",
-    "product": "vue-i18n",
-    "name": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "When escapeParameter is enabled (escapeParameterHtml in the Legacy API), Vue I18n sanitizes the translated HTML with sanitizeTranslatedHtml(). The sanitizer reads tags in the same way as the HTML tokenizer, but it does not follow how elements open and close. An element that a translation leaves open, or an end tag that closes an element outside the translation, stays in the result.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144406"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144408",
-    "cveID": "CVE-2026-144408",
-    "slug": "cve-2026-144408",
-    "vendor": "npm",
-    "product": "vue-i18n",
-    "name": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "When escapeParameter is enabled (escapeParameterHtml in the Legacy API), Vue I18n passes the translated string through sanitizeTranslatedHtml(). The sanitizer disables javascript: URLs by rewriting them to about:blank — but only for attributes it can recognize.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9qc3-h48f-7h96"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144408"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145239",
-    "cveID": "CVE-2026-145239",
-    "slug": "cve-2026-145239",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: AuthorizationPolicy ipBlocks, notIpBlocks and source.ip not enforced on waypoints and sidecar HBONE inbound",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 5.6,
-    "severity": "Medium",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "AuthorizationPolicy source.ipBlocks, source.notIpBlocks and the source.ip condition on ambient waypoints, and on sidecars receiving HBONE traffic, match the Envoy internal listener address, not the client IP. DENY rules on ipBlocks fail open, notIpBlocks rules match every request. CUSTOM rules on ipBlocks skip the external authorizer.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261104183325-d9fa8b0cb2f6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9gqj-583v-mpqp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145239"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145236",
-    "cveID": "CVE-2026-145236",
-    "slug": "cve-2026-145236",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: AuthorizationPolicy conditions on request.headers[:authority] are bypassed by changing the host case",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-178",
-    "ransomware": false,
-    "description": "An AuthorizationPolicy when condition on request.headers[:authority] (or request.headers[host]) is matched case-sensitively, so a request with a differently-cased host bypasses it.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261107225437-4f9c89717ca8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7m6f-j3gp-2r53"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145236"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145240",
-    "cveID": "CVE-2026-145240",
-    "slug": "cve-2026-145240",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-288",
-    "ransomware": false,
-    "description": "Istio TPROXY mode: mTLS/AuthorizationPolicy bypass via conntrack ESTABLISHED fast path on ephemeral port reuse",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261107053927-dd6f272a9f0d or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cxwg-46mx-q8hf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145240"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145238",
-    "cveID": "CVE-2026-145238",
-    "slug": "cve-2026-145238",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-476",
-    "ransomware": false,
-    "description": "Any workload with a mesh identity can crash istiod with a single istio.io/debug XDS request whose resource name fails URL parsing, and istiod crash-loops while the request is repeated.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261106204328-1c37c1e13cf2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-635j-qv98-9275"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145238"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144412",
-    "cveID": "CVE-2026-144412",
-    "slug": "cve-2026-144412",
-    "vendor": "Rust (Cargo)",
-    "product": "gotatun",
-    "name": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-755",
-    "ransomware": false,
-    "description": "An unauthenticated sender able to deliver a UDP datagram larger than 4096 bytes to a Windows Device using the built-in transport without windows-gro can stop inbound processing for all peers on that Device. Source inspection indicates that the outage lasts until the application rebuilds the connection. A native Windows loopback test reproduced the receive error.",
-    "requiredAction": "Upgrade gotatun to version 0.10.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fc57-wfhg-7c2w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144412"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144417",
-    "cveID": "CVE-2026-144417",
-    "slug": "cve-2026-144417",
-    "vendor": "Java (Maven)",
-    "product": "org.jeecgframework.jimureport:jimureport-spring-boot4-starter",
-    "name": "JimuReport password-less shares expose unauthenticated SQL injection in /jmreport/qurestSql",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-89",
-    "ransomware": false,
-    "description": "The dataset-preview endpoint POST /jmreport/qurestSql substitutes request parameters into the dataset SQL (jimu_report_db.db_dyn_sql, e.g. select * from rep_demo_order_product where order_fk_id = '${orderId}') using raw string replacement — no binding, no escaping — in current jimureport 2.5.2 (latest release, 2026-09-08). This is the same defective substitution class as CVE-2023-1454.",
-    "requiredAction": "Upgrade org.jeecgframework.jimureport:jimureport-spring-boot4-starter to version 2.5.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-cxjx-4v5m-2vfx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144417"
       }
     ],
     "source": "GITHUB"

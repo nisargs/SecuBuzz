@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:47:46 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Palo Alto AI Papers Accepted to NeurIPS 2026</title>
+      <link>https://secubuzz.com/news/palo-alto-ai-papers-accepted-to-neurips-2026-517eec55</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-ai-papers-accepted-to-neurips-2026-517eec55</guid>
+      <description><![CDATA[Palo Alto Networks presented two original AI security papers at the NeurIPS 2026 main conference. The research introduces novel methods for testing model alignment and safeguarding AI evaluators against misalignment risks. The acceptance highlights Palo Alto’s commitment to advancing AI security research within the academic community, reinforcing industry-academic collaboration globally.]]></description>
+      <pubDate>Mon, 07 Dec 2026 23:00:42 GMT</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/">Unit 42</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>CISA Catalogs Critical Azure API Vulnerability</title>
+      <link>https://secubuzz.com/news/cisa-catalogs-critical-azure-api-vulnerability-6380c80f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-catalogs-critical-azure-api-vulnerability-6380c80f</guid>
+      <description><![CDATA[CISA added a critical Azure API flaw to its KEV catalog, flagging a high-risk vulnerability in Microsoft Azure services. Microsoft issued a platform-side fix in November, yet detailed information about the flaw remains unavailable, limiting public insight. Administrators should apply the latest Microsoft patches, review Azure API configurations, and monitor for anomalous activity to mitigate risk.]]></description>
+      <pubDate>Mon, 07 Dec 2026 22:53:21 GMT</pubDate>
+      <source url="https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog">Dark Reading</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Git LFS Vulnerabilities Enable Command Execution</title>
+      <link>https://secubuzz.com/news/git-lfs-vulnerabilities-enable-command-execution-ee835736</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/git-lfs-vulnerabilities-enable-command-execution-ee835736</guid>
+      <description><![CDATA[Git LFS incorrectly parsed .lfsconfig values, enabling a malicious repository to execute commands during fetch or add operations. The flaw, listed as CVE-2026-105802, CVE-2026-105803, CVE-2026-69260, and CVE-2026-69261, also allows shell metacharacter exploitation via SSH URLs and sensitive data leakage through forwarded Cookie headers. Ubuntu’s USN-9723-1 update patches the parsing logic, SSH command construction, and header forwarding to prevent code execution.]]></description>
+      <pubDate>Mon, 07 Dec 2026 22:45:46 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9723-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Red Enterprise Linux 9 zstd Update Addresses Vulnerabilities</title>
       <link>https://secubuzz.com/news/red-enterprise-linux-9-zstd-update-addresses-vulne-343c4c4c</link>
@@ -143,6 +170,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Expat XML Parsing Flaws Cause Denial of Service</title>
+      <link>https://secubuzz.com/news/expat-xml-parsing-flaws-cause-denial-of-service-002e80c0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/expat-xml-parsing-flaws-cause-denial-of-service-002e80c0</guid>
+      <description><![CDATA[Expat’s insufficient entropy in hash salt generation and inefficient handling of many-attribute elements let a crafted XML document trigger hash flooding or excessive resource consumption, causing denial of service. The flaws, CVE-2026-139881, CVE-2026-141595, and CVE-2026-141596, also risk crashes when parsing CDATA sections from internal entities. Ubuntu’s USN-9720-1 update patches hash generation, attribute handling, and CDATA parsing to prevent denial-of-service attacks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 19:07:08 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9720-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>USN-9718-1: ncurses vulnerability</title>
       <link>https://secubuzz.com/news/usn-9718-1-ncurses-vulnerability-e9bdc58b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/usn-9718-1-ncurses-vulnerability-e9bdc58b</guid>
@@ -195,6 +231,33 @@
       <pubDate>Mon, 07 Dec 2026 18:11:59 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9533-1">Ubuntu Security Notices</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Apple Releases macOS 27.3 Release Candidate</title>
+      <link>https://secubuzz.com/news/apple-releases-macos-27-3-release-candidate-a35b0fd0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-macos-27-3-release-candidate-a35b0fd0</guid>
+      <description><![CDATA[Apple released the macOS 27.3 release candidate, targeting macOS users seeking early access. The candidate incorporates minor bug fixes and performance tweaks, with no disclosed security vulnerabilities or CVEs. Security teams should download the RC from Apple’s official site, validate in a staging environment, and monitor for any unexpected behavior before production rollout.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261207e/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Releases tvOS 27.3 RC</title>
+      <link>https://secubuzz.com/news/apple-releases-tvos-27-3-rc-1e5e1c9c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-tvos-27-3-rc-1e5e1c9c</guid>
+      <description><![CDATA[Apple released the tvOS 27.3 release candidate, offering early access to the latest tvOS features. The candidate contains minor bug fixes and performance improvements, with no publicly disclosed security issues or CVEs. Users should download the RC from Apple’s official site, test in a controlled environment, and verify stability before deployment.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261207d/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Releases visionOS 27.3 RC</title>
+      <link>https://secubuzz.com/news/apple-releases-visionos-27-3-rc-6fb37771</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-visionos-27-3-rc-6fb37771</guid>
+      <description><![CDATA[Apple released the visionOS 27.3 release candidate, giving developers early access to the latest visionOS features. The candidate includes minor bug fixes and performance improvements, with no publicly disclosed security vulnerabilities or CVEs. Users should download the RC from Apple’s official site, test in a staging environment, and verify stability before production deployment.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261207c/">Apple Security Updates</source>
+      <category>General</category>
     </item>
     <item>
       <title>Xcode 27.3 RC Released</title>
@@ -392,69 +455,6 @@
       <description><![CDATA[A DoorDash hack allegedly exposed 274 million unique email addresses, as reported by Have I Been Pwned. The breach involved credential data, potentially enabling phishing or credential stuffing attacks, though no confirmation of active exploitation was reported. Security teams should verify compromised accounts, enforce multi-factor authentication, and monitor for suspicious activity.]]></description>
       <pubDate>Mon, 07 Dec 2026 14:51:42 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>HashiCorp Release Keys Stolen via Compromised Bot Accounts</title>
-      <link>https://secubuzz.com/news/hashicorp-release-keys-stolen-via-compromised-bot-92e53827</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-release-keys-stolen-via-compromised-bot-92e53827</guid>
-      <description><![CDATA[HashiCorp suffered a GitHub breach where attackers compromised two automation bot accounts, harvesting credentials from 12 repositories, including Vault and Terraform providers. The stolen credentials likely included release-signing keys, enabling attackers to sign and distribute malicious updates that could bypass signature verification. HashiCorp must revoke bot tokens, rotate signing keys, and audit repository access controls.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:41:58 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/steal-hashicorp-release-keys/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Microsoft Exchange CVE-2026-145693 Zero-Day Enables Remote Code Execution and Session Hijacking</title>
-      <link>https://secubuzz.com/news/microsoft-exchange-cve-2026-145693-zero-day-enable-2f1ab911</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-cve-2026-145693-zero-day-enable-2f1ab911</guid>
-      <description><![CDATA[Microsoft Exchange Server was compromised by the CVE-2026-145693 zero-day, enabling attackers to hijack user sessions and execute arbitrary code. The flaw, an unauthenticated cross-site scripting vulnerability triggered by malicious email attachments, allows remote code execution without user interaction. Microsoft has released a patch; administrators must apply it immediately, verify session integrity, and monitor for suspicious activity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:40:49 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Opal Zero Introduces AI Agent Kill Switch</title>
-      <link>https://secubuzz.com/news/opal-zero-introduces-ai-agent-kill-switch-48bbac2c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/opal-zero-introduces-ai-agent-kill-switch-48bbac2c</guid>
-      <description><![CDATA[Opal Security launched Runtime Agent Steering in Opal Zero, adding a kill switch that evaluates AI agent calls before execution. The feature links agents to owners and governs access on a just-in-time basis, allowing organizations to block, redirect, or approve tool calls. Security teams should integrate the new steering module to enforce real-time AI governance and reduce unintended agent activity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:37:44 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Greece’s Tax Portal Offline During Cyberattack Probe</title>
-      <link>https://secubuzz.com/news/greece-s-tax-portal-offline-during-cyberattack-pro-b4a763c3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/greece-s-tax-portal-offline-during-cyberattack-pro-b4a763c3</guid>
-      <description><![CDATA[Greece’s online tax portal myAADE was taken offline for nearly three hours amid a cyberattack investigation. Investigators found no evidence of personal data leakage, indicating the attack likely targeted system availability rather than data exfiltration. Authorities recommend monitoring for further disruptions and implementing robust incident response protocols to mitigate future outages.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:32:00 GMT</pubDate>
-      <source url="https://therecord.media/greece-tax-portal-myaade-disruption">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Reddit Accepts £19M Fine for Child Safety Violations</title>
-      <link>https://secubuzz.com/news/reddit-accepts-19m-fine-for-child-safety-violation-88cd85dd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/reddit-accepts-19m-fine-for-child-safety-violation-88cd85dd</guid>
-      <description><![CDATA[Reddit agreed to abandon its appeal and accept a nearly $19 million fine imposed by the U.K. data protection regulator for alleged child safety violations. The penalty follows findings that Reddit failed to implement adequate safeguards against child exploitation content and user harm. The settlement underscores the importance of robust child protection policies and compliance with international data protection standards.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:30:00 GMT</pubDate>
-      <source url="https://therecord.media/reddit-online-safety-uk-fine">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Saviynt Launches AI Agent Identity Authority</title>
-      <link>https://secubuzz.com/news/saviynt-launches-ai-agent-identity-authority-af8f532c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/saviynt-launches-ai-agent-identity-authority-af8f532c</guid>
-      <description><![CDATA[Saviynt announced the general availability of Agent Identity Authority, an IDP designed for AI agents and non-human identities, within its Zuma platform. The solution establishes verifiable identities for AI agents, links their actions to authorizing humans or systems, and preserves delegated authority across agents. Organizations should integrate Agent Identity Authority to enforce authentication, authorization, and audit trails for AI-driven processes.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:27:32 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Banks Leak Hashed SSNs to Reddit and X</title>
-      <link>https://secubuzz.com/news/banks-leak-hashed-ssns-to-reddit-and-x-0de004e4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/banks-leak-hashed-ssns-to-reddit-and-x-0de004e4</guid>
-      <description><![CDATA[Eight banks and credit unions inadvertently transmitted hashed Social Security numbers from unfinished forms to Reddit and X platforms. The incident exposes potential privacy risks, as hashed SSNs can be vulnerable to de-hashing attacks or used for identity fraud. Financial institutions should audit data handling practices, enforce strict access controls, and notify affected customers to mitigate potential misuse.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:22:58 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x">Malwarebytes Labs</source>
       <category>Breach</category>
     </item>
   </channel>
