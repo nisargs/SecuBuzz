@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:44:52 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:45:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Agent Deployment Lacks Security Review</title>
+      <link>https://secubuzz.com/news/ai-agent-deployment-lacks-security-review-80a2ff9f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-deployment-lacks-security-review-80a2ff9f</guid>
+      <description><![CDATA[A support team enabled an AI agent inside a ticketing platform without a separate security review, letting it summarize cases. Later, an admin added a repository and an employee changed roles while automation fed customer emails, widening the agent’s data access. Security teams should enforce AI integration reviews, apply role-based controls, and monitor automated data flows to reduce exposure.]]></description>
+      <pubDate>Mon, 07 Dec 2026 07:00:40 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Freerdp Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-freerdp-security-update-5ff0b9f5</link>
@@ -26,6 +35,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Microsoft Exchange Zero-Day CVE-2026-145693 Exploited</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-zero-day-cve-2026-145693-exploi-fd133297</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-zero-day-cve-2026-145693-exploi-fd133297</guid>
+      <description><![CDATA[Attackers exploit CVE-2026-145693 in Outlook Web Access via a crafted email that triggers malicious JavaScript. The flaw allows arbitrary code execution, carries a CVSS 9.3 score, and is actively exploited. Microsoft has not released a fix; teams should block OWA traffic, enforce email filtering, and monitor for JavaScript until a patch arrives.]]></description>
+      <pubDate>Mon, 07 Dec 2026 06:16:21 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Zizmor Analyzes CI/CD Configs for Security Flaws</title>
       <link>https://secubuzz.com/news/zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7</guid>
@@ -42,6 +60,15 @@
       <pubDate>Mon, 07 Dec 2026 05:51:30 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109268">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apache Submarine CVE-2026-129817 Exploitation Possible</title>
+      <link>https://secubuzz.com/news/apache-submarine-cve-2026-129817-exploitation-poss-97f86286</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-submarine-cve-2026-129817-exploitation-poss-97f86286</guid>
+      <description><![CDATA[Apache disclosed a critical flaw, CVE-2026-129817, in its Submarine machine-learning platform that can bypass API access restrictions via improper authentication. The vulnerability carries a CVSS score of 9.8, enabling attackers to gain unauthorized API access without credentials. No patch is planned; organizations should disable or restrict Submarine API usage, apply network segmentation, and monitor for unauthorized calls.]]></description>
+      <pubDate>Mon, 07 Dec 2026 05:42:14 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>AI Agents Bypass Safety via Plan Injection</title>
@@ -95,6 +122,33 @@
       <description><![CDATA[An update for glib2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Mon, 07 Dec 2026 04:11:28 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109207">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Freerdp Security Update Released</title>
+      <link>https://secubuzz.com/news/red-hat-freerdp-security-update-released-c9606c3c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-freerdp-security-update-released-c9606c3c</guid>
+      <description><![CDATA[Red Hat released an Important security update for freerdp on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses multiple vulnerabilities, each with a CVSS base score listed in the referenced CVE links, but no specific CVE IDs are named. Security teams should apply the freerdp update immediately to mitigate the identified weaknesses.]]></description>
+      <pubDate>Mon, 07 Dec 2026 04:10:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109220">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Nodejs24 Security Update Available</title>
+      <link>https://secubuzz.com/news/red-hat-nodejs24-security-update-available-ee9c1719</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-nodejs24-security-update-available-ee9c1719</guid>
+      <description><![CDATA[Red Hat issued an Important security update for nodejs24 on Red Hat Enterprise Linux 10.2 Extended Update Support. The update patches multiple vulnerabilities, each with a CVSS base score provided in the CVE references, though no specific CVE IDs are listed. Apply the nodejs24 update promptly to eliminate the exposed security weaknesses.]]></description>
+      <pubDate>Mon, 07 Dec 2026 04:03:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109224">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Important haproxy Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-haproxy-update-42b791b4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-haproxy-update-42b791b4</guid>
+      <description><![CDATA[Red Hat issued an important haproxy update for RHEL 10, fixing vulnerabilities that could enable remote exploitation of the load balancer. The advisory lists CVE references with CVSS scores, labeling the flaws as high-severity and enabling remote code execution. Administrators should apply the patch immediately, verify the new haproxy version, and monitor traffic for anomalies to confirm remediation.]]></description>
+      <pubDate>Mon, 07 Dec 2026 04:02:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109228">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -402,60 +456,6 @@
       <pubDate>Sun, 06 Dec 2026 09:10:11 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907">Microsoft MSRC</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>GitHub Container Breakout via process.cwd Exploit</title>
-      <link>https://secubuzz.com/news/github-container-breakout-via-process-cwd-exploit-493ca929</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-container-breakout-via-process-cwd-exploit-493ca929</guid>
-      <description><![CDATA[CVE-2024-21626 enables attackers to escape GitHub-hosted containers by manipulating process.cwd and leaking file descriptors. The flaw allows arbitrary code execution outside the container, granting full host access; a public PoC demonstrates the exploit. GitHub has issued a patch that validates process.cwd paths and closes leaked descriptors; users should update immediately to prevent breakout.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:10:05 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>DNSSEC Complexity Exploitation Stalls DNS Resolvers</title>
-      <link>https://secubuzz.com/news/dnssec-complexity-exploitation-stalls-dns-resolver-dc22e358</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dnssec-complexity-exploitation-stalls-dns-resolver-dc22e358</guid>
-      <description><![CDATA[CVE-2023-50387 lets attackers trigger DNSSEC verification complexity against DNS resolver software. The flaw forces excessive CPU usage, causing denial of service when resolvers handle crafted DNSSEC records; no code execution occurs. Microsoft released a patch limiting verification depth; administrators should apply it immediately and monitor resolver performance to mitigate impact.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:07:57 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>SAP GitHub Breach Review and Patch Tuesday Forecast</title>
-      <link>https://secubuzz.com/news/sap-github-breach-review-and-patch-tuesday-forecas-335862ae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sap-github-breach-review-and-patch-tuesday-forecas-335862ae</guid>
-      <description><![CDATA[Help Net Security published a week-in-review covering SAP’s silence over a GitHub environment breach and upcoming Patch Tuesday updates. It also covers Zurich’s CISO on Microsoft 365, rogue AI projects, and 3 a.m. incidents, providing context for security trends. Readers are encouraged to review the detailed analysis and apply relevant Patch Tuesday advisories to maintain system resilience.]]></description>
-      <pubDate>Sun, 06 Dec 2026 09:00:13 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>FBI Alerts: ARTEX AI Fuels Automated Attacks</title>
-      <link>https://secubuzz.com/news/fbi-alerts-artex-ai-fuels-automated-attacks-e5d8faf7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-alerts-artex-ai-fuels-automated-attacks-e5d8faf7</guid>
-      <description><![CDATA[The FBI warned that threat actors use ARTEX AI to automate attacks on U.S. government agencies and private firms. ARTEX leverages machine-learning to generate phishing, credential-stealing, and malware scripts, enabling attackers to scale operations without manual coding. Security teams should monitor AI-generated anomalies, enforce strict email filtering, and enable multi-factor authentication to mitigate automated attacks.]]></description>
-      <pubDate>Sun, 06 Dec 2026 06:08:51 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical Kernel Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-276a75d9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-276a75d9</guid>
-      <description><![CDATA[Red Hat issued a critical kernel security update for Enterprise Linux 9.6 Extended Update Support, addressing multiple high-impact vulnerabilities. The update mitigates CVEs that allow unauthenticated local privilege escalation and kernel memory corruption, with CVSS scores ranging from 7.5 to 9.0. Administrators should apply the RHSA-2026:109177 package immediately and verify kernel integrity to ensure system security.]]></description>
-      <pubDate>Sun, 06 Dec 2026 04:41:23 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109177">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel Update for RHEL 9.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-2-5ddf5199</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-2-5ddf5199</guid>
-      <description><![CDATA[Red Hat issued a critical kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing multiple kernel flaws. The vulnerabilities could enable privilege escalation or denial of service; Red Hat Product Security rated the impact as Critical, with CVSS base scores for each CVE. Apply the RHSA-2026:109179 update immediately and consult the CVE references for patch details.]]></description>
-      <pubDate>Sun, 06 Dec 2026 03:30:09 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109179">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agent-deployment-lacks-security-review-80a2ff9f",
+    "title": "AI Agent Deployment Lacks Security Review",
+    "summary": "A support team enabled an AI agent inside a ticketing platform without a separate security review, letting it summarize cases. Later, an admin added a repository and an employee changed roles while automation fed customer emails, widening the agent’s data access. Security teams should enforce AI integration reviews, apply role-based controls, and monitor automated data flows to reduce exposure.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
+    "publishedAt": "2026-12-07T07:00:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-deployment-lacks-security-review",
+      "article-80a2ff9f",
+      "80a2ff9f",
+      "ai-agent-deployment-lacks-security-review-4189ec"
+    ]
+  },
+  {
     "slug": "red-hat-issues-freerdp-security-update-5ff0b9f5",
     "title": "Red Hat Issues Freerdp Security Update",
     "summary": "Red Hat issued a security update for freerdp on RHEL 9.8 EUS, addressing multiple vulnerabilities identified by CVE references. The update carries an Important impact rating and includes fixes for critical flaws that could allow remote code execution or privilege escalation. Security teams should apply the update immediately to mitigate the identified risks and maintain system integrity.",
@@ -48,6 +66,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-exchange-zero-day-cve-2026-145693-exploi-fd133297",
+    "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Exploited",
+    "summary": "Attackers exploit CVE-2026-145693 in Outlook Web Access via a crafted email that triggers malicious JavaScript. The flaw allows arbitrary code execution, carries a CVSS 9.3 score, and is actively exploited. Microsoft has not released a fix; teams should block OWA traffic, enforce email filtering, and monitor for JavaScript until a patch arrives.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "publishedAt": "2026-12-07T06:16:21.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-zero-day-cve-2026-145693-exploi",
+      "article-fd133297",
+      "fd133297",
+      "microsoft-exchange-zero-day-cve-2026-145693-exploi-6434f1",
+      "microsoft-exchange-zero-day-cve-2026-145693-exploited"
+    ]
+  },
+  {
     "slug": "zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7",
     "title": "Zizmor Analyzes CI/CD Configs for Security Flaws",
     "summary": "Zizmor is an open-source static analysis tool that scans GitHub Actions workflows, Dependabot, and pre-commit configurations for security issues. It detects misconfigurations such as template injection that expose repository tokens, enabling attackers to inject malicious code into CI pipelines. Integrating Zizmor into CI/CD workflows allows teams to identify and remediate these flaws before code execution, reducing credential theft risk.",
@@ -81,6 +120,27 @@ export const news: NewsBrief[] = [
       "article-5dd58d8d",
       "5dd58d8d",
       "red-hat-issues-xwayland-security-update-2ee48d"
+    ]
+  },
+  {
+    "slug": "apache-submarine-cve-2026-129817-exploitation-poss-97f86286",
+    "title": "Apache Submarine CVE-2026-129817 Exploitation Possible",
+    "summary": "Apache disclosed a critical flaw, CVE-2026-129817, in its Submarine machine-learning platform that can bypass API access restrictions via improper authentication. The vulnerability carries a CVSS score of 9.8, enabling attackers to gain unauthorized API access without credentials. No patch is planned; organizations should disable or restrict Submarine API usage, apply network segmentation, and monitor for unauthorized calls.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "publishedAt": "2026-12-07T05:42:14.000Z",
+    "cves": [
+      "CVE-2026-129817"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apache-submarine-cve-2026-129817-exploitation-poss",
+      "article-97f86286",
+      "97f86286",
+      "apache-submarine-cve-2026-129817-exploitation-poss-1d175c",
+      "apache-submarine-cve-2026-129817-exploitation-possible"
     ]
   },
   {
@@ -191,6 +251,60 @@ export const news: NewsBrief[] = [
       "article-0ae0c5ab",
       "0ae0c5ab",
       "rhsa-2026-109207-moderate-glib2-security-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-freerdp-security-update-released-c9606c3c",
+    "title": "Red Hat Freerdp Security Update Released",
+    "summary": "Red Hat released an Important security update for freerdp on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses multiple vulnerabilities, each with a CVSS base score listed in the referenced CVE links, but no specific CVE IDs are named. Security teams should apply the freerdp update immediately to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109220",
+    "publishedAt": "2026-12-07T04:10:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-freerdp-security-update-released",
+      "article-c9606c3c",
+      "c9606c3c",
+      "red-hat-freerdp-security-update-released-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-nodejs24-security-update-available-ee9c1719",
+    "title": "Red Hat Nodejs24 Security Update Available",
+    "summary": "Red Hat issued an Important security update for nodejs24 on Red Hat Enterprise Linux 10.2 Extended Update Support. The update patches multiple vulnerabilities, each with a CVSS base score provided in the CVE references, though no specific CVE IDs are listed. Apply the nodejs24 update promptly to eliminate the exposed security weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109224",
+    "publishedAt": "2026-12-07T04:03:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-nodejs24-security-update-available",
+      "article-ee9c1719",
+      "ee9c1719",
+      "red-hat-nodejs24-security-update-available-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-haproxy-update-42b791b4",
+    "title": "Red Hat Releases Important haproxy Update",
+    "summary": "Red Hat issued an important haproxy update for RHEL 10, fixing vulnerabilities that could enable remote exploitation of the load balancer. The advisory lists CVE references with CVSS scores, labeling the flaws as high-severity and enabling remote code execution. Administrators should apply the patch immediately, verify the new haproxy version, and monitor traffic for anomalies to confirm remediation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109228",
+    "publishedAt": "2026-12-07T04:02:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-haproxy-update",
+      "article-42b791b4",
+      "42b791b4",
+      "red-hat-releases-important-haproxy-update-2ee48c"
     ]
   },
   {
@@ -9383,116 +9497,6 @@ export const news: NewsBrief[] = [
       "article-6250657c",
       "6250657c",
       "red-hat-releases-xfsprogs-security-update-2ee330"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-xfsprogs-update-for-rhel-10-0-0ee68df3",
-    "title": "Red Hat Issues xfsprogs Update for RHEL 10.0",
-    "summary": "Red Hat released an xfsprogs security update for RHEL 10.0 Extended Update Support. The patch addresses several Important-rated vulnerabilities, with CVSS scores linked to CVE references, protecting the XFS filesystem tools from exploitation. Systems should install RHSA-2026:106285 promptly to close the identified security gaps and maintain compliance with RHEL 10.0 security baselines.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106285",
-    "publishedAt": "2026-12-02T08:14:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-xfsprogs-update-for-rhel-10-0",
-      "article-0ee68df3",
-      "0ee68df3",
-      "red-hat-issues-xfsprogs-update-for-rhel-10-0-2ee330"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106277-important-xfsprogs-security-updat-b3cee2ff",
-    "title": "RHSA-2026:106277: Important: xfsprogs security update",
-    "summary": "An update for xfsprogs is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106277",
-    "publishedAt": "2026-12-02T08:13:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106277-important-xfsprogs-security-updat",
-      "article-b3cee2ff",
-      "b3cee2ff",
-      "rhsa-2026-106277-important-xfsprogs-security-updat-2ee330",
-      "rhsa-2026-106277-important-xfsprogs-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106279-important-xfsprogs-security-updat-86ca6a83",
-    "title": "RHSA-2026:106279: Important: xfsprogs security update",
-    "summary": "An update for xfsprogs is now available for Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On and Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106279",
-    "publishedAt": "2026-12-02T08:13:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106279-important-xfsprogs-security-updat",
-      "article-86ca6a83",
-      "86ca6a83",
-      "rhsa-2026-106279-important-xfsprogs-security-updat-2ee330",
-      "rhsa-2026-106279-important-xfsprogs-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-105998-important-gimp-security-update-9889212b",
-    "title": "RHSA-2026:105998: Important: gimp security update",
-    "summary": "An update for gimp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105998",
-    "publishedAt": "2026-12-02T08:12:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-105998-important-gimp-security-update",
-      "article-9889212b",
-      "9889212b",
-      "rhsa-2026-105998-important-gimp-security-update-2ee2d6"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106289-important-gdb-security-update-6777d65f",
-    "title": "RHSA-2026:106289: Important: gdb security update",
-    "summary": "An update for gdb is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106289",
-    "publishedAt": "2026-12-02T08:11:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106289-important-gdb-security-update",
-      "article-6777d65f",
-      "6777d65f",
-      "rhsa-2026-106289-important-gdb-security-update-2ee330"
-    ]
-  },
-  {
-    "slug": "openai-unveils-gpt-6-2-cyber-for-security-tasks-c9294529",
-    "title": "OpenAI Unveils GPT-6.2 Cyber for Security Tasks",
-    "summary": "OpenAI announced GPT-6.2 Cyber, a new model optimized for cybersecurity tasks, on December 1, 2026. The model claims improved performance and token efficiency over its predecessor, though OpenAI did not disclose benchmark scores or a release date. It is available to eligible Amazon Bedrock customers, with no public release date announced yet.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
-    "publishedAt": "2026-12-02T07:24:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-unveils-gpt-6-2-cyber-for-security-tasks",
-      "article-c9294529",
-      "c9294529",
-      "openai-unveils-gpt-6-2-cyber-for-security-tasks-1b87d0"
     ]
   }
 ];
