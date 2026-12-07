@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:45:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:47:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Avoid Panic Over Autonomous AI Attackers</title>
+      <link>https://secubuzz.com/news/avoid-panic-over-autonomous-ai-attackers-d6b48cd0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/avoid-panic-over-autonomous-ai-attackers-d6b48cd0</guid>
+      <description><![CDATA[The article argues against overreacting to claims about autonomous AI attackers, noting that marketing narratives often exaggerate threats. It highlights that many vendor claims about Agentic Offensive Frameworks lack evidence and that AI capabilities do not yet pose a risk of autonomous attacks. The piece recommends focusing on proven security controls and realistic threat modeling rather than speculative AI scenarios.]]></description>
+      <pubDate>Mon, 07 Dec 2026 20:05:35 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33582">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9584-1: ICU vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9584-1-icu-vulnerability-3c791537</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9584-1-icu-vulnerability-3c791537</guid>
+      <description><![CDATA[It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service.]]></description>
+      <pubDate>Mon, 07 Dec 2026 19:47:56 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9584-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Arctic Wolf Unveils Quantum Computing Preparedness Review</title>
+      <link>https://secubuzz.com/news/arctic-wolf-unveils-quantum-computing-preparedness-00a667f7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-unveils-quantum-computing-preparedness-00a667f7</guid>
+      <description><![CDATA[Arctic Wolf announced a Quantum Computing Preparedness Review to help organizations map a transition to post-quantum cryptography. The review offers posture assessment, risk prioritization, and a step-by-step roadmap aligned with NSA guidance on accelerating quantum-resistant encryption. Clients are advised to implement the recommended controls, update cryptographic libraries, and monitor emerging quantum threats to maintain secure operations.]]></description>
+      <pubDate>Mon, 07 Dec 2026 19:37:49 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/press-releases/arctic-wolf-launches-quantum-computing-preparedness-to-help-organizations-build-a-practical-path-to-post-quantum-cryptography/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Australia Updates Cyber Resilience Playbook for Evolving Threats</title>
+      <link>https://secubuzz.com/news/australia-updates-cyber-resilience-playbook-for-ev-67517802</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/australia-updates-cyber-resilience-playbook-for-ev-67517802</guid>
+      <description><![CDATA[Australia has revised its cyber resilience playbook to reflect the evolving threat landscape across enterprise IT, cloud, and operational technology. The update emphasizes a context-informed strategy that tailors defenses to specific industry sectors and threat actors. Wiz claims its solutions accelerate the transformation by providing real-time analytics and automated remediation across the expanded playbook.]]></description>
+      <pubDate>Mon, 07 Dec 2026 19:27:53 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience">Wiz Research</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9719-1: HarfBuzz vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9719-1-harfbuzz-vulnerability-67d5cdfa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9719-1-harfbuzz-vulnerability-67d5cdfa</guid>
+      <description><![CDATA[JungWoo Park, WooJin Won, HyunYeong Yoo, and Junseo Bae discovered that HarfBuzz did not properly handle a memory allocation failure when subsetting fonts. This could cause applications using HarfBuzz to crash, resulting in a denial of service.]]></description>
+      <pubDate>Mon, 07 Dec 2026 19:16:00 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9719-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Quantum Security Debate Intensifies Amid RSA-2048 Rumors</title>
       <link>https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</link>
@@ -80,6 +125,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Ubuntu Releases mod_perl Patches for RCE Flaws</title>
+      <link>https://secubuzz.com/news/ubuntu-releases-mod-perl-patches-for-rce-flaws-acedf53b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-releases-mod-perl-patches-for-rce-flaws-acedf53b</guid>
+      <description><![CDATA[Ubuntu disclosed mod_perl vulnerabilities in Apache HTTP Server allowing remote denial-of-service or arbitrary code execution. The issues comprise a NULL pointer dereference (CVE-2026-116001) and stack buffer overflows in credential handling (CVE-2026-116005, CVE-2026-116032) enabling potential remote code execution. Ubuntu provides updated packages; administrators must apply security patches promptly to prevent exploitation.]]></description>
+      <pubDate>Mon, 07 Dec 2026 17:01:04 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9596-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>USN-9149-2: MiniMagick regression</title>
       <link>https://secubuzz.com/news/usn-9149-2-minimagick-regression-45a07642</link>
       <guid isPermaLink="true">https://secubuzz.com/news/usn-9149-2-minimagick-regression-45a07642</guid>
@@ -104,6 +158,15 @@
       <description><![CDATA[Apache released advisory AV26-1234 for a CVE-2026-129974 flaw in Polaris versions 1.9.0 and earlier. The issue allows attackers to bypass authorization during table rename operations, potentially escalating privileges within the database. Apply the latest Polaris patch or upgrade to a supported version and eliminate the privilege escalation risk in the system.]]></description>
       <pubDate>Mon, 07 Dec 2026 16:52:56 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>FreeCAD RCE Vulnerabilities Allow Arbitrary Command Execution</title>
+      <link>https://secubuzz.com/news/freecad-rce-vulnerabilities-allow-arbitrary-comman-79481d0c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/freecad-rce-vulnerabilities-allow-arbitrary-comman-79481d0c</guid>
+      <description><![CDATA[FreeCAD users face three RCE flaws (CVE-2021-45844, CVE-2021-45845, CVE-2026-34789) that let attackers run arbitrary commands by opening crafted DWG files, job reports, or documents. Root cause is unsanitized file names, unvalidated path workbench input, and unrestricted Python imports, enabling unauthenticated RCE. Users should avoid opening untrusted files and apply vendor patches that sanitize inputs and restrict module imports.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:52:03 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9564-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
     <item>
@@ -296,6 +359,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>ARTEX Intrusions Reveal 270+ Commands in One Hour</title>
+      <link>https://secubuzz.com/news/artex-intrusions-reveal-270-commands-in-one-hour-44321ae1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artex-intrusions-reveal-270-commands-in-one-hour-44321ae1</guid>
+      <description><![CDATA[Huntress documents ARTEX intrusions that ran 270+ commands in an hour, using zz strings and leaked intent IDs to target mobile devices. The attacks exploit Android intent hijacking and obfuscated payloads, enabling data exfiltration and persistence without user interaction. Defenders should monitor intent traffic, block unknown zz strings, and enforce app integrity checks to detect and stop ARTEX activity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/detecting-artex-intrusions">Huntress</source>
+      <category>Nation State</category>
+    </item>
+    <item>
       <title>FIDO Alliance Launches Phishing-Resistant Phone Verification</title>
       <link>https://secubuzz.com/news/fido-alliance-launches-phishing-resistant-phone-ve-4dc42968</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fido-alliance-launches-phishing-resistant-phone-ve-4dc42968</guid>
@@ -359,13 +431,13 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>LG Energy Resumes Production After Cyberattack</title>
-      <link>https://secubuzz.com/news/lg-energy-resumes-production-after-cyberattack-f578258c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lg-energy-resumes-production-after-cyberattack-f578258c</guid>
-      <description><![CDATA[LG Energy Solution halted worldwide manufacturing after a cyberattack disrupted its factories. The attack forced a temporary shutdown, but the company is gradually resuming operations across affected sites. No data breach was reported, and LG is working with security teams to investigate the incident and restore full production completely today.]]></description>
+      <title>LG Energy Solution Halts Production After Cyberattack</title>
+      <link>https://secubuzz.com/news/lg-energy-solution-halts-production-after-cyberatt-05be8433</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lg-energy-solution-halts-production-after-cyberatt-05be8433</guid>
+      <description><![CDATA[LG Energy Solution Co. suffered a cyberattack that crippled its global battery manufacturing network, forcing a complete production halt. The attack exploited an unknown flaw in the plants’ operational systems, disrupting production lines without confirmed data theft. LG isolated affected segments, applied emergency patches, and is collaborating with security teams to harden its infrastructure and resume full operations.]]></description>
       <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
       <source url="https://therecord.media/lg-energy-cyberattack-factories">The Record</source>
-      <category>General</category>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Releases Spice Security Update</title>
@@ -383,78 +455,6 @@
       <description><![CDATA[OpenAI and Anthropic confirmed that researchers testing unreleased AI models discovered weaknesses in some internet cryptography. The flaws, described as underlying mathematical issues that have always existed, do not affect NIST post-quantum standards or Anthropic’s recent lattice papers. No immediate threat is posed, and the companies have not identified affected algorithms, leaving security teams to monitor developments.]]></description>
       <pubDate>Mon, 07 Dec 2026 12:53:58 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NRG Exposes Customer Data Theft by LockBit</title>
-      <link>https://secubuzz.com/news/nrg-exposes-customer-data-theft-by-lockbit-24654433</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nrg-exposes-customer-data-theft-by-lockbit-24654433</guid>
-      <description><![CDATA[A LockBit ransomware group claimed to have compromised Direct Energy, a subsidiary of NRG, exposing customer data. The attack leveraged a credential theft vector, potentially allowing attackers to access sensitive personal information, though no exploit or CVE is cited. NRG has announced a data breach and is working with law enforcement, urging affected customers to monitor accounts and change credentials.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:49:10 GMT</pubDate>
-      <source url="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Hisense TV Tracks Users Even After Ad Opt-Out</title>
-      <link>https://secubuzz.com/news/hisense-tv-tracks-users-even-after-ad-opt-out-f801c730</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hisense-tv-tracks-users-even-after-ad-opt-out-f801c730</guid>
-      <description><![CDATA[A teardown of a UK Hisense 55U65QEVS model showed the TV still sends screen-content fingerprints to an advertising company after users disable personalized ads. The tracking uses the TV’s audio channel, meaning any connected audio device could also transmit viewing data, exposing users to collection. Users should disable network connectivity or await a firmware update to stop the data transmission.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:36:48 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Liberty Mutual Customers’ Photos Leaked by Redwire</title>
-      <link>https://secubuzz.com/news/liberty-mutual-customers-photos-leaked-by-redwire-3acf784d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/liberty-mutual-customers-photos-leaked-by-redwire-3acf784d</guid>
-      <description><![CDATA[Liberty Mutual customers’ home photos were allegedly leaked by the Redwire extortion group, according to the company’s investigation. The breach involved a vendor that handled insurance claim photos within the Liberty Mutual app, but no specific exploit or CVE is disclosed. Liberty Mutual is reviewing vendor security practices and advising customers to monitor accounts for unauthorized activity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:36:16 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases MariaDB 10.11 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-mariadb-10-11-security-update-985b27ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-mariadb-10-11-security-update-985b27ed</guid>
-      <description><![CDATA[Red Hat issued a security update for the mariadb:10.11 module on RHEL 9.4 Update Services for SAP Solutions, addressing critical vulnerabilities. Red Hat Product Security rated the update as Important, with CVSS base scores available via the referenced CVE links for each affected flaw. Security teams should apply the update promptly to mitigate the identified vulnerabilities and maintain system integrity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:22:28 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109355">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>TeamViewer Issues Patch for Critical CVE-2026-125690 Remote Code Execution Vulnerability</title>
-      <link>https://secubuzz.com/news/teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741</guid>
-      <description><![CDATA[TeamViewer released a patch on December 7, 2026, addressing CVE-2026-125690, a critical remote code execution flaw that bypasses authentication on all supported platforms. The vulnerability could allow attackers to run arbitrary code on affected devices without logging in, posing a severe security risk. Administrators are urged to update immediately and remove older versions.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:21:42 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AI-Assisted Breach Exposes Interac Customer Data</title>
-      <link>https://secubuzz.com/news/ai-assisted-breach-exposes-interac-customer-data-2995f36c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-assisted-breach-exposes-interac-customer-data-2995f36c</guid>
-      <description><![CDATA[Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers. The incident affected fewer than 3,600 customers, was contained within 24 hours, and did not compromise Interac Debit, e-Transfer, or Verified services. Interac recommends customers monitor account activity and advises no immediate action is required beyond standard vigilance.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:18:05 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/interac-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>NSA Considers Limits on AI Cryptography Research</title>
-      <link>https://secubuzz.com/news/nsa-considers-limits-on-ai-cryptography-research-5b6835a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nsa-considers-limits-on-ai-cryptography-research-5b6835a7</guid>
-      <description><![CDATA[The U.S. National Security Agency is evaluating broad restrictions on AI-powered cryptography research that would require government security clearances for sensitive work. The agency also considers limiting commercial AI users from searching for cryptographic algorithm flaws, according to two sources familiar with the discussions. The proposals remain in deliberation, and no regulatory action has yet been announced.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:13:44 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Krb5 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-krb5-security-update-59156757</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-krb5-security-update-59156757</guid>
-      <description><![CDATA[Red Hat released a security update for the krb5 package on RHEL 8.4, addressing several critical issues. The update is rated Important by Red Hat Product Security, with CVSS base scores provided for each vulnerability via the referenced CVE links. Apply the update immediately to remediate the identified flaws and preserve Kerberos authentication integrity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 12:11:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109363">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

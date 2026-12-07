@@ -11,6 +11,98 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "avoid-panic-over-autonomous-ai-attackers-d6b48cd0",
+    "title": "Avoid Panic Over Autonomous AI Attackers",
+    "summary": "The article argues against overreacting to claims about autonomous AI attackers, noting that marketing narratives often exaggerate threats. It highlights that many vendor claims about Agentic Offensive Frameworks lack evidence and that AI capabilities do not yet pose a risk of autonomous attacks. The piece recommends focusing on proven security controls and realistic threat modeling rather than speculative AI scenarios.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33582",
+    "publishedAt": "2026-12-07T20:05:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "avoid-panic-over-autonomous-ai-attackers",
+      "article-d6b48cd0",
+      "d6b48cd0",
+      "avoid-panic-over-autonomous-ai-attackers-57dd82"
+    ]
+  },
+  {
+    "slug": "usn-9584-1-icu-vulnerability-3c791537",
+    "title": "USN-9584-1: ICU vulnerability",
+    "summary": "It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9584-1",
+    "publishedAt": "2026-12-07T19:47:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9584-1-icu-vulnerability",
+      "article-3c791537",
+      "3c791537",
+      "usn-9584-1-icu-vulnerability-7e3f94"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-unveils-quantum-computing-preparedness-00a667f7",
+    "title": "Arctic Wolf Unveils Quantum Computing Preparedness Review",
+    "summary": "Arctic Wolf announced a Quantum Computing Preparedness Review to help organizations map a transition to post-quantum cryptography. The review offers posture assessment, risk prioritization, and a step-by-step roadmap aligned with NSA guidance on accelerating quantum-resistant encryption. Clients are advised to implement the recommended controls, update cryptographic libraries, and monitor emerging quantum threats to maintain secure operations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/press-releases/arctic-wolf-launches-quantum-computing-preparedness-to-help-organizations-build-a-practical-path-to-post-quantum-cryptography/",
+    "publishedAt": "2026-12-07T19:37:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-unveils-quantum-computing-preparedness",
+      "article-00a667f7",
+      "00a667f7",
+      "arctic-wolf-unveils-quantum-computing-preparedness-22719c",
+      "arctic-wolf-unveils-quantum-computing-preparedness-review"
+    ]
+  },
+  {
+    "slug": "australia-updates-cyber-resilience-playbook-for-ev-67517802",
+    "title": "Australia Updates Cyber Resilience Playbook for Evolving Threats",
+    "summary": "Australia has revised its cyber resilience playbook to reflect the evolving threat landscape across enterprise IT, cloud, and operational technology. The update emphasizes a context-informed strategy that tailors defenses to specific industry sectors and threat actors. Wiz claims its solutions accelerate the transformation by providing real-time analytics and automated remediation across the expanded playbook.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience",
+    "publishedAt": "2026-12-07T19:27:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australia-updates-cyber-resilience-playbook-for-ev",
+      "article-67517802",
+      "67517802",
+      "australia-updates-cyber-resilience-playbook-for-ev-2d028e",
+      "australia-updates-cyber-resilience-playbook-for-evolving-thr"
+    ]
+  },
+  {
+    "slug": "usn-9719-1-harfbuzz-vulnerability-67d5cdfa",
+    "title": "USN-9719-1: HarfBuzz vulnerability",
+    "summary": "JungWoo Park, WooJin Won, HyunYeong Yoo, and Junseo Bae discovered that HarfBuzz did not properly handle a memory allocation failure when subsetting fonts. This could cause applications using HarfBuzz to crash, resulting in a denial of service.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9719-1",
+    "publishedAt": "2026-12-07T19:16:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9719-1-harfbuzz-vulnerability",
+      "article-67d5cdfa",
+      "67d5cdfa",
+      "usn-9719-1-harfbuzz-vulnerability-7e2680"
+    ]
+  },
+  {
     "slug": "quantum-security-debate-intensifies-amid-rsa-2048-2719190f",
     "title": "Quantum Security Debate Intensifies Amid RSA-2048 Rumors",
     "summary": "Rumors on X claimed AI could break RSA-2048, a widely used public-key encryption standard. The claim was unfounded, but the discussion highlighted the urgency of post-quantum cryptography research, as Anthropic released four papers and the NSA urged industry to prepare. Security teams should monitor emerging post-quantum algorithms and assess transition plans, but no immediate patch or vulnerability exists.",
@@ -158,6 +250,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-releases-mod-perl-patches-for-rce-flaws-acedf53b",
+    "title": "Ubuntu Releases mod_perl Patches for RCE Flaws",
+    "summary": "Ubuntu disclosed mod_perl vulnerabilities in Apache HTTP Server allowing remote denial-of-service or arbitrary code execution. The issues comprise a NULL pointer dereference (CVE-2026-116001) and stack buffer overflows in credential handling (CVE-2026-116005, CVE-2026-116032) enabling potential remote code execution. Ubuntu provides updated packages; administrators must apply security patches promptly to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9596-1",
+    "publishedAt": "2026-12-07T17:01:04.000Z",
+    "cves": [
+      "CVE-2026-116001",
+      "CVE-2026-116005",
+      "CVE-2026-116032"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-releases-mod-perl-patches-for-rce-flaws",
+      "article-acedf53b",
+      "acedf53b",
+      "ubuntu-releases-mod-perl-patches-for-rce-flaws-7e3f18"
+    ]
+  },
+  {
     "slug": "usn-9149-2-minimagick-regression-45a07642",
     "title": "USN-9149-2: MiniMagick regression",
     "summary": "USN-9149-1 fixed a vulnerability in MiniMagick. Unfortunately, the fix for CVE-2019-13574 caused MiniMagick to fail to open local files whose names contained spaces, percent signs, non-ASCII characters, or colons. This update also provides the fix for Ubuntu 16.04 LTS.",
@@ -215,6 +329,29 @@ export const news: NewsBrief[] = [
       "5eb06e88",
       "apache-polaris-vulnerability-cve-2026-129974-explo-5d2c7c",
       "apache-polaris-vulnerability-cve-2026-129974-exploits-author"
+    ]
+  },
+  {
+    "slug": "freecad-rce-vulnerabilities-allow-arbitrary-comman-79481d0c",
+    "title": "FreeCAD RCE Vulnerabilities Allow Arbitrary Command Execution",
+    "summary": "FreeCAD users face three RCE flaws (CVE-2021-45844, CVE-2021-45845, CVE-2026-34789) that let attackers run arbitrary commands by opening crafted DWG files, job reports, or documents. Root cause is unsanitized file names, unvalidated path workbench input, and unrestricted Python imports, enabling unauthenticated RCE. Users should avoid opening untrusted files and apply vendor patches that sanitize inputs and restrict module imports.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9564-1",
+    "publishedAt": "2026-12-07T16:52:03.000Z",
+    "cves": [
+      "CVE-2021-45844",
+      "CVE-2021-45845",
+      "CVE-2026-34789"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "freecad-rce-vulnerabilities-allow-arbitrary-comman",
+      "article-79481d0c",
+      "79481d0c",
+      "freecad-rce-vulnerabilities-allow-arbitrary-comman-7e407c",
+      "freecad-rce-vulnerabilities-allow-arbitrary-command-executio"
     ]
   },
   {
@@ -638,6 +775,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "artex-intrusions-reveal-270-commands-in-one-hour-44321ae1",
+    "title": "ARTEX Intrusions Reveal 270+ Commands in One Hour",
+    "summary": "Huntress documents ARTEX intrusions that ran 270+ commands in an hour, using zz strings and leaked intent IDs to target mobile devices. The attacks exploit Android intent hijacking and obfuscated payloads, enabling data exfiltration and persistence without user interaction. Defenders should monitor intent traffic, block unknown zz strings, and enforce app integrity checks to detect and stop ARTEX activity.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/detecting-artex-intrusions",
+    "publishedAt": "2026-12-07T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-intrusions-reveal-270-commands-in-one-hour",
+      "article-44321ae1",
+      "44321ae1",
+      "artex-intrusions-reveal-270-commands-in-one-hour-1edaa0"
+    ]
+  },
+  {
     "slug": "fido-alliance-launches-phishing-resistant-phone-ve-4dc42968",
     "title": "FIDO Alliance Launches Phishing-Resistant Phone Verification",
     "summary": "The FIDO Alliance introduced a Phone Number Possession Verification (PNPV) standard to counter SMS OTP phishing. PNPV builds on cryptographic phone-number verification concepts and a phone-number possession API, aiming to provide a globally interoperable, privacy-preserving authentication layer. Security teams should adopt the standard once published, integrate it with existing FIDO2 credentials, and monitor for implementation gaps.",
@@ -768,21 +923,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "lg-energy-resumes-production-after-cyberattack-f578258c",
-    "title": "LG Energy Resumes Production After Cyberattack",
-    "summary": "LG Energy Solution halted worldwide manufacturing after a cyberattack disrupted its factories. The attack forced a temporary shutdown, but the company is gradually resuming operations across affected sites. No data breach was reported, and LG is working with security teams to investigate the incident and restore full production completely today.",
-    "category": "General",
-    "severity": "LOW",
+    "slug": "lg-energy-solution-halts-production-after-cyberatt-05be8433",
+    "title": "LG Energy Solution Halts Production After Cyberattack",
+    "summary": "LG Energy Solution Co. suffered a cyberattack that crippled its global battery manufacturing network, forcing a complete production halt. The attack exploited an unknown flaw in the plants’ operational systems, disrupting production lines without confirmed data theft. LG isolated affected segments, applied emergency patches, and is collaborating with security teams to harden its infrastructure and resume full operations.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
     "source": "The Record",
     "sourceUrl": "https://therecord.media/lg-energy-cyberattack-factories",
     "publishedAt": "2026-12-07T13:00:00.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+      }
+    ],
     "aliases": [
-      "lg-energy-resumes-production-after-cyberattack",
-      "article-f578258c",
-      "f578258c",
-      "lg-energy-resumes-production-after-cyberattack-146a27"
+      "lg-energy-solution-halts-production-after-cyberatt",
+      "article-05be8433",
+      "05be8433",
+      "lg-energy-solution-halts-production-after-cyberatt-146a27",
+      "lg-energy-solution-halts-production-after-cyberattack"
     ]
   },
   {
@@ -1048,6 +1209,27 @@ export const news: NewsBrief[] = [
       "article-7ac1d7f7",
       "7ac1d7f7",
       "red-hat-issues-important-update-for-curl-2ee491"
+    ]
+  },
+  {
+    "slug": "cisa-adds-one-known-exploited-vulnerability-to-cat-0a35c20e",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "publishedAt": "2026-12-07T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-one-known-exploited-vulnerability-to-cat",
+      "article-0a35c20e",
+      "0a35c20e",
+      "cisa-adds-one-known-exploited-vulnerability-to-cat-174889",
+      "cisa-adds-one-known-exploited-vulnerability-to-catalog"
     ]
   },
   {
@@ -9365,137 +9547,6 @@ export const news: NewsBrief[] = [
       "aae715d6",
       "ubuntu-util-linux-privilege-escalation-and-dos-vul-7e4f7d",
       "ubuntu-util-linux-privilege-escalation-and-dos-vulnerabiliti"
-    ]
-  },
-  {
-    "slug": "red-hat-postgresql-12-update-addresses-security-fl-2ffde2ad",
-    "title": "Red Hat PostgreSQL 12 Update Addresses Security Flaws",
-    "summary": "A security update for the PostgreSQL 12 module on Red Hat Enterprise Linux 8 addresses multiple vulnerabilities. The update mitigates several vulnerabilities rated as Important by Red Hat Product Security, potentially allowing unauthorized access or privilege escalation. Red Hat recommends applying the update immediately; no workarounds are provided to protect against exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107012",
-    "publishedAt": "2026-12-02T19:52:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-postgresql-12-update-addresses-security-fl",
-      "article-2ffde2ad",
-      "2ffde2ad",
-      "red-hat-postgresql-12-update-addresses-security-fl-2ee39c",
-      "red-hat-postgresql-12-update-addresses-security-flaws"
-    ]
-  },
-  {
-    "slug": "watchguard-pop3-parser-buffer-overflow-enables-rce-92367230",
-    "title": "WatchGuard POP3 Parser Buffer Overflow Enables RCE",
-    "summary": "A buffer overflow in WatchGuard Endpoint Security’s POP3 parser allows remote code execution on versions prior to 8.00.26.00013. The flaw, identified as CVE-2026-138716, permits unauthenticated attackers to execute arbitrary code, potentially compromising affected endpoints. WatchGuard recommends applying the latest security update and reviewing vendor advisories for affected installations to mitigate exploitation risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222",
-    "publishedAt": "2026-12-02T19:42:36.000Z",
-    "cves": [
-      "CVE-2026-138716"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "watchguard-pop3-parser-buffer-overflow-enables-rce",
-      "article-92367230",
-      "92367230",
-      "watchguard-pop3-parser-buffer-overflow-enables-rce-3353bc"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107020-critical-automation-dashboard-rel-125f5fea",
-    "title": "RHSA-2026:107020: Critical: Automation Dashboard Release 0.12",
-    "summary": "Updated Ansible Automation Platform Automation Dashboard container images are now available in the Red Hat container registry. This release includes a security update for Ansible Automation Platform Automation Dashboard.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107020",
-    "publishedAt": "2026-12-02T19:36:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107020-critical-automation-dashboard-rel",
-      "article-125f5fea",
-      "125f5fea",
-      "rhsa-2026-107020-critical-automation-dashboard-rel-2ee39c",
-      "rhsa-2026-107020-critical-automation-dashboard-release-0-12"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-update-for-redhat-pki-d674bbeb",
-    "title": "Red Hat Releases Critical Update for redhat-pki",
-    "summary": "Red Hat released a critical update for redhat-pki in the Certificate System 11.0 on RHEL 10. The patch fixes vulnerabilities that could let attackers compromise certificate issuance, with CVSS scores indicating high impact, though no public exploit is documented. Administrators should apply the update immediately and verify the certificate system runs the patched version to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107019",
-    "publishedAt": "2026-12-02T19:35:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-update-for-redhat-pki",
-      "article-d674bbeb",
-      "d674bbeb",
-      "red-hat-releases-critical-update-for-redhat-pki-2ee39c"
-    ]
-  },
-  {
-    "slug": "ai-pentest-tool-breaches-isp-linux-servers-bea9aeab",
-    "title": "AI Pentest Tool Breaches ISP Linux Servers",
-    "summary": "Hackers employed the CyberStrikeAI penetration-testing framework to breach an ISP’s Linux servers and access subscriber records. The attackers planted PHP shells, enabling persistent footholds and facilitating exfiltration of sensitive customer data. Security teams should patch vulnerable services, enforce strict access controls, and conduct thorough forensic analysis to identify compromised accounts.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-    "publishedAt": "2026-12-02T19:30:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-pentest-tool-breaches-isp-linux-servers",
-      "article-bea9aeab",
-      "bea9aeab",
-      "ai-pentest-tool-breaches-isp-linux-servers-6b4d7e"
-    ]
-  },
-  {
-    "slug": "foxconn-breach-whitearmor-demands-15m-ransom-c882431f",
-    "title": "Foxconn Breach: WhiteArmor Demands $15M Ransom",
-    "summary": "Foxconn confirmed a security breach after WhiteArmor claimed to have stolen 55 GB of company data and demanded a $15 million ransom. The theft likely involved sensitive intellectual property and internal documents, exposing Foxconn to significant operational and reputational risk. Foxconn should conduct a full incident response, notify affected stakeholders, and apply security hardening to prevent future intrusions.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-    "publishedAt": "2026-12-02T19:28:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "foxconn-breach-whitearmor-demands-15m-ransom",
-      "article-c882431f",
-      "c882431f",
-      "foxconn-breach-whitearmor-demands-15m-ransom-133948"
-    ]
-  },
-  {
-    "slug": "agentic-penetration-frameworks-accelerate-internet-86c42850",
-    "title": "Agentic Penetration Frameworks Accelerate Internet-Facing Attacks",
-    "summary": "Arctic Wolf observed threat actors deploying agentic penetration testing frameworks to probe and exploit internet-facing applications, achieving rapid initial access. The frameworks enabled lateral movement within compromised environments and facilitated access to sensitive data, though the tactics mirrored established methods. Security teams should monitor for anomalous scanning patterns, enforce least privilege, and apply network segmentation to mitigate rapid agentic intrusion.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/",
-    "publishedAt": "2026-12-02T19:17:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "agentic-penetration-frameworks-accelerate-internet",
-      "article-86c42850",
-      "86c42850",
-      "agentic-penetration-frameworks-accelerate-internet-1dee89",
-      "agentic-penetration-frameworks-accelerate-internet-facing-at"
     ]
   }
 ];

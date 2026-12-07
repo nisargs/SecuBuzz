@@ -1,5 +1,59 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-115875",
+    "cveID": "CVE-2026-115875",
+    "slug": "cve-2026-115875",
+    "vendor": "Pip",
+    "product": "everos",
+    "name": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "Action: upgrade to everos 1.2.1. Every release except 1.1.4 is affected — see the table below for the exact ranges. The knowledge document upload used the client-supplied filename to build the path where the original file is stored, without validating it. A filename containing ..",
+    "requiredAction": "Upgrade everos to version 1.1.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115875"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-104088",
+    "cveID": "CVE-2026-104088",
+    "slug": "cve-2026-104088",
+    "vendor": "Go",
+    "product": "openbao · openbao",
+    "name": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+    "dateAdded": "2026-12-07",
+    "dueDate": "",
+    "cvss": 9.2,
+    "severity": "Critical",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "OpenBao's request handling mechanism did not validate operation type when non-HTTP API requests were created, such as with inline authentication and workflows. Certain internal operation types would result in token issues when handled as a login request.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104088"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-140119",
     "cveID": "CVE-2026-140119",
     "slug": "cve-2026-140119",
@@ -1291,60 +1345,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144302"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144306",
-    "cveID": "CVE-2026-144306",
-    "slug": "cve-2026-144306",
-    "vendor": "npm",
-    "product": "engine.io",
-    "name": "Socket.IO: Engine.IO DoS via memory exhaustion",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "A Denial-of-Service (DoS) vulnerability exists in Engine.IO server due to unbounded chunk buffering when processing polling POST requests. This vulnerability primarily affects direct connections to the Engine.IO server (without a reverse proxy), as most reverse proxies (Nginx, HAProxy, Apache) will concatenate chunks before forwarding them to the backend.",
-    "requiredAction": "Upgrade engine.io to version 6.6.13 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c8pq-854x-25q2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144306"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141514",
-    "cveID": "CVE-2026-141514",
-    "slug": "cve-2026-141514",
-    "vendor": "npm",
-    "product": "minimatch",
-    "name": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.7,
-    "severity": "Low",
-    "cwe": "CWE-1321",
-    "ransomware": false,
-    "description": "minimatch's module-global matcher cache can be poisoned by a proto key in the options object passed to minimatch(). optionsKey() scores that key the same as no options at all, while copyOptions()'s bare for...in loop re-parents its copy onto the attacker's prototype instead of copying it as an own property — one caller doing this is enough to flip the cached matcher's case-sensitivity for every...",
-    "requiredAction": "Upgrade minimatch to version 11.0.10 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3924-r96c-gp9w"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141514"
       }
     ],
     "source": "GITHUB"
