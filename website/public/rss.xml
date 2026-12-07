@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:45:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:46:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NRG Energy Exposes Customer Data</title>
+      <link>https://secubuzz.com/news/nrg-energy-exposes-customer-data-05a55215</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nrg-energy-exposes-customer-data-05a55215</guid>
+      <description><![CDATA[NRG Energy disclosed a data breach after attackers accessed personal information of an unknown number of customers. The incident involved unauthorized access to customer records, but the specific vulnerability exploited remains undisclosed. NRG Energy has notified affected customers and is collaborating with security teams to investigate and mitigate the breach.]]></description>
+      <pubDate>Mon, 07 Dec 2026 11:18:27 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>PingIDM Vulnerabilities Enable Privilege Escalation</title>
+      <link>https://secubuzz.com/news/pingidm-vulnerabilities-enable-privilege-escalatio-94ae74b5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pingidm-vulnerabilities-enable-privilege-escalatio-94ae74b5</guid>
+      <description><![CDATA[PingIDM servers suffered exploitation of critical vulnerabilities that enabled attackers to elevate privileges and run arbitrary scripts. The flaws stem from insufficient input validation in the IDM authentication module, allowing remote code execution with administrative rights. Ping Identity released patches for the affected components; administrators should update immediately and enforce least-privilege access controls.]]></description>
+      <pubDate>Mon, 07 Dec 2026 10:49:47 GMT</pubDate>
+      <source url="https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Phishers Use Fake Adobe Updates for Remote Control</title>
+      <link>https://secubuzz.com/news/phishers-use-fake-adobe-updates-for-remote-control-bacc2c50</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/phishers-use-fake-adobe-updates-for-remote-control-bacc2c50</guid>
+      <description><![CDATA[Hackers leveraged phishing emails and counterfeit Adobe update pages to trick employees into installing malware that grants remote control. The malicious payload bypasses user authentication by masquerading as a legitimate update, enabling attackers to execute arbitrary commands on victim systems. Security teams should block Adobe update URLs, enforce email filtering, and educate users to verify update authenticity before installation.]]></description>
+      <pubDate>Mon, 07 Dec 2026 10:42:01 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-adobe-update-emails/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Android 18 Beta Adds NFC Payment Fraud Safeguards</title>
       <link>https://secubuzz.com/news/android-18-beta-adds-nfc-payment-fraud-safeguards-2d2a6e12</link>
@@ -17,6 +44,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware</title>
+      <link>https://secubuzz.com/news/hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-73328bf0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-73328bf0</guid>
+      <description><![CDATA[NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual servers running on the affected systems had communicated with external addresses.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:54:03 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109324: Important: libreoffice security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109324-important-libreoffice-security-up-eaf8adbe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109324-important-libreoffice-security-up-eaf8adbe</guid>
+      <description><![CDATA[An update for libreoffice is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:40:52 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109324">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>German Police Shut Down SEVA Crypto Laundering Service</title>
       <link>https://secubuzz.com/news/german-police-shut-down-seva-crypto-laundering-ser-13f6ca78</link>
       <guid isPermaLink="true">https://secubuzz.com/news/german-police-shut-down-seva-crypto-laundering-ser-13f6ca78</guid>
@@ -24,6 +69,15 @@
       <pubDate>Mon, 07 Dec 2026 09:38:55 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Synology Exposes NAS Files via CMS Flaws</title>
+      <link>https://secubuzz.com/news/synology-exposes-nas-files-via-cms-flaws-177e61e0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/synology-exposes-nas-files-via-cms-flaws-177e61e0</guid>
+      <description><![CDATA[Synology disclosed eight vulnerabilities in its Central Management System package for NAS devices. The flaws enable remote attackers to read or alter files, with several capable of disrupting service; one bug requires no authentication. Synology marked the issues as resolved in its December 3, 2026 advisory and recommends installing the latest firmware updates.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:37:45 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/critical-synology-nas-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>OpenAI, Anthropic Find Flaws in P-256 Cryptography</title>
@@ -41,6 +95,24 @@
       <description><![CDATA[Parrot Security released Parrot OS 7.5 on December 5, featuring Metasploit 6.5.8, new security utilities, and Linux kernel 7.2.11. The update resolves a package conflict that previously blocked OpenVAS installation on the Echo series, improving tool compatibility. A Hyprland live edition is also included, offering an alternative desktop environment while KDE Plasma remains the default.]]></description>
       <pubDate>Mon, 07 Dec 2026 09:23:52 GMT</pubDate>
       <source url="https://cybersecuritynews.com/parrot-os-7-5-released/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109323: Moderate: qt5-qtbase security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109323-moderate-qt5-qtbase-security-upda-ed1b1d7b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109323-moderate-qt5-qtbase-security-upda-ed1b1d7b</guid>
+      <description><![CDATA[An update for qt5-qtbase is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:13:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109323">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>LG Energy Halts Production After Cyberattack</title>
+      <link>https://secubuzz.com/news/lg-energy-halts-production-after-cyberattack-fd09facd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lg-energy-halts-production-after-cyberattack-fd09facd</guid>
+      <description><![CDATA[LG Energy Solution suspended battery production at all 15 plants worldwide after detecting a cyberattack on December 6, 2026. The attack forced the company to shut down network systems to prevent further damage, halting domestic and overseas operations. Seven plants resumed production by 3 p.m.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:01:33 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/lg-energy-solution-cyberattack/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -323,6 +395,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Red Hat Issues OpenSSH Update for RHEL7 ELS</title>
+      <link>https://secubuzz.com/news/red-hat-issues-openssh-update-for-rhel7-els-779ea8ea</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-openssh-update-for-rhel7-els-779ea8ea</guid>
+      <description><![CDATA[Red Hat released an OpenSSH update for Red Enterprise Linux 7 Extended Lifecycle Support. The advisory lists multiple OpenSSH vulnerabilities with CVSS scores, rated as Important, but no CVE IDs are named in the brief. Red Hat recommends applying the update immediately; detailed CVSS data is available via the referenced CVE links.]]></description>
+      <pubDate>Mon, 07 Dec 2026 03:54:53 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109233">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109215: Important: xorg-x11-server-Xwayland security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109215-important-xorg-x11-server-xwaylan-9c5fe76d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109215-important-xorg-x11-server-xwaylan-9c5fe76d</guid>
+      <description><![CDATA[An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 03:50:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109215">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131</guid>
@@ -365,96 +455,6 @@
       <description><![CDATA[Red Hat released an update for the Xorg Xwayland server on RHEL 9.6 Extended Update Support, addressing a security flaw identified by Red Hat Product Security. The flaw, rated Important, could allow an attacker to exploit the Xwayland rendering subsystem, potentially leading to privilege escalation or denial of service. Red Hat recommends applying the update immediately to mitigate the risk.]]></description>
       <pubDate>Mon, 07 Dec 2026 02:53:06 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109216">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Xwayland Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-xwayland-security-update-19c50839</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-xwayland-security-update-19c50839</guid>
-      <description><![CDATA[Red Hat released an update for the Xorg Xwayland server on RHEL 10.0 Extended Update Support, addressing a security flaw identified by Red Hat Product Security. The flaw, rated Important, could allow an attacker to exploit the Xwayland rendering subsystem, potentially leading to privilege escalation or denial of service. Red Hat recommends applying the update immediately to mitigate the risk.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:49:13 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109213">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>zstd update for RHEL 10</title>
-      <link>https://secubuzz.com/news/zstd-update-for-rhel-10-7264c4a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zstd-update-for-rhel-10-7264c4a7</guid>
-      <description><![CDATA[An update for zstd on RHEL 10 addresses security issues identified by Red Hat Product Security, referencing multiple CVE entries. The vulnerabilities carry an Important impact rating, with CVSS base scores available via the linked CVE references. Red Hat recommends applying the patch promptly to prevent exploitation of the compression library.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:22:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109203">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>gstreamer1-plugins-base update for RHEL 8.6</title>
-      <link>https://secubuzz.com/news/gstreamer1-plugins-base-update-for-rhel-8-6-e5b19095</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gstreamer1-plugins-base-update-for-rhel-8-6-e5b19095</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-base on RHEL 8.6 addresses security issues identified by Red Hat Product Security, covering multiple CVE references. The vulnerabilities carry an Important impact rating, with CVSS base scores available through the linked CVE entries. Red Hat recommends applying the patch immediately to mitigate potential exploitation of the affected media processing components.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:21:36 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109217">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues GStreamer Plugin Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gstreamer-plugin-update-673f85a5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gstreamer-plugin-update-673f85a5</guid>
-      <description><![CDATA[A security update addresses vulnerabilities in the gstreamer1-plugins-base package on Red Hat Enterprise Linux 8.4. The flaws, rated Important by Red Hat Product Security, could enable local or remote code execution via media processing, though no active exploitation has been observed. Red Hat has issued the patch; administrators should apply it promptly to prevent potential compromise.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:17:01 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109218">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat releases krb5 security update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-krb5-security-update-3bb1e81c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-krb5-security-update-3bb1e81c</guid>
-      <description><![CDATA[Red Hat released a krb5 update on RHEL 8.8 for SAP Solutions and Telecommunications, fixing a flaw that could allow remote code execution via malformed Kerberos tickets. The vulnerability arises from inadequate validation of Kerberos credential fields, enabling unauthenticated attackers to execute arbitrary code; no public exploit is documented. Red Hat issued the patch; administrators should apply it promptly.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:15:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109209">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ISC Stormcast Podcast - December 7, 2026</title>
-      <link>https://secubuzz.com/news/isc-stormcast-podcast-december-7-2026-b4357851</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-december-7-2026-b4357851</guid>
-      <description><![CDATA[The ISC Stormcast podcast released on December 7, 2026 covers current threat landscape and security trends. The episode discusses emerging attack vectors, threat actor tactics, and defensive strategies relevant to security professionals weekly. Listeners can access the full recording via the provided SANS link, enabling continuous threat intelligence updates daily.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:15:11 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33580">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat releases freerdp security update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-freerdp-security-update-86fa22c7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-freerdp-security-update-86fa22c7</guid>
-      <description><![CDATA[Red Hat released a freerdp update on RHEL 9.2 for SAP Solutions, fixing a flaw that could allow remote code execution via malformed RDP packets. The flaw is due to insufficient input validation in the RDP parser, enabling unauthenticated code execution; no public exploit is known. Red Hat issued the patch; administrators should apply it promptly.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:15:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109204">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates Dnsmasq for Enterprise Linux 10.2</title>
-      <link>https://secubuzz.com/news/red-hat-updates-dnsmasq-for-enterprise-linux-10-2-4c6b66b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-dnsmasq-for-enterprise-linux-10-2-4c6b66b1</guid>
-      <description><![CDATA[Red Hat issued an important security update addressing a vulnerability in dnsmasq for Red Hat Enterprise Linux 10.2 Extended Update Support systems. The identified vulnerability carries an Important severity impact rating from Red Hat Product Security with corresponding Common Vulnerability Scoring System metrics. Security teams managing Red Hat Enterprise Linux 10.]]></description>
-      <pubDate>Mon, 07 Dec 2026 02:11:14 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109202">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OpenSSH Switches Default Key to ECDSA P-384</title>
-      <link>https://secubuzz.com/news/openssh-switches-default-key-to-ecdsa-p-384-dc1dbf4e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openssh-switches-default-key-to-ecdsa-p-384-dc1dbf4e</guid>
-      <description><![CDATA[OpenSSH developers switched the development branch default key generation from Ed25519 to ECDSA P-384 on December 3, 2026. The commit raises default ECDSA key size from 256 to 384 bits, changing ssh-keygen behavior without explicit options. Administrators must verify compatibility with existing key-based authentication workflows.]]></description>
-      <pubDate>Mon, 07 Dec 2026 01:40:19 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Patches Important Dnsmasq Security Vulnerability</title>
-      <link>https://secubuzz.com/news/red-hat-patches-important-dnsmasq-security-vulnera-82a122ba</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-important-dnsmasq-security-vulnera-82a122ba</guid>
-      <description><![CDATA[Red Hat released a security update for the dnsmasq network service component affecting Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security classified the underlying security flaw with an Important impact rating, providing associated Common Vulnerability Scoring System base scores.]]></description>
-      <pubDate>Mon, 07 Dec 2026 01:17:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109201">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

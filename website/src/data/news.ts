@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nrg-energy-exposes-customer-data-05a55215",
+    "title": "NRG Energy Exposes Customer Data",
+    "summary": "NRG Energy disclosed a data breach after attackers accessed personal information of an unknown number of customers. The incident involved unauthorized access to customer records, but the specific vulnerability exploited remains undisclosed. NRG Energy has notified affected customers and is collaborating with security teams to investigate and mitigate the breach.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+    "publishedAt": "2026-12-07T11:18:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nrg-energy-exposes-customer-data",
+      "article-05a55215",
+      "05a55215",
+      "nrg-energy-exposes-customer-data-2e73d3"
+    ]
+  },
+  {
+    "slug": "pingidm-vulnerabilities-enable-privilege-escalatio-94ae74b5",
+    "title": "PingIDM Vulnerabilities Enable Privilege Escalation",
+    "summary": "PingIDM servers suffered exploitation of critical vulnerabilities that enabled attackers to elevate privileges and run arbitrary scripts. The flaws stem from insufficient input validation in the IDM authentication module, allowing remote code execution with administrative rights. Ping Identity released patches for the affected components; administrators should update immediately and enforce least-privilege access controls.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+    "publishedAt": "2026-12-07T10:49:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pingidm-vulnerabilities-enable-privilege-escalatio",
+      "article-94ae74b5",
+      "94ae74b5",
+      "pingidm-vulnerabilities-enable-privilege-escalatio-421aeb",
+      "pingidm-vulnerabilities-enable-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "phishers-use-fake-adobe-updates-for-remote-control-bacc2c50",
+    "title": "Phishers Use Fake Adobe Updates for Remote Control",
+    "summary": "Hackers leveraged phishing emails and counterfeit Adobe update pages to trick employees into installing malware that grants remote control. The malicious payload bypasses user authentication by masquerading as a legitimate update, enabling attackers to execute arbitrary commands on victim systems. Security teams should block Adobe update URLs, enforce email filtering, and educate users to verify update authenticity before installation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-adobe-update-emails/",
+    "publishedAt": "2026-12-07T10:42:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishers-use-fake-adobe-updates-for-remote-control",
+      "article-bacc2c50",
+      "bacc2c50",
+      "phishers-use-fake-adobe-updates-for-remote-control-2bf0d8"
+    ]
+  },
+  {
     "slug": "android-18-beta-adds-nfc-payment-fraud-safeguards-2d2a6e12",
     "title": "Android 18 Beta Adds NFC Payment Fraud Safeguards",
     "summary": "Android 18 Beta 1 adds separate NFC permissions for apps that read contactless payment cards and services that emulate them, targeting relay phishing. The change aims to prevent fraudulent transactions at payment terminals and NFC-enabled ATMs by restricting unauthorized card-reading or emulation.",
@@ -26,6 +81,44 @@ export const news: NewsBrief[] = [
       "article-2d2a6e12",
       "2d2a6e12",
       "android-18-beta-adds-nfc-payment-fraud-safeguards-491f84"
+    ]
+  },
+  {
+    "slug": "hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-73328bf0",
+    "title": "Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware",
+    "summary": "NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual servers running on the affected systems had communicated with external addresses.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/",
+    "publishedAt": "2026-12-07T09:54:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko",
+      "article-73328bf0",
+      "73328bf0",
+      "hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-3c54ae",
+      "hackers-exploit-nvidia-gpu-flaw-to-breach-south-korea-s-ai-d"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-109324-important-libreoffice-security-up-eaf8adbe",
+    "title": "RHSA-2026:109324: Important: libreoffice security update",
+    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109324",
+    "publishedAt": "2026-12-07T09:40:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109324-important-libreoffice-security-up",
+      "article-eaf8adbe",
+      "eaf8adbe",
+      "rhsa-2026-109324-important-libreoffice-security-up-2ee490",
+      "rhsa-2026-109324-important-libreoffice-security-update"
     ]
   },
   {
@@ -45,6 +138,24 @@ export const news: NewsBrief[] = [
       "13f6ca78",
       "german-police-shut-down-seva-crypto-laundering-ser-5c08de",
       "german-police-shut-down-seva-crypto-laundering-service"
+    ]
+  },
+  {
+    "slug": "synology-exposes-nas-files-via-cms-flaws-177e61e0",
+    "title": "Synology Exposes NAS Files via CMS Flaws",
+    "summary": "Synology disclosed eight vulnerabilities in its Central Management System package for NAS devices. The flaws enable remote attackers to read or alter files, with several capable of disrupting service; one bug requires no authentication. Synology marked the issues as resolved in its December 3, 2026 advisory and recommends installing the latest firmware updates.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-synology-nas-flaws/",
+    "publishedAt": "2026-12-07T09:37:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "synology-exposes-nas-files-via-cms-flaws",
+      "article-177e61e0",
+      "177e61e0",
+      "synology-exposes-nas-files-via-cms-flaws-fab8a1"
     ]
   },
   {
@@ -82,6 +193,43 @@ export const news: NewsBrief[] = [
       "7628441d",
       "parrot-os-7-5-launches-with-updated-metasploit-and-4ca8b5",
       "parrot-os-7-5-launches-with-updated-metasploit-and-kernel"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-109323-moderate-qt5-qtbase-security-upda-ed1b1d7b",
+    "title": "RHSA-2026:109323: Moderate: qt5-qtbase security update",
+    "summary": "An update for qt5-qtbase is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109323",
+    "publishedAt": "2026-12-07T09:13:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109323-moderate-qt5-qtbase-security-upda",
+      "article-ed1b1d7b",
+      "ed1b1d7b",
+      "rhsa-2026-109323-moderate-qt5-qtbase-security-upda-2ee490",
+      "rhsa-2026-109323-moderate-qt5-qtbase-security-update"
+    ]
+  },
+  {
+    "slug": "lg-energy-halts-production-after-cyberattack-fd09facd",
+    "title": "LG Energy Halts Production After Cyberattack",
+    "summary": "LG Energy Solution suspended battery production at all 15 plants worldwide after detecting a cyberattack on December 6, 2026. The attack forced the company to shut down network systems to prevent further damage, halting domestic and overseas operations. Seven plants resumed production by 3 p.m.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/",
+    "publishedAt": "2026-12-07T09:01:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lg-energy-halts-production-after-cyberattack",
+      "article-fd09facd",
+      "fd09facd",
+      "lg-energy-halts-production-after-cyberattack-4a4785"
     ]
   },
   {
@@ -664,6 +812,43 @@ export const news: NewsBrief[] = [
       "cc866894",
       "microsoft-exchange-zero-day-cve-2026-145693-enable-5d3087",
       "microsoft-exchange-zero-day-cve-2026-145693-enables-remote-c"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-openssh-update-for-rhel7-els-779ea8ea",
+    "title": "Red Hat Issues OpenSSH Update for RHEL7 ELS",
+    "summary": "Red Hat released an OpenSSH update for Red Enterprise Linux 7 Extended Lifecycle Support. The advisory lists multiple OpenSSH vulnerabilities with CVSS scores, rated as Important, but no CVE IDs are named in the brief. Red Hat recommends applying the update immediately; detailed CVSS data is available via the referenced CVE links.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109233",
+    "publishedAt": "2026-12-07T03:54:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-openssh-update-for-rhel7-els",
+      "article-779ea8ea",
+      "779ea8ea",
+      "red-hat-issues-openssh-update-for-rhel7-els-2ee48d"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-109215-important-xorg-x11-server-xwaylan-9c5fe76d",
+    "title": "RHSA-2026:109215: Important: xorg-x11-server-Xwayland security update",
+    "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109215",
+    "publishedAt": "2026-12-07T03:50:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109215-important-xorg-x11-server-xwaylan",
+      "article-9c5fe76d",
+      "9c5fe76d",
+      "rhsa-2026-109215-important-xorg-x11-server-xwaylan-2ee48c",
+      "rhsa-2026-109215-important-xorg-x11-server-xwayland-security"
     ]
   },
   {
@@ -1879,9 +2064,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-azure-api-management-cve-2026-139934-vul-c318e6e9",
-    "title": "Microsoft Azure API Management CVE-2026-139934 Vulnerability Forces Immediate Patch by CISA",
-    "summary": "Microsoft Azure API Management suffered a critical flaw (CVE-2026-139934) that allows unauthenticated attackers to read or modify API keys, enabling credential theft and potential lateral movement. The vulnerability bypasses authentication, permitting attackers to elevate privileges and alter configuration settings across the service. CISA ordered federal agencies to apply Microsoft’s out-of-band patch immediately and restrict API access, urging forensic investigations.",
+    "slug": "cisa-mandates-immediate-patch-for-azure-api-manage-e43f46a8",
+    "title": "CISA Mandates Immediate Patch for Azure API Management CVE-2026-139934 Vulnerability",
+    "summary": "Microsoft Azure API Management suffered a critical flaw (CVE-2026-139934) that allows unauthenticated attackers to gain admin control over API services. The vulnerability bypasses authentication, enabling attackers to read or modify API keys, elevate privileges, and alter configuration settings. CISA ordered federal agencies to apply Microsoft’s out-of-band patch immediately, restrict API access, and conduct forensic investigations.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
@@ -1898,14 +2083,18 @@ export const news: NewsBrief[] = [
       {
         "source": "BleepingComputer",
         "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+      },
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
       }
     ],
     "aliases": [
-      "microsoft-azure-api-management-cve-2026-139934-vul",
-      "article-c318e6e9",
-      "c318e6e9",
-      "microsoft-azure-api-management-cve-2026-139934-vul-71afcc",
-      "microsoft-azure-api-management-cve-2026-139934-vulnerability"
+      "cisa-mandates-immediate-patch-for-azure-api-manage",
+      "article-e43f46a8",
+      "e43f46a8",
+      "cisa-mandates-immediate-patch-for-azure-api-manage-71afcc",
+      "cisa-mandates-immediate-patch-for-azure-api-management-cve-2"
     ]
   },
   {
@@ -9316,188 +9505,6 @@ export const news: NewsBrief[] = [
       "article-e6c6a672",
       "e6c6a672",
       "red-hat-issues-frr10-security-patch-2ee342"
-    ]
-  },
-  {
-    "slug": "canada-confirms-125-000-documents-stolen-in-breach-fe870f0e",
-    "title": "Canada Confirms 125,000 Documents Stolen in Breach",
-    "summary": "The Canadian government confirmed a breach that compromised approximately 125,000 documents, according to Foreign Affairs Minister Anita Anand. The leak exposed sensitive policy files and internal communications, potentially revealing strategic information and undermining national security. Authorities are investigating the source, and affected agencies should review access controls and conduct forensic analysis to assess damage.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-    "publishedAt": "2026-12-02T11:33:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "canada-confirms-125-000-documents-stolen-in-breach",
-      "article-fe870f0e",
-      "fe870f0e",
-      "canada-confirms-125-000-documents-stolen-in-breach-eca1b3"
-    ]
-  },
-  {
-    "slug": "hpe-issues-patch-for-hardcoded-credentials-in-cop-609e22c8",
-    "title": "HPE Issues Patch for Hardcoded Credentials in COP",
-    "summary": "Hewlett Packard Enterprise released updates for its Networking Central On-Premises (COP) platform, addressing 21 vulnerabilities, including two maximum-severity hardcoded credential flaws. The hardcoded credentials could allow attackers to gain privileged access without authentication, posing a significant risk to network management infrastructure. Administrators should apply the available COP updates immediately and review credential management policies to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-    "publishedAt": "2026-12-02T11:31:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hpe-issues-patch-for-hardcoded-credentials-in-cop",
-      "article-609e22c8",
-      "609e22c8",
-      "hpe-issues-patch-for-hardcoded-credentials-in-cop-34a109"
-    ]
-  },
-  {
-    "slug": "business-leaders-need-ai-security-questions-653b3692",
-    "title": "Business Leaders Need AI Security Questions",
-    "summary": "Business leaders often mandate AI tools without bottom-up input, creating gaps that shape security perceptions. The article highlights that HR, finance, legal, and business development teams must ask foundational security questions to mitigate risks associated with complex AI deployments. Organizations should integrate security reviews early in AI procurement and enforce cross-departmental oversight to prevent misaligned risk assessments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-    "publishedAt": "2026-12-02T11:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "business-leaders-need-ai-security-questions",
-      "article-653b3692",
-      "653b3692",
-      "business-leaders-need-ai-security-questions-6c04e3"
-    ]
-  },
-  {
-    "slug": "hackers-use-whatsapp-and-facebook-to-target-victim-78c78b5a",
-    "title": "Hackers Use WhatsApp and Facebook to Target Victims With Powerful Windows Spyware",
-    "summary": "Hackers used WhatsApp, Facebook Messenger, and email to target members of Azerbaijani civil society with custom Windows spyware. The operators sent links that appeared to lead to appeals about political prisoners or to project proposals.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-use-whatsapp-and-facebook/",
-    "publishedAt": "2026-12-02T11:29:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-use-whatsapp-and-facebook-to-target-victim",
-      "article-78c78b5a",
-      "78c78b5a",
-      "hackers-use-whatsapp-and-facebook-to-target-victim-2bd484",
-      "hackers-use-whatsapp-and-facebook-to-target-victims-with-pow"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-python3-security-patch-3c404751",
-    "title": "Red Hat Issues python3 Security Patch",
-    "summary": "Red Hat released a security update for the python3 interpreter on Red Hat Enterprise Linux 8, addressing multiple vulnerabilities. The advisory assigns an Important impact rating, with CVSS base scores linked via CVE references, indicating high-severity flaws that could enable remote code execution. The patch is available through standard RHEL8 repositories; administrators should apply it promptly to mitigate exploitation risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106698",
-    "publishedAt": "2026-12-02T11:23:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-python3-security-patch",
-      "article-3c404751",
-      "3c404751",
-      "red-hat-issues-python3-security-patch-2ee33f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106710-moderate-clevis-security-update-b641a94b",
-    "title": "RHSA-2026:106710: Moderate: clevis security update",
-    "summary": "An update for clevis is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106710",
-    "publishedAt": "2026-12-02T11:02:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106710-moderate-clevis-security-update",
-      "article-b641a94b",
-      "b641a94b",
-      "rhsa-2026-106710-moderate-clevis-security-update-2ee342"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106715-important-frr-security-update-8c5ba95a",
-    "title": "RHSA-2026:106715: Important: frr security update",
-    "summary": "An update for frr is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106715",
-    "publishedAt": "2026-12-02T10:59:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106715-important-frr-security-update",
-      "article-8c5ba95a",
-      "8c5ba95a",
-      "rhsa-2026-106715-important-frr-security-update-2ee342"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106708-important-qt-security-update-cc84dfbb",
-    "title": "RHSA-2026:106708: Important: qt security update",
-    "summary": "An update for qt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106708",
-    "publishedAt": "2026-12-02T10:55:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106708-important-qt-security-update",
-      "article-cc84dfbb",
-      "cc84dfbb",
-      "rhsa-2026-106708-important-qt-security-update-2ee342"
-    ]
-  },
-  {
-    "slug": "federal-agencies-targeted-by-ai-assisted-attacks-g-6fd68b3b",
-    "title": "Federal Agencies Targeted by AI-Assisted Attacks, Guidance Issued",
-    "summary": "CISA and FBI released guidance after federal agencies were targeted by AI-assisted attacks that accelerate attack speed and scale. The guidance warns that some AI frameworks do not adhere to rules of engagement, increasing the risk of widespread exploitation. Security teams should review the new recommendations and update defensive controls to mitigate AI-driven threat activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-    "publishedAt": "2026-12-02T10:55:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "federal-agencies-targeted-by-ai-assisted-attacks-g",
-      "article-6fd68b3b",
-      "6fd68b3b",
-      "federal-agencies-targeted-by-ai-assisted-attacks-g-4d5e8b",
-      "federal-agencies-targeted-by-ai-assisted-attacks-guidance-is"
-    ]
-  },
-  {
-    "slug": "openai-models-beat-uk-ai-security-institute-test-db55f75f",
-    "title": "OpenAI Models Beat UK AI Security Institute Test",
-    "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models defeated the UK’s AI Security Institute cyber-range, the hardest AI hacking test built to date. The range simulated advanced threat scenarios, but the models leveraged large-scale language understanding to bypass defensive checks, demonstrating AI’s rapid penetration capabilities. Security teams should evaluate AI-driven attack simulations and update defensive tooling to detect language-model-based intrusion tactics.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-    "publishedAt": "2026-12-02T10:47:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-models-beat-uk-ai-security-institute-test",
-      "article-db55f75f",
-      "db55f75f",
-      "openai-models-beat-uk-ai-security-institute-test-67b4a6"
     ]
   }
 ];
