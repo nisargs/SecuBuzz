@@ -1,5 +1,39 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:109232",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109232",
+    "title": "RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update",
+    "headline": "RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update",
+    "summary": "An update for krb5 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-07T04:23:40.000Z",
+    "ingestedAt": "2026-12-07T04:44:20.552Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:109229",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109229",
+    "title": "RHSA-2026:109229: Important: openssh security update",
+    "headline": "RHSA-2026:109229: Important: openssh security update",
+    "summary": "An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-07T04:21:40.000Z",
+    "ingestedAt": "2026-12-07T04:44:20.554Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:109212",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109212",
     "title": "RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update",
@@ -32,6 +66,38 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:109203",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109203",
+    "title": "zstd update for RHEL 10",
+    "headline": "zstd update for RHEL 10",
+    "summary": "An update for zstd on RHEL 10 addresses security issues identified by Red Hat Product Security, referencing multiple CVE entries. The vulnerabilities carry an Important impact rating, with CVSS base scores available via the linked CVE references. Red Hat recommends applying the patch promptly to prevent exploitation of the compression library.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-07T02:22:16.000Z",
+    "ingestedAt": "2026-12-07T04:44:30.598Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:109203",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:109217",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109217",
+    "title": "gstreamer1-plugins-base update for RHEL 8.6",
+    "headline": "gstreamer1-plugins-base update for RHEL 8.6",
+    "summary": "An update for gstreamer1-plugins-base on RHEL 8.6 addresses security issues identified by Red Hat Product Security, covering multiple CVE references. The vulnerabilities carry an Important impact rating, with CVSS base scores available through the linked CVE entries. Red Hat recommends applying the patch immediately to mitigate potential exploitation of the affected media processing components.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-07T02:21:36.000Z",
+    "ingestedAt": "2026-12-07T04:44:30.598Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:109217",
+    "additionalSources": []
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:109214",
@@ -8251,79 +8317,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9405-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9405-1",
-    "title": "Xfig Buffer Overflow via LANG Variable",
-    "headline": "Xfig Buffer Overflow via LANG Variable",
-    "summary": "Xfig does not validate the LANG environment variable, creating a buffer overflow that can be triggered by inputs. An attacker could exploit this flaw to crash Xfig, causing a denial of service, or execute arbitrary code if the overflow is leveraged. The issue is fixed in Xfig release; users should upgrade immediately to prevent crashes and possible code execution.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-02T04:24:57.000Z",
-    "ingestedAt": "2026-12-02T14:43:44.523Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9405-1",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9403-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9403-1",
-    "title": "USN-9403-1: trapperkeeper-authorization vulnerability",
-    "headline": "USN-9403-1: trapperkeeper-authorization vulnerability",
-    "summary": "It was discovered that trapperkeeper-authorization incorrectly matched certificate names against authorization rules, allowing a certificate whose name extended or shortened an authorized hostname to be treated as that host. A remote attacker with such a certificate signed by the certificate authority could possibly use this issue to impersonate other hosts and bypass authorization checks.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-02T04:24:19.000Z",
-    "ingestedAt": "2026-12-02T17:33:39.685Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9397-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9397-1",
-    "title": "USN-9397-1: yajl-ruby vulnerabilities",
-    "headline": "USN-9397-1: yajl-ruby vulnerabilities",
-    "summary": "If a user or automated system using yajl-ruby were tricked into processing specially crafted input, an attacker could possibly use this issue to cause a denial of service (application abort). (CVE-2017-16516) It was discovered that YAJL, vendored in yajl-ruby, was not properly handling memory allocation when dealing with large inputs, which could lead to heap memory corruption.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-02T04:21:44.000Z",
-    "ingestedAt": "2026-12-02T14:44:14.271Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2017-16516",
-      "CVE-2022-24795"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://cybersecuritynews.com/whatsapp-iphone-warning/",
-    "sourceUrl": "https://cybersecuritynews.com/whatsapp-iphone-warning/",
-    "title": "WhatsApp Warns iPhone Users of iOS Remote Code Execution Flaw via Malicious Websites",
-    "headline": "WhatsApp Warns iPhone Users of iOS Remote Code Execution Flaw via Malicious Websites",
-    "summary": "WhatsApp warned iPhone users on outdated iOS versions that a remote code execution flaw allows device hijacking simply by visiting malicious websites. The vulnerability affects unpatched iOS releases, enabling attackers to execute arbitrary code and exfiltrate data without user interaction beyond loading a page. WhatsApp urges immediate updating to the latest iOS and avoiding untrusted sites to mitigate the threat.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-02T03:25:08.000Z",
-    "ingestedAt": "2026-12-02T03:43:15.615Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/whatsapp-iphone-warning/",
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
-      }
-    ]
   }
 ]

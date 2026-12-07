@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-109232-important-krb5-security-bug-fix-a-79110cdb",
+    "title": "RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update",
+    "summary": "An update for krb5 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109232",
+    "publishedAt": "2026-12-07T04:23:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109232-important-krb5-security-bug-fix-a",
+      "article-79110cdb",
+      "79110cdb",
+      "rhsa-2026-109232-important-krb5-security-bug-fix-a-2ee48d",
+      "rhsa-2026-109232-important-krb5-security-bug-fix-and-enhance"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-109229-important-openssh-security-update-0a01e06e",
+    "title": "RHSA-2026:109229: Important: openssh security update",
+    "summary": "An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109229",
+    "publishedAt": "2026-12-07T04:21:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109229-important-openssh-security-update",
+      "article-0a01e06e",
+      "0a01e06e",
+      "rhsa-2026-109229-important-openssh-security-update-2ee48c"
+    ]
+  },
+  {
     "slug": "rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131",
     "title": "RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update",
     "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -46,6 +83,42 @@ export const news: NewsBrief[] = [
       "5d92091c",
       "rhsa-2026-109223-important-ghostscript-security-up-2ee48c",
       "rhsa-2026-109223-important-ghostscript-security-update"
+    ]
+  },
+  {
+    "slug": "zstd-update-for-rhel-10-7264c4a7",
+    "title": "zstd update for RHEL 10",
+    "summary": "An update for zstd on RHEL 10 addresses security issues identified by Red Hat Product Security, referencing multiple CVE entries. The vulnerabilities carry an Important impact rating, with CVSS base scores available via the linked CVE references. Red Hat recommends applying the patch promptly to prevent exploitation of the compression library.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109203",
+    "publishedAt": "2026-12-07T02:22:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zstd-update-for-rhel-10",
+      "article-7264c4a7",
+      "7264c4a7",
+      "zstd-update-for-rhel-10-2ee48c"
+    ]
+  },
+  {
+    "slug": "gstreamer1-plugins-base-update-for-rhel-8-6-e5b19095",
+    "title": "gstreamer1-plugins-base update for RHEL 8.6",
+    "summary": "An update for gstreamer1-plugins-base on RHEL 8.6 addresses security issues identified by Red Hat Product Security, covering multiple CVE references. The vulnerabilities carry an Important impact rating, with CVSS base scores available through the linked CVE entries. Red Hat recommends applying the patch immediately to mitigate potential exploitation of the affected media processing components.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109217",
+    "publishedAt": "2026-12-07T02:21:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gstreamer1-plugins-base-update-for-rhel-8-6",
+      "article-e5b19095",
+      "e5b19095",
+      "gstreamer1-plugins-base-update-for-rhel-8-6-2ee48c"
     ]
   },
   {
@@ -9463,88 +9536,6 @@ export const news: NewsBrief[] = [
       "article-b4ec791a",
       "b4ec791a",
       "usn-9406-1-xfpt-vulnerability-7e5147"
-    ]
-  },
-  {
-    "slug": "xfig-buffer-overflow-via-lang-variable-d0a3ce82",
-    "title": "Xfig Buffer Overflow via LANG Variable",
-    "summary": "Xfig does not validate the LANG environment variable, creating a buffer overflow that can be triggered by inputs. An attacker could exploit this flaw to crash Xfig, causing a denial of service, or execute arbitrary code if the overflow is leveraged. The issue is fixed in Xfig release; users should upgrade immediately to prevent crashes and possible code execution.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9405-1",
-    "publishedAt": "2026-12-02T04:24:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "xfig-buffer-overflow-via-lang-variable",
-      "article-d0a3ce82",
-      "d0a3ce82",
-      "xfig-buffer-overflow-via-lang-variable-7e514a"
-    ]
-  },
-  {
-    "slug": "usn-9403-1-trapperkeeper-authorization-vulnerabili-c8790233",
-    "title": "USN-9403-1: trapperkeeper-authorization vulnerability",
-    "summary": "It was discovered that trapperkeeper-authorization incorrectly matched certificate names against authorization rules, allowing a certificate whose name extended or shortened an authorized hostname to be treated as that host. A remote attacker with such a certificate signed by the certificate authority could possibly use this issue to impersonate other hosts and bypass authorization checks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9403-1",
-    "publishedAt": "2026-12-02T04:24:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9403-1-trapperkeeper-authorization-vulnerabili",
-      "article-c8790233",
-      "c8790233",
-      "usn-9403-1-trapperkeeper-authorization-vulnerabili-7e5152",
-      "usn-9403-1-trapperkeeper-authorization-vulnerability"
-    ]
-  },
-  {
-    "slug": "usn-9397-1-yajl-ruby-vulnerabilities-9efcd357",
-    "title": "USN-9397-1: yajl-ruby vulnerabilities",
-    "summary": "If a user or automated system using yajl-ruby were tricked into processing specially crafted input, an attacker could possibly use this issue to cause a denial of service (application abort). (CVE-2017-16516) It was discovered that YAJL, vendored in yajl-ruby, was not properly handling memory allocation when dealing with large inputs, which could lead to heap memory corruption.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9397-1",
-    "publishedAt": "2026-12-02T04:21:44.000Z",
-    "cves": [
-      "CVE-2017-16516",
-      "CVE-2022-24795"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9397-1-yajl-ruby-vulnerabilities",
-      "article-9efcd357",
-      "9efcd357",
-      "usn-9397-1-yajl-ruby-vulnerabilities-7e5b43"
-    ]
-  },
-  {
-    "slug": "whatsapp-warns-iphone-users-of-ios-remote-code-exe-152ede55",
-    "title": "WhatsApp Warns iPhone Users of iOS Remote Code Execution Flaw via Malicious Websites",
-    "summary": "WhatsApp warned iPhone users on outdated iOS versions that a remote code execution flaw allows device hijacking simply by visiting malicious websites. The vulnerability affects unpatched iOS releases, enabling attackers to execute arbitrary code and exfiltrate data without user interaction beyond loading a page. WhatsApp urges immediate updating to the latest iOS and avoiding untrusted sites to mitigate the threat.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/whatsapp-iphone-warning/",
-    "publishedAt": "2026-12-02T03:25:08.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
-      }
-    ],
-    "aliases": [
-      "whatsapp-warns-iphone-users-of-ios-remote-code-exe",
-      "article-152ede55",
-      "152ede55",
-      "whatsapp-warns-iphone-users-of-ios-remote-code-exe-4912b1",
-      "whatsapp-warns-iphone-users-of-ios-remote-code-execution-fla"
     ]
   }
 ];

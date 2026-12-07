@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:45:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:46:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109232-important-krb5-security-bug-fix-a-79110cdb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109232-important-krb5-security-bug-fix-a-79110cdb</guid>
+      <description><![CDATA[An update for krb5 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 04:23:40 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109232">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109229: Important: openssh security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109229-important-openssh-security-update-0a01e06e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109229-important-openssh-security-update-0a01e06e</guid>
+      <description><![CDATA[An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 04:21:40 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109229">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131</link>
@@ -23,6 +41,24 @@
       <description><![CDATA[An update for ghostscript is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Mon, 07 Dec 2026 03:20:43 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109223">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>zstd update for RHEL 10</title>
+      <link>https://secubuzz.com/news/zstd-update-for-rhel-10-7264c4a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zstd-update-for-rhel-10-7264c4a7</guid>
+      <description><![CDATA[An update for zstd on RHEL 10 addresses security issues identified by Red Hat Product Security, referencing multiple CVE entries. The vulnerabilities carry an Important impact rating, with CVSS base scores available via the linked CVE references. Red Hat recommends applying the patch promptly to prevent exploitation of the compression library.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:22:16 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109203">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>gstreamer1-plugins-base update for RHEL 8.6</title>
+      <link>https://secubuzz.com/news/gstreamer1-plugins-base-update-for-rhel-8-6-e5b19095</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gstreamer1-plugins-base-update-for-rhel-8-6-e5b19095</guid>
+      <description><![CDATA[An update for gstreamer1-plugins-base on RHEL 8.6 addresses security issues identified by Red Hat Product Security, covering multiple CVE references. The vulnerabilities carry an Important impact rating, with CVSS base scores available through the linked CVE entries. Red Hat recommends applying the patch immediately to mitigate potential exploitation of the affected media processing components.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:21:36 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109217">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -420,42 +456,6 @@
       <pubDate>Sat, 05 Dec 2026 10:39:08 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ddos-protection-for-small-game-servers/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>NIST Accelerates Quantum-Safe Encryption Rollout</title>
-      <link>https://secubuzz.com/news/nist-accelerates-quantum-safe-encryption-rollout-4318ca9b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nist-accelerates-quantum-safe-encryption-rollout-4318ca9b</guid>
-      <description><![CDATA[NIST announced a rapid phase-out of cryptographic algorithms vulnerable to quantum attacks. The directive follows Anthropic AI research highlighting potential quantum threats, urging organizations to prioritize post-quantum cryptography for their highest-risk systems. NIST will release a tighter schedule soon, and agencies are advised to begin migrating to quantum-safe algorithms immediately.]]></description>
-      <pubDate>Sat, 05 Dec 2026 06:47:40 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Italian Spyware UltraMob Evaded Apple Store for Six Months</title>
-      <link>https://secubuzz.com/news/italian-spyware-ultramob-evaded-apple-store-for-si-57c0b91b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/italian-spyware-ultramob-evaded-apple-store-for-si-57c0b91b</guid>
-      <description><![CDATA[Italian spyware vendor Robco SpA deployed UltraMob, a malicious iOS app, on Apple’s App Store targeting iPhone users in Italy. Disguised as MySupport, the app evaded detection for six months, enabling covert data exfiltration and compromising user privacy. Security teams should remove the app, update iOS, and monitor devices for unusual traffic from UltraMob.]]></description>
-      <pubDate>Sat, 05 Dec 2026 05:55:22 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>CISA Flags Three Active Exploited PingIDM, Azure Flaws</title>
-      <link>https://secubuzz.com/news/cisa-flags-three-active-exploited-pingidm-azure-fl-7337bbe8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-three-active-exploited-pingidm-azure-fl-7337bbe8</guid>
-      <description><![CDATA[CISA added three exploitation vulnerabilities to its KEV catalog, targeting Ping Identity PingIDM and Microsoft Azure API Management via code execution. The flaw CVE-2026-80325, rated CVSS 9.3, allows unauthenticated attackers to execute arbitrary code on affected services, compromising federal agency data. CISA recommends patching by December 7, 2026, and urges immediate deployment of vendor releases or mitigations to prevent exploitation.]]></description>
-      <pubDate>Sat, 05 Dec 2026 05:51:09 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>G.SKILL Website Hijacked to Deliver Windows Malware</title>
-      <link>https://secubuzz.com/news/g-skill-website-hijacked-to-deliver-windows-malwar-6989fc18</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/g-skill-website-hijacked-to-deliver-windows-malwar-6989fc18</guid>
-      <description><![CDATA[Attackers hijacked G.SKILL’s official website, redirecting Trident Z Lighting Control download links to a lookalike domain that served malicious Windows installers. The compromise exploited a site-level domain spoofing flaw, allowing users to unknowingly install malware that could execute arbitrary code and exfiltrate data. G.]]></description>
-      <pubDate>Sat, 05 Dec 2026 02:12:14 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/g-skills-official-website-hacked/">Cyber Security News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
