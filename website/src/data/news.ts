@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131",
+    "title": "RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update",
+    "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109212",
+    "publishedAt": "2026-12-07T03:39:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109212-important-xorg-x11-server-xwaylan",
+      "article-4aea3131",
+      "4aea3131",
+      "rhsa-2026-109212-important-xorg-x11-server-xwaylan-2ee48c",
+      "rhsa-2026-109212-important-xorg-x11-server-xwayland-security"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-109223-important-ghostscript-security-up-5d92091c",
+    "title": "RHSA-2026:109223: Important: ghostscript security update",
+    "summary": "An update for ghostscript is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109223",
+    "publishedAt": "2026-12-07T03:20:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109223-important-ghostscript-security-up",
+      "article-5d92091c",
+      "5d92091c",
+      "rhsa-2026-109223-important-ghostscript-security-up-2ee48c",
+      "rhsa-2026-109223-important-ghostscript-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-releases-xwayland-security-update-1ac509cc",
     "title": "Red Hat Releases Xwayland Security Update",
     "summary": "A security update addresses vulnerabilities in the Xorg Xwayland server on Red Hat Enterprise Linux 9.4. The flaws, rated Important by Red Hat Product Security, could allow local or remote code execution via the Xwayland display server, though no active exploitation is reported. Red Hat has released the patch; administrators should apply the update promptly to mitigate potential risks.",
@@ -80,6 +118,43 @@ export const news: NewsBrief[] = [
       "article-86fa22c7",
       "86fa22c7",
       "red-hat-releases-freerdp-security-update-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-dnsmasq-for-enterprise-linux-10-2-4c6b66b1",
+    "title": "Red Hat Updates Dnsmasq for Enterprise Linux 10.2",
+    "summary": "Red Hat issued an important security update addressing a vulnerability in dnsmasq for Red Hat Enterprise Linux 10.2 Extended Update Support systems. The identified vulnerability carries an Important severity impact rating from Red Hat Product Security with corresponding Common Vulnerability Scoring System metrics. Security teams managing Red Hat Enterprise Linux 10.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109202",
+    "publishedAt": "2026-12-07T02:11:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-dnsmasq-for-enterprise-linux-10-2",
+      "article-4c6b66b1",
+      "4c6b66b1",
+      "red-hat-updates-dnsmasq-for-enterprise-linux-10-2-2ee48c"
+    ]
+  },
+  {
+    "slug": "red-hat-patches-important-dnsmasq-security-vulnera-82a122ba",
+    "title": "Red Hat Patches Important Dnsmasq Security Vulnerability",
+    "summary": "Red Hat released a security update for the dnsmasq network service component affecting Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security classified the underlying security flaw with an Important impact rating, providing associated Common Vulnerability Scoring System base scores.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109201",
+    "publishedAt": "2026-12-07T01:17:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-patches-important-dnsmasq-security-vulnera",
+      "article-82a122ba",
+      "82a122ba",
+      "red-hat-patches-important-dnsmasq-security-vulnera-2ee48c",
+      "red-hat-patches-important-dnsmasq-security-vulnerability"
     ]
   },
   {
@@ -828,6 +903,25 @@ export const news: NewsBrief[] = [
       "c56490a4",
       "ai-cloud-expand-attack-surface-driving-sophisticat-5def14",
       "ai-cloud-expand-attack-surface-driving-sophisticated-exploit"
+    ]
+  },
+  {
+    "slug": "pingplayers-mitigates-small-game-server-ddos-attac-d9271cb3",
+    "title": "PingPlayers Mitigates Small Game Server DDoS Attacks",
+    "summary": "Small multiplayer game servers face persistent low-volume denial-of-service vector threats from network-layer attacks. According to Cloudflare's DDoS Threat Report for the first half of 2026, 96.62% of network-layer attacks remained under 500 Mbps, though a 100 Mbps flood suffices to crash small server infrastructure. PingPlayers provides specialized DDoS protection services to defend small server operators against low-bandwidth volumetric disruption attempts.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ddos-protection-for-small-game-servers/",
+    "publishedAt": "2026-12-05T10:39:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pingplayers-mitigates-small-game-server-ddos-attac",
+      "article-d9271cb3",
+      "d9271cb3",
+      "pingplayers-mitigates-small-game-server-ddos-attac-41e625",
+      "pingplayers-mitigates-small-game-server-ddos-attacks"
     ]
   },
   {
@@ -9451,98 +9545,6 @@ export const news: NewsBrief[] = [
       "152ede55",
       "whatsapp-warns-iphone-users-of-ios-remote-code-exe-4912b1",
       "whatsapp-warns-iphone-users-of-ios-remote-code-execution-fla"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-security-update-for-rhel-8-d0728ef7",
-    "title": "Red Hat Releases Kernel Security Update for RHEL 8.8",
-    "summary": "Red Hat released a kernel security update for RHEL 8.8 SAP and Telecom services, fixing multiple vulnerabilities. The update is rated Important, with CVSS base scores for each CVE listed in the references, indicating moderate to high risk. Red Hat urges users to apply the kernel patch promptly to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106423",
-    "publishedAt": "2026-12-02T02:20:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-security-update-for-rhel-8",
-      "article-d0728ef7",
-      "d0728ef7",
-      "red-hat-releases-kernel-security-update-for-rhel-8-2ee337",
-      "red-hat-releases-kernel-security-update-for-rhel-8-8"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-podcast-dec-2-a4e77804",
-    "title": "ISC Stormcast Podcast - Dec 2",
-    "summary": "The SANS Internet Storm Center released its weekly Stormcast podcast for Wednesday, December 2, 2026. The episode, available under a Creative Commons Attribution-Noncommercial 3.0 United States License, provides a briefing on recent cyber threat activity and trends. Listeners can access the recording via the ISC website, where the content is archived for public consumption.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33566",
-    "publishedAt": "2026-12-02T02:00:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-podcast-dec-2",
-      "article-a4e77804",
-      "a4e77804",
-      "isc-stormcast-podcast-dec-2-57dd81"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-security-update-aebba143",
-    "title": "Red Hat Issues Critical Kernel Security Update",
-    "summary": "Red Hat released a kernel update for Red Enterprise Linux 9 addressing critical security flaws. The update fixes multiple kernel vulnerabilities with CVSS base scores indicating critical severity, though specific CVE identifiers are not listed in the advisory. Administrators should apply the RHSA-2026-105696 update immediately to mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105696",
-    "publishedAt": "2026-12-02T00:44:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-security-update",
-      "article-aebba143",
-      "aebba143",
-      "red-hat-issues-critical-kernel-security-update-2ee2cb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-container-networking-upda-62ff7c27",
-    "title": "Red Hat Issues Important Container Networking Update",
-    "summary": "Red Hat released a security update for containernetworking-plugins on Red Enterprise Linux 9.4 for SAP Solutions. The update addresses multiple vulnerabilities with CVSS base scores indicating important severity, as listed in the advisory references, though specific CVE identifiers are not disclosed. Systems should install the RHSA-2026-106336 update promptly to secure container networking components.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106336",
-    "publishedAt": "2026-12-02T00:41:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-container-networking-upda",
-      "article-62ff7c27",
-      "62ff7c27",
-      "red-hat-issues-important-container-networking-upda-2ee333",
-      "red-hat-issues-important-container-networking-update"
-    ]
-  },
-  {
-    "slug": "artex-campaign-compromises-over-100-organizations-21c0276f",
-    "title": "ARTEX Campaign Compromises Over 100 Organizations",
-    "summary": "The ARTEX financial campaign leveraged an agentic AI framework to infiltrate more than 100 targeted organizations within a month. The framework automated credential harvesting and lateral movement, enabling attackers to exfiltrate sensitive financial data, though specific CVEs are not disclosed. Defenders should monitor for authentication patterns, apply least privilege controls, and conduct incident response drills to mitigate similar attacks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Sophos Threat Research",
-    "sourceUrl": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-campaign-compromises-over-100-organizations",
-      "article-21c0276f",
-      "21c0276f",
-      "artex-campaign-compromises-over-100-organizations-352fe2"
     ]
   }
 ];

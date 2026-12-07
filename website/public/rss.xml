@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:40:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:45:33 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131</guid>
+      <description><![CDATA[An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 03:39:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109212">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109223: Important: ghostscript security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109223-important-ghostscript-security-up-5d92091c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109223-important-ghostscript-security-up-5d92091c</guid>
+      <description><![CDATA[An update for ghostscript is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 07 Dec 2026 03:20:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109223">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases Xwayland Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-xwayland-security-update-1ac509cc</link>
@@ -41,6 +59,24 @@
       <description><![CDATA[Red Hat released a freerdp update on RHEL 9.2 for SAP Solutions, fixing a flaw that could allow remote code execution via malformed RDP packets. The flaw is due to insufficient input validation in the RDP parser, enabling unauthenticated code execution; no public exploit is known. Red Hat issued the patch; administrators should apply it promptly.]]></description>
       <pubDate>Mon, 07 Dec 2026 02:15:03 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109204">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates Dnsmasq for Enterprise Linux 10.2</title>
+      <link>https://secubuzz.com/news/red-hat-updates-dnsmasq-for-enterprise-linux-10-2-4c6b66b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-dnsmasq-for-enterprise-linux-10-2-4c6b66b1</guid>
+      <description><![CDATA[Red Hat issued an important security update addressing a vulnerability in dnsmasq for Red Hat Enterprise Linux 10.2 Extended Update Support systems. The identified vulnerability carries an Important severity impact rating from Red Hat Product Security with corresponding Common Vulnerability Scoring System metrics. Security teams managing Red Hat Enterprise Linux 10.]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:11:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109202">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Patches Important Dnsmasq Security Vulnerability</title>
+      <link>https://secubuzz.com/news/red-hat-patches-important-dnsmasq-security-vulnera-82a122ba</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-important-dnsmasq-security-vulnera-82a122ba</guid>
+      <description><![CDATA[Red Hat released a security update for the dnsmasq network service component affecting Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security classified the underlying security flaw with an Important impact rating, providing associated Common Vulnerability Scoring System base scores.]]></description>
+      <pubDate>Mon, 07 Dec 2026 01:17:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109201">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -377,6 +413,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>PingPlayers Mitigates Small Game Server DDoS Attacks</title>
+      <link>https://secubuzz.com/news/pingplayers-mitigates-small-game-server-ddos-attac-d9271cb3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pingplayers-mitigates-small-game-server-ddos-attac-d9271cb3</guid>
+      <description><![CDATA[Small multiplayer game servers face persistent low-volume denial-of-service vector threats from network-layer attacks. According to Cloudflare's DDoS Threat Report for the first half of 2026, 96.62% of network-layer attacks remained under 500 Mbps, though a 100 Mbps flood suffices to crash small server infrastructure. PingPlayers provides specialized DDoS protection services to defend small server operators against low-bandwidth volumetric disruption attempts.]]></description>
+      <pubDate>Sat, 05 Dec 2026 10:39:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ddos-protection-for-small-game-servers/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>NIST Accelerates Quantum-Safe Encryption Rollout</title>
       <link>https://secubuzz.com/news/nist-accelerates-quantum-safe-encryption-rollout-4318ca9b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/nist-accelerates-quantum-safe-encryption-rollout-4318ca9b</guid>
@@ -411,51 +456,6 @@
       <pubDate>Sat, 05 Dec 2026 02:12:14 GMT</pubDate>
       <source url="https://cybersecuritynews.com/g-skills-official-website-hacked/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>G.SKILL Site Compromised, Malware Distributed via Downloads</title>
-      <link>https://secubuzz.com/news/g-skill-site-compromised-malware-distributed-via-d-7da9f983</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/g-skill-site-compromised-malware-distributed-via-d-7da9f983</guid>
-      <description><![CDATA[The G.SKILL official website was compromised, and threat actors altered software download links to deliver a Windows backdoor. The malicious payload functions as a stealthy backdoor, enabling remote persistence and credential theft on infected systems. Site administrators should restore original download links, deploy anti-malware scans, and verify integrity of distribution files to prevent further compromise.]]></description>
-      <pubDate>Fri, 04 Dec 2026 21:56:42 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Huntress Chosen as TSA Blue Team Partner</title>
-      <link>https://secubuzz.com/news/huntress-chosen-as-tsa-blue-team-partner-c30a4b25</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/huntress-chosen-as-tsa-blue-team-partner-c30a4b25</guid>
-      <description><![CDATA[Huntress has been selected as a Blue Team provider for the TSA’s Resilient SI initiative, joining CrowdStrike, Palo Alto Networks, and Cloudflare. The partnership aims to deliver continuous 24/7 cybersecurity monitoring and incident response for U.S. critical infrastructure assets. Stakeholders should integrate Huntress’s services into their security operations to enhance detection, containment, and recovery capabilities.]]></description>
-      <pubDate>Fri, 04 Dec 2026 21:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/huntress-blue-team-resilient-si">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ABA Site Down Ten Days from AI Attacks</title>
-      <link>https://secubuzz.com/news/aba-site-down-ten-days-from-ai-attacks-021b982b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aba-site-down-ten-days-from-ai-attacks-021b982b</guid>
-      <description><![CDATA[The American Bar Association website has been non-operational for ten days after sustained AI-powered malicious activity began on November 24. The attack traffic includes high-volume automated requests that overwhelm the site, indicating a distributed denial-of-service or bot-based exploitation. Administrators should implement rate-limiting, deploy WAF rules, and monitor traffic patterns to mitigate further disruption while restoring service.]]></description>
-      <pubDate>Fri, 04 Dec 2026 21:00:00 GMT</pubDate>
-      <source url="https://therecord.media/american-bar-extended-website-outage-ai-attacks">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>40 New CODESYS Bugs Threaten Millions of PLCs</title>
-      <link>https://secubuzz.com/news/40-new-codesys-bugs-threaten-millions-of-plcs-ba90bb85</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/40-new-codesys-bugs-threaten-millions-of-plcs-ba90bb85</guid>
-      <description><![CDATA[Forty new CODESYS firmware bugs expose millions of PLCs to remote exploitation, threatening safety-critical processes. The bugs stem from input validation errors and buffer overflows, allowing attackers to trigger arbitrary code if the PLC is reachable, though no active exploitation has been seen. CODESYS released a patch set; operators should apply it immediately or isolate vulnerable devices until remediation completes.]]></description>
-      <pubDate>Fri, 04 Dec 2026 20:39:25 GMT</pubDate>
-      <source url="https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs">Dark Reading</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Azure API Management Vulnerability CVE-2026-139934 Enables Privilege Escalation</title>
-      <link>https://secubuzz.com/news/microsoft-azure-api-management-vulnerability-cve-2-a8891c94</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-azure-api-management-vulnerability-cve-2-a8891c94</guid>
-      <description><![CDATA[Microsoft Azure API Management users, including federal agencies, are exposed to a critical flaw (CVE-2026-139934) that permits unauthorized administrative actions. The vulnerability bypasses authentication, allowing attackers to elevate privileges and modify configuration settings across the service. CISA mandates immediate patching by December 7, urging affected organizations to apply Microsoft’s fix and conduct forensic investigations.]]></description>
-      <pubDate>Fri, 04 Dec 2026 19:26:37 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
