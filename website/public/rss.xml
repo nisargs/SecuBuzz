@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:47:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:45:41 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UNHCR Data Breach Exposes 660,000 Personal Records</title>
+      <link>https://secubuzz.com/news/unhcr-data-breach-exposes-660-000-personal-records-b3554132</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/unhcr-data-breach-exposes-660-000-personal-records-b3554132</guid>
+      <description><![CDATA[UNHCR disclosed a data breach affecting 660,000 refugees, exposing names, emails, employment, and health information. The breach, details not specified, compromised personal data that could enable identity theft or targeted phishing, impacting vulnerable populations. UNHCR has notified affected individuals and is implementing enhanced security controls; organizations should monitor for related credential misuse.]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:22:00 GMT</pubDate>
+      <source url="https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>RHEL 7 ELS Releases Important krb5 Security Update</title>
+      <link>https://secubuzz.com/news/rhel-7-els-releases-important-krb5-security-update-816930ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhel-7-els-releases-important-krb5-security-update-816930ed</guid>
+      <description><![CDATA[Red Hat issued an important krb5 security update for RHEL 7 Extended Lifecycle Support. The update addresses a krb5 vulnerability that could allow authentication bypass or privilege escalation, with CVSS indicating high severity. Apply the RHSA-2026:109501 update promptly, verify Kerberos authentication integrity, and monitor for anomalous authentication attempts to maintain secure access.]]></description>
+      <pubDate>Mon, 07 Dec 2026 15:39:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109501">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Nexcol Export System Breach Exposes 125,000 Files</title>
       <link>https://secubuzz.com/news/nexcol-export-system-breach-exposes-125-000-files-996a361a</link>
@@ -26,10 +44,19 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>Microsoft Exchange OWA Zero-Day CVE-2026-145693 Unpatched</title>
-      <link>https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-un-59bd475f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-un-59bd475f</guid>
-      <description><![CDATA[Microsoft Exchange Server on-premises installations are affected by the critical zero-day CVE-2026-145693 in Outlook Web Access. An unauthenticated cross-site scripting flaw lets attackers execute arbitrary JavaScript when users open malicious emails, enabling remote code execution. Microsoft has not released a patch, so administrators must apply interim mitigations and monitor for the official fix.]]></description>
+      <title>Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious</title>
+      <link>https://secubuzz.com/news/hackers-steal-hashicorp-release-keys-that-could-tu-3b010bb9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-steal-hashicorp-release-keys-that-could-tu-3b010bb9</guid>
+      <description><![CDATA[Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could let attackers sign and distribute tampered Vault or Terraform provider updates that pass routine signature checks.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:41:58 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/steal-hashicorp-release-keys/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Exchange OWA Zero-Day CVE-2026-145693 Enables Session Hijacking and Remote Code Execution</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-en-4a9fd8af</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-owa-zero-day-cve-2026-145693-en-4a9fd8af</guid>
+      <description><![CDATA[Microsoft Exchange Server's Outlook Web Access (OWA) was compromised by the zero-day CVE-2026-145693, allowing attackers to hijack user sessions and execute arbitrary code. The flaw, an unauthenticated cross-site scripting vulnerability, lets malicious scripts run when users open emails, facilitating lateral movement and data exfiltration. Microsoft has released a patch; administrators must apply it immediately and verify session integrity.]]></description>
       <pubDate>Mon, 07 Dec 2026 14:40:49 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/">Help Net Security</source>
       <category>CVE</category>
@@ -89,6 +116,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>AppViewX Expands Leadership with Former CyberArk Exec</title>
+      <link>https://secubuzz.com/news/appviewx-expands-leadership-with-former-cyberark-e-2f5711c4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/appviewx-expands-leadership-with-former-cyberark-e-2f5711c4</guid>
+      <description><![CDATA[AppViewX announced new board appointments, adding former CyberArk executive Vasu Jakkal, to bolster its machine and agent identity security strategy. The leadership expansion follows a year of growth and product expansion, positioning the company for AI and quantum enterprise markets. Stakeholders should monitor upcoming releases and strategic initiatives as the company scales its identity security solutions.]]></description>
+      <pubDate>Mon, 07 Dec 2026 14:14:58 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure</title>
       <link>https://secubuzz.com/news/panorays-research-94-of-enterprises-still-have-ven-ec850dd4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/panorays-research-94-of-enterprises-still-have-ven-ec850dd4</guid>
@@ -104,6 +140,15 @@
       <description><![CDATA[The FIDO Alliance introduced a Phone Number Possession Verification (PNPV) standard to counter SMS OTP phishing. PNPV builds on cryptographic phone-number verification concepts and a phone-number possession API, aiming to provide a globally interoperable, privacy-preserving authentication layer. Security teams should adopt the standard once published, integrate it with existing FIDO2 credentials, and monitor for implementation gaps.]]></description>
       <pubDate>Mon, 07 Dec 2026 13:57:26 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Attackers Exploit Detection Gaps</title>
+      <link>https://secubuzz.com/news/ai-attackers-exploit-detection-gaps-5de56ab6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-attackers-exploit-detection-gaps-5de56ab6</guid>
+      <description><![CDATA[Attackers using AI can bypass detection by altering tactics, exposing a gap in AI SOCs that rely on isolated indicators. The flaw lets attackers move low and slow or spread activity across alerts analysts cannot review in time, creating a threat surface. Teams should redesign detection logic to correlate behaviors across alerts and adopt holistic analytics to close the gap.]]></description>
+      <pubDate>Mon, 07 Dec 2026 13:44:30 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html">The Hacker News</source>
       <category>General</category>
     </item>
     <item>
@@ -260,6 +305,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Important Update for Curl</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-curl-7ac1d7f7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-curl-7ac1d7f7</guid>
+      <description><![CDATA[Red Hat released an important security update for curl on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The patch fixes multiple vulnerabilities rated Important, with CVSS base scores provided via the CVE references, underscoring significant and critical risk. Apply the update promptly to prevent exploitation and preserve system security.]]></description>
+      <pubDate>Mon, 07 Dec 2026 12:00:10 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109352">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Anthropic Deploys Honeytoken Tripwires to Block AI Escapes</title>
       <link>https://secubuzz.com/news/anthropic-deploys-honeytoken-tripwires-to-block-ai-f6bbfb27</link>
       <guid isPermaLink="true">https://secubuzz.com/news/anthropic-deploys-honeytoken-tripwires-to-block-ai-f6bbfb27</guid>
@@ -312,6 +366,24 @@
       <pubDate>Mon, 07 Dec 2026 10:42:01 GMT</pubDate>
       <source url="https://cybersecuritynews.com/fake-adobe-update-emails/">Cyber Security News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Update for GStreamer Plugins</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-update-for-gstreamer-plug-ba080d1b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-update-for-gstreamer-plug-ba080d1b</guid>
+      <description><![CDATA[Red Hat released an important security update for gstreamer1-plugins-base on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via the referenced CVE links, indicating significant risk. Security teams should apply the patch immediately to mitigate potential exploitation and maintain system integrity.]]></description>
+      <pubDate>Mon, 07 Dec 2026 10:32:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109339">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>NVIDIA Kernel Update Addresses Critical Vulnerability</title>
+      <link>https://secubuzz.com/news/nvidia-kernel-update-addresses-critical-vulnerabil-c9294034</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-kernel-update-addresses-critical-vulnerabil-c9294034</guid>
+      <description><![CDATA[Red Hat released a critical kernel security update for NVIDIA drivers on RHEL 10. The update patches a kernel vulnerability that could allow privilege escalation or denial of service, with CVSS base score indicating critical severity. Apply the RHSA-2026:109343 update immediately to mitigate the risk and ensure kernel integrity today.]]></description>
+      <pubDate>Mon, 07 Dec 2026 10:13:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109343">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Android 18 Beta Adds NFC Payment Fraud Safeguards</title>
@@ -383,78 +455,6 @@
       <description><![CDATA[Synology disclosed eight vulnerabilities in its Central Management System package for NAS devices. The flaws enable remote attackers to read or alter files, with several capable of disrupting service; one bug requires no authentication. Synology marked the issues as resolved in its December 3, 2026 advisory and recommends installing the latest firmware updates.]]></description>
       <pubDate>Mon, 07 Dec 2026 09:37:45 GMT</pubDate>
       <source url="https://cybersecuritynews.com/critical-synology-nas-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>OpenAI, Anthropic Find Flaws in P-256 Cryptography</title>
-      <link>https://secubuzz.com/news/openai-anthropic-find-flaws-in-p-256-cryptography-c9640f65</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openai-anthropic-find-flaws-in-p-256-cryptography-c9640f65</guid>
-      <description><![CDATA[OpenAI and Anthropic models detected mathematical flaws in the P-256 elliptic-curve algorithm as browsers plan to phase it out. The vulnerabilities stem from weaknesses in the curve’s underlying math, potentially weakening key exchange and digital signature security. No public exploits are known; developers should monitor browser updates and consider alternative curves for cryptographic operations.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:35:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Parrot OS 7.5 Launches with Updated Metasploit and Kernel</title>
-      <link>https://secubuzz.com/news/parrot-os-7-5-launches-with-updated-metasploit-and-7628441d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/parrot-os-7-5-launches-with-updated-metasploit-and-7628441d</guid>
-      <description><![CDATA[Parrot Security released Parrot OS 7.5 on December 5, featuring Metasploit 6.5.8, new security utilities, and Linux kernel 7.2.11. The update resolves a package conflict that previously blocked OpenVAS installation on the Echo series, improving tool compatibility. A Hyprland live edition is also included, offering an alternative desktop environment while KDE Plasma remains the default.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:23:52 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/parrot-os-7-5-released/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:109323: Moderate: qt5-qtbase security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-109323-moderate-qt5-qtbase-security-upda-ed1b1d7b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109323-moderate-qt5-qtbase-security-upda-ed1b1d7b</guid>
-      <description><![CDATA[An update for qt5-qtbase is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:13:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109323">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>LG Energy Halts Production After Cyberattack</title>
-      <link>https://secubuzz.com/news/lg-energy-halts-production-after-cyberattack-fd09facd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lg-energy-halts-production-after-cyberattack-fd09facd</guid>
-      <description><![CDATA[LG Energy Solution suspended battery production at all 15 plants worldwide after detecting a cyberattack on December 6, 2026. The attack forced the company to shut down network systems to prevent further damage, halting domestic and overseas operations. Seven plants resumed production by 3 p.m.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:01:33 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/lg-energy-solution-cyberattack/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Kernel Update for RHEL 9.4</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-4-3ad09fdc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-kernel-update-for-rhel-9-4-3ad09fdc</guid>
-      <description><![CDATA[Red Hat released a critical kernel security update for Enterprise Linux 9.4 Update Services for SAP Solutions. The update fixes several high-severity kernel flaws, including privilege escalation and memory corruption, with CVSS scores up to 9.5; no public exploits yet. Customers should apply the patch immediately and verify kernel version; Red Hat recommends disabling vulnerable modules as a temporary mitigation.]]></description>
-      <pubDate>Mon, 07 Dec 2026 09:01:20 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109149">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Mitel Confirms Active Exploitation of MiCollab Vulnerabilities</title>
-      <link>https://secubuzz.com/news/mitel-confirms-active-exploitation-of-micollab-vul-ef146e31</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mitel-confirms-active-exploitation-of-micollab-vul-ef146e31</guid>
-      <description><![CDATA[Mitel confirmed that attackers are actively exploiting critical vulnerabilities in its MiCollab and MiVoice Business Solution Virtual Instance products. The flaws enable unauthenticated remote code execution via malformed SIP messages, allowing attackers to take full control; a public PoC confirms the exploit. Mitel released patches; customers must apply them immediately and limit external network exposure.]]></description>
-      <pubDate>Mon, 07 Dec 2026 08:55:47 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/mitel-vulnerabilities-actively-exploited/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Kubio Plugin Vulnerability Enables Hidden Admin Account Creation</title>
-      <link>https://secubuzz.com/news/kubio-plugin-vulnerability-enables-hidden-admin-ac-89092c82</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kubio-plugin-vulnerability-enables-hidden-admin-ac-89092c82</guid>
-      <description><![CDATA[A vulnerability in the Kubio AI Page Builder plugin allows attackers to create WordPress administrator accounts, including accounts hidden from the dashboard. The flaw is triggered by tampering with the plugin’s notification feed, bypassing changes and enabling account creation without credentials. Site owners should update Kubio to the latest version or disable the notification feed to prevent unauthorized admin access.]]></description>
-      <pubDate>Mon, 07 Dec 2026 08:55:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/wordpress-plugin-vulnerability-6/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical Kernel Patch for RHEL 8.8</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f</guid>
-      <description><![CDATA[Red Hat issued a critical kernel security update for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and the Telecommunications Update Service. The update addresses kernel vulnerabilities, each assigned a CVSS base score, and is rated Critical by Red Hat Product Security. Security teams should apply the patch immediately; the update is available through RHEL 8.8 update channels.]]></description>
-      <pubDate>Mon, 07 Dec 2026 08:54:39 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109150">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

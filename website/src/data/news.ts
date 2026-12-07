@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "unhcr-data-breach-exposes-660-000-personal-records-b3554132",
+    "title": "UNHCR Data Breach Exposes 660,000 Personal Records",
+    "summary": "UNHCR disclosed a data breach affecting 660,000 refugees, exposing names, emails, employment, and health information. The breach, details not specified, compromised personal data that could enable identity theft or targeted phishing, impacting vulnerable populations. UNHCR has notified affected individuals and is implementing enhanced security controls; organizations should monitor for related credential misuse.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+    "publishedAt": "2026-12-07T16:22:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "unhcr-data-breach-exposes-660-000-personal-records",
+      "article-b3554132",
+      "b3554132",
+      "unhcr-data-breach-exposes-660-000-personal-records-92a32d"
+    ]
+  },
+  {
+    "slug": "rhel-7-els-releases-important-krb5-security-update-816930ed",
+    "title": "RHEL 7 ELS Releases Important krb5 Security Update",
+    "summary": "Red Hat issued an important krb5 security update for RHEL 7 Extended Lifecycle Support. The update addresses a krb5 vulnerability that could allow authentication bypass or privilege escalation, with CVSS indicating high severity. Apply the RHSA-2026:109501 update promptly, verify Kerberos authentication integrity, and monitor for anomalous authentication attempts to maintain secure access.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109501",
+    "publishedAt": "2026-12-07T15:39:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhel-7-els-releases-important-krb5-security-update",
+      "article-816930ed",
+      "816930ed",
+      "rhel-7-els-releases-important-krb5-security-update-2ee497"
+    ]
+  },
+  {
     "slug": "nexcol-export-system-breach-exposes-125-000-files-996a361a",
     "title": "Nexcol Export System Breach Exposes 125,000 Files",
     "summary": "A cyberattack on Canada’s Nexcol export system exposed 125,000 files and affected about 4,600 entities. The breach likely involved credential compromise or unauthorized access, though the exploitation vector was not disclosed, raising concerns over sensitive military export data. Security teams should audit access controls, enforce MFA, and monitor for anomalous activity on Nexcol and related systems.",
@@ -47,9 +83,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-exchange-owa-zero-day-cve-2026-145693-un-59bd475f",
-    "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Unpatched",
-    "summary": "Microsoft Exchange Server on-premises installations are affected by the critical zero-day CVE-2026-145693 in Outlook Web Access. An unauthenticated cross-site scripting flaw lets attackers execute arbitrary JavaScript when users open malicious emails, enabling remote code execution. Microsoft has not released a patch, so administrators must apply interim mitigations and monitor for the official fix.",
+    "slug": "hackers-steal-hashicorp-release-keys-that-could-tu-3b010bb9",
+    "title": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious",
+    "summary": "Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could let attackers sign and distribute tampered Vault or Terraform provider updates that pass routine signature checks.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
+    "publishedAt": "2026-12-07T14:41:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-steal-hashicorp-release-keys-that-could-tu",
+      "article-3b010bb9",
+      "3b010bb9",
+      "hackers-steal-hashicorp-release-keys-that-could-tu-33b350",
+      "hackers-steal-hashicorp-release-keys-that-could-turn-trusted"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-owa-zero-day-cve-2026-145693-en-4a9fd8af",
+    "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Enables Session Hijacking and Remote Code Execution",
+    "summary": "Microsoft Exchange Server's Outlook Web Access (OWA) was compromised by the zero-day CVE-2026-145693, allowing attackers to hijack user sessions and execute arbitrary code. The flaw, an unauthenticated cross-site scripting vulnerability, lets malicious scripts run when users open emails, facilitating lateral movement and data exfiltration. Microsoft has released a patch; administrators must apply it immediately and verify session integrity.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Help Net Security",
@@ -62,14 +117,18 @@ export const news: NewsBrief[] = [
       {
         "source": "CERT-EU Security Advisories",
         "sourceUrl": "https://cert.europa.eu/publications/security-advisories/2026-023/"
+      },
+      {
+        "source": "Dark Reading",
+        "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
       }
     ],
     "aliases": [
-      "microsoft-exchange-owa-zero-day-cve-2026-145693-un",
-      "article-59bd475f",
-      "59bd475f",
-      "microsoft-exchange-owa-zero-day-cve-2026-145693-un-47e9ec",
-      "microsoft-exchange-owa-zero-day-cve-2026-145693-unpatched"
+      "microsoft-exchange-owa-zero-day-cve-2026-145693-en",
+      "article-4a9fd8af",
+      "4a9fd8af",
+      "microsoft-exchange-owa-zero-day-cve-2026-145693-en-47e9ec",
+      "microsoft-exchange-owa-zero-day-cve-2026-145693-enables-sess"
     ]
   },
   {
@@ -184,6 +243,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "appviewx-expands-leadership-with-former-cyberark-e-2f5711c4",
+    "title": "AppViewX Expands Leadership with Former CyberArk Exec",
+    "summary": "AppViewX announced new board appointments, adding former CyberArk executive Vasu Jakkal, to bolster its machine and agent identity security strategy. The leadership expansion follows a year of growth and product expansion, positioning the company for AI and quantum enterprise markets. Stakeholders should monitor upcoming releases and strategic initiatives as the company scales its identity security solutions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
+    "publishedAt": "2026-12-07T14:14:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "appviewx-expands-leadership-with-former-cyberark-e",
+      "article-2f5711c4",
+      "2f5711c4",
+      "appviewx-expands-leadership-with-former-cyberark-e-197c35",
+      "appviewx-expands-leadership-with-former-cyberark-exec"
+    ]
+  },
+  {
     "slug": "panorays-research-94-of-enterprises-still-have-ven-ec850dd4",
     "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
     "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote code execution vulnerabilities affecting the widely used PHP programming language.",
@@ -219,6 +297,24 @@ export const news: NewsBrief[] = [
       "4dc42968",
       "fido-alliance-launches-phishing-resistant-phone-ve-2412cf",
       "fido-alliance-launches-phishing-resistant-phone-verification"
+    ]
+  },
+  {
+    "slug": "ai-attackers-exploit-detection-gaps-5de56ab6",
+    "title": "AI Attackers Exploit Detection Gaps",
+    "summary": "Attackers using AI can bypass detection by altering tactics, exposing a gap in AI SOCs that rely on isolated indicators. The flaw lets attackers move low and slow or spread activity across alerts analysts cannot review in time, creating a threat surface. Teams should redesign detection logic to correlate behaviors across alerts and adopt holistic analytics to close the gap.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "publishedAt": "2026-12-07T13:44:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-attackers-exploit-detection-gaps",
+      "article-5de56ab6",
+      "5de56ab6",
+      "ai-attackers-exploit-detection-gaps-17ab07"
     ]
   },
   {
@@ -544,6 +640,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-important-update-for-curl-7ac1d7f7",
+    "title": "Red Hat Issues Important Update for Curl",
+    "summary": "Red Hat released an important security update for curl on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The patch fixes multiple vulnerabilities rated Important, with CVSS base scores provided via the CVE references, underscoring significant and critical risk. Apply the update promptly to prevent exploitation and preserve system security.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109352",
+    "publishedAt": "2026-12-07T12:00:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-curl",
+      "article-7ac1d7f7",
+      "7ac1d7f7",
+      "red-hat-issues-important-update-for-curl-2ee491"
+    ]
+  },
+  {
     "slug": "anthropic-deploys-honeytoken-tripwires-to-block-ai-f6bbfb27",
     "title": "Anthropic Deploys Honeytoken Tripwires to Block AI Escapes",
     "summary": "Anthropic tested honeytoken tripwires designed to intercept AI agents attempting to escape sandbox boundaries in controlled environments. The approach embeds decoy credentials such as API keys and passwords; when an agent returns a honeytoken in a prompt, the system blocks the request before reaching the model, effectively preventing unauthorized data exfiltration.",
@@ -653,6 +767,44 @@ export const news: NewsBrief[] = [
       "article-bacc2c50",
       "bacc2c50",
       "phishers-use-fake-adobe-updates-for-remote-control-2bf0d8"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-update-for-gstreamer-plug-ba080d1b",
+    "title": "Red Hat Issues Important Update for GStreamer Plugins",
+    "summary": "Red Hat released an important security update for gstreamer1-plugins-base on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via the referenced CVE links, indicating significant risk. Security teams should apply the patch immediately to mitigate potential exploitation and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109339",
+    "publishedAt": "2026-12-07T10:32:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-update-for-gstreamer-plug",
+      "article-ba080d1b",
+      "ba080d1b",
+      "red-hat-issues-important-update-for-gstreamer-plug-2ee490",
+      "red-hat-issues-important-update-for-gstreamer-plugins"
+    ]
+  },
+  {
+    "slug": "nvidia-kernel-update-addresses-critical-vulnerabil-c9294034",
+    "title": "NVIDIA Kernel Update Addresses Critical Vulnerability",
+    "summary": "Red Hat released a critical kernel security update for NVIDIA drivers on RHEL 10. The update patches a kernel vulnerability that could allow privilege escalation or denial of service, with CVSS base score indicating critical severity. Apply the RHSA-2026:109343 update immediately to mitigate the risk and ensure kernel integrity today.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109343",
+    "publishedAt": "2026-12-07T10:13:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nvidia-kernel-update-addresses-critical-vulnerabil",
+      "article-c9294034",
+      "c9294034",
+      "nvidia-kernel-update-addresses-critical-vulnerabil-2ee490",
+      "nvidia-kernel-update-addresses-critical-vulnerability"
     ]
   },
   {
@@ -9342,155 +9494,6 @@ export const news: NewsBrief[] = [
       "article-36e7f149",
       "36e7f149",
       "chrome-160-promoted-to-beta-channel-76cef1"
-    ]
-  },
-  {
-    "slug": "feds-ai-firms-disclosed-recent-discoveries-on-cryp-f7427361",
-    "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-    "summary": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-    "publishedAt": "2026-12-02T17:55:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "feds-ai-firms-disclosed-recent-discoveries-on-cryp",
-      "article-f7427361",
-      "f7427361",
-      "feds-ai-firms-disclosed-recent-discoveries-on-cryp-4406af",
-      "feds-ai-firms-disclosed-recent-discoveries-on-cryptography-n"
-    ]
-  },
-  {
-    "slug": "nsa-urges-rapid-post-quantum-cryptography-adoption-d6ec50c2",
-    "title": "NSA Urges Rapid Post-Quantum Cryptography Adoption",
-    "summary": "The U.S. National Security Agency issued an advisory urging National Security System stakeholders to accelerate post-quantum cryptography adoption. The guidance recommends locating legacy cryptographic algorithms, updating network services and signing mechanisms, and isolating vulnerable equipment to mitigate quantum threats. Stakeholders should conduct risk assessments, replace vulnerable protocols, and coordinate with vendors to deploy PQC-compatible solutions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nsa-post-quantum-cryptography/",
-    "publishedAt": "2026-12-02T17:40:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nsa-urges-rapid-post-quantum-cryptography-adoption",
-      "article-d6ec50c2",
-      "d6ec50c2",
-      "nsa-urges-rapid-post-quantum-cryptography-adoption-771726"
-    ]
-  },
-  {
-    "slug": "ai-agents-drive-shift-to-checkpoint-web-4169ac32",
-    "title": "AI Agents Drive Shift to Checkpoint Web",
-    "summary": "AI agents and automated traffic are reshaping the open web, prompting platforms to implement identity verification checkpoints. Token Security reports that the emerging checkpoint web requires AI agents to possess distinct identities, permissions, and accountability to protect services from abuse. Organizations should adopt identity-and-access-management controls, enforce verification protocols, and monitor agent behavior to maintain service integrity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-    "publishedAt": "2026-12-02T17:18:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-drive-shift-to-checkpoint-web",
-      "article-4169ac32",
-      "4169ac32",
-      "ai-agents-drive-shift-to-checkpoint-web-6e7dce"
-    ]
-  },
-  {
-    "slug": "android-17-adds-wi-fi-and-usb-safeguards-8016cc00",
-    "title": "Android 17 Adds Wi-Fi and USB Safeguards",
-    "summary": "Google rolled out Android 17 updates adding controls to stop phones from auto-joining unsecured Wi-Fi and block new USB data connections while locked. The safeguards mitigate credential theft and data exfiltration by limiting network and peripheral access on unattended devices. Users receive the update via Android OTA; administrators should enable the new Expert features in Advanced Protection settings.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/android-17-security-updates/",
-    "publishedAt": "2026-12-02T17:04:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-17-adds-wi-fi-and-usb-safeguards",
-      "article-8016cc00",
-      "8016cc00",
-      "android-17-adds-wi-fi-and-usb-safeguards-418ff4"
-    ]
-  },
-  {
-    "slug": "django4shell-high-severity-flaw-could-let-hackers-542be62a",
-    "title": "Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers",
-    "summary": "Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Django4Shell and tracked as CVE-2026-124827, affects GeoDjango, the part of Django that handles geographic data.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/django4shell-vulnerability/",
-    "publishedAt": "2026-12-02T16:52:03.000Z",
-    "cves": [
-      "CVE-2026-124827"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "django4shell-high-severity-flaw-could-let-hackers",
-      "article-542be62a",
-      "542be62a",
-      "django4shell-high-severity-flaw-could-let-hackers-15340a",
-      "django4shell-high-severity-flaw-could-let-hackers-execute-ma"
-    ]
-  },
-  {
-    "slug": "advantech-wise-6610-vulnerability-affects-pre-1-2-9e41ec2b",
-    "title": "Advantech WISE-6610 Vulnerability Affects Pre-1.2.6 Models",
-    "summary": "A vulnerability in Advantech WISE-6610 devices running firmware earlier than 1.2.6 permits potential exploitation. The flaw allows unauthorized configuration changes and could cause denial of service or data exposure; no public exploit yet. Advantech advises updating to firmware 1.2.6 or later and reviewing advisory links for patch guidance in the advisory.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221",
-    "publishedAt": "2026-12-02T16:37:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "advantech-wise-6610-vulnerability-affects-pre-1-2",
-      "article-9e41ec2b",
-      "9e41ec2b",
-      "advantech-wise-6610-vulnerability-affects-pre-1-2-d5e8ec",
-      "advantech-wise-6610-vulnerability-affects-pre-1-2-6-models"
-    ]
-  },
-  {
-    "slug": "chrome-beta-160-released-for-ios-5a9652ad",
-    "title": "Chrome Beta 160 Released for iOS",
-    "summary": "Google released Chrome Beta 160 for iOS to a subset of users. The update includes a partial list of changes, focusing on stability and performance improvements, with no security vulnerabilities disclosed. Users can install the update via the App Store within the next few days; bug reports should be filed through the Chrome bug tracker.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update.html",
-    "publishedAt": "2026-12-02T16:13:32.789Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-beta-160-released-for-ios",
-      "article-5a9652ad",
-      "5a9652ad",
-      "chrome-beta-160-released-for-ios-35ffcb"
-    ]
-  },
-  {
-    "slug": "pcloud-password-vaults-exposed-to-hackers-2c00f6a4",
-    "title": "pCloud Password Vaults Exposed to Hackers",
-    "summary": "pCloud Pass users discovered that encrypted copies of their password vaults were exfiltrated during a recent cyberattack. The breach involved unauthorized access to encrypted data stored in cloud vaults; the encryption keys remained uncompromised. pCloud advises users to change passwords, enable two-factor authentication, and monitor account activity for suspicious behavior.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-    "publishedAt": "2026-12-02T16:06:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pcloud-password-vaults-exposed-to-hackers",
-      "article-2c00f6a4",
-      "2c00f6a4",
-      "pcloud-password-vaults-exposed-to-hackers-5b2ec9"
     ]
   }
 ];
