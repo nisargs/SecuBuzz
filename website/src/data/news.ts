@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "costs-of-building-an-agentic-soc-revealed-48f782a9",
+    "title": "Costs of Building an Agentic SOC Revealed",
+    "summary": "Building an in-house agentic SOC incurs significant capital and operational expenses, including staffing, tooling, and training. The Aurora® Agentic SOC offers a turnkey, agent-led solution that reduces those costs by automating routine investigations and leveraging AI. Security teams should evaluate the cost-benefit trade-off and consider adopting Aurora® to achieve operational efficiency without the overhead of building from scratch.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/on-demand-webinar-uk/the-hidden-economics-of-building-an-agentic-soc/",
+    "publishedAt": "2026-12-08T17:35:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "costs-of-building-an-agentic-soc-revealed",
+      "article-48f782a9",
+      "48f782a9",
+      "costs-of-building-an-agentic-soc-revealed-6aff9a"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110685-important-ghostscript-security-up-e2613c90",
+    "title": "RHSA-2026:110685: Important: ghostscript security update",
+    "summary": "An update for ghostscript is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110685",
+    "publishedAt": "2026-12-08T17:18:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110685-important-ghostscript-security-up",
+      "article-e2613c90",
+      "e2613c90",
+      "rhsa-2026-110685-important-ghostscript-security-up-2eee9c",
+      "rhsa-2026-110685-important-ghostscript-security-update"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-drives-autonomous-security-operations-6576b888",
+    "title": "Arctic Wolf Drives Autonomous Security Operations Shift",
+    "summary": "Arctic Wolf highlights the growing need for autonomous security operations to manage the volume of alerts analysts face daily. The firm emphasizes that many alerts are benign, requiring analysts to discern true threats from routine noise, a task suited for AI-driven triage. Adopting autonomous tools can reduce analyst fatigue, improve detection accuracy, and free resources for higher-value investigations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/behind-the-matrix-arctic-wolf-and-the-shift-toward-autonomous-security-operations/",
+    "publishedAt": "2026-12-08T17:00:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-drives-autonomous-security-operations",
+      "article-6576b888",
+      "6576b888",
+      "arctic-wolf-drives-autonomous-security-operations-1992da",
+      "arctic-wolf-drives-autonomous-security-operations-shift"
+    ]
+  },
+  {
     "slug": "nestl-investigates-reported-data-breach-by-two-gro-e67d41d1",
     "title": "Nestlé Investigates Reported Data Breach by Two Groups",
     "summary": "Nestlé is investigating a cybersecurity incident after two hacking groups claimed to breach its systems and exfiltrate corporate data. The groups asserted they accessed internal networks, potentially compromising sensitive business information, though no public confirmation of exploitation exists. Nestlé has not issued a public statement and is working with security teams to assess the scope and mitigate exposure.",
@@ -46,6 +102,28 @@ export const news: NewsBrief[] = [
       "69ab3995",
       "kora-security-secures-20m-funding-after-stealth-ex-4cf103",
       "kora-security-secures-20m-funding-after-stealth-exit"
+    ]
+  },
+  {
+    "slug": "tinyxml2-vulnerabilities-enable-dos-via-assertion-28ff36e9",
+    "title": "TinyXML2 Vulnerabilities Enable DoS via Assertion Failure",
+    "summary": "TinyXML2 library contains CVE-2024-50614 and CVE-2024-50615 flaws that let attackers craft XML files triggering assertion failures. The bugs mishandle character references, causing application crashes and denial of service; no remote code execution is possible. Ubuntu Security Advisories recommend updating to patched TinyXML2 releases or applying vendor patches to eliminate the denial-of-service risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9727-1",
+    "publishedAt": "2026-12-08T16:03:02.000Z",
+    "cves": [
+      "CVE-2024-50614",
+      "CVE-2024-50615"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "tinyxml2-vulnerabilities-enable-dos-via-assertion",
+      "article-28ff36e9",
+      "28ff36e9",
+      "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
+      "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
     ]
   },
   {
@@ -533,6 +611,74 @@ export const news: NewsBrief[] = [
       "article-8528e9b6",
       "8528e9b6",
       "apple-daemons-build-user-graph-for-llm-retrieval-3160a0"
+    ]
+  },
+  {
+    "slug": "cisa-malcolm-7c8268a2",
+    "title": "CISA Malcolm",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 . Expand All + CVE-2026-117672 Malcolm contains an information exposure vulnerability in the dashboard export API.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-117672",
+      "CVE-2026-129519",
+      "CVE-2026-130431",
+      "CVE-2026-131908",
+      "CVE-2026-133559",
+      "CVE-2026-133567",
+      "CVE-2026-134586",
+      "CVE-2026-134901",
+      "CVE-2026-140180",
+      "CVE-2026-140264"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-malcolm",
+      "article-7c8268a2",
+      "7c8268a2",
+      "cisa-malcolm-419243"
+    ]
+  },
+  {
+    "slug": "siemens-fixes-oidc-token-verification-flaw-7ca3d2e3",
+    "title": "Siemens Fixes OIDC Token Verification Flaw",
+    "summary": "Siemens disclosed a token verification flaw in its Mendix OIDC Provider that lets attackers hijack accounts via invalid JWTs. The flaw, CVE-2026-124981, scores CVSS 8.7 and allows remote exploitation by forging signatures, endangering critical manufacturing and energy sectors worldwide. Siemens released patched versions for Mendix 9, 10, and 11 OIDC Providers; operators should upgrade immediately to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-124981"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-fixes-oidc-token-verification-flaw",
+      "article-7ca3d2e3",
+      "7ca3d2e3",
+      "siemens-fixes-oidc-token-verification-flaw-419243"
+    ]
+  },
+  {
+    "slug": "hitachi-energy-addresses-rtu500-firmware-vulnerabi-b7e5592b",
+    "title": "Hitachi Energy Addresses RTU500 Firmware Vulnerabilities",
+    "summary": "Hitachi Energy disclosed critical RTU500 CMU firmware flaws, including use-after-free and buffer overflows, threatening confidentiality, integrity, and availability. Scoring CVSS 8.2, these flaws allow remote exploitation via malformed firmware updates or crafted data streams, threatening critical manufacturing and energy sectors. Operators should install the latest firmware releases for affected RTU500 models and follow Hitachi’s guidance to mitigate the risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hitachi-energy-addresses-rtu500-firmware-vulnerabi",
+      "article-b7e5592b",
+      "b7e5592b",
+      "hitachi-energy-addresses-rtu500-firmware-vulnerabi-419243",
+      "hitachi-energy-addresses-rtu500-firmware-vulnerabilities"
     ]
   },
   {
@@ -9407,151 +9553,6 @@ export const news: NewsBrief[] = [
       "0456d525",
       "microsoft-copilot-elevation-of-privilege-vulnerabi-1fe90c",
       "microsoft-copilot-elevation-of-privilege-vulnerability-cve-2"
-    ]
-  },
-  {
-    "slug": "azure-api-management-elevation-of-privilege-vulner-28a8060f",
-    "title": "Azure API Management Elevation of Privilege Vulnerability CVE-2026-139934",
-    "summary": "An incorrect authorization check in Azure API Management lets an unauthorized attacker elevate privileges across the network. The flaw bypasses role-based access controls, potentially granting full API management rights; no public exploit or CVSS score is reported. Microsoft assigned CVE-2026-139934 and released a patch in the latest Azure API Management update; administrators should apply it immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-    "publishedAt": "2026-12-03T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-139934"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "azure-api-management-elevation-of-privilege-vulner",
-      "article-28a8060f",
-      "28a8060f",
-      "azure-api-management-elevation-of-privilege-vulner-1fcc62",
-      "azure-api-management-elevation-of-privilege-vulnerability-cv"
-    ]
-  },
-  {
-    "slug": "azure-sap-center-rce-via-authorization-bypass-49e951fc",
-    "title": "Azure SAP Center RCE via Authorization Bypass",
-    "summary": "A remote code execution flaw (CVE-2026-133300) in Microsoft Azure Center for SAP Solutions lets attackers run arbitrary code by bypassing authorization. The issue arises from improper access control that permits unauthenticated users to invoke privileged API endpoints, enabling full remote code execution. Microsoft has issued an out-of-band patch; apply it immediately and verify authorization logic enforcement.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
-    "publishedAt": "2026-12-03T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-133300"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "azure-sap-center-rce-via-authorization-bypass",
-      "article-49e951fc",
-      "49e951fc",
-      "azure-sap-center-rce-via-authorization-bypass-1fcf33"
-    ]
-  },
-  {
-    "slug": "azure-portal-privilege-escalation-vulnerability-cv-1e6a88c4",
-    "title": "Azure Portal Privilege Escalation Vulnerability CVE-2026-69515",
-    "summary": "Microsoft disclosed CVE-2026-69515, a flaw in Azure Portal that permits an authorized attacker to elevate privileges across the network. The vulnerability stems from improper input validation, enabling attackers to bypass role checks and gain higher access levels. Microsoft recommends applying the latest Azure Portal patch or updating to the patched image to mitigate the privilege escalation risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
-    "publishedAt": "2026-12-03T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-69515"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "azure-portal-privilege-escalation-vulnerability-cv",
-      "article-1e6a88c4",
-      "1e6a88c4",
-      "azure-portal-privilege-escalation-vulnerability-cv-745a5f",
-      "azure-portal-privilege-escalation-vulnerability-cve-2026-695"
-    ]
-  },
-  {
-    "slug": "vbulletin-vulnerability-affects-versions-6-2-2-6-2-ad9e414e",
-    "title": "vBulletin Vulnerability Affects Versions 6.2.2-6.2.4",
-    "summary": "vBulletin versions prior to 6.2.4 Patch Level 1 are vulnerable to a flaw that could allow remote attackers to execute arbitrary code. The vulnerability, identified as CVE-2026-137330, is mitigated by applying the released security patch for self-hosted vBulletin 6.2.4, 6.2.3, and 6.2.2. Administrators should update immediately to prevent exploitation of the flaw.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226",
-    "publishedAt": "2026-12-03T15:53:24.000Z",
-    "cves": [
-      "CVE-2026-137330"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vbulletin-vulnerability-affects-versions-6-2-2-6-2",
-      "article-ad9e414e",
-      "ad9e414e",
-      "vbulletin-vulnerability-affects-versions-6-2-2-6-2-47e273",
-      "vbulletin-vulnerability-affects-versions-6-2-2-6-2-4"
-    ]
-  },
-  {
-    "slug": "kamailio-vulnerabilities-cause-denial-of-service-o-f41e60a8",
-    "title": "Kamailio Vulnerabilities Cause Denial of Service on Ubuntu",
-    "summary": "Multiple CVEs (CVE-2026-39863, CVE-2026-39864, and others) allow remote attackers to trigger denial-of-service conditions in Kamailio on Ubuntu 16.04, 20.04, 22.04, and 24.04 LTS. The flaws stem from improper handling of TCP data, authentication checks, and IMS module messages, leading to application crashes. Apply the official Ubuntu security updates to patch Kamailio and prevent service disruption.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9473-1",
-    "publishedAt": "2026-12-03T15:49:04.000Z",
-    "cves": [
-      "CVE-2026-39863",
-      "CVE-2026-39864"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "kamailio-vulnerabilities-cause-denial-of-service-o",
-      "article-f41e60a8",
-      "f41e60a8",
-      "kamailio-vulnerabilities-cause-denial-of-service-o-7e4e23",
-      "kamailio-vulnerabilities-cause-denial-of-service-on-ubuntu"
-    ]
-  },
-  {
-    "slug": "opentext-operations-agent-vulnerability-affects-ve-ed9b5725",
-    "title": "OpenText Operations Agent Vulnerability Affects Version 12.30",
-    "summary": "OpenText Operations Agent versions prior to OA 12.30 CHF_OA_251126 contain a flaw that could allow remote attackers to execute arbitrary code and potentially gain system control. The vulnerability, identified as CVE-2026-125924, is mitigated by applying the security update referenced in Support Article 16756117. Administrators should update immediately to close the security gap.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225",
-    "publishedAt": "2026-12-03T15:47:18.000Z",
-    "cves": [
-      "CVE-2026-125924"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "opentext-operations-agent-vulnerability-affects-ve",
-      "article-ed9b5725",
-      "ed9b5725",
-      "opentext-operations-agent-vulnerability-affects-ve-26a4c8",
-      "opentext-operations-agent-vulnerability-affects-version-12-3"
-    ]
-  },
-  {
-    "slug": "microsoft-365-copilot-zero-click-flaws-exfiltrate-e2067b9c",
-    "title": "Microsoft 365 Copilot Zero-Click Flaws Exfiltrate Data",
-    "summary": "Microsoft patched three zero-click vulnerabilities in 365 Copilot that could let attackers exfiltrate confidential data without email opening. The flaws, identified by Cato AI Labs as ReLeak, enabled Copilot to retrieve messages, execute embedded instructions, and transmit sensitive information to external servers. Microsoft recommends applying the latest Copilot updates and reviewing security settings to prevent unauthorized data access.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/",
-    "publishedAt": "2026-12-03T15:32:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-365-copilot-zero-click-flaws-exfiltrate",
-      "article-e2067b9c",
-      "e2067b9c",
-      "microsoft-365-copilot-zero-click-flaws-exfiltrate-108b4d",
-      "microsoft-365-copilot-zero-click-flaws-exfiltrate-data"
     ]
   }
 ];

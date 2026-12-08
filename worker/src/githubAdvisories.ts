@@ -1,5 +1,55 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-115761",
+    "cveID": "CVE-2026-115761",
+    "slug": "cve-2026-115761",
+    "vendor": "Go",
+    "product": "terragrunt · gruntwork-io",
+    "name": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 2.8,
+    "severity": "Low",
+    "cwe": "CWE-306",
+    "ransomware": false,
+    "description": "Terragrunt's provider cache server runs a local HTTP server so that OpenTofu/Terraform can fetch providers through a shared on-disk cache. Its provider registry API routes are gated by a per-run bearer token, but in affected versions the provider download route, GET /downloads/<remote_host>/<remote_path>, was registered as a guessable unauthenticated URI.",
+    "requiredAction": "Upgrade terragrunt · gruntwork-io to version 1.1.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hcvx-6gpv-2x44"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115761"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-pmhq-qp9h-4gr9",
+    "cveID": "GHSA-pmhq-qp9h-4gr9",
+    "slug": "ghsa-pmhq-qp9h-4gr9",
+    "vendor": "npm",
+    "product": "@wbce-d9/utils",
+    "name": "d9: Directus incorrectly handles `_in` filter",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "Directus >=9.23.0, <=v10.5.3 improperly handles _in, _nin operators. It evaluates empty arrays as valid so expressions like {\"role\": {\"_in\": $CURRENT_USER.some_field}} would evaluate to true allowing the request to pass.",
+    "requiredAction": "Upgrade @wbce-d9/utils to version 10.0.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-qmqf-6vxq-c7f4",
     "cveID": "GHSA-qmqf-6vxq-c7f4",
     "slug": "ghsa-qmqf-6vxq-c7f4",
@@ -1271,60 +1321,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144389"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144388",
-    "cveID": "CVE-2026-144388",
-    "slug": "cve-2026-144388",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-59",
-    "ransomware": false,
-    "description": "On Unix, temporary-directory exhaustion during filelock import can disable a safeguard in StrictSoftFileLock publication. A local account with rename access to entries in a shared, non-sticky lock directory can gain read access to a file on the same filesystem. The confirmed case involved a world-readable file whose enclosing directory prevented access.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144388"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144392",
-    "cveID": "CVE-2026-144392",
-    "slug": "cve-2026-144392",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.3,
-    "severity": "Low",
-    "cwe": "CWE-412",
-    "ransomware": false,
-    "description": "On Windows, a local account with read access to an idle StrictSoftFileLock sentinel can delay acquisition beyond the requested timeout. A Windows opportunistic lock (oplock) on the sentinel can keep the caller’s thread waiting inside the operating system, including during a nonblocking acquisition. The confirmed affected release is filelock 4.2.12. Upgrade to 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144392"
       }
     ],
     "source": "GITHUB"

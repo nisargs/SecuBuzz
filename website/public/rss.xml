@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:46:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:49:58 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Costs of Building an Agentic SOC Revealed</title>
+      <link>https://secubuzz.com/news/costs-of-building-an-agentic-soc-revealed-48f782a9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/costs-of-building-an-agentic-soc-revealed-48f782a9</guid>
+      <description><![CDATA[Building an in-house agentic SOC incurs significant capital and operational expenses, including staffing, tooling, and training. The Aurora® Agentic SOC offers a turnkey, agent-led solution that reduces those costs by automating routine investigations and leveraging AI. Security teams should evaluate the cost-benefit trade-off and consider adopting Aurora® to achieve operational efficiency without the overhead of building from scratch.]]></description>
+      <pubDate>Tue, 08 Dec 2026 17:35:09 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/on-demand-webinar-uk/the-hidden-economics-of-building-an-agentic-soc/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:110685: Important: ghostscript security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-110685-important-ghostscript-security-up-e2613c90</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110685-important-ghostscript-security-up-e2613c90</guid>
+      <description><![CDATA[An update for ghostscript is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 08 Dec 2026 17:18:27 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110685">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Arctic Wolf Drives Autonomous Security Operations Shift</title>
+      <link>https://secubuzz.com/news/arctic-wolf-drives-autonomous-security-operations-6576b888</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-drives-autonomous-security-operations-6576b888</guid>
+      <description><![CDATA[Arctic Wolf highlights the growing need for autonomous security operations to manage the volume of alerts analysts face daily. The firm emphasizes that many alerts are benign, requiring analysts to discern true threats from routine noise, a task suited for AI-driven triage. Adopting autonomous tools can reduce analyst fatigue, improve detection accuracy, and free resources for higher-value investigations.]]></description>
+      <pubDate>Tue, 08 Dec 2026 17:00:45 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/behind-the-matrix-arctic-wolf-and-the-shift-toward-autonomous-security-operations/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Nestlé Investigates Reported Data Breach by Two Groups</title>
       <link>https://secubuzz.com/news/nestl-investigates-reported-data-breach-by-two-gro-e67d41d1</link>
@@ -24,6 +51,15 @@
       <pubDate>Tue, 08 Dec 2026 16:29:40 GMT</pubDate>
       <source url="https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>TinyXML2 Vulnerabilities Enable DoS via Assertion Failure</title>
+      <link>https://secubuzz.com/news/tinyxml2-vulnerabilities-enable-dos-via-assertion-28ff36e9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/tinyxml2-vulnerabilities-enable-dos-via-assertion-28ff36e9</guid>
+      <description><![CDATA[TinyXML2 library contains CVE-2024-50614 and CVE-2024-50615 flaws that let attackers craft XML files triggering assertion failures. The bugs mishandle character references, causing application crashes and denial of service; no remote code execution is possible. Ubuntu Security Advisories recommend updating to patched TinyXML2 releases or applying vendor patches to eliminate the denial-of-service risk.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:03:02 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9727-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Food Supply Faces Refrigeration Hacks and AI Cyber Threats</title>
@@ -260,6 +296,33 @@
       <category>General</category>
     </item>
     <item>
+      <title>CISA Malcolm</title>
+      <link>https://secubuzz.com/news/cisa-malcolm-7c8268a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-malcolm-7c8268a2</guid>
+      <description><![CDATA[View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 . Expand All + CVE-2026-117672 Malcolm contains an information exposure vulnerability in the dashboard export API.]]></description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Siemens Fixes OIDC Token Verification Flaw</title>
+      <link>https://secubuzz.com/news/siemens-fixes-oidc-token-verification-flaw-7ca3d2e3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/siemens-fixes-oidc-token-verification-flaw-7ca3d2e3</guid>
+      <description><![CDATA[Siemens disclosed a token verification flaw in its Mendix OIDC Provider that lets attackers hijack accounts via invalid JWTs. The flaw, CVE-2026-124981, scores CVSS 8.7 and allows remote exploitation by forging signatures, endangering critical manufacturing and energy sectors worldwide. Siemens released patched versions for Mendix 9, 10, and 11 OIDC Providers; operators should upgrade immediately to mitigate risk.]]></description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Hitachi Energy Addresses RTU500 Firmware Vulnerabilities</title>
+      <link>https://secubuzz.com/news/hitachi-energy-addresses-rtu500-firmware-vulnerabi-b7e5592b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hitachi-energy-addresses-rtu500-firmware-vulnerabi-b7e5592b</guid>
+      <description><![CDATA[Hitachi Energy disclosed critical RTU500 CMU firmware flaws, including use-after-free and buffer overflows, threatening confidentiality, integrity, and availability. Scoring CVSS 8.2, these flaws allow remote exploitation via malformed firmware updates or crafted data streams, threatening critical manufacturing and energy sectors. Operators should install the latest firmware releases for affected RTU500 models and follow Hitachi’s guidance to mitigate the risks.]]></description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03">CISA</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>South African Port Operator Restores Terminals Following Cyberattack</title>
       <link>https://secubuzz.com/news/south-african-port-operator-restores-terminals-fol-f6866c2d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/south-african-port-operator-restores-terminals-fol-f6866c2d</guid>
@@ -392,69 +455,6 @@
       <description><![CDATA[Google released Android 18 Beta 1, adding protections against near-field communication (NFC) relay attacks that enabled card data theft. The update also introduces a Rust PNG codec in the Skia 2D graphics library, enhancing security and performance for image handling. Users should install the beta to benefit from NFC safeguards, and developers should test payment flows against the new protections.]]></description>
       <pubDate>Tue, 08 Dec 2026 10:49:13 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google.com Server-Side Template Injection Pays $75k</title>
-      <link>https://secubuzz.com/news/google-com-server-side-template-injection-pays-75k-73b236d0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-com-server-side-template-injection-pays-75k-73b236d0</guid>
-      <description><![CDATA[A researcher found a server-side template injection flaw in Google.com that allowed arbitrary code execution and potential internal service access. The flaw exploited template logic, granting the attacker code-run capabilities on the server and access to privileged data. Google has acknowledged the issue and is working on a patch; users should validate templates and apply vendor updates promptly.]]></description>
-      <pubDate>Tue, 08 Dec 2026 10:40:24 GMT</pubDate>
-      <source url="https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Nestle Faces Alleged Data Theft by Two Hacker Groups</title>
-      <link>https://secubuzz.com/news/nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4</guid>
-      <description><![CDATA[Two hacking groups claimed theft of over 987,000 Nestle employee and partner records. The breach reportedly involved credential compromise and exfiltration of personal data, though Nestle has not confirmed the extent of the compromise. Nestle is investigating the incident and has engaged security teams to assess impact and mitigate further exposure.]]></description>
-      <pubDate>Tue, 08 Dec 2026 10:30:19 GMT</pubDate>
-      <source url="https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Australia Post Data Breach Exposes Five Million Customers</title>
-      <link>https://secubuzz.com/news/australia-post-data-breach-exposes-five-million-cu-b967d5b0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/australia-post-data-breach-exposes-five-million-cu-b967d5b0</guid>
-      <description><![CDATA[A December 4, 2026 cyberattack on Australia Post compromised personal data of about five million customers and 335,000 employees. The breach used an access vector, exposing names, addresses, dates of birth, and contact details, yet postal services remained unaffected. Australia Post apologized, notified parties, contained the incident, and urged teams to strengthen access controls and monitor for further exploitation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 10:28:32 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/australia-post-hacked/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>WhatsApp Adds On-Device AI Scam Alerts</title>
-      <link>https://secubuzz.com/news/whatsapp-adds-on-device-ai-scam-alerts-761b5b0c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-adds-on-device-ai-scam-alerts-761b5b0c</guid>
-      <description><![CDATA[WhatsApp began rolling out an optional Scam Alert on December 8, 2026, warning users when messages from unknown contacts appear fraudulent. The feature runs locally on the recipient’s phone, avoiding server-side message review and preserving end-to-end encryption. WhatsApp is initially deploying the warning in select countries, giving users a defensive prompt without breaking encryption constraints.]]></description>
-      <pubDate>Tue, 08 Dec 2026 10:18:58 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/whatsapp-rolls-out-ai-scam-alert/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases PostgreSQL 15 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-postgresql-15-security-update-7075b7b8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-postgresql-15-security-update-7075b7b8</guid>
-      <description><![CDATA[Red Hat issued a PostgreSQL 15 update for RHEL8.8 and SAP solutions addressing multiple critical security vulnerabilities. Each vulnerability is documented with a CVSS score in the CVE references, indicating potential remote code execution risks. The patch is available via RHEL8.8 Update Services; administrators should apply it to prevent exploitation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 10:01:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110549">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Australia Post Reports 5.3 Million Data Breach</title>
-      <link>https://secubuzz.com/news/australia-post-reports-5-3-million-data-breach-156d11aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/australia-post-reports-5-3-million-data-breach-156d11aa</guid>
-      <description><![CDATA[Australia Post disclosed a data breach that exposed personal information of 5 million customers and 335,000 employees. The breach involved unauthorized access to customer records, including names, addresses, and payment details, though the extent of data exfiltration remains under investigation. Australia Post is cooperating with law enforcement and has notified affected individuals while implementing additional security controls to prevent recurrence.]]></description>
-      <pubDate>Tue, 08 Dec 2026 09:57:06 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases gstreamer1 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-gstreamer1-security-update-9216f9bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-gstreamer1-security-update-9216f9bb</guid>
-      <description><![CDATA[A security flaw in Red Hat Enterprise Linux 9.6 EUS gstreamer1 component permits exploitation via the multimedia framework. Rated Important by Red Hat Product Security, the flaw carries a CVSS base score listed in the advisory’s CVE references, indicating high severity. Red Hat has issued a gstreamer1 update; administrators should apply it to mitigate the vulnerability.]]></description>
-      <pubDate>Tue, 08 Dec 2026 09:50:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110537">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
