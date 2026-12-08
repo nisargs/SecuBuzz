@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "isc-stormcast-podcast-released-dec-8-2026-80024733",
+    "title": "ISC Stormcast Podcast Released Dec 8, 2026",
+    "summary": "The SANS Internet Storm Center released its weekly Stormcast podcast for Tuesday, December 8th, 2026, providing analysis of recent cyber threats and trends. The episode includes expert commentary and a summary of notable incidents from the past week. Listeners can access the podcast via the ISC website or RSS feed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33586",
+    "publishedAt": "2026-12-08T02:00:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-podcast-released-dec-8-2026",
+      "article-80024733",
+      "80024733",
+      "isc-stormcast-podcast-released-dec-8-2026-57dd82"
+    ]
+  },
+  {
     "slug": "aarp-shuts-systems-offline-amid-ai-security-concer-55d89fe1",
     "title": "AARP Shuts Systems Offline Amid AI Security Concerns",
     "summary": "AARP has taken several online systems offline to reinforce security in response to rapid artificial intelligence developments. The action temporarily disrupts member account access and service availability, but no breach or data loss has been reported. Security teams should monitor for potential AI-driven threats and plan for a phased re-introduction of affected services.",
@@ -515,6 +533,42 @@ export const news: NewsBrief[] = [
       "ed3a7c86",
       "postgresql-rce-vulnerabilities-discovered-in-multi-7e41dd",
       "postgresql-rce-vulnerabilities-discovered-in-multiple-cves"
+    ]
+  },
+  {
+    "slug": "apple-releases-watchos-27-3-rc-candidate-47c95ad7",
+    "title": "Apple Releases watchOS 27.3 RC Candidate",
+    "summary": "Apple released watchOS 27.3 RC, a release candidate for the upcoming watchOS version, available for download via the Apple Developer portal. The update includes minor bug fixes, performance improvements, and updated release notes. No security advisories or patches are included in this release, and users are advised to test the candidate before deploying to production.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207b/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-watchos-27-3-rc-candidate",
+      "article-47c95ad7",
+      "47c95ad7",
+      "apple-releases-watchos-27-3-rc-candidate-288a9d"
+    ]
+  },
+  {
+    "slug": "apple-releases-ipados-26-7-4-update-113848cb",
+    "title": "Apple Releases iPadOS 26.7.4 Update",
+    "summary": "Apple released iPadOS 26.7.4, a maintenance update for iPad devices, available for download through the Apple Developer portal. The update contains minor bug fixes, performance enhancements, and updated release notes. No security advisories or patches are included in this release, and users should test the update before deploying to production.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207a/",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-ipados-26-7-4-update",
+      "article-113848cb",
+      "113848cb",
+      "apple-releases-ipados-26-7-4-update-288a9d"
     ]
   },
   {
@@ -2433,6 +2487,86 @@ export const news: NewsBrief[] = [
       "article-b84524e7",
       "b84524e7",
       "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "linux-kernel-vmwgfx-driver-privilege-escalation-ex-ef8d2c49",
+    "title": "Linux Kernel vmwgfx Driver Privilege Escalation Exploit",
+    "summary": "A local privilege escalation flaw in Linux Kernel’s vmwgfx driver lets attackers who can run low-privileged code gain root privileges. The bug is an out-of-bounds write in dirty tracking, rated CVSS 8.8, and requires local code execution to trigger. Kernel maintainers released a patch; administrators should update to the latest kernel to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1184/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-vmwgfx-driver-privilege-escalation-ex",
+      "article-ef8d2c49",
+      "ef8d2c49",
+      "linux-kernel-vmwgfx-driver-privilege-escalation-ex-77f3cb",
+      "linux-kernel-vmwgfx-driver-privilege-escalation-exploit"
+    ]
+  },
+  {
+    "slug": "libreoffice-pdf-parser-integer-overflow-rce-ead6cf15",
+    "title": "LibreOffice PDF Parser Integer Overflow RCE",
+    "summary": "A remote code execution vulnerability in LibreOffice’s PDF parser allows attackers to run arbitrary code when a user opens a malicious file. The flaw is an integer overflow in PDF file parsing, rated CVSS 7.8, and is identified as CVE-2026-84234. LibreOffice has issued a patch; users should update to the latest version or apply the vendor’s fix to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1183/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-84234"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "libreoffice-pdf-parser-integer-overflow-rce",
+      "article-ead6cf15",
+      "ead6cf15",
+      "libreoffice-pdf-parser-integer-overflow-rce-77f3ca"
+    ]
+  },
+  {
+    "slug": "netbsd-lua-module-out-of-bounds-write-escalation-379f43bf",
+    "title": "NetBSD Lua Module Out-of-Bounds Write Escalation",
+    "summary": "A local privilege escalation vulnerability in NetBSD Kernel’s Lua module lets attackers who can execute low-privileged code gain root privileges. The bug is an out-of-bounds write, rated CVSS 8.8, and requires local code execution to trigger, identified as CVE-2026-92201. NetBSD maintainers released a patch; administrators should update to the latest kernel release to mitigate the flaw.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1182/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-92201"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "netbsd-lua-module-out-of-bounds-write-escalation",
+      "article-379f43bf",
+      "379f43bf",
+      "netbsd-lua-module-out-of-bounds-write-escalation-77f3ca"
+    ]
+  },
+  {
+    "slug": "octopus-deploy-ssrf-vulnerability-exposes-sensitiv-32ab7f9b",
+    "title": "Octopus Deploy SSRF Vulnerability Exposes Sensitive Data",
+    "summary": "A server-side request forgery flaw in Octopus Deploy’s ValidateCredentials endpoint allows unauthenticated remote attackers to disclose sensitive information. The vulnerability, assigned CVE-2026-144700, carries a CVSS score of 9.3 and is publicly documented with proof-of-concept code. Octopus Deploy has released a patch; administrators should update immediately or apply the provided mitigations.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1197/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-144700"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "octopus-deploy-ssrf-vulnerability-exposes-sensitiv",
+      "article-32ab7f9b",
+      "32ab7f9b",
+      "octopus-deploy-ssrf-vulnerability-exposes-sensitiv-77f3cf",
+      "octopus-deploy-ssrf-vulnerability-exposes-sensitive-data"
     ]
   },
   {
@@ -9415,142 +9549,6 @@ export const news: NewsBrief[] = [
       "696d8fd5",
       "apple-macos-usd-integer-overflow-enables-remote-co-77f3c7",
       "apple-macos-usd-integer-overflow-enables-remote-code-executi"
-    ]
-  },
-  {
-    "slug": "aomei-cyber-backup-sql-injection-bypasses-authenti-dc98c617",
-    "title": "AOMEI Cyber Backup SQL Injection Bypasses Authentication",
-    "summary": "AOMEI Cyber Backup suffers a username SQL injection (CVE-2026-131826) that bypasses authentication on affected installations. The flaw allows attackers to gain unauthorized access without credentials, with a CVSS score of 8.6 indicating high risk. AOMEI has issued a patch; administrators should apply it immediately to prevent credential-less exploitation and protect data.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1171/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131826"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aomei-cyber-backup-sql-injection-bypasses-authenti",
-      "article-dc98c617",
-      "dc98c617",
-      "aomei-cyber-backup-sql-injection-bypasses-authenti-77f3c6",
-      "aomei-cyber-backup-sql-injection-bypasses-authentication"
-    ]
-  },
-  {
-    "slug": "aomei-cyber-backup-hardcoded-key-enables-privilege-7fd22f02",
-    "title": "AOMEI Cyber Backup Hardcoded Key Enables Privilege Escalation",
-    "summary": "AOMEI Cyber Backup contains a hardcoded cryptographic key (CVE-2026-131823) that enables privilege escalation on affected systems. The vulnerability requires authentication and has a CVSS score of 8.8, allowing attackers to gain elevated privileges. AOMEI released a patch; users should update the software promptly to eliminate the hardcoded key flaw and secure the system.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1168/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131823"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aomei-cyber-backup-hardcoded-key-enables-privilege",
-      "article-7fd22f02",
-      "7fd22f02",
-      "aomei-cyber-backup-hardcoded-key-enables-privilege-77f3c4",
-      "aomei-cyber-backup-hardcoded-key-enables-privilege-escalatio"
-    ]
-  },
-  {
-    "slug": "aomei-cyber-backup-directory-traversal-vulnerabili-31d53e7e",
-    "title": "AOMEI Cyber Backup Directory Traversal Vulnerability Exposed",
-    "summary": "A directory traversal flaw in AOMEI Cyber Backup Explorer permits remote attackers to disclose sensitive information on affected installations. CVE-2026-131825 requires authentication, but the mechanism can be bypassed, and it has a CVSS score of 4.9. AOMEI released a patch; users should update to the latest version or apply the advisory to mitigate disclosure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1170/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131825"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aomei-cyber-backup-directory-traversal-vulnerabili",
-      "article-31d53e7e",
-      "31d53e7e",
-      "aomei-cyber-backup-directory-traversal-vulnerabili-77f3c6",
-      "aomei-cyber-backup-directory-traversal-vulnerability-exposed"
-    ]
-  },
-  {
-    "slug": "top-10-ato-protection-solutions-2026-95021075",
-    "title": "Top 10 ATO Protection Solutions 2026",
-    "summary": "Account takeover remains the primary exit point for stolen-credential economies, funneling breach dumps and phishing harvests into login portals. Defending ATO requires eliminating credential stuffing at the edge, detecting anomalous session patterns, and balancing security with user experience. The 2026 list evaluates solutions on threat detection, friction minimization, and deployment ease, guiding organizations to layered ATO defenses.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-account-takeover-protection/",
-    "publishedAt": "2026-12-03T05:54:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-ato-protection-solutions-2026",
-      "article-95021075",
-      "95021075",
-      "top-10-ato-protection-solutions-2026-7086c5"
-    ]
-  },
-  {
-    "slug": "top-10-fraud-detection-software-2026-8ee3a7ad",
-    "title": "Top 10 Fraud Detection Software 2026",
-    "summary": "Fraud detection must prevent losses while retaining legitimate customers, a balance highlighted by the 2026 ranked list of top platforms. Platforms are scored on e-commerce chargeback detection, payments, fintech, identity fraud, and new-account abuse, emphasizing accuracy, speed, and integration. The list helps organizations choose solutions that blend robust analytics, low user friction, and seamless deployment to protect revenue.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-fraud-detection/",
-    "publishedAt": "2026-12-03T05:51:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-fraud-detection-software-2026",
-      "article-8ee3a7ad",
-      "8ee3a7ad",
-      "top-10-fraud-detection-software-2026-d00b75"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-postgresql-odb-73a417a3",
-    "title": "Red Hat Issues Important Update for PostgreSQL-ODBC on RHEL 8",
-    "summary": "Red Hat released an important security update for the postgresql-odbc driver on RHEL 8, addressing multiple vulnerabilities. The update mitigates flaws that could allow attackers to exploit the driver, with CVSS scores available via CVE references. The patch is available through standard RHEL 8 update channels; administrators should apply it promptly to maintain security.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107424",
-    "publishedAt": "2026-12-03T05:49:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-postgresql-odb",
-      "article-73a417a3",
-      "73a417a3",
-      "red-hat-issues-important-update-for-postgresql-odb-2ee3ab",
-      "red-hat-issues-important-update-for-postgresql-odbc-on-rhel-"
-    ]
-  },
-  {
-    "slug": "top-10-brand-protection-tools-ranked-2026-58f0db2b",
-    "title": "Top 10 Brand Protection Tools Ranked 2026",
-    "summary": "The article ranks the top ten brand protection and anti-impersonation tools for 2026, covering spoofed domains and credential-harvesting pages. It separates security teams’ focus on domain spoofing from legal teams’ emphasis on knock-offs, grey-market sellers, and trademark abuse. The post offers scoring and ranking to help organizations choose tools that address both technical and legal brand protection needs.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-brand-protection/",
-    "publishedAt": "2026-12-03T05:48:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-brand-protection-tools-ranked-2026",
-      "article-58f0db2b",
-      "58f0db2b",
-      "top-10-brand-protection-tools-ranked-2026-40f366"
     ]
   }
 ];

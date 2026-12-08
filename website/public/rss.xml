@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:44:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:34:38 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ISC Stormcast Podcast Released Dec 8, 2026</title>
+      <link>https://secubuzz.com/news/isc-stormcast-podcast-released-dec-8-2026-80024733</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/isc-stormcast-podcast-released-dec-8-2026-80024733</guid>
+      <description><![CDATA[The SANS Internet Storm Center released its weekly Stormcast podcast for Tuesday, December 8th, 2026, providing analysis of recent cyber threats and trends. The episode includes expert commentary and a summary of notable incidents from the past week. Listeners can access the podcast via the ISC website or RSS feed.]]></description>
+      <pubDate>Tue, 08 Dec 2026 02:00:03 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33586">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AARP Shuts Systems Offline Amid AI Security Concerns</title>
       <link>https://secubuzz.com/news/aarp-shuts-systems-offline-amid-ai-security-concer-55d89fe1</link>
@@ -242,6 +251,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Apple Releases watchOS 27.3 RC Candidate</title>
+      <link>https://secubuzz.com/news/apple-releases-watchos-27-3-rc-candidate-47c95ad7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-watchos-27-3-rc-candidate-47c95ad7</guid>
+      <description><![CDATA[Apple released watchOS 27.3 RC, a release candidate for the upcoming watchOS version, available for download via the Apple Developer portal. The update includes minor bug fixes, performance improvements, and updated release notes. No security advisories or patches are included in this release, and users are advised to test the candidate before deploying to production.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261207b/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Apple Releases iPadOS 26.7.4 Update</title>
+      <link>https://secubuzz.com/news/apple-releases-ipados-26-7-4-update-113848cb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-26-7-4-update-113848cb</guid>
+      <description><![CDATA[Apple released iPadOS 26.7.4, a maintenance update for iPad devices, available for download through the Apple Developer portal. The update contains minor bug fixes, performance enhancements, and updated release notes. No security advisories or patches are included in this release, and users should test the update before deploying to production.]]></description>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261207a/">Apple Security Updates</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Apple Releases macOS 27.3 Release Candidate</title>
       <link>https://secubuzz.com/news/apple-releases-macos-27-3-release-candidate-a35b0fd0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-macos-27-3-release-candidate-a35b0fd0</guid>
@@ -429,33 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 16:17:48 GMT</pubDate>
       <source url="https://socket.dev/blog/nuget-staged-publishing">Socket.dev</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>RHEL 7 ELS Releases Important krb5 Security Update</title>
-      <link>https://secubuzz.com/news/rhel-7-els-releases-important-krb5-security-update-816930ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhel-7-els-releases-important-krb5-security-update-816930ed</guid>
-      <description><![CDATA[Red Hat issued an important krb5 security update for RHEL 7 Extended Lifecycle Support. The update addresses a krb5 vulnerability that could allow authentication bypass or privilege escalation, with CVSS indicating high severity. Apply the RHSA-2026:109501 update promptly, verify Kerberos authentication integrity, and monitor for anomalous authentication attempts to maintain secure access.]]></description>
-      <pubDate>Mon, 07 Dec 2026 15:39:23 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109501">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Nexcol Export System Breach Exposes 125,000 Files</title>
-      <link>https://secubuzz.com/news/nexcol-export-system-breach-exposes-125-000-files-996a361a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nexcol-export-system-breach-exposes-125-000-files-996a361a</guid>
-      <description><![CDATA[A cyberattack on Canada’s Nexcol export system exposed 125,000 files and affected about 4,600 entities. The breach likely involved credential compromise or unauthorized access, though the exploitation vector was not disclosed, raising concerns over sensitive military export data. Security teams should audit access controls, enforce MFA, and monitor for anomalous activity on Nexcol and related systems.]]></description>
-      <pubDate>Mon, 07 Dec 2026 15:08:54 GMT</pubDate>
-      <source url="https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/">Check Point Research</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>GTA VI Drives Infostealer and Remote Access Malware Distribution</title>
-      <link>https://secubuzz.com/news/gta-vi-drives-infostealer-and-remote-access-malwar-679bbe07</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gta-vi-drives-infostealer-and-remote-access-malwar-679bbe07</guid>
-      <description><![CDATA[Cybercriminals use the hype around GTA VI to lure victims into installing infostealers and remote access malware. The malware harvests payment information, steals corporate credentials, and establishes persistent remote control over compromised gaming PCs. Security teams should enforce strict download policies, monitor for credential theft, and isolate affected systems to prevent lateral movement.]]></description>
-      <pubDate>Mon, 07 Dec 2026 15:00:10 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
