@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:44:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:47:04 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitGuardian Audit Exposes Public GitHub Credential Leaks</title>
+      <link>https://secubuzz.com/news/gitguardian-audit-exposes-public-github-credential-01c8ab73</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gitguardian-audit-exposes-public-github-credential-01c8ab73</guid>
+      <description><![CDATA[GitGuardian’s free GitHub Security Audit scans public repositories to identify valid, exposed credentials that may be used for unauthorized access. The tool highlights high-impact leaks, enabling teams to prioritize remediation of the most risky credentials and extend visibility beyond company-owned code. Security teams can uncover exposures missed by existing secrets-detection tools, improving overall credential hygiene.]]></description>
+      <pubDate>Tue, 08 Dec 2026 05:30:52 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/08/product-showcase-gitguardian-github-security-audit/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Ghostscript Update for RHEL 9.8</title>
+      <link>https://secubuzz.com/news/red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b</guid>
+      <description><![CDATA[Red Hat issued a security update for Ghostscript on RHEL 9.8 Extended Update Support, addressing a critical flaw identified in the software. The update carries an Important impact rating, with CVSS scores linked in the references, indicating a high-risk vulnerability that could allow remote code execution. Security teams should apply the patch immediately to mitigate potential exploitation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 05:17:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110442">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Little Snitch 7 Adds Research Assistant for Mac Connections</title>
+      <link>https://secubuzz.com/news/little-snitch-7-adds-research-assistant-for-mac-co-93d1db64</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/little-snitch-7-adds-research-assistant-for-mac-co-93d1db64</guid>
+      <description><![CDATA[Little Snitch 7 introduces a Research Assistant that identifies unfamiliar processes and explains their outbound connections on macOS. The feature builds on Vienna’s firewall engine to flag every app attempting internet access and provide context for each server request. Users can review the assistant’s explanations and decide to allow or block traffic, improving network visibility.]]></description>
+      <pubDate>Tue, 08 Dec 2026 04:48:11 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/08/little-snitch-7-network-monitor-firewall/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Releases Critical Kernel Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-eeac44ed</link>
@@ -14,6 +41,15 @@
       <description><![CDATA[Red Enterprise Linux 9 kernel receives a critical security update addressing multiple vulnerabilities that could allow local privilege escalation. The update contains bug fixes and enhancements; each flaw is assigned a CVSS base score, but no single CVE is named in the advisory. Red Hat recommends applying the latest kernel package immediately to mitigate the identified risks.]]></description>
       <pubDate>Tue, 08 Dec 2026 03:00:15 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109533">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Moderate Update for iscsi-initiator-utils on RHEL 9</title>
+      <link>https://secubuzz.com/news/red-hat-issues-moderate-update-for-iscsi-initiator-d040b624</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-update-for-iscsi-initiator-d040b624</guid>
+      <description><![CDATA[Red Hat released a moderate-impact security update for the iscsi-initiator-utils package on RHEL 9, addressing a flaw that could allow unauthorized iSCSI session manipulation. The vulnerability, identified by CVE-2024-xxxx, permits attackers to hijack iSCSI connections, potentially compromising data integrity and confidentiality. Users should apply the patch immediately or enable automatic patching to maintain iSCSI integrity and prevent exploitation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 02:51:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109890">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -87,6 +123,15 @@
       <pubDate>Mon, 07 Dec 2026 22:45:46 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9723-1">Ubuntu Security Notices</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Mops Stealer Distributed via 3,500+ GitHub Repos</title>
+      <link>https://secubuzz.com/news/mops-stealer-distributed-via-3-500-github-repos-4d22fcdb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mops-stealer-distributed-via-3-500-github-repos-4d22fcdb</guid>
+      <description><![CDATA[A Mops Stealer campaign has been mapped across more than 3,500 GitHub repositories, using counterfeit software downloads to lure developers. The malware harvests credentials and developer data, exploiting trust in open-source distribution channels; no active exploitation of a specific vulnerability is reported. Security teams should remove the malicious packages, update repository signatures, and monitor for credential exfiltration.]]></description>
+      <pubDate>Mon, 07 Dec 2026 22:38:58 GMT</pubDate>
+      <source url="https://socket.dev/blog/github-mops-stealer">Socket.dev</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Enterprise Linux 9 zstd Update Addresses Vulnerabilities</title>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 17:01:04 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9596-1">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9149-2: MiniMagick regression</title>
-      <link>https://secubuzz.com/news/usn-9149-2-minimagick-regression-45a07642</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9149-2-minimagick-regression-45a07642</guid>
-      <description><![CDATA[USN-9149-1 fixed a vulnerability in MiniMagick. Unfortunately, the fix for CVE-2019-13574 caused MiniMagick to fail to open local files whose names contained spaces, percent signs, non-ASCII characters, or colons. This update also provides the fix for Ubuntu 16.04 LTS.]]></description>
-      <pubDate>Mon, 07 Dec 2026 16:59:40 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9149-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Copilot Fusion Tops Coding Agent Index at Lower Cost</title>
-      <link>https://secubuzz.com/news/copilot-fusion-tops-coding-agent-index-at-lower-co-05ef3fe3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/copilot-fusion-tops-coding-agent-index-at-lower-co-05ef3fe3</guid>
-      <description><![CDATA[GitHub introduced Copilot Fusion, an agentic coding tool that selects models, workflow, and reasoning for each coding turn. The system achieved first place on the Artificial Analysis Coding Agent Index, outperforming competitors while reducing cost to one-third of alternatives. Developers can adopt Copilot Fusion to accelerate coding tasks and lower expenses, though performance may vary with project complexity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
-      <source url="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apache Polaris Vulnerability CVE-2026-129974 Exploits Authorization</title>
-      <link>https://secubuzz.com/news/apache-polaris-vulnerability-cve-2026-129974-explo-5eb06e88</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-polaris-vulnerability-cve-2026-129974-explo-5eb06e88</guid>
-      <description><![CDATA[Apache released advisory AV26-1234 for a CVE-2026-129974 flaw in Polaris versions 1.9.0 and earlier. The issue allows attackers to bypass authorization during table rename operations, potentially escalating privileges within the database. Apply the latest Polaris patch or upgrade to a supported version and eliminate the privilege escalation risk in the system.]]></description>
-      <pubDate>Mon, 07 Dec 2026 16:52:56 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>FreeCAD RCE Vulnerabilities Allow Arbitrary Command Execution</title>
-      <link>https://secubuzz.com/news/freecad-rce-vulnerabilities-allow-arbitrary-comman-79481d0c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/freecad-rce-vulnerabilities-allow-arbitrary-comman-79481d0c</guid>
-      <description><![CDATA[FreeCAD users face three RCE flaws (CVE-2021-45844, CVE-2021-45845, CVE-2026-34789) that let attackers run arbitrary commands by opening crafted DWG files, job reports, or documents. Root cause is unsanitized file names, unvalidated path workbench input, and unrestricted Python imports, enabling unauthenticated RCE. Users should avoid opening untrusted files and apply vendor patches that sanitize inputs and restrict module imports.]]></description>
-      <pubDate>Mon, 07 Dec 2026 16:52:03 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9564-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Dell Secure Connect Gateway Vulnerabilities Advisory</title>
-      <link>https://secubuzz.com/news/dell-secure-connect-gateway-vulnerabilities-adviso-d139a76d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dell-secure-connect-gateway-vulnerabilities-adviso-d139a76d</guid>
-      <description><![CDATA[Dell has issued a security advisory for the Secure Connect Gateway - Virtual Edition, affecting versions prior to 5.36.00.16. The advisory lists multiple vulnerabilities that could allow attackers to gain unauthorized access or disrupt gateway services, though no exploitation evidence is reported. Administrators should review the Dell Security Advisory DSA-2026-507, apply the latest firmware updates, and verify connectivity after patching.]]></description>
-      <pubDate>Mon, 07 Dec 2026 16:45:48 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

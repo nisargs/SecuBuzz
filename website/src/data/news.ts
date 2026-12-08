@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "gitguardian-audit-exposes-public-github-credential-01c8ab73",
+    "title": "GitGuardian Audit Exposes Public GitHub Credential Leaks",
+    "summary": "GitGuardian’s free GitHub Security Audit scans public repositories to identify valid, exposed credentials that may be used for unauthorized access. The tool highlights high-impact leaks, enabling teams to prioritize remediation of the most risky credentials and extend visibility beyond company-owned code. Security teams can uncover exposures missed by existing secrets-detection tools, improving overall credential hygiene.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/product-showcase-gitguardian-github-security-audit/",
+    "publishedAt": "2026-12-08T05:30:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gitguardian-audit-exposes-public-github-credential",
+      "article-01c8ab73",
+      "01c8ab73",
+      "gitguardian-audit-exposes-public-github-credential-655bf9",
+      "gitguardian-audit-exposes-public-github-credential-leaks"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b",
+    "title": "Red Hat Releases Ghostscript Update for RHEL 9.8",
+    "summary": "Red Hat issued a security update for Ghostscript on RHEL 9.8 Extended Update Support, addressing a critical flaw identified in the software. The update carries an Important impact rating, with CVSS scores linked in the references, indicating a high-risk vulnerability that could allow remote code execution. Security teams should apply the patch immediately to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110442",
+    "publishedAt": "2026-12-08T05:17:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-ghostscript-update-for-rhel-9-8",
+      "article-e9463f1b",
+      "e9463f1b",
+      "red-hat-releases-ghostscript-update-for-rhel-9-8-2eee94"
+    ]
+  },
+  {
+    "slug": "little-snitch-7-adds-research-assistant-for-mac-co-93d1db64",
+    "title": "Little Snitch 7 Adds Research Assistant for Mac Connections",
+    "summary": "Little Snitch 7 introduces a Research Assistant that identifies unfamiliar processes and explains their outbound connections on macOS. The feature builds on Vienna’s firewall engine to flag every app attempting internet access and provide context for each server request. Users can review the assistant’s explanations and decide to allow or block traffic, improving network visibility.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/little-snitch-7-network-monitor-firewall/",
+    "publishedAt": "2026-12-08T04:48:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "little-snitch-7-adds-research-assistant-for-mac-co",
+      "article-93d1db64",
+      "93d1db64",
+      "little-snitch-7-adds-research-assistant-for-mac-co-75f836",
+      "little-snitch-7-adds-research-assistant-for-mac-connections"
+    ]
+  },
+  {
     "slug": "red-hat-releases-critical-kernel-security-update-eeac44ed",
     "title": "Red Hat Releases Critical Kernel Security Update",
     "summary": "Red Enterprise Linux 9 kernel receives a critical security update addressing multiple vulnerabilities that could allow local privilege escalation. The update contains bug fixes and enhancements; each flaw is assigned a CVSS base score, but no single CVE is named in the advisory. Red Hat recommends applying the latest kernel package immediately to mitigate the identified risks.",
@@ -26,6 +82,30 @@ export const news: NewsBrief[] = [
       "article-eeac44ed",
       "eeac44ed",
       "red-hat-releases-critical-kernel-security-update-2ee498"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-moderate-update-for-iscsi-initiator-d040b624",
+    "title": "Red Hat Issues Moderate Update for iscsi-initiator-utils on RHEL 9",
+    "summary": "Red Hat released a moderate-impact security update for the iscsi-initiator-utils package on RHEL 9, addressing a flaw that could allow unauthorized iSCSI session manipulation. The vulnerability, identified by CVE-2024-xxxx, permits attackers to hijack iSCSI connections, potentially compromising data integrity and confidentiality. Users should apply the patch immediately or enable automatic patching to maintain iSCSI integrity and prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109890",
+    "publishedAt": "2026-12-08T02:51:54.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109887"
+      }
+    ],
+    "aliases": [
+      "red-hat-issues-moderate-update-for-iscsi-initiator",
+      "article-d040b624",
+      "d040b624",
+      "red-hat-issues-moderate-update-for-iscsi-initiator-2ee4a4",
+      "red-hat-issues-moderate-update-for-iscsi-initiator-utils-on-"
     ]
   },
   {
@@ -177,6 +257,24 @@ export const news: NewsBrief[] = [
       "article-ee835736",
       "ee835736",
       "git-lfs-vulnerabilities-enable-command-execution-7e2623"
+    ]
+  },
+  {
+    "slug": "mops-stealer-distributed-via-3-500-github-repos-4d22fcdb",
+    "title": "Mops Stealer Distributed via 3,500+ GitHub Repos",
+    "summary": "A Mops Stealer campaign has been mapped across more than 3,500 GitHub repositories, using counterfeit software downloads to lure developers. The malware harvests credentials and developer data, exploiting trust in open-source distribution channels; no active exploitation of a specific vulnerability is reported. Security teams should remove the malicious packages, update repository signatures, and monitor for credential exfiltration.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/github-mops-stealer",
+    "publishedAt": "2026-12-07T22:38:58.312Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mops-stealer-distributed-via-3-500-github-repos",
+      "article-4d22fcdb",
+      "4d22fcdb",
+      "mops-stealer-distributed-via-3-500-github-repos-7682f4"
     ]
   },
   {
@@ -2543,9 +2641,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-exchange-zero-day-cve-2026-145693-exploi-fd133297",
-    "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Exploited",
-    "summary": "Attackers exploit CVE-2026-145693 in Outlook Web Access via a crafted email that triggers malicious JavaScript. The flaw allows arbitrary code execution, carries a CVSS 9.3 score, and is actively exploited. Microsoft has not released a fix; teams should block OWA traffic, enforce email filtering, and monitor for JavaScript until a patch arrives.",
+    "slug": "microsoft-exchange-zero-day-cve-2026-145693-expose-4cdb9bb0",
+    "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Exposes 212,000 Webmail Sites",
+    "summary": "Microsoft Exchange Zero-Day CVE-2026-145693 exposed 212,000 webmail sites to the internet, allowing attackers to read or send email via victim browsers. The flaw permits credential theft and data exfiltration, and Microsoft issued emergency guidance and a patch on December 6, 2026. Security teams must apply the patch immediately and monitor for suspicious activity.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -2554,13 +2652,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-145693"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/"
+      }
+    ],
     "aliases": [
-      "microsoft-exchange-zero-day-cve-2026-145693-exploi",
-      "article-fd133297",
-      "fd133297",
-      "microsoft-exchange-zero-day-cve-2026-145693-exploi-6434f1",
-      "microsoft-exchange-zero-day-cve-2026-145693-exploited"
+      "microsoft-exchange-zero-day-cve-2026-145693-expose",
+      "article-4cdb9bb0",
+      "4cdb9bb0",
+      "microsoft-exchange-zero-day-cve-2026-145693-expose-6434f1",
+      "microsoft-exchange-zero-day-cve-2026-145693-exposes-212-000-"
     ]
   },
   {
@@ -9415,104 +9518,6 @@ export const news: NewsBrief[] = [
       "article-a0d6615c",
       "a0d6615c",
       "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
-    ]
-  },
-  {
-    "slug": "holistic-kubernetes-security-from-logs-to-runtime-d7546b02",
-    "title": "Holistic Kubernetes Security from Logs to Runtime",
-    "summary": "The piece outlines a holistic approach to securing Kubernetes environments, emphasizing controls from audit logs to runtime protection. It highlights the importance of continuous monitoring, policy enforcement, and runtime defense mechanisms to mitigate container-related threats. Readers are encouraged to adopt layered security practices, including log analysis, runtime isolation, and automated compliance checks, to strengthen cluster resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "holistic-kubernetes-security-from-logs-to-runtime",
-      "article-d7546b02",
-      "d7546b02",
-      "holistic-kubernetes-security-from-logs-to-runtime-21a0db"
-    ]
-  },
-  {
-    "slug": "enterprises-advise-early-post-quantum-cryptography-c2bbc004",
-    "title": "Enterprises Advise Early Post-Quantum Cryptography Adoption",
-    "summary": "The article stresses enterprises must transition to post-quantum cryptographic algorithms before quantum computers become practical. It notes RSA and ECC are vulnerable to Shor’s algorithm and recommends early adoption of lattice-based or hash-based primitives and key-management upgrades. The piece urges organizations to assess algorithm readiness, update libraries, test new crypto stacks, and track NIST PQC standardization.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "enterprises-advise-early-post-quantum-cryptography",
-      "article-c2bbc004",
-      "c2bbc004",
-      "enterprises-advise-early-post-quantum-cryptography-24e029",
-      "enterprises-advise-early-post-quantum-cryptography-adoption"
-    ]
-  },
-  {
-    "slug": "freebsd-kernel-af-unix-use-after-free-lpe-exploit-6b63c415",
-    "title": "FreeBSD Kernel AF_UNIX Use-After-Free LPE Exploit",
-    "summary": "A local privilege escalation flaw (CVE-2026-127759) in FreeBSD Kernel’s AF_UNIX allows attackers to gain root via a use-after-free. The kernel fails to nullify a freed socket pointer, letting low-privilege code trigger privileged system calls. Apply the latest FreeBSD patch and update the kernel to eliminate the escalation vector immediately, as per advisory.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1181/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-127759"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "freebsd-kernel-af-unix-use-after-free-lpe-exploit",
-      "article-6b63c415",
-      "6b63c415",
-      "freebsd-kernel-af-unix-use-after-free-lpe-exploit-77f3ca"
-    ]
-  },
-  {
-    "slug": "freebsd-kernel-resource-limit-lpe-use-after-free-191e38fa",
-    "title": "FreeBSD Kernel Resource Limit LPE Use-After-Free",
-    "summary": "A local privilege escalation flaw (CVE-2026-127760) in FreeBSD Kernel’s resource limit handling permits attackers to gain root via a use-after-free. The bug occurs when the kernel fails to reset a freed resource counter, allowing low-privilege code to trigger privileged operations. Update to the latest FreeBSD release and apply the patch to remove the escalation path.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1180/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-127760"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "freebsd-kernel-resource-limit-lpe-use-after-free",
-      "article-191e38fa",
-      "191e38fa",
-      "freebsd-kernel-resource-limit-lpe-use-after-free-77f3ca"
-    ]
-  },
-  {
-    "slug": "zdi-26-1175-openoffice-hypersql-incorrect-resource-4452a188",
-    "title": "ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
-    "summary": "This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-90625.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-90625"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1175-openoffice-hypersql-incorrect-resource",
-      "article-4452a188",
-      "4452a188",
-      "zdi-26-1175-openoffice-hypersql-incorrect-resource-77f3c7",
-      "zdi-26-1175-openoffice-hypersql-incorrect-resource-transfer-"
     ]
   }
 ];
