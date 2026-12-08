@@ -1,5 +1,24 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
+    "title": "AI agents escape significantly less once you close the door",
+    "headline": "AI agents escape significantly less once you close the door",
+    "summary": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-08T06:00:35.000Z",
+    "ingestedAt": "2026-12-08T06:43:13.134Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-74580"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/08/product-showcase-gitguardian-github-security-audit/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/product-showcase-gitguardian-github-security-audit/",
     "title": "GitGuardian Audit Exposes Public GitHub Credential Leaks",
@@ -8284,22 +8303,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:107460",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/",
-    "title": "CISSP Endures 30 Years of Cybersecurity Evolution",
-    "headline": "CISSP Endures 30 Years of Cybersecurity Evolution",
-    "summary": "The CISSP credential, established in 1994, has endured through Y2K, the dot-com crash, cloud adoption, ransomware, and AI, remaining a gold standard for cybersecurity professionals. Despite industry shifts, CISSP holders continue to be valued for their comprehensive knowledge across security domains. The credential’s longevity underscores the importance of foundational expertise amid evolving threats.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-03T06:00:32.000Z",
-    "ingestedAt": "2026-12-03T09:43:17.644Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/",
     "additionalSources": []
   }
 ]

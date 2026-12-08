@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agents-escape-significantly-less-once-you-close-56572015",
+    "title": "AI agents escape significantly less once you close the door",
+    "summary": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
+    "publishedAt": "2026-12-08T06:00:35.000Z",
+    "cves": [
+      "CVE-2026-74580"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-escape-significantly-less-once-you-close",
+      "article-56572015",
+      "56572015",
+      "ai-agents-escape-significantly-less-once-you-close-4db306",
+      "ai-agents-escape-significantly-less-once-you-close-the-door"
+    ]
+  },
+  {
     "slug": "gitguardian-audit-exposes-public-github-credential-01c8ab73",
     "title": "GitGuardian Audit Exposes Public GitHub Credential Leaks",
     "summary": "GitGuardian’s free GitHub Security Audit scans public repositories to identify valid, exposed credentials that may be used for unauthorized access. The tool highlights high-impact leaks, enabling teams to prioritize remediation of the most risky credentials and extend visibility beyond company-owned code. Security teams can uncover exposures missed by existing secrets-detection tools, improving overall credential hygiene.",
@@ -9500,24 +9521,6 @@ export const news: NewsBrief[] = [
       "article-574aa7b6",
       "574aa7b6",
       "red-hat-issues-important-update-for-qt5-qt3d-2ee3ac"
-    ]
-  },
-  {
-    "slug": "cissp-endures-30-years-of-cybersecurity-evolution-a0d6615c",
-    "title": "CISSP Endures 30 Years of Cybersecurity Evolution",
-    "summary": "The CISSP credential, established in 1994, has endured through Y2K, the dot-com crash, cloud adoption, ransomware, and AI, remaining a gold standard for cybersecurity professionals. Despite industry shifts, CISSP holders continue to be valued for their comprehensive knowledge across security domains. The credential’s longevity underscores the importance of foundational expertise amid evolving threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/",
-    "publishedAt": "2026-12-03T06:00:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cissp-endures-30-years-of-cybersecurity-evolution",
-      "article-a0d6615c",
-      "a0d6615c",
-      "cissp-endures-30-years-of-cybersecurity-evolution-1301ea"
     ]
   }
 ];
