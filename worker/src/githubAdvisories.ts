@@ -1,5 +1,197 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-77576",
+    "cveID": "CVE-2026-77576",
+    "slug": "cve-2026-77576",
+    "vendor": "Pip",
+    "product": "pygeoapi",
+    "name": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-89",
+    "ransomware": false,
+    "description": "pygeoapi.provider.ogr.OGRProvider constructs OGRLayer.SetAttributeFilter() expressions by directly interpolating unescaped user input from OGC API - Features query parameters and item identifiers. For SQLite/GeoPackage and relational database data sources, this allows SQL injection into the underlying database engine.",
+    "requiredAction": "Upgrade pygeoapi to version 0.23.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77576"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-115582",
+    "cveID": "CVE-2026-115582",
+    "slug": "cve-2026-115582",
+    "vendor": "Go",
+    "product": "imgproxy · imgproxy",
+    "name": "imgproxy source-address guard permits CGNAT addresses",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "The source-address guard permits addresses in 100.64.0.0/10 because VerifySourceNetwork relies on Go's net.IP.IsPrivate(), which does not classify the RFC 6598 shared address space as private. A request for a reachable CGNAT address therefore proceeds to the TCP dial even when the private-source-address option is disabled.",
+    "requiredAction": "Upgrade imgproxy · imgproxy to version 4.0.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8w7m-q6hg-mfqm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115582"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-776f-wxg7-434f",
+    "cveID": "GHSA-776f-wxg7-434f",
+    "slug": "ghsa-776f-wxg7-434f",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-203",
+    "ransomware": false,
+    "description": "A timing-based user enumeration vulnerability exists in the password reset functionality. When an invalid reset_url parameter is provided, the response time differs by approximately 500ms between existing and non-existing users, enabling reliable user enumeration.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-776f-wxg7-434f"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-636h-q6wh-5978",
+    "cveID": "GHSA-636h-q6wh-5978",
+    "slug": "ghsa-636h-q6wh-5978",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-285",
+    "ransomware": false,
+    "description": "Directus Flows with a manual trigger are not validating whether the user triggering the Flow has permissions to the items provided as payload to the Flow. Depending on what the Flow is set up to do this can lead to the Flow executing potential tasks on the attacker's behalf without authenticating.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-636h-q6wh-5978"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-3xcw-6mj4-4c25",
+    "cveID": "GHSA-3xcw-6mj4-4c25",
+    "slug": "ghsa-3xcw-6mj4-4c25",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "Aggregate functions (min, max) applied to fields with the conceal special type incorrectly return raw database values instead of the masked placeholder. When combined with groupBy, any authenticated user with read access to the affected collection can extract concealed field values, including static API tokens and two-factor authentication secrets from directus_users.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-wc4h-jrwv-c2rx",
+    "cveID": "GHSA-wc4h-jrwv-c2rx",
+    "slug": "ghsa-wc4h-jrwv-c2rx",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus' conceal fields are searchable if read permissions enabled",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-201",
+    "ransomware": false,
+    "description": "A vulnerability allows authenticated users to search concealed/sensitive fields when they have read permissions. While actual values remain masked (****), successful matches can be detected through returned records, enabling enumeration attacks on sensitive data.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-xvm9-4w4p-2x45",
+    "cveID": "GHSA-xvm9-4w4p-2x45",
+    "slug": "ghsa-xvm9-4w4p-2x45",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus' exact version number is exposed by the OpenAPI Spec",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "The exact Directus version number is incorrectly being used as OpenAPI Spec version this means that it is being exposed by the /server/specs/oas endpoint without authentication.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-8f7q-f7xm-6c38",
+    "cveID": "GHSA-8f7q-f7xm-6c38",
+    "slug": "ghsa-8f7q-f7xm-6c38",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 4.6,
+    "severity": "Medium",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "Directus does not properly clean up field-level permissions when a field is deleted. If a new field with the same name is created later, the system automatically re-applies the old permissions, which can lead to unauthorized access.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-115761",
     "cveID": "CVE-2026-115761",
     "slug": "cve-2026-115761",
@@ -1105,222 +1297,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144353"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144386",
-    "cveID": "CVE-2026-144386",
-    "slug": "cve-2026-144386",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-367",
-    "ransomware": false,
-    "description": "A SoftReadWriteLock heartbeat can overwrite the beginning of an unrelated file with holder-record data. This requires a shared directory where another account can rename entries and a filesystem that reuses inode numbers. The overwrite was confirmed on ext4. The confirmed affected version is 4.2.12. Upgrade to filelock 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144386"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144351",
-    "cveID": "CVE-2026-144351",
-    "slug": "cve-2026-144351",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.6,
-    "severity": "Low",
-    "cwe": "CWE-367",
-    "ransomware": false,
-    "description": "During stale-marker recovery, SoftFileLock can admit two holders if another account can create entries in a shared sticky lock directory. This requires a POSIX filesystem that supports atomic name exchange. An affected caller can enter a critical section while its peer still holds the lock. Versions 4.2.1 through 4.2.12 are affected. Upgrade to filelock 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144351"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144350",
-    "cveID": "CVE-2026-144350",
-    "slug": "cve-2026-144350",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: SoftFileLock recovery can admit two holders through a live break name",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.6,
-    "severity": "Low",
-    "cwe": "CWE-345",
-    "ransomware": false,
-    "description": "On POSIX filesystems with atomic name exchange, SoftFileLock can misidentify an active recovery record as abandoned. If another local account can create markers in the shared sticky lock directory, racing recoveries can let two holders enter the same critical section. Versions 4.2.1 through 4.2.12 are affected. Upgrade to filelock 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144350"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144385",
-    "cveID": "CVE-2026-144385",
-    "slug": "cve-2026-144385",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: ReadWriteLock write holds overlap after WAL header race",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.6,
-    "severity": "Low",
-    "cwe": "CWE-367",
-    "ransomware": false,
-    "description": "Two ReadWriteLock callers can both enter write critical sections if another account can modify their shared SQLite lock database. The overlap can occur when the database changes to write-ahead logging (WAL) while acquisition is waiting. The confirmed affected version is 4.2.12. Upgrade to filelock 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144385"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144387",
-    "cveID": "CVE-2026-144387",
-    "slug": "cve-2026-144387",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.3,
-    "severity": "Low",
-    "cwe": "CWE-835",
-    "ransomware": false,
-    "description": "An account with write access to a SoftReadWriteLock generation directory can keep an acquisition scanning beyond its timeout and consume CPU. The overrun was confirmed during write acquisition. The confirmed affected version is 4.2.12. Upgrade to filelock 4.3.0 or later. Each generation scan now has a work limit so acquisition can check its deadline between scans.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144387"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144352",
-    "cveID": "CVE-2026-144352",
-    "slug": "cve-2026-144352",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.6,
-    "severity": "Low",
-    "cwe": "CWE-413",
-    "ransomware": false,
-    "description": "Two ReadWriteLock callers can both acquire a write lock if the shared SQLite database advertises a write format that SQLite treats as read-only. Another account needs write access to the lock database. The confirmed affected version is 4.2.12. Upgrade to filelock 4.3.0 or later. The lock rejects an unsupported SQLite write format before granting a hold.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144352"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144384",
-    "cveID": "CVE-2026-144384",
-    "slug": "cve-2026-144384",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-667",
-    "ransomware": false,
-    "description": "On Linux, a soft lock can mistake a live holder for a stale one when the locking processes see a /proc mount from a different PID namespace. If the same numeric PID identifies an unrelated process in that namespace, changes to that process can allow two holders into the protected section at the same time. The confirmed affected release is filelock 4.2.12.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144384"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144389",
-    "cveID": "CVE-2026-144389",
-    "slug": "cve-2026-144389",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-412",
-    "ransomware": false,
-    "description": "On Windows, a local account with read access to a stale soft-lock marker can delay recovery beyond the caller’s acquisition timeout. This affects SoftFileLock, MarkerSoftFileLock and SoftFileLease when another process holds a read-handle opportunistic lock on the stale marker. The confirmed affected release is filelock 4.2.12. Upgrade to 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144389"
       }
     ],
     "source": "GITHUB"

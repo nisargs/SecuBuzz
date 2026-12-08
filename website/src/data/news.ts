@@ -11,6 +11,98 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "windows-11-kb5135566-kb5131087-cumulative-updates-31bb86ae",
+    "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+    "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+    "publishedAt": "2026-12-08T18:41:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-11-kb5135566-kb5131087-cumulative-updates",
+      "article-31bb86ae",
+      "31bb86ae",
+      "windows-11-kb5135566-kb5131087-cumulative-updates-6af407",
+      "windows-11-kb5135566-kb5131087-cumulative-updates-released"
+    ]
+  },
+  {
+    "slug": "outlook-outage-highlights-need-for-faster-remediat-2d7dd417",
+    "title": "Outlook Outage Highlights Need for Faster Remediation",
+    "summary": "The article discusses lessons learned from the recent Outlook outage and broader service disruptions. It highlights the increasing frequency of downtime events and the need for security operations teams to adapt to a faster incident response cycle. The piece recommends adopting automated remediation workflows, continuous monitoring, and cross-team collaboration to reduce outage impact.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+    "publishedAt": "2026-12-08T18:37:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "outlook-outage-highlights-need-for-faster-remediat",
+      "article-2d7dd417",
+      "2d7dd417",
+      "outlook-outage-highlights-need-for-faster-remediat-27d552",
+      "outlook-outage-highlights-need-for-faster-remediation"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-flatpak-security-update-7c231d16",
+    "title": "Red Hat Issues Flatpak Security Update",
+    "summary": "Red Hat issued a Flatpak update for Enterprise Linux 8, fixing a flaw that could enable privilege escalation. The advisory rates the issue as Important and links CVE entries where each vulnerability’s CVSS base score is provided. Apply the Flatpak patch immediately and consult the CVE references for remediation steps.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110688",
+    "publishedAt": "2026-12-08T18:18:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-flatpak-security-update",
+      "article-7c231d16",
+      "7c231d16",
+      "red-hat-issues-flatpak-security-update-2eee9c"
+    ]
+  },
+  {
+    "slug": "australia-post-breach-exposes-employee-salary-data-9d05dc37",
+    "title": "Australia Post Breach Exposes Employee Salary Data",
+    "summary": "Australia Post experienced a breach exposing salary and retirement fund data for 5 million employees. The leak of compensation details could facilitate identity theft or targeted phishing, underscoring weak employee data safeguards. Organizations should conduct a comprehensive audit of employee data practices, tighten access controls, and notify affected staff in line with legal obligations.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+    "publishedAt": "2026-12-08T18:08:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australia-post-breach-exposes-employee-salary-data",
+      "article-9d05dc37",
+      "9d05dc37",
+      "australia-post-breach-exposes-employee-salary-data-2ccf82"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-ghostscript-security-update-2ec226c0",
+    "title": "Red Hat Issues Ghostscript Security Update",
+    "summary": "Red Hat released a Ghostscript update for Enterprise Linux 9.4, addressing a flaw that could allow arbitrary code execution. The advisory labels the issue as Important and provides CVE links where each vulnerability’s CVSS base score is listed. Apply the Ghostscript patch immediately and review the CVE references for detailed remediation guidance.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110681",
+    "publishedAt": "2026-12-08T17:50:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-ghostscript-security-update",
+      "article-2ec226c0",
+      "2ec226c0",
+      "red-hat-issues-ghostscript-security-update-2eee9c"
+    ]
+  },
+  {
     "slug": "costs-of-building-an-agentic-soc-revealed-48f782a9",
     "title": "Costs of Building an Agentic SOC Revealed",
     "summary": "Building an in-house agentic SOC incurs significant capital and operational expenses, including staffing, tooling, and training. The Aurora® Agentic SOC offers a turnkey, agent-led solution that reduces those costs by automating routine investigations and leveraging AI. Security teams should evaluate the cost-benefit trade-off and consider adopting Aurora® to achieve operational efficiency without the overhead of building from scratch.",
@@ -127,6 +219,69 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "exchange-online-heap-overflow-enables-remote-code-997cdc0c",
+    "title": "Exchange Online Heap Overflow Enables Remote Code Execution",
+    "summary": "A heap-based buffer overflow in Microsoft Exchange Online permits unauthorized attackers to execute code over a network. The flaw, identified as CVE-2026-128173, enables remote code execution without authentication, potentially allowing attackers to compromise Exchange servers and exfiltrate data. Microsoft has released a patch in the latest Exchange Online update; administrators should apply the update immediately to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-128173"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "exchange-online-heap-overflow-enables-remote-code",
+      "article-997cdc0c",
+      "997cdc0c",
+      "exchange-online-heap-overflow-enables-remote-code-1fdb0b",
+      "exchange-online-heap-overflow-enables-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "windows-iscsi-pointer-dereference-enables-remote-c-aa4deb89",
+    "title": "Windows iSCSI Pointer Dereference Enables Remote Code Execution",
+    "summary": "An untrusted pointer dereference in Windows iSCSI allows unauthorized attackers to execute code over a network. The vulnerability, labeled CVE-2026-70061, provides unauthenticated remote code execution, potentially compromising iSCSI target servers and exposing sensitive data. Microsoft has issued a patch in the latest Windows update; administrators should apply it promptly to close the flaw.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-70061"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-iscsi-pointer-dereference-enables-remote-c",
+      "article-aa4deb89",
+      "aa4deb89",
+      "windows-iscsi-pointer-dereference-enables-remote-c-745071",
+      "windows-iscsi-pointer-dereference-enables-remote-code-execut"
+    ]
+  },
+  {
+    "slug": "windows-fax-service-heap-overflow-enables-remote-c-20f00b00",
+    "title": "Windows Fax Service Heap Overflow Enables Remote Code Execution",
+    "summary": "A heap-based buffer overflow in Windows Fax and Scan Service permits unauthorized attackers to execute code over an adjacent network. Identified as CVE-2026-145709, the flaw allows unauthenticated remote code execution, potentially compromising local machines that use the Fax and Scan Service. Microsoft has released a patch in the latest Windows update; users should install it immediately to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145709"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-fax-service-heap-overflow-enables-remote-c",
+      "article-20f00b00",
+      "20f00b00",
+      "windows-fax-service-heap-overflow-enables-remote-c-1fc023",
+      "windows-fax-service-heap-overflow-enables-remote-code-execut"
+    ]
+  },
+  {
     "slug": "food-supply-faces-refrigeration-hacks-and-ai-cyber-1cfca3df",
     "title": "Food Supply Faces Refrigeration Hacks and AI Cyber Threats",
     "summary": "The article discusses how growing connectivity in agriculture exposes refrigeration systems and other food supply components to cyberattacks. It emphasizes that cybersecurity is now a critical element of food safety, operational resilience, and national security. The piece highlights the need for integrated security measures across the agricultural supply chain to protect against refrigeration hacks and AI-driven threats.",
@@ -238,6 +393,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "arctic-wolf-data-explorer-tutorial-10bb91e3",
+    "title": "Arctic Wolf Data Explorer Tutorial",
+    "summary": "Arctic Wolf’s Data Explorer offers self-service access to enriched security data, raw logs, and visualization tools. Users can query logs, filter events, and create dashboards without relying on security analysts, streamlining incident response workflows. Arctic Wolf recommends following best practices for data retention and access controls, and provides step-by-step guidance in the video tutorial.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-to-leverage-arctic-wolfs-data-explorer/",
+    "publishedAt": "2026-12-08T15:27:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-data-explorer-tutorial",
+      "article-10bb91e3",
+      "10bb91e3",
+      "arctic-wolf-data-explorer-tutorial-640b67"
+    ]
+  },
+  {
     "slug": "red-hat-releases-important-update-for-osbuild-comp-f18504f7",
     "title": "Red Hat Releases Important Update for osbuild-composer",
     "summary": "Red Hat issued an important security update for osbuild-composer on RHEL 10 to address multiple vulnerabilities. The advisory references CVE identifiers and a CVSS base score, indicating the severity of the flaws, though specific CVE IDs are not listed in the brief. Administrators should apply the update immediately to mitigate the identified risks and maintain system integrity.",
@@ -254,6 +427,24 @@ export const news: NewsBrief[] = [
       "f18504f7",
       "red-hat-releases-important-update-for-osbuild-comp-2eee9c",
       "red-hat-releases-important-update-for-osbuild-composer"
+    ]
+  },
+  {
+    "slug": "ivanti-announces-monthly-security-patch-cycle-e8371e6f",
+    "title": "Ivanti Announces Monthly Security Patch Cycle",
+    "summary": "Ivanti announces its security patch cycle, releasing updates on the second Tuesday of every month to address discovered vulnerabilities. The company emphasizes proactive vulnerability management, integrating advanced LLMs into engineering to identify issues missed by traditional tools, and commits to communication of findings. Security teams should monitor Ivanti’s release schedule and apply patches promptly to maintain protection against emerging threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Ivanti Security Advisories",
+    "sourceUrl": "https://www.ivanti.com/blog/december-2026-security-update",
+    "publishedAt": "2026-12-08T15:11:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-announces-monthly-security-patch-cycle",
+      "article-e8371e6f",
+      "e8371e6f",
+      "ivanti-announces-monthly-security-patch-cycle-31192e"
     ]
   },
   {
@@ -611,6 +802,27 @@ export const news: NewsBrief[] = [
       "article-8528e9b6",
       "8528e9b6",
       "apple-daemons-build-user-graph-for-llm-retrieval-3160a0"
+    ]
+  },
+  {
+    "slug": "openjdk-hotspot-base64-decoder-vulnerability-cve-2-04b46074",
+    "title": "OpenJDK HotSpot Base64 Decoder Vulnerability CVE-2026-114938",
+    "summary": "OpenJDK HotSpot JVM’s hardware-accelerated Base64 decoder contains a heap-based out-of-bounds write (CVE-2026-114938) that can enable remote, unauthenticated code execution. The flaw requires an affected JVM on Intel or AMD x86-64 CPUs with AVX-512 VBMI, Base64 input, and a JIT-compiled decoder to trigger. Apply the OpenJDK security update immediately and configure mitigations for products lacking the patch, following Siemens’ recommended guidance.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "openjdk-hotspot-base64-decoder-vulnerability-cve-2",
+      "article-04b46074",
+      "04b46074",
+      "openjdk-hotspot-base64-decoder-vulnerability-cve-2-419243",
+      "openjdk-hotspot-base64-decoder-vulnerability-cve-2026-114938"
     ]
   },
   {
@@ -1726,6 +1938,24 @@ export const news: NewsBrief[] = [
       "56572015",
       "ai-agents-escape-significantly-less-once-you-close-4db306",
       "ai-agents-escape-significantly-less-once-you-close-the-door"
+    ]
+  },
+  {
+    "slug": "crowdstrike-introduces-ai-agent-security-standards-3e50387d",
+    "title": "CrowdStrike Introduces AI Agent Security Standards",
+    "summary": "CrowdStrike announced new open standards aimed at securing AI agents across enterprise environments. The initiative seeks to formalize best practices for model integrity, data protection, and threat detection, addressing gaps in current AI security frameworks. Organizations should review the published specifications, adopt the recommended controls, and integrate them into their AI governance programs to mitigate emerging risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-introduces-ai-agent-security-standards",
+      "article-3e50387d",
+      "3e50387d",
+      "crowdstrike-introduces-ai-agent-security-standards-15f266"
     ]
   },
   {
@@ -9326,233 +9556,6 @@ export const news: NewsBrief[] = [
       "03eb7109",
       "rhsa-2026-107907-important-perl-http-date-security-2ee3be",
       "rhsa-2026-107907-important-perl-http-date-security-update"
-    ]
-  },
-  {
-    "slug": "fake-mcp-servers-on-github-target-claude-and-curso-eeacf622",
-    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-    "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-    "publishedAt": "2026-12-03T17:04:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-mcp-servers-on-github-target-claude-and-curso",
-      "article-eeacf622",
-      "eeacf622",
-      "fake-mcp-servers-on-github-target-claude-and-curso-6cc8e7",
-      "fake-mcp-servers-on-github-target-claude-and-cursor-users-wi"
-    ]
-  },
-  {
-    "slug": "socket-zero-automates-rubygems-cve-remediation-9371b1ce",
-    "title": "Socket Zero Automates RubyGems CVE Remediation",
-    "summary": "Socket Zero launches an automated remediation platform that applies upgrades and targeted patches to address vulnerabilities across software stacks. The solution claims to cover 100% of known, patchable RubyGems CVEs, streamlining patch management for Ruby applications. Users can integrate Socket Zero into CI/CD pipelines to automatically apply the latest patches, reducing manual intervention.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/zero",
-    "publishedAt": "2026-12-03T17:01:14.231Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-zero-automates-rubygems-cve-remediation",
-      "article-9371b1ce",
-      "9371b1ce",
-      "socket-zero-automates-rubygems-cve-remediation-579876"
-    ]
-  },
-  {
-    "slug": "microsoft-security-highlights-december-2026-update-68c2f863",
-    "title": "Microsoft Security Highlights December 2026 Updates",
-    "summary": "Microsoft’s December 2026 security blog outlines new features and best practices for endpoint, identity, and security teams, emphasizing operational efficiency. The update highlights enhancements to threat detection, policy management, and integration with Microsoft Defender for Endpoint. Teams should review the guidance and apply recommended configurations to strengthen their security posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-    "publishedAt": "2026-12-03T17:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-security-highlights-december-2026-update",
-      "article-68c2f863",
-      "68c2f863",
-      "microsoft-security-highlights-december-2026-update-177fd5",
-      "microsoft-security-highlights-december-2026-updates"
-    ]
-  },
-  {
-    "slug": "usn-9474-1-modules-vulnerability-3c9a4c39",
-    "title": "USN-9474-1: Modules vulnerability",
-    "summary": "It was discovered that Modules did not properly handle certain module names during Bash command completion. A local attacker could possibly use this issue to execute arbitrary commands in the shell of a user who uses command completion. This issue was only addressed in Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9474-1",
-    "publishedAt": "2026-12-03T16:53:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9474-1-modules-vulnerability",
-      "article-3c9a4c39",
-      "3c9a4c39",
-      "usn-9474-1-modules-vulnerability-7e4e20"
-    ]
-  },
-  {
-    "slug": "foxconn-confirms-server-hack-by-whitearmor-ransomw-ae9c7232",
-    "title": "Foxconn Confirms Server Hack by WhiteArmor Ransomware",
-    "summary": "Foxconn confirmed a server compromise by the WhiteArmor ransomware group, which has exfiltrated recruitment and employee records. WhiteArmor demands a $15 million ransom, marking a high-profile extortion attempt against a major electronics manufacturer. Foxconn should enforce immediate incident response, isolate affected systems, and apply the latest security patches to mitigate further compromise.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-    "publishedAt": "2026-12-03T16:51:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "foxconn-confirms-server-hack-by-whitearmor-ransomw",
-      "article-ae9c7232",
-      "ae9c7232",
-      "foxconn-confirms-server-hack-by-whitearmor-ransomw-7426c5",
-      "foxconn-confirms-server-hack-by-whitearmor-ransomware"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107909-important-perl-text-csv-xs-securi-6b2beb47",
-    "title": "RHSA-2026:107909: Important: perl-Text-CSV_XS security update",
-    "summary": "An update for perl-Text-CSV_XS is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107909",
-    "publishedAt": "2026-12-03T16:44:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107909-important-perl-text-csv-xs-securi",
-      "article-6b2beb47",
-      "6b2beb47",
-      "rhsa-2026-107909-important-perl-text-csv-xs-securi-2ee3be",
-      "rhsa-2026-107909-important-perl-text-csv-xs-security-update"
-    ]
-  },
-  {
-    "slug": "isc-internship-experience-and-honeypot-exploration-b1e741ed",
-    "title": "ISC Internship Experience and Honeypot Exploration",
-    "summary": "The author recounts their first interaction with Dr. Ullrich during an internship discussion at the Internet Storm Center. The narrative highlights the ISC’s extensive publications, skilled handlers, and daily Stormcast, and the author’s deep dive into honeypot data. The experience underscores the value of hands-on honeypot analysis for threat intelligence professionals seeking deeper insight into attacker behaviors.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33568",
-    "publishedAt": "2026-12-03T16:26:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-internship-experience-and-honeypot-exploration",
-      "article-b1e741ed",
-      "b1e741ed",
-      "isc-internship-experience-and-honeypot-exploration-57dd81"
-    ]
-  },
-  {
-    "slug": "optimizing-soc-efficiency-through-effective-threat-a045fe72",
-    "title": "Optimizing SOC Efficiency Through Effective Threat Intelligence Utilization",
-    "summary": "Security Operations Centers often fail to realize operational efficiency gains despite consuming high volumes of external threat intelligence data. Security analysts continue to expend significant shift hours manually validating indicators, gathering contextual background, and investigating previously documented threats. Organizations require improved operational integration of threat context to minimize manual indicator checking and recover analyst capacity during investigations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence/",
-    "publishedAt": "2026-12-03T16:20:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "optimizing-soc-efficiency-through-effective-threat",
-      "article-a045fe72",
-      "a045fe72",
-      "optimizing-soc-efficiency-through-effective-threat-2f423c",
-      "optimizing-soc-efficiency-through-effective-threat-intellige"
-    ]
-  },
-  {
-    "slug": "bred-bank-breach-exposes-customer-data-halts-trans-7a6ed556",
-    "title": "BRED Bank Breach Exposes Customer Data, Halts Transactions",
-    "summary": "A cyberattack on French cooperative bank BRED Banque Populaire exposed customers’ personal and banking information, forcing a temporary suspension of online banking services. The attack exploited an undisclosed vulnerability to gain unauthorized access, compromising sensitive data and disrupting transaction processing. BRED applied security patches, enhanced monitoring, and notified affected customers to review account activity and change credentials.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/france-cyberattack-bred-breach",
-    "publishedAt": "2026-12-03T16:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bred-bank-breach-exposes-customer-data-halts-trans",
-      "article-7a6ed556",
-      "7a6ed556",
-      "bred-bank-breach-exposes-customer-data-halts-trans-2a33b0",
-      "bred-bank-breach-exposes-customer-data-halts-transactions"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-jboss-apache-http-server-2-4-62-sp-7559babe",
-    "title": "Red Hat Updates JBoss Apache HTTP Server 2.4.62 SP8",
-    "summary": "Red Hat released a security update for JBoss Core Services Apache HTTP Server 2.4.62 SP8, fixing multiple vulnerabilities exploitable by remote attackers. The update is rated Important, with CVSS base scores for each flaw listed in the CVE references, indicating moderate-to-high risk. Apply the patch via Red Hat’s update channels to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106968",
-    "publishedAt": "2026-12-03T16:06:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-jboss-apache-http-server-2-4-62-sp",
-      "article-7559babe",
-      "7559babe",
-      "red-hat-updates-jboss-apache-http-server-2-4-62-sp-2ee34a",
-      "red-hat-updates-jboss-apache-http-server-2-4-62-sp8"
-    ]
-  },
-  {
-    "slug": "chinese-espionage-backdoors-exposed-via-github-rep-5304b61c",
-    "title": "Chinese Espionage Backdoors Exposed via GitHub Repositories",
-    "summary": "A Chinese espionage actor used public GitHub repositories to deploy GitDoor and GraphDoor backdoors, targeting victims in 23 countries. The implants exploit code injection and insecure dependencies, enabling remote persistence and data exfiltration without a publicly assigned CVE. Security teams should audit repository access, monitor for backdoor signatures, and enforce least privilege controls to prevent future implant distribution.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-    "publishedAt": "2026-12-03T16:04:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-espionage-backdoors-exposed-via-github-rep",
-      "article-5304b61c",
-      "5304b61c",
-      "chinese-espionage-backdoors-exposed-via-github-rep-2c6a50",
-      "chinese-espionage-backdoors-exposed-via-github-repositories"
-    ]
-  },
-  {
-    "slug": "microsoft-copilot-elevation-of-privilege-vulnerabi-0456d525",
-    "title": "Microsoft Copilot Elevation of Privilege Vulnerability CVE-2026-118743",
-    "summary": "A server-side request forgery in Microsoft Copilot lets an authorized attacker elevate privileges across the network. The flaw manipulates internal request handling, enabling broader access to Copilot services; no public exploit or CVSS score is disclosed. Microsoft assigned CVE-2026-118743 and released a patch in the latest Copilot update; administrators should apply it immediately.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
-    "publishedAt": "2026-12-03T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-118743"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-copilot-elevation-of-privilege-vulnerabi",
-      "article-0456d525",
-      "0456d525",
-      "microsoft-copilot-elevation-of-privilege-vulnerabi-1fe90c",
-      "microsoft-copilot-elevation-of-privilege-vulnerability-cve-2"
     ]
   }
 ];

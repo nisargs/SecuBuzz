@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:49:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:47:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Windows 11 KB5135566 &amp; KB5131087 cumulative updates released</title>
+      <link>https://secubuzz.com/news/windows-11-kb5135566-kb5131087-cumulative-updates-31bb86ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-11-kb5135566-kb5131087-cumulative-updates-31bb86ae</guid>
+      <description><![CDATA[Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:41:02 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Outlook Outage Highlights Need for Faster Remediation</title>
+      <link>https://secubuzz.com/news/outlook-outage-highlights-need-for-faster-remediat-2d7dd417</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/outlook-outage-highlights-need-for-faster-remediat-2d7dd417</guid>
+      <description><![CDATA[The article discusses lessons learned from the recent Outlook outage and broader service disruptions. It highlights the increasing frequency of downtime events and the need for security operations teams to adapt to a faster incident response cycle. The piece recommends adopting automated remediation workflows, continuous monitoring, and cross-team collaboration to reduce outage impact.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:37:33 GMT</pubDate>
+      <source url="https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Flatpak Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-flatpak-security-update-7c231d16</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-flatpak-security-update-7c231d16</guid>
+      <description><![CDATA[Red Hat issued a Flatpak update for Enterprise Linux 8, fixing a flaw that could enable privilege escalation. The advisory rates the issue as Important and links CVE entries where each vulnerability’s CVSS base score is provided. Apply the Flatpak patch immediately and consult the CVE references for remediation steps.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:18:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110688">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Australia Post Breach Exposes Employee Salary Data</title>
+      <link>https://secubuzz.com/news/australia-post-breach-exposes-employee-salary-data-9d05dc37</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/australia-post-breach-exposes-employee-salary-data-9d05dc37</guid>
+      <description><![CDATA[Australia Post experienced a breach exposing salary and retirement fund data for 5 million employees. The leak of compensation details could facilitate identity theft or targeted phishing, underscoring weak employee data safeguards. Organizations should conduct a comprehensive audit of employee data practices, tighten access controls, and notify affected staff in line with legal obligations.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:08:00 GMT</pubDate>
+      <source url="https://therecord.media/australia-post-hacked-employee-customer-data-breached">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Ghostscript Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-ghostscript-security-update-2ec226c0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-ghostscript-security-update-2ec226c0</guid>
+      <description><![CDATA[Red Hat released a Ghostscript update for Enterprise Linux 9.4, addressing a flaw that could allow arbitrary code execution. The advisory labels the issue as Important and provides CVE links where each vulnerability’s CVSS base score is listed. Apply the Ghostscript patch immediately and review the CVE references for detailed remediation guidance.]]></description>
+      <pubDate>Tue, 08 Dec 2026 17:50:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110681">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Costs of Building an Agentic SOC Revealed</title>
       <link>https://secubuzz.com/news/costs-of-building-an-agentic-soc-revealed-48f782a9</link>
@@ -59,6 +104,33 @@
       <description><![CDATA[TinyXML2 library contains CVE-2024-50614 and CVE-2024-50615 flaws that let attackers craft XML files triggering assertion failures. The bugs mishandle character references, causing application crashes and denial of service; no remote code execution is possible. Ubuntu Security Advisories recommend updating to patched TinyXML2 releases or applying vendor patches to eliminate the denial-of-service risk.]]></description>
       <pubDate>Tue, 08 Dec 2026 16:03:02 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9727-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Exchange Online Heap Overflow Enables Remote Code Execution</title>
+      <link>https://secubuzz.com/news/exchange-online-heap-overflow-enables-remote-code-997cdc0c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/exchange-online-heap-overflow-enables-remote-code-997cdc0c</guid>
+      <description><![CDATA[A heap-based buffer overflow in Microsoft Exchange Online permits unauthorized attackers to execute code over a network. The flaw, identified as CVE-2026-128173, enables remote code execution without authentication, potentially allowing attackers to compromise Exchange servers and exfiltrate data. Microsoft has released a patch in the latest Exchange Online update; administrators should apply the update immediately to mitigate the vulnerability.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows iSCSI Pointer Dereference Enables Remote Code Execution</title>
+      <link>https://secubuzz.com/news/windows-iscsi-pointer-dereference-enables-remote-c-aa4deb89</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-iscsi-pointer-dereference-enables-remote-c-aa4deb89</guid>
+      <description><![CDATA[An untrusted pointer dereference in Windows iSCSI allows unauthorized attackers to execute code over a network. The vulnerability, labeled CVE-2026-70061, provides unauthenticated remote code execution, potentially compromising iSCSI target servers and exposing sensitive data. Microsoft has issued a patch in the latest Windows update; administrators should apply it promptly to close the flaw.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows Fax Service Heap Overflow Enables Remote Code Execution</title>
+      <link>https://secubuzz.com/news/windows-fax-service-heap-overflow-enables-remote-c-20f00b00</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-fax-service-heap-overflow-enables-remote-c-20f00b00</guid>
+      <description><![CDATA[A heap-based buffer overflow in Windows Fax and Scan Service permits unauthorized attackers to execute code over an adjacent network. Identified as CVE-2026-145709, the flaw allows unauthenticated remote code execution, potentially compromising local machines that use the Fax and Scan Service. Microsoft has released a patch in the latest Windows update; users should install it immediately to mitigate the vulnerability.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
     <item>
@@ -116,6 +188,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Arctic Wolf Data Explorer Tutorial</title>
+      <link>https://secubuzz.com/news/arctic-wolf-data-explorer-tutorial-10bb91e3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-data-explorer-tutorial-10bb91e3</guid>
+      <description><![CDATA[Arctic Wolf’s Data Explorer offers self-service access to enriched security data, raw logs, and visualization tools. Users can query logs, filter events, and create dashboards without relying on security analysts, streamlining incident response workflows. Arctic Wolf recommends following best practices for data retention and access controls, and provides step-by-step guidance in the video tutorial.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:27:46 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/technical-videos/how-to-leverage-arctic-wolfs-data-explorer/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Releases Important Update for osbuild-composer</title>
       <link>https://secubuzz.com/news/red-hat-releases-important-update-for-osbuild-comp-f18504f7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-update-for-osbuild-comp-f18504f7</guid>
@@ -123,6 +204,15 @@
       <pubDate>Tue, 08 Dec 2026 15:24:26 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110631">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ivanti Announces Monthly Security Patch Cycle</title>
+      <link>https://secubuzz.com/news/ivanti-announces-monthly-security-patch-cycle-e8371e6f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-announces-monthly-security-patch-cycle-e8371e6f</guid>
+      <description><![CDATA[Ivanti announces its security patch cycle, releasing updates on the second Tuesday of every month to address discovered vulnerabilities. The company emphasizes proactive vulnerability management, integrating advanced LLMs into engineering to identify issues missed by traditional tools, and commits to communication of findings. Security teams should monitor Ivanti’s release schedule and apply patches promptly to maintain protection against emerging threats.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:11:59 GMT</pubDate>
+      <source url="https://www.ivanti.com/blog/december-2026-security-update">Ivanti Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>California Introduces Aggressive AI Safety Bill</title>
@@ -296,6 +386,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>OpenJDK HotSpot Base64 Decoder Vulnerability CVE-2026-114938</title>
+      <link>https://secubuzz.com/news/openjdk-hotspot-base64-decoder-vulnerability-cve-2-04b46074</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/openjdk-hotspot-base64-decoder-vulnerability-cve-2-04b46074</guid>
+      <description><![CDATA[OpenJDK HotSpot JVM’s hardware-accelerated Base64 decoder contains a heap-based out-of-bounds write (CVE-2026-114938) that can enable remote, unauthenticated code execution. The flaw requires an affected JVM on Intel or AMD x86-64 CPUs with AVX-512 VBMI, Base64 input, and a JIT-compiled decoder to trigger. Apply the OpenJDK security update immediately and configure mitigations for products lacking the patch, following Siemens’ recommended guidance.]]></description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>CISA Malcolm</title>
       <link>https://secubuzz.com/news/cisa-malcolm-7c8268a2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cisa-malcolm-7c8268a2</guid>
@@ -356,105 +455,6 @@
       <description><![CDATA[P0 Security introduced self-learning capabilities to its Runtime Access platform, enabling refinement of AI agent access policies. The update addresses gaps where agents retained excessive privileges, causing production data deletions and infrastructure damage, and highlights the need for privilege management. Security teams should deploy the new policy testing feature, enforce least-privilege defaults, and monitor agent activity for anomalous access patterns.]]></description>
       <pubDate>Tue, 08 Dec 2026 11:46:16 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ubuntu libsndfile Vulnerabilities Cause DoS</title>
-      <link>https://secubuzz.com/news/ubuntu-libsndfile-vulnerabilities-cause-dos-c95c877a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-libsndfile-vulnerabilities-cause-dos-c95c877a</guid>
-      <description><![CDATA[Ubuntu 24.04, 26.04, and 26.10 LTS users face libsndfile vulnerabilities that can trigger denial of service. The flaws, CVE-2024-50613, CVE-2025-56226, and CVE-2025-52194, arise from improper sanitization, memory release, and sample-rate handling, enabling crashes or resource exhaustion. Ubuntu has issued patches; administrators should apply them promptly to avoid potential service disruption.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:40:33 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9220-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Agents Execute Real Web App Attacks in 2026</title>
-      <link>https://secubuzz.com/news/ai-agents-execute-real-web-app-attacks-in-2026-b2fca5a5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-execute-real-web-app-attacks-in-2026-b2fca5a5</guid>
-      <description><![CDATA[AI agents performed operational attacks on web applications in 2026, scanning for and exploiting weaknesses. The attacks leveraged open-source pentesting tools repurposed for malicious use, enabling automated exploitation and data exfiltration without human intervention in some cases. Security teams should assess exposed web app surfaces, apply patching, and employ AI-driven monitoring to detect anomalous scanning activity.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:39:46 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Squid Security Update for RHEL 10.0</title>
-      <link>https://secubuzz.com/news/red-hat-releases-squid-security-update-for-rhel-10-eee765a1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-squid-security-update-for-rhel-10-eee765a1</guid>
-      <description><![CDATA[Red Hat released an important security update for Squid on RHEL 10.0 Extended Update Support. The patch fixes authentication and memory-corruption bugs that could let local attackers gain elevated privileges, with CVSS scores up to 8.5. Apply the RHSA-2026:110567 update immediately via standard channels; no workarounds exist to ensure system integrity.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:37:49 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110567">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DoorDash Data Breach Stole Customer and Driver Details</title>
-      <link>https://secubuzz.com/news/doordash-data-breach-stole-customer-and-driver-det-aa030559</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doordash-data-breach-stole-customer-and-driver-det-aa030559</guid>
-      <description><![CDATA[DoorDash suffered a data breach in which attackers used AI-assisted techniques to harvest customer and driver personal information. The breach potentially exposed up to 274 million email addresses and other sensitive data, raising concerns about credential stuffing and phishing risks. DoorDash has notified affected users, advised password changes, and is investigating the incident while enhancing its AI-driven security controls.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:30:11 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>iProov Enables Human Approval for High-Risk AI Actions</title>
-      <link>https://secubuzz.com/news/iproov-enables-human-approval-for-high-risk-ai-act-22c6ad36</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/iproov-enables-human-approval-for-high-risk-ai-act-22c6ad36</guid>
-      <description><![CDATA[iProov added a feature to its Workforce Solution Suite that requires a verified human to approve high-risk AI actions, ensuring accountability. Each approval generates verifiable proof that a specific authorized person approved a particular action, giving enterprises more agent autonomy while preserving security. Organizations should embed the approval workflow into governance and audit logs to enforce compliance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:26:49 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw</title>
-      <link>https://secubuzz.com/news/linux-issues-2-300-cve-notices-in-2-weeks-includin-fa4fa776</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-issues-2-300-cve-notices-in-2-weeks-includin-fa4fa776</guid>
-      <description><![CDATA[A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The flaw is tracked as CVE-2026-143532.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:20:18 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Launches Quantum Preparedness Review</title>
-      <link>https://secubuzz.com/news/arctic-wolf-launches-quantum-preparedness-review-7e2d352c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-launches-quantum-preparedness-review-7e2d352c</guid>
-      <description><![CDATA[Arctic Wolf announced a Quantum Computing Preparedness Review to help organizations plan migration to post-quantum cryptography. The review addresses pressure from quantum advances and federal calls for accelerated adoption of quantum-resistant encryption. It helps teams map cryptographic usage across environments and assess how emerging threats could affect long-term security strategy.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:18:47 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Fence-Agents Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-fence-agents-security-update-1144f8cd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-fence-agents-security-update-1144f8cd</guid>
-      <description><![CDATA[Red Hat released an important security update for fence-agents on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. The update addresses multiple privilege-escalation and memory-corruption vulnerabilities that could allow local attackers to gain elevated privileges, with CVSS scores up to 8.3. Apply the RHSA-2026:110561 package immediately via standard channels; no workarounds exist to maintain system security.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:09:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110561">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>WhatsApp Adds Scam Alerts for Non-Contact Messages</title>
-      <link>https://secubuzz.com/news/whatsapp-adds-scam-alerts-for-non-contact-messages-b2100c01</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-adds-scam-alerts-for-non-contact-messages-b2100c01</guid>
-      <description><![CDATA[WhatsApp has introduced a Scam Alert feature that flags messages from non-contacts resembling known scams. The system pauses the chat, displays sender details and group membership, and offers a warning only to the recipient. Users can enable the feature in settings; no patch is required, and the update is optional.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:07:30 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>LG Energy Solution Resumes Production After Cyberattack</title>
-      <link>https://secubuzz.com/news/lg-energy-solution-resumes-production-after-cybera-35238646</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lg-energy-solution-resumes-production-after-cybera-35238646</guid>
-      <description><![CDATA[LG Energy Solution, a South Korean battery supplier to Tesla and General Motors, resumed production after taking systems offline following an external cyberattack. The company detected the external cyberattack and proactively isolated affected systems, disrupting manufacturing operations before restoration. LG Energy Solution has not disclosed attacker identity, malware details, or data exposure, and production has resumed while investigations continue.]]></description>
-      <pubDate>Tue, 08 Dec 2026 10:50:20 GMT</pubDate>
-      <source url="https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Google Adds NFC Relay Protections in Android 18 Beta</title>
-      <link>https://secubuzz.com/news/google-adds-nfc-relay-protections-in-android-18-be-bf8d2bf3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-adds-nfc-relay-protections-in-android-18-be-bf8d2bf3</guid>
-      <description><![CDATA[Google released Android 18 Beta 1, adding protections against near-field communication (NFC) relay attacks that enabled card data theft. The update also introduces a Rust PNG codec in the Skia 2D graphics library, enhancing security and performance for image handling. Users should install the beta to benefit from NFC safeguards, and developers should test payment flows against the new protections.]]></description>
-      <pubDate>Tue, 08 Dec 2026 10:49:13 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
   </channel>
