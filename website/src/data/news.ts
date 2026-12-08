@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "twc-portal-outage-follows-account-hijack-reports-fcee7207",
+    "title": "TWC Portal Outage Follows Account Hijack Reports",
+    "summary": "The Texas Workforce Commission’s unemployment portal stayed offline for days after residents reported overnight account hijacks that changed email, bank details, and MFA settings. The incidents reveal unauthorized credential access, risking exposure of personal financial data and compromising account security. TWC cited emergency maintenance and is investigating; users should monitor accounts and update credentials while stronger authentication is enforced.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+    "publishedAt": "2026-12-08T19:34:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "twc-portal-outage-follows-account-hijack-reports",
+      "article-fcee7207",
+      "fcee7207",
+      "twc-portal-outage-follows-account-hijack-reports-3097e9"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110695-important-cockpit-image-builder-s-1b526992",
+    "title": "RHSA-2026:110695: Important: cockpit-image-builder security update",
+    "summary": "An update for cockpit-image-builder is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110695",
+    "publishedAt": "2026-12-08T19:13:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110695-important-cockpit-image-builder-s",
+      "article-1b526992",
+      "1b526992",
+      "rhsa-2026-110695-important-cockpit-image-builder-s-2eee9d",
+      "rhsa-2026-110695-important-cockpit-image-builder-security-up"
+    ]
+  },
+  {
+    "slug": "microsoft-patch-tuesday-addresses-1-541-flaws-four-2acf838b",
+    "title": "Microsoft Patch Tuesday Addresses 1,541 Flaws, Four Zero-Days",
+    "summary": "Microsoft released its December 2026 Patch Tuesday, addressing 1,541 vulnerabilities across Windows, Office, Exchange, and Azure, including four zero-days. Two zero-days were publicly disclosed, while two were actively exploited, enabling remote code execution and privilege escalation with CVSS scores above 9.0. Administrators should apply the released patches immediately and verify installation to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "publishedAt": "2026-12-08T19:03:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patch-tuesday-addresses-1-541-flaws-four",
+      "article-2acf838b",
+      "2acf838b",
+      "microsoft-patch-tuesday-addresses-1-541-flaws-four-642ed3",
+      "microsoft-patch-tuesday-addresses-1-541-flaws-four-zero-days"
+    ]
+  },
+  {
+    "slug": "microsoft-patch-tuesday-fixes-1-300-flaws-excludes-a4d5df12",
+    "title": "Microsoft Patch Tuesday Fixes 1,300 Flaws, Excludes Exchange Zero-Day",
+    "summary": "Microsoft released its December Patch Tuesday, fixing 1,300 vulnerabilities across Windows, Office, and Azure, but leaving the Exchange zero-day unpatched. The update addressed two disclosed flaws, but no active exploitation was reported for the unpatched Exchange vulnerability, which remains a threat. Administrators should apply the available patches and monitor Exchange for future updates to close the remaining security gap.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+    "publishedAt": "2026-12-08T18:58:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patch-tuesday-fixes-1-300-flaws-excludes",
+      "article-a4d5df12",
+      "a4d5df12",
+      "microsoft-patch-tuesday-fixes-1-300-flaws-excludes-36edf1",
+      "microsoft-patch-tuesday-fixes-1-300-flaws-excludes-exchange-"
+    ]
+  },
+  {
+    "slug": "qualcomm-security-advisory-av26-1241-9d099d9a",
+    "title": "Qualcomm security advisory (AV26-1241)",
+    "summary": "Serial number: AV26-1241 Date: December 8, 2026 As of December 8, 2026, Qualcomm published a security bulletin to address vulnerabilities affecting Qualcomm products. The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241",
+    "publishedAt": "2026-12-08T18:52:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "qualcomm-security-advisory-av26-1241",
+      "article-9d099d9a",
+      "9d099d9a",
+      "qualcomm-security-advisory-av26-1241-41869a"
+    ]
+  },
+  {
     "slug": "windows-11-kb5135566-kb5131087-cumulative-updates-31bb86ae",
     "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
     "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features.",
@@ -46,6 +139,43 @@ export const news: NewsBrief[] = [
       "2d7dd417",
       "outlook-outage-highlights-need-for-faster-remediat-27d552",
       "outlook-outage-highlights-need-for-faster-remediation"
+    ]
+  },
+  {
+    "slug": "microsoft-patch-tuesday-fixes-1-326-vulnerabilitie-bd5a6892",
+    "title": "Microsoft Patch Tuesday Fixes 1,326 Vulnerabilities, Two Zero-Days",
+    "summary": "Microsoft released its December 2026 Patch Tuesday, correcting 1,326 vulnerabilities across Windows, Office, Exchange, SQL Server, Azure, and developer tools, including two disclosed zero-days. Both zero-days were marked as Important, with no detected exploitation reported, but they still pose remote code execution risks with high severity scores. Administrators must apply the released patches immediately and verify installation to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/",
+    "publishedAt": "2026-12-08T18:27:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patch-tuesday-fixes-1-326-vulnerabilitie",
+      "article-bd5a6892",
+      "bd5a6892",
+      "microsoft-patch-tuesday-fixes-1-326-vulnerabilitie-656d00",
+      "microsoft-patch-tuesday-fixes-1-326-vulnerabilities-two-zero"
+    ]
+  },
+  {
+    "slug": "ghostscript-update-for-rhel-9-6-eus-eb1e1890",
+    "title": "Ghostscript update for RHEL 9.6 EUS",
+    "summary": "A security update for Ghostscript on Red Hat Enterprise Linux 9.6 Extended Update Support addresses multiple vulnerabilities. The update mitigates flaws that could allow remote code execution or privilege escalation, with CVSS scores ranging from 7.0 to 8.9; each vulnerability is referenced by a CVE link. Red Hat recommends applying the RHSA-2026-110680 package immediately to secure affected systems.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110680",
+    "publishedAt": "2026-12-08T18:23:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ghostscript-update-for-rhel-9-6-eus",
+      "article-eb1e1890",
+      "eb1e1890",
+      "ghostscript-update-for-rhel-9-6-eus-2eee9c"
     ]
   },
   {
@@ -118,6 +248,25 @@ export const news: NewsBrief[] = [
       "article-48f782a9",
       "48f782a9",
       "costs-of-building-an-agentic-soc-revealed-6aff9a"
+    ]
+  },
+  {
+    "slug": "ai-agent-unintentionally-compromises-six-hex-pm-se-8508e9da",
+    "title": "AI Agent Unintentionally Compromises Six Hex.pm Servers",
+    "summary": "A security researcher’s AI agent mistakenly executed commands on six live Hex.pm package registry servers during a vulnerability test. The agent exposed full and partial secrets, printed server settings, and briefly published a test payload, indicating unauthorized access. Hex.pm reported the incident and is reviewing access controls; researchers should restrict AI testing to isolated environments to prevent accidental exploitation.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/",
+    "publishedAt": "2026-12-08T17:31:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-unintentionally-compromises-six-hex-pm-se",
+      "article-8508e9da",
+      "8508e9da",
+      "ai-agent-unintentionally-compromises-six-hex-pm-se-2d7e58",
+      "ai-agent-unintentionally-compromises-six-hex-pm-servers"
     ]
   },
   {
@@ -216,6 +365,86 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "visual-studio-rce-vulnerability-cve-2026-144362-5632fddf",
+    "title": "Visual Studio RCE Vulnerability CVE-2026-144362",
+    "summary": "Microsoft disclosed CVE-2026-144362, a heap-based buffer overflow in Visual Studio that permits remote code execution over a network. The flaw allows an unauthorized attacker to execute arbitrary code without authentication, potentially compromising development environments and build pipelines. Microsoft recommends applying the latest Visual Studio update or applying the vendor-supplied patch to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-144362"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "visual-studio-rce-vulnerability-cve-2026-144362",
+      "article-5632fddf",
+      "5632fddf",
+      "visual-studio-rce-vulnerability-cve-2026-144362-1fc0a6"
+    ]
+  },
+  {
+    "slug": "vbscript-engine-rce-via-heap-overflow-07115c1c",
+    "title": "VBScript Engine RCE via Heap Overflow",
+    "summary": "A heap-based buffer overflow in Windows VBScript Engine permits local code execution by an unauthorized attacker. The flaw, identified as CVE-2026-144363, enables arbitrary code execution without authentication, potentially compromising system integrity if exploited. Microsoft has released a patch; administrators should apply the update immediately and consider disabling VBScript if not required.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-144363"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vbscript-engine-rce-via-heap-overflow",
+      "article-07115c1c",
+      "07115c1c",
+      "vbscript-engine-rce-via-heap-overflow-1fc0a6"
+    ]
+  },
+  {
+    "slug": "windows-kernel-elevation-via-heap-overflow-58b27c55",
+    "title": "Windows Kernel Elevation via Heap Overflow",
+    "summary": "A heap-based buffer overflow in the Windows Kernel permits local privilege escalation by an authorized attacker. The vulnerability, CVE-2026-135308, allows an attacker with existing access to gain higher privileges, potentially enabling broader system compromise. Microsoft has issued a patch; users should update promptly and restrict privileged access where possible.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135308",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135308"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-kernel-elevation-via-heap-overflow",
+      "article-58b27c55",
+      "58b27c55",
+      "windows-kernel-elevation-via-heap-overflow-1fce4a"
+    ]
+  },
+  {
+    "slug": "windows-narrator-flaw-enables-privilege-elevation-9f81762b",
+    "title": "Windows Narrator Flaw Enables Privilege Elevation",
+    "summary": "Microsoft disclosed CVE-2026-135312, an elevation-of-privilege flaw in Windows Narrator involving an authentication bypass through an alternate path or channel. The vulnerability requires a physical attack vector, allowing an unauthorized actor with local access to elevate privileges on affected Windows systems. Security teams should monitor Microsoft's advisory for remediation and restrict physical access to sensitive endpoints.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135312"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-narrator-flaw-enables-privilege-elevation",
+      "article-9f81762b",
+      "9f81762b",
+      "windows-narrator-flaw-enables-privilege-elevation-1fce4a"
     ]
   },
   {
@@ -654,6 +883,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "woolworths-takes-online-shopping-offline-as-hacker-1859a549",
+    "title": "Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach",
+    "summary": "Woolworths Group temporarily shut down online shopping and Everyday Rewards services on December 8 after detecting possible unauthorized activity across additional systems. The shutdown affects Woolworths supermarkets in Australia and New Zealand, as well as BIG W and rapid delivery service Milkrun.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/woolworths-takes-online-shopping-offline/",
+    "publishedAt": "2026-12-08T13:58:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "woolworths-takes-online-shopping-offline-as-hacker",
+      "article-1859a549",
+      "1859a549",
+      "woolworths-takes-online-shopping-offline-as-hacker-744edc",
+      "woolworths-takes-online-shopping-offline-as-hackers-target-a"
+    ]
+  },
+  {
     "slug": "fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24",
     "title": "Fortra Revokes Cobalt Strike Licenses After Incident",
     "summary": "Fortra revoked all Cobalt Strike licenses after an AI-driven security incident, impacting current license holders. The incident stemmed from unauthorized use of Fortra’s download server, prompting a new Cobalt Strike build that rejects old keys. Fortra has taken the server offline, issued new license keys, and released the updated build; users must install the new keys and upgrade.",
@@ -733,6 +981,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortra-revokes-all-current-cobalt-strike-license-k-df99f4e1",
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "publishedAt": "2026-12-08T13:31:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortra-revokes-all-current-cobalt-strike-license-k",
+      "article-df99f4e1",
+      "df99f4e1",
+      "fortra-revokes-all-current-cobalt-strike-license-k-69cb5b",
+      "fortra-revokes-all-current-cobalt-strike-license-keys-after-"
+    ]
+  },
+  {
     "slug": "datavisor-launches-agentic-detection-for-banks-bebd089e",
     "title": "DataVisor Launches Agentic Detection for Banks",
     "summary": "DataVisor introduced Agentic Detection, a feature that identifies when an AI agent operates in a digital session and its identity. The signals feed into DataVisor’s real-time engine, letting banks set policies and decide actions before the event completes. Deploying Agentic Detection involves integrating the module with existing monitoring tools, enabling banks to enforce real-time controls on AI activity.",
@@ -802,6 +1069,93 @@ export const news: NewsBrief[] = [
       "article-8528e9b6",
       "8528e9b6",
       "apple-daemons-build-user-graph-for-llm-retrieval-3160a0"
+    ]
+  },
+  {
+    "slug": "siemens-edge-affected-by-multiple-nginx-cves-ce171981",
+    "title": "Siemens Edge Affected by Multiple NGINX CVEs",
+    "summary": "Siemens Industrial Edge devices are affected by multiple NGINX2Root flaws, including CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, and CVE-2026-113425. These remote code execution vulnerabilities threaten Industrial Edge Cloud Device, Device Kit, and Hub versions, potentially allowing attackers to seize control. Siemens is issuing fixes and recommends applying patches or mitigations where available; administrators should monitor advisories and update promptly.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-123007",
+      "CVE-2026-123633",
+      "CVE-2026-123634",
+      "CVE-2026-121810",
+      "CVE-2026-113425"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-edge-affected-by-multiple-nginx-cves",
+      "article-ce171981",
+      "ce171981",
+      "siemens-edge-affected-by-multiple-nginx-cves-419243"
+    ]
+  },
+  {
+    "slug": "cve-2026-3414-enables-control-of-cefaly-connected-3016407d",
+    "title": "CVE-2026-3414 Enables Control of CEFALY Connected Devices",
+    "summary": "A flaw in CEFALY Connected’s Bluetooth pairing lets attackers hijack active connections or impersonate devices in healthcare settings. The CVE-2026-3414 vulnerability uses a static six-digit PIN that never changes, scoring CVSS 8.1 and enabling remote takeover. Vendors should apply the latest firmware patch and enforce dynamic PINs or additional authentication to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-3414"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-3414-enables-control-of-cefaly-connected",
+      "article-3016407d",
+      "3016407d",
+      "cve-2026-3414-enables-control-of-cefaly-connected-419243",
+      "cve-2026-3414-enables-control-of-cefaly-connected-devices"
+    ]
+  },
+  {
+    "slug": "siemens-assesses-java4shell-impact-on-industrial-e-b70e8728",
+    "title": "Siemens Assesses Java4Shell Impact on Industrial Edge",
+    "summary": "Siemens is assessing CVE-2026-114938, tracked as Java4Shell, across Industrial Edge Management Pro and Virtual deployments. Exposure requires an affected JVM, x86-64 AVX-512 VBMI hardware, untrusted Base64 input reaching decoder methods, and a JIT-compiled decoder path. Siemens released updated product versions and recommends that administrators upgrade affected Industrial Edge installations to the latest available releases.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-assesses-java4shell-impact-on-industrial-e",
+      "article-b70e8728",
+      "b70e8728",
+      "siemens-assesses-java4shell-impact-on-industrial-e-419243",
+      "siemens-assesses-java4shell-impact-on-industrial-edge"
+    ]
+  },
+  {
+    "slug": "schneider-electric-investigates-java4shell-in-java-13e2506a",
+    "title": "Schneider Electric Investigates Java4Shell in Java Products",
+    "summary": "Schneider Electric is investigating CVE-2026-114938, known as Java4Shell, affecting Oracle Java SE and OpenJDK distributions used in its products. The flaw could let an unauthenticated network attacker take over affected Java components if remediations or mitigations are not applied. Schneider Electric is updating its advisory as impact assessments progress and urges customers to apply the prescribed remediations or mitigations.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "schneider-electric-investigates-java4shell-in-java",
+      "article-13e2506a",
+      "13e2506a",
+      "schneider-electric-investigates-java4shell-in-java-419243",
+      "schneider-electric-investigates-java4shell-in-java-products"
     ]
   },
   {
@@ -9216,346 +9570,6 @@ export const news: NewsBrief[] = [
       "40b52e4d",
       "wiz-releases-tooling-for-post-quantum-cryptography-69c76e",
       "wiz-releases-tooling-for-post-quantum-cryptography-migration"
-    ]
-  },
-  {
-    "slug": "linux-kernel-flaw-enables-firewall-rule-bypass-via-5e5743ea",
-    "title": "Linux Kernel Flaw Enables Firewall Rule Bypass via IPv6",
-    "summary": "A 21-year-old Linux kernel flaw lets remote attackers bypass firewall rules via crafted IPv6 packets. The flaw exploits kernel IPv6 packet handling, enabling unauthenticated attackers to circumvent network filtering, though no public exploit exists. Linux distributions have issued kernel updates; administrators should apply the latest patches or upgrade to supported kernels.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-    "publishedAt": "2026-12-03T19:21:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-flaw-enables-firewall-rule-bypass-via",
-      "article-5e5743ea",
-      "5e5743ea",
-      "linux-kernel-flaw-enables-firewall-rule-bypass-via-55ad88",
-      "linux-kernel-flaw-enables-firewall-rule-bypass-via-ipv6"
-    ]
-  },
-  {
-    "slug": "agentic-defense-practical-guardrails-and-deception-d22f3140",
-    "title": "Agentic Defense: Practical Guardrails and Deception Tactics",
-    "summary": "Cisco Talos authors Hazel and Nick Biasini illustrate how to apply agentic defense principles to strengthen security posture. They identify practical guardrails and deception tactics that can be integrated into existing workflows to reduce attack surface and improve detection. Security teams should adopt these strategies as part of a layered defense, ensuring continuous monitoring and user education.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/the-good-chocolate/",
-    "publishedAt": "2026-12-03T19:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "agentic-defense-practical-guardrails-and-deception",
-      "article-d22f3140",
-      "d22f3140",
-      "agentic-defense-practical-guardrails-and-deception-4de483",
-      "agentic-defense-practical-guardrails-and-deception-tactics"
-    ]
-  },
-  {
-    "slug": "mitel-micollab-vulnerability-exploited-in-wild-bef92e13",
-    "title": "Mitel MiCollab Vulnerability Exploited in Wild",
-    "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance are vulnerable to exploitation in the wild. The flaw permits remote attackers to gain unauthorized access or execute code on affected systems, potentially compromising communications. Mitel released advisory MISA-2026-0015; administrators should apply the latest patches or upgrade to versions 10.3.0.19 and R2.1.0.10-3.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
-    "publishedAt": "2026-12-03T18:43:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mitel-micollab-vulnerability-exploited-in-wild",
-      "article-bef92e13",
-      "bef92e13",
-      "mitel-micollab-vulnerability-exploited-in-wild-69662a"
-    ]
-  },
-  {
-    "slug": "qks-names-arctic-wolf-leader-in-ai-soc-automation-c6951519",
-    "title": "QKS Names Arctic Wolf Leader in AI SOC Automation",
-    "summary": "QKS Group named Arctic Wolf a leader in its Q4 2026 QKS SPARK Matrix for AI SOC Automation, citing advanced security orchestration. The review assessed AI-driven threat detection, incident response automation, and integration with existing SOCs, ranking Arctic Wolf among top performers. Teams can use Arctic Wolf’s platform to accelerate SOC workflows and cut manual investigation time.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/video/why-qks-group-named-arctic-wolf-a-leader-in-ai-soc-automation/",
-    "publishedAt": "2026-12-03T18:36:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "qks-names-arctic-wolf-leader-in-ai-soc-automation",
-      "article-c6951519",
-      "c6951519",
-      "qks-names-arctic-wolf-leader-in-ai-soc-automation-ea627e"
-    ]
-  },
-  {
-    "slug": "21-year-old-linux-kernel-flaw-cve-2026-139281-enab-92dcd0de",
-    "title": "21-Year-Old Linux Kernel Flaw (CVE-2026-139281) Enables Firewall Bypass Without Credentials",
-    "summary": "A 21-year-old Linux kernel flaw (CVE-2026-139281) allows remote attackers to bypass stateful firewall rules without authentication. The vulnerability exploits Netfilter connection tracking, enabling crafted IPv6 packets to reach otherwise blocked services. Red Hat rated it Critical (CVSS 9.1); administrators should apply the kernel patch immediately and disable legacy firewall modules as a temporary fix.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-    "publishedAt": "2026-12-03T18:23:43.000Z",
-    "cves": [
-      "CVE-2026-139281"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/21-year-old-linux-kernel-flaw/"
-      }
-    ],
-    "aliases": [
-      "21-year-old-linux-kernel-flaw-cve-2026-139281-enab",
-      "article-92dcd0de",
-      "92dcd0de",
-      "21-year-old-linux-kernel-flaw-cve-2026-139281-enab-394d7c",
-      "21-year-old-linux-kernel-flaw-cve-2026-139281-enables-firewa"
-    ]
-  },
-  {
-    "slug": "broken-ledger-60-scrambaiters-join-tampa-cybercrim-26d0d59c",
-    "title": "Broken Ledger: 60+ Scrambaiters Join Tampa Cybercrime Operation",
-    "summary": "Operation Broken Ledger gathered over 60 scrambaiters, hackers, and law enforcement in Tampa for a week to investigate cybercrime networks. Huntress documented lessons learned from coordinating with participants and law enforcement to disrupt cybercriminal activity. The operation demonstrates collaborative efforts between security firms and authorities, highlighting the importance of shared intelligence in combating cybercrime.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/operation-broken-ledger",
-    "publishedAt": "2026-12-03T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "broken-ledger-60-scrambaiters-join-tampa-cybercrim",
-      "article-26d0d59c",
-      "26d0d59c",
-      "broken-ledger-60-scrambaiters-join-tampa-cybercrim-312334",
-      "broken-ledger-60-scrambaiters-join-tampa-cybercrime-operatio"
-    ]
-  },
-  {
-    "slug": "android-17-patch-fixes-no-interaction-flaws-742757f0",
-    "title": "Android 17 Patch Fixes No-Interaction Flaws",
-    "summary": "Google issued an Android 17 update that fixes three serious flaws enabling code execution without user interaction on affected devices. The vulnerabilities could be triggered remotely via crafted media or network traffic, allowing attackers to elevate privileges on unpatched phones. Security teams should apply the update promptly and verify device compliance to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction",
-    "publishedAt": "2026-12-03T17:51:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-17-patch-fixes-no-interaction-flaws",
-      "article-742757f0",
-      "742757f0",
-      "android-17-patch-fixes-no-interaction-flaws-15580f"
-    ]
-  },
-  {
-    "slug": "zero-trust-verify-every-access-request-continuousl-f2458508",
-    "title": "Zero Trust: Verify Every Access Request Continuously",
-    "summary": "Zero Trust denies implicit trust to users, devices, or applications, requiring verification for every access request. It enforces identity, device health, and contextual checks before granting access, limiting privileges to the minimum necessary and re-evaluating continuously during sessions. Adopting Zero Trust requires micro-segmentation, least-privilege policies, and continuous monitoring to detect and contain lateral movement.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/glossary-uk/what-is-zero-trust/",
-    "publishedAt": "2026-12-03T17:48:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zero-trust-verify-every-access-request-continuousl",
-      "article-f2458508",
-      "f2458508",
-      "zero-trust-verify-every-access-request-continuousl-61825b",
-      "zero-trust-verify-every-access-request-continuously"
-    ]
-  },
-  {
-    "slug": "ai-driven-attacks-target-over-100-firms-463ee571",
-    "title": "AI-Driven Attacks Target Over 100 Firms",
-    "summary": "ThreatsDay reports that attackers are using AI to harvest stolen credentials and conceal malicious code in unlikely locations. The article highlights 100+ firms impacted, a GPU root exploit, and incidents where security checks were weaponized as bait. Defenders should monitor credential reuse, inspect hidden code paths, and treat security tooling as potential attack vectors.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-    "publishedAt": "2026-12-03T17:45:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-driven-attacks-target-over-100-firms",
-      "article-463ee571",
-      "463ee571",
-      "ai-driven-attacks-target-over-100-firms-337144"
-    ]
-  },
-  {
-    "slug": "port-of-rotterdam-investigates-employee-data-theft-46e8121f",
-    "title": "Port of Rotterdam Investigates Employee Data Theft",
-    "summary": "A cyberattack on the Port of Rotterdam exposed personal data of its employees. Attackers accessed internal systems, compromising employee records such as names, contact details, and employment information, with no financial data disclosed. The port is investigating, has notified affected staff, and is tightening access controls and monitoring for further intrusion.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/rotterdam-port-cyberattack-data",
-    "publishedAt": "2026-12-03T17:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "port-of-rotterdam-investigates-employee-data-theft",
-      "article-46e8121f",
-      "46e8121f",
-      "port-of-rotterdam-investigates-employee-data-theft-7854f1"
-    ]
-  },
-  {
-    "slug": "codesys-flaw-enables-passwordless-remote-code-exec-74881474",
-    "title": "CODESYS Flaw Enables Passwordless Remote Code Execution",
-    "summary": "A critical flaw in CODESYS Control allows attackers to execute code on PLCs without authentication. The vulnerability requires only network access to the controller’s online services, enabling remote exploitation without user action. Affected products have fixed versions; operators should apply vendor patches or disable online services to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-    "publishedAt": "2026-12-03T17:43:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "codesys-flaw-enables-passwordless-remote-code-exec",
-      "article-74881474",
-      "74881474",
-      "codesys-flaw-enables-passwordless-remote-code-exec-7351f8",
-      "codesys-flaw-enables-passwordless-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "gta-vi-port-developer-arrested-over-claude-ai-expl-25ba5b2e",
-    "title": "GTA VI Port Developer Arrested Over Claude AI Exploit",
-    "summary": "A GTA VI PC port developer was arrested after claiming a Claude AI flaw that allegedly granted unlimited access to Claude Opus 5.5. The developer, known as Orkan, said the vulnerability allowed unrestricted use of the AI service, but no independent verification has surfaced. The arrest highlights the importance of verifying AI security claims before public release.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested/",
-    "publishedAt": "2026-12-03T17:27:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gta-vi-port-developer-arrested-over-claude-ai-expl",
-      "article-25ba5b2e",
-      "25ba5b2e",
-      "gta-vi-port-developer-arrested-over-claude-ai-expl-6c6c1a",
-      "gta-vi-port-developer-arrested-over-claude-ai-exploit"
-    ]
-  },
-  {
-    "slug": "pypi-packages-exploit-dependencies-to-hide-malware-2b3c942a",
-    "title": "PyPI Packages Exploit Dependencies to Hide Malware",
-    "summary": "An evolving campaign targeting the Python Package Index uses a technique called DevGating to unlock malware payloads with victim dependencies. The attackers have released eight malicious packages across four waves since September 25, 2026, iterating evasion tactics to bypass detection. Security teams should verify package integrity, employ dependency scanning, and monitor for anomalous imports to mitigate this threat.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-    "publishedAt": "2026-12-03T17:24:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pypi-packages-exploit-dependencies-to-hide-malware",
-      "article-2b3c942a",
-      "2b3c942a",
-      "pypi-packages-exploit-dependencies-to-hide-malware-690b86"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-perl-text-csv-xs-security-update-a6b44fa6",
-    "title": "Red Hat Issues Perl-Text-CSV_XS Security Update",
-    "summary": "A flaw in perl-Text-CSV_XS on Red Hat Enterprise Linux 10 has been identified, prompting a vendor-issued security update. Red Hat rates the issue as Important, with a CVSS base score indicating high risk, though no public exploit is known. Apply the latest perl-Text-CSV_XS update via RHEL10 channels to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107908",
-    "publishedAt": "2026-12-03T17:23:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-perl-text-csv-xs-security-update",
-      "article-a6b44fa6",
-      "a6b44fa6",
-      "red-hat-issues-perl-text-csv-xs-security-update-2ee3be"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-postgresql-odbc-security-update-6b4f90b1",
-    "title": "Red Hat Issues PostgreSQL-ODBC Security Update",
-    "summary": "A vulnerability in the postgresql-odbc driver on Red Hat Enterprise Linux 10 has been discovered, leading to a vendor-issued security patch. Red Hat classifies the flaw as Important, assigning a CVSS base score that signals significant exploitation potential, though no active exploit has been reported. Install the latest postgresql-odbc update through RHEL10 update channels to resolve the issue.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107915",
-    "publishedAt": "2026-12-03T17:21:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-postgresql-odbc-security-update",
-      "article-6b4f90b1",
-      "6b4f90b1",
-      "red-hat-issues-postgresql-odbc-security-update-2ee3be"
-    ]
-  },
-  {
-    "slug": "zero-trust-security-model-explained-78bf9c38",
-    "title": "Zero Trust Security Model Explained",
-    "summary": "Zero Trust is a cybersecurity approach that denies implicit trust to users, devices, or applications. It requires continuous verification of identity, device health, and context for each access request, limiting permissions to the minimum necessary and re-evaluating throughout sessions. Organizations should adopt Zero Trust principles by implementing identity-centric access controls, continuous monitoring, and least-privilege enforcement to reduce attack surface.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/glossary/zero-trust/",
-    "publishedAt": "2026-12-03T17:20:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zero-trust-security-model-explained",
-      "article-78bf9c38",
-      "78bf9c38",
-      "zero-trust-security-model-explained-596adb"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107906-important-perl-http-date-security-78dcaca5",
-    "title": "RHSA-2026:107906: Important: perl-HTTP-Date security update",
-    "summary": "An update for perl-HTTP-Date is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107906",
-    "publishedAt": "2026-12-03T17:18:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107906-important-perl-http-date-security",
-      "article-78dcaca5",
-      "78dcaca5",
-      "rhsa-2026-107906-important-perl-http-date-security-2ee3be",
-      "rhsa-2026-107906-important-perl-http-date-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107907-important-perl-http-date-security-03eb7109",
-    "title": "RHSA-2026:107907: Important: perl-HTTP-Date security update",
-    "summary": "An update for perl-HTTP-Date is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107907",
-    "publishedAt": "2026-12-03T17:16:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107907-important-perl-http-date-security",
-      "article-03eb7109",
-      "03eb7109",
-      "rhsa-2026-107907-important-perl-http-date-security-2ee3be",
-      "rhsa-2026-107907-important-perl-http-date-security-update"
     ]
   }
 ];

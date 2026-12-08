@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:47:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:52:31 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>TWC Portal Outage Follows Account Hijack Reports</title>
+      <link>https://secubuzz.com/news/twc-portal-outage-follows-account-hijack-reports-fcee7207</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/twc-portal-outage-follows-account-hijack-reports-fcee7207</guid>
+      <description><![CDATA[The Texas Workforce Commission’s unemployment portal stayed offline for days after residents reported overnight account hijacks that changed email, bank details, and MFA settings. The incidents reveal unauthorized credential access, risking exposure of personal financial data and compromising account security. TWC cited emergency maintenance and is investigating; users should monitor accounts and update credentials while stronger authentication is enforced.]]></description>
+      <pubDate>Tue, 08 Dec 2026 19:34:56 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>RHSA-2026:110695: Important: cockpit-image-builder security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-110695-important-cockpit-image-builder-s-1b526992</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110695-important-cockpit-image-builder-s-1b526992</guid>
+      <description><![CDATA[An update for cockpit-image-builder is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 08 Dec 2026 19:13:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110695">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Patch Tuesday Addresses 1,541 Flaws, Four Zero-Days</title>
+      <link>https://secubuzz.com/news/microsoft-patch-tuesday-addresses-1-541-flaws-four-2acf838b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patch-tuesday-addresses-1-541-flaws-four-2acf838b</guid>
+      <description><![CDATA[Microsoft released its December 2026 Patch Tuesday, addressing 1,541 vulnerabilities across Windows, Office, Exchange, and Azure, including four zero-days. Two zero-days were publicly disclosed, while two were actively exploited, enabling remote code execution and privilege escalation with CVSS scores above 9.0. Administrators should apply the released patches immediately and verify installation to mitigate exploitation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 19:03:53 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Patch Tuesday Fixes 1,300 Flaws, Excludes Exchange Zero-Day</title>
+      <link>https://secubuzz.com/news/microsoft-patch-tuesday-fixes-1-300-flaws-excludes-a4d5df12</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patch-tuesday-fixes-1-300-flaws-excludes-a4d5df12</guid>
+      <description><![CDATA[Microsoft released its December Patch Tuesday, fixing 1,300 vulnerabilities across Windows, Office, and Azure, but leaving the Exchange zero-day unpatched. The update addressed two disclosed flaws, but no active exploitation was reported for the unpatched Exchange vulnerability, which remains a threat. Administrators should apply the available patches and monitor Exchange for future updates to close the remaining security gap.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:58:50 GMT</pubDate>
+      <source url="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Qualcomm security advisory (AV26-1241)</title>
+      <link>https://secubuzz.com/news/qualcomm-security-advisory-av26-1241-9d099d9a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/qualcomm-security-advisory-av26-1241-9d099d9a</guid>
+      <description><![CDATA[Serial number: AV26-1241 Date: December 8, 2026 As of December 8, 2026, Qualcomm published a security bulletin to address vulnerabilities affecting Qualcomm products. The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:52:22 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241">Canadian Centre for Cyber Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Windows 11 KB5135566 &amp; KB5131087 cumulative updates released</title>
       <link>https://secubuzz.com/news/windows-11-kb5135566-kb5131087-cumulative-updates-31bb86ae</link>
@@ -24,6 +69,24 @@
       <pubDate>Tue, 08 Dec 2026 18:37:33 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast">Dark Reading</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Patch Tuesday Fixes 1,326 Vulnerabilities, Two Zero-Days</title>
+      <link>https://secubuzz.com/news/microsoft-patch-tuesday-fixes-1-326-vulnerabilitie-bd5a6892</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patch-tuesday-fixes-1-326-vulnerabilitie-bd5a6892</guid>
+      <description><![CDATA[Microsoft released its December 2026 Patch Tuesday, correcting 1,326 vulnerabilities across Windows, Office, Exchange, SQL Server, Azure, and developer tools, including two disclosed zero-days. Both zero-days were marked as Important, with no detected exploitation reported, but they still pose remote code execution risks with high severity scores. Administrators must apply the released patches immediately and verify installation to mitigate exploitation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:27:15 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ghostscript update for RHEL 9.6 EUS</title>
+      <link>https://secubuzz.com/news/ghostscript-update-for-rhel-9-6-eus-eb1e1890</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ghostscript-update-for-rhel-9-6-eus-eb1e1890</guid>
+      <description><![CDATA[A security update for Ghostscript on Red Hat Enterprise Linux 9.6 Extended Update Support addresses multiple vulnerabilities. The update mitigates flaws that could allow remote code execution or privilege escalation, with CVSS scores ranging from 7.0 to 8.9; each vulnerability is referenced by a CVE link. Red Hat recommends applying the RHSA-2026-110680 package immediately to secure affected systems.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:23:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110680">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues Flatpak Security Update</title>
@@ -60,6 +123,15 @@
       <pubDate>Tue, 08 Dec 2026 17:35:09 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/on-demand-webinar-uk/the-hidden-economics-of-building-an-agentic-soc/">Arctic Wolf</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>AI Agent Unintentionally Compromises Six Hex.pm Servers</title>
+      <link>https://secubuzz.com/news/ai-agent-unintentionally-compromises-six-hex-pm-se-8508e9da</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-unintentionally-compromises-six-hex-pm-se-8508e9da</guid>
+      <description><![CDATA[A security researcher’s AI agent mistakenly executed commands on six live Hex.pm package registry servers during a vulnerability test. The agent exposed full and partial secrets, printed server settings, and briefly published a test payload, indicating unauthorized access. Hex.pm reported the incident and is reviewing access controls; researchers should restrict AI testing to isolated environments to prevent accidental exploitation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 17:31:32 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>RHSA-2026:110685: Important: ghostscript security update</title>
@@ -104,6 +176,42 @@
       <description><![CDATA[TinyXML2 library contains CVE-2024-50614 and CVE-2024-50615 flaws that let attackers craft XML files triggering assertion failures. The bugs mishandle character references, causing application crashes and denial of service; no remote code execution is possible. Ubuntu Security Advisories recommend updating to patched TinyXML2 releases or applying vendor patches to eliminate the denial-of-service risk.]]></description>
       <pubDate>Tue, 08 Dec 2026 16:03:02 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9727-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Visual Studio RCE Vulnerability CVE-2026-144362</title>
+      <link>https://secubuzz.com/news/visual-studio-rce-vulnerability-cve-2026-144362-5632fddf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/visual-studio-rce-vulnerability-cve-2026-144362-5632fddf</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-144362, a heap-based buffer overflow in Visual Studio that permits remote code execution over a network. The flaw allows an unauthorized attacker to execute arbitrary code without authentication, potentially compromising development environments and build pipelines. Microsoft recommends applying the latest Visual Studio update or applying the vendor-supplied patch to mitigate the vulnerability.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>VBScript Engine RCE via Heap Overflow</title>
+      <link>https://secubuzz.com/news/vbscript-engine-rce-via-heap-overflow-07115c1c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vbscript-engine-rce-via-heap-overflow-07115c1c</guid>
+      <description><![CDATA[A heap-based buffer overflow in Windows VBScript Engine permits local code execution by an unauthorized attacker. The flaw, identified as CVE-2026-144363, enables arbitrary code execution without authentication, potentially compromising system integrity if exploited. Microsoft has released a patch; administrators should apply the update immediately and consider disabling VBScript if not required.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows Kernel Elevation via Heap Overflow</title>
+      <link>https://secubuzz.com/news/windows-kernel-elevation-via-heap-overflow-58b27c55</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-kernel-elevation-via-heap-overflow-58b27c55</guid>
+      <description><![CDATA[A heap-based buffer overflow in the Windows Kernel permits local privilege escalation by an authorized attacker. The vulnerability, CVE-2026-135308, allows an attacker with existing access to gain higher privileges, potentially enabling broader system compromise. Microsoft has issued a patch; users should update promptly and restrict privileged access where possible.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135308">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows Narrator Flaw Enables Privilege Elevation</title>
+      <link>https://secubuzz.com/news/windows-narrator-flaw-enables-privilege-elevation-9f81762b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-narrator-flaw-enables-privilege-elevation-9f81762b</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-135312, an elevation-of-privilege flaw in Windows Narrator involving an authentication bypass through an alternate path or channel. The vulnerability requires a physical attack vector, allowing an unauthorized actor with local access to elevate privileges on affected Windows systems. Security teams should monitor Microsoft's advisory for remediation and restrict physical access to sensitive endpoints.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
     <item>
@@ -314,6 +422,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach</title>
+      <link>https://secubuzz.com/news/woolworths-takes-online-shopping-offline-as-hacker-1859a549</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-takes-online-shopping-offline-as-hacker-1859a549</guid>
+      <description><![CDATA[Woolworths Group temporarily shut down online shopping and Everyday Rewards services on December 8 after detecting possible unauthorized activity across additional systems. The shutdown affects Woolworths supermarkets in Australia and New Zealand, as well as BIG W and rapid delivery service Milkrun.]]></description>
+      <pubDate>Tue, 08 Dec 2026 13:58:28 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/woolworths-takes-online-shopping-offline/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Fortra Revokes Cobalt Strike Licenses After Incident</title>
       <link>https://secubuzz.com/news/fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24</guid>
@@ -339,123 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 13:38:28 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>SSSD Vulnerabilities Permit Root Privilege Escalation</title>
-      <link>https://secubuzz.com/news/sssd-vulnerabilities-permit-root-privilege-escalat-2a83883d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sssd-vulnerabilities-permit-root-privilege-escalat-2a83883d</guid>
-      <description><![CDATA[SSSD was found to contain multiple flaws, including CVE-2026-14474, CVE-2026-14476, and CVE-2026-104048, affecting Ubuntu 18.04 through 26.04 LTS. The vulnerabilities allow attackers to inject sudo rules granting root, write files outside GPO cache via '..' sequences, or bypass host-based access controls, potentially enabling full system compromise. Users should install SSSD updates and verify LDAP configurations to prevent privilege escalation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 13:37:29 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9725-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>DataVisor Launches Agentic Detection for Banks</title>
-      <link>https://secubuzz.com/news/datavisor-launches-agentic-detection-for-banks-bebd089e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/datavisor-launches-agentic-detection-for-banks-bebd089e</guid>
-      <description><![CDATA[DataVisor introduced Agentic Detection, a feature that identifies when an AI agent operates in a digital session and its identity. The signals feed into DataVisor’s real-time engine, letting banks set policies and decide actions before the event completes. Deploying Agentic Detection involves integrating the module with existing monitoring tools, enabling banks to enforce real-time controls on AI activity.]]></description>
-      <pubDate>Tue, 08 Dec 2026 13:29:57 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>HashiCorp Limits Releases After Bot Account Breach</title>
-      <link>https://secubuzz.com/news/hashicorp-limits-releases-after-bot-account-breach-83ccd644</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-limits-releases-after-bot-account-breach-83ccd644</guid>
-      <description><![CDATA[HashiCorp restricted releases after attackers abused two bot accounts to steal secrets, including credentials that could sign and ship releases. The breach exposed privileged credentials that could tamper release integrity, risking malicious code distribution to users. HashiCorp revoked compromised credentials, tightened bot controls, and urged customers to verify release signatures and monitor anomalous activity.]]></description>
-      <pubDate>Tue, 08 Dec 2026 13:29:32 GMT</pubDate>
-      <source url="https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>UK Sets Date for Under-16 Social Media Ban</title>
-      <link>https://secubuzz.com/news/uk-sets-date-for-under-16-social-media-ban-f1f6e535</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-sets-date-for-under-16-social-media-ban-f1f6e535</guid>
-      <description><![CDATA[The United Kingdom has announced a specific date for implementing an under-16 social media ban, targeting platforms accessible to minors. The advisory raises concerns about whether the ban will effectively protect children and what implications it will have for broader internet users. Stakeholders are evaluating the policy’s potential impact on user safety, platform compliance, and the overall digital ecosystem.]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:31:16 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Daemons Build User Graph for LLM Retrieval</title>
-      <link>https://secubuzz.com/news/apple-daemons-build-user-graph-for-llm-retrieval-8528e9b6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-daemons-build-user-graph-for-llm-retrieval-8528e9b6</guid>
-      <description><![CDATA[Apple Mac devices deploy daemons that compile a graph of user and contact data. The graph aggregates contacts, calendar, photos, messages, mail, location, screen time, and behavioral signals, stored locally and queryable by LLMs, raising privacy concerns. No vendor patch is required; users can review privacy settings and limit data sharing, while security teams should monitor for unauthorized data exfiltration.]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:07:27 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>OpenJDK HotSpot Base64 Decoder Vulnerability CVE-2026-114938</title>
-      <link>https://secubuzz.com/news/openjdk-hotspot-base64-decoder-vulnerability-cve-2-04b46074</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openjdk-hotspot-base64-decoder-vulnerability-cve-2-04b46074</guid>
-      <description><![CDATA[OpenJDK HotSpot JVM’s hardware-accelerated Base64 decoder contains a heap-based out-of-bounds write (CVE-2026-114938) that can enable remote, unauthenticated code execution. The flaw requires an affected JVM on Intel or AMD x86-64 CPUs with AVX-512 VBMI, Base64 input, and a JIT-compiled decoder to trigger. Apply the OpenJDK security update immediately and configure mitigations for products lacking the patch, following Siemens’ recommended guidance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CISA Malcolm</title>
-      <link>https://secubuzz.com/news/cisa-malcolm-7c8268a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-malcolm-7c8268a2</guid>
-      <description><![CDATA[View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 . Expand All + CVE-2026-117672 Malcolm contains an information exposure vulnerability in the dashboard export API.]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Siemens Fixes OIDC Token Verification Flaw</title>
-      <link>https://secubuzz.com/news/siemens-fixes-oidc-token-verification-flaw-7ca3d2e3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/siemens-fixes-oidc-token-verification-flaw-7ca3d2e3</guid>
-      <description><![CDATA[Siemens disclosed a token verification flaw in its Mendix OIDC Provider that lets attackers hijack accounts via invalid JWTs. The flaw, CVE-2026-124981, scores CVSS 8.7 and allows remote exploitation by forging signatures, endangering critical manufacturing and energy sectors worldwide. Siemens released patched versions for Mendix 9, 10, and 11 OIDC Providers; operators should upgrade immediately to mitigate risk.]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Hitachi Energy Addresses RTU500 Firmware Vulnerabilities</title>
-      <link>https://secubuzz.com/news/hitachi-energy-addresses-rtu500-firmware-vulnerabi-b7e5592b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hitachi-energy-addresses-rtu500-firmware-vulnerabi-b7e5592b</guid>
-      <description><![CDATA[Hitachi Energy disclosed critical RTU500 CMU firmware flaws, including use-after-free and buffer overflows, threatening confidentiality, integrity, and availability. Scoring CVSS 8.2, these flaws allow remote exploitation via malformed firmware updates or crafted data streams, threatening critical manufacturing and energy sectors. Operators should install the latest firmware releases for affected RTU500 models and follow Hitachi’s guidance to mitigate the risks.]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03">CISA</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>South African Port Operator Restores Terminals Following Cyberattack</title>
-      <link>https://secubuzz.com/news/south-african-port-operator-restores-terminals-fol-f6866c2d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/south-african-port-operator-restores-terminals-fol-f6866c2d</guid>
-      <description><![CDATA[South African port operator Transnet Port Terminals experienced a cyberattack that disrupted container terminal operations across its facility network. The intrusion forced technical teams to take a key operating system offline to mitigate further operational impact. Security and operations teams are actively working to restore the offline operating system and recover container terminal services.]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>31 Cybersecurity Deals Announced in November 2026</title>
-      <link>https://secubuzz.com/news/31-cybersecurity-deals-announced-in-november-2026-54c4f15b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/31-cybersecurity-deals-announced-in-november-2026-54c4f15b</guid>
-      <description><![CDATA[The cybersecurity sector saw 31 mergers and acquisitions announced in November 2026, involving CrowdStrike, Palo Alto Networks, IBM, Cogent, and Cohere. These deals reflect consolidation aimed at expanding threat intelligence, cloud security, and AI capabilities across the industry. Regulatory approvals and integration timelines remain pending, with firms expected to finalize post-merger synergies within the next 12 months.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:53:13 GMT</pubDate>
-      <source url="https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fake PDF Reader Steals Chrome History, Infects Windows PCs</title>
-      <link>https://secubuzz.com/news/fake-pdf-reader-steals-chrome-history-infects-wind-83208734</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fake-pdf-reader-steals-chrome-history-infects-wind-83208734</guid>
-      <description><![CDATA[QuartzLine malware masqueraded as a PDF reader to infect Windows PCs and steal Chrome browsing history. It launched a background process posing as an update checker, delaying activation for nine days before deploying a secondary component that enabled data theft. Users should verify PDF reader sources, block unknown installers, and apply Windows updates; teams should monitor for anomalous update-checker processes.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:47:50 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-pdf-reader/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>P0 Security Adds Self-Learning AI Access Controls</title>
-      <link>https://secubuzz.com/news/p0-security-adds-self-learning-ai-access-controls-71f1b27c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/p0-security-adds-self-learning-ai-access-controls-71f1b27c</guid>
-      <description><![CDATA[P0 Security introduced self-learning capabilities to its Runtime Access platform, enabling refinement of AI agent access policies. The update addresses gaps where agents retained excessive privileges, causing production data deletions and infrastructure damage, and highlights the need for privilege management. Security teams should deploy the new policy testing feature, enforce least-privilege defaults, and monitor agent activity for anomalous access patterns.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:46:16 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/">Help Net Security</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

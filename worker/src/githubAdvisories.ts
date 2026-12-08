@@ -1,5 +1,140 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-82401",
+    "cveID": "CVE-2026-82401",
+    "slug": "cve-2026-82401",
+    "vendor": "Go",
+    "product": "gogs.io/gogs",
+    "name": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 9.6,
+    "severity": "Critical",
+    "cwe": "CWE-88",
+    "ransomware": false,
+    "description": "The DiffBinary() function in gogs/git-module passes user-controlled branch names to git diff --full-index --binary <base> <head> without --end-of-options. An attacker who pushes a branch named --output=/path/to/target can trigger arbitrary file writes on the server by creating a pull request.",
+    "requiredAction": "Upgrade gogs.io/gogs to version 0.14.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82401"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-84362",
+    "cveID": "CVE-2026-84362",
+    "slug": "cve-2026-84362",
+    "vendor": "Go",
+    "product": "gogs.io/gogs",
+    "name": "Gogs repository API revision argument injection exposes internal details to logs",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-88",
+    "ransomware": false,
+    "description": "Multiple Gogs API endpoints pass user-controlled input to git rev-parse without the --end-of-options separator. An authenticated user can inject git CLI options like --absolute-git-dir through parameters meant for commit SHAs or branch references, leaking the server's full filesystem path to the repository and other internal configuration details to the server-side error logs.",
+    "requiredAction": "Upgrade gogs.io/gogs to version 0.14.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mxrh-2rxr-6mqc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84362"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-86006",
+    "cveID": "CVE-2026-86006",
+    "slug": "cve-2026-86006",
+    "vendor": "Java (Maven)",
+    "product": "com.ctrip.framework.apollo:apollo",
+    "name": "Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-306",
+    "ransomware": false,
+    "description": "Apollo ConfigService's deprecated v1 notification endpoint is mapped at bare /notifications, but the ClientAuthenticationFilter (which enforces AccessKey signatures) is registered for only /configs/, /configfiles/, /notifications/v2, and /notifications/v2/*.",
+    "requiredAction": "Upgrade com.ctrip.framework.apollo:apollo to version 3.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hc48-gfrw-vp96"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86006"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102644",
+    "cveID": "CVE-2026-102644",
+    "slug": "cve-2026-102644",
+    "vendor": "Go",
+    "product": "portainer · portainer",
+    "name": "Portainer: Authorization Bypass in Docker Dashboard Endpoint",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "Portainer's Docker dashboard endpoint returns aggregate statistics for a Docker environment. The route that serves it, /api/docker/{id}/dashboard, was registered without the environment-level access check that Portainer's access control model relies on, so any authenticated user — including one with no assigned access to the target environment — can retrieve its dashboard metadata.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xgxf-49p8-rqqp"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102644"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-104193",
+    "cveID": "CVE-2026-104193",
+    "slug": "cve-2026-104193",
+    "vendor": "Go",
+    "product": "terragrunt · gruntwork-io",
+    "name": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-88",
+    "ransomware": false,
+    "description": "Terragrunt's Content Addressable Storage (CAS) path for Git sources took the ?ref= value from a module source URL and passed it to git fetch as a positional argument without first ending Git's option parsing.",
+    "requiredAction": "Upgrade terragrunt · gruntwork-io to version 1.1.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mgh6-c957-m897"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104193"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-77576",
     "cveID": "CVE-2026-77576",
     "slug": "cve-2026-77576",
@@ -1162,141 +1297,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144338"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144334",
-    "cveID": "CVE-2026-144334",
-    "slug": "cve-2026-144334",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Planted Windows path prevents private soft-lock recovery",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 4.7,
-    "severity": "Medium",
-    "cwe": "CWE-427",
-    "ransomware": false,
-    "description": "On Windows, a local account allowed to create drive-root directories can influence the owner identity recorded by SoftFileLock and MarkerSoftFileLock, including for locks in a private directory. If the holder dies, later processes can mistake the dead owner's marker for a remote hold and leave the lock unavailable. Confirmed affected: = 4.2.12. Upgrade to 4.3.0.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144334"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144341",
-    "cveID": "CVE-2026-144341",
-    "slug": "cve-2026-144341",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Readable database oplock delays async cancellation on Windows",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-834",
-    "ransomware": false,
-    "description": "On Windows, another local account with read access to a SQLite lock database can delay cancellation of an AsyncReadWriteLock acquisition. The task and application shutdown can wait past the task deadline, up to the lock's own timeout. Older databases and deliberately shared databases may grant the necessary access. Confirmed affected: = 4.2.12. Upgrade to 4.3.0.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144341"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144382",
-    "cveID": "CVE-2026-144382",
-    "slug": "cve-2026-144382",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Linux overflow UID can admit attacker-owned lock trees",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.6,
-    "severity": "Low",
-    "cwe": "CWE-283",
-    "ransomware": false,
-    "description": "A Linux user namespace can report the same overflow UID for unrelated host accounts. When the namespace shares a sticky lock directory with the host, SoftReadWriteLock can accept another account's protocol tree as trusted and admit a reader while a writer holds the lock. The confirmed affected version is 4.2.12. Upgrade to filelock 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144382"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144381",
-    "cveID": "CVE-2026-144381",
-    "slug": "cve-2026-144381",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Strict soft lock can chmod unrelated directory",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.6,
-    "severity": "Low",
-    "cwe": "CWE-732",
-    "ransomware": false,
-    "description": "In a group-writable directory without the sticky bit, StrictSoftFileLock can mistake an unrelated directory owned by the locking account for its coordination directory. It can change that directory's permissions and create a claims directory inside it, disrupting access for other users. The confirmed affected version is 4.2.12. Upgrade to filelock 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144381"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144353",
-    "cveID": "CVE-2026-144353",
-    "slug": "cve-2026-144353",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.3,
-    "severity": "Low",
-    "cwe": "CWE-73",
-    "ransomware": false,
-    "description": "A ReadWriteLock database can retain an untrusted SQLite journal after its directory changes from shared to private. Opening the database can delete an unrelated file that the locking account has permission to read and remove. Changing directory permissions does not remove existing journals. The confirmed affected version is 4.2.12. Upgrade to filelock 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144353"
       }
     ],
     "source": "GITHUB"
