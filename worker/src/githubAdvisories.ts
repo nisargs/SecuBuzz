@@ -1,5 +1,59 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-110781",
+    "cveID": "CVE-2026-110781",
+    "slug": "cve-2026-110781",
+    "vendor": "Pip",
+    "product": "esphome",
+    "name": "ESPHome: XSS via malformed SSID in the captive portal",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.8,
+    "severity": "High",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "The captive portal lists nearby WiFi networks. The name of each network came straight from over the air beacon frames and was written into the page as HTML with no encoding, so anyone within WiFi range can broadcast a network whose name is a fragment of HTML and have it run as JavaScript in the browser of whoever opens the portal.",
+    "requiredAction": "Upgrade esphome to version 2026.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110781"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-137007",
+    "cveID": "CVE-2026-137007",
+    "slug": "cve-2026-137007",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "The move_plugin admin endpoint copies an arbitrary plugin's content into a placeholder the requester controls, without checking the requester's permission on the placeholder the plugin is copied from. Any staff user can read the content of any plugin in the installation, including pages, sites and clipboards they have no access to.",
+    "requiredAction": "Upgrade django-cms to version 5.0.10 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137007"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-82401",
     "cveID": "CVE-2026-82401",
     "slug": "cve-2026-82401",
@@ -1243,60 +1297,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145370"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144342",
-    "cveID": "CVE-2026-144342",
-    "slug": "cve-2026-144342",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Read-only local account can stall strict lock acquisition on Windows",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "On Windows, a local account with read access to a shared strict-lock claims directory can delay a later StrictSoftFileLock acquisition beyond its timeout. This requires an aged private record left by an interrupted acquisition. The observed effect was a delayed acquisition. Confirmed affected: = 4.2.12. Upgrade to 4.3.0. Windows acquisitions now validate private records and leave them in place.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144342"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144338",
-    "cveID": "CVE-2026-144338",
-    "slug": "cve-2026-144338",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Shared-directory entries delay read-write locks beyond timeout",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.3,
-    "severity": "Low",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "On POSIX, another account with write access to the parent directory of a SQLite lock database can make ReadWriteLock initialization and acquisition run past their requested timeout, even when the lock is free. AsyncReadWriteLock constructs the same backend on the event-loop thread, so a slow initialization can also delay other tasks. Confirmed affected: = 4.2.12. Upgrade to 4.3.0.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144338"
       }
     ],
     "source": "GITHUB"

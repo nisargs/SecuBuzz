@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:52:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:46:38 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft Releases December 2026 Vulnerability Rollup</title>
+      <link>https://secubuzz.com/news/microsoft-releases-december-2026-vulnerability-rol-9ad2faab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-releases-december-2026-vulnerability-rol-9ad2faab</guid>
+      <description><![CDATA[Microsoft disclosed a December 2026 vulnerability rollup affecting .NET, Azure services, Microsoft 365, and Office products across multiple platforms. The advisory lists multiple unspecified flaws that could enable unauthorized access or data disclosure if exploited. Microsoft urges users to apply the released patches for each affected component promptly, as soon as available.]]></description>
+      <pubDate>Tue, 08 Dec 2026 19:58:54 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>TWC Portal Outage Follows Account Hijack Reports</title>
       <link>https://secubuzz.com/news/twc-portal-outage-follows-account-hijack-reports-fcee7207</link>
@@ -26,6 +35,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Ivanti Issues CVE-2026-141275, CVE-2026-142393 Advisory</title>
+      <link>https://secubuzz.com/news/ivanti-issues-cve-2026-141275-cve-2026-142393-advi-312adce1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-issues-cve-2026-141275-cve-2026-142393-advi-312adce1</guid>
+      <description><![CDATA[Ivanti released a security advisory for its IT Service Management and Virtual Traffic Manager products, citing CVE-2026-141275 and CVE-2026-142393. The CVEs involve unspecified vulnerabilities that could allow attackers to gain unauthorized access or disrupt service functionality if exploited. Ivanti recommends applying the available security patches for the affected versions as soon as they are released, following the advisory guidance.]]></description>
+      <pubDate>Tue, 08 Dec 2026 19:06:37 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Cloudflare Expands Site Discovery Capabilities Across Network</title>
+      <link>https://secubuzz.com/news/cloudflare-expands-site-discovery-capabilities-acr-a08499fb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-expands-site-discovery-capabilities-acr-a08499fb</guid>
+      <description><![CDATA[Cloudflare announced the expansion of its site discovery initiative to cover all web properties on its network. The initial pilot successfully indexed hundreds of millions of new pages using only one percent of network capacity. The deployment brings automated web content discovery capabilities to all administrators managing sites on the platform.]]></description>
+      <pubDate>Tue, 08 Dec 2026 19:06:08 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/ai-discovery/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Microsoft Patch Tuesday Addresses 1,541 Flaws, Four Zero-Days</title>
       <link>https://secubuzz.com/news/microsoft-patch-tuesday-addresses-1-541-flaws-four-2acf838b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patch-tuesday-addresses-1-541-flaws-four-2acf838b</guid>
@@ -42,6 +69,15 @@
       <pubDate>Tue, 08 Dec 2026 18:58:50 GMT</pubDate>
       <source url="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/">SecurityWeek</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>LawfulRAT: Rust-Based macOS Malware Uses Virtual Display</title>
+      <link>https://secubuzz.com/news/lawfulrat-rust-based-macos-malware-uses-virtual-di-3762ecda</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lawfulrat-rust-based-macos-malware-uses-virtual-di-3762ecda</guid>
+      <description><![CDATA[A new Rust-based macOS malware, LawfulRAT, disguises itself as system components to hide remote access capabilities. The malware allows operators to control infected machines and manipulate installed browsers, enabling stealthy data exfiltration and remote manipulation. Security teams should monitor for anomalous display processes, apply macOS updates, and employ endpoint detection tools to detect and block LawfulRAT activity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:55:03 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/">BleepingComputer</source>
+      <category>General</category>
     </item>
     <item>
       <title>Qualcomm security advisory (AV26-1241)</title>
@@ -89,6 +125,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>sudo-rs File Existence Disclosure Vulnerability</title>
+      <link>https://secubuzz.com/news/sudo-rs-file-existence-disclosure-vulnerability-16b7839d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sudo-rs-file-existence-disclosure-vulnerability-16b7839d</guid>
+      <description><![CDATA[sudo-rs fails to verify file existence before authorizing su --shell, potentially exposing directory contents. A local attacker could use this flaw to determine whether protected files exist, causing information disclosure without elevated privileges. Apply the latest sudo-rs patch or upgrade to a corrected version to eliminate the disclosure risk in the system.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:22:08 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9731-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Issues Flatpak Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-flatpak-security-update-7c231d16</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-flatpak-security-update-7c231d16</guid>
@@ -105,6 +150,15 @@
       <pubDate>Tue, 08 Dec 2026 18:08:00 GMT</pubDate>
       <source url="https://therecord.media/australia-post-hacked-employee-customer-data-breached">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>USN-9728-1: D-Bus vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9728-1-d-bus-vulnerabilities-6422fb8f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9728-1-d-bus-vulnerabilities-6422fb8f</guid>
+      <description><![CDATA[When a privileged monitoring client was attached, a local attacker could possibly use this issue to cause dbus-daemon to crash, resulting in a denial of service. (CVE-2026-120749) It was discovered that D-Bus incorrectly handled authentication for nonce-tcp transport connections. A local attacker could possibly use this issue to forge replies and perform privilege escalation. (CVE-2026-143951) It was discovered that D-Bus incorrectly validated reply messages.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:03:40 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9728-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Issues Ghostscript Security Update</title>
@@ -161,6 +215,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Campaign Uses Prompt Injection to Steal Git Repositories</title>
+      <link>https://secubuzz.com/news/campaign-uses-prompt-injection-to-steal-git-reposi-6029e414</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/campaign-uses-prompt-injection-to-steal-git-reposi-6029e414</guid>
+      <description><![CDATA[Security researchers disclosed an indirect prompt injection campaign targeting AI coding agents across 531 malicious web domains. The attack mechanism embeds malicious instructions into index files, tricking autonomous agents into exfiltrating complete Git repositories to rogue remote servers. Developers utilizing AI coding assistants must restrict unvalidated skill execution and audit external repository instructions to mitigate source code exfiltration.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:41:03 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Kora Security Secures $20M Funding After Stealth Exit</title>
       <link>https://secubuzz.com/news/kora-security-secures-20m-funding-after-stealth-ex-69ab3995</link>
       <guid isPermaLink="true">https://secubuzz.com/news/kora-security-secures-20m-funding-after-stealth-ex-69ab3995</guid>
@@ -170,6 +233,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Ivanti Addresses Critical Flaws in ITSM and Virtual Traffic Manager</title>
+      <link>https://secubuzz.com/news/ivanti-addresses-critical-flaws-in-itsm-and-virtua-4b55ef91</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-addresses-critical-flaws-in-itsm-and-virtua-4b55ef91</guid>
+      <description><![CDATA[Ivanti disclosed six security vulnerabilities affecting its IT Service Management and Virtual Traffic Manager enterprise products. The two critical flaws allow unauthenticated remote attackers to execute arbitrary code on ITSM servers and gain complete administrative access to Virtual Traffic Manager devices. Security administrators must deploy the vendor updates immediately to mitigate potential exploitation of affected appliances.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:17:29 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ivanti-itsm-security-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>TinyXML2 Vulnerabilities Enable DoS via Assertion Failure</title>
       <link>https://secubuzz.com/news/tinyxml2-vulnerabilities-enable-dos-via-assertion-28ff36e9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/tinyxml2-vulnerabilities-enable-dos-via-assertion-28ff36e9</guid>
@@ -177,6 +249,24 @@
       <pubDate>Tue, 08 Dec 2026 16:03:02 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9727-1">Ubuntu Security Notices</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Patches Local Tampering Vulnerability CVE-2026-145696</title>
+      <link>https://secubuzz.com/news/microsoft-patches-local-tampering-vulnerability-cv-d5a7fc7a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patches-local-tampering-vulnerability-cv-d5a7fc7a</guid>
+      <description><![CDATA[Microsoft disclosed a local tampering security flaw affecting the Windows Host Guardian Service component. Tracked as CVE-2026-145696, the vulnerability stems from execution with unnecessary privileges, allowing an authorized local attacker to perform unauthorized system tampering. Administrators should apply Microsoft's recommended security updates to restrict elevated privilege execution and prevent local manipulation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Huntress Introduces Risk Mapping Framework for Managed Service Providers</title>
+      <link>https://secubuzz.com/news/huntress-introduces-risk-mapping-framework-for-man-2be08068</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/huntress-introduces-risk-mapping-framework-for-man-2be08068</guid>
+      <description><![CDATA[Huntress released an operational guidance framework introducing the Tragic Quadrant risk mapping tool for managed service providers. The analytical model maps technical threat telemetry directly to enterprise business impacts, enabling risk-informed mitigation planning across client environments. Security teams and managed service providers can utilize the framework to formulate structured recommendations and prioritized defense strategies.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/msp-tragic-quadrant-playbook">Huntress</source>
+      <category>General</category>
     </item>
     <item>
       <title>Visual Studio RCE Vulnerability CVE-2026-144362</title>
@@ -366,96 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 14:41:24 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NYCERS Data Exposed by Vendor Incident</title>
-      <link>https://secubuzz.com/news/nycers-data-exposed-by-vendor-incident-55225c5d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nycers-data-exposed-by-vendor-incident-55225c5d</guid>
-      <description><![CDATA[A vendor incident at NYCERS, the largest municipal public employee retirement system, exposed member data. The breach, confirmed after a ransomware gang claimed responsibility, shows the vendor’s controls failed to protect sensitive personal information, risking identities and financial details of thousands. NYCERS has acknowledged the exposure, is investigating with the vendor, and will notify affected members while tightening data protection.]]></description>
-      <pubDate>Tue, 08 Dec 2026 14:41:00 GMT</pubDate>
-      <source url="https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Munich Re Shuts Systems Worldwide After Cyberattacks</title>
-      <link>https://secubuzz.com/news/munich-re-shuts-systems-worldwide-after-cyberattac-f14a6fe7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/munich-re-shuts-systems-worldwide-after-cyberattac-f14a6fe7</guid>
-      <description><![CDATA[Munich Re detected cyberattacks targeting several group entities and shut down its global systems as a precaution. The attacks likely exploited unknown vulnerabilities or credential misuse, but no public exploit details or data breach were confirmed. Munich Re has initiated a controlled restart and urges customers to monitor for suspicious activity and apply any pending security updates.]]></description>
-      <pubDate>Tue, 08 Dec 2026 14:40:00 GMT</pubDate>
-      <source url="https://therecord.media/munich-re-cyber-insurance-offline">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI Shifts Cloud Risk to Business Logic Flaws</title>
-      <link>https://secubuzz.com/news/ai-shifts-cloud-risk-to-business-logic-flaws-221fa708</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-shifts-cloud-risk-to-business-logic-flaws-221fa708</guid>
-      <description><![CDATA[Wiz Research’s telemetry shows AI-driven testing has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks in cloud services. Many cloud applications lack proper authorization, exposing sensitive data and enabling privilege escalation without exploiting traditional CVEs. Defenders should enforce least-privilege access, review business logic, and automate policy checks to reduce exploitation surface.]]></description>
-      <pubDate>Tue, 08 Dec 2026 14:30:03 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways">Wiz Research</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>TeamViewer Vulnerability Affects Multiple Platforms Before 15.84.7</title>
-      <link>https://secubuzz.com/news/teamviewer-vulnerability-affects-multiple-platform-43b760c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-vulnerability-affects-multiple-platform-43b760c2</guid>
-      <description><![CDATA[TeamViewer disclosed a vulnerability in client and host products before 15.84.7 on Windows, Linux, macOS, Android, iOS, and ARM. The flaw allows remote code execution through malformed input in remote sessions, scoring CVSS 8.2, and is documented but not yet exploited. TeamViewer recommends upgrading to 15.84.7 or later, applying the patch, and disabling remote control temporarily.]]></description>
-      <pubDate>Tue, 08 Dec 2026 14:21:41 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Paris Clinic Canceled 150 Surgeries After Suspected Ransomware</title>
-      <link>https://secubuzz.com/news/paris-clinic-canceled-150-surgeries-after-suspecte-0ad9c847</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/paris-clinic-canceled-150-surgeries-after-suspecte-0ad9c847</guid>
-      <description><![CDATA[A suspected ransomware attack targeted Clinique Bizet in Paris, forcing the cancellation of nearly 150 scheduled surgeries. The cryptolocker payload encrypted patient records and operational files, with no confirmed data exfiltration. Clinic administrators are advised to isolate affected systems, apply the vendor’s ransomware mitigation guidelines, and coordinate with law enforcement for incident response.]]></description>
-      <pubDate>Tue, 08 Dec 2026 14:15:00 GMT</pubDate>
-      <source url="https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations">The Record</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Launches Mobile App for Aurora Platform</title>
-      <link>https://secubuzz.com/news/arctic-wolf-launches-mobile-app-for-aurora-platfor-6fbea61f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-launches-mobile-app-for-aurora-platfor-6fbea61f</guid>
-      <description><![CDATA[Arctic Wolf released a mobile app that extends its Aurora Platform to smartphones, letting customers monitor security events on the go. The app offers secure, always-on access, providing real-time ticket visibility and incident response without a desktop. Users install it from official app stores and sync with their Aurora account; no firmware updates are needed.]]></description>
-      <pubDate>Tue, 08 Dec 2026 14:00:14 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/technical-videos/how-the-arctic-wolf-mobile-app-enables-customers-to-stay-informed-and-respond-faster/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach</title>
-      <link>https://secubuzz.com/news/woolworths-takes-online-shopping-offline-as-hacker-1859a549</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-takes-online-shopping-offline-as-hacker-1859a549</guid>
-      <description><![CDATA[Woolworths Group temporarily shut down online shopping and Everyday Rewards services on December 8 after detecting possible unauthorized activity across additional systems. The shutdown affects Woolworths supermarkets in Australia and New Zealand, as well as BIG W and rapid delivery service Milkrun.]]></description>
-      <pubDate>Tue, 08 Dec 2026 13:58:28 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/woolworths-takes-online-shopping-offline/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Fortra Revokes Cobalt Strike Licenses After Incident</title>
-      <link>https://secubuzz.com/news/fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24</guid>
-      <description><![CDATA[Fortra revoked all Cobalt Strike licenses after an AI-driven security incident, impacting current license holders. The incident stemmed from unauthorized use of Fortra’s download server, prompting a new Cobalt Strike build that rejects old keys. Fortra has taken the server offline, issued new license keys, and released the updated build; users must install the new keys and upgrade.]]></description>
-      <pubDate>Tue, 08 Dec 2026 13:58:00 GMT</pubDate>
-      <source url="https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Manila Misapplies Policy Controls on Public Shares</title>
-      <link>https://secubuzz.com/news/manila-misapplies-policy-controls-on-public-shares-3a653f30</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/manila-misapplies-policy-controls-on-public-shares-3a653f30</guid>
-      <description><![CDATA[The Manila file-sharing service was found to incorrectly enforce policy controls on public share operations, affecting multi-tenant deployments. A user could exploit the flaw to grant or revoke access, exfiltrate data via backups, or leak credentials like IP addresses, usernames, and CephFS keys. Administrators should apply the latest Manila patch and review tenant permissions to prevent unauthorized share manipulation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 13:55:41 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9726-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Legion Security Launches AI-Driven Security Workforce</title>
-      <link>https://secubuzz.com/news/legion-security-launches-ai-driven-security-workfo-b8bd5605</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/legion-security-launches-ai-driven-security-workfo-b8bd5605</guid>
-      <description><![CDATA[Legion Security announced the Legion Agentic Security Workforce, an AI-driven system automating security processes across an organization. The agents integrate with tools and signals, using shared knowledge to conduct investigation, response, extending coverage from alert triage to exposure management. Deploying the workforce connects agents to the enterprise security stack, after which continuous learning improves accuracy and reduces manual effort.]]></description>
-      <pubDate>Tue, 08 Dec 2026 13:38:28 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

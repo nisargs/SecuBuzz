@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-releases-december-2026-vulnerability-rol-9ad2faab",
+    "title": "Microsoft Releases December 2026 Vulnerability Rollup",
+    "summary": "Microsoft disclosed a December 2026 vulnerability rollup affecting .NET, Azure services, Microsoft 365, and Office products across multiple platforms. The advisory lists multiple unspecified flaws that could enable unauthorized access or data disclosure if exploited. Microsoft urges users to apply the released patches for each affected component promptly, as soon as available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
+    "publishedAt": "2026-12-08T19:58:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-releases-december-2026-vulnerability-rol",
+      "article-9ad2faab",
+      "9ad2faab",
+      "microsoft-releases-december-2026-vulnerability-rol-713d33",
+      "microsoft-releases-december-2026-vulnerability-rollup"
+    ]
+  },
+  {
     "slug": "twc-portal-outage-follows-account-hijack-reports-fcee7207",
     "title": "TWC Portal Outage Follows Account Hijack Reports",
     "summary": "The Texas Workforce Commission’s unemployment portal stayed offline for days after residents reported overnight account hijacks that changed email, bank details, and MFA settings. The incidents reveal unauthorized credential access, risking exposure of personal financial data and compromising account security. TWC cited emergency maintenance and is investigating; users should monitor accounts and update credentials while stronger authentication is enforced.",
@@ -45,6 +64,47 @@ export const news: NewsBrief[] = [
       "1b526992",
       "rhsa-2026-110695-important-cockpit-image-builder-s-2eee9d",
       "rhsa-2026-110695-important-cockpit-image-builder-security-up"
+    ]
+  },
+  {
+    "slug": "ivanti-issues-cve-2026-141275-cve-2026-142393-advi-312adce1",
+    "title": "Ivanti Issues CVE-2026-141275, CVE-2026-142393 Advisory",
+    "summary": "Ivanti released a security advisory for its IT Service Management and Virtual Traffic Manager products, citing CVE-2026-141275 and CVE-2026-142393. The CVEs involve unspecified vulnerabilities that could allow attackers to gain unauthorized access or disrupt service functionality if exploited. Ivanti recommends applying the available security patches for the affected versions as soon as they are released, following the advisory guidance.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242",
+    "publishedAt": "2026-12-08T19:06:37.000Z",
+    "cves": [
+      "CVE-2026-141275",
+      "CVE-2026-142393"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-issues-cve-2026-141275-cve-2026-142393-advi",
+      "article-312adce1",
+      "312adce1",
+      "ivanti-issues-cve-2026-141275-cve-2026-142393-advi-336ec2",
+      "ivanti-issues-cve-2026-141275-cve-2026-142393-advisory"
+    ]
+  },
+  {
+    "slug": "cloudflare-expands-site-discovery-capabilities-acr-a08499fb",
+    "title": "Cloudflare Expands Site Discovery Capabilities Across Network",
+    "summary": "Cloudflare announced the expansion of its site discovery initiative to cover all web properties on its network. The initial pilot successfully indexed hundreds of millions of new pages using only one percent of network capacity. The deployment brings automated web content discovery capabilities to all administrators managing sites on the platform.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/ai-discovery/",
+    "publishedAt": "2026-12-08T19:06:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-expands-site-discovery-capabilities-acr",
+      "article-a08499fb",
+      "a08499fb",
+      "cloudflare-expands-site-discovery-capabilities-acr-23acad",
+      "cloudflare-expands-site-discovery-capabilities-across-networ"
     ]
   },
   {
@@ -83,6 +143,25 @@ export const news: NewsBrief[] = [
       "a4d5df12",
       "microsoft-patch-tuesday-fixes-1-300-flaws-excludes-36edf1",
       "microsoft-patch-tuesday-fixes-1-300-flaws-excludes-exchange-"
+    ]
+  },
+  {
+    "slug": "lawfulrat-rust-based-macos-malware-uses-virtual-di-3762ecda",
+    "title": "LawfulRAT: Rust-Based macOS Malware Uses Virtual Display",
+    "summary": "A new Rust-based macOS malware, LawfulRAT, disguises itself as system components to hide remote access capabilities. The malware allows operators to control infected machines and manipulate installed browsers, enabling stealthy data exfiltration and remote manipulation. Security teams should monitor for anomalous display processes, apply macOS updates, and employ endpoint detection tools to detect and block LawfulRAT activity.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+    "publishedAt": "2026-12-08T18:55:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lawfulrat-rust-based-macos-malware-uses-virtual-di",
+      "article-3762ecda",
+      "3762ecda",
+      "lawfulrat-rust-based-macos-malware-uses-virtual-di-3f5841",
+      "lawfulrat-rust-based-macos-malware-uses-virtual-display"
     ]
   },
   {
@@ -179,6 +258,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "sudo-rs-file-existence-disclosure-vulnerability-16b7839d",
+    "title": "sudo-rs File Existence Disclosure Vulnerability",
+    "summary": "sudo-rs fails to verify file existence before authorizing su --shell, potentially exposing directory contents. A local attacker could use this flaw to determine whether protected files exist, causing information disclosure without elevated privileges. Apply the latest sudo-rs patch or upgrade to a corrected version to eliminate the disclosure risk in the system.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9731-1",
+    "publishedAt": "2026-12-08T18:22:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sudo-rs-file-existence-disclosure-vulnerability",
+      "article-16b7839d",
+      "16b7839d",
+      "sudo-rs-file-existence-disclosure-vulnerability-7e25b6"
+    ]
+  },
+  {
     "slug": "red-hat-issues-flatpak-security-update-7c231d16",
     "title": "Red Hat Issues Flatpak Security Update",
     "summary": "Red Hat issued a Flatpak update for Enterprise Linux 8, fixing a flaw that could enable privilege escalation. The advisory rates the issue as Important and links CVE entries where each vulnerability’s CVSS base score is provided. Apply the Flatpak patch immediately and consult the CVE references for remediation steps.",
@@ -212,6 +309,30 @@ export const news: NewsBrief[] = [
       "article-9d05dc37",
       "9d05dc37",
       "australia-post-breach-exposes-employee-salary-data-2ccf82"
+    ]
+  },
+  {
+    "slug": "usn-9728-1-d-bus-vulnerabilities-6422fb8f",
+    "title": "USN-9728-1: D-Bus vulnerabilities",
+    "summary": "When a privileged monitoring client was attached, a local attacker could possibly use this issue to cause dbus-daemon to crash, resulting in a denial of service. (CVE-2026-120749) It was discovered that D-Bus incorrectly handled authentication for nonce-tcp transport connections. A local attacker could possibly use this issue to forge replies and perform privilege escalation. (CVE-2026-143951) It was discovered that D-Bus incorrectly validated reply messages.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9728-1",
+    "publishedAt": "2026-12-08T18:03:40.000Z",
+    "cves": [
+      "CVE-2026-120749",
+      "CVE-2026-143951",
+      "CVE-2026-128886",
+      "CVE-2026-128987",
+      "CVE-2026-143952"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9728-1-d-bus-vulnerabilities",
+      "article-6422fb8f",
+      "6422fb8f",
+      "usn-9728-1-d-bus-vulnerabilities-7e2610"
     ]
   },
   {
@@ -327,6 +448,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "campaign-uses-prompt-injection-to-steal-git-reposi-6029e414",
+    "title": "Campaign Uses Prompt Injection to Steal Git Repositories",
+    "summary": "Security researchers disclosed an indirect prompt injection campaign targeting AI coding agents across 531 malicious web domains. The attack mechanism embeds malicious instructions into index files, tricking autonomous agents into exfiltrating complete Git repositories to rogue remote servers. Developers utilizing AI coding assistants must restrict unvalidated skill execution and audit external repository instructions to mitigate source code exfiltration.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "publishedAt": "2026-12-08T16:41:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "campaign-uses-prompt-injection-to-steal-git-reposi",
+      "article-6029e414",
+      "6029e414",
+      "campaign-uses-prompt-injection-to-steal-git-reposi-448741",
+      "campaign-uses-prompt-injection-to-steal-git-repositories"
+    ]
+  },
+  {
     "slug": "kora-security-secures-20m-funding-after-stealth-ex-69ab3995",
     "title": "Kora Security Secures $20M Funding After Stealth Exit",
     "summary": "Kora Security has emerged from stealth mode after securing $20 million in funding. The startup offers a platform that deploys forward-deployed engineers alongside a specialized AI agent builder and evaluation infrastructure. The funding positions Kora to expand its AI-driven security services, accelerate market adoption, and enhance its engineering capabilities globally.",
@@ -343,6 +483,25 @@ export const news: NewsBrief[] = [
       "69ab3995",
       "kora-security-secures-20m-funding-after-stealth-ex-4cf103",
       "kora-security-secures-20m-funding-after-stealth-exit"
+    ]
+  },
+  {
+    "slug": "ivanti-addresses-critical-flaws-in-itsm-and-virtua-4b55ef91",
+    "title": "Ivanti Addresses Critical Flaws in ITSM and Virtual Traffic Manager",
+    "summary": "Ivanti disclosed six security vulnerabilities affecting its IT Service Management and Virtual Traffic Manager enterprise products. The two critical flaws allow unauthenticated remote attackers to execute arbitrary code on ITSM servers and gain complete administrative access to Virtual Traffic Manager devices. Security administrators must deploy the vendor updates immediately to mitigate potential exploitation of affected appliances.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ivanti-itsm-security-flaws/",
+    "publishedAt": "2026-12-08T16:17:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-addresses-critical-flaws-in-itsm-and-virtua",
+      "article-4b55ef91",
+      "4b55ef91",
+      "ivanti-addresses-critical-flaws-in-itsm-and-virtua-278bf1",
+      "ivanti-addresses-critical-flaws-in-itsm-and-virtual-traffic-"
     ]
   },
   {
@@ -365,6 +524,46 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "microsoft-patches-local-tampering-vulnerability-cv-d5a7fc7a",
+    "title": "Microsoft Patches Local Tampering Vulnerability CVE-2026-145696",
+    "summary": "Microsoft disclosed a local tampering security flaw affecting the Windows Host Guardian Service component. Tracked as CVE-2026-145696, the vulnerability stems from execution with unnecessary privileges, allowing an authorized local attacker to perform unauthorized system tampering. Administrators should apply Microsoft's recommended security updates to restrict elevated privilege execution and prevent local manipulation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145696"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-local-tampering-vulnerability-cv",
+      "article-d5a7fc7a",
+      "d5a7fc7a",
+      "microsoft-patches-local-tampering-vulnerability-cv-1fc026",
+      "microsoft-patches-local-tampering-vulnerability-cve-2026-145"
+    ]
+  },
+  {
+    "slug": "huntress-introduces-risk-mapping-framework-for-man-2be08068",
+    "title": "Huntress Introduces Risk Mapping Framework for Managed Service Providers",
+    "summary": "Huntress released an operational guidance framework introducing the Tragic Quadrant risk mapping tool for managed service providers. The analytical model maps technical threat telemetry directly to enterprise business impacts, enabling risk-informed mitigation planning across client environments. Security teams and managed service providers can utilize the framework to formulate structured recommendations and prioritized defense strategies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-introduces-risk-mapping-framework-for-man",
+      "article-2be08068",
+      "2be08068",
+      "huntress-introduces-risk-mapping-framework-for-man-6c1ad3",
+      "huntress-introduces-risk-mapping-framework-for-managed-servi"
     ]
   },
   {
@@ -826,6 +1025,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "huntress-warns-artex-ai-linked-attacks-can-steal-p-7621c96f",
+    "title": "Huntress Warns ARTEX AI-Linked Attacks Can Steal Payment Information and Compromise Business Servers",
+    "summary": "An intrusion that Huntress assesses was linked to the ARTEX AI framework reached a business’s online checkout pages, where attackers planted a script designed to capture payment information. The script kept coming back after removal.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/huntress-warns-artex-ai/",
+    "publishedAt": "2026-12-08T14:25:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-warns-artex-ai-linked-attacks-can-steal-p",
+      "article-7621c96f",
+      "7621c96f",
+      "huntress-warns-artex-ai-linked-attacks-can-steal-p-39ce20",
+      "huntress-warns-artex-ai-linked-attacks-can-steal-payment-inf"
+    ]
+  },
+  {
     "slug": "teamviewer-vulnerability-affects-multiple-platform-43b760c2",
     "title": "TeamViewer Vulnerability Affects Multiple Platforms Before 15.84.7",
     "summary": "TeamViewer disclosed a vulnerability in client and host products before 15.84.7 on Windows, Linux, macOS, Android, iOS, and ARM. The flaw allows remote code execution through malformed input in remote sessions, scoring CVSS 8.2, and is documented but not yet exploited. TeamViewer recommends upgrading to 15.84.7 or later, applying the patch, and disabling remote control temporarily.",
@@ -1033,6 +1251,25 @@ export const news: NewsBrief[] = [
       "article-83ccd644",
       "83ccd644",
       "hashicorp-limits-releases-after-bot-account-breach-1cab6a"
+    ]
+  },
+  {
+    "slug": "latitude-sh-disables-virtual-machines-following-se-627c22d9",
+    "title": "Latitude.sh Disables Virtual Machines Following Security Incident",
+    "summary": "Cloud infrastructure provider Latitude.sh suspended virtual machine access and taken management services offline following a severe security incident. The operational disruption impacted cloud management platforms, prompting parent company Megaport to halt trading during the ongoing forensic investigation. Customers must immediately rotate all root passwords, audit authorized SSH keys, replace stored API secrets, and monitor infrastructure for unauthorized access.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "publishedAt": "2026-12-08T12:50:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "latitude-sh-disables-virtual-machines-following-se",
+      "article-627c22d9",
+      "627c22d9",
+      "latitude-sh-disables-virtual-machines-following-se-4448cd",
+      "latitude-sh-disables-virtual-machines-following-security-inc"
     ]
   },
   {
@@ -9339,237 +9576,6 @@ export const news: NewsBrief[] = [
       "article-7159d0f6",
       "7159d0f6",
       "fake-meta-ads-manager-apps-steal-facebook-accounts-587343"
-    ]
-  },
-  {
-    "slug": "aws-expands-enterprise-ai-security-features-at-re-2405cf73",
-    "title": "AWS Expands Enterprise AI Security Features at Re:Invent",
-    "summary": "Amazon Web Services announced new enterprise security features under its Continuum program during the annual AWS Re:Invent conference. The updated capability provides broad enterprise access to specialized artificial intelligence security controls previously restricted to organizations operating within Glasswing or Daybreak frameworks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-    "publishedAt": "2026-12-03T21:47:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aws-expands-enterprise-ai-security-features-at-re",
-      "article-2405cf73",
-      "2405cf73",
-      "aws-expands-enterprise-ai-security-features-at-re-209bc2",
-      "aws-expands-enterprise-ai-security-features-at-re-invent"
-    ]
-  },
-  {
-    "slug": "aba-takes-website-offline-amid-ai-powered-attack-e106fb06",
-    "title": "ABA Takes Website Offline Amid AI-Powered Attack",
-    "summary": "The American Bar Association has taken its website offline in response to an AI-powered malicious activity that disrupted services for over a week. The attack seems to use automated content tools to overwhelm the site, though the exact vector remains unclear. ABA recommends monitoring for similar attacks and ensuring web application firewalls are properly configured.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-    "publishedAt": "2026-12-03T21:39:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aba-takes-website-offline-amid-ai-powered-attack",
-      "article-e106fb06",
-      "e106fb06",
-      "aba-takes-website-offline-amid-ai-powered-attack-3684ca"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107921-critical-kernel-security-update-ebb98e3a",
-    "title": "RHSA-2026:107921: Critical: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 6 Extended Lifecycle Support - EXTENSION. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107921",
-    "publishedAt": "2026-12-03T21:27:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107921-critical-kernel-security-update",
-      "article-ebb98e3a",
-      "ebb98e3a",
-      "rhsa-2026-107921-critical-kernel-security-update-2ee3be"
-    ]
-  },
-  {
-    "slug": "uk-bans-ransom-payments-requires-incident-reportin-0db6d06c",
-    "title": "UK Bans Ransom Payments, Requires Incident Reporting",
-    "summary": "The United Kingdom will become the first nation to test a ban on ransom payments as part of its new cybercrime strategy. The policy also mandates that organizations report ransomware incidents to authorities, aiming to reduce the incentive for attackers. Lawmakers argue the measure will deter extortion and encourage better security practices, though critics warn it may drive attacks underground.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-    "publishedAt": "2026-12-03T21:23:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-bans-ransom-payments-requires-incident-reportin",
-      "article-0db6d06c",
-      "0db6d06c",
-      "uk-bans-ransom-payments-requires-incident-reportin-1edba5",
-      "uk-bans-ransom-payments-requires-incident-reporting"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103508-important-openshift-container-pla-acf0f6dd",
-    "title": "RHSA-2026:103508: Important: OpenShift Container Platform 4.18.61 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.18.61 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103508",
-    "publishedAt": "2026-12-03T21:18:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103508-important-openshift-container-pla",
-      "article-acf0f6dd",
-      "acf0f6dd",
-      "rhsa-2026-103508-important-openshift-container-pla-2ee1dd",
-      "rhsa-2026-103508-important-openshift-container-platform-4-18"
-    ]
-  },
-  {
-    "slug": "critical-unauthenticated-rce-in-vbulletin-cve-2026-da8b6fb1",
-    "title": "Critical Unauthenticated RCE in vBulletin (CVE-2026-137330) Exploitable via Single Request",
-    "summary": "Researchers disclosed CVE-2026-137330, a critical flaw in self-hosted vBulletin forum software. Improper input validation in request handling lets unauthenticated attackers execute PHP or OS commands through a single web request, bypassing registration controls for full remote code execution. Administrators should immediately apply the vendor's latest patch, upgrade, and confirm the vulnerable endpoint is unreachable.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-    "publishedAt": "2026-12-03T21:04:26.000Z",
-    "cves": [
-      "CVE-2026-137330"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/"
-      }
-    ],
-    "aliases": [
-      "critical-unauthenticated-rce-in-vbulletin-cve-2026",
-      "article-da8b6fb1",
-      "da8b6fb1",
-      "critical-unauthenticated-rce-in-vbulletin-cve-2026-299d21",
-      "critical-unauthenticated-rce-in-vbulletin-cve-2026-137330-ex"
-    ]
-  },
-  {
-    "slug": "1password-breach-originated-from-compromised-githu-d8c89e0c",
-    "title": "1Password Breach Originated From Compromised GitHub Account",
-    "summary": "1Password suffered a breach that traced back to a compromised GitHub account used to host the password manager’s source code. The incident exposed user credentials stored in the service, potentially affecting millions of customers worldwide. 1Password has issued a patch and urged users to change passwords and enable multi-factor authentication.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-    "publishedAt": "2026-12-03T20:50:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "1password-breach-originated-from-compromised-githu",
-      "article-d8c89e0c",
-      "d8c89e0c",
-      "1password-breach-originated-from-compromised-githu-16a3ed",
-      "1password-breach-originated-from-compromised-github-account"
-    ]
-  },
-  {
-    "slug": "libgphoto2-buffer-overflow-enables-potential-code-0565cf8b",
-    "title": "libgphoto2 Buffer Overflow Enables Potential Code Execution",
-    "summary": "A stack buffer overflow flaw in libgphoto2 allows a malicious camera or USB device to trigger denial of service or potential arbitrary code execution. The vulnerability arises from improper handling of Sierra protocol responses, leading to memory corruption during camera communication. Ubuntu recommends applying the latest libgphoto2 update or disabling camera access to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9476-1",
-    "publishedAt": "2026-12-03T20:47:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "libgphoto2-buffer-overflow-enables-potential-code",
-      "article-0565cf8b",
-      "0565cf8b",
-      "libgphoto2-buffer-overflow-enables-potential-code-7e4e18",
-      "libgphoto2-buffer-overflow-enables-potential-code-execution"
-    ]
-  },
-  {
-    "slug": "teamviewer-affected-by-multiple-vulnerabilities-ac-be1cd998",
-    "title": "TeamViewer Affected by Multiple Vulnerabilities Across Versions",
-    "summary": "TeamViewer disclosed vulnerabilities in Full Client, Full Host, Portable, and ITbrain_Backup_Service across Windows, Linux, macOS, and older Windows 7/8 versions. Affected releases precede 15.84 for most products and 26.11.1 for ITbrain_Backup_Service, potentially enabling remote code execution or privilege escalation. Apply the latest TeamViewer updates or upgrade to supported versions to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
-    "publishedAt": "2026-12-03T20:20:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "teamviewer-affected-by-multiple-vulnerabilities-ac",
-      "article-be1cd998",
-      "be1cd998",
-      "teamviewer-affected-by-multiple-vulnerabilities-ac-64a44b",
-      "teamviewer-affected-by-multiple-vulnerabilities-across-versi"
-    ]
-  },
-  {
-    "slug": "meta-fails-to-block-scam-ads-on-instagram-facebook-03530a6b",
-    "title": "Meta Fails to Block Scam Ads on Instagram, Facebook",
-    "summary": "European regulators determined that Meta repeatedly failed to shield Instagram and Facebook users from scam advertisements. The assessment indicates that Meta’s ad moderation policies and automated detection systems were insufficient, allowing deceptive campaigns to reach millions of users. Meta has pledged to enhance ad verification and improve user reporting tools, but no immediate remediation steps are publicly disclosed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-    "publishedAt": "2026-12-03T20:18:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "meta-fails-to-block-scam-ads-on-instagram-facebook",
-      "article-03530a6b",
-      "03530a6b",
-      "meta-fails-to-block-scam-ads-on-instagram-facebook-1f9d69"
-    ]
-  },
-  {
-    "slug": "fortra-security-advisory-av26-1228-4c005442",
-    "title": "Fortra security advisory (AV26-1228)",
-    "summary": "Serial number: AV26-1228 Date: December 3, 2026 As of December 2, 2026, Fortra is affected by a vulnerability in the following product: GoAnywhere MFT Prior to 7.10.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
-    "publishedAt": "2026-12-03T20:09:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortra-security-advisory-av26-1228",
-      "article-4c005442",
-      "4c005442",
-      "fortra-security-advisory-av26-1228-1ee3be"
-    ]
-  },
-  {
-    "slug": "wiz-releases-tooling-for-post-quantum-cryptography-40b52e4d",
-    "title": "Wiz Releases Tooling for Post-Quantum Cryptography Migration",
-    "summary": "Wiz released Wiz for PQC Readiness to assist organizations with post-quantum cryptography migration strategies across cloud environments. The solution provides continuous Cryptographic Bill of Materials inventory capabilities alongside Security Graph risk prioritization to identify vulnerable cryptographic assets. Security teams can implement automated guardrails to enforce post-quantum migration standards across enterprise infrastructure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility",
-    "publishedAt": "2026-12-03T20:09:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-releases-tooling-for-post-quantum-cryptography",
-      "article-40b52e4d",
-      "40b52e4d",
-      "wiz-releases-tooling-for-post-quantum-cryptography-69c76e",
-      "wiz-releases-tooling-for-post-quantum-cryptography-migration"
     ]
   }
 ];
