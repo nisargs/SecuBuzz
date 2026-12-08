@@ -1,5 +1,174 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-qmqf-6vxq-c7f4",
+    "cveID": "GHSA-qmqf-6vxq-c7f4",
+    "slug": "ghsa-qmqf-6vxq-c7f4",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-601",
+    "ransomware": false,
+    "description": "The SAML assertion consumer service (ACS) endpoint uses the attacker-supplied RelayState value as an HTTP redirect target without any validation, on both the success and the error path. The error path is reachable without a valid SAML assertion, so an unauthenticated attacker can turn POST /auth/login/<provider>/acs into an open redirect to an arbitrary external domain.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-108391",
+    "cveID": "CVE-2026-108391",
+    "slug": "cve-2026-108391",
+    "vendor": "npm",
+    "product": "@mobilenext/mobile-mcp",
+    "name": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-306",
+    "ransomware": false,
+    "description": "When mobile-mcp was started in SSE mode (--port), the Express server bound to all network interfaces (0.0.0.0) with no authentication or access controls. Any machine on the same network could connect and invoke every MCP tool, including installing apps, taking screenshots, typing arbitrary text and opening URLs on any attached mobile device.",
+    "requiredAction": "Upgrade @mobilenext/mobile-mcp to version 0.0.51 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108391"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-xhgj-x4mj-6c93",
+    "cveID": "GHSA-xhgj-x4mj-6c93",
+    "slug": "ghsa-xhgj-x4mj-6c93",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "The URL import feature validates the target IP against a deny list before fetching. The DNS-rebinding vector (CVE-2023-26492) is mitigated because the actual connected socket IP is re-checked. However the default deny list only contains 0.0.0.0 and 169.254.169.254, so RFC1918, CGNAT and IPv6 ranges are reachable out of the box, there is no allowlist, and no redirect limit is configured.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xhgj-x4mj-6c93"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-f42p-ffpq-jh5c",
+    "cveID": "GHSA-f42p-ffpq-jh5c",
+    "slug": "ghsa-f42p-ffpq-jh5c",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-601",
+    "ransomware": false,
+    "description": "The central login redirect validator only rejects targets starting with //. Targets using a backslash (/\\evil.example, \\/evil.example) are neither parseable as a URL nor start with //, so they are accepted as relative. Browsers normalize backslashes to slashes for special schemes, turning such a Location into a protocol-relative authority, i.e. an open redirect.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.11 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-f42p-ffpq-jh5c"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-qvr7-q37g-v896",
+    "cveID": "GHSA-qvr7-q37g-v896",
+    "slug": "ghsa-qvr7-q37g-v896",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-346",
+    "ransomware": false,
+    "description": "Directus's Single Sign-On (SSO) login pages lacked a Cross-Origin-Opener-Policy (COOP) HTTP response header. Without this header, a malicious cross-origin window that opens the Directus login page retains the ability to access and manipulate the window object of that page.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.11 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qvr7-q37g-v896"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-145478",
+    "cveID": "CVE-2026-145478",
+    "slug": "cve-2026-145478",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-352",
+    "ransomware": false,
+    "description": "The OpenID login handler forwards every request query parameter (except prompt and redirect) into the authorization URL, and merges them after the security parameters. An attacker-supplied redirect_uri therefore overrides the server-set one. Depending on the identity provider's redirect-URI validation, this can lead to authorization code theft and account takeover.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.10 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qchf-7rv9-8wmm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145478"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-2mh4-2jfx-3h7r",
+    "cveID": "GHSA-2mh4-2jfx-3h7r",
+    "slug": "ghsa-2mh4-2jfx-3h7r",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-524",
+    "ransomware": false,
+    "description": "The response cache key is derived only from version, user, path and query. Share-token requests leave user as null, so anonymous requests, share-session requests and all public-role requests collapse onto the same cache key. With caching enabled, a response generated for one context can be served to another, disclosing data across trust boundaries.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.9 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2mh4-2jfx-3h7r"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-97379",
     "cveID": "CVE-2026-97379",
     "slug": "cve-2026-97379",
@@ -1156,195 +1325,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144392"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144391",
-    "cveID": "CVE-2026-144391",
-    "slug": "cve-2026-144391",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.6,
-    "severity": "Low",
-    "cwe": "CWE-732",
-    "ransomware": false,
-    "description": "On POSIX, a new StrictSoftFileLock sentinel can inherit group or other write permission. An account with that access can change the sentinel so that a SoftFileLock client enters the protected section while the strict lock remains held. This affects applications sharing a path between strict and legacy soft locks. The confirmed affected release is filelock 4.2.12. Upgrade to 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144391"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144383",
-    "cveID": "CVE-2026-144383",
-    "slug": "cve-2026-144383",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Failed async release can unlock under a later holder",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.6,
-    "severity": "Low",
-    "cwe": "CWE-460",
-    "ransomware": false,
-    "description": "An async lock can lose mutual exclusion after executor submission raises during release. A thread pool may already have queued the release. If the application reuses the same lock instance, that release can run during a later hold and allow another process to enter. On Linux, a local account sharing the application’s process and thread quota could trigger the submission failure.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144383"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144393",
-    "cveID": "CVE-2026-144393",
-    "slug": "cve-2026-144393",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-283",
-    "ransomware": false,
-    "description": "On POSIX, SoftReadWriteLock can accept a protocol directory whose owner it trusts but whose permissions allow another account to write. In a shared sticky lock location, an account with control over such a directory can cause two processes to hold write locks concurrently without a compromise notification. The confirmed affected release is filelock 4.2.12. Upgrade to 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144393"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144403",
-    "cveID": "CVE-2026-144403",
-    "slug": "cve-2026-144403",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.5,
-    "severity": "Low",
-    "cwe": "CWE-283",
-    "ransomware": false,
-    "description": "On POSIX, a StrictSoftFileLock holder and a soft-lock client using the same path could both enter their critical sections if another account owned the sentinel in a shared sticky directory. This compromises mutual exclusion during a mixed-client migration. The report established overlapping holds. Confirmed affected: = 4.2.12. Upgrade to 4.3.0.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144403"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144394",
-    "cveID": "CVE-2026-144394",
-    "slug": "cve-2026-144394",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 2.2,
-    "severity": "Low",
-    "cwe": "CWE-283",
-    "ransomware": false,
-    "description": "On Linux, two processes can both hold a SoftReadWriteLock write lock after its protocol directory is removed while a lock instance remains alive. This requires another account able to replace directories in the shared location and filesystem reuse of a previously trusted inode number. The overlap was confirmed on ext4, without a compromise notification.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fff3-xpx8-wvvv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144394"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144395",
-    "cveID": "CVE-2026-144395",
-    "slug": "cve-2026-144395",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 4.4,
-    "severity": "Medium",
-    "cwe": "CWE-367",
-    "ransomware": false,
-    "description": "On POSIX, another account with rename access in a shared, non-sticky lock directory can redirect a SQLite-backed ReadWriteLock operation to a file writable by the locking process. A cross-account overwrite was confirmed on Linux. The affected setup also required a victim-owned directory that the other account could previously read. The confirmed affected release is filelock 4.2.12.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-22wc-j8c9-7gxg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144395"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144404",
-    "cveID": "CVE-2026-144404",
-    "slug": "cve-2026-144404",
-    "vendor": "Pip",
-    "product": "filelock",
-    "name": "filelock: Read-only handles can strand strict lock claims on Windows",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 3.3,
-    "severity": "Low",
-    "cwe": "CWE-755",
-    "ransomware": false,
-    "description": "On Windows, a process with read access to strict-lock claims can cause StrictSoftFileLock.release() to fail. A published claim can continue blocking later acquisitions after the reader closes its handle. The handle behavior was confirmed on Windows 11. The confirmed affected release is filelock 4.2.12. Upgrade to 4.3.0 or later.",
-    "requiredAction": "Upgrade filelock to version 4.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qhq2-c99f-cqjv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144404"
       }
     ],
     "source": "GITHUB"

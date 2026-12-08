@@ -5,8 +5,80 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:43:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:46:49 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nestlé Investigates Reported Data Breach by Two Groups</title>
+      <link>https://secubuzz.com/news/nestl-investigates-reported-data-breach-by-two-gro-e67d41d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestl-investigates-reported-data-breach-by-two-gro-e67d41d1</guid>
+      <description><![CDATA[Nestlé is investigating a cybersecurity incident after two hacking groups claimed to breach its systems and exfiltrate corporate data. The groups asserted they accessed internal networks, potentially compromising sensitive business information, though no public confirmation of exploitation exists. Nestlé has not issued a public statement and is working with security teams to assess the scope and mitigate exposure.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:41:24 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Kora Security Secures $20M Funding After Stealth Exit</title>
+      <link>https://secubuzz.com/news/kora-security-secures-20m-funding-after-stealth-ex-69ab3995</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kora-security-secures-20m-funding-after-stealth-ex-69ab3995</guid>
+      <description><![CDATA[Kora Security has emerged from stealth mode after securing $20 million in funding. The startup offers a platform that deploys forward-deployed engineers alongside a specialized AI agent builder and evaluation infrastructure. The funding positions Kora to expand its AI-driven security services, accelerate market adoption, and enhance its engineering capabilities globally.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:29:40 GMT</pubDate>
+      <source url="https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Food Supply Faces Refrigeration Hacks and AI Cyber Threats</title>
+      <link>https://secubuzz.com/news/food-supply-faces-refrigeration-hacks-and-ai-cyber-1cfca3df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/food-supply-faces-refrigeration-hacks-and-ai-cyber-1cfca3df</guid>
+      <description><![CDATA[The article discusses how growing connectivity in agriculture exposes refrigeration systems and other food supply components to cyberattacks. It emphasizes that cybersecurity is now a critical element of food safety, operational resilience, and national security. The piece highlights the need for integrated security measures across the agricultural supply chain to protect against refrigeration hacks and AI-driven threats.]]></description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>SAP Issues Monthly Vulnerability Rollup for Multiple Products</title>
+      <link>https://secubuzz.com/news/sap-issues-monthly-vulnerability-rollup-for-multip-74fd2288</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sap-issues-monthly-vulnerability-rollup-for-multip-74fd2288</guid>
+      <description><![CDATA[SAP released a monthly advisory affecting multiple products, including SAP Commerce Cloud, SAP BTP Kyma Runtime, S4CRM, and others. The advisory lists unspecified vulnerabilities that could allow unauthorized access or code execution, with potential impact on data confidentiality and system integrity. SAP recommends applying the latest patches for each affected component and reviewing configuration settings to mitigate potential exploitation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:58:09 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-december-2026-monthly-rollup-av26-1239">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Arctic Wolf Tops MDR Growth Rankings 2025</title>
+      <link>https://secubuzz.com/news/arctic-wolf-tops-mdr-growth-rankings-2025-ab4c8979</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-tops-mdr-growth-rankings-2025-ab4c8979</guid>
+      <description><![CDATA[Arctic Wolf achieved the fastest growth among top 10 MDR vendors in 2025, with a 50.9% increase in market share. The growth reflects expanding demand for managed detection and response services and Arctic Wolf’s AI-driven threat intelligence capabilities. The report highlights the vendor’s market position but does not indicate any security incident or vulnerability.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:55:33 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/press-releases/leading-analyst-firm-ranks-arctic-wolf-as-the-fastest-growing-vendor-in-managed-detection-and-response-worldwide-in-2025/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AGCO Reports Disruption After Cyberattack on PTx</title>
+      <link>https://secubuzz.com/news/agco-reports-disruption-after-cyberattack-on-ptx-4b4bf62f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/agco-reports-disruption-after-cyberattack-on-ptx-4b4bf62f</guid>
+      <description><![CDATA[AGCO disclosed a cyberattack that has disabled its PTx smart farming and autonomous system since November. The incident disrupted manufacturing and business operations, but no data exfiltration or credential theft was reported. AGCO notified the SEC and is investigating the attack while maintaining system integrity through comprehensive contingency measures ongoing.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:45:00 GMT</pubDate>
+      <source url="https://therecord.media/agco-agriculture-company-ptx-hacked">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>TeamViewer Critical Flaw Enables Remote Code Execution</title>
+      <link>https://secubuzz.com/news/teamviewer-critical-flaw-enables-remote-code-execu-bbfea12d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-critical-flaw-enables-remote-code-execu-bbfea12d</guid>
+      <description><![CDATA[TeamViewer disclosed a critical flaw that permits attackers to execute arbitrary code on devices running the remote support application. The vulnerability arises from insufficient input validation in the remote control protocol, enabling code execution without authentication and potentially compromising system integrity. TeamViewer urges users to install the latest patch immediately and disable remote access features until the update is applied.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:37:20 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Mirai Botnet Dominates IoT/OT Threat Landscape</title>
+      <link>https://secubuzz.com/news/mirai-botnet-dominates-iot-ot-threat-landscape-1579e7bb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mirai-botnet-dominates-iot-ot-threat-landscape-1579e7bb</guid>
+      <description><![CDATA[Mirai, a decade-old botnet, accounted for 92.9% of unique payloads targeting edge devices in the past year, underscoring persistent security gaps. The data reveal fundamental weaknesses in IoT/OT ecosystems, including inadequate authentication, insecure firmware, and limited visibility into device traffic. Security teams should enforce strong device authentication, apply timely firmware updates, and deploy network segmentation to mitigate Mirai-style attacks.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:35:21 GMT</pubDate>
+      <source url="https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Releases Important Update for osbuild-composer</title>
       <link>https://secubuzz.com/news/red-hat-releases-important-update-for-osbuild-comp-f18504f7</link>
@@ -80,6 +152,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>AI Shifts Cloud Risk to Business Logic Flaws</title>
+      <link>https://secubuzz.com/news/ai-shifts-cloud-risk-to-business-logic-flaws-221fa708</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-shifts-cloud-risk-to-business-logic-flaws-221fa708</guid>
+      <description><![CDATA[Wiz Research’s telemetry shows AI-driven testing has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks in cloud services. Many cloud applications lack proper authorization, exposing sensitive data and enabling privilege escalation without exploiting traditional CVEs. Defenders should enforce least-privilege access, review business logic, and automate policy checks to reduce exploitation surface.]]></description>
+      <pubDate>Tue, 08 Dec 2026 14:30:03 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways">Wiz Research</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>TeamViewer Vulnerability Affects Multiple Platforms Before 15.84.7</title>
       <link>https://secubuzz.com/news/teamviewer-vulnerability-affects-multiple-platform-43b760c2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-vulnerability-affects-multiple-platform-43b760c2</guid>
@@ -98,6 +179,15 @@
       <category>Ransomware</category>
     </item>
     <item>
+      <title>Arctic Wolf Launches Mobile App for Aurora Platform</title>
+      <link>https://secubuzz.com/news/arctic-wolf-launches-mobile-app-for-aurora-platfor-6fbea61f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-launches-mobile-app-for-aurora-platfor-6fbea61f</guid>
+      <description><![CDATA[Arctic Wolf released a mobile app that extends its Aurora Platform to smartphones, letting customers monitor security events on the go. The app offers secure, always-on access, providing real-time ticket visibility and incident response without a desktop. Users install it from official app stores and sync with their Aurora account; no firmware updates are needed.]]></description>
+      <pubDate>Tue, 08 Dec 2026 14:00:14 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/technical-videos/how-the-arctic-wolf-mobile-app-enables-customers-to-stay-informed-and-respond-faster/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Fortra Revokes Cobalt Strike Licenses After Incident</title>
       <link>https://secubuzz.com/news/fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24</guid>
@@ -107,6 +197,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Manila Misapplies Policy Controls on Public Shares</title>
+      <link>https://secubuzz.com/news/manila-misapplies-policy-controls-on-public-shares-3a653f30</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/manila-misapplies-policy-controls-on-public-shares-3a653f30</guid>
+      <description><![CDATA[The Manila file-sharing service was found to incorrectly enforce policy controls on public share operations, affecting multi-tenant deployments. A user could exploit the flaw to grant or revoke access, exfiltrate data via backups, or leak credentials like IP addresses, usernames, and CephFS keys. Administrators should apply the latest Manila patch and review tenant permissions to prevent unauthorized share manipulation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 13:55:41 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9726-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Legion Security Launches AI-Driven Security Workforce</title>
       <link>https://secubuzz.com/news/legion-security-launches-ai-driven-security-workfo-b8bd5605</link>
       <guid isPermaLink="true">https://secubuzz.com/news/legion-security-launches-ai-driven-security-workfo-b8bd5605</guid>
@@ -114,6 +213,15 @@
       <pubDate>Tue, 08 Dec 2026 13:38:28 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>SSSD Vulnerabilities Permit Root Privilege Escalation</title>
+      <link>https://secubuzz.com/news/sssd-vulnerabilities-permit-root-privilege-escalat-2a83883d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sssd-vulnerabilities-permit-root-privilege-escalat-2a83883d</guid>
+      <description><![CDATA[SSSD was found to contain multiple flaws, including CVE-2026-14474, CVE-2026-14476, and CVE-2026-104048, affecting Ubuntu 18.04 through 26.04 LTS. The vulnerabilities allow attackers to inject sudo rules granting root, write files outside GPO cache via '..' sequences, or bypass host-based access controls, potentially enabling full system compromise. Users should install SSSD updates and verify LDAP configurations to prevent privilege escalation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 13:37:29 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9725-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>DataVisor Launches Agentic Detection for Banks</title>
@@ -150,6 +258,15 @@
       <pubDate>Tue, 08 Dec 2026 12:07:27 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html">Schneier on Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>South African Port Operator Restores Terminals Following Cyberattack</title>
+      <link>https://secubuzz.com/news/south-african-port-operator-restores-terminals-fol-f6866c2d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/south-african-port-operator-restores-terminals-fol-f6866c2d</guid>
+      <description><![CDATA[South African port operator Transnet Port Terminals experienced a cyberattack that disrupted container terminal operations across its facility network. The intrusion forced technical teams to take a key operating system offline to mitigate further operational impact. Security and operations teams are actively working to restore the offline operating system and recover container terminal services.]]></description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/">SecurityWeek</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>31 Cybersecurity Deals Announced in November 2026</title>
@@ -339,123 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 09:50:30 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110537">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues valkey Security Patch</title>
-      <link>https://secubuzz.com/news/red-hat-issues-valkey-security-patch-e3ca76fc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-valkey-security-patch-e3ca76fc</guid>
-      <description><![CDATA[A security issue in Red Hat Enterprise Linux 10’s valkey component enables potential exploitation through the key-value store. Red Hat Product Security rates the flaw as Important, with a CVSS base score referenced in the advisory’s CVE links, signifying high severity. Red Hat has released a valkey update; administrators should install it promptly to address the vulnerability.]]></description>
-      <pubDate>Tue, 08 Dec 2026 09:37:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110541">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gstreamer1-plugins-base Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gstreamer1-plugins-base-security-up-5e4f0b21</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gstreamer1-plugins-base-security-up-5e4f0b21</guid>
-      <description><![CDATA[Red Hat released an important security update for gstreamer1-plugins-base on RHEL 10.2 EUS, addressing multiple vulnerabilities. The advisory cites CVSS base scores for each flaw, indicating moderate to high severity, but no active exploitation has been reported. Red Hat recommends applying the update immediately and reviewing affected systems for any residual configuration issues.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:55:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110459">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Firefox Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-firefox-security-update-f167a7c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-firefox-security-update-f167a7c2</guid>
-      <description><![CDATA[Red Hat released a security update for Firefox on RHEL 8.4 AMCS and EUS LLA platforms. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via referenced CVE links, indicating potential exploitation risk. Users should apply the update immediately through standard RHEL package channels to mitigate the identified weaknesses.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:54:09 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110460">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Thunderbird Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-thunderbird-security-update-f72efc57</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-thunderbird-security-update-f72efc57</guid>
-      <description><![CDATA[Red Hat issued an important security update for Thunderbird on RHEL 10.0 EUS, fixing several identified vulnerabilities. The advisory references CVSS base scores that range from moderate to high, yet no active exploitation has been observed. Users should apply the patch promptly and verify that their email clients are correctly configured to prevent potential compromise.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:52:13 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110454">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Woolworths Shuts Website After Breach</title>
-      <link>https://secubuzz.com/news/woolworths-shuts-website-after-breach-71ebd2fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-shuts-website-after-breach-71ebd2fb</guid>
-      <description><![CDATA[A security breach forced Woolworths, Australia’s largest supermarket chain, to shut down its website and online shopping platform. The incident exposed vulnerabilities in the e-commerce infrastructure, but no evidence of credential theft or data exfiltration has been confirmed. Woolworths has deployed emergency patches, disabled affected services, and is conducting a forensic investigation to assess the scope and mitigate future risk.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:38:40 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>7-Zip Vulnerabilities Enable Code Execution via Malicious Archives</title>
-      <link>https://secubuzz.com/news/7-zip-vulnerabilities-enable-code-execution-via-ma-ea70d336</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/7-zip-vulnerabilities-enable-code-execution-via-ma-ea70d336</guid>
-      <description><![CDATA[Six new vulnerabilities in older 7-Zip, p7zip, and p7zip-project releases allow code execution via malicious archive files. Two memory-corruption flaws enable arbitrary code execution, while four bugs cause crashes or leak limited memory, rated CVSS 7.5-8.0. Update to the latest 7-Zip version or apply vendor patches; older releases remain vulnerable until fixed.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:36:27 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/multiple-7zip-vulnerabilities/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>HashiCorp Halts Releases After GitHub CI Breach Exposing Credentials</title>
-      <link>https://secubuzz.com/news/hashicorp-halts-releases-after-github-ci-breach-ex-c05a6412</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-halts-releases-after-github-ci-breach-ex-c05a6412</guid>
-      <description><![CDATA[HashiCorp experienced a GitHub CI pipeline compromise on December 5, 2026, exposing privileged automation credentials and internal access tokens. The breach enabled attackers to harvest secrets without user interaction, threatening persistent infrastructure access and binary integrity. HashiCorp halted new Terraform and Vault releases, paused automated upgrades, and is investigating the incident while preparing a security bulletin.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:35:21 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hashicorp-restricts-terraform/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important SQLite Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-sqlite-update-f4d38aae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-sqlite-update-f4d38aae</guid>
-      <description><![CDATA[Red Hat released a security update for SQLite on Enterprise Linux 9.2, addressing local privilege escalation vulnerabilities. The advisory cites multiple CVE identifiers with CVSS scores indicating moderate potential risk, though no active exploitation has been reported. Systems should apply the update immediately and monitor logs for unauthorized activity.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:09:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110513">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitHub Repos Deceive Users Into Password Theft</title>
-      <link>https://secubuzz.com/news/github-repos-deceive-users-into-password-theft-5a9faa9e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-repos-deceive-users-into-password-theft-5a9faa9e</guid>
-      <description><![CDATA[Hackers published hundreds of fake GitHub repositories masquerading as popular Windows applications to lure users. The repos contained no software but redirected visitors to counterfeit download pages that prompted execution of a command, enabling attackers to harvest credentials; investigators later recovered password-stealing payloads. Security teams should verify repository authenticity, avoid executing unknown commands, and monitor for credential-stealing activity.]]></description>
-      <pubDate>Tue, 08 Dec 2026 08:03:02 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fake-windows-apps/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Recommends Thunderbird Update for RHEL 9.6</title>
-      <link>https://secubuzz.com/news/red-hat-recommends-thunderbird-update-for-rhel-9-6-3e2fafb7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-recommends-thunderbird-update-for-rhel-9-6-3e2fafb7</guid>
-      <description><![CDATA[Red Hat released an important security update for Thunderbird on Red Hat Enterprise Linux 9.6 Extended Update Support. The advisory references multiple CVEs that expose Thunderbird to potential remote code execution or privilege escalation, with CVSS scores indicating significant risk. Administrators should apply the available patch immediately and review system logs for any anomalous activity.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:58:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110480">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Infosecurity Europe 2027 Conference</title>
-      <link>https://secubuzz.com/news/infosecurity-europe-2027-conference-cd44d544</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/infosecurity-europe-2027-conference-cd44d544</guid>
-      <description><![CDATA[Infosecurity Europe 2027 is a major cybersecurity conference scheduled for the upcoming year, drawing global participants. The event will feature industry leaders, product showcases, and sessions on emerging threats, regulatory changes, and defense strategies. Attendees should plan early to secure participation, network with vendors, and stay informed on the latest security developments.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:55:21 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/upcoming-events-and-webinars-uk/infosecurity-europe-2027/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>WhatsApp Deploys On-Device Scam Detection</title>
-      <link>https://secubuzz.com/news/whatsapp-deploys-on-device-scam-detection-7b52b26d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-deploys-on-device-scam-detection-7b52b26d</guid>
-      <description><![CDATA[Meta’s WhatsApp is rolling out Scam Alert, an optional on-device feature that warns users when a message may be a scam. The tool pauses the chat, displays sender location and group details, and provides guidance without compromising end-to-end encryption. Users can enable the feature in settings, and the system relies on local heuristics to detect suspicious patterns, reducing phishing risk.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:44:42 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fortra Revokes Cobalt Strike Keys After Attack</title>
-      <link>https://secubuzz.com/news/fortra-revokes-cobalt-strike-keys-after-attack-93b68ca7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortra-revokes-cobalt-strike-keys-after-attack-93b68ca7</guid>
-      <description><![CDATA[Fortra took its Cobalt Strike download server offline and revoked all license keys after an AI-driven cybersecurity event that compromised the platform. The incident exposed a flaw that let attackers misuse credentials, enabling remote code execution. Fortra recommends users delete existing keys, download fresh ones, and apply vendor hardening guidelines to mitigate future exploitation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:36:09 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

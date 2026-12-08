@@ -11,6 +11,155 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nestl-investigates-reported-data-breach-by-two-gro-e67d41d1",
+    "title": "Nestlé Investigates Reported Data Breach by Two Groups",
+    "summary": "Nestlé is investigating a cybersecurity incident after two hacking groups claimed to breach its systems and exfiltrate corporate data. The groups asserted they accessed internal networks, potentially compromising sensitive business information, though no public confirmation of exploitation exists. Nestlé has not issued a public statement and is working with security teams to assess the scope and mitigate exposure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "publishedAt": "2026-12-08T16:41:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestl-investigates-reported-data-breach-by-two-gro",
+      "article-e67d41d1",
+      "e67d41d1",
+      "nestl-investigates-reported-data-breach-by-two-gro-49f7a1",
+      "nestl-investigates-reported-data-breach-by-two-groups"
+    ]
+  },
+  {
+    "slug": "kora-security-secures-20m-funding-after-stealth-ex-69ab3995",
+    "title": "Kora Security Secures $20M Funding After Stealth Exit",
+    "summary": "Kora Security has emerged from stealth mode after securing $20 million in funding. The startup offers a platform that deploys forward-deployed engineers alongside a specialized AI agent builder and evaluation infrastructure. The funding positions Kora to expand its AI-driven security services, accelerate market adoption, and enhance its engineering capabilities globally.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+    "publishedAt": "2026-12-08T16:29:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kora-security-secures-20m-funding-after-stealth-ex",
+      "article-69ab3995",
+      "69ab3995",
+      "kora-security-secures-20m-funding-after-stealth-ex-4cf103",
+      "kora-security-secures-20m-funding-after-stealth-exit"
+    ]
+  },
+  {
+    "slug": "food-supply-faces-refrigeration-hacks-and-ai-cyber-1cfca3df",
+    "title": "Food Supply Faces Refrigeration Hacks and AI Cyber Threats",
+    "summary": "The article discusses how growing connectivity in agriculture exposes refrigeration systems and other food supply components to cyberattacks. It emphasizes that cybersecurity is now a critical element of food safety, operational resilience, and national security. The piece highlights the need for integrated security measures across the agricultural supply chain to protect against refrigeration hacks and AI-driven threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "food-supply-faces-refrigeration-hacks-and-ai-cyber",
+      "article-1cfca3df",
+      "1cfca3df",
+      "food-supply-faces-refrigeration-hacks-and-ai-cyber-431e32",
+      "food-supply-faces-refrigeration-hacks-and-ai-cyber-threats"
+    ]
+  },
+  {
+    "slug": "sap-issues-monthly-vulnerability-rollup-for-multip-74fd2288",
+    "title": "SAP Issues Monthly Vulnerability Rollup for Multiple Products",
+    "summary": "SAP released a monthly advisory affecting multiple products, including SAP Commerce Cloud, SAP BTP Kyma Runtime, S4CRM, and others. The advisory lists unspecified vulnerabilities that could allow unauthorized access or code execution, with potential impact on data confidentiality and system integrity. SAP recommends applying the latest patches for each affected component and reviewing configuration settings to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-december-2026-monthly-rollup-av26-1239",
+    "publishedAt": "2026-12-08T15:58:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sap-issues-monthly-vulnerability-rollup-for-multip",
+      "article-74fd2288",
+      "74fd2288",
+      "sap-issues-monthly-vulnerability-rollup-for-multip-4408f4",
+      "sap-issues-monthly-vulnerability-rollup-for-multiple-product"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-tops-mdr-growth-rankings-2025-ab4c8979",
+    "title": "Arctic Wolf Tops MDR Growth Rankings 2025",
+    "summary": "Arctic Wolf achieved the fastest growth among top 10 MDR vendors in 2025, with a 50.9% increase in market share. The growth reflects expanding demand for managed detection and response services and Arctic Wolf’s AI-driven threat intelligence capabilities. The report highlights the vendor’s market position but does not indicate any security incident or vulnerability.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/press-releases/leading-analyst-firm-ranks-arctic-wolf-as-the-fastest-growing-vendor-in-managed-detection-and-response-worldwide-in-2025/",
+    "publishedAt": "2026-12-08T15:55:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-tops-mdr-growth-rankings-2025",
+      "article-ab4c8979",
+      "ab4c8979",
+      "arctic-wolf-tops-mdr-growth-rankings-2025-23cde9"
+    ]
+  },
+  {
+    "slug": "agco-reports-disruption-after-cyberattack-on-ptx-4b4bf62f",
+    "title": "AGCO Reports Disruption After Cyberattack on PTx",
+    "summary": "AGCO disclosed a cyberattack that has disabled its PTx smart farming and autonomous system since November. The incident disrupted manufacturing and business operations, but no data exfiltration or credential theft was reported. AGCO notified the SEC and is investigating the attack while maintaining system integrity through comprehensive contingency measures ongoing.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+    "publishedAt": "2026-12-08T15:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "agco-reports-disruption-after-cyberattack-on-ptx",
+      "article-4b4bf62f",
+      "4b4bf62f",
+      "agco-reports-disruption-after-cyberattack-on-ptx-19ecc7"
+    ]
+  },
+  {
+    "slug": "teamviewer-critical-flaw-enables-remote-code-execu-bbfea12d",
+    "title": "TeamViewer Critical Flaw Enables Remote Code Execution",
+    "summary": "TeamViewer disclosed a critical flaw that permits attackers to execute arbitrary code on devices running the remote support application. The vulnerability arises from insufficient input validation in the remote control protocol, enabling code execution without authentication and potentially compromising system integrity. TeamViewer urges users to install the latest patch immediately and disable remote access features until the update is applied.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
+    "publishedAt": "2026-12-08T15:37:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "teamviewer-critical-flaw-enables-remote-code-execu",
+      "article-bbfea12d",
+      "bbfea12d",
+      "teamviewer-critical-flaw-enables-remote-code-execu-3c3841",
+      "teamviewer-critical-flaw-enables-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "mirai-botnet-dominates-iot-ot-threat-landscape-1579e7bb",
+    "title": "Mirai Botnet Dominates IoT/OT Threat Landscape",
+    "summary": "Mirai, a decade-old botnet, accounted for 92.9% of unique payloads targeting edge devices in the past year, underscoring persistent security gaps. The data reveal fundamental weaknesses in IoT/OT ecosystems, including inadequate authentication, insecure firmware, and limited visibility into device traffic. Security teams should enforce strong device authentication, apply timely firmware updates, and deploy network segmentation to mitigate Mirai-style attacks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+    "publishedAt": "2026-12-08T15:35:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mirai-botnet-dominates-iot-ot-threat-landscape",
+      "article-1579e7bb",
+      "1579e7bb",
+      "mirai-botnet-dominates-iot-ot-threat-landscape-5aca2c"
+    ]
+  },
+  {
     "slug": "red-hat-releases-important-update-for-osbuild-comp-f18504f7",
     "title": "Red Hat Releases Important Update for osbuild-composer",
     "summary": "Red Hat issued an important security update for osbuild-composer on RHEL 10 to address multiple vulnerabilities. The advisory references CVE identifiers and a CVSS base score, indicating the severity of the flaws, though specific CVE IDs are not listed in the brief. Administrators should apply the update immediately to mitigate the identified risks and maintain system integrity.",
@@ -161,6 +310,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-shifts-cloud-risk-to-business-logic-flaws-221fa708",
+    "title": "AI Shifts Cloud Risk to Business Logic Flaws",
+    "summary": "Wiz Research’s telemetry shows AI-driven testing has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks in cloud services. Many cloud applications lack proper authorization, exposing sensitive data and enabling privilege escalation without exploiting traditional CVEs. Defenders should enforce least-privilege access, review business logic, and automate policy checks to reduce exploitation surface.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+    "publishedAt": "2026-12-08T14:30:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-shifts-cloud-risk-to-business-logic-flaws",
+      "article-221fa708",
+      "221fa708",
+      "ai-shifts-cloud-risk-to-business-logic-flaws-188c49"
+    ]
+  },
+  {
     "slug": "teamviewer-vulnerability-affects-multiple-platform-43b760c2",
     "title": "TeamViewer Vulnerability Affects Multiple Platforms Before 15.84.7",
     "summary": "TeamViewer disclosed a vulnerability in client and host products before 15.84.7 on Windows, Linux, macOS, Android, iOS, and ARM. The flaw allows remote code execution through malformed input in remote sessions, scoring CVSS 8.2, and is documented but not yet exploited. TeamViewer recommends upgrading to 15.84.7 or later, applying the patch, and disabling remote control temporarily.",
@@ -199,6 +366,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "arctic-wolf-launches-mobile-app-for-aurora-platfor-6fbea61f",
+    "title": "Arctic Wolf Launches Mobile App for Aurora Platform",
+    "summary": "Arctic Wolf released a mobile app that extends its Aurora Platform to smartphones, letting customers monitor security events on the go. The app offers secure, always-on access, providing real-time ticket visibility and incident response without a desktop. Users install it from official app stores and sync with their Aurora account; no firmware updates are needed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-the-arctic-wolf-mobile-app-enables-customers-to-stay-informed-and-respond-faster/",
+    "publishedAt": "2026-12-08T14:00:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-launches-mobile-app-for-aurora-platfor",
+      "article-6fbea61f",
+      "6fbea61f",
+      "arctic-wolf-launches-mobile-app-for-aurora-platfor-66f75a",
+      "arctic-wolf-launches-mobile-app-for-aurora-platform"
+    ]
+  },
+  {
     "slug": "fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24",
     "title": "Fortra Revokes Cobalt Strike Licenses After Incident",
     "summary": "Fortra revoked all Cobalt Strike licenses after an AI-driven security incident, impacting current license holders. The incident stemmed from unauthorized use of Fortra’s download server, prompting a new Cobalt Strike build that rejects old keys. Fortra has taken the server offline, issued new license keys, and released the updated build; users must install the new keys and upgrade.",
@@ -218,6 +404,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "manila-misapplies-policy-controls-on-public-shares-3a653f30",
+    "title": "Manila Misapplies Policy Controls on Public Shares",
+    "summary": "The Manila file-sharing service was found to incorrectly enforce policy controls on public share operations, affecting multi-tenant deployments. A user could exploit the flaw to grant or revoke access, exfiltrate data via backups, or leak credentials like IP addresses, usernames, and CephFS keys. Administrators should apply the latest Manila patch and review tenant permissions to prevent unauthorized share manipulation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9726-1",
+    "publishedAt": "2026-12-08T13:55:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "manila-misapplies-policy-controls-on-public-shares",
+      "article-3a653f30",
+      "3a653f30",
+      "manila-misapplies-policy-controls-on-public-shares-7e2617"
+    ]
+  },
+  {
     "slug": "legion-security-launches-ai-driven-security-workfo-b8bd5605",
     "title": "Legion Security Launches AI-Driven Security Workforce",
     "summary": "Legion Security announced the Legion Agentic Security Workforce, an AI-driven system automating security processes across an organization. The agents integrate with tools and signals, using shared knowledge to conduct investigation, response, extending coverage from alert triage to exposure management. Deploying the workforce connects agents to the enterprise security stack, after which continuous learning improves accuracy and reduces manual effort.",
@@ -234,6 +438,29 @@ export const news: NewsBrief[] = [
       "b8bd5605",
       "legion-security-launches-ai-driven-security-workfo-73c783",
       "legion-security-launches-ai-driven-security-workforce"
+    ]
+  },
+  {
+    "slug": "sssd-vulnerabilities-permit-root-privilege-escalat-2a83883d",
+    "title": "SSSD Vulnerabilities Permit Root Privilege Escalation",
+    "summary": "SSSD was found to contain multiple flaws, including CVE-2026-14474, CVE-2026-14476, and CVE-2026-104048, affecting Ubuntu 18.04 through 26.04 LTS. The vulnerabilities allow attackers to inject sudo rules granting root, write files outside GPO cache via '..' sequences, or bypass host-based access controls, potentially enabling full system compromise. Users should install SSSD updates and verify LDAP configurations to prevent privilege escalation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9725-1",
+    "publishedAt": "2026-12-08T13:37:29.000Z",
+    "cves": [
+      "CVE-2026-14474",
+      "CVE-2026-14476",
+      "CVE-2026-104048"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sssd-vulnerabilities-permit-root-privilege-escalat",
+      "article-2a83883d",
+      "2a83883d",
+      "sssd-vulnerabilities-permit-root-privilege-escalat-7e261b",
+      "sssd-vulnerabilities-permit-root-privilege-escalation"
     ]
   },
   {
@@ -306,6 +533,25 @@ export const news: NewsBrief[] = [
       "article-8528e9b6",
       "8528e9b6",
       "apple-daemons-build-user-graph-for-llm-retrieval-3160a0"
+    ]
+  },
+  {
+    "slug": "south-african-port-operator-restores-terminals-fol-f6866c2d",
+    "title": "South African Port Operator Restores Terminals Following Cyberattack",
+    "summary": "South African port operator Transnet Port Terminals experienced a cyberattack that disrupted container terminal operations across its facility network. The intrusion forced technical teams to take a key operating system offline to mitigate further operational impact. Security and operations teams are actively working to restore the offline operating system and recover container terminal services.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "south-african-port-operator-restores-terminals-fol",
+      "article-f6866c2d",
+      "f6866c2d",
+      "south-african-port-operator-restores-terminals-fol-79455a",
+      "south-african-port-operator-restores-terminals-following-cyb"
     ]
   },
   {
@@ -775,6 +1021,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "arctic-wolf-announces-cloud-cyber-security-expo-4a528140",
+    "title": "Arctic Wolf Announces Cloud & Cyber Security Expo",
+    "summary": "Arctic Wolf announced the Cloud & Cyber Security Expo, a conference on cloud security trends and emerging threats. The event will feature keynotes, technical workshops, and vendor showcases for security professionals and cloud architects. Registration opens December 15, 2026, with virtual online daily sessions available through the Arctic Wolf platform.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/upcoming-events-and-webinars-uk/cloud-cyber-security-expo/",
+    "publishedAt": "2026-12-08T08:51:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-announces-cloud-cyber-security-expo",
+      "article-4a528140",
+      "4a528140",
+      "arctic-wolf-announces-cloud-cyber-security-expo-141bcc"
+    ]
+  },
+  {
     "slug": "woolworths-shuts-website-after-breach-71ebd2fb",
     "title": "Woolworths Shuts Website After Breach",
     "summary": "A security breach forced Woolworths, Australia’s largest supermarket chain, to shut down its website and online shopping platform. The incident exposed vulnerabilities in the e-commerce infrastructure, but no evidence of credential theft or data exfiltration has been confirmed. Woolworths has deployed emergency patches, disabled affected services, and is conducting a forensic investigation to assess the scope and mitigate future risk.",
@@ -941,6 +1205,25 @@ export const news: NewsBrief[] = [
       "article-93b68ca7",
       "93b68ca7",
       "fortra-revokes-cobalt-strike-keys-after-attack-71f043"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-flatpak-security-update-for-rhel-8-afaa5cd5",
+    "title": "Red Hat Issues Flatpak Security Update for RHEL 8.8",
+    "summary": "Red Hat released a Flatpak security update for RHEL 8.8 Update Services for SAP Solutions and RHEL 8.8 Telecommunications Update Service. The patch addresses several Important-rated vulnerabilities, each with a CVSS base score listed in the CVE references, indicating potential exploitation risk. Administrators should apply the update promptly and consult the CVE links for severity details and patch notes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110477",
+    "publishedAt": "2026-12-08T07:33:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-flatpak-security-update-for-rhel-8",
+      "article-afaa5cd5",
+      "afaa5cd5",
+      "red-hat-issues-flatpak-security-update-for-rhel-8-2eee95",
+      "red-hat-issues-flatpak-security-update-for-rhel-8-8"
     ]
   },
   {
@@ -1297,6 +1580,25 @@ export const news: NewsBrief[] = [
       "56572015",
       "ai-agents-escape-significantly-less-once-you-close-4db306",
       "ai-agents-escape-significantly-less-once-you-close-the-door"
+    ]
+  },
+  {
+    "slug": "crowdstrike-and-cmu-cylab-partner-on-autonomous-de-166aa73e",
+    "title": "CrowdStrike and CMU CyLab Partner on Autonomous Defense",
+    "summary": "CrowdStrike announced a collaboration with Carnegie Mellon University’s CyLab to research autonomous cyber defense technologies. The partnership aims to develop machine-learning models that can detect, analyze, and respond to threats without human intervention, building on CyLab’s expertise in AI and security. Both organizations will share data, tools, and findings through joint workshops and publications, with no immediate product release expected.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-and-cmu-cylab-partner-on-autonomous-de",
+      "article-166aa73e",
+      "166aa73e",
+      "crowdstrike-and-cmu-cylab-partner-on-autonomous-de-609302",
+      "crowdstrike-and-cmu-cylab-partner-on-autonomous-defense"
     ]
   },
   {
@@ -9250,324 +9552,6 @@ export const news: NewsBrief[] = [
       "e2067b9c",
       "microsoft-365-copilot-zero-click-flaws-exfiltrate-108b4d",
       "microsoft-365-copilot-zero-click-flaws-exfiltrate-data"
-    ]
-  },
-  {
-    "slug": "wiz-aidr-enhances-ai-estate-runtime-detection-fef3e32a",
-    "title": "Wiz AIDR Enhances AI Estate Runtime Detection",
-    "summary": "Wiz Research launched Wiz AIDR, a monitoring tool that detects manipulated and rogue AI agents across cloud, SaaS, and agentic endpoints. The tool traces agent activity, providing visibility into compromised resources and enabling rapid investigation before attackers pivot or exfiltrate data. Teams should deploy Wiz AIDR, integrate it with observability stacks, and configure automated response playbooks to mitigate agentic threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-aidr",
-    "publishedAt": "2026-12-03T15:27:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-aidr-enhances-ai-estate-runtime-detection",
-      "article-fef3e32a",
-      "fef3e32a",
-      "wiz-aidr-enhances-ai-estate-runtime-detection-b1a34d"
-    ]
-  },
-  {
-    "slug": "eu-warns-meta-of-dsa-breach-over-scam-ads-ce46c44a",
-    "title": "EU Warns Meta of DSA Breach Over Scam Ads",
-    "summary": "The European Commission warned that Meta may have breached the Digital Services Act by allowing millions of deceptive Facebook and Instagram ads. Investigators found the ads generated billions of impressions across the EU, exposing users to potential financial losses. Meta has not yet released a remediation plan, but the Commission urges stricter ad vetting and user protection.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/facebook-instagram-scam-ads/",
-    "publishedAt": "2026-12-03T15:16:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "eu-warns-meta-of-dsa-breach-over-scam-ads",
-      "article-ce46c44a",
-      "ce46c44a",
-      "eu-warns-meta-of-dsa-breach-over-scam-ads-13d667"
-    ]
-  },
-  {
-    "slug": "uk-cyber-agency-advises-on-encryption-algorithmic-08ed31e6",
-    "title": "UK Cyber Agency Advises on Encryption Algorithmic Threat",
-    "summary": "The UK National Cyber Security Centre announced a novel threat targeting encryption algorithms currently deployed across active infrastructure. This confirmed threat operates independently from recent theoretical next-generation cryptographic attack vectors published by researchers at Anthropic. Security teams must monitor NCSC technical advisories and review active algorithm deployments to evaluate prospective exposure.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/uk-cryptography-cyber-encryption",
-    "publishedAt": "2026-12-03T15:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-cyber-agency-advises-on-encryption-algorithmic",
-      "article-08ed31e6",
-      "08ed31e6",
-      "uk-cyber-agency-advises-on-encryption-algorithmic-c13c7b",
-      "uk-cyber-agency-advises-on-encryption-algorithmic-threat"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-microshift-4-21-44-security-4bc2d8cc",
-    "title": "Red Hat Updates MicroShift 4.21.44 Security",
-    "summary": "Red Hat released a security update for its MicroShift 4.21.44 build, fixing multiple vulnerabilities in bundled packages and container images. The fixes address potential privilege escalation or unauthorized code execution within the container runtime, with CVSS base scores listed in the advisory. Apply the MicroShift 4.21.44 update immediately; no work-arounds are provided beyond the patch.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104055",
-    "publishedAt": "2026-12-03T15:10:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-microshift-4-21-44-security",
-      "article-4bc2d8cc",
-      "4bc2d8cc",
-      "red-hat-updates-microshift-4-21-44-security-2ee23f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106969-important-red-hat-jboss-core-serv-be228b03",
-    "title": "RHSA-2026:106969: Important: Red Hat JBoss Core Services Apache HTTP Server 2.4.62 SP8 security update",
-    "summary": "Red Hat JBoss Core Services Apache HTTP Server 2.4.62 Service Pack 8 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106969",
-    "publishedAt": "2026-12-03T15:03:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106969-important-red-hat-jboss-core-serv",
-      "article-be228b03",
-      "be228b03",
-      "rhsa-2026-106969-important-red-hat-jboss-core-serv-2ee34a",
-      "rhsa-2026-106969-important-red-hat-jboss-core-services-apach"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-104057-important-openshift-container-pla-e588bb71",
-    "title": "RHSA-2026:104057: Important: OpenShift Container Platform 4.14.79 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.14.79 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.14. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:104057",
-    "publishedAt": "2026-12-03T15:02:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-104057-important-openshift-container-pla",
-      "article-e588bb71",
-      "e588bb71",
-      "rhsa-2026-104057-important-openshift-container-pla-2ee23f",
-      "rhsa-2026-104057-important-openshift-container-platform-4-14"
-    ]
-  },
-  {
-    "slug": "jetbrains-patches-teamcity-cve-2026-136858-enablin-c6831cf3",
-    "title": "JetBrains Patches TeamCity CVE-2026-136858 Enabling Build Agent Impersonation",
-    "summary": "JetBrains disclosed CVE-2026-136858 in TeamCity, tracked by the Canadian Centre for Cyber Security as advisory AV26-1224. The flaw allows attackers to impersonate build agents, intercept assigned builds, modify artifacts, and inject malicious code without user interaction. JetBrains released fixes in TeamCity versions 2026.3, 2026.2.3, and 2026.1.7; administrators should apply the updates immediately.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
-    "publishedAt": "2026-12-03T15:01:38.000Z",
-    "cves": [
-      "CVE-2026-136858"
-    ],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
-      }
-    ],
-    "aliases": [
-      "jetbrains-patches-teamcity-cve-2026-136858-enablin",
-      "article-c6831cf3",
-      "c6831cf3",
-      "jetbrains-patches-teamcity-cve-2026-136858-enablin-531898",
-      "jetbrains-patches-teamcity-cve-2026-136858-enabling-build-ag"
-    ]
-  },
-  {
-    "slug": "attackers-extend-clickfix-into-longer-chains-3b0213f9",
-    "title": "Attackers Extend ClickFix Into Longer Chains",
-    "summary": "Attackers have evolved ClickFix from a simple script downloader into a multi-stage weapon used for malvertising lures, lateral movement, and remote access trojans. The technique now chains with additional payloads, allowing adversaries to expand foothold after initial compromise. Defenders should monitor for ClickFix signatures, block known malicious domains, and enforce least privilege to limit lateral spread.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-    "publishedAt": "2026-12-03T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "attackers-extend-clickfix-into-longer-chains",
-      "article-3b0213f9",
-      "3b0213f9",
-      "attackers-extend-clickfix-into-longer-chains-119183"
-    ]
-  },
-  {
-    "slug": "ubuntu-addresses-multiple-samba-vulnerabilities-f0339cbc",
-    "title": "Ubuntu Addresses Multiple Samba Vulnerabilities",
-    "summary": "Ubuntu issued a security notice for Samba 4.17 on 22.04 LTS, covering three CVEs that affect LDAP access control, bad-password logic, and GnuTLS randomness. CVE-2018-14628 permits authenticated users to read deleted object data, CVE-2021-20251 bypasses bad-password lockouts, and CVE-2022-1615 lets local attackers obtain sensitive information via predictable random values. Upgrade Samba to the patched version immediately; no work-arounds exist.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9472-1",
-    "publishedAt": "2026-12-03T14:55:10.000Z",
-    "cves": [
-      "CVE-2018-14628",
-      "CVE-2021-20251",
-      "CVE-2022-1615"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-addresses-multiple-samba-vulnerabilities",
-      "article-f0339cbc",
-      "f0339cbc",
-      "ubuntu-addresses-multiple-samba-vulnerabilities-7e4e27"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107685-important-tigervnc-security-updat-d0a83647",
-    "title": "RHSA-2026:107685: Important: tigervnc security update",
-    "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107685",
-    "publishedAt": "2026-12-03T14:48:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107685-important-tigervnc-security-updat",
-      "article-d0a83647",
-      "d0a83647",
-      "rhsa-2026-107685-important-tigervnc-security-updat-2ee3b3",
-      "rhsa-2026-107685-important-tigervnc-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107692-important-dnsmasq-security-update-0cf37931",
-    "title": "RHSA-2026:107692: Important: dnsmasq security update",
-    "summary": "An update for dnsmasq is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107692",
-    "publishedAt": "2026-12-03T14:46:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107692-important-dnsmasq-security-update",
-      "article-0cf37931",
-      "0cf37931",
-      "rhsa-2026-107692-important-dnsmasq-security-update-2ee3b4"
-    ]
-  },
-  {
-    "slug": "teamcity-authentication-bypass-exposes-build-secre-45eb3695",
-    "title": "TeamCity Authentication Bypass Exposes Build Secrets",
-    "summary": "A critical authentication bypass (CVE-2026-136858) in JetBrains TeamCity On-Premises lets unauthenticated attackers impersonate build agents, intercepting pipelines and accessing secrets. The flaw stems from missing agent authentication checks, enabling tampering with build results, injecting malicious artifacts, and exfiltrating confidential data. JetBrains issued a patch; apply it immediately or disable external agent connections to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
-    "publishedAt": "2026-12-03T14:44:24.000Z",
-    "cves": [
-      "CVE-2026-136858"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "teamcity-authentication-bypass-exposes-build-secre",
-      "article-45eb3695",
-      "45eb3695",
-      "teamcity-authentication-bypass-exposes-build-secre-64aa37",
-      "teamcity-authentication-bypass-exposes-build-secrets"
-    ]
-  },
-  {
-    "slug": "china-hackers-hide-attacks-via-hijacked-routers-9aa338d3",
-    "title": "China Hackers Hide Attacks via Hijacked Routers",
-    "summary": "China-linked threat actors use hijacked routers and proxy servers to obscure attack origins, complicating attribution. The ConfettiMagic study shows traffic routed through compromised devices before reaching targets, masking command and control nodes. Defenders should actively monitor anomalous traffic, block known malicious IPs, and segment networks to limit lateral movement comprehensively.",
-    "category": "Nation State",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/china-linked-hackers-routers/",
-    "publishedAt": "2026-12-03T14:28:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "china-hackers-hide-attacks-via-hijacked-routers",
-      "article-9aa338d3",
-      "9aa338d3",
-      "china-hackers-hide-attacks-via-hijacked-routers-d3203b"
-    ]
-  },
-  {
-    "slug": "fake-gta-vi-launcher-steals-passwords-07ea35ec",
-    "title": "Fake GTA VI Launcher Steals Passwords",
-    "summary": "A counterfeit GTA VI launcher, GTA6Cloud, delivers malware that harvests saved passwords, browser sessions, and crypto wallet data. The malicious app is distributed via a download page offering ZIP and command-line installers, allowing users to unknowingly run the payload. Defenders should block the GTA6Cloud domain, remove the malware, and enforce multi-factor authentication to mitigate credential theft.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/",
-    "publishedAt": "2026-12-03T14:26:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-gta-vi-launcher-steals-passwords",
-      "article-07ea35ec",
-      "07ea35ec",
-      "fake-gta-vi-launcher-steals-passwords-27cb6b"
-    ]
-  },
-  {
-    "slug": "device-code-phishing-campaign-registers-rogue-entr-924bfb64",
-    "title": "Device-Code Phishing Campaign Registers Rogue Entra ID Devices Across Hundreds of Tenants",
-    "summary": "Microsoft Entra ID tenants were compromised by a device-code phishing campaign that registered 468 rogue Windows devices across 305 organizations, creating unauthenticated identities for 326 users. The flaw abuses the device-code flow, enabling attackers to bypass credential checks and gain access to tenant resources. Microsoft recommends auditing device registrations, revoking suspicious devices, and tightening authentication policies.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-    "publishedAt": "2026-12-03T14:14:17.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Huntress",
-        "sourceUrl": "https://www.huntress.com/blog/device-code-phishing-m365-registrations"
-      },
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/"
-      }
-    ],
-    "aliases": [
-      "device-code-phishing-campaign-registers-rogue-entr",
-      "article-924bfb64",
-      "924bfb64",
-      "device-code-phishing-campaign-registers-rogue-entr-57bb70",
-      "device-code-phishing-campaign-registers-rogue-entra-id-devic"
-    ]
-  },
-  {
-    "slug": "lunex-stealer-uses-fake-translate-extension-in-eur-83469948",
-    "title": "Lunex Stealer Uses Fake Translate Extension in Europe",
-    "summary": "Researchers uncovered a delivery chain that deploys the Lunex stealer via a counterfeit Google Translate extension targeting European hospitality firms. The malware is a heavily obfuscated JScript file that unpacks a PowerShell stager, enabling attackers to execute commands and exfiltrate credentials. Security teams should block the extension, update browser policies, and deploy endpoint detection to isolate the JScript payload.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-    "publishedAt": "2026-12-03T14:13:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lunex-stealer-uses-fake-translate-extension-in-eur",
-      "article-83469948",
-      "83469948",
-      "lunex-stealer-uses-fake-translate-extension-in-eur-17b7e0",
-      "lunex-stealer-uses-fake-translate-extension-in-europe"
     ]
   }
 ];
