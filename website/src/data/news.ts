@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-critical-kernel-security-update-eeac44ed",
+    "title": "Red Hat Releases Critical Kernel Security Update",
+    "summary": "Red Enterprise Linux 9 kernel receives a critical security update addressing multiple vulnerabilities that could allow local privilege escalation. The update contains bug fixes and enhancements; each flaw is assigned a CVSS base score, but no single CVE is named in the advisory. Red Hat recommends applying the latest kernel package immediately to mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109533",
+    "publishedAt": "2026-12-08T03:00:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-security-update",
+      "article-eeac44ed",
+      "eeac44ed",
+      "red-hat-releases-critical-kernel-security-update-2ee498"
+    ]
+  },
+  {
     "slug": "red-hat-releases-moderate-update-for-qt5-qtbase-e200d18d",
     "title": "Red Hat Releases Moderate Update for qt5-qtbase",
     "summary": "Red Hat issued a moderate security update for the qt5-qtbase component on Red Hat Enterprise Linux 9. The update addresses multiple vulnerabilities rated Moderate on the CVSS scale, with each CVE listed in the references. Security teams should apply the update immediately to mitigate potential exploitation of the affected Qt libraries.",
@@ -81,6 +99,25 @@ export const news: NewsBrief[] = [
       "55d89fe1",
       "aarp-shuts-systems-offline-amid-ai-security-concer-2ff86f",
       "aarp-shuts-systems-offline-amid-ai-security-concerns"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-moderate-iscsi-initiator-utils-up-4c5ffbfd",
+    "title": "Red Hat releases moderate iscsi-initiator-utils update for RHEL10",
+    "summary": "Red Hat released a moderate update for iscsi-initiator-utils on RHEL 10, fixing vulnerabilities that could allow remote code execution via iSCSI sessions. The advisory lists CVE references but no public exploit; CVSS scores indicate moderate severity, potentially enabling unauthenticated attackers to compromise systems. Apply the patch via yum/dnf immediately and monitor iSCSI traffic for anomalies to mitigate exploitation risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109967",
+    "publishedAt": "2026-12-07T23:17:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-iscsi-initiator-utils-up",
+      "article-4c5ffbfd",
+      "4c5ffbfd",
+      "red-hat-releases-moderate-iscsi-initiator-utils-up-2ee4a7",
+      "red-hat-releases-moderate-iscsi-initiator-utils-update-for-r"
     ]
   },
   {
@@ -178,6 +215,25 @@ export const news: NewsBrief[] = [
       "e5d3652e",
       "red-enterprise-linux-10-2-update-for-iscsi-initiat-2ee4a4",
       "red-enterprise-linux-10-2-update-for-iscsi-initiator-utils"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-moderate-iscsi-initiator-utils-up-36081de8",
+    "title": "Red Hat releases moderate iscsi-initiator-utils update",
+    "summary": "Red Hat released a moderate update for iscsi-initiator-utils on RHEL 8, fixing vulnerabilities that could allow remote code execution via iSCSI sessions. The advisory lists CVE references but no public exploit; CVSS scores indicate moderate severity, potentially enabling unauthenticated attackers to compromise systems. Apply the patch via yum/dnf immediately and monitor iSCSI traffic for anomalies to mitigate exploitation risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109883",
+    "publishedAt": "2026-12-07T22:33:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-iscsi-initiator-utils-up",
+      "article-36081de8",
+      "36081de8",
+      "red-hat-releases-moderate-iscsi-initiator-utils-up-2ee4a4",
+      "red-hat-releases-moderate-iscsi-initiator-utils-update"
     ]
   },
   {
@@ -4162,24 +4218,6 @@ export const news: NewsBrief[] = [
       "article-e5d8faf7",
       "e5d8faf7",
       "fbi-alerts-artex-ai-fuels-automated-attacks-190f54"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-security-update-276a75d9",
-    "title": "Red Hat Releases Critical Kernel Security Update",
-    "summary": "Red Hat issued a critical kernel security update for Enterprise Linux 9.6 Extended Update Support, addressing multiple high-impact vulnerabilities. The update mitigates CVEs that allow unauthenticated local privilege escalation and kernel memory corruption, with CVSS scores ranging from 7.5 to 9.0. Administrators should apply the RHSA-2026:109177 package immediately and verify kernel integrity to ensure system security.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109177",
-    "publishedAt": "2026-12-06T04:41:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-security-update",
-      "article-276a75d9",
-      "276a75d9",
-      "red-hat-releases-critical-kernel-security-update-2ee489"
     ]
   },
   {
@@ -9475,68 +9513,6 @@ export const news: NewsBrief[] = [
       "4452a188",
       "zdi-26-1175-openoffice-hypersql-incorrect-resource-77f3c7",
       "zdi-26-1175-openoffice-hypersql-incorrect-resource-transfer-"
-    ]
-  },
-  {
-    "slug": "libreoffice-arbitrary-file-creation-vulnerability-8a1b8388",
-    "title": "LibreOffice Arbitrary File Creation Vulnerability",
-    "summary": "A file creation flaw in LibreOffice’s HyperSQL component lets attackers write arbitrary files when a user opens a malicious document or visits a malicious page. The vulnerability, CVE-2026-101353, scores 7.8 on CVSS and requires user interaction, but can enable persistence or code execution. LibreOffice has issued a patch in the latest update; apply it or disable HyperSQL as a workaround.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1174/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-101353"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "libreoffice-arbitrary-file-creation-vulnerability",
-      "article-8a1b8388",
-      "8a1b8388",
-      "libreoffice-arbitrary-file-creation-vulnerability-77f3c7"
-    ]
-  },
-  {
-    "slug": "zdi-26-1173-libreoffice-pict-image-parsing-uniniti-28ed93e5",
-    "title": "ZDI-26-1173: LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-101351.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1173/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-101351"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1173-libreoffice-pict-image-parsing-uniniti",
-      "article-28ed93e5",
-      "28ed93e5",
-      "zdi-26-1173-libreoffice-pict-image-parsing-uniniti-77f3c7",
-      "zdi-26-1173-libreoffice-pict-image-parsing-uninitialized-mem"
-    ]
-  },
-  {
-    "slug": "libreoffice-pdf-parsing-integer-overflow-exploitab-1faa49c1",
-    "title": "LibreOffice PDF Parsing Integer Overflow Exploitable via RCE",
-    "summary": "LibreOffice is vulnerable to a PDF parsing integer overflow that permits remote code execution. CVE-2026-84234 requires user interaction but can fully compromise a system when a malicious document is opened. LibreOffice has released a patch; users should update to the latest version or apply the vendor’s advisory to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1179/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-84234"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "libreoffice-pdf-parsing-integer-overflow-exploitab",
-      "article-1faa49c1",
-      "1faa49c1",
-      "libreoffice-pdf-parsing-integer-overflow-exploitab-77f3c7",
-      "libreoffice-pdf-parsing-integer-overflow-exploitable-via-rce"
     ]
   }
 ];

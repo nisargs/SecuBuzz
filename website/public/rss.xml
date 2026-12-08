@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:38:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:44:25 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Critical Kernel Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-eeac44ed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-eeac44ed</guid>
+      <description><![CDATA[Red Enterprise Linux 9 kernel receives a critical security update addressing multiple vulnerabilities that could allow local privilege escalation. The update contains bug fixes and enhancements; each flaw is assigned a CVSS base score, but no single CVE is named in the advisory. Red Hat recommends applying the latest kernel package immediately to mitigate the identified risks.]]></description>
+      <pubDate>Tue, 08 Dec 2026 03:00:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109533">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases Moderate Update for qt5-qtbase</title>
       <link>https://secubuzz.com/news/red-hat-releases-moderate-update-for-qt5-qtbase-e200d18d</link>
@@ -42,6 +51,15 @@
       <pubDate>Tue, 08 Dec 2026 01:25:53 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat releases moderate iscsi-initiator-utils update for RHEL10</title>
+      <link>https://secubuzz.com/news/red-hat-releases-moderate-iscsi-initiator-utils-up-4c5ffbfd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-iscsi-initiator-utils-up-4c5ffbfd</guid>
+      <description><![CDATA[Red Hat released a moderate update for iscsi-initiator-utils on RHEL 10, fixing vulnerabilities that could allow remote code execution via iSCSI sessions. The advisory lists CVE references but no public exploit; CVSS scores indicate moderate severity, potentially enabling unauthenticated attackers to compromise systems. Apply the patch via yum/dnf immediately and monitor iSCSI traffic for anomalies to mitigate exploitation risk.]]></description>
+      <pubDate>Mon, 07 Dec 2026 23:17:49 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109967">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Palo Alto AI Papers Accepted to NeurIPS 2026</title>
@@ -86,6 +104,15 @@
       <description><![CDATA[Red Enterprise Linux 10.2 Extended Update Support users need to patch iscsi-initiator-utils to fix vulnerabilities that could allow attackers to gain unauthorized access. The issues are rated Moderate, with CVSS base scores provided via CVE links, suggesting low to moderate exploitability. Red Hat recommends applying the iscsi-initiator-utils update promptly; users should download the latest RHEL 10.2 packages and verify integrity.]]></description>
       <pubDate>Mon, 07 Dec 2026 22:36:35 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109885">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat releases moderate iscsi-initiator-utils update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-moderate-iscsi-initiator-utils-up-36081de8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-iscsi-initiator-utils-up-36081de8</guid>
+      <description><![CDATA[Red Hat released a moderate update for iscsi-initiator-utils on RHEL 8, fixing vulnerabilities that could allow remote code execution via iSCSI sessions. The advisory lists CVE references but no public exploit; CVSS scores indicate moderate severity, potentially enabling unauthenticated attackers to compromise systems. Apply the patch via yum/dnf immediately and monitor iSCSI traffic for anomalies to mitigate exploitation risk.]]></description>
+      <pubDate>Mon, 07 Dec 2026 22:33:18 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109883">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -429,33 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 16:45:48 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9663-1: MongoDB PHP driver vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9663-1-mongodb-php-driver-vulnerabilities-a8f234c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9663-1-mongodb-php-driver-vulnerabilities-a8f234c8</guid>
-      <description><![CDATA[It was discovered that the MongoDB PHP driver did not limit the nesting depth when encoding and decoding BSON documents. An attacker could possibly use this issue to cause the MongoDB PHP driver to crash, resulting in a denial of service, or cause encoded documents to omit fields. (CVE-2026-106436) In addition, this update fixes the MongoDB extension failing to load on Ubuntu 22.04 LTS.]]></description>
-      <pubDate>Mon, 07 Dec 2026 16:35:07 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9663-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Ubuntu Reports UPX Heap Overflow Vulnerability</title>
-      <link>https://secubuzz.com/news/ubuntu-reports-upx-heap-overflow-vulnerability-c653d44e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-reports-upx-heap-overflow-vulnerability-c653d44e</guid>
-      <description><![CDATA[Ubuntu Security Notice USN-9707-1 reports a heap-based buffer overflow in UPX due to incorrect handling of TMT executables. An attacker could craft a file to trigger the overflow, potentially crashing UPX and causing denial of service, though no exploitation has been observed. Users should update to the patched UPX release and avoid untrusted packed files until fixed.]]></description>
-      <pubDate>Mon, 07 Dec 2026 16:25:33 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9707-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ubuntu Discloses Undertow CVEs Enabling Request Smuggling</title>
-      <link>https://secubuzz.com/news/ubuntu-discloses-undertow-cves-enabling-request-sm-deece341</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-discloses-undertow-cves-enabling-request-sm-deece341</guid>
-      <description><![CDATA[Ubuntu Security Notice USN-9706-1 discloses three Undertow CVEs that enable HTTP request smuggling when used behind certain proxy servers. CVE-2026-28367, CVE-2026-28368, and CVE-2026-28369 arise from improper header parsing, leading to potential request manipulation and denial of service, though no active exploitation has been reported. Ubuntu recommends upgrading to the patched Undertow version and reviewing proxy configurations to mitigate smuggling risks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 16:24:56 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9706-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
