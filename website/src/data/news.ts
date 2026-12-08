@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-moderate-update-for-qt5-qtbase-e200d18d",
+    "title": "Red Hat Releases Moderate Update for qt5-qtbase",
+    "summary": "Red Hat issued a moderate security update for the qt5-qtbase component on Red Hat Enterprise Linux 9. The update addresses multiple vulnerabilities rated Moderate on the CVSS scale, with each CVE listed in the references. Security teams should apply the update immediately to mitigate potential exploitation of the affected Qt libraries.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109336",
+    "publishedAt": "2026-12-08T02:45:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-update-for-qt5-qtbase",
+      "article-e200d18d",
+      "e200d18d",
+      "red-hat-releases-moderate-update-for-qt5-qtbase-2ee490"
+    ]
+  },
+  {
+    "slug": "nestl-faces-ransom-demand-from-emperador-group-7f5254d9",
+    "title": "Nestlé Faces Ransom Demand from Emperador Group",
+    "summary": "Emperador ransomware group claimed to have stolen Nestlé data and demanded $80 million in Bitcoin or Monero. The claim, posted December 6, 2026, includes a 20-day countdown to publish files by December 26, but Nestlé has not confirmed exfiltration. Nestlé is investigating the incident and monitoring for data exposure; security teams should verify data integrity and apply incident response procedures.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
+    "publishedAt": "2026-12-08T02:37:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestl-faces-ransom-demand-from-emperador-group",
+      "article-7f5254d9",
+      "7f5254d9",
+      "nestl-faces-ransom-demand-from-emperador-group-415faa"
+    ]
+  },
+  {
     "slug": "isc-stormcast-podcast-released-dec-8-2026-80024733",
     "title": "ISC Stormcast Podcast Released Dec 8, 2026",
     "summary": "The SANS Internet Storm Center released its weekly Stormcast podcast for Tuesday, December 8th, 2026, providing analysis of recent cyber threats and trends. The episode includes expert commentary and a summary of notable incidents from the past week. Listeners can access the podcast via the ISC website or RSS feed.",
@@ -2487,6 +2523,63 @@ export const news: NewsBrief[] = [
       "article-b84524e7",
       "b84524e7",
       "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "music-assistant-plex-provider-vulnerability-expose-a4f13971",
+    "title": "Music Assistant Plex Provider Vulnerability Exposes Sensitive Data",
+    "summary": "A CRLF injection flaw in Music Assistant’s Plex provider allows network-adjacent attackers to disclose sensitive information. Authentication is required to exploit the vulnerability, which has a CVSS score of 6.3, indicating medium-severity risk. Users should update to the latest Music Assistant release or apply vendor-issued patches to prevent data exposure.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1190/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "music-assistant-plex-provider-vulnerability-expose",
+      "article-a4f13971",
+      "a4f13971",
+      "music-assistant-plex-provider-vulnerability-expose-77f3ce",
+      "music-assistant-plex-provider-vulnerability-exposes-sensitiv"
+    ]
+  },
+  {
+    "slug": "music-assistant-airplay-vulnerability-exposes-sens-3c571ba9",
+    "title": "Music Assistant AirPlay Vulnerability Exposes Sensitive Data",
+    "summary": "A CRLF injection flaw in Music Assistant’s AirPlay component permits network-adjacent attackers to disclose sensitive information. Authentication is not required to exploit the flaw, which has a CVSS score of 5.3, indicating medium-severity risk. Users should upgrade to the latest Music Assistant version or apply vendor-issued patches to mitigate data exposure.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1189/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "music-assistant-airplay-vulnerability-exposes-sens",
+      "article-3c571ba9",
+      "3c571ba9",
+      "music-assistant-airplay-vulnerability-exposes-sens-77f3cb",
+      "music-assistant-airplay-vulnerability-exposes-sensitive-data"
+    ]
+  },
+  {
+    "slug": "music-assistant-imageproxy-ssrf-exposes-sensitive-d8981e96",
+    "title": "Music Assistant Imageproxy SSRF Exposes Sensitive Data",
+    "summary": "A server-side request forgery flaw in Music Assistant’s imageproxy lets attackers retrieve sensitive configuration data. Authentication is required, the flaw scores 6.8 CVSS, and could expose credentials if exploited, though no active exploitation has been seen. Music Assistant released a patch for imageproxy; administrators should apply it or disable external image requests to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1188/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "music-assistant-imageproxy-ssrf-exposes-sensitive",
+      "article-d8981e96",
+      "d8981e96",
+      "music-assistant-imageproxy-ssrf-exposes-sensitive-77f3cb",
+      "music-assistant-imageproxy-ssrf-exposes-sensitive-data"
     ]
   },
   {
@@ -9444,111 +9537,6 @@ export const news: NewsBrief[] = [
       "1faa49c1",
       "libreoffice-pdf-parsing-integer-overflow-exploitab-77f3c7",
       "libreoffice-pdf-parsing-integer-overflow-exploitable-via-rce"
-    ]
-  },
-  {
-    "slug": "libreoffice-configuration-ui-warning-bypass-enable-e82f094a",
-    "title": "LibreOffice Configuration UI Warning Bypass Enables RCE",
-    "summary": "LibreOffice is affected by a configuration UI warning bypass that allows remote code execution. CVE-2026-101352 requires user interaction but can lead to full system compromise when a malicious document is opened. LibreOffice has issued a patch; administrators should update to the latest release or apply the vendor’s advisory to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1177/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-101352"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "libreoffice-configuration-ui-warning-bypass-enable",
-      "article-e82f094a",
-      "e82f094a",
-      "libreoffice-configuration-ui-warning-bypass-enable-77f3c7",
-      "libreoffice-configuration-ui-warning-bypass-enables-rce"
-    ]
-  },
-  {
-    "slug": "zdi-26-1178-libreoffice-hwp-file-parsing-out-of-bo-adb63f51",
-    "title": "ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The following CVEs are assigned: CVE-2026-98100.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1178/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-98100"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1178-libreoffice-hwp-file-parsing-out-of-bo",
-      "article-adb63f51",
-      "adb63f51",
-      "zdi-26-1178-libreoffice-hwp-file-parsing-out-of-bo-77f3c7",
-      "zdi-26-1178-libreoffice-hwp-file-parsing-out-of-bounds-read-"
-    ]
-  },
-  {
-    "slug": "zdi-26-1176-libreoffice-writer-ntlm-response-infor-8f3bb739",
-    "title": "ZDI-26-1176: LibreOffice Writer NTLM Response Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-5202.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1176/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-5202"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1176-libreoffice-writer-ntlm-response-infor",
-      "article-8f3bb739",
-      "8f3bb739",
-      "zdi-26-1176-libreoffice-writer-ntlm-response-infor-77f3c7",
-      "zdi-26-1176-libreoffice-writer-ntlm-response-information-dis"
-    ]
-  },
-  {
-    "slug": "zdi-26-1169-aomei-cyber-backup-aomeiapigateway-dir-7a318ca6",
-    "title": "ZDI-26-1169: AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-131824.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1169/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-131824"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1169-aomei-cyber-backup-aomeiapigateway-dir",
-      "article-7a318ca6",
-      "7a318ca6",
-      "zdi-26-1169-aomei-cyber-backup-aomeiapigateway-dir-77f3c4",
-      "zdi-26-1169-aomei-cyber-backup-aomeiapigateway-directory-tra"
-    ]
-  },
-  {
-    "slug": "apple-macos-usd-integer-overflow-enables-remote-co-696d8fd5",
-    "title": "Apple macOS USD Integer Overflow Enables Remote Code Execution",
-    "summary": "Apple macOS USD library integer overflow (CVE-2026-113953) permits remote attackers to execute arbitrary code on affected systems. The vulnerability requires interaction with the USD library, and its CVSS score of 7.8 indicates high-severity exploitation potential. Apple has released a patch; users should update macOS to the latest version to remediate the flaw.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1172/",
-    "publishedAt": "2026-12-03T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-113953"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apple-macos-usd-integer-overflow-enables-remote-co",
-      "article-696d8fd5",
-      "696d8fd5",
-      "apple-macos-usd-integer-overflow-enables-remote-co-77f3c7",
-      "apple-macos-usd-integer-overflow-enables-remote-code-executi"
     ]
   }
 ];
