@@ -2417,6 +2417,84 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "langgenius-dify-remote-code-execution-via-hard-cod-b5caedc6",
+    "title": "LangGenius Dify Remote Code Execution via Hard-Coded Credentials",
+    "summary": "A remote code execution flaw in LangGenius Dify’s sandbox service allows attackers to run arbitrary code without authentication. The vulnerability, identified as CVE-2026-123135, carries a CVSS score of 5.9 and exploits hard-coded credentials, enabling unauthenticated remote exploitation. No vendor patch has been released yet; security teams should monitor for updates and apply network segmentation until a fix is available.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1195/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-123135"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "langgenius-dify-remote-code-execution-via-hard-cod",
+      "article-b5caedc6",
+      "b5caedc6",
+      "langgenius-dify-remote-code-execution-via-hard-cod-77f3ce",
+      "langgenius-dify-remote-code-execution-via-hard-coded-credent"
+    ]
+  },
+  {
+    "slug": "netdata-agent-cgroup-network-privilege-escalation-4818cdea",
+    "title": "Netdata Agent cgroup-Network Privilege Escalation Vulnerability",
+    "summary": "A local privilege escalation flaw in Netdata Agent’s cgroup-network component allows attackers with low-privileged code execution to gain elevated privileges. The vulnerability, rated CVSS 7.8, exploits an untrusted search path that permits execution of arbitrary binaries when the agent runs with insufficient isolation. No patch information is provided; administrators should restrict low-privileged code execution and monitor for vendor updates.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1194/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "netdata-agent-cgroup-network-privilege-escalation",
+      "article-4818cdea",
+      "4818cdea",
+      "netdata-agent-cgroup-network-privilege-escalation-77f3ce",
+      "netdata-agent-cgroup-network-privilege-escalation-vulnerabil"
+    ]
+  },
+  {
+    "slug": "netdata-agent-ndsudo-directory-traversal-privilege-7a70a7ec",
+    "title": "Netdata Agent ndsudo Directory Traversal Privilege Escalation",
+    "summary": "A local privilege escalation flaw in Netdata Agent’s ndsudo command lets low-privileged attackers traverse directories to gain elevated rights. Rated CVSS 7.8, the vulnerability exploits a directory traversal in ndsudo that permits arbitrary command execution when the agent runs with insufficient isolation. No patch is announced; operators should limit low-privileged code execution and monitor for vendor updates.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1193/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "netdata-agent-ndsudo-directory-traversal-privilege",
+      "article-7a70a7ec",
+      "7a70a7ec",
+      "netdata-agent-ndsudo-directory-traversal-privilege-77f3ce",
+      "netdata-agent-ndsudo-directory-traversal-privilege-escalatio"
+    ]
+  },
+  {
+    "slug": "music-assistant-authentication-bypass-vulnerabilit-3dad8273",
+    "title": "Music Assistant Authentication Bypass Vulnerability Exposed",
+    "summary": "A network-adjacent authentication bypass flaw in Music Assistant permits attackers to access the application without credentials. The vulnerability, rated CVSS 8.8, allows exploitation without authentication in the field, enabling unauthorized control over affected installations. No patch is currently available; users should disable network access or apply vendor-issued fixes when released.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1192/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "music-assistant-authentication-bypass-vulnerabilit",
+      "article-3dad8273",
+      "3dad8273",
+      "music-assistant-authentication-bypass-vulnerabilit-77f3ce",
+      "music-assistant-authentication-bypass-vulnerability-exposed"
+    ]
+  },
+  {
     "slug": "infiniflow-ragflow-lacks-authentication-enabling-r-f723a6a7",
     "title": "InfiniFlow RAGFlow Lacks Authentication, Enabling Remote RCE",
     "summary": "A missing authentication flaw in InfiniFlow RAGFlow Sandbox Executor Manager permits remote attackers to run arbitrary code on affected installations. The vulnerability, rated CVSS 7.3, requires no credentials and is exploitable via unauthenticated network traffic, enabling full system compromise. InfiniFlow has released a patch; administrators should apply the update immediately and verify configuration changes to enforce authentication.",
@@ -9468,80 +9546,6 @@ export const news: NewsBrief[] = [
       "02cd4470",
       "lapdogs-proxy-network-resurfaces-with-familiar-clu-6cb0c8",
       "lapdogs-proxy-network-resurfaces-with-familiar-clues"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-kernel-update-for-rhel-8-658dfd8a",
-    "title": "Red Hat Issues Important Kernel Update for RHEL 8",
-    "summary": "Red Hat released a kernel update for RHEL 8 to address several security bugs that could lead to privilege escalation or service disruption. The update is classified as Important by Red Hat Product Security, though specific CVSS scores are not disclosed in the advisory. Apply the kernel patch following Red Hat’s installation instructions to mitigate potential privilege escalation risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107409",
-    "publishedAt": "2026-12-03T04:34:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-kernel-update-for-rhel-8",
-      "article-658dfd8a",
-      "658dfd8a",
-      "red-hat-issues-important-kernel-update-for-rhel-8-2ee3ab"
-    ]
-  },
-  {
-    "slug": "foxconn-breach-hackers-demand-15-million-7e82016c",
-    "title": "Foxconn Breach: Hackers Demand $15 Million",
-    "summary": "Foxconn confirmed that a group called WhiteArmor accessed its servers, exfiltrating 30,120 files. The attackers demand $15 million in Bitcoin and threatened to release the stolen data on December 19, 2026. Foxconn has not disclosed mitigation steps, but security teams should monitor for credential compromise and enforce stricter access controls immediately today.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/foxconn-confirms-data-breach/",
-    "publishedAt": "2026-12-03T04:26:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "foxconn-breach-hackers-demand-15-million",
-      "article-7e82016c",
-      "7e82016c",
-      "foxconn-breach-hackers-demand-15-million-21ee57"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-rt-security-update-2a476608",
-    "title": "Red Hat Releases Kernel-RT Security Update",
-    "summary": "Red Hat issued a kernel-rt update for RHEL 8, addressing multiple security bugs that could allow privilege escalation. The update carries an Important security impact rating, and each vulnerability’s CVSS base score is listed in the CVE references, indicating moderate to high exploitability. Red Hat recommends applying the kernel-rt patch immediately; users should verify kernel version after the upgrade.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107407",
-    "publishedAt": "2026-12-03T04:19:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-rt-security-update",
-      "article-2a476608",
-      "2a476608",
-      "red-hat-releases-kernel-rt-security-update-2ee3ab"
-    ]
-  },
-  {
-    "slug": "netkit-telnet-cve-enables-root-access-e2a10a4a",
-    "title": "Netkit Telnet CVE Enables Root Access",
-    "summary": "A CVE-2026-141380 flaw in the Netkit Telnet server allows remote attackers to gain root privileges on Ubuntu and Kali Linux without authentication. The vulnerability has a CVSS 3.1 score of 9.8, indicating high-impact unauthenticated remote code execution that can compromise entire systems. Users should update Netkit to the latest version or disable the Telnet service to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/netkit-telnet-vulnerability/",
-    "publishedAt": "2026-12-03T04:04:43.000Z",
-    "cves": [
-      "CVE-2026-141380"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "netkit-telnet-cve-enables-root-access",
-      "article-e2a10a4a",
-      "e2a10a4a",
-      "netkit-telnet-cve-enables-root-access-6b4e1d"
     ]
   }
 ];
