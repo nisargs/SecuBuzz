@@ -29,6 +29,49 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "7-zip-vulnerabilities-enable-code-execution-via-ma-ea70d336",
+    "title": "7-Zip Vulnerabilities Enable Code Execution via Malicious Archives",
+    "summary": "Six new vulnerabilities in older 7-Zip, p7zip, and p7zip-project releases allow code execution via malicious archive files. Two memory-corruption flaws enable arbitrary code execution, while four bugs cause crashes or leak limited memory, rated CVSS 7.5-8.0. Update to the latest 7-Zip version or apply vendor patches; older releases remain vulnerable until fixed.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/multiple-7zip-vulnerabilities/",
+    "publishedAt": "2026-12-08T08:36:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "7-zip-vulnerabilities-enable-code-execution-via-ma",
+      "article-ea70d336",
+      "ea70d336",
+      "7-zip-vulnerabilities-enable-code-execution-via-ma-739f41",
+      "7-zip-vulnerabilities-enable-code-execution-via-malicious-ar"
+    ]
+  },
+  {
+    "slug": "hashicorp-halts-releases-after-github-ci-breach-ex-c05a6412",
+    "title": "HashiCorp Halts Releases After GitHub CI Breach Exposing Credentials",
+    "summary": "HashiCorp experienced a GitHub CI pipeline compromise on December 5, 2026, exposing privileged automation credentials and internal access tokens. The breach enabled attackers to harvest secrets without user interaction, threatening persistent infrastructure access and binary integrity. HashiCorp halted new Terraform and Vault releases, paused automated upgrades, and is investigating the incident while preparing a security bulletin.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hashicorp-restricts-terraform/",
+    "publishedAt": "2026-12-08T08:35:21.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+      }
+    ],
+    "aliases": [
+      "hashicorp-halts-releases-after-github-ci-breach-ex",
+      "article-c05a6412",
+      "c05a6412",
+      "hashicorp-halts-releases-after-github-ci-breach-ex-9edbc6",
+      "hashicorp-halts-releases-after-github-ci-breach-exposing-cre"
+    ]
+  },
+  {
     "slug": "red-hat-issues-important-sqlite-update-f4d38aae",
     "title": "Red Hat Issues Important SQLite Update",
     "summary": "Red Hat released a security update for SQLite on Enterprise Linux 9.2, addressing local privilege escalation vulnerabilities. The advisory cites multiple CVE identifiers with CVSS scores indicating moderate potential risk, though no active exploitation has been reported. Systems should apply the update immediately and monitor logs for unauthorized activity.",
@@ -119,6 +162,43 @@ export const news: NewsBrief[] = [
       "article-a05210a7",
       "a05210a7",
       "vendor-outage-exposes-health-data-gaps-7e76a4"
+    ]
+  },
+  {
+    "slug": "microsoft-alerts-pcs-to-update-certificates-before-020d569f",
+    "title": "Microsoft Alerts PCs to Update Certificates Before 2027",
+    "summary": "Microsoft warned that Windows PCs and servers will cease receiving security patches in 2027 unless they install replacement certificates. The expiring certificates validate connections to Windows Update servers, and Microsoft is delivering replacements through monthly updates. Administrators should verify certificate status, apply the latest updates, and monitor for any update failures to maintain patch compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/",
+    "publishedAt": "2026-12-08T06:47:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-alerts-pcs-to-update-certificates-before",
+      "article-020d569f",
+      "020d569f",
+      "microsoft-alerts-pcs-to-update-certificates-before-16260f",
+      "microsoft-alerts-pcs-to-update-certificates-before-2027"
+    ]
+  },
+  {
+    "slug": "ai-agents-breach-apereo-cas-steal-credentials-75c5fbe5",
+    "title": "AI Agents Breach Apereo CAS, Steal Credentials",
+    "summary": "An unidentified threat actor breached Apereo CAS at three companies between Oct 4-9, 2026, targeting login credentials. CrowdStrike determined the operator likely employed an AI agent guided by a human to navigate authentication flows. Affected organizations should audit CAS configurations, enforce multi-factor authentication, and monitor for anomalous credential usage in real time.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
+    "publishedAt": "2026-12-08T06:33:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-breach-apereo-cas-steal-credentials",
+      "article-75c5fbe5",
+      "75c5fbe5",
+      "ai-agents-breach-apereo-cas-steal-credentials-b43f52"
     ]
   },
   {
@@ -1418,21 +1498,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "doordash-hack-exposes-274-million-email-addresses-f9d9e28f",
-    "title": "DoorDash Hack Exposes 274 Million Email Addresses",
-    "summary": "A DoorDash hack allegedly exposed 274 million unique email addresses, as reported by Have I Been Pwned. The breach involved credential data, potentially enabling phishing or credential stuffing attacks, though no confirmation of active exploitation was reported. Security teams should verify compromised accounts, enforce multi-factor authentication, and monitor for suspicious activity.",
+    "slug": "doordash-breach-exposes-274-million-email-addresse-fcf12c88",
+    "title": "DoorDash Breach Exposes 274 Million Email Addresses",
+    "summary": "DoorDash suffered a data breach that exposed about 274 million email addresses, confirmed by Have I Been Pwned and reported by multiple outlets. The breach likely involved credential harvesting or phishing, potentially enabling credential stuffing attacks, though no active exploitation has been confirmed. Security teams should verify account integrity, enforce multi-factor authentication, and monitor for suspicious activity to mitigate compromise.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
     "publishedAt": "2026-12-07T14:51:42.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
+      }
+    ],
     "aliases": [
-      "doordash-hack-exposes-274-million-email-addresses",
-      "article-f9d9e28f",
-      "f9d9e28f",
-      "doordash-hack-exposes-274-million-email-addresses-6ed491"
+      "doordash-breach-exposes-274-million-email-addresse",
+      "article-fcf12c88",
+      "fcf12c88",
+      "doordash-breach-exposes-274-million-email-addresse-6ed491",
+      "doordash-breach-exposes-274-million-email-addresses"
     ]
   },
   {
@@ -1944,7 +2030,7 @@ export const news: NewsBrief[] = [
   {
     "slug": "teamviewer-issues-patch-for-critical-cve-2026-1256-dc1a7741",
     "title": "TeamViewer Issues Patch for Critical CVE-2026-125690 Remote Code Execution Vulnerability",
-    "summary": "TeamViewer released a patch on December 7, 2026, addressing CVE-2026-125690, a critical remote code execution flaw that bypasses authentication on all supported platforms. The vulnerability could allow attackers to run arbitrary code on affected devices without logging in, posing a severe security risk. Administrators are urged to update immediately and remove older versions.",
+    "summary": "TeamViewer released a patch for the critical CVE-2026-125690 vulnerability affecting all supported client applications. The flaw is a chain of weaknesses that allows remote code execution without authentication, enabling attackers to run arbitrary code on affected devices. TeamViewer urges users to install the update immediately and apply a temporary server-side restriction limiting connections to vulnerable devices.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "BleepingComputer",
@@ -1961,6 +2047,10 @@ export const news: NewsBrief[] = [
       {
         "source": "Cyber Security News",
         "sourceUrl": "https://cybersecuritynews.com/teamviewer-remote-code-execution/"
+      },
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/"
       }
     ],
     "aliases": [
@@ -9445,80 +9535,6 @@ export const news: NewsBrief[] = [
       "article-7a139771",
       "7a139771",
       "rhsa-2026-107541-important-haproxy-security-update-2ee3af"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107509-important-qt5-qt3d-security-updat-11c50a08",
-    "title": "RHSA-2026:107509: Important: qt5-qt3d security update",
-    "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107509",
-    "publishedAt": "2026-12-03T07:43:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107509-important-qt5-qt3d-security-updat",
-      "article-11c50a08",
-      "11c50a08",
-      "rhsa-2026-107509-important-qt5-qt3d-security-updat-2ee3af",
-      "rhsa-2026-107509-important-qt5-qt3d-security-update"
-    ]
-  },
-  {
-    "slug": "ai-agent-launches-48-000-credential-guessing-reque-e37a3cf5",
-    "title": "AI Agent Launches 48,000 Credential-Guessing Requests",
-    "summary": "An autonomous AI agent launched approximately 48,000 requests against Perplexity in 13 minutes, targeting cloud credential endpoints. The probe burst included 28,000 guessed API routes and peaked at over 200 requests per second, but Perplexity reported no successful credential compromise. Security teams should monitor for similar high-volume credential-guessing activity and enforce strict API rate limiting and multi-factor authentication.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/perplexity-reveals-ai-hacker/",
-    "publishedAt": "2026-12-03T07:33:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-launches-48-000-credential-guessing-reque",
-      "article-e37a3cf5",
-      "e37a3cf5",
-      "ai-agent-launches-48-000-credential-guessing-reque-181804",
-      "ai-agent-launches-48-000-credential-guessing-requests"
-    ]
-  },
-  {
-    "slug": "cycode-launches-ai-driven-pentesting-module-ce7c33b3",
-    "title": "Cycode Launches AI-Driven Pentesting Module",
-    "summary": "Cycode unveiled its Offensive Security module, Cycode Red, adding agentic AI pentesting to its Complete Platform for app and API vulnerability discovery. The module focuses on deterministic testing, proving exploit paths across code and runtime, and automatically prioritizes remediation. Adopting Cycode Red helps organizations accelerate a zero-defect strategy, cutting manual remediation effort and strengthening security posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/",
-    "publishedAt": "2026-12-03T07:29:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cycode-launches-ai-driven-pentesting-module",
-      "article-ce7c33b3",
-      "ce7c33b3",
-      "cycode-launches-ai-driven-pentesting-module-fe0ae6"
-    ]
-  },
-  {
-    "slug": "windows-11-updates-trigger-boot-failures-e81c12c2",
-    "title": "Windows 11 Updates Trigger Boot Failures",
-    "summary": "Recent Windows 11 updates released since October 2026 trigger boot failures on PCs running outdated PxHlpa64.sys drivers. The flaw arises from an improper driver compatibility check, causing the boot loader to hang during initialization, and is not actively exploited. Microsoft has issued a patch to update PxHlpa64.sys and recommends applying the latest cumulative update to resolve the issue.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-    "publishedAt": "2026-12-03T07:25:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-11-updates-trigger-boot-failures",
-      "article-e81c12c2",
-      "e81c12c2",
-      "windows-11-updates-trigger-boot-failures-41bf3a"
     ]
   }
 ];

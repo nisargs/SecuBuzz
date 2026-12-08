@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:45:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:44:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Woolworths Shuts Website After Breach</title>
@@ -14,6 +14,24 @@
       <description><![CDATA[A security breach forced Woolworths, Australia’s largest supermarket chain, to shut down its website and online shopping platform. The incident exposed vulnerabilities in the e-commerce infrastructure, but no evidence of credential theft or data exfiltration has been confirmed. Woolworths has deployed emergency patches, disabled affected services, and is conducting a forensic investigation to assess the scope and mitigate future risk.]]></description>
       <pubDate>Tue, 08 Dec 2026 08:38:40 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>7-Zip Vulnerabilities Enable Code Execution via Malicious Archives</title>
+      <link>https://secubuzz.com/news/7-zip-vulnerabilities-enable-code-execution-via-ma-ea70d336</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/7-zip-vulnerabilities-enable-code-execution-via-ma-ea70d336</guid>
+      <description><![CDATA[Six new vulnerabilities in older 7-Zip, p7zip, and p7zip-project releases allow code execution via malicious archive files. Two memory-corruption flaws enable arbitrary code execution, while four bugs cause crashes or leak limited memory, rated CVSS 7.5-8.0. Update to the latest 7-Zip version or apply vendor patches; older releases remain vulnerable until fixed.]]></description>
+      <pubDate>Tue, 08 Dec 2026 08:36:27 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/multiple-7zip-vulnerabilities/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>HashiCorp Halts Releases After GitHub CI Breach Exposing Credentials</title>
+      <link>https://secubuzz.com/news/hashicorp-halts-releases-after-github-ci-breach-ex-c05a6412</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-halts-releases-after-github-ci-breach-ex-c05a6412</guid>
+      <description><![CDATA[HashiCorp experienced a GitHub CI pipeline compromise on December 5, 2026, exposing privileged automation credentials and internal access tokens. The breach enabled attackers to harvest secrets without user interaction, threatening persistent infrastructure access and binary integrity. HashiCorp halted new Terraform and Vault releases, paused automated upgrades, and is investigating the incident while preparing a security bulletin.]]></description>
+      <pubDate>Tue, 08 Dec 2026 08:35:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hashicorp-restricts-terraform/">Cyber Security News</source>
       <category>Breach</category>
     </item>
     <item>
@@ -60,6 +78,24 @@
       <pubDate>Tue, 08 Dec 2026 07:00:57 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Alerts PCs to Update Certificates Before 2027</title>
+      <link>https://secubuzz.com/news/microsoft-alerts-pcs-to-update-certificates-before-020d569f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-alerts-pcs-to-update-certificates-before-020d569f</guid>
+      <description><![CDATA[Microsoft warned that Windows PCs and servers will cease receiving security patches in 2027 unless they install replacement certificates. The expiring certificates validate connections to Windows Update servers, and Microsoft is delivering replacements through monthly updates. Administrators should verify certificate status, apply the latest updates, and monitor for any update failures to maintain patch compliance.]]></description>
+      <pubDate>Tue, 08 Dec 2026 06:47:24 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Agents Breach Apereo CAS, Steal Credentials</title>
+      <link>https://secubuzz.com/news/ai-agents-breach-apereo-cas-steal-credentials-75c5fbe5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-breach-apereo-cas-steal-credentials-75c5fbe5</guid>
+      <description><![CDATA[An unidentified threat actor breached Apereo CAS at three companies between Oct 4-9, 2026, targeting login credentials. CrowdStrike determined the operator likely employed an AI agent guided by a human to navigate authentication flows. Affected organizations should audit CAS configurations, enforce multi-factor authentication, and monitor for anomalous credential usage in real time.]]></description>
+      <pubDate>Tue, 08 Dec 2026 06:33:06 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/breach-apereo-cas-servers/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>AI Agent Risks Without External Attackers</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[Many organizations conduct access reviews primarily to satisfy compliance requirements rather than to mitigate real security risk. The article argues that effective reviews should prioritize risk-based controls, continuous monitoring, and role-based access adjustments. Security teams should adopt dynamic review frameworks and integrate automated tooling to ensure access aligns with current threat posture.]]></description>
       <pubDate>Mon, 07 Dec 2026 18:20:28 GMT</pubDate>
       <source url="https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PostgreSQL RCE Vulnerabilities Discovered in Multiple CVEs</title>
-      <link>https://secubuzz.com/news/postgresql-rce-vulnerabilities-discovered-in-multi-ed3a7c86</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/postgresql-rce-vulnerabilities-discovered-in-multi-ed3a7c86</guid>
-      <description><![CDATA[PostgreSQL servers face multiple vulnerabilities enabling arbitrary code execution or crashes. CVE-2026-6460, CVE-2026-116306, and CVE-2026-16237 stem from improper handling of composite types, concurrent row changes, and view visibility, allowing unauthenticated or authenticated RCE and potential denial of service. Apply the latest PostgreSQL patch set immediately to eliminate the exploitation risk.]]></description>
-      <pubDate>Mon, 07 Dec 2026 18:11:59 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9533-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Apple Releases watchOS 27.3 RC Candidate</title>
-      <link>https://secubuzz.com/news/apple-releases-watchos-27-3-rc-candidate-47c95ad7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-watchos-27-3-rc-candidate-47c95ad7</guid>
-      <description><![CDATA[Apple released watchOS 27.3 RC, a release candidate for the upcoming watchOS version, available for download via the Apple Developer portal. The update includes minor bug fixes, performance improvements, and updated release notes. No security advisories or patches are included in this release, and users are advised to test the candidate before deploying to production.]]></description>
-      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261207b/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Releases iPadOS 26.7.4 Update</title>
-      <link>https://secubuzz.com/news/apple-releases-ipados-26-7-4-update-113848cb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-26-7-4-update-113848cb</guid>
-      <description><![CDATA[Apple released iPadOS 26.7.4, a maintenance update for iPad devices, available for download through the Apple Developer portal. The update contains minor bug fixes, performance enhancements, and updated release notes. No security advisories or patches are included in this release, and users should test the update before deploying to production.]]></description>
-      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261207a/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Releases macOS 27.3 Release Candidate</title>
-      <link>https://secubuzz.com/news/apple-releases-macos-27-3-release-candidate-a35b0fd0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-macos-27-3-release-candidate-a35b0fd0</guid>
-      <description><![CDATA[Apple released the macOS 27.3 release candidate, targeting macOS users seeking early access. The candidate incorporates minor bug fixes and performance tweaks, with no disclosed security vulnerabilities or CVEs. Security teams should download the RC from Apple’s official site, validate in a staging environment, and monitor for any unexpected behavior before production rollout.]]></description>
-      <pubDate>Mon, 07 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261207e/">Apple Security Updates</source>
       <category>General</category>
     </item>
   </channel>
