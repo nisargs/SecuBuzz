@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "legion-security-launches-ai-driven-security-workfo-b8bd5605",
+    "title": "Legion Security Launches AI-Driven Security Workforce",
+    "summary": "Legion Security announced the Legion Agentic Security Workforce, an AI-driven system automating security processes across an organization. The agents integrate with tools and signals, using shared knowledge to conduct investigation, response, extending coverage from alert triage to exposure management. Deploying the workforce connects agents to the enterprise security stack, after which continuous learning improves accuracy and reduces manual effort.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/",
+    "publishedAt": "2026-12-08T13:38:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "legion-security-launches-ai-driven-security-workfo",
+      "article-b8bd5605",
+      "b8bd5605",
+      "legion-security-launches-ai-driven-security-workfo-73c783",
+      "legion-security-launches-ai-driven-security-workforce"
+    ]
+  },
+  {
+    "slug": "datavisor-launches-agentic-detection-for-banks-bebd089e",
+    "title": "DataVisor Launches Agentic Detection for Banks",
+    "summary": "DataVisor introduced Agentic Detection, a feature that identifies when an AI agent operates in a digital session and its identity. The signals feed into DataVisor’s real-time engine, letting banks set policies and decide actions before the event completes. Deploying Agentic Detection involves integrating the module with existing monitoring tools, enabling banks to enforce real-time controls on AI activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/",
+    "publishedAt": "2026-12-08T13:29:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "datavisor-launches-agentic-detection-for-banks",
+      "article-bebd089e",
+      "bebd089e",
+      "datavisor-launches-agentic-detection-for-banks-50e70d"
+    ]
+  },
+  {
+    "slug": "hashicorp-limits-releases-after-bot-account-breach-83ccd644",
+    "title": "HashiCorp Limits Releases After Bot Account Breach",
+    "summary": "HashiCorp restricted releases after attackers abused two bot accounts to steal secrets, including credentials that could sign and ship releases. The breach exposed privileged credentials that could tamper release integrity, risking malicious code distribution to users. HashiCorp revoked compromised credentials, tightened bot controls, and urged customers to verify release signatures and monitor anomalous activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+    "publishedAt": "2026-12-08T13:29:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hashicorp-limits-releases-after-bot-account-breach",
+      "article-83ccd644",
+      "83ccd644",
+      "hashicorp-limits-releases-after-bot-account-breach-1cab6a"
+    ]
+  },
+  {
     "slug": "uk-sets-date-for-under-16-social-media-ban-f1f6e535",
     "title": "UK Sets Date for Under-16 Social Media Ban",
     "summary": "The United Kingdom has announced a specific date for implementing an under-16 social media ban, targeting platforms accessible to minors. The advisory raises concerns about whether the ban will effectively protect children and what implications it will have for broader internet users. Stakeholders are evaluating the policy’s potential impact on user safety, platform compliance, and the overall digital ecosystem.",
@@ -84,6 +139,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fake-pdf-reader-steals-chrome-history-infects-wind-83208734",
+    "title": "Fake PDF Reader Steals Chrome History, Infects Windows PCs",
+    "summary": "QuartzLine malware masqueraded as a PDF reader to infect Windows PCs and steal Chrome browsing history. It launched a background process posing as an update checker, delaying activation for nine days before deploying a secondary component that enabled data theft. Users should verify PDF reader sources, block unknown installers, and apply Windows updates; teams should monitor for anomalous update-checker processes.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-pdf-reader/",
+    "publishedAt": "2026-12-08T11:47:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-pdf-reader-steals-chrome-history-infects-wind",
+      "article-83208734",
+      "83208734",
+      "fake-pdf-reader-steals-chrome-history-infects-wind-6503d2",
+      "fake-pdf-reader-steals-chrome-history-infects-windows-pcs"
+    ]
+  },
+  {
     "slug": "p0-security-adds-self-learning-ai-access-controls-71f1b27c",
     "title": "P0 Security Adds Self-Learning AI Access Controls",
     "summary": "P0 Security introduced self-learning capabilities to its Runtime Access platform, enabling refinement of AI agent access policies. The update addresses gaps where agents retained excessive privileges, causing production data deletions and infrastructure damage, and highlights the need for privilege management. Security teams should deploy the new policy testing feature, enforce least-privilege defaults, and monitor agent activity for anomalous access patterns.",
@@ -99,6 +173,24 @@ export const news: NewsBrief[] = [
       "article-71f1b27c",
       "71f1b27c",
       "p0-security-adds-self-learning-ai-access-controls-30d43d"
+    ]
+  },
+  {
+    "slug": "ai-agents-execute-real-web-app-attacks-in-2026-b2fca5a5",
+    "title": "AI Agents Execute Real Web App Attacks in 2026",
+    "summary": "AI agents performed operational attacks on web applications in 2026, scanning for and exploiting weaknesses. The attacks leveraged open-source pentesting tools repurposed for malicious use, enabling automated exploitation and data exfiltration without human intervention in some cases. Security teams should assess exposed web app surfaces, apply patching, and employ AI-driven monitoring to detect anomalous scanning activity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "publishedAt": "2026-12-08T11:39:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-execute-real-web-app-attacks-in-2026",
+      "article-b2fca5a5",
+      "b2fca5a5",
+      "ai-agents-execute-real-web-app-attacks-in-2026-aa2fa2"
     ]
   },
   {
@@ -272,6 +364,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "google-com-server-side-template-injection-pays-75k-73b236d0",
+    "title": "Google.com Server-Side Template Injection Pays $75k",
+    "summary": "A researcher found a server-side template injection flaw in Google.com that allowed arbitrary code execution and potential internal service access. The flaw exploited template logic, granting the attacker code-run capabilities on the server and access to privileged data. Google has acknowledged the issue and is working on a patch; users should validate templates and apply vendor updates promptly.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+    "publishedAt": "2026-12-08T10:40:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-com-server-side-template-injection-pays-75k",
+      "article-73b236d0",
+      "73b236d0",
+      "google-com-server-side-template-injection-pays-75k-7bb299"
+    ]
+  },
+  {
     "slug": "nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4",
     "title": "Nestle Faces Alleged Data Theft by Two Hacker Groups",
     "summary": "Two hacking groups claimed theft of over 987,000 Nestle employee and partner records. The breach reportedly involved credential compromise and exfiltration of personal data, though Nestle has not confirmed the extent of the compromise. Nestle is investigating the incident and has engaged security teams to assess impact and mitigate further exposure.",
@@ -397,6 +507,24 @@ export const news: NewsBrief[] = [
       "article-e3ca76fc",
       "e3ca76fc",
       "red-hat-issues-valkey-security-patch-2eee98"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-firefox-security-update-f167a7c2",
+    "title": "Red Hat Issues Firefox Security Update",
+    "summary": "Red Hat released a security update for Firefox on RHEL 8.4 AMCS and EUS LLA platforms. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via referenced CVE links, indicating potential exploitation risk. Users should apply the update immediately through standard RHEL package channels to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110460",
+    "publishedAt": "2026-12-08T08:54:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-firefox-security-update",
+      "article-f167a7c2",
+      "f167a7c2",
+      "red-hat-issues-firefox-security-update-2eee95"
     ]
   },
   {
@@ -572,6 +700,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-thunderbird-security-update-7416daf0",
+    "title": "Red Hat Issues Thunderbird Security Update",
+    "summary": "A flaw in Red Hat Enterprise Linux 8.4’s Thunderbird client enables attackers to execute arbitrary code via malformed email content. Red Hat Product Security rates the issue as Important, assigning a CVSS base score of 7.8 and linking to CVE references. The vendor has released an update for RHEL 8.4; administrators should install Thunderbird package to eliminate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110475",
+    "publishedAt": "2026-12-08T07:06:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-thunderbird-security-update",
+      "article-7416daf0",
+      "7416daf0",
+      "red-hat-issues-thunderbird-security-update-2eee95"
+    ]
+  },
+  {
     "slug": "vendor-outage-exposes-health-data-gaps-a05210a7",
     "title": "Vendor Outage Exposes Health Data Gaps",
     "summary": "The interview with xCures CEO Mika Newton shows most hospital recovery plans cover internal systems, leaving patient data stranded when a vendor goes offline. Newton proposes a low-cost contingency for a small oncology clinic and suggests tracking “time to a usable patient history” as a metric. She tests her outage plan, underscoring cross-vendor resilience and realistic recovery timelines.",
@@ -715,6 +861,24 @@ export const news: NewsBrief[] = [
       "article-b874a70d",
       "b874a70d",
       "ai-agent-risks-without-external-attackers-2568f1"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-python3-9-security-update-dc1efa90",
+    "title": "Red Hat Issues Python3.9 Security Update",
+    "summary": "A flaw in Red Hat Enterprise Linux 9’s python3.9 interpreter permits arbitrary code execution when processing data. The vulnerability, rated Important by Red Hat Product Security, carries a CVSS base score of 8.2 and is documented via CVE references. Red Hat has released an update that patches the flaw; administrators should apply the python3.9 package to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109345",
+    "publishedAt": "2026-12-08T06:12:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-python3-9-security-update",
+      "article-dc1efa90",
+      "dc1efa90",
+      "red-hat-issues-python3-9-security-update-2ee490"
     ]
   },
   {
@@ -1049,6 +1213,24 @@ export const news: NewsBrief[] = [
       "55d89fe1",
       "aarp-shuts-systems-offline-amid-ai-security-concer-2ff86f",
       "aarp-shuts-systems-offline-amid-ai-security-concerns"
+    ]
+  },
+  {
+    "slug": "agentic-ai-enables-web-application-rce-6fa09ded",
+    "title": "Agentic AI Enables Web Application RCE",
+    "summary": "An attacker exploited a vulnerable internet-facing web application to execute commands via legitimate SQL Server functionality. The exploit enabled remote code execution, lateral movement, and persistence across multiple systems, demonstrating an authenticated RCE. Patch the web application, limit SQL Server remote execution privileges, and monitor database activity to mitigate the threat.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Sophos Threat Research",
+    "sourceUrl": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "agentic-ai-enables-web-application-rce",
+      "article-6fa09ded",
+      "6fa09ded",
+      "agentic-ai-enables-web-application-rce-734f99"
     ]
   },
   {
@@ -9408,173 +9590,6 @@ export const news: NewsBrief[] = [
       "94b1e508",
       "uk-government-discloses-secret-technical-capabilit-75c20b",
       "uk-government-discloses-secret-technical-capability-notice-t"
-    ]
-  },
-  {
-    "slug": "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-ff0f7c87",
-    "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
-    "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they connected to shared networks.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/russian-apt29-linked-hackers/",
-    "publishedAt": "2026-12-03T12:04:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi",
-      "article-ff0f7c87",
-      "ff0f7c87",
-      "russian-apt29-linked-hackers-turn-hotel-wi-fi-logi-3c940b",
-      "russian-apt29-linked-hackers-turn-hotel-wi-fi-logins-into-tr"
-    ]
-  },
-  {
-    "slug": "patch-delays-expose-systems-before-fixes-arrive-291df23e",
-    "title": "Patch Delays Expose Systems Before Fixes Arrive",
-    "summary": "When a new vulnerability emerges, most teams wait for vendor patches, but exposure begins long before patches are released. Verizon’s 2026 Data Breach Investigations Report indicates that exploiting a vulnerability is now the most common entry point for attackers. Until patches arrive, security teams should deploy interim mitigations, monitor for exploitation indicators, and enforce least-privilege controls to reduce risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-    "publishedAt": "2026-12-03T12:03:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "patch-delays-expose-systems-before-fixes-arrive",
-      "article-291df23e",
-      "291df23e",
-      "patch-delays-expose-systems-before-fixes-arrive-5f3c69"
-    ]
-  },
-  {
-    "slug": "accenture-limits-inc-ransomware-data-theft-claim-f31ed0c6",
-    "title": "Accenture Limits INC Ransomware Data Theft Claim",
-    "summary": "Accenture reports that the ransomware group INC claimed to have stolen 35 GB of data from a single client’s service-delivery environment. The incident is confined to that environment, and Accenture has not confirmed broader compromise or credential theft. Security teams should verify data integrity, isolate affected systems, and apply any vendor-issued patches or mitigations to prevent further exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-    "publishedAt": "2026-12-03T12:01:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "accenture-limits-inc-ransomware-data-theft-claim",
-      "article-f31ed0c6",
-      "f31ed0c6",
-      "accenture-limits-inc-ransomware-data-theft-claim-c7e16d"
-    ]
-  },
-  {
-    "slug": "cisa-adds-acronis-backup-exploit-to-kev-catalog-b2feb910",
-    "title": "CISA Adds Acronis Backup Exploit to KEV Catalog",
-    "summary": "CISA added CVE-2026-87887, an incorrect authorization flaw in Acronis Backup, to its KEV catalog after confirming active exploitation. The flaw lets attackers bypass authentication, granting full control over backup assets, and has been used in attacks against federal agencies. CISA urges immediate patching of affected Acronis Backup versions and prioritization of remediation under Binding Operational Directive 26-04.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-87887"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-acronis-backup-exploit-to-kev-catalog",
-      "article-b2feb910",
-      "b2feb910",
-      "cisa-adds-acronis-backup-exploit-to-kev-catalog-4c334f"
-    ]
-  },
-  {
-    "slug": "chinese-speaking-hackers-using-hidden-backdoors-to-a729f254",
-    "title": "Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks",
-    "summary": "Chinese-speaking hackers used three linked backdoors to spy on organizations in Russia and Belarus, including government agencies and research institutions. The tools, known as EAGERBEE, ShadowRelay, and PhantomNet, let the attackers inspect compromised systems, run commands remotely, and collect files.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/chinese-speaking-hackers/",
-    "publishedAt": "2026-12-03T11:38:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-speaking-hackers-using-hidden-backdoors-to",
-      "article-a729f254",
-      "a729f254",
-      "chinese-speaking-hackers-using-hidden-backdoors-to-1bfa79",
-      "chinese-speaking-hackers-using-hidden-backdoors-to-spy-on-go"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-firefox-security-update-1a8295af",
-    "title": "Red Hat Releases Firefox Security Update",
-    "summary": "Red Hat issued an Important security update for Firefox on RHEL 9.6 EUS, addressing multiple vulnerabilities. The update mitigates several CVE-identified flaws, each rated with a CVSS base score, preventing potential remote code execution. Administrators should apply the latest package via yum or dnf to ensure compliance with Red Hat's security guidance.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107656",
-    "publishedAt": "2026-12-03T11:26:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-firefox-security-update",
-      "article-1a8295af",
-      "1a8295af",
-      "red-hat-releases-firefox-security-update-2ee3b3"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-flatpak-security-update-3ab47cd6",
-    "title": "Red Hat Issues Flatpak Security Update",
-    "summary": "Red Hat released an Important security update for Flatpak on RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple vulnerabilities whose CVSS base scores are listed in the referenced CVE links, but no public exploit is reported. Administrators should apply the RHSA-2026:107666 update immediately to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107666",
-    "publishedAt": "2026-12-03T11:06:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-flatpak-security-update",
-      "article-3ab47cd6",
-      "3ab47cd6",
-      "red-hat-issues-flatpak-security-update-2ee3b3"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-webkit2gtk3-security-update-294ae878",
-    "title": "Red Hat Issues WebKit2GTK3 Security Update",
-    "summary": "Red Hat released an Important security update for WebKit2GTK3 on RHEL 9.8 Extended Update Support. The update fixes multiple critical vulnerabilities whose CVSS base scores are provided via the referenced CVE links, with no public exploit disclosed. System administrators should install the RHSA-2026:107655 update promptly to close the security gaps.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107655",
-    "publishedAt": "2026-12-03T11:06:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-webkit2gtk3-security-update",
-      "article-294ae878",
-      "294ae878",
-      "red-hat-issues-webkit2gtk3-security-update-2ee3b3"
-    ]
-  },
-  {
-    "slug": "european-commission-it-outage-disrupts-internal-sy-b6bfc5eb",
-    "title": "European Commission IT Outage Disrupts Internal Systems and VPN",
-    "summary": "The European Commission experienced an internal IT system outage, leaving thousands of staff unable to access core networks. Four EU officials confirmed the disruption impacted critical internal services, including the organization's corporate virtual private network infrastructure. Officials have not yet determined if the disruption was triggered by internal maintenance errors, technical glitches, or external malicious activity.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/european-commission-it-outage/",
-    "publishedAt": "2026-12-03T11:05:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "european-commission-it-outage-disrupts-internal-sy",
-      "article-b6bfc5eb",
-      "b6bfc5eb",
-      "european-commission-it-outage-disrupts-internal-sy-603a3b",
-      "european-commission-it-outage-disrupts-internal-systems-and-"
     ]
   }
 ];

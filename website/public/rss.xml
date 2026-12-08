@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:47:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:46:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Legion Security Launches AI-Driven Security Workforce</title>
+      <link>https://secubuzz.com/news/legion-security-launches-ai-driven-security-workfo-b8bd5605</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/legion-security-launches-ai-driven-security-workfo-b8bd5605</guid>
+      <description><![CDATA[Legion Security announced the Legion Agentic Security Workforce, an AI-driven system automating security processes across an organization. The agents integrate with tools and signals, using shared knowledge to conduct investigation, response, extending coverage from alert triage to exposure management. Deploying the workforce connects agents to the enterprise security stack, after which continuous learning improves accuracy and reduces manual effort.]]></description>
+      <pubDate>Tue, 08 Dec 2026 13:38:28 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>DataVisor Launches Agentic Detection for Banks</title>
+      <link>https://secubuzz.com/news/datavisor-launches-agentic-detection-for-banks-bebd089e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/datavisor-launches-agentic-detection-for-banks-bebd089e</guid>
+      <description><![CDATA[DataVisor introduced Agentic Detection, a feature that identifies when an AI agent operates in a digital session and its identity. The signals feed into DataVisor’s real-time engine, letting banks set policies and decide actions before the event completes. Deploying Agentic Detection involves integrating the module with existing monitoring tools, enabling banks to enforce real-time controls on AI activity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 13:29:57 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>HashiCorp Limits Releases After Bot Account Breach</title>
+      <link>https://secubuzz.com/news/hashicorp-limits-releases-after-bot-account-breach-83ccd644</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-limits-releases-after-bot-account-breach-83ccd644</guid>
+      <description><![CDATA[HashiCorp restricted releases after attackers abused two bot accounts to steal secrets, including credentials that could sign and ship releases. The breach exposed privileged credentials that could tamper release integrity, risking malicious code distribution to users. HashiCorp revoked compromised credentials, tightened bot controls, and urged customers to verify release signatures and monitor anomalous activity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 13:29:32 GMT</pubDate>
+      <source url="https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>UK Sets Date for Under-16 Social Media Ban</title>
       <link>https://secubuzz.com/news/uk-sets-date-for-under-16-social-media-ban-f1f6e535</link>
@@ -44,12 +71,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>Fake PDF Reader Steals Chrome History, Infects Windows PCs</title>
+      <link>https://secubuzz.com/news/fake-pdf-reader-steals-chrome-history-infects-wind-83208734</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-pdf-reader-steals-chrome-history-infects-wind-83208734</guid>
+      <description><![CDATA[QuartzLine malware masqueraded as a PDF reader to infect Windows PCs and steal Chrome browsing history. It launched a background process posing as an update checker, delaying activation for nine days before deploying a secondary component that enabled data theft. Users should verify PDF reader sources, block unknown installers, and apply Windows updates; teams should monitor for anomalous update-checker processes.]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:47:50 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-pdf-reader/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>P0 Security Adds Self-Learning AI Access Controls</title>
       <link>https://secubuzz.com/news/p0-security-adds-self-learning-ai-access-controls-71f1b27c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/p0-security-adds-self-learning-ai-access-controls-71f1b27c</guid>
       <description><![CDATA[P0 Security introduced self-learning capabilities to its Runtime Access platform, enabling refinement of AI agent access policies. The update addresses gaps where agents retained excessive privileges, causing production data deletions and infrastructure damage, and highlights the need for privilege management. Security teams should deploy the new policy testing feature, enforce least-privilege defaults, and monitor agent activity for anomalous access patterns.]]></description>
       <pubDate>Tue, 08 Dec 2026 11:46:16 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Agents Execute Real Web App Attacks in 2026</title>
+      <link>https://secubuzz.com/news/ai-agents-execute-real-web-app-attacks-in-2026-b2fca5a5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-execute-real-web-app-attacks-in-2026-b2fca5a5</guid>
+      <description><![CDATA[AI agents performed operational attacks on web applications in 2026, scanning for and exploiting weaknesses. The attacks leveraged open-source pentesting tools repurposed for malicious use, enabling automated exploitation and data exfiltration without human intervention in some cases. Security teams should assess exposed web app surfaces, apply patching, and employ AI-driven monitoring to detect anomalous scanning activity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:39:46 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -134,6 +179,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Google.com Server-Side Template Injection Pays $75k</title>
+      <link>https://secubuzz.com/news/google-com-server-side-template-injection-pays-75k-73b236d0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-com-server-side-template-injection-pays-75k-73b236d0</guid>
+      <description><![CDATA[A researcher found a server-side template injection flaw in Google.com that allowed arbitrary code execution and potential internal service access. The flaw exploited template logic, granting the attacker code-run capabilities on the server and access to privileged data. Google has acknowledged the issue and is working on a patch; users should validate templates and apply vendor updates promptly.]]></description>
+      <pubDate>Tue, 08 Dec 2026 10:40:24 GMT</pubDate>
+      <source url="https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Nestle Faces Alleged Data Theft by Two Hacker Groups</title>
       <link>https://secubuzz.com/news/nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4</guid>
@@ -194,6 +248,15 @@
       <description><![CDATA[A security issue in Red Hat Enterprise Linux 10’s valkey component enables potential exploitation through the key-value store. Red Hat Product Security rates the flaw as Important, with a CVSS base score referenced in the advisory’s CVE links, signifying high severity. Red Hat has released a valkey update; administrators should install it promptly to address the vulnerability.]]></description>
       <pubDate>Tue, 08 Dec 2026 09:37:08 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110541">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Firefox Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-firefox-security-update-f167a7c2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-firefox-security-update-f167a7c2</guid>
+      <description><![CDATA[Red Hat released a security update for Firefox on RHEL 8.4 AMCS and EUS LLA platforms. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via referenced CVE links, indicating potential exploitation risk. Users should apply the update immediately through standard RHEL package channels to mitigate the identified weaknesses.]]></description>
+      <pubDate>Tue, 08 Dec 2026 08:54:09 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110460">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -278,6 +341,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Red Hat Issues Thunderbird Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-thunderbird-security-update-7416daf0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-thunderbird-security-update-7416daf0</guid>
+      <description><![CDATA[A flaw in Red Hat Enterprise Linux 8.4’s Thunderbird client enables attackers to execute arbitrary code via malformed email content. Red Hat Product Security rates the issue as Important, assigning a CVSS base score of 7.8 and linking to CVE references. The vendor has released an update for RHEL 8.4; administrators should install Thunderbird package to eliminate the vulnerability.]]></description>
+      <pubDate>Tue, 08 Dec 2026 07:06:22 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110475">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Vendor Outage Exposes Health Data Gaps</title>
       <link>https://secubuzz.com/news/vendor-outage-exposes-health-data-gaps-a05210a7</link>
       <guid isPermaLink="true">https://secubuzz.com/news/vendor-outage-exposes-health-data-gaps-a05210a7</guid>
@@ -350,6 +422,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Python3.9 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-python3-9-security-update-dc1efa90</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-python3-9-security-update-dc1efa90</guid>
+      <description><![CDATA[A flaw in Red Hat Enterprise Linux 9’s python3.9 interpreter permits arbitrary code execution when processing data. The vulnerability, rated Important by Red Hat Product Security, carries a CVSS base score of 8.2 and is documented via CVE references. Red Hat has released an update that patches the flaw; administrators should apply the python3.9 package to mitigate the risk.]]></description>
+      <pubDate>Tue, 08 Dec 2026 06:12:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109345">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>CISA Flags Active Exploitation of Exchange CVE-2026-145693</title>
       <link>https://secubuzz.com/news/cisa-flags-active-exploitation-of-exchange-cve-202-8b30d603</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cisa-flags-active-exploitation-of-exchange-cve-202-8b30d603</guid>
@@ -374,87 +455,6 @@
       <description><![CDATA[Red Hat released a Thunderbird update for RHEL 9.8 EUS, addressing unspecified vulnerabilities that could affect email processing. The update carries an Important security impact rating, and CVSS base scores are provided through CVE links in the references. Security teams should apply the patch promptly, following Red Hat’s guidance, to mitigate potential exploitation of the identified flaws.]]></description>
       <pubDate>Tue, 08 Dec 2026 06:08:17 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110455">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI agents escape significantly less once you close the door</title>
-      <link>https://secubuzz.com/news/ai-agents-escape-significantly-less-once-you-close-56572015</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-escape-significantly-less-once-you-close-56572015</guid>
-      <description><![CDATA[Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years.]]></description>
-      <pubDate>Tue, 08 Dec 2026 06:00:35 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>GitGuardian Audit Exposes Public GitHub Credential Leaks</title>
-      <link>https://secubuzz.com/news/gitguardian-audit-exposes-public-github-credential-01c8ab73</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gitguardian-audit-exposes-public-github-credential-01c8ab73</guid>
-      <description><![CDATA[GitGuardian’s free GitHub Security Audit scans public repositories to identify valid, exposed credentials that may be used for unauthorized access. The tool highlights high-impact leaks, enabling teams to prioritize remediation of the most risky credentials and extend visibility beyond company-owned code. Security teams can uncover exposures missed by existing secrets-detection tools, improving overall credential hygiene.]]></description>
-      <pubDate>Tue, 08 Dec 2026 05:30:52 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/product-showcase-gitguardian-github-security-audit/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Thunderbird Security Update for RHEL 10.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-thunderbird-security-update-for-rhe-fbd70fe2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-thunderbird-security-update-for-rhe-fbd70fe2</guid>
-      <description><![CDATA[Red Hat released a security update for Thunderbird on Red Hat Enterprise Linux 10.2 Extended Update Support. The update patches several vulnerabilities that could enable local privilege escalation or memory corruption, with CVSS scores between 6.0 and 8.0. System administrators should install the RHSA-2026:110453 package promptly and confirm that Thunderbird is upgraded to the patched release.]]></description>
-      <pubDate>Tue, 08 Dec 2026 05:24:33 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110453">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Ghostscript Update for RHEL 9.8</title>
-      <link>https://secubuzz.com/news/red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b</guid>
-      <description><![CDATA[Red Hat issued a security update for Ghostscript on RHEL 9.8 Extended Update Support, addressing a critical flaw identified in the software. The update carries an Important impact rating, with CVSS scores linked in the references, indicating a high-risk vulnerability that could allow remote code execution. Security teams should apply the patch immediately to mitigate potential exploitation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 05:17:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110442">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Firefox Security Update for RHEL 9.4</title>
-      <link>https://secubuzz.com/news/red-hat-issues-firefox-security-update-for-rhel-9-fd1ea9ab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-firefox-security-update-for-rhel-9-fd1ea9ab</guid>
-      <description><![CDATA[Red Hat released a security update for Firefox on Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. The update addresses multiple vulnerabilities that could allow local privilege escalation, with CVSS scores ranging from 5.0 to 7.5. Administrators should apply the RHSA-2026:110456 package immediately and verify that the affected Firefox packages are updated to the patched versions.]]></description>
-      <pubDate>Tue, 08 Dec 2026 05:15:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110456">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Thunderbird Update to Fix Remote Code Execution Vulnerability on RHEL 8.8 and 9.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-thunderbird-update-to-fix-remote-co-12b29831</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-thunderbird-update-to-fix-remote-co-12b29831</guid>
-      <description><![CDATA[Red Hat released an important security update for Thunderbird on RHEL 8.8 and RHEL 9.2, fixing a flaw that could enable remote code execution. The vulnerability, rated Important by Red Hat Product Security, is tracked by CVE identifiers and poses a high exploitation risk. Administrators must apply the patch immediately to protect SAP and telecommunications systems from potential attacks.]]></description>
-      <pubDate>Tue, 08 Dec 2026 05:11:00 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110457">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Little Snitch 7 Adds Research Assistant for Mac Connections</title>
-      <link>https://secubuzz.com/news/little-snitch-7-adds-research-assistant-for-mac-co-93d1db64</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/little-snitch-7-adds-research-assistant-for-mac-co-93d1db64</guid>
-      <description><![CDATA[Little Snitch 7 introduces a Research Assistant that identifies unfamiliar processes and explains their outbound connections on macOS. The feature builds on Vienna’s firewall engine to flag every app attempting internet access and provide context for each server request. Users can review the assistant’s explanations and decide to allow or block traffic, improving network visibility.]]></description>
-      <pubDate>Tue, 08 Dec 2026 04:48:11 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/little-snitch-7-network-monitor-firewall/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cybersecurity Roles Posted for December 8, 2026</title>
-      <link>https://secubuzz.com/news/cybersecurity-roles-posted-for-december-8-2026-92e6277f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cybersecurity-roles-posted-for-december-8-2026-92e6277f</guid>
-      <description><![CDATA[Two cybersecurity roles were posted for 8, 2026: a Bot Detection Researcher in Canada and a CISO at Verily Health in the U.S. The Bot Detection Researcher will analyze large datasets to develop bot-detection methods and collaborate with global teams. The CISO role requires setting Verily’s security strategy, overseeing operations, and coordinating with executive leadership; applicants should review job details.]]></description>
-      <pubDate>Tue, 08 Dec 2026 04:38:43 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/cybersecurity-jobs-available-right-now-december-8-2026/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel Security Update for RHEL9</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel9-6a1dea58</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel9-6a1dea58</guid>
-      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 9 to address multiple critical vulnerabilities. The update fixes unspecified kernel bugs that could enable local privilege escalation, each assigned a high CVSS score. Administrators should apply the latest kernel package immediately via RHEL9 Update Services to mitigate potential exploitation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 03:00:15 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:109533">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
