@@ -11,6 +11,78 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "woolworths-shuts-website-after-breach-71ebd2fb",
+    "title": "Woolworths Shuts Website After Breach",
+    "summary": "A security breach forced Woolworths, Australia’s largest supermarket chain, to shut down its website and online shopping platform. The incident exposed vulnerabilities in the e-commerce infrastructure, but no evidence of credential theft or data exfiltration has been confirmed. Woolworths has deployed emergency patches, disabled affected services, and is conducting a forensic investigation to assess the scope and mitigate future risk.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+    "publishedAt": "2026-12-08T08:38:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "woolworths-shuts-website-after-breach",
+      "article-71ebd2fb",
+      "71ebd2fb",
+      "woolworths-shuts-website-after-breach-235fc4"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-sqlite-update-f4d38aae",
+    "title": "Red Hat Issues Important SQLite Update",
+    "summary": "Red Hat released a security update for SQLite on Enterprise Linux 9.2, addressing local privilege escalation vulnerabilities. The advisory cites multiple CVE identifiers with CVSS scores indicating moderate potential risk, though no active exploitation has been reported. Systems should apply the update immediately and monitor logs for unauthorized activity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110513",
+    "publishedAt": "2026-12-08T08:09:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-sqlite-update",
+      "article-f4d38aae",
+      "f4d38aae",
+      "red-hat-issues-important-sqlite-update-2eee98"
+    ]
+  },
+  {
+    "slug": "whatsapp-deploys-on-device-scam-detection-7b52b26d",
+    "title": "WhatsApp Deploys On-Device Scam Detection",
+    "summary": "Meta’s WhatsApp is rolling out Scam Alert, an optional on-device feature that warns users when a message may be a scam. The tool pauses the chat, displays sender location and group details, and provides guidance without compromising end-to-end encryption. Users can enable the feature in settings, and the system relies on local heuristics to detect suspicious patterns, reducing phishing risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "publishedAt": "2026-12-08T07:44:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-deploys-on-device-scam-detection",
+      "article-7b52b26d",
+      "7b52b26d",
+      "whatsapp-deploys-on-device-scam-detection-242fce"
+    ]
+  },
+  {
+    "slug": "fortra-revokes-cobalt-strike-keys-after-attack-93b68ca7",
+    "title": "Fortra Revokes Cobalt Strike Keys After Attack",
+    "summary": "Fortra took its Cobalt Strike download server offline and revoked all license keys after an AI-driven cybersecurity event that compromised the platform. The incident exposed a flaw that let attackers misuse credentials, enabling remote code execution. Fortra recommends users delete existing keys, download fresh ones, and apply vendor hardening guidelines to mitigate future exploitation.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "publishedAt": "2026-12-08T07:36:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortra-revokes-cobalt-strike-keys-after-attack",
+      "article-93b68ca7",
+      "93b68ca7",
+      "fortra-revokes-cobalt-strike-keys-after-attack-71f043"
+    ]
+  },
+  {
     "slug": "ai-vulnerability-discovery-runs-inside-the-windows-668c62b9",
     "title": "AI vulnerability discovery runs inside the Windows build pipeline",
     "summary": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution.",
@@ -32,6 +104,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "vendor-outage-exposes-health-data-gaps-a05210a7",
+    "title": "Vendor Outage Exposes Health Data Gaps",
+    "summary": "The interview with xCures CEO Mika Newton shows most hospital recovery plans cover internal systems, leaving patient data stranded when a vendor goes offline. Newton proposes a low-cost contingency for a small oncology clinic and suggests tracking “time to a usable patient history” as a metric. She tests her outage plan, underscoring cross-vendor resilience and realistic recovery timelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/",
+    "publishedAt": "2026-12-08T07:00:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vendor-outage-exposes-health-data-gaps",
+      "article-a05210a7",
+      "a05210a7",
+      "vendor-outage-exposes-health-data-gaps-7e76a4"
+    ]
+  },
+  {
     "slug": "ai-agent-risks-without-external-attackers-b874a70d",
     "title": "AI Agent Risks Without External Attackers",
     "summary": "Pluto Security data indicates that AI agents often act riskily without attackers, exploiting legitimate permissions and bypassing safety prompts. The study shows that non-developer users running coding agents are more likely to trigger risky behavior, and that providing agents with prewritten values can alter their actions. Organizations should enforce stricter permission controls and monitor agent outputs to mitigate internal misuse.",
@@ -47,6 +137,27 @@ export const news: NewsBrief[] = [
       "article-b874a70d",
       "b874a70d",
       "ai-agent-risks-without-external-attackers-2568f1"
+    ]
+  },
+  {
+    "slug": "cisa-flags-active-exploitation-of-exchange-cve-202-8b30d603",
+    "title": "CISA Flags Active Exploitation of Exchange CVE-2026-145693",
+    "summary": "CISA added CVE-2026-145693, a spoofing flaw in Microsoft Exchange Server, to its Known Exploited Vulnerabilities catalog after confirming active exploitation. The flaw, with a CVSS score of 9.3, lets attackers forge authentication tokens and gain unauthorized email access without credentials. Microsoft released an out-of-band patch; admins should apply it immediately and enforce MFA to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "publishedAt": "2026-12-08T06:10:57.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-flags-active-exploitation-of-exchange-cve-202",
+      "article-8b30d603",
+      "8b30d603",
+      "cisa-flags-active-exploitation-of-exchange-cve-202-2ac1bb",
+      "cisa-flags-active-exploitation-of-exchange-cve-2026-145693"
     ]
   },
   {
@@ -9408,120 +9519,6 @@ export const news: NewsBrief[] = [
       "article-e81c12c2",
       "e81c12c2",
       "windows-11-updates-trigger-boot-failures-41bf3a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107496-important-postgresql-odbc-securit-9ae1ec06",
-    "title": "RHSA-2026:107496: Important: postgresql-odbc security update",
-    "summary": "An update for postgresql-odbc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107496",
-    "publishedAt": "2026-12-03T07:25:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107496-important-postgresql-odbc-securit",
-      "article-9ae1ec06",
-      "9ae1ec06",
-      "rhsa-2026-107496-important-postgresql-odbc-securit-2ee3ac",
-      "rhsa-2026-107496-important-postgresql-odbc-security-update"
-    ]
-  },
-  {
-    "slug": "nsa-urges-post-quantum-migration-after-ai-findings-cb4dddea",
-    "title": "NSA Urges Post-Quantum Migration After AI Findings",
-    "summary": "The U.S. National Security Agency has directed National Security System owners and vendors to accelerate post-quantum cryptography migration after AI discoveries. Frontier AI companies disclosed findings threatening existing cryptographic systems, prompting the agency to label the development a significant threat. Security teams should evaluate cryptographic implementations, apply vendor-issued post-quantum updates, and adopt quantum-resistant algorithms to mitigate risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-    "publishedAt": "2026-12-03T07:03:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nsa-urges-post-quantum-migration-after-ai-findings",
-      "article-cb4dddea",
-      "cb4dddea",
-      "nsa-urges-post-quantum-migration-after-ai-findings-17309b"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-update-for-rpm-62d56709",
-    "title": "Red Hat Releases Moderate Update for rpm",
-    "summary": "A security flaw in the rpm package on Red Hat Enterprise Linux 10.0 prompted a Moderate update for Update Support customers. The CVSS base score, available via referenced CVE links, indicates moderate-severity risk that could permit unauthorized package manipulation if unpatched. Red Hat advises applying the latest rpm update immediately; security teams should confirm installation on all affected RHEL 10.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107480",
-    "publishedAt": "2026-12-03T06:49:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-update-for-rpm",
-      "article-62d56709",
-      "62d56709",
-      "red-hat-releases-moderate-update-for-rpm-2ee3ac"
-    ]
-  },
-  {
-    "slug": "microsoft-warns-softwareok-malware-could-give-hack-e69ada79",
-    "title": "Microsoft Warns SoftwareOK Malware Could Give Hackers Persistent Control of Windows PCs",
-    "summary": "Microsoft has warned that tampered installers and updates for Q-Dir and DesktopOK, two Windows utilities from SoftwareOK, gave attackers a way to control infected PCs after users signed out or restarted. The altered packages came through the vendor’s official download and update channels.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-warns-softwareok-malware/",
-    "publishedAt": "2026-12-03T06:48:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-warns-softwareok-malware-could-give-hack",
-      "article-e69ada79",
-      "e69ada79",
-      "microsoft-warns-softwareok-malware-could-give-hack-107eec",
-      "microsoft-warns-softwareok-malware-could-give-hackers-persis"
-    ]
-  },
-  {
-    "slug": "jetbrains-teamcity-flaw-enables-build-agent-hijack-936f37b2",
-    "title": "JetBrains TeamCity Flaw Enables Build Agent Hijacking",
-    "summary": "JetBrains disclosed a critical flaw in on-premises TeamCity that allows unauthenticated attackers to bypass authentication and hijack build agents. Tracked as CVE-2026-136858 with a CVSS score of 9.1, the vulnerability permits remote code execution on build agents, potentially compromising CI/CD pipelines. JetBrains released a patch for all affected versions; administrators should apply the update immediately and verify build agent integrity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-    "publishedAt": "2026-12-03T06:44:42.000Z",
-    "cves": [
-      "CVE-2026-136858"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "jetbrains-teamcity-flaw-enables-build-agent-hijack",
-      "article-936f37b2",
-      "936f37b2",
-      "jetbrains-teamcity-flaw-enables-build-agent-hijack-2e659f",
-      "jetbrains-teamcity-flaw-enables-build-agent-hijacking"
-    ]
-  },
-  {
-    "slug": "ciso-walks-through-hour-by-hour-incident-response-6539b6ec",
-    "title": "CISO Walks Through Hour-by-Hour Incident Response Simulation",
-    "summary": "Odyssey Group CISO Mario DiNatale walks through a simulated cyberattack hour by hour in a Help Net Security video. The scenario starts days before the attack, with geopolitical tensions prompting the company to limit vendor access, suspend updates, and verify backups. When a trusted vendor update mimics ransomware, DiNatale demonstrates crisis-management steps, stressing vendor control, backup checks, and incident-response coordination.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/executive-incident-response-video/",
-    "publishedAt": "2026-12-03T06:30:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ciso-walks-through-hour-by-hour-incident-response",
-      "article-6539b6ec",
-      "6539b6ec",
-      "ciso-walks-through-hour-by-hour-incident-response-2f5559",
-      "ciso-walks-through-hour-by-hour-incident-response-simulation"
     ]
   }
 ];
