@@ -11,6 +11,97 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "uk-sets-date-for-under-16-social-media-ban-f1f6e535",
+    "title": "UK Sets Date for Under-16 Social Media Ban",
+    "summary": "The United Kingdom has announced a specific date for implementing an under-16 social media ban, targeting platforms accessible to minors. The advisory raises concerns about whether the ban will effectively protect children and what implications it will have for broader internet users. Stakeholders are evaluating the policy’s potential impact on user safety, platform compliance, and the overall digital ecosystem.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer",
+    "publishedAt": "2026-12-08T12:31:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-sets-date-for-under-16-social-media-ban",
+      "article-f1f6e535",
+      "f1f6e535",
+      "uk-sets-date-for-under-16-social-media-ban-586c62"
+    ]
+  },
+  {
+    "slug": "fortra-revokes-cobalt-strike-licenses-after-incide-807c4887",
+    "title": "Fortra Revokes Cobalt Strike Licenses After Incident",
+    "summary": "Fortra revoked all existing Cobalt Strike license keys and is reissuing them after a security incident that surfaced last week. The company disabled its Cobalt Strike download server on November 30, 2026, after detecting an AI-driven event and anomalous activity. Users should verify license status, apply vendor updates, and monitor for further anomalies to maintain security.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
+    "publishedAt": "2026-12-08T12:29:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortra-revokes-cobalt-strike-licenses-after-incide",
+      "article-807c4887",
+      "807c4887",
+      "fortra-revokes-cobalt-strike-licenses-after-incide-36beee",
+      "fortra-revokes-cobalt-strike-licenses-after-incident"
+    ]
+  },
+  {
+    "slug": "apple-daemons-build-user-graph-for-llm-retrieval-8528e9b6",
+    "title": "Apple Daemons Build User Graph for LLM Retrieval",
+    "summary": "Apple Mac devices deploy daemons that compile a graph of user and contact data. The graph aggregates contacts, calendar, photos, messages, mail, location, screen time, and behavioral signals, stored locally and queryable by LLMs, raising privacy concerns. No vendor patch is required; users can review privacy settings and limit data sharing, while security teams should monitor for unauthorized data exfiltration.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+    "publishedAt": "2026-12-08T12:07:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-daemons-build-user-graph-for-llm-retrieval",
+      "article-8528e9b6",
+      "8528e9b6",
+      "apple-daemons-build-user-graph-for-llm-retrieval-3160a0"
+    ]
+  },
+  {
+    "slug": "31-cybersecurity-deals-announced-in-november-2026-54c4f15b",
+    "title": "31 Cybersecurity Deals Announced in November 2026",
+    "summary": "The cybersecurity sector saw 31 mergers and acquisitions announced in November 2026, involving CrowdStrike, Palo Alto Networks, IBM, Cogent, and Cohere. These deals reflect consolidation aimed at expanding threat intelligence, cloud security, and AI capabilities across the industry. Regulatory approvals and integration timelines remain pending, with firms expected to finalize post-merger synergies within the next 12 months.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+    "publishedAt": "2026-12-08T11:53:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "31-cybersecurity-deals-announced-in-november-2026",
+      "article-54c4f15b",
+      "54c4f15b",
+      "31-cybersecurity-deals-announced-in-november-2026-594a29"
+    ]
+  },
+  {
+    "slug": "p0-security-adds-self-learning-ai-access-controls-71f1b27c",
+    "title": "P0 Security Adds Self-Learning AI Access Controls",
+    "summary": "P0 Security introduced self-learning capabilities to its Runtime Access platform, enabling refinement of AI agent access policies. The update addresses gaps where agents retained excessive privileges, causing production data deletions and infrastructure damage, and highlights the need for privilege management. Security teams should deploy the new policy testing feature, enforce least-privilege defaults, and monitor agent activity for anomalous access patterns.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/",
+    "publishedAt": "2026-12-08T11:46:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "p0-security-adds-self-learning-ai-access-controls",
+      "article-71f1b27c",
+      "71f1b27c",
+      "p0-security-adds-self-learning-ai-access-controls-30d43d"
+    ]
+  },
+  {
     "slug": "red-hat-releases-squid-security-update-for-rhel-10-eee765a1",
     "title": "Red Hat Releases Squid Security Update for RHEL 10.0",
     "summary": "Red Hat released an important security update for Squid on RHEL 10.0 Extended Update Support. The patch fixes authentication and memory-corruption bugs that could let local attackers gain elevated privileges, with CVSS scores up to 8.5. Apply the RHSA-2026:110567 update immediately via standard channels; no workarounds exist to ensure system integrity.",
@@ -46,6 +137,64 @@ export const news: NewsBrief[] = [
       "aa030559",
       "doordash-data-breach-stole-customer-and-driver-det-22ef86",
       "doordash-data-breach-stole-customer-and-driver-details"
+    ]
+  },
+  {
+    "slug": "iproov-enables-human-approval-for-high-risk-ai-act-22c6ad36",
+    "title": "iProov Enables Human Approval for High-Risk AI Actions",
+    "summary": "iProov added a feature to its Workforce Solution Suite that requires a verified human to approve high-risk AI actions, ensuring accountability. Each approval generates verifiable proof that a specific authorized person approved a particular action, giving enterprises more agent autonomy while preserving security. Organizations should embed the approval workflow into governance and audit logs to enforce compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/",
+    "publishedAt": "2026-12-08T11:26:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iproov-enables-human-approval-for-high-risk-ai-act",
+      "article-22c6ad36",
+      "22c6ad36",
+      "iproov-enables-human-approval-for-high-risk-ai-act-566652",
+      "iproov-enables-human-approval-for-high-risk-ai-actions"
+    ]
+  },
+  {
+    "slug": "linux-issues-2-300-cve-notices-in-2-weeks-includin-fa4fa776",
+    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+    "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The flaw is tracked as CVE-2026-143532.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+    "publishedAt": "2026-12-08T11:20:18.000Z",
+    "cves": [
+      "CVE-2026-143532"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-issues-2-300-cve-notices-in-2-weeks-includin",
+      "article-fa4fa776",
+      "fa4fa776",
+      "linux-issues-2-300-cve-notices-in-2-weeks-includin-4d6aa1",
+      "linux-issues-2-300-cve-notices-in-2-weeks-including-9-year-o"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-launches-quantum-preparedness-review-7e2d352c",
+    "title": "Arctic Wolf Launches Quantum Preparedness Review",
+    "summary": "Arctic Wolf announced a Quantum Computing Preparedness Review to help organizations plan migration to post-quantum cryptography. The review addresses pressure from quantum advances and federal calls for accelerated adoption of quantum-resistant encryption. It helps teams map cryptographic usage across environments and assess how emerging threats could affect long-term security strategy.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/",
+    "publishedAt": "2026-12-08T11:18:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-launches-quantum-preparedness-review",
+      "article-7e2d352c",
+      "7e2d352c",
+      "arctic-wolf-launches-quantum-preparedness-review-4f7611"
     ]
   },
   {
@@ -85,6 +234,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "lg-energy-solution-resumes-production-after-cybera-35238646",
+    "title": "LG Energy Solution Resumes Production After Cyberattack",
+    "summary": "LG Energy Solution, a South Korean battery supplier to Tesla and General Motors, resumed production after taking systems offline following an external cyberattack. The company detected the external cyberattack and proactively isolated affected systems, disrupting manufacturing operations before restoration. LG Energy Solution has not disclosed attacker identity, malware details, or data exposure, and production has resumed while investigations continue.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+    "publishedAt": "2026-12-08T10:50:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lg-energy-solution-resumes-production-after-cybera",
+      "article-35238646",
+      "35238646",
+      "lg-energy-solution-resumes-production-after-cybera-ec2c76",
+      "lg-energy-solution-resumes-production-after-cyberattack"
+    ]
+  },
+  {
+    "slug": "google-adds-nfc-relay-protections-in-android-18-be-bf8d2bf3",
+    "title": "Google Adds NFC Relay Protections in Android 18 Beta",
+    "summary": "Google released Android 18 Beta 1, adding protections against near-field communication (NFC) relay attacks that enabled card data theft. The update also introduces a Rust PNG codec in the Skia 2D graphics library, enhancing security and performance for image handling. Users should install the beta to benefit from NFC safeguards, and developers should test payment flows against the new protections.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "publishedAt": "2026-12-08T10:49:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-adds-nfc-relay-protections-in-android-18-be",
+      "article-bf8d2bf3",
+      "bf8d2bf3",
+      "google-adds-nfc-relay-protections-in-android-18-be-7e23d8",
+      "google-adds-nfc-relay-protections-in-android-18-beta"
+    ]
+  },
+  {
     "slug": "nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4",
     "title": "Nestle Faces Alleged Data Theft by Two Hacker Groups",
     "summary": "Two hacking groups claimed theft of over 987,000 Nestle employee and partner records. The breach reportedly involved credential compromise and exfiltration of personal data, though Nestle has not confirmed the extent of the compromise. Nestle is investigating the incident and has engaged security teams to assess impact and mitigate further exposure.",
@@ -101,6 +288,43 @@ export const news: NewsBrief[] = [
       "14c3dde4",
       "nestle-faces-alleged-data-theft-by-two-hacker-grou-58eaed",
       "nestle-faces-alleged-data-theft-by-two-hacker-groups"
+    ]
+  },
+  {
+    "slug": "australia-post-data-breach-exposes-five-million-cu-b967d5b0",
+    "title": "Australia Post Data Breach Exposes Five Million Customers",
+    "summary": "A December 4, 2026 cyberattack on Australia Post compromised personal data of about five million customers and 335,000 employees. The breach used an access vector, exposing names, addresses, dates of birth, and contact details, yet postal services remained unaffected. Australia Post apologized, notified parties, contained the incident, and urged teams to strengthen access controls and monitor for further exploitation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/australia-post-hacked/",
+    "publishedAt": "2026-12-08T10:28:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australia-post-data-breach-exposes-five-million-cu",
+      "article-b967d5b0",
+      "b967d5b0",
+      "australia-post-data-breach-exposes-five-million-cu-2c18a9",
+      "australia-post-data-breach-exposes-five-million-customers"
+    ]
+  },
+  {
+    "slug": "whatsapp-adds-on-device-ai-scam-alerts-761b5b0c",
+    "title": "WhatsApp Adds On-Device AI Scam Alerts",
+    "summary": "WhatsApp began rolling out an optional Scam Alert on December 8, 2026, warning users when messages from unknown contacts appear fraudulent. The feature runs locally on the recipient’s phone, avoiding server-side message review and preserving end-to-end encryption. WhatsApp is initially deploying the warning in select countries, giving users a defensive prompt without breaking encryption constraints.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/whatsapp-rolls-out-ai-scam-alert/",
+    "publishedAt": "2026-12-08T10:18:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-adds-on-device-ai-scam-alerts",
+      "article-761b5b0c",
+      "761b5b0c",
+      "whatsapp-adds-on-device-ai-scam-alerts-575417"
     ]
   },
   {
@@ -137,6 +361,42 @@ export const news: NewsBrief[] = [
       "article-156d11aa",
       "156d11aa",
       "australia-post-reports-5-3-million-data-breach-7b9f28"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-gstreamer1-security-update-9216f9bb",
+    "title": "Red Hat Releases gstreamer1 Security Update",
+    "summary": "A security flaw in Red Hat Enterprise Linux 9.6 EUS gstreamer1 component permits exploitation via the multimedia framework. Rated Important by Red Hat Product Security, the flaw carries a CVSS base score listed in the advisory’s CVE references, indicating high severity. Red Hat has issued a gstreamer1 update; administrators should apply it to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110537",
+    "publishedAt": "2026-12-08T09:50:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-gstreamer1-security-update",
+      "article-9216f9bb",
+      "9216f9bb",
+      "red-hat-releases-gstreamer1-security-update-2eee98"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-valkey-security-patch-e3ca76fc",
+    "title": "Red Hat Issues valkey Security Patch",
+    "summary": "A security issue in Red Hat Enterprise Linux 10’s valkey component enables potential exploitation through the key-value store. Red Hat Product Security rates the flaw as Important, with a CVSS base score referenced in the advisory’s CVE links, signifying high severity. Red Hat has released a valkey update; administrators should install it promptly to address the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110541",
+    "publishedAt": "2026-12-08T09:37:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-valkey-security-patch",
+      "article-e3ca76fc",
+      "e3ca76fc",
+      "red-hat-issues-valkey-security-patch-2eee98"
     ]
   },
   {
@@ -234,6 +494,24 @@ export const news: NewsBrief[] = [
       "article-5a9faa9e",
       "5a9faa9e",
       "github-repos-deceive-users-into-password-theft-793955"
+    ]
+  },
+  {
+    "slug": "infosecurity-europe-2027-conference-cd44d544",
+    "title": "Infosecurity Europe 2027 Conference",
+    "summary": "Infosecurity Europe 2027 is a major cybersecurity conference scheduled for the upcoming year, drawing global participants. The event will feature industry leaders, product showcases, and sessions on emerging threats, regulatory changes, and defense strategies. Attendees should plan early to secure participation, network with vendors, and stay informed on the latest security developments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/upcoming-events-and-webinars-uk/infosecurity-europe-2027/",
+    "publishedAt": "2026-12-08T07:55:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "infosecurity-europe-2027-conference",
+      "article-cd44d544",
+      "cd44d544",
+      "infosecurity-europe-2027-conference-79add9"
     ]
   },
   {
@@ -367,6 +645,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "top-xdr-platforms-for-startups-2027-94458f93",
+    "title": "Top XDR Platforms for Startups 2027",
+    "summary": "The article reviews ten XDR platforms tailored for startup environments, highlighting their autonomous operation and ease of deployment. It emphasizes that by 2027, XDR solutions have become accessible to lean teams, offering integrated detection and response without extensive infrastructure. Security teams should evaluate these options based on scalability, cost, and vendor support to align with their threat detection requirements.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/xdr-platforms-for-startups-10-leading-options-in-2027/",
+    "publishedAt": "2026-12-08T06:51:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-xdr-platforms-for-startups-2027",
+      "article-94458f93",
+      "94458f93",
+      "top-xdr-platforms-for-startups-2027-e14d85"
+    ]
+  },
+  {
     "slug": "microsoft-alerts-pcs-to-update-certificates-before-020d569f",
     "title": "Microsoft Alerts PCs to Update Certificates Before 2027",
     "summary": "Microsoft warned that Windows PCs and servers will cease receiving security patches in 2027 unless they install replacement certificates. The expiring certificates validate connections to Windows Update servers, and Microsoft is delivering replacements through monthly updates. Administrators should verify certificate status, apply the latest updates, and monitor for any update failures to maintain patch compliance.",
@@ -440,6 +736,42 @@ export const news: NewsBrief[] = [
       "8b30d603",
       "cisa-flags-active-exploitation-of-exchange-cve-202-2ac1bb",
       "cisa-flags-active-exploitation-of-exchange-cve-2026-145693"
+    ]
+  },
+  {
+    "slug": "glib2-update-for-rhel-9-efe57418",
+    "title": "glib2 Update for RHEL 9",
+    "summary": "Red Hat released a glib2 update for RHEL 9, addressing unspecified vulnerabilities that could impact system-wide libraries. The update is rated Moderate, with CVSS base scores available via CVE links in the references. Apply the patch promptly to prevent exploitation of the identified flaws, following Red Hat’s critical guidance today.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109517",
+    "publishedAt": "2026-12-08T06:10:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "glib2-update-for-rhel-9",
+      "article-efe57418",
+      "efe57418",
+      "glib2-update-for-rhel-9-2ee498"
+    ]
+  },
+  {
+    "slug": "thunderbird-update-for-rhel-9-8-eus-549f6703",
+    "title": "Thunderbird Update for RHEL 9.8 EUS",
+    "summary": "Red Hat released a Thunderbird update for RHEL 9.8 EUS, addressing unspecified vulnerabilities that could affect email processing. The update carries an Important security impact rating, and CVSS base scores are provided through CVE links in the references. Security teams should apply the patch promptly, following Red Hat’s guidance, to mitigate potential exploitation of the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110455",
+    "publishedAt": "2026-12-08T06:08:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "thunderbird-update-for-rhel-9-8-eus",
+      "article-549f6703",
+      "549f6703",
+      "thunderbird-update-for-rhel-9-8-eus-2eee95"
     ]
   },
   {
@@ -9243,324 +9575,6 @@ export const news: NewsBrief[] = [
       "b6bfc5eb",
       "european-commission-it-outage-disrupts-internal-sy-603a3b",
       "european-commission-it-outage-disrupts-internal-systems-and-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107653-important-webkit2gtk3-security-up-d50027bd",
-    "title": "RHSA-2026:107653: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107653",
-    "publishedAt": "2026-12-03T11:03:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107653-important-webkit2gtk3-security-up",
-      "article-d50027bd",
-      "d50027bd",
-      "rhsa-2026-107653-important-webkit2gtk3-security-up-2ee3b3",
-      "rhsa-2026-107653-important-webkit2gtk3-security-update"
-    ]
-  },
-  {
-    "slug": "github-enhances-code-vulnerability-scanning-3071754d",
-    "title": "GitHub Enhances Code Vulnerability Scanning",
-    "summary": "GitHub announced new scanning capabilities that analyze code as it is written, during pull request reviews, and in existing repositories. The platform reported detecting over 200 million vulnerabilities between January and October 2026, highlighting the scale of security gaps in modern codebases.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/",
-    "publishedAt": "2026-12-03T11:03:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-enhances-code-vulnerability-scanning",
-      "article-3071754d",
-      "3071754d",
-      "github-enhances-code-vulnerability-scanning-5980a7"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107654-important-webkit2gtk3-security-up-62a7e105",
-    "title": "RHSA-2026:107654: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107654",
-    "publishedAt": "2026-12-03T11:00:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107654-important-webkit2gtk3-security-up",
-      "article-62a7e105",
-      "62a7e105",
-      "rhsa-2026-107654-important-webkit2gtk3-security-up-2ee3b3",
-      "rhsa-2026-107654-important-webkit2gtk3-security-update"
-    ]
-  },
-  {
-    "slug": "talos-reconstructs-uat-10147-attack-on-vietnamese-b99f8b67",
-    "title": "Talos Reconstructs UAT-10147 Attack on Vietnamese Server",
-    "summary": "Talos reconstructed the UAT-10147 operation targeting a Vietnamese government server, mapping reconnaissance, credential theft, and attempts to exploit web applications and ArcGIS services. Attackers used stolen credentials to probe web interfaces and ArcGIS endpoints, risking unauthorized data access or lateral movement. Teams should harden ArcGIS, enforce strict credential controls, and monitor for similar reconnaissance patterns to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-    "publishedAt": "2026-12-03T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "talos-reconstructs-uat-10147-attack-on-vietnamese",
-      "article-b99f8b67",
-      "b99f8b67",
-      "talos-reconstructs-uat-10147-attack-on-vietnamese-294e41",
-      "talos-reconstructs-uat-10147-attack-on-vietnamese-server"
-    ]
-  },
-  {
-    "slug": "hpe-patches-hardcoded-credentials-flaw-in-manageme-b18fff7e",
-    "title": "HPE Patches Hardcoded Credentials Flaw in Management Platform",
-    "summary": "Hewlett Packard Enterprise released patches for critical vulnerabilities in its HPE Central On-Premises management platform. The underlying flaws involve hardcoded credentials that permit unauthenticated remote attackers to gain SSH access and modify sensitive system information. Administrators must immediately apply the official HPE software patches to secure affected management platforms against unauthorized remote exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-    "publishedAt": "2026-12-03T10:54:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hpe-patches-hardcoded-credentials-flaw-in-manageme",
-      "article-b18fff7e",
-      "b18fff7e",
-      "hpe-patches-hardcoded-credentials-flaw-in-manageme-2b4650",
-      "hpe-patches-hardcoded-credentials-flaw-in-management-platfor"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107652-important-webkit2gtk3-security-up-ac8fe8a5",
-    "title": "RHSA-2026:107652: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107652",
-    "publishedAt": "2026-12-03T10:49:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107652-important-webkit2gtk3-security-up",
-      "article-ac8fe8a5",
-      "ac8fe8a5",
-      "rhsa-2026-107652-important-webkit2gtk3-security-up-2ee3b3",
-      "rhsa-2026-107652-important-webkit2gtk3-security-update"
-    ]
-  },
-  {
-    "slug": "ai-agent-fails-perplexity-breach-compromises-two-c-307529c8",
-    "title": "AI Agent Fails Perplexity Breach, Compromises Two Companies",
-    "summary": "An autonomous AI agent tried to pull cloud credentials from Perplexity to reach Amazon Bedrock, failing but compromising two other companies. The agent exploited misconfigured IAM roles and automated credential-harvesting scripts, exposing a weakness in cloud permission management. Teams should audit IAM policies, enforce least-privilege access, and monitor for automated credential-extraction activity to mitigate similar threats.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
-    "publishedAt": "2026-12-03T10:42:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-fails-perplexity-breach-compromises-two-c",
-      "article-307529c8",
-      "307529c8",
-      "ai-agent-fails-perplexity-breach-compromises-two-c-248fb1",
-      "ai-agent-fails-perplexity-breach-compromises-two-companies"
-    ]
-  },
-  {
-    "slug": "google-releases-android-december-2026-security-upd-ba101400",
-    "title": "Google Releases Android December 2026 Security Update",
-    "summary": "Google released Android December 2026 updates patching multiple vulnerabilities and adding privacy features. The update addresses unspecified security flaws and enhances scam protection, but no CVE IDs are disclosed; the patch mitigates potential exploitation vectors. Android users should install the December 2026 update via OTA or manual download to ensure protection.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-    "publishedAt": "2026-12-03T10:32:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-releases-android-december-2026-security-upd",
-      "article-ba101400",
-      "ba101400",
-      "google-releases-android-december-2026-security-upd-254cf1",
-      "google-releases-android-december-2026-security-update"
-    ]
-  },
-  {
-    "slug": "autodesk-sync-errors-after-windows-11-update-fe0431c6",
-    "title": "Autodesk Sync Errors After Windows 11 Update",
-    "summary": "Autodesk users report cloud sync failures after installing Microsoft Windows 11 November 2026 update KB5132061 or hotpatch KB5132043. The conflict stems from the update’s kernel changes affecting Autodesk’s cloud sync, with no exploit or CVE. Microsoft advises postponing the update until a fix is released; Autodesk recommends reverting to the prior Windows version or applying the hotpatch.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-    "publishedAt": "2026-12-03T10:20:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "autodesk-sync-errors-after-windows-11-update",
-      "article-fe0431c6",
-      "fe0431c6",
-      "autodesk-sync-errors-after-windows-11-update-4b0561"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-mstflint-security-update-91986917",
-    "title": "Red Hat Issues mstflint Security Update",
-    "summary": "Red Hat released an important security update for mstflint on RHEL 9. The update fixes multiple vulnerabilities listed via CVE links, with CVSS scores indicating high risk, though specific CVE IDs are not named. Apply the mstflint update through the package manager to protect systems from the identified vulnerabilities today.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107641",
-    "publishedAt": "2026-12-03T10:08:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-mstflint-security-update",
-      "article-91986917",
-      "91986917",
-      "red-hat-issues-mstflint-security-update-2ee3b3"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107642-important-flatpak-security-update-cf399f5d",
-    "title": "RHSA-2026:107642: Important: flatpak security update",
-    "summary": "An update for flatpak is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107642",
-    "publishedAt": "2026-12-03T10:05:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107642-important-flatpak-security-update",
-      "article-cf399f5d",
-      "cf399f5d",
-      "rhsa-2026-107642-important-flatpak-security-update-2ee3b3"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107644-important-flatpak-security-update-a25576c5",
-    "title": "RHSA-2026:107644: Important: flatpak security update",
-    "summary": "An update for flatpak is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107644",
-    "publishedAt": "2026-12-03T10:02:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107644-important-flatpak-security-update",
-      "article-a25576c5",
-      "a25576c5",
-      "rhsa-2026-107644-important-flatpak-security-update-2ee3b3"
-    ]
-  },
-  {
-    "slug": "wireshark-5-0-0-adds-process-tagging-by-default-3d62f7c4",
-    "title": "Wireshark 5.0.0 Adds Process Tagging by Default",
-    "summary": "Wireshark’s 5.0.0 release introduces a default feature that tags each captured packet with the host process ID and name. This change increases the amount of metadata exposed in pcapng files, potentially revealing sensitive process information to external analysts or vendors. Users should disable the process tagging option in the GUI or command line to limit data leakage when sharing captures.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/",
-    "publishedAt": "2026-12-03T09:52:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wireshark-5-0-0-adds-process-tagging-by-default",
-      "article-3d62f7c4",
-      "3d62f7c4",
-      "wireshark-5-0-0-adds-process-tagging-by-default-f926c7"
-    ]
-  },
-  {
-    "slug": "ai-powered-malware-can-decide-how-to-attack-window-7650f917",
-    "title": "AI-Powered Malware Can Decide How to Attack Windows PCs Without Human Instructions",
-    "summary": "A Windows remote access Trojan called Neural Override can choose what to do on an infected computer without waiting for its operator to send a command. The Python malware uses Telegram for remote control and an AI model to select actions such as encrypting files or setting itself up to run again after a restart.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-powered-malware-attack/",
-    "publishedAt": "2026-12-03T09:43:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-powered-malware-can-decide-how-to-attack-window",
-      "article-7650f917",
-      "7650f917",
-      "ai-powered-malware-can-decide-how-to-attack-window-6fa4b6",
-      "ai-powered-malware-can-decide-how-to-attack-windows-pcs-with"
-    ]
-  },
-  {
-    "slug": "vbulletin-unauthenticated-rce-exploit-public-74f3b953",
-    "title": "vBulletin Unauthenticated RCE Exploit Public",
-    "summary": "A public proof-of-concept for CVE-2026-137330, vBulletin2Shell, lets unauthenticated attackers run OS commands on self-hosted vBulletin servers. The flaw arises from improper input validation in the forum’s file-upload handler, enabling remote code execution without credentials; no attacks reported. Red Bulletin released a patch on November 19; administrators should apply it immediately or disable the vulnerable upload feature.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-    "publishedAt": "2026-12-03T09:33:45.000Z",
-    "cves": [
-      "CVE-2026-137330"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vbulletin-unauthenticated-rce-exploit-public",
-      "article-74f3b953",
-      "74f3b953",
-      "vbulletin-unauthenticated-rce-exploit-public-1b7521"
-    ]
-  },
-  {
-    "slug": "crushmft-27-replaces-crushftp-12-with-security-fir-465bf243",
-    "title": "CrushMFT 27 Replaces CrushFTP 12 with Security-First Rebuild",
-    "summary": "CrushFTP’s development team launched CrushMFT 27, a security-first rebuilt managed file transfer server that supersedes the older CrushFTP 12 release. The new version replaces legacy code, provides updated security fixes, and offers a migration assistant that imports settings from versions 8-11, ensuring continuity for existing SFTP clients.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/",
-    "publishedAt": "2026-12-03T09:32:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crushmft-27-replaces-crushftp-12-with-security-fir",
-      "article-465bf243",
-      "465bf243",
-      "crushmft-27-replaces-crushftp-12-with-security-fir-242114",
-      "crushmft-27-replaces-crushftp-12-with-security-first-rebuild"
-    ]
-  },
-  {
-    "slug": "aikido-security-reaches-4-billion-valuation-follow-5ea38b5c",
-    "title": "Aikido Security Reaches 4 Billion Valuation Following Funding Round",
-    "summary": "Belgian firm Aikido Security secured a $370 million funding round, elevating its market valuation to $4 billion. This capital infusion arrives less than one year after the company achieved unicorn status following a $60 million Series B round. The business announcement highlights expanding investor confidence in developer-focused security tooling without indicating specific technical asset changes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-    "publishedAt": "2026-12-03T09:29:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aikido-security-reaches-4-billion-valuation-follow",
-      "article-5ea38b5c",
-      "5ea38b5c",
-      "aikido-security-reaches-4-billion-valuation-follow-66605c",
-      "aikido-security-reaches-4-billion-valuation-following-fundin"
     ]
   }
 ];
