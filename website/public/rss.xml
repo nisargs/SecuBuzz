@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:44:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:45:50 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nestle Faces Alleged Data Theft by Two Hacker Groups</title>
+      <link>https://secubuzz.com/news/nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4</guid>
+      <description><![CDATA[Two hacking groups claimed theft of over 987,000 Nestle employee and partner records. The breach reportedly involved credential compromise and exfiltration of personal data, though Nestle has not confirmed the extent of the compromise. Nestle is investigating the incident and has engaged security teams to assess impact and mitigate further exposure.]]></description>
+      <pubDate>Tue, 08 Dec 2026 10:30:19 GMT</pubDate>
+      <source url="https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases PostgreSQL 15 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-postgresql-15-security-update-7075b7b8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-postgresql-15-security-update-7075b7b8</guid>
+      <description><![CDATA[Red Hat issued a PostgreSQL 15 update for RHEL8.8 and SAP solutions addressing multiple critical security vulnerabilities. Each vulnerability is documented with a CVSS score in the CVE references, indicating potential remote code execution risks. The patch is available via RHEL8.8 Update Services; administrators should apply it to prevent exploitation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 10:01:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110549">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Australia Post Reports 5.3 Million Data Breach</title>
+      <link>https://secubuzz.com/news/australia-post-reports-5-3-million-data-breach-156d11aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/australia-post-reports-5-3-million-data-breach-156d11aa</guid>
+      <description><![CDATA[Australia Post disclosed a data breach that exposed personal information of 5 million customers and 335,000 employees. The breach involved unauthorized access to customer records, including names, addresses, and payment details, though the extent of data exfiltration remains under investigation. Australia Post is cooperating with law enforcement and has notified affected individuals while implementing additional security controls to prevent recurrence.]]></description>
+      <pubDate>Tue, 08 Dec 2026 09:57:06 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>Woolworths Shuts Website After Breach</title>
       <link>https://secubuzz.com/news/woolworths-shuts-website-after-breach-71ebd2fb</link>
@@ -44,6 +71,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>GitHub Repos Deceive Users Into Password Theft</title>
+      <link>https://secubuzz.com/news/github-repos-deceive-users-into-password-theft-5a9faa9e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-repos-deceive-users-into-password-theft-5a9faa9e</guid>
+      <description><![CDATA[Hackers published hundreds of fake GitHub repositories masquerading as popular Windows applications to lure users. The repos contained no software but redirected visitors to counterfeit download pages that prompted execution of a command, enabling attackers to harvest credentials; investigators later recovered password-stealing payloads. Security teams should verify repository authenticity, avoid executing unknown commands, and monitor for credential-stealing activity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 08:03:02 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-windows-apps/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>WhatsApp Deploys On-Device Scam Detection</title>
       <link>https://secubuzz.com/news/whatsapp-deploys-on-device-scam-detection-7b52b26d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-deploys-on-device-scam-detection-7b52b26d</guid>
@@ -77,6 +113,15 @@
       <description><![CDATA[The interview with xCures CEO Mika Newton shows most hospital recovery plans cover internal systems, leaving patient data stranded when a vendor goes offline. Newton proposes a low-cost contingency for a small oncology clinic and suggests tracking “time to a usable patient history” as a metric. She tests her outage plan, underscoring cross-vendor resilience and realistic recovery timelines.]]></description>
       <pubDate>Tue, 08 Dec 2026 07:00:57 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Top XDR Alternatives to Microsoft Defender in 2027</title>
+      <link>https://secubuzz.com/news/top-xdr-alternatives-to-microsoft-defender-in-2027-87289d14</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-xdr-alternatives-to-microsoft-defender-in-2027-87289d14</guid>
+      <description><![CDATA[The article lists ten third-party XDR platforms that can replace Microsoft Defender XDR for non-Microsoft 365 E5 environments. It emphasizes autonomous response, deeper third-party correlation, and vendor focus on security, noting that many teams seek alternatives to avoid lock-in. Security teams should evaluate integration complexity, cost, and support before migrating from Defender XDR.]]></description>
+      <pubDate>Tue, 08 Dec 2026 06:58:35 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -143,6 +188,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Thunderbird Update to Fix Remote Code Execution Vulnerability on RHEL 8.8 and 9.2</title>
+      <link>https://secubuzz.com/news/red-hat-issues-thunderbird-update-to-fix-remote-co-12b29831</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-thunderbird-update-to-fix-remote-co-12b29831</guid>
+      <description><![CDATA[Red Hat released an important security update for Thunderbird on RHEL 8.8 and RHEL 9.2, fixing a flaw that could enable remote code execution. The vulnerability, rated Important by Red Hat Product Security, is tracked by CVE identifiers and poses a high exploitation risk. Administrators must apply the patch immediately to protect SAP and telecommunications systems from potential attacks.]]></description>
+      <pubDate>Tue, 08 Dec 2026 05:11:00 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110457">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Little Snitch 7 Adds Research Assistant for Mac Connections</title>
       <link>https://secubuzz.com/news/little-snitch-7-adds-research-assistant-for-mac-co-93d1db64</link>
       <guid isPermaLink="true">https://secubuzz.com/news/little-snitch-7-adds-research-assistant-for-mac-co-93d1db64</guid>
@@ -161,10 +215,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>Red Hat Releases Critical Kernel Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-eeac44ed</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-kernel-security-update-eeac44ed</guid>
-      <description><![CDATA[Red Enterprise Linux 9 kernel receives a critical security update addressing multiple vulnerabilities that could allow local privilege escalation. The update contains bug fixes and enhancements; each flaw is assigned a CVSS base score, but no single CVE is named in the advisory. Red Hat recommends applying the latest kernel package immediately to mitigate the identified risks.]]></description>
+      <title>Red Hat Releases Kernel Security Update for RHEL9</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel9-6a1dea58</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel9-6a1dea58</guid>
+      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 9 to address multiple critical vulnerabilities. The update fixes unspecified kernel bugs that could enable local privilege escalation, each assigned a high CVSS score. Administrators should apply the latest kernel package immediately via RHEL9 Update Services to mitigate potential exploitation.]]></description>
       <pubDate>Tue, 08 Dec 2026 03:00:15 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109533">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
@@ -402,60 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 19:12:19 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Expat XML Parsing Flaws Cause Denial of Service</title>
-      <link>https://secubuzz.com/news/expat-xml-parsing-flaws-cause-denial-of-service-002e80c0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/expat-xml-parsing-flaws-cause-denial-of-service-002e80c0</guid>
-      <description><![CDATA[Expat’s insufficient entropy in hash salt generation and inefficient handling of many-attribute elements let a crafted XML document trigger hash flooding or excessive resource consumption, causing denial of service. The flaws, CVE-2026-139881, CVE-2026-141595, and CVE-2026-141596, also risk crashes when parsing CDATA sections from internal entities. Ubuntu’s USN-9720-1 update patches hash generation, attribute handling, and CDATA parsing to prevent denial-of-service attacks.]]></description>
-      <pubDate>Mon, 07 Dec 2026 19:07:08 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9720-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9718-1: ncurses vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9718-1-ncurses-vulnerability-e9bdc58b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9718-1-ncurses-vulnerability-e9bdc58b</guid>
-      <description><![CDATA[USN-6684-1 fixed a vulnerability in ncurses for Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. This update provides the corresponding update for Ubuntu 22.04 LTS. A local attacker could possibly use this issue to cause ncurses to crash, resulting in a denial of service.]]></description>
-      <pubDate>Mon, 07 Dec 2026 19:04:31 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9718-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Quantum Security Debate Intensifies Amid RSA-2048 Rumors</title>
-      <link>https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/quantum-security-debate-intensifies-amid-rsa-2048-2719190f</guid>
-      <description><![CDATA[Rumors on X claimed AI could break RSA-2048, a widely used public-key encryption standard. The claim was unfounded, but the discussion highlighted the urgency of post-quantum cryptography research, as Anthropic released four papers and the NSA urged industry to prepare. Security teams should monitor emerging post-quantum algorithms and assess transition plans, but no immediate patch or vulnerability exists.]]></description>
-      <pubDate>Mon, 07 Dec 2026 18:59:12 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9649-1: OpenSSH vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9649-1-openssh-vulnerabilities-37462524</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9649-1-openssh-vulnerabilities-37462524</guid>
-      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS. (CVE-2023-48795) It was discovered that OpenSSH incorrectly handled the DisableForwarding directive. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2026-35388) It was discovered that the security fix in USN-8804-1 introduced a pointer truncation on 64-bit systems in the OpenSSH server when handling GSSAPI authentication errors.]]></description>
-      <pubDate>Mon, 07 Dec 2026 18:48:21 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9649-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Polkit Agent Helper Crash Vulnerability Discovered</title>
-      <link>https://secubuzz.com/news/polkit-agent-helper-crash-vulnerability-discovered-0bde8745</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/polkit-agent-helper-crash-vulnerability-discovered-0bde8745</guid>
-      <description><![CDATA[A local attacker could exploit a flaw in Ubuntu's polkit-agent-helper-1 to crash the polkit service. The flaw stems from improper handling of excessively long input, causing a denial-of-service; no remote code execution is possible, and the CVSS score is moderate. Ubuntu released an update that validates input length; administrators should apply the patch or restart polkit to mitigate the issue.]]></description>
-      <pubDate>Mon, 07 Dec 2026 18:36:16 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9669-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Access Reviews Focused on Compliance, Not Risk</title>
-      <link>https://secubuzz.com/news/access-reviews-focused-on-compliance-not-risk-9ced0190</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/access-reviews-focused-on-compliance-not-risk-9ced0190</guid>
-      <description><![CDATA[Many organizations conduct access reviews primarily to satisfy compliance requirements rather than to mitigate real security risk. The article argues that effective reviews should prioritize risk-based controls, continuous monitoring, and role-based access adjustments. Security teams should adopt dynamic review frameworks and integrate automated tooling to ensure access aligns with current threat posture.]]></description>
-      <pubDate>Mon, 07 Dec 2026 18:20:28 GMT</pubDate>
-      <source url="https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk">Dark Reading</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

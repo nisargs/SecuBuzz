@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4",
+    "title": "Nestle Faces Alleged Data Theft by Two Hacker Groups",
+    "summary": "Two hacking groups claimed theft of over 987,000 Nestle employee and partner records. The breach reportedly involved credential compromise and exfiltration of personal data, though Nestle has not confirmed the extent of the compromise. Nestle is investigating the incident and has engaged security teams to assess impact and mitigate further exposure.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+    "publishedAt": "2026-12-08T10:30:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestle-faces-alleged-data-theft-by-two-hacker-grou",
+      "article-14c3dde4",
+      "14c3dde4",
+      "nestle-faces-alleged-data-theft-by-two-hacker-grou-58eaed",
+      "nestle-faces-alleged-data-theft-by-two-hacker-groups"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-postgresql-15-security-update-7075b7b8",
+    "title": "Red Hat Releases PostgreSQL 15 Security Update",
+    "summary": "Red Hat issued a PostgreSQL 15 update for RHEL8.8 and SAP solutions addressing multiple critical security vulnerabilities. Each vulnerability is documented with a CVSS score in the CVE references, indicating potential remote code execution risks. The patch is available via RHEL8.8 Update Services; administrators should apply it to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110549",
+    "publishedAt": "2026-12-08T10:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-postgresql-15-security-update",
+      "article-7075b7b8",
+      "7075b7b8",
+      "red-hat-releases-postgresql-15-security-update-2eee98"
+    ]
+  },
+  {
+    "slug": "australia-post-reports-5-3-million-data-breach-156d11aa",
+    "title": "Australia Post Reports 5.3 Million Data Breach",
+    "summary": "Australia Post disclosed a data breach that exposed personal information of 5 million customers and 335,000 employees. The breach involved unauthorized access to customer records, including names, addresses, and payment details, though the extent of data exfiltration remains under investigation. Australia Post is cooperating with law enforcement and has notified affected individuals while implementing additional security controls to prevent recurrence.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    "publishedAt": "2026-12-08T09:57:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australia-post-reports-5-3-million-data-breach",
+      "article-156d11aa",
+      "156d11aa",
+      "australia-post-reports-5-3-million-data-breach-7b9f28"
+    ]
+  },
+  {
     "slug": "woolworths-shuts-website-after-breach-71ebd2fb",
     "title": "Woolworths Shuts Website After Breach",
     "summary": "A security breach forced Woolworths, Australia’s largest supermarket chain, to shut down its website and online shopping platform. The incident exposed vulnerabilities in the e-commerce infrastructure, but no evidence of credential theft or data exfiltration has been confirmed. Woolworths has deployed emergency patches, disabled affected services, and is conducting a forensic investigation to assess the scope and mitigate future risk.",
@@ -90,6 +145,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "github-repos-deceive-users-into-password-theft-5a9faa9e",
+    "title": "GitHub Repos Deceive Users Into Password Theft",
+    "summary": "Hackers published hundreds of fake GitHub repositories masquerading as popular Windows applications to lure users. The repos contained no software but redirected visitors to counterfeit download pages that prompted execution of a command, enabling attackers to harvest credentials; investigators later recovered password-stealing payloads. Security teams should verify repository authenticity, avoid executing unknown commands, and monitor for credential-stealing activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-windows-apps/",
+    "publishedAt": "2026-12-08T08:03:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-repos-deceive-users-into-password-theft",
+      "article-5a9faa9e",
+      "5a9faa9e",
+      "github-repos-deceive-users-into-password-theft-793955"
+    ]
+  },
+  {
     "slug": "whatsapp-deploys-on-device-scam-detection-7b52b26d",
     "title": "WhatsApp Deploys On-Device Scam Detection",
     "summary": "Meta’s WhatsApp is rolling out Scam Alert, an optional on-device feature that warns users when a message may be a scam. The tool pauses the chat, displays sender location and group details, and provides guidance without compromising end-to-end encryption. Users can enable the feature in settings, and the system relies on local heuristics to detect suspicious patterns, reducing phishing risk.",
@@ -162,6 +235,24 @@ export const news: NewsBrief[] = [
       "article-a05210a7",
       "a05210a7",
       "vendor-outage-exposes-health-data-gaps-7e76a4"
+    ]
+  },
+  {
+    "slug": "top-xdr-alternatives-to-microsoft-defender-in-2027-87289d14",
+    "title": "Top XDR Alternatives to Microsoft Defender in 2027",
+    "summary": "The article lists ten third-party XDR platforms that can replace Microsoft Defender XDR for non-Microsoft 365 E5 environments. It emphasizes autonomous response, deeper third-party correlation, and vendor focus on security, noting that many teams seek alternatives to avoid lock-in. Security teams should evaluate integration complexity, cost, and support before migrating from Defender XDR.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027/",
+    "publishedAt": "2026-12-08T06:58:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-xdr-alternatives-to-microsoft-defender-in-2027",
+      "article-87289d14",
+      "87289d14",
+      "top-xdr-alternatives-to-microsoft-defender-in-2027-1c0f76"
     ]
   },
   {
@@ -299,6 +390,30 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-thunderbird-update-to-fix-remote-co-12b29831",
+    "title": "Red Hat Issues Thunderbird Update to Fix Remote Code Execution Vulnerability on RHEL 8.8 and 9.2",
+    "summary": "Red Hat released an important security update for Thunderbird on RHEL 8.8 and RHEL 9.2, fixing a flaw that could enable remote code execution. The vulnerability, rated Important by Red Hat Product Security, is tracked by CVE identifiers and poses a high exploitation risk. Administrators must apply the patch immediately to protect SAP and telecommunications systems from potential attacks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110457",
+    "publishedAt": "2026-12-08T05:11:00.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110458"
+      }
+    ],
+    "aliases": [
+      "red-hat-issues-thunderbird-update-to-fix-remote-co",
+      "article-12b29831",
+      "12b29831",
+      "red-hat-issues-thunderbird-update-to-fix-remote-co-2eee95",
+      "red-hat-issues-thunderbird-update-to-fix-remote-code-executi"
+    ]
+  },
+  {
     "slug": "little-snitch-7-adds-research-assistant-for-mac-co-93d1db64",
     "title": "Little Snitch 7 Adds Research Assistant for Mac Connections",
     "summary": "Little Snitch 7 introduces a Research Assistant that identifies unfamiliar processes and explains their outbound connections on macOS. The feature builds on Vienna’s firewall engine to flag every app attempting internet access and provide context for each server request. Users can review the assistant’s explanations and decide to allow or block traffic, improving network visibility.",
@@ -336,21 +451,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-releases-critical-kernel-security-update-eeac44ed",
-    "title": "Red Hat Releases Critical Kernel Security Update",
-    "summary": "Red Enterprise Linux 9 kernel receives a critical security update addressing multiple vulnerabilities that could allow local privilege escalation. The update contains bug fixes and enhancements; each flaw is assigned a CVSS base score, but no single CVE is named in the advisory. Red Hat recommends applying the latest kernel package immediately to mitigate the identified risks.",
+    "slug": "red-hat-releases-kernel-security-update-for-rhel9-6a1dea58",
+    "title": "Red Hat Releases Kernel Security Update for RHEL9",
+    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 9 to address multiple critical vulnerabilities. The update fixes unspecified kernel bugs that could enable local privilege escalation, each assigned a high CVSS score. Administrators should apply the latest kernel package immediately via RHEL9 Update Services to mitigate potential exploitation.",
     "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "Red Hat Security Advisories",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109533",
     "publishedAt": "2026-12-08T03:00:15.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110464"
+      }
+    ],
     "aliases": [
-      "red-hat-releases-critical-kernel-security-update",
-      "article-eeac44ed",
-      "eeac44ed",
-      "red-hat-releases-critical-kernel-security-update-2ee498"
+      "red-hat-releases-kernel-security-update-for-rhel9",
+      "article-6a1dea58",
+      "6a1dea58",
+      "red-hat-releases-kernel-security-update-for-rhel9-2ee498"
     ]
   },
   {
@@ -4600,6 +4720,24 @@ export const news: NewsBrief[] = [
       "article-e5d8faf7",
       "e5d8faf7",
       "fbi-alerts-artex-ai-fuels-automated-attacks-190f54"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-kernel-security-update-276a75d9",
+    "title": "Red Hat Releases Critical Kernel Security Update",
+    "summary": "Red Hat issued a critical kernel security update for Enterprise Linux 9.6 Extended Update Support, addressing multiple high-impact vulnerabilities. The update mitigates CVEs that allow unauthenticated local privilege escalation and kernel memory corruption, with CVSS scores ranging from 7.5 to 9.0. Administrators should apply the RHSA-2026:109177 package immediately and verify kernel integrity to ensure system security.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109177",
+    "publishedAt": "2026-12-06T04:41:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-kernel-security-update",
+      "article-276a75d9",
+      "276a75d9",
+      "red-hat-releases-critical-kernel-security-update-2ee489"
     ]
   },
   {
@@ -9425,116 +9563,6 @@ export const news: NewsBrief[] = [
       "5ae25335",
       "akeyless-launches-identity-secrets-intelligence-to-460f29",
       "akeyless-launches-identity-secrets-intelligence-tool"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-update-for-rhel-8-ad51b8a6",
-    "title": "Red Hat Issues Critical Kernel Update for RHEL 8",
-    "summary": "Red Hat released a kernel security update for RHEL 8 to fix multiple vulnerabilities that could enable privilege escalation or denial of service. The update is rated Critical, and each flaw’s CVSS base score is listed in the CVE references, indicating high exploitability. Apply the kernel patch immediately per Red Hat’s guidance to prevent potential remote code execution.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107608",
-    "publishedAt": "2026-12-03T08:22:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-update-for-rhel-8",
-      "article-ad51b8a6",
-      "ad51b8a6",
-      "red-hat-issues-critical-kernel-update-for-rhel-8-2ee3b3"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103507-important-openshift-container-pla-9a6822ed",
-    "title": "RHSA-2026:103507: Important: OpenShift Container Platform 4.18.61 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.18.61 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.18. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103507",
-    "publishedAt": "2026-12-03T08:14:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103507-important-openshift-container-pla",
-      "article-9a6822ed",
-      "9a6822ed",
-      "rhsa-2026-103507-important-openshift-container-pla-2ee1dd",
-      "rhsa-2026-103507-important-openshift-container-platform-4-18"
-    ]
-  },
-  {
-    "slug": "devai-unveils-blast-radius-impact-mapping-tool-97922d45",
-    "title": "DevAI Unveils Blast Radius Impact Mapping Tool",
-    "summary": "DevAI introduced Blast Radius, a tool that predicts which applications and hardware will be affected by a patch before deployment. It maps dependencies from applications through virtualization to physical infrastructure, reconciling data from CMDB, observability, and endpoint security tools via DevAI’s IT Intelligence Engine. IT teams use Blast Radius to assess disruption risk and plan mitigations during patch cycles.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/",
-    "publishedAt": "2026-12-03T08:14:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "devai-unveils-blast-radius-impact-mapping-tool",
-      "article-97922d45",
-      "97922d45",
-      "devai-unveils-blast-radius-impact-mapping-tool-7c5832"
-    ]
-  },
-  {
-    "slug": "aikido-secures-370m-to-accelerate-fix-deployment-a3bea06f",
-    "title": "Aikido Secures $370M to Accelerate Fix Deployment",
-    "summary": "Aikido Security raised $370 million in Series C at a $4 billion valuation, led by PSG Equity and joined by ADIA and Macquarie Capital. The capital aims to accelerate delivery of security fixes into production, reducing time between vulnerability discovery and remediation. Aikido’s platform automates patch testing, deployment, and verification, enabling faster, safer rollout of critical security updates.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/",
-    "publishedAt": "2026-12-03T08:07:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aikido-secures-370m-to-accelerate-fix-deployment",
-      "article-a3bea06f",
-      "a3bea06f",
-      "aikido-secures-370m-to-accelerate-fix-deployment-127201"
-    ]
-  },
-  {
-    "slug": "major-tech-firms-endorse-post-quantum-encryption-p-68caf63e",
-    "title": "Major Tech Firms Endorse Post-Quantum Encryption Push",
-    "summary": "Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle endorsed a U.S. government call for post-quantum encryption, urging adoption of NIST-approved quantum-safe algorithms. The statement follows a December 2 CISA announcement and signals industry support for the NIST post-quantum cryptography standardization effort. Organizations are encouraged to begin migrating to NIST-approved post-quantum algorithms to safeguard future internet systems against quantum threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/",
-    "publishedAt": "2026-12-03T08:00:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "major-tech-firms-endorse-post-quantum-encryption-p",
-      "article-68caf63e",
-      "68caf63e",
-      "major-tech-firms-endorse-post-quantum-encryption-p-7f506f",
-      "major-tech-firms-endorse-post-quantum-encryption-push"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107541-important-haproxy-security-update-7a139771",
-    "title": "RHSA-2026:107541: Important: haproxy security update",
-    "summary": "An update for haproxy is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107541",
-    "publishedAt": "2026-12-03T07:50:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107541-important-haproxy-security-update",
-      "article-7a139771",
-      "7a139771",
-      "rhsa-2026-107541-important-haproxy-security-update-2ee3af"
     ]
   }
 ];
