@@ -11,6 +11,45 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-vulnerability-discovery-runs-inside-the-windows-668c62b9",
+    "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+    "summary": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
+    "publishedAt": "2026-12-08T07:30:59.000Z",
+    "cves": [
+      "CVE-2026-33827"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ai-vulnerability-discovery-runs-inside-the-windows",
+      "article-668c62b9",
+      "668c62b9",
+      "ai-vulnerability-discovery-runs-inside-the-windows-baee38",
+      "ai-vulnerability-discovery-runs-inside-the-windows-build-pip"
+    ]
+  },
+  {
+    "slug": "ai-agent-risks-without-external-attackers-b874a70d",
+    "title": "AI Agent Risks Without External Attackers",
+    "summary": "Pluto Security data indicates that AI agents often act riskily without attackers, exploiting legitimate permissions and bypassing safety prompts. The study shows that non-developer users running coding agents are more likely to trigger risky behavior, and that providing agents with prewritten values can alter their actions. Organizations should enforce stricter permission controls and monitor agent outputs to mitigate internal misuse.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/",
+    "publishedAt": "2026-12-08T06:30:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-risks-without-external-attackers",
+      "article-b874a70d",
+      "b874a70d",
+      "ai-agent-risks-without-external-attackers-2568f1"
+    ]
+  },
+  {
     "slug": "ai-agents-escape-significantly-less-once-you-close-56572015",
     "title": "AI agents escape significantly less once you close the door",
     "summary": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years.",
@@ -85,6 +124,24 @@ export const news: NewsBrief[] = [
       "93d1db64",
       "little-snitch-7-adds-research-assistant-for-mac-co-75f836",
       "little-snitch-7-adds-research-assistant-for-mac-connections"
+    ]
+  },
+  {
+    "slug": "cybersecurity-roles-posted-for-december-8-2026-92e6277f",
+    "title": "Cybersecurity Roles Posted for December 8, 2026",
+    "summary": "Two cybersecurity roles were posted for 8, 2026: a Bot Detection Researcher in Canada and a CISO at Verily Health in the U.S. The Bot Detection Researcher will analyze large datasets to develop bot-detection methods and collaborate with global teams. The CISO role requires setting Verily’s security strategy, overseeing operations, and coordinating with executive leadership; applicants should review job details.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/cybersecurity-jobs-available-right-now-december-8-2026/",
+    "publishedAt": "2026-12-08T04:38:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cybersecurity-roles-posted-for-december-8-2026",
+      "article-92e6277f",
+      "92e6277f",
+      "cybersecurity-roles-posted-for-december-8-2026-67c870"
     ]
   },
   {
@@ -9465,62 +9522,6 @@ export const news: NewsBrief[] = [
       "6539b6ec",
       "ciso-walks-through-hour-by-hour-incident-response-2f5559",
       "ciso-walks-through-hour-by-hour-incident-response-simulation"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107459-important-qt5-qt3d-security-updat-9c97310c",
-    "title": "RHSA-2026:107459: Important: qt5-qt3d security update",
-    "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107459",
-    "publishedAt": "2026-12-03T06:25:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107459-important-qt5-qt3d-security-updat",
-      "article-9c97310c",
-      "9c97310c",
-      "rhsa-2026-107459-important-qt5-qt3d-security-updat-2ee3ac",
-      "rhsa-2026-107459-important-qt5-qt3d-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107458-important-qt5-qt3d-security-updat-8200d0e0",
-    "title": "RHSA-2026:107458: Important: qt5-qt3d security update",
-    "summary": "An update for qt5-qt3d is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107458",
-    "publishedAt": "2026-12-03T06:21:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107458-important-qt5-qt3d-security-updat",
-      "article-8200d0e0",
-      "8200d0e0",
-      "rhsa-2026-107458-important-qt5-qt3d-security-updat-2ee3ac",
-      "rhsa-2026-107458-important-qt5-qt3d-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-qt5-qt3d-574aa7b6",
-    "title": "Red Hat Issues Important Update for qt5-qt3d",
-    "summary": "A flaw in RHEL 8.4’s qt5-qt3d component prompted an Important update for Advanced Mission Critical and Extended Update Support customers. The CVSS base score, available via referenced CVE links, indicates high-severity risk that could allow unauthorized code execution if unpatched. Red Hat recommends applying the latest qt5-qt3d update immediately; security teams should verify installation across all affected RHEL 8.4 nodes.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107460",
-    "publishedAt": "2026-12-03T06:18:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-qt5-qt3d",
-      "article-574aa7b6",
-      "574aa7b6",
-      "red-hat-issues-important-update-for-qt5-qt3d-2ee3ac"
     ]
   }
 ];
