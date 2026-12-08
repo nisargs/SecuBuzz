@@ -11,6 +11,66 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-releases-december-2026-patch-tuesday-133-28f5d8f4",
+    "title": "Microsoft Releases December 2026 Patch Tuesday, 1330 Vulnerabilities",
+    "summary": "Microsoft released its December 2026 Patch Tuesday, addressing 1330 vulnerabilities across multiple products, including 108 rated critical. Two vulnerabilities were confirmed exploited in the wild, indicating active exploitation of at least one critical flaw. Microsoft has issued patches for all affected products; security teams should apply updates immediately to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cisco Talos",
+    "sourceUrl": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+    "publishedAt": "2026-12-08T21:47:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-releases-december-2026-patch-tuesday-133",
+      "article-28f5d8f4",
+      "28f5d8f4",
+      "microsoft-releases-december-2026-patch-tuesday-133-4452ee",
+      "microsoft-releases-december-2026-patch-tuesday-1330-vulnerab"
+    ]
+  },
+  {
+    "slug": "ubuntu-14-04-glib-vulnerabilities-allow-remote-cod-5df70d90",
+    "title": "Ubuntu 14.04 GLib Vulnerabilities Allow Remote Code Execution",
+    "summary": "Ubuntu 14.04 LTS is affected by multiple GLib flaws that mishandle large buffers and symlinks. These defects, identified as CVE-2021-27218 and CVE-2021-27219, enable remote attackers to crash applications or potentially execute code. Canonical recommends applying the latest security updates for Ubuntu 14.04, though the release is end-of-life, to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9750-1",
+    "publishedAt": "2026-12-08T21:30:30.000Z",
+    "cves": [
+      "CVE-2021-27218",
+      "CVE-2021-27219"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-14-04-glib-vulnerabilities-allow-remote-cod",
+      "article-5df70d90",
+      "5df70d90",
+      "ubuntu-14-04-glib-vulnerabilities-allow-remote-cod-7e24d1",
+      "ubuntu-14-04-glib-vulnerabilities-allow-remote-code-executio"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110592-important-qemu-kvm-security-updat-0d08a198",
+    "title": "RHSA-2026:110592: Important: qemu-kvm security update",
+    "summary": "An update for qemu-kvm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110592",
+    "publishedAt": "2026-12-08T21:03:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110592-important-qemu-kvm-security-updat",
+      "article-0d08a198",
+      "0d08a198",
+      "rhsa-2026-110592-important-qemu-kvm-security-updat-2eee99",
+      "rhsa-2026-110592-important-qemu-kvm-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-releases-maven-3-8-security-update-68a1c989",
     "title": "Red Hat Releases Maven 3.8 Security Update",
     "summary": "Red Hat released a security update for the maven:3.8 module on RHEL 8, addressing several vulnerabilities that could compromise system integrity. Each vulnerability is linked to a CVE entry with a CVSS base score, but no active exploitation has been reported. Red Hat recommends applying the update via standard RHEL update channels to mitigate potential risks.",
@@ -26,6 +86,43 @@ export const news: NewsBrief[] = [
       "article-68a1c989",
       "68a1c989",
       "red-hat-releases-maven-3-8-security-update-2eee99"
+    ]
+  },
+  {
+    "slug": "usn-9748-1-strongswan-vulnerabilities-03b9e37a",
+    "title": "USN-9748-1: strongSwan vulnerabilities",
+    "summary": "If a user or automated system were tricked into connecting to a malicious server, a remote attacker could possibly use this issue to cause strongSwan to crash, resulting in a denial of service, or possibly execute arbitrary code. (CVE-2025-62291) Kazuma Matsumoto discovered that strongSwan incorrectly handled EAP-TTLS AVPs when using the eap-ttls plugin.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9748-1",
+    "publishedAt": "2026-12-08T20:56:07.000Z",
+    "cves": [
+      "CVE-2025-62291",
+      "CVE-2026-25075",
+      "CVE-2026-35329",
+      "CVE-2026-35330",
+      "CVE-2026-35331",
+      "CVE-2026-35332",
+      "CVE-2026-35333",
+      "CVE-2026-35334",
+      "CVE-2026-47895",
+      "CVE-2026-78123",
+      "CVE-2026-78124",
+      "CVE-2026-78126",
+      "CVE-2026-78127",
+      "CVE-2026-78129",
+      "CVE-2026-78130",
+      "CVE-2026-78131",
+      "CVE-2026-78132",
+      "CVE-2026-78134"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9748-1-strongswan-vulnerabilities",
+      "article-03b9e37a",
+      "03b9e37a",
+      "usn-9748-1-strongswan-vulnerabilities-7e2527"
     ]
   },
   {
@@ -48,6 +145,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-110597-important-maven-3-9-security-upda-5aa0881e",
+    "title": "RHSA-2026:110597: Important: maven:3.9 security update",
+    "summary": "An update for the maven:3.9 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110597",
+    "publishedAt": "2026-12-08T20:55:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110597-important-maven-3-9-security-upda",
+      "article-5aa0881e",
+      "5aa0881e",
+      "rhsa-2026-110597-important-maven-3-9-security-upda-2eee99",
+      "rhsa-2026-110597-important-maven-3-9-security-update"
+    ]
+  },
+  {
     "slug": "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-fada3c1d",
     "title": "AWS CDK Bootstrap Bucket Ownership Vulnerability CVE-2026-146623",
     "summary": "AWS disclosed CVE-2026-146623, a flaw in Aspire.Hosting.AWS .NET that lets unauthenticated actors access the CDK bootstrap S3 bucket during provisioning. The flaw allows reading of Lambda deployment packages and nested CloudFormation templates, and replacing Lambda code, which could enable arbitrary code execution. AWS recommends upgrading to Aspire.Hosting.AWS 13.7.4+ and tightening S3 bucket permissions.",
@@ -66,6 +182,54 @@ export const news: NewsBrief[] = [
       "fada3c1d",
       "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-214825",
       "aws-cdk-bootstrap-bucket-ownership-vulnerability-cve-2026-14"
+    ]
+  },
+  {
+    "slug": "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-b0aea11e",
+    "title": "Ubuntu patches mod_auth_openidc redirect, XSS, DoS flaws",
+    "summary": "Ubuntu disclosed three mod_auth_openidc flaws in Apache on 16.04, 18.04, and 20.04 LTS, allowing remote attackers to redirect users, inject XSS, or crash the server. CVE-2019-14857, CVE-2019-1010247, and CVE-2021-32785 stem from validation, parameters, and unencrypted Redis cache keys, enabling phishing, XSS, and DoS.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9742-1",
+    "publishedAt": "2026-12-08T20:04:53.000Z",
+    "cves": [
+      "CVE-2019-14857",
+      "CVE-2019-1010247",
+      "CVE-2021-32785"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f",
+      "article-b0aea11e",
+      "b0aea11e",
+      "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-7e253e",
+      "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-flaws"
+    ]
+  },
+  {
+    "slug": "usn-9747-1-salt-vulnerabilities-355ee6cc",
+    "title": "USN-9747-1: Salt vulnerabilities",
+    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2020-17490) It was discovered that Salt incorrectly handled crafted paths in the file client cache. On Ubuntu 18.04 LTS, this update also fixes a regression introduced by the previous fix for this issue in USN-6948-1, which prevented pillar files from being written into subdirectories. (CVE-2021-25282) It was discovered that Salt incorrectly handled template rendering.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9747-1",
+    "publishedAt": "2026-12-08T20:04:16.000Z",
+    "cves": [
+      "CVE-2020-17490",
+      "CVE-2021-25282",
+      "CVE-2021-21996",
+      "CVE-2021-25283",
+      "CVE-2021-25284",
+      "CVE-2021-31607"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9747-1-salt-vulnerabilities",
+      "article-355ee6cc",
+      "355ee6cc",
+      "usn-9747-1-salt-vulnerabilities-7e252b"
     ]
   },
   {
@@ -1828,6 +1992,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "google-releases-chrome-dev-161-for-android-ce67a972",
+    "title": "Google Releases Chrome Dev 161 for Android",
+    "summary": "Google released Chrome Dev 161.0.8207.0 for Android, making the development build available through Google Play. The announcement lists no vulnerability or exploit details, directing users to the Git log for partial changes. Users should consult the Chromium blog for features and web platform updates, and file bugs for new issues encountered.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0703134679.html",
+    "publishedAt": "2026-12-08T11:28:33.290Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-releases-chrome-dev-161-for-android",
+      "article-ce67a972",
+      "ce67a972",
+      "google-releases-chrome-dev-161-for-android-19bf6e"
+    ]
+  },
+  {
     "slug": "iproov-enables-human-approval-for-high-risk-ai-act-22c6ad36",
     "title": "iProov Enables Human Approval for High-Risk AI Actions",
     "summary": "iProov added a feature to its Workforce Solution Suite that requires a verified human to approve high-risk AI actions, ensuring accountability. Each approval generates verifiable proof that a specific authorized person approved a particular action, giving enterprises more agent autonomy while preserving security. Organizations should embed the approval workflow into governance and audit logs to enforce compliance.",
@@ -2720,6 +2902,66 @@ export const news: NewsBrief[] = [
       "56572015",
       "ai-agents-escape-significantly-less-once-you-close-4db306",
       "ai-agents-escape-significantly-less-once-you-close-the-door"
+    ]
+  },
+  {
+    "slug": "materialx-cgltfloader-oob-write-enables-remote-cod-591953ba",
+    "title": "MaterialX CgltfLoader OOB Write Enables Remote Code Execution",
+    "summary": "Academy Software Foundation MaterialX is vulnerable to an out-of-bounds write in CgltfLoader that permits remote code execution. The flaw, rated CVSS 7.8, requires user interaction to exploit and is identified as CVE-2026-57479 and CVE-2026-57478. Patches are available from the vendor; security teams should update MaterialX installations promptly to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-57479",
+      "CVE-2026-57478"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "materialx-cgltfloader-oob-write-enables-remote-cod",
+      "article-591953ba",
+      "591953ba",
+      "materialx-cgltfloader-oob-write-enables-remote-cod-77f425",
+      "materialx-cgltfloader-oob-write-enables-remote-code-executio"
+    ]
+  },
+  {
+    "slug": "stable-baselines3-deserialization-flaw-enables-rem-971472c6",
+    "title": "Stable Baselines3 Deserialization Flaw Enables Remote Code Execution",
+    "summary": "DLR-RM Stable Baselines3 contains a deserialization flaw that permits remote code execution when processing untrusted BaseModel data. The vulnerability, rated CVSS 7.8, requires user interaction to trigger and has no publicly disclosed exploit yet. Vendor has released a patch; security teams should update Stable Baselines3 installations immediately to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "stable-baselines3-deserialization-flaw-enables-rem",
+      "article-971472c6",
+      "971472c6",
+      "stable-baselines3-deserialization-flaw-enables-rem-77f425",
+      "stable-baselines3-deserialization-flaw-enables-remote-code-e"
+    ]
+  },
+  {
+    "slug": "stable-baselines3-deserialization-rce-vulnerabilit-39618afd",
+    "title": "Stable Baselines3 Deserialization RCE Vulnerability",
+    "summary": "A deserialization flaw in DLR-RM Stable Baselines3’s load_from_pkl lets attackers run code when a user opens a crafted file. Rated CVSS 7.8, it requires user interaction and could compromise any system using the library, though no public exploit exists. Apply the vendor patch or upgrade to the latest release, and disable load_from_pkl for untrusted data.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "stable-baselines3-deserialization-rce-vulnerabilit",
+      "article-39618afd",
+      "39618afd",
+      "stable-baselines3-deserialization-rce-vulnerabilit-77f425",
+      "stable-baselines3-deserialization-rce-vulnerability"
     ]
   },
   {
@@ -5839,27 +6081,6 @@ export const news: NewsBrief[] = [
       "677bfb7d",
       "materialx-cgltfloader-heap-overflow-allows-remote-77f3cb",
       "materialx-cgltfloader-heap-overflow-allows-remote-code-execu"
-    ]
-  },
-  {
-    "slug": "materialx-cgltfloader-oob-write-enables-remote-cod-7c02d102",
-    "title": "MaterialX CgltfLoader OOB Write Enables Remote Code Execution",
-    "summary": "Academy Software Foundation’s MaterialX CgltfLoader has an out-of-bounds write that permits remote code execution when a malicious file is processed. Rated CVSS 7.8, the flaw requires user interaction and is identified as CVE-2026-57478, exposing installations to arbitrary code. Security teams should apply the Academy Software Foundation patch or upgrade MaterialX to the latest release to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1185/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-57478"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "materialx-cgltfloader-oob-write-enables-remote-cod",
-      "article-7c02d102",
-      "7c02d102",
-      "materialx-cgltfloader-oob-write-enables-remote-cod-77f3cb",
-      "materialx-cgltfloader-oob-write-enables-remote-code-executio"
     ]
   },
   {
@@ -9348,223 +9569,6 @@ export const news: NewsBrief[] = [
       "article-faf3bb60",
       "faf3bb60",
       "rsyslog-log-injection-vulnerabilities-discovered-7e4243"
-    ]
-  },
-  {
-    "slug": "three-openvpn-flaws-let-attackers-crash-vpn-server-6746c591",
-    "title": "Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access",
-    "summary": "The OpenVPN project released OpenVPN 2.7.10 on December 2, 2026, to fix three security vulnerabilities. One can crash a VPN server, another can consume CPU resources before authentication, and a third can allow elevated access through a DNS configuration feature on non-Windows systems.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/openvpn-server-crash-vulnerability/",
-    "publishedAt": "2026-12-04T04:22:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "three-openvpn-flaws-let-attackers-crash-vpn-server",
-      "article-6746c591",
-      "6746c591",
-      "three-openvpn-flaws-let-attackers-crash-vpn-server-4d75e2",
-      "three-openvpn-flaws-let-attackers-crash-vpn-servers-and-gain"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-released-for-december-4-2026-3a274970",
-    "title": "ISC Stormcast Released for December 4, 2026",
-    "summary": "The SANS Internet Storm Center released its Friday stormcast for December 4, 2026, providing a daily briefing on emerging threats and trends. The broadcast is distributed under a Creative Commons Attribution-Noncommercial 3.0 United States license, allowing free sharing with attribution. No technical vulnerabilities or incidents are reported in this release.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33574",
-    "publishedAt": "2026-12-04T02:30:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-released-for-december-4-2026",
-      "article-3a274970",
-      "3a274970",
-      "isc-stormcast-released-for-december-4-2026-57dd82"
-    ]
-  },
-  {
-    "slug": "doordash-data-breach-involves-ai-assisted-attack-7e4ca0ca",
-    "title": "DoorDash Data Breach Involves AI-Assisted Attack",
-    "summary": "DoorDash suffered a data breach where AI-assisted attackers harvested names, emails, phone numbers and delivery locations. The intrusion exploited weak input validation in the platform’s API, allowing unauthenticated automated queries to exfiltrate sensitive customer records. DoorDash patched the flaw, urged users to change passwords, enable two-factor authentication and monitor activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-    "publishedAt": "2026-12-04T01:08:48.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
-      }
-    ],
-    "aliases": [
-      "doordash-data-breach-involves-ai-assisted-attack",
-      "article-7e4ca0ca",
-      "7e4ca0ca",
-      "doordash-data-breach-involves-ai-assisted-attack-3fbae1"
-    ]
-  },
-  {
-    "slug": "greynoise-launches-ai-threats-tracker-5653f62e",
-    "title": "GreyNoise Launches AI Threats Tracker",
-    "summary": "GreyNoise Labs announced a new AI Threats Tracker that monitors internet attack activity exhibiting AI signatures. The tracker identifies AI offensive frameworks such as ARTEX, its forks, and CyberStrikeAI, along with common AI-written attack tooling habits. Security teams can use the tracker to detect AI-driven threats, refine detection rules, and improve defensive posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GreyNoise Labs",
-    "sourceUrl": "https://www.greynoise.io/blog/ai-threats-tracker",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "greynoise-launches-ai-threats-tracker",
-      "article-5653f62e",
-      "5653f62e",
-      "greynoise-launches-ai-threats-tracker-40a5f4"
-    ]
-  },
-  {
-    "slug": "trend-micro-report-highlights-ai-and-post-quantum-73886995",
-    "title": "Trend Micro Report Highlights AI and Post-Quantum Security Shift",
-    "summary": "A report from Trend Micro analyzes security challenges driven by the intersection of artificial intelligence, post-quantum cryptography, and digital asset ownership. The research details how rapidly evolving AI deployments combined with emerging cryptographic models are shifting operational requirements around enterprise data governance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Trend Micro Research",
-    "sourceUrl": "https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "trend-micro-report-highlights-ai-and-post-quantum",
-      "article-73886995",
-      "73886995",
-      "trend-micro-report-highlights-ai-and-post-quantum-1f9c9d",
-      "trend-micro-report-highlights-ai-and-post-quantum-security-s"
-    ]
-  },
-  {
-    "slug": "libwebp-memory-exhaustion-causes-denial-of-service-880dbaac",
-    "title": "libwebp Memory Exhaustion Causes Denial of Service",
-    "summary": "A memory handling flaw in libwebp lets attackers trigger a denial of service by forcing the library to allocate excessive memory when parsing crafted images. The bug stems from insufficient bounds checking during image decoding, causing uncontrolled allocation and eventual crash. Apply the latest libwebp update or vendor patch to prevent memory exhaustion and service disruption.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9526-1",
-    "publishedAt": "2026-12-03T23:09:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "libwebp-memory-exhaustion-causes-denial-of-service",
-      "article-880dbaac",
-      "880dbaac",
-      "libwebp-memory-exhaustion-causes-denial-of-service-7e4246"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-cryostat-4-3-0-container-image-up-90350070",
-    "title": "Red Hat Releases Cryostat 4.3.0 Container Image Update",
-    "summary": "Red Hat released a new Cryostat 4.3.0 build for RHEL 9 container images to fix security issues. The update addresses multiple vulnerabilities, each with a CVSS base score, though specific CVE IDs are not disclosed. Users should pull the updated image and apply the patch to mitigate the identified risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:105018",
-    "publishedAt": "2026-12-03T23:00:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-cryostat-4-3-0-container-image-up",
-      "article-90350070",
-      "90350070",
-      "red-hat-releases-cryostat-4-3-0-container-image-up-2ee2b3",
-      "red-hat-releases-cryostat-4-3-0-container-image-update"
-    ]
-  },
-  {
-    "slug": "automated-email-resend-rules-enable-phishing-bypas-38f933ac",
-    "title": "Automated Email Resend Rules Enable Phishing Bypass",
-    "summary": "Automated rules that forward personal emails to corporate inboxes can allow phishing messages to bypass email gateways. The flaw exploits the email forwarding configuration, enabling malicious attachments or links to reach corporate mailboxes without gateway inspection, delivering credential-stealing payloads. Organizations should disable or restrict auto-forwarding of personal mail to corporate accounts and enforce gateway scanning on all inbound traffic.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
-    "publishedAt": "2026-12-03T23:00:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "automated-email-resend-rules-enable-phishing-bypas",
-      "article-38f933ac",
-      "38f933ac",
-      "automated-email-resend-rules-enable-phishing-bypas-3f90b7",
-      "automated-email-resend-rules-enable-phishing-bypass"
-    ]
-  },
-  {
-    "slug": "scilab-vulnerabilities-allow-crash-or-code-executi-119dd7bc",
-    "title": "Scilab Vulnerabilities Allow Crash or Code Execution",
-    "summary": "Ubuntu identified multiple Scilab vulnerabilities stemming from ezXML's improper XML parsing. The flaws could cause crashes or, in some cases, arbitrary code execution, affecting Ubuntu 18.04, 20.04, 22.04, and 24.04 LTS, with CVE-2021-30485 and CVE-2021-31229 cited. Users should update Scilab to the latest patched version or apply the provided security updates.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9519-1",
-    "publishedAt": "2026-12-03T22:56:27.000Z",
-    "cves": [
-      "CVE-2021-30485",
-      "CVE-2021-31229"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "scilab-vulnerabilities-allow-crash-or-code-executi",
-      "article-119dd7bc",
-      "119dd7bc",
-      "scilab-vulnerabilities-allow-crash-or-code-executi-7e42af",
-      "scilab-vulnerabilities-allow-crash-or-code-execution"
-    ]
-  },
-  {
-    "slug": "water-utilities-struggle-amid-attack-pressure-and-d65910c5",
-    "title": "Water Utilities Struggle Amid Attack Pressure and Funding Gap",
-    "summary": "Recent attacks on water and sewer infrastructure are increasing pressure on regulators to act. The lack of specialized expertise and limited funding hampers rapid deployment of protective measures, leaving critical utilities vulnerable to sabotage or ransomware. Stakeholders should prioritize investment in skilled personnel, threat intelligence sharing, and resilient operational technology controls to mitigate future incidents.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-    "publishedAt": "2026-12-03T22:51:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "water-utilities-struggle-amid-attack-pressure-and",
-      "article-d65910c5",
-      "d65910c5",
-      "water-utilities-struggle-amid-attack-pressure-and-1ac4bf",
-      "water-utilities-struggle-amid-attack-pressure-and-funding-ga"
-    ]
-  },
-  {
-    "slug": "smb4k-mount-helper-vulnerabilities-expose-privileg-bef311b4",
-    "title": "Smb4K Mount Helper Vulnerabilities Expose Privilege Escalation",
-    "summary": "Smb4K mount helper D-Bus service contains argument handling flaws that let local attackers gain elevated privileges on Ubuntu systems. The flaws, identified as CVE-2017-8849, CVE-2025-66002, and CVE-2025-66003, enable arbitrary unmounts or privilege escalation when untrusted arguments are processed. Ubuntu has released security updates for 16.04 LTS and newer releases; users should apply patches or disable the vulnerable service.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9520-1",
-    "publishedAt": "2026-12-03T22:48:11.000Z",
-    "cves": [
-      "CVE-2017-8849",
-      "CVE-2025-66002",
-      "CVE-2025-66003"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "smb4k-mount-helper-vulnerabilities-expose-privileg",
-      "article-bef311b4",
-      "bef311b4",
-      "smb4k-mount-helper-vulnerabilities-expose-privileg-7e425d",
-      "smb4k-mount-helper-vulnerabilities-expose-privilege-escalati"
     ]
   }
 ];

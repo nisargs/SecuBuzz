@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:46:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:46:00 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft Releases December 2026 Patch Tuesday, 1330 Vulnerabilities</title>
+      <link>https://secubuzz.com/news/microsoft-releases-december-2026-patch-tuesday-133-28f5d8f4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-releases-december-2026-patch-tuesday-133-28f5d8f4</guid>
+      <description><![CDATA[Microsoft released its December 2026 Patch Tuesday, addressing 1330 vulnerabilities across multiple products, including 108 rated critical. Two vulnerabilities were confirmed exploited in the wild, indicating active exploitation of at least one critical flaw. Microsoft has issued patches for all affected products; security teams should apply updates immediately to mitigate risk.]]></description>
+      <pubDate>Tue, 08 Dec 2026 21:47:53 GMT</pubDate>
+      <source url="https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/">Cisco Talos</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubuntu 14.04 GLib Vulnerabilities Allow Remote Code Execution</title>
+      <link>https://secubuzz.com/news/ubuntu-14-04-glib-vulnerabilities-allow-remote-cod-5df70d90</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-14-04-glib-vulnerabilities-allow-remote-cod-5df70d90</guid>
+      <description><![CDATA[Ubuntu 14.04 LTS is affected by multiple GLib flaws that mishandle large buffers and symlinks. These defects, identified as CVE-2021-27218 and CVE-2021-27219, enable remote attackers to crash applications or potentially execute code. Canonical recommends applying the latest security updates for Ubuntu 14.04, though the release is end-of-life, to mitigate risk.]]></description>
+      <pubDate>Tue, 08 Dec 2026 21:30:30 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9750-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:110592: Important: qemu-kvm security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-110592-important-qemu-kvm-security-updat-0d08a198</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110592-important-qemu-kvm-security-updat-0d08a198</guid>
+      <description><![CDATA[An update for qemu-kvm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 08 Dec 2026 21:03:17 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110592">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Releases Maven 3.8 Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-maven-3-8-security-update-68a1c989</link>
@@ -15,6 +42,15 @@
       <pubDate>Tue, 08 Dec 2026 20:59:46 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110596">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>USN-9748-1: strongSwan vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9748-1-strongswan-vulnerabilities-03b9e37a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9748-1-strongswan-vulnerabilities-03b9e37a</guid>
+      <description><![CDATA[If a user or automated system were tricked into connecting to a malicious server, a remote attacker could possibly use this issue to cause strongSwan to crash, resulting in a denial of service, or possibly execute arbitrary code. (CVE-2025-62291) Kazuma Matsumoto discovered that strongSwan incorrectly handled EAP-TTLS AVPs when using the eap-ttls plugin.]]></description>
+      <pubDate>Tue, 08 Dec 2026 20:56:07 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9748-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>ExtendThemes Supply Chain Attack Generates Rogue WordPress Admins</title>
@@ -26,12 +62,39 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>RHSA-2026:110597: Important: maven:3.9 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-110597-important-maven-3-9-security-upda-5aa0881e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110597-important-maven-3-9-security-upda-5aa0881e</guid>
+      <description><![CDATA[An update for the maven:3.9 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 08 Dec 2026 20:55:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110597">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>AWS CDK Bootstrap Bucket Ownership Vulnerability CVE-2026-146623</title>
       <link>https://secubuzz.com/news/aws-cdk-bootstrap-bucket-ownership-vulnerability-c-fada3c1d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/aws-cdk-bootstrap-bucket-ownership-vulnerability-c-fada3c1d</guid>
       <description><![CDATA[AWS disclosed CVE-2026-146623, a flaw in Aspire.Hosting.AWS .NET that lets unauthenticated actors access the CDK bootstrap S3 bucket during provisioning. The flaw allows reading of Lambda deployment packages and nested CloudFormation templates, and replacing Lambda code, which could enable arbitrary code execution. AWS recommends upgrading to Aspire.Hosting.AWS 13.7.4+ and tightening S3 bucket permissions.]]></description>
       <pubDate>Tue, 08 Dec 2026 20:27:26 GMT</pubDate>
       <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Ubuntu patches mod_auth_openidc redirect, XSS, DoS flaws</title>
+      <link>https://secubuzz.com/news/ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-b0aea11e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-b0aea11e</guid>
+      <description><![CDATA[Ubuntu disclosed three mod_auth_openidc flaws in Apache on 16.04, 18.04, and 20.04 LTS, allowing remote attackers to redirect users, inject XSS, or crash the server. CVE-2019-14857, CVE-2019-1010247, and CVE-2021-32785 stem from validation, parameters, and unencrypted Redis cache keys, enabling phishing, XSS, and DoS.]]></description>
+      <pubDate>Tue, 08 Dec 2026 20:04:53 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9742-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9747-1: Salt vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9747-1-salt-vulnerabilities-355ee6cc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9747-1-salt-vulnerabilities-355ee6cc</guid>
+      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS. (CVE-2020-17490) It was discovered that Salt incorrectly handled crafted paths in the file client cache. On Ubuntu 18.04 LTS, this update also fixes a regression introduced by the previous fix for this issue in USN-6948-1, which prevented pillar files from being written into subdirectories. (CVE-2021-25282) It was discovered that Salt incorrectly handled template rendering.]]></description>
+      <pubDate>Tue, 08 Dec 2026 20:04:16 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9747-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
     <item>
@@ -393,69 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173">Microsoft MSRC</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows iSCSI Pointer Dereference Enables Remote Code Execution</title>
-      <link>https://secubuzz.com/news/windows-iscsi-pointer-dereference-enables-remote-c-aa4deb89</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-iscsi-pointer-dereference-enables-remote-c-aa4deb89</guid>
-      <description><![CDATA[An untrusted pointer dereference in Windows iSCSI allows unauthorized attackers to execute code over a network. The vulnerability, labeled CVE-2026-70061, provides unauthenticated remote code execution, potentially compromising iSCSI target servers and exposing sensitive data. Microsoft has issued a patch in the latest Windows update; administrators should apply it promptly to close the flaw.]]></description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows Fax Service Heap Overflow Enables Remote Code Execution</title>
-      <link>https://secubuzz.com/news/windows-fax-service-heap-overflow-enables-remote-c-20f00b00</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-fax-service-heap-overflow-enables-remote-c-20f00b00</guid>
-      <description><![CDATA[A heap-based buffer overflow in Windows Fax and Scan Service permits unauthorized attackers to execute code over an adjacent network. Identified as CVE-2026-145709, the flaw allows unauthenticated remote code execution, potentially compromising local machines that use the Fax and Scan Service. Microsoft has released a patch in the latest Windows update; users should install it immediately to mitigate the vulnerability.]]></description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Food Supply Faces Refrigeration Hacks and AI Cyber Threats</title>
-      <link>https://secubuzz.com/news/food-supply-faces-refrigeration-hacks-and-ai-cyber-1cfca3df</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/food-supply-faces-refrigeration-hacks-and-ai-cyber-1cfca3df</guid>
-      <description><![CDATA[The article discusses how growing connectivity in agriculture exposes refrigeration systems and other food supply components to cyberattacks. It emphasizes that cybersecurity is now a critical element of food safety, operational resilience, and national security. The piece highlights the need for integrated security measures across the agricultural supply chain to protect against refrigeration hacks and AI-driven threats.]]></description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>SAP Issues Monthly Vulnerability Rollup for Multiple Products</title>
-      <link>https://secubuzz.com/news/sap-issues-monthly-vulnerability-rollup-for-multip-74fd2288</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sap-issues-monthly-vulnerability-rollup-for-multip-74fd2288</guid>
-      <description><![CDATA[SAP released a monthly advisory affecting multiple products, including SAP Commerce Cloud, SAP BTP Kyma Runtime, S4CRM, and others. The advisory lists unspecified vulnerabilities that could allow unauthorized access or code execution, with potential impact on data confidentiality and system integrity. SAP recommends applying the latest patches for each affected component and reviewing configuration settings to mitigate potential exploitation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 15:58:09 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-december-2026-monthly-rollup-av26-1239">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Tops MDR Growth Rankings 2025</title>
-      <link>https://secubuzz.com/news/arctic-wolf-tops-mdr-growth-rankings-2025-ab4c8979</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-tops-mdr-growth-rankings-2025-ab4c8979</guid>
-      <description><![CDATA[Arctic Wolf achieved the fastest growth among top 10 MDR vendors in 2025, with a 50.9% increase in market share. The growth reflects expanding demand for managed detection and response services and Arctic Wolf’s AI-driven threat intelligence capabilities. The report highlights the vendor’s market position but does not indicate any security incident or vulnerability.]]></description>
-      <pubDate>Tue, 08 Dec 2026 15:55:33 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/press-releases/leading-analyst-firm-ranks-arctic-wolf-as-the-fastest-growing-vendor-in-managed-detection-and-response-worldwide-in-2025/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AGCO Reports Disruption After Cyberattack on PTx</title>
-      <link>https://secubuzz.com/news/agco-reports-disruption-after-cyberattack-on-ptx-4b4bf62f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/agco-reports-disruption-after-cyberattack-on-ptx-4b4bf62f</guid>
-      <description><![CDATA[AGCO disclosed a cyberattack that has disabled its PTx smart farming and autonomous system since November. The incident disrupted manufacturing and business operations, but no data exfiltration or credential theft was reported. AGCO notified the SEC and is investigating the attack while maintaining system integrity through comprehensive contingency measures ongoing.]]></description>
-      <pubDate>Tue, 08 Dec 2026 15:45:00 GMT</pubDate>
-      <source url="https://therecord.media/agco-agriculture-company-ptx-hacked">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>TeamViewer Critical Flaw Enables Remote Code Execution</title>
-      <link>https://secubuzz.com/news/teamviewer-critical-flaw-enables-remote-code-execu-bbfea12d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/teamviewer-critical-flaw-enables-remote-code-execu-bbfea12d</guid>
-      <description><![CDATA[TeamViewer disclosed a critical flaw that permits attackers to execute arbitrary code on devices running the remote support application. The vulnerability arises from insufficient input validation in the remote control protocol, enabling code execution without authentication and potentially compromising system integrity. TeamViewer urges users to install the latest patch immediately and disable remote access features until the update is applied.]]></description>
-      <pubDate>Tue, 08 Dec 2026 15:37:20 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
