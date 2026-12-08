@@ -11,6 +11,64 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-maven-3-8-security-update-68a1c989",
+    "title": "Red Hat Releases Maven 3.8 Security Update",
+    "summary": "Red Hat released a security update for the maven:3.8 module on RHEL 8, addressing several vulnerabilities that could compromise system integrity. Each vulnerability is linked to a CVE entry with a CVSS base score, but no active exploitation has been reported. Red Hat recommends applying the update via standard RHEL update channels to mitigate potential risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110596",
+    "publishedAt": "2026-12-08T20:59:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-maven-3-8-security-update",
+      "article-68a1c989",
+      "68a1c989",
+      "red-hat-releases-maven-3-8-security-update-2eee99"
+    ]
+  },
+  {
+    "slug": "extendthemes-supply-chain-attack-generates-rogue-w-dada5382",
+    "title": "ExtendThemes Supply Chain Attack Generates Rogue WordPress Admins",
+    "summary": "A supply-chain compromise poisoned the notification feeds of eight ExtendThemes WordPress plugins, injecting malicious JavaScript that creates rogue administrator accounts. The attack bypasses normal authentication, granting attackers full control over affected sites and enabling persistent backdoor access. Site owners should update plugins to the latest versions, remove compromised feeds, and audit administrator accounts for unauthorized additions.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "publishedAt": "2026-12-08T20:55:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "extendthemes-supply-chain-attack-generates-rogue-w",
+      "article-dada5382",
+      "dada5382",
+      "extendthemes-supply-chain-attack-generates-rogue-w-513160",
+      "extendthemes-supply-chain-attack-generates-rogue-wordpress-a"
+    ]
+  },
+  {
+    "slug": "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-fada3c1d",
+    "title": "AWS CDK Bootstrap Bucket Ownership Vulnerability CVE-2026-146623",
+    "summary": "AWS disclosed CVE-2026-146623, a flaw in Aspire.Hosting.AWS .NET that lets unauthenticated actors access the CDK bootstrap S3 bucket during provisioning. The flaw allows reading of Lambda deployment packages and nested CloudFormation templates, and replacing Lambda code, which could enable arbitrary code execution. AWS recommends upgrading to Aspire.Hosting.AWS 13.7.4+ and tightening S3 bucket permissions.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
+    "publishedAt": "2026-12-08T20:27:26.000Z",
+    "cves": [
+      "CVE-2026-146623"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "aws-cdk-bootstrap-bucket-ownership-vulnerability-c",
+      "article-fada3c1d",
+      "fada3c1d",
+      "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-214825",
+      "aws-cdk-bootstrap-bucket-ownership-vulnerability-cve-2026-14"
+    ]
+  },
+  {
     "slug": "microsoft-releases-december-2026-vulnerability-rol-9ad2faab",
     "title": "Microsoft Releases December 2026 Vulnerability Rollup",
     "summary": "Microsoft disclosed a December 2026 vulnerability rollup affecting .NET, Azure services, Microsoft 365, and Office products across multiple platforms. The advisory lists multiple unspecified flaws that could enable unauthorized access or data disclosure if exploited. Microsoft urges users to apply the released patches for each affected component promptly, as soon as available.",
@@ -27,6 +85,61 @@ export const news: NewsBrief[] = [
       "9ad2faab",
       "microsoft-releases-december-2026-vulnerability-rol-713d33",
       "microsoft-releases-december-2026-vulnerability-rollup"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-flatpak-security-update-ba8434ee",
+    "title": "Red Hat Releases Important flatpak Security Update",
+    "summary": "Red Hat issued security advisory RHSA-2026:110690 for flatpak on Red Hat Enterprise Linux 9. Red Hat Product Security rated the update as Important security impact, with CVSS base scores available for each vulnerability through CVE links in the References section. Administrators should apply the available flatpak update for Red Hat Enterprise Linux 9 to address the rated vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110690",
+    "publishedAt": "2026-12-08T19:56:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-flatpak-security-update",
+      "article-ba8434ee",
+      "ba8434ee",
+      "red-hat-releases-important-flatpak-security-update-2eee9c"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-netpbm-security-update-e729c4f6",
+    "title": "Red Hat Releases Important netpbm Security Update",
+    "summary": "Red Hat issued security advisory RHSA-2026:110677 for netpbm on Red Hat Enterprise Linux 9. Red Hat Product Security rated the update as Important security impact, with CVSS base scores available for each vulnerability through CVE links in the References section. Administrators should apply the available netpbm update for Red Hat Enterprise Linux 9 to address the rated vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110677",
+    "publishedAt": "2026-12-08T19:55:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-netpbm-security-update",
+      "article-e729c4f6",
+      "e729c4f6",
+      "red-hat-releases-important-netpbm-security-update-2eee9c"
+    ]
+  },
+  {
+    "slug": "december-2026-patch-review-microsoft-adobe-release-8d31efff",
+    "title": "December 2026 Patch Review: Microsoft, Adobe Releases",
+    "summary": "Microsoft and Adobe released December 2026 security patches covering multiple products. Adobe addressed 116 unique CVEs across ColdFusion, Acrobat Reader, Experience Manager Forms, Illustrator, Dreamweaver, InDesign, Bridge, InCopy, Commerce, and Experience Manager, while Microsoft issued its own updates. Patches are available through vendor channels; users should apply them promptly to mitigate known vulnerabilities.",
+    "category": "General",
+    "severity": "CRITICAL",
+    "source": "Zero Day Initiative",
+    "sourceUrl": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review",
+    "publishedAt": "2026-12-08T19:38:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "december-2026-patch-review-microsoft-adobe-release",
+      "article-8d31efff",
+      "8d31efff",
+      "december-2026-patch-review-microsoft-adobe-release-2537ca",
+      "december-2026-patch-review-microsoft-adobe-releases"
     ]
   },
   {
@@ -467,6 +580,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cloudflare-and-nebius-partner-to-secure-ai-applica-d29d8209",
+    "title": "Cloudflare and Nebius Partner to Secure AI Applications Against DDoS and API Threats",
+    "summary": "Cloudflare and Nebius announced a partnership on December 8, 2026, to help enterprises keep AI applications online and protect the interfaces that users and software agents rely on. The joint announcement published by Nebius outlines plans to bring Cloudflare’s DDoS protection, web application firewall, API security, and global load balancing directly into Nebius Cloud.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cloudflare-nebius-partnership/",
+    "publishedAt": "2026-12-08T16:38:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-and-nebius-partner-to-secure-ai-applica",
+      "article-d29d8209",
+      "d29d8209",
+      "cloudflare-and-nebius-partner-to-secure-ai-applica-5310bc",
+      "cloudflare-and-nebius-partner-to-secure-ai-applications-agai"
+    ]
+  },
+  {
+    "slug": "we-compared-two-phishing-triage-workflows-here-s-h-cf25b8ac",
+    "title": "We Compared Two Phishing Triage Workflows. Here’s How Proactive Threat Intel Changed SOC’s Workload.",
+    "summary": "By the time a phishing link reaches your SOC, another team may already have traced where it leads, captured the fake sign-in page, and identified related domains. If that evidence is hard to find, your analysts may have to piece it together again while the alert queue keeps growing.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/we-compared-two-phishing-triage-workflows-heres-how-proactive-threat-intel-changed-socs-workload/",
+    "publishedAt": "2026-12-08T16:29:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "we-compared-two-phishing-triage-workflows-here-s-h",
+      "article-cf25b8ac",
+      "cf25b8ac",
+      "we-compared-two-phishing-triage-workflows-here-s-h-3641eb",
+      "we-compared-two-phishing-triage-workflows-here-s-how-proacti"
+    ]
+  },
+  {
     "slug": "kora-security-secures-20m-funding-after-stealth-ex-69ab3995",
     "title": "Kora Security Secures $20M Funding After Stealth Exit",
     "summary": "Kora Security has emerged from stealth mode after securing $20 million in funding. The startup offers a platform that deploys forward-deployed engineers alongside a specialized AI agent builder and evaluation infrastructure. The funding positions Kora to expand its AI-driven security services, accelerate market adoption, and enhance its engineering capabilities globally.",
@@ -524,6 +675,27 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-storage-spaces-rce-vulnerability-cve-2026-93244e11",
+    "title": "Windows Storage Spaces RCE Vulnerability CVE-2026-135314",
+    "summary": "CVE-2026-135314 exposes a pointer dereference flaw in Windows Storage Spaces Controller, enabling remote code execution. The vulnerability permits unauthenticated attackers to trigger arbitrary code over the network without credentials, potentially compromising system integrity. Microsoft has issued a patch; administrators should apply the update immediately to close the RCE vector and prevent exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135314",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135314"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-storage-spaces-rce-vulnerability-cve-2026",
+      "article-93244e11",
+      "93244e11",
+      "windows-storage-spaces-rce-vulnerability-cve-2026-1fce4a",
+      "windows-storage-spaces-rce-vulnerability-cve-2026-135314"
     ]
   },
   {
@@ -948,6 +1120,25 @@ export const news: NewsBrief[] = [
       "e5103619",
       "transnet-port-terminals-takes-navis-offline-after-41dbee",
       "transnet-port-terminals-takes-navis-offline-after-attack"
+    ]
+  },
+  {
+    "slug": "kimsuky-hackers-use-fake-pdf-files-to-take-remote-35dc4bd0",
+    "title": "Kimsuky Hackers Use Fake PDF Files to Take Remote Control of Windows PCs in Japan",
+    "summary": "Kimsuky hackers targeted organizations in Japan in October 2026 with phishing emails that led recipients to Windows shortcuts disguised as PDF files. Opening one of the shortcuts started a malware infection that ultimately let the attackers control compromised PCs through AnyDesk, a legitimate remote desktop tool.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/kimsuky-hackers-use-fake-pdf-files/",
+    "publishedAt": "2026-12-08T14:44:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kimsuky-hackers-use-fake-pdf-files-to-take-remote",
+      "article-35dc4bd0",
+      "35dc4bd0",
+      "kimsuky-hackers-use-fake-pdf-files-to-take-remote-5d23be",
+      "kimsuky-hackers-use-fake-pdf-files-to-take-remote-control-of"
     ]
   },
   {
@@ -2529,6 +2720,80 @@ export const news: NewsBrief[] = [
       "56572015",
       "ai-agents-escape-significantly-less-once-you-close-4db306",
       "ai-agents-escape-significantly-less-once-you-close-the-door"
+    ]
+  },
+  {
+    "slug": "windows-lnk-ntlm-disclosure-vulnerability-8d754b20",
+    "title": "Windows LNK NTLM Disclosure Vulnerability",
+    "summary": "ZDI-26-1214 exposes a flaw in Windows LNK file handling that leaks NTLM responses. The vulnerability requires user interaction, such as opening a malicious file or visiting a page, and has a CVSS score of 3.3, indicating low exploitation risk. No vendor patch is currently available; users should avoid executing unknown LNK files and consider disabling LNK processing where feasible.",
+    "category": "Vulnerability",
+    "severity": "LOW",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1214/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-lnk-ntlm-disclosure-vulnerability",
+      "article-8d754b20",
+      "8d754b20",
+      "windows-lnk-ntlm-disclosure-vulnerability-77f425"
+    ]
+  },
+  {
+    "slug": "microsoft-qlib-deserialization-rce-vulnerability-2dc407e6",
+    "title": "Microsoft Qlib Deserialization RCE Vulnerability",
+    "summary": "ZDI-26-1213 reveals a deserialization flaw in Microsoft Qlib that permits remote code execution. The vulnerability requires user interaction, such as opening a malicious file or visiting a page, and carries a CVSS score of 7.8, indicating high exploitation potential. Microsoft has not released a patch; administrators should disable Qlib usage or apply mitigations until an update is available.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1213/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-qlib-deserialization-rce-vulnerability",
+      "article-2dc407e6",
+      "2dc407e6",
+      "microsoft-qlib-deserialization-rce-vulnerability-77f425"
+    ]
+  },
+  {
+    "slug": "microsoft-qlib-remote-code-execution-via-template-10c6c4c7",
+    "title": "Microsoft Qlib Remote Code Execution via Template Injection",
+    "summary": "A zero-day template injection flaw in Microsoft Qlib’s qrun component lets attackers run code when a victim opens a crafted file or visits a malicious page. Rated CVSS 7.8, it needs user interaction and lacks a public exploit, yet its RCE risk is high. Microsoft has not released a patch; teams should monitor advisories and apply future updates promptly.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1212/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-qlib-remote-code-execution-via-template",
+      "article-10c6c4c7",
+      "10c6c4c7",
+      "microsoft-qlib-remote-code-execution-via-template-77f424",
+      "microsoft-qlib-remote-code-execution-via-template-injection"
+    ]
+  },
+  {
+    "slug": "zdi-26-1211-0day-microsoft-qlib-expression-parser-f003e109",
+    "title": "ZDI-26-1211: (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1211/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1211-0day-microsoft-qlib-expression-parser",
+      "article-f003e109",
+      "f003e109",
+      "zdi-26-1211-0day-microsoft-qlib-expression-parser-77f424",
+      "zdi-26-1211-0day-microsoft-qlib-expression-parser-code-injec"
     ]
   },
   {
@@ -9300,282 +9565,6 @@ export const news: NewsBrief[] = [
       "bef311b4",
       "smb4k-mount-helper-vulnerabilities-expose-privileg-7e425d",
       "smb4k-mount-helper-vulnerabilities-expose-privilege-escalati"
-    ]
-  },
-  {
-    "slug": "yubikey-validation-server-vulnerabilities-enable-d-f2f2b4dc",
-    "title": "YubiKey Validation Server Vulnerabilities Enable DoS and Replay",
-    "summary": "YubiKey Validation Server has two remote flaws that let attackers trigger DoS or replay OTPs. CVE-2020-10184 allows unlimited SQL query length in the verify endpoint, exhausting resources, while CVE-2020-10185 permits replay of OTPs via the sync endpoint, potentially bypassing authentication. Security updates are available; users should apply patches and enforce request size limits to mitigate the risks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9525-1",
-    "publishedAt": "2026-12-03T22:47:45.000Z",
-    "cves": [
-      "CVE-2020-10184",
-      "CVE-2020-10185"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "yubikey-validation-server-vulnerabilities-enable-d",
-      "article-f2f2b4dc",
-      "f2f2b4dc",
-      "yubikey-validation-server-vulnerabilities-enable-d-7e424a",
-      "yubikey-validation-server-vulnerabilities-enable-dos-and-rep"
-    ]
-  },
-  {
-    "slug": "w3m-vulnerability-allows-potential-code-execution-4503ddd8",
-    "title": "w3m Vulnerability Allows Potential Code Execution",
-    "summary": "A flaw in w3m’s HTML parser lets attackers supply crafted files that may crash the program or execute code. The issue arises from improper handling of specific HTML elements, enabling unauthenticated remote code execution and denial of service. Ubuntu recommends installing the patched w3m package from the 22.04 LTS repositories and avoiding untrusted HTML files until updated.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9524-1",
-    "publishedAt": "2026-12-03T22:47:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "w3m-vulnerability-allows-potential-code-execution",
-      "article-4503ddd8",
-      "4503ddd8",
-      "w3m-vulnerability-allows-potential-code-execution-7e424e"
-    ]
-  },
-  {
-    "slug": "ubuntu-bootstrap-xss-vulnerabilities-fixed-396a199d",
-    "title": "Ubuntu Bootstrap XSS Vulnerabilities Fixed",
-    "summary": "Bootstrap in Ubuntu 16.04, 18.04, 20.04, and 24.04 LTS fails to sanitize collapse data-parent and tooltip content, enabling attackers to inject malicious scripts. The flaws, CVE-2018-14040 and CVE-2025-1647, allow cross-site scripting that could compromise user sessions or exfiltrate data. Ubuntu has issued security updates; administrators should apply them or upgrade to newer releases to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9523-1",
-    "publishedAt": "2026-12-03T22:47:17.000Z",
-    "cves": [
-      "CVE-2018-14040",
-      "CVE-2025-1647"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-bootstrap-xss-vulnerabilities-fixed",
-      "article-396a199d",
-      "396a199d",
-      "ubuntu-bootstrap-xss-vulnerabilities-fixed-7e4252"
-    ]
-  },
-  {
-    "slug": "tcpdf-vulnerabilities-cause-regex-denial-of-servic-dc76466a",
-    "title": "TCPDF Vulnerabilities Cause Regex Denial of Service",
-    "summary": "Multiple CVE-2024-22640, CVE-2024-22641, and CVE-2024-32489 flaws in TCPDF allow attackers to trigger regular expression denial of service by supplying crafted HTML colors, SVG, or syntax. The vulnerabilities affect Ubuntu 14.04 through 22.04 LTS releases and can exhaust CPU resources, potentially disrupting PDF generation services. Ubuntu advises installing the patched TCPDF package and monitoring resource usage to mitigate the denial-of-service risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9522-1",
-    "publishedAt": "2026-12-03T22:47:05.000Z",
-    "cves": [
-      "CVE-2024-22640",
-      "CVE-2024-22641",
-      "CVE-2024-32489"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "tcpdf-vulnerabilities-cause-regex-denial-of-servic",
-      "article-dc76466a",
-      "dc76466a",
-      "tcpdf-vulnerabilities-cause-regex-denial-of-servic-7e4255",
-      "tcpdf-vulnerabilities-cause-regex-denial-of-service"
-    ]
-  },
-  {
-    "slug": "swauth-logs-expose-swift-authentication-tokens-07ec2a59",
-    "title": "Swauth Logs Expose Swift Authentication Tokens",
-    "summary": "A flaw in OpenStack Swift’s Swauth component logs authentication tokens in request URIs, exposing them to potential reuse. The vulnerability allows an attacker to bypass authentication by extracting a token from the log file, potentially granting unauthorized access to Swift storage. Ubuntu recommends applying the latest Swauth update and configuring logging to exclude sensitive data to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9521-1",
-    "publishedAt": "2026-12-03T22:46:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "swauth-logs-expose-swift-authentication-tokens",
-      "article-07ec2a59",
-      "07ec2a59",
-      "swauth-logs-expose-swift-authentication-tokens-7e4259"
-    ]
-  },
-  {
-    "slug": "oj-json-parser-flaws-enable-code-execution-and-dos-dd7a8a70",
-    "title": "Oj JSON Parser Flaws Enable Code Execution and DoS",
-    "summary": "Oj’s JSON parser mishandles long keys, large indent values, and deep nesting, causing disclosure, DoS, or code execution, as seen in CVE-2026-54500, CVE-2026-54502, and CVE-2026-54592. The flaws affect Ubuntu 22.04, 24.04, and 26.04 LTS, exposing applications to privilege escalation. Apply the Ubuntu patches for the affected releases and audit code that processes untrusted JSON to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9518-1",
-    "publishedAt": "2026-12-03T22:46:40.000Z",
-    "cves": [
-      "CVE-2026-54500",
-      "CVE-2026-54502",
-      "CVE-2026-54592"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "oj-json-parser-flaws-enable-code-execution-and-dos",
-      "article-dd7a8a70",
-      "dd7a8a70",
-      "oj-json-parser-flaws-enable-code-execution-and-dos-7e42b3"
-    ]
-  },
-  {
-    "slug": "orthanc-api-allows-authenticated-arbitrary-file-ov-6f85c7b6",
-    "title": "Orthanc API Allows Authenticated Arbitrary File Overwrite",
-    "summary": "Orthanc’s API incorrectly restricts file operations, letting authenticated users overwrite arbitrary files or execute code, as seen in CVE-2023-33466. A separate HTTP Basic Authentication flaw, CVE-2025-15581, allows privilege escalation to administrative level, risking full system compromise. Ubuntu has issued patches for all affected releases; administrators should apply them promptly and verify file-system integrity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9517-1",
-    "publishedAt": "2026-12-03T22:45:43.000Z",
-    "cves": [
-      "CVE-2023-33466",
-      "CVE-2025-15581"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "orthanc-api-allows-authenticated-arbitrary-file-ov",
-      "article-6f85c7b6",
-      "6f85c7b6",
-      "orthanc-api-allows-authenticated-arbitrary-file-ov-7e42b7",
-      "orthanc-api-allows-authenticated-arbitrary-file-overwrite"
-    ]
-  },
-  {
-    "slug": "chromeos-dev-channel-updated-to-os-16905-5-0-489ad265",
-    "title": "ChromeOS Dev Channel Updated to OS 16905.5.0",
-    "summary": "Google released a Dev channel update for ChromeOS and ChromeOS Flex, upgrading the OS to version 16905.5.0 and the browser to 160.0.8195.11. The update includes bug fixes and performance improvements, but no new security vulnerabilities were disclosed. Users on the Dev channel should install the update promptly and report any regressions through the ChromeOS community channels.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/dev-channel-update-for-chromeos.html",
-    "publishedAt": "2026-12-03T22:44:55.353Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chromeos-dev-channel-updated-to-os-16905-5-0",
-      "article-489ad265",
-      "489ad265",
-      "chromeos-dev-channel-updated-to-os-16905-5-0-3bf6f8"
-    ]
-  },
-  {
-    "slug": "usn-9515-1-json-xs-vulnerability-ffb364aa",
-    "title": "USN-9515-1: JSON-XS vulnerability",
-    "summary": "It was discovered that JSON-XS incorrectly handled parsing certain JSON data. An attacker could possibly use this issue to cause JSON-XS to crash, resulting in a denial of service, or possibly have another unspecified impact.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9515-1",
-    "publishedAt": "2026-12-03T22:43:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9515-1-json-xs-vulnerability",
-      "article-ffb364aa",
-      "ffb364aa",
-      "usn-9515-1-json-xs-vulnerability-7e42bf"
-    ]
-  },
-  {
-    "slug": "sentinelone-offers-pqc-readiness-dashboard-473ef98b",
-    "title": "SentinelOne Offers PQC Readiness Dashboard",
-    "summary": "SentinelOne introduced a Post-Quantum Cryptography (PQC) Readiness dashboard to help customers identify weak encryption in their environments. The dashboard aggregates data from SentinelOne’s hunt queries, highlighting legacy algorithms that are vulnerable to quantum-era attacks. Clients should run the readiness assessment, replace deprecated ciphers, and monitor the dashboard for ongoing compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/",
-    "publishedAt": "2026-12-03T22:38:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sentinelone-offers-pqc-readiness-dashboard",
-      "article-473ef98b",
-      "473ef98b",
-      "sentinelone-offers-pqc-readiness-dashboard-220ed7"
-    ]
-  },
-  {
-    "slug": "usn-9514-1-eventlet-vulnerability-71839103",
-    "title": "USN-9514-1: Eventlet vulnerability",
-    "summary": "It was discovered that Eventlet incorrectly handled certain requests. An attacker could possibly use this issue to bypass front-end security controls, launch targeted attacks against active site users, and poison web caches.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9514-1",
-    "publishedAt": "2026-12-03T22:35:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9514-1-eventlet-vulnerability",
-      "article-71839103",
-      "71839103",
-      "usn-9514-1-eventlet-vulnerability-7e42c2"
-    ]
-  },
-  {
-    "slug": "consumer-devices-found-on-ot-and-healthcare-networ-7d1f9cf3",
-    "title": "Consumer Devices Found on OT and Healthcare Networks",
-    "summary": "A recent study identified tens of thousands of consumer game consoles and smartwatches connected to operational technology and healthcare networks. These devices lack hardened security controls, exposing networks to credential theft, lateral movement, and ransomware deployment, creating new attack vectors for adversaries. Security teams should inventory connected consumer devices, enforce network segmentation, and apply hardening policies to mitigate unauthorized access.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-    "publishedAt": "2026-12-03T22:27:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "consumer-devices-found-on-ot-and-healthcare-networ",
-      "article-7d1f9cf3",
-      "7d1f9cf3",
-      "consumer-devices-found-on-ot-and-healthcare-networ-5deb18",
-      "consumer-devices-found-on-ot-and-healthcare-networks"
-    ]
-  },
-  {
-    "slug": "cve-2026-144226-incorrect-default-permissions-on-l-7df73393",
-    "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
-    "summary": "Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Windows is not affected.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
-    "publishedAt": "2026-12-03T22:14:57.000Z",
-    "cves": [
-      "CVE-2026-144226"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-144226-incorrect-default-permissions-on-l",
-      "article-7df73393",
-      "7df73393",
-      "cve-2026-144226-incorrect-default-permissions-on-l-46d2c3",
-      "cve-2026-144226-incorrect-default-permissions-on-local-data-"
-    ]
-  },
-  {
-    "slug": "fake-meta-ads-manager-apps-steal-facebook-accounts-7159d0f6",
-    "title": "Fake Meta Ads Manager Apps Steal Facebook Accounts",
-    "summary": "Apple removed 19 counterfeit Meta Ads Manager apps from the App Store that masqueraded as legitimate tools to harvest Facebook account credentials. The malicious apps used social engineering and embedded credential-stealing code, allowing attackers to access users' Facebook profiles and linked services. Users should delete suspicious Meta-related apps, review account activity, and enable two-factor authentication to protect against credential compromise.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-    "publishedAt": "2026-12-03T22:14:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-meta-ads-manager-apps-steal-facebook-accounts",
-      "article-7159d0f6",
-      "7159d0f6",
-      "fake-meta-ads-manager-apps-steal-facebook-accounts-587343"
     ]
   }
 ];

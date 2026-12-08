@@ -2,6 +2,141 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-97388",
+    "cveID": "CVE-2026-97388",
+    "slug": "cve-2026-97388",
+    "vendor": "Composer",
+    "product": "sylius/paypal-plugin",
+    "name": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-345",
+    "ransomware": false,
+    "description": "An unauthenticated attacker could leak a store's PayPal OAuth 2.0 access token and use the server as an SSRF proxy. The refund webhook endpoint (POST /paypal-webhook/api/, route sylius_paypal_webhook_refund_order) did not verify that requests actually originated from PayPal.",
+    "requiredAction": "Upgrade sylius/paypal-plugin to version 1.7.9 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97388"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102355",
+    "cveID": "CVE-2026-102355",
+    "slug": "cve-2026-102355",
+    "vendor": "npm",
+    "product": "@phala/dcap-qvl",
+    "name": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.3,
+    "severity": "High",
+    "cwe": "CWE-295",
+    "ransomware": false,
+    "description": "The pure-JavaScript @phala/dcap-qvl verifier does not authenticate the CRLs supplied in DCAP collateral. It decodes each CRL and scans revokedCertificates, but it never verifies the CRL signature, never validates the CRL issuer or uses the pck_crl_issuer_chain the fetcher already returns, and never enforces thisUpdate/nextUpdate. It also fails open on malformed CRLs.",
+    "requiredAction": "Upgrade @phala/dcap-qvl to version 0.5.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102355"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-64673",
+    "cveID": "CVE-2026-64673",
+    "slug": "cve-2026-64673",
+    "vendor": "Go",
+    "product": "terragrunt · gruntwork-io",
+    "name": "Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6,
+    "severity": "Medium",
+    "cwe": "CWE-409",
+    "ransomware": false,
+    "description": "Terragrunt's experimental IaC engine feature downloads an engine archive from the location given by the engine.source value in your Terragrunt configuration and extracts it locally. When that source is a direct URL, Terragrunt unpacks the returned ZIP archive without limiting the size of the extracted files or how many files are written to disk.",
+    "requiredAction": "Upgrade terragrunt · gruntwork-io to version 1.1.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qchr-fph4-5x9f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64673"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-67534",
+    "cveID": "CVE-2026-67534",
+    "slug": "cve-2026-67534",
+    "vendor": "npm",
+    "product": "frontmcp",
+    "name": "frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.4,
+    "severity": "High",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "frontmcp install <source> reads the name and bundle fields from the fetched package's *.manifest.json and uses them to build filesystem paths with no validation. A manifest with \"name\": \"../..\" moves the install directory from ~/.frontmcp/apps/<name> to the user's home directory, and bundle then selects which file inside it gets overwritten with attacker content.",
+    "requiredAction": "Upgrade frontmcp to version 1.5.7 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67534"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-104205",
+    "cveID": "CVE-2026-104205",
+    "slug": "cve-2026-104205",
+    "vendor": "npm",
+    "product": "html-minifier-next",
+    "name": "HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.1,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "JSON script content is minified by round-tripping it through JSON.parse()/JSON.stringify(). JSON.stringify() writes < and / literally, so any \\u003C escaping in the source is lost. Frameworks seem to add that escaping (Nuxt, Next.js, and JSON-LD generators) precisely so that a nested </script> inside the data cannot terminate the container, and such payloads routinely carry user-supplied content.",
+    "requiredAction": "Upgrade html-minifier-next to version 7.5.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-34rq-ghfm-r98r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104205"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-110781",
     "cveID": "CVE-2026-110781",
     "slug": "cve-2026-110781",
@@ -1264,141 +1399,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145367"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145371",
-    "cveID": "CVE-2026-145371",
-    "slug": "cve-2026-145371",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-476",
-    "ransomware": false,
-    "description": "In ambient mode, a DNS or DNS_ROUND_ROBIN ServiceEntry that is enrolled in a waypoint but resolves to no endpoints makes istiod panic with a nil pointer dereference while generating the waypoint's inbound clusters.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261203004151-e22a6713da06 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145371"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145368",
-    "cveID": "CVE-2026-145368",
-    "slug": "cve-2026-145368",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-476",
-    "ransomware": false,
-    "description": "A discovery request with error_detail set (an xDS NACK) for a resource type the stream never subscribed to makes istiod dereference a nil pointer and exit. Both the state-of-the-world and delta ADS paths are affected. The plaintext xDS port 15010 requires no authentication, so any workload that can reach istiod can crash the control plane, and repeating the request keeps it down.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261203004201-f36614deb086 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r567-vfff-9c27"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145368"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145372",
-    "cveID": "CVE-2026-145372",
-    "slug": "cve-2026-145372",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-476",
-    "ransomware": false,
-    "description": "When Kubernetes Gateway API support is disabled (PILOT_ENABLE_GATEWAY_API=false), istiod can be made to panic with a nil pointer dereference through either of two paths: 1. adding the gateway.networking.k8s.io/gateway-name label to an injected workload pod (panic while generating the pod's inbound listeners), or 2.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261203004201-f36614deb086 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145372"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145369",
-    "cveID": "CVE-2026-145369",
-    "slug": "cve-2026-145369",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio Gateway can bypass strict gateway merging via internal annotations",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 6.4,
-    "severity": "Medium",
-    "cwe": "CWE-807",
-    "ransomware": false,
-    "description": "Istio validation rejects the internal annotations internal.istio.io/parent-namespace and internal.istio.io/parents when users set them, but it does not reject internal.istio.io/gateway-semantics and internal.istio.io/service-account-name.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261202224500-02f27003a69d or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-94hp-7c48-x2x3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145369"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145370",
-    "cveID": "CVE-2026-145370",
-    "slug": "cve-2026-145370",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "istiod's JWKS resolver reads remote JWKS and OpenID discovery HTTP responses with no size limit. A principal able to create or update a RequestAuthentication can point jwksUri (or issuer, for OpenID discovery) at an endpoint that returns an arbitrarily large response, causing istiod to buffer the entire body in memory and be OOMKilled.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261202224451-323fcd3afbb9 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145370"
       }
     ],
     "source": "GITHUB"
