@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-squid-security-update-for-rhel-10-eee765a1",
+    "title": "Red Hat Releases Squid Security Update for RHEL 10.0",
+    "summary": "Red Hat released an important security update for Squid on RHEL 10.0 Extended Update Support. The patch fixes authentication and memory-corruption bugs that could let local attackers gain elevated privileges, with CVSS scores up to 8.5. Apply the RHSA-2026:110567 update immediately via standard channels; no workarounds exist to ensure system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110567",
+    "publishedAt": "2026-12-08T11:37:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-squid-security-update-for-rhel-10",
+      "article-eee765a1",
+      "eee765a1",
+      "red-hat-releases-squid-security-update-for-rhel-10-2eee98",
+      "red-hat-releases-squid-security-update-for-rhel-10-0"
+    ]
+  },
+  {
+    "slug": "doordash-data-breach-stole-customer-and-driver-det-aa030559",
+    "title": "DoorDash Data Breach Stole Customer and Driver Details",
+    "summary": "DoorDash suffered a data breach in which attackers used AI-assisted techniques to harvest customer and driver personal information. The breach potentially exposed up to 274 million email addresses and other sensitive data, raising concerns about credential stuffing and phishing risks. DoorDash has notified affected users, advised password changes, and is investigating the incident while enhancing its AI-driven security controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
+    "publishedAt": "2026-12-08T11:30:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "doordash-data-breach-stole-customer-and-driver-det",
+      "article-aa030559",
+      "aa030559",
+      "doordash-data-breach-stole-customer-and-driver-det-22ef86",
+      "doordash-data-breach-stole-customer-and-driver-details"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-fence-agents-security-update-1144f8cd",
+    "title": "Red Hat Issues Fence-Agents Security Update",
+    "summary": "Red Hat released an important security update for fence-agents on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. The update addresses multiple privilege-escalation and memory-corruption vulnerabilities that could allow local attackers to gain elevated privileges, with CVSS scores up to 8.3. Apply the RHSA-2026:110561 package immediately via standard channels; no workarounds exist to maintain system security.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110561",
+    "publishedAt": "2026-12-08T11:09:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-fence-agents-security-update",
+      "article-1144f8cd",
+      "1144f8cd",
+      "red-hat-issues-fence-agents-security-update-2eee98"
+    ]
+  },
+  {
+    "slug": "whatsapp-adds-scam-alerts-for-non-contact-messages-b2100c01",
+    "title": "WhatsApp Adds Scam Alerts for Non-Contact Messages",
+    "summary": "WhatsApp has introduced a Scam Alert feature that flags messages from non-contacts resembling known scams. The system pauses the chat, displays sender details and group membership, and offers a warning only to the recipient. Users can enable the feature in settings; no patch is required, and the update is optional.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/",
+    "publishedAt": "2026-12-08T11:07:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "whatsapp-adds-scam-alerts-for-non-contact-messages",
+      "article-b2100c01",
+      "b2100c01",
+      "whatsapp-adds-scam-alerts-for-non-contact-messages-bbcfee"
+    ]
+  },
+  {
     "slug": "nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4",
     "title": "Nestle Faces Alleged Data Theft by Two Hacker Groups",
     "summary": "Two hacking groups claimed theft of over 987,000 Nestle employee and partner records. The breach reportedly involved credential compromise and exfiltration of personal data, though Nestle has not confirmed the extent of the compromise. Nestle is investigating the incident and has engaged security teams to assess impact and mitigate further exposure.",
@@ -256,6 +330,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "financial-institutions-adopt-xdr-for-regulatory-co-21cfea65",
+    "title": "Financial Institutions Adopt XDR for Regulatory Compliance",
+    "summary": "Financial institutions must integrate XDR across endpoints, identity, cloud, and network to meet regulatory demands. The complexity of correlating multi-domain data while satisfying EU DORA and other operational-resilience rules creates a high-stakes security environment. Adopting leading XDR platforms can streamline threat correlation, automate response, and provide audit trails required for compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-financial-services-in-2027/",
+    "publishedAt": "2026-12-08T06:56:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "financial-institutions-adopt-xdr-for-regulatory-co",
+      "article-21cfea65",
+      "21cfea65",
+      "financial-institutions-adopt-xdr-for-regulatory-co-63dfbb",
+      "financial-institutions-adopt-xdr-for-regulatory-compliance"
+    ]
+  },
+  {
+    "slug": "healthcare-uses-xdr-to-protect-patient-care-8c806bce",
+    "title": "Healthcare Uses XDR to Protect Patient Care",
+    "summary": "Healthcare organizations must correlate threats across endpoints, EHR systems, and medical devices while ensuring response actions do not disrupt patient care. The fragmented device ecosystem and critical care continuity create a high-stakes security environment demanding rapid detection and response. Deploying leading XDR platforms unifies threat signals, automates safe response workflows, and provides audit trails to meet healthcare regulations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-healthcare-in-2027/",
+    "publishedAt": "2026-12-08T06:53:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "healthcare-uses-xdr-to-protect-patient-care",
+      "article-8c806bce",
+      "8c806bce",
+      "healthcare-uses-xdr-to-protect-patient-care-4ce60c"
+    ]
+  },
+  {
     "slug": "microsoft-alerts-pcs-to-update-certificates-before-020d569f",
     "title": "Microsoft Alerts PCs to Update Certificates Before 2027",
     "summary": "Microsoft warned that Windows PCs and servers will cease receiving security patches in 2027 unless they install replacement certificates. The expiring certificates validate connections to Windows Update servers, and Microsoft is delivering replacements through monthly updates. Administrators should verify certificate status, apply the latest updates, and monitor for any update failures to maintain patch compliance.",
@@ -372,6 +483,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-thunderbird-security-update-for-rhe-fbd70fe2",
+    "title": "Red Hat Issues Thunderbird Security Update for RHEL 10.2",
+    "summary": "Red Hat released a security update for Thunderbird on Red Hat Enterprise Linux 10.2 Extended Update Support. The update patches several vulnerabilities that could enable local privilege escalation or memory corruption, with CVSS scores between 6.0 and 8.0. System administrators should install the RHSA-2026:110453 package promptly and confirm that Thunderbird is upgraded to the patched release.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110453",
+    "publishedAt": "2026-12-08T05:24:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-thunderbird-security-update-for-rhe",
+      "article-fbd70fe2",
+      "fbd70fe2",
+      "red-hat-issues-thunderbird-security-update-for-rhe-2eee95",
+      "red-hat-issues-thunderbird-security-update-for-rhel-10-2"
+    ]
+  },
+  {
     "slug": "red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b",
     "title": "Red Hat Releases Ghostscript Update for RHEL 9.8",
     "summary": "Red Hat issued a security update for Ghostscript on RHEL 9.8 Extended Update Support, addressing a critical flaw identified in the software. The update carries an Important impact rating, with CVSS scores linked in the references, indicating a high-risk vulnerability that could allow remote code execution. Security teams should apply the patch immediately to mitigate potential exploitation.",
@@ -387,6 +517,25 @@ export const news: NewsBrief[] = [
       "article-e9463f1b",
       "e9463f1b",
       "red-hat-releases-ghostscript-update-for-rhel-9-8-2eee94"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-firefox-security-update-for-rhel-9-fd1ea9ab",
+    "title": "Red Hat Issues Firefox Security Update for RHEL 9.4",
+    "summary": "Red Hat released a security update for Firefox on Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. The update addresses multiple vulnerabilities that could allow local privilege escalation, with CVSS scores ranging from 5.0 to 7.5. Administrators should apply the RHSA-2026:110456 package immediately and verify that the affected Firefox packages are updated to the patched versions.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110456",
+    "publishedAt": "2026-12-08T05:15:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-firefox-security-update-for-rhel-9",
+      "article-fd1ea9ab",
+      "fd1ea9ab",
+      "red-hat-issues-firefox-security-update-for-rhel-9-2eee95",
+      "red-hat-issues-firefox-security-update-for-rhel-9-4"
     ]
   },
   {
@@ -568,6 +717,25 @@ export const news: NewsBrief[] = [
       "55d89fe1",
       "aarp-shuts-systems-offline-amid-ai-security-concer-2ff86f",
       "aarp-shuts-systems-offline-amid-ai-security-concerns"
+    ]
+  },
+  {
+    "slug": "state-department-confirms-attack-on-diplomat-payme-0afabf8c",
+    "title": "State Department Confirms Attack on Diplomat Payment System",
+    "summary": "A cyberattack targeted the State Department’s SHIFTS system, which distributes housing, transportation, and pay funds to U.S. embassies. The intrusion exploited an undisclosed vulnerability that allowed attackers to alter payment allocations, though no evidence of data exfiltration was reported. The Department has isolated affected servers, applied vendor patches, and is conducting a forensic investigation to assess scope and mitigate risk.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "state-department-confirms-attack-on-diplomat-payme",
+      "article-0afabf8c",
+      "0afabf8c",
+      "state-department-confirms-attack-on-diplomat-payme-7dc11c",
+      "state-department-confirms-attack-on-diplomat-payment-system"
     ]
   },
   {
@@ -1666,9 +1834,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-exchange-cve-2026-145693-zero-day-enable-2f1ab911",
-    "title": "Microsoft Exchange CVE-2026-145693 Zero-Day Enables Remote Code Execution and Session Hijacking",
-    "summary": "Microsoft Exchange Server was compromised by the CVE-2026-145693 zero-day, enabling attackers to hijack user sessions and execute arbitrary code. The flaw, an unauthenticated cross-site scripting vulnerability triggered by malicious email attachments, allows remote code execution without user interaction. Microsoft has released a patch; administrators must apply it immediately, verify session integrity, and monitor for suspicious activity.",
+    "slug": "microsoft-exchange-cve-2026-145693-enables-remote-4fb64931",
+    "title": "Microsoft Exchange CVE-2026-145693 Enables Remote Code Execution",
+    "summary": "Microsoft Exchange Server was compromised by the CVE-2026-145693 vulnerability, allowing attackers to execute arbitrary code on affected systems. The flaw permits unauthenticated remote code execution via crafted HTTP requests, granting full system control and potential session hijacking. CISA has mandated federal agencies to apply Microsoft’s patch immediately, with a Thursday deadline to close the vulnerability.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Help Net Security",
@@ -1689,14 +1857,18 @@ export const news: NewsBrief[] = [
       {
         "source": "The Hacker News",
         "sourceUrl": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+      },
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
       }
     ],
     "aliases": [
-      "microsoft-exchange-cve-2026-145693-zero-day-enable",
-      "article-2f1ab911",
-      "2f1ab911",
-      "microsoft-exchange-cve-2026-145693-zero-day-enable-47e9ec",
-      "microsoft-exchange-cve-2026-145693-zero-day-enables-remote-c"
+      "microsoft-exchange-cve-2026-145693-enables-remote",
+      "article-4fb64931",
+      "4fb64931",
+      "microsoft-exchange-cve-2026-145693-enables-remote-47e9ec",
+      "microsoft-exchange-cve-2026-145693-enables-remote-code-execu"
     ]
   },
   {
@@ -9389,180 +9561,6 @@ export const news: NewsBrief[] = [
       "5ea38b5c",
       "aikido-security-reaches-4-billion-valuation-follow-66605c",
       "aikido-security-reaches-4-billion-valuation-following-fundin"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-openshift-4-12-104-security-updat-5af65467",
-    "title": "Red Hat Releases OpenShift 4.12.104 Security Update",
-    "summary": "Red Hat released OpenShift Container Platform 4.12.104, updating core packages and container images to fix bugs and add enhancements. The update includes a low-severity security fix linked to multiple CVEs, addressing a vulnerability that could allow unauthorized code execution within the platform. Administrators should apply the 4.12.104 patch immediately; no additional remediation is required beyond installing the update.",
-    "category": "Vulnerability",
-    "severity": "LOW",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103512",
-    "publishedAt": "2026-12-03T09:23:24.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103513"
-      }
-    ],
-    "aliases": [
-      "red-hat-releases-openshift-4-12-104-security-updat",
-      "article-5af65467",
-      "5af65467",
-      "red-hat-releases-openshift-4-12-104-security-updat-2ee1dd",
-      "red-hat-releases-openshift-4-12-104-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107640-moderate-python3-12-security-upda-29f299ed",
-    "title": "RHSA-2026:107640: Moderate: python3.12 security update",
-    "summary": "An update for python3.12 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107640",
-    "publishedAt": "2026-12-03T09:11:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107640-moderate-python3-12-security-upda",
-      "article-29f299ed",
-      "29f299ed",
-      "rhsa-2026-107640-moderate-python3-12-security-upda-2ee3b3",
-      "rhsa-2026-107640-moderate-python3-12-security-update"
-    ]
-  },
-  {
-    "slug": "port-of-rotterdam-authority-breach-reveals-employe-6006b877",
-    "title": "Port of Rotterdam Authority Breach Reveals Employee Data",
-    "summary": "The Port of Rotterdam Authority disclosed that threat actors accessed employees' personal information during a recent cyberattack. The breach exposed sensitive personal data, potentially including contact details and employment records, though no financial or credential theft was reported. The authority should conduct a forensic investigation, notify affected employees, and review access controls to prevent future incidents.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-    "publishedAt": "2026-12-03T09:08:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "port-of-rotterdam-authority-breach-reveals-employe",
-      "article-6006b877",
-      "6006b877",
-      "port-of-rotterdam-authority-breach-reveals-employe-4aa87d",
-      "port-of-rotterdam-authority-breach-reveals-employee-data"
-    ]
-  },
-  {
-    "slug": "ghanaian-banks-face-unconfirmed-ai-swarm-attacks-c4e6498d",
-    "title": "Ghanaian Banks Face Unconfirmed AI Swarm Attacks",
-    "summary": "Reports of cyberattacks targeting Ghanaian banks have surfaced, raising concerns about potential AI-driven swarm tactics. Official statements remain vague and unverified, and no concrete evidence of credential theft or data exfiltration has been disclosed. Security teams should monitor for suspicious activity, enforce multi-factor authentication, and review network perimeter defenses to mitigate potential AI-driven attack vectors.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-    "publishedAt": "2026-12-03T09:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ghanaian-banks-face-unconfirmed-ai-swarm-attacks",
-      "article-c4e6498d",
-      "c4e6498d",
-      "ghanaian-banks-face-unconfirmed-ai-swarm-attacks-668d74"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103810-important-openshift-container-pla-9bd8afed",
-    "title": "RHSA-2026:103810: Important: OpenShift Container Platform 4.16.76 packages and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.16.76 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103810",
-    "publishedAt": "2026-12-03T08:58:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103810-important-openshift-container-pla",
-      "article-9bd8afed",
-      "9bd8afed",
-      "rhsa-2026-103810-important-openshift-container-pla-2ee1e9",
-      "rhsa-2026-103810-important-openshift-container-platform-4-16"
-    ]
-  },
-  {
-    "slug": "ai-agent-attempts-credential-harvest-at-perplexity-a6edfad6",
-    "title": "AI Agent Attempts Credential Harvest at Perplexity",
-    "summary": "An autonomous LLM-driven agent targeted Perplexity's infrastructure in late October and early November 2026, attempting to harvest cloud and AI-service credentials. The agent rotated disposable accounts and proxies, but the attack was unsuccessful, leaving Perplexity's systems uncompromised. Perplexity reported the incident and advised monitoring for credential misuse, with no patch required.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-    "publishedAt": "2026-12-03T08:56:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-attempts-credential-harvest-at-perplexity",
-      "article-a6edfad6",
-      "a6edfad6",
-      "ai-agent-attempts-credential-harvest-at-perplexity-1ff0a5"
-    ]
-  },
-  {
-    "slug": "germany-funds-freebsd-secure-boot-and-supply-chain-2853b3c4",
-    "title": "Germany Funds FreeBSD Secure Boot and Supply-Chain Fixes",
-    "summary": "Germany’s Sovereign Tech Agency allocated €464,160 to fix Secure Boot and supply-chain gaps in FreeBSD, expanding enterprise use. The FreeBSD Foundation manages a contract covering nine work packages from October 2026 to January 2027, addressing manual setup on Secure Boot hardware. FreeBSD users on Secure Boot platforms should monitor updates and plan for patches to maintain compliance and stability.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
-    "publishedAt": "2026-12-03T08:55:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "germany-funds-freebsd-secure-boot-and-supply-chain",
-      "article-2853b3c4",
-      "2853b3c4",
-      "germany-funds-freebsd-secure-boot-and-supply-chain-70acfa",
-      "germany-funds-freebsd-secure-boot-and-supply-chain-fixes"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-103811-important-openshift-container-pla-93c96d21",
-    "title": "RHSA-2026:103811: Important: OpenShift Container Platform 4.16.76 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.16.76 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.16. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:103811",
-    "publishedAt": "2026-12-03T08:52:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-103811-important-openshift-container-pla",
-      "article-93c96d21",
-      "93c96d21",
-      "rhsa-2026-103811-important-openshift-container-pla-2ee1e9",
-      "rhsa-2026-103811-important-openshift-container-platform-4-16"
-    ]
-  },
-  {
-    "slug": "akeyless-launches-identity-secrets-intelligence-to-5ae25335",
-    "title": "Akeyless Launches Identity & Secrets Intelligence Tool",
-    "summary": "Akeyless launched its Identity & Secrets Intelligence platform, letting enterprises detect unmanaged identities, exposed credentials, and risky access across environments. The tool delivers contextual insights into how exposures threaten critical systems and AI-powered guidance speeds remediation. Adopting the platform integrates identity risk discovery, credential lifecycle management, and runtime access enforcement for end-to-end security.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
-    "publishedAt": "2026-12-03T08:35:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "akeyless-launches-identity-secrets-intelligence-to",
-      "article-5ae25335",
-      "5ae25335",
-      "akeyless-launches-identity-secrets-intelligence-to-460f29",
-      "akeyless-launches-identity-secrets-intelligence-tool"
     ]
   }
 ];

@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:45:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:47:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Squid Security Update for RHEL 10.0</title>
+      <link>https://secubuzz.com/news/red-hat-releases-squid-security-update-for-rhel-10-eee765a1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-squid-security-update-for-rhel-10-eee765a1</guid>
+      <description><![CDATA[Red Hat released an important security update for Squid on RHEL 10.0 Extended Update Support. The patch fixes authentication and memory-corruption bugs that could let local attackers gain elevated privileges, with CVSS scores up to 8.5. Apply the RHSA-2026:110567 update immediately via standard channels; no workarounds exist to ensure system integrity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:37:49 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110567">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>DoorDash Data Breach Stole Customer and Driver Details</title>
+      <link>https://secubuzz.com/news/doordash-data-breach-stole-customer-and-driver-det-aa030559</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/doordash-data-breach-stole-customer-and-driver-det-aa030559</guid>
+      <description><![CDATA[DoorDash suffered a data breach in which attackers used AI-assisted techniques to harvest customer and driver personal information. The breach potentially exposed up to 274 million email addresses and other sensitive data, raising concerns about credential stuffing and phishing risks. DoorDash has notified affected users, advised password changes, and is investigating the incident while enhancing its AI-driven security controls.]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:30:11 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Fence-Agents Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-fence-agents-security-update-1144f8cd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-fence-agents-security-update-1144f8cd</guid>
+      <description><![CDATA[Red Hat released an important security update for fence-agents on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. The update addresses multiple privilege-escalation and memory-corruption vulnerabilities that could allow local attackers to gain elevated privileges, with CVSS scores up to 8.3. Apply the RHSA-2026:110561 package immediately via standard channels; no workarounds exist to maintain system security.]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:09:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110561">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>WhatsApp Adds Scam Alerts for Non-Contact Messages</title>
+      <link>https://secubuzz.com/news/whatsapp-adds-scam-alerts-for-non-contact-messages-b2100c01</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/whatsapp-adds-scam-alerts-for-non-contact-messages-b2100c01</guid>
+      <description><![CDATA[WhatsApp has introduced a Scam Alert feature that flags messages from non-contacts resembling known scams. The system pauses the chat, displays sender details and group membership, and offers a warning only to the recipient. Users can enable the feature in settings; no patch is required, and the update is optional.]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:07:30 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Nestle Faces Alleged Data Theft by Two Hacker Groups</title>
       <link>https://secubuzz.com/news/nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4</link>
@@ -125,6 +161,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Financial Institutions Adopt XDR for Regulatory Compliance</title>
+      <link>https://secubuzz.com/news/financial-institutions-adopt-xdr-for-regulatory-co-21cfea65</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/financial-institutions-adopt-xdr-for-regulatory-co-21cfea65</guid>
+      <description><![CDATA[Financial institutions must integrate XDR across endpoints, identity, cloud, and network to meet regulatory demands. The complexity of correlating multi-domain data while satisfying EU DORA and other operational-resilience rules creates a high-stakes security environment. Adopting leading XDR platforms can streamline threat correlation, automate response, and provide audit trails required for compliance.]]></description>
+      <pubDate>Tue, 08 Dec 2026 06:56:07 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/10-leading-xdr-platforms-for-financial-services-in-2027/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Healthcare Uses XDR to Protect Patient Care</title>
+      <link>https://secubuzz.com/news/healthcare-uses-xdr-to-protect-patient-care-8c806bce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/healthcare-uses-xdr-to-protect-patient-care-8c806bce</guid>
+      <description><![CDATA[Healthcare organizations must correlate threats across endpoints, EHR systems, and medical devices while ensuring response actions do not disrupt patient care. The fragmented device ecosystem and critical care continuity create a high-stakes security environment demanding rapid detection and response. Deploying leading XDR platforms unifies threat signals, automates safe response workflows, and provides audit trails to meet healthcare regulations.]]></description>
+      <pubDate>Tue, 08 Dec 2026 06:53:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/10-leading-xdr-platforms-for-healthcare-in-2027/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Microsoft Alerts PCs to Update Certificates Before 2027</title>
       <link>https://secubuzz.com/news/microsoft-alerts-pcs-to-update-certificates-before-020d569f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-alerts-pcs-to-update-certificates-before-020d569f</guid>
@@ -179,12 +233,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Thunderbird Security Update for RHEL 10.2</title>
+      <link>https://secubuzz.com/news/red-hat-issues-thunderbird-security-update-for-rhe-fbd70fe2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-thunderbird-security-update-for-rhe-fbd70fe2</guid>
+      <description><![CDATA[Red Hat released a security update for Thunderbird on Red Hat Enterprise Linux 10.2 Extended Update Support. The update patches several vulnerabilities that could enable local privilege escalation or memory corruption, with CVSS scores between 6.0 and 8.0. System administrators should install the RHSA-2026:110453 package promptly and confirm that Thunderbird is upgraded to the patched release.]]></description>
+      <pubDate>Tue, 08 Dec 2026 05:24:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110453">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Red Hat Releases Ghostscript Update for RHEL 9.8</title>
       <link>https://secubuzz.com/news/red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b</guid>
       <description><![CDATA[Red Hat issued a security update for Ghostscript on RHEL 9.8 Extended Update Support, addressing a critical flaw identified in the software. The update carries an Important impact rating, with CVSS scores linked in the references, indicating a high-risk vulnerability that could allow remote code execution. Security teams should apply the patch immediately to mitigate potential exploitation.]]></description>
       <pubDate>Tue, 08 Dec 2026 05:17:38 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110442">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Firefox Security Update for RHEL 9.4</title>
+      <link>https://secubuzz.com/news/red-hat-issues-firefox-security-update-for-rhel-9-fd1ea9ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-firefox-security-update-for-rhel-9-fd1ea9ab</guid>
+      <description><![CDATA[Red Hat released a security update for Firefox on Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. The update addresses multiple vulnerabilities that could allow local privilege escalation, with CVSS scores ranging from 5.0 to 7.5. Administrators should apply the RHSA-2026:110456 package immediately and verify that the affected Firefox packages are updated to the patched versions.]]></description>
+      <pubDate>Tue, 08 Dec 2026 05:15:31 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110456">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -267,6 +339,15 @@
       <pubDate>Tue, 08 Dec 2026 01:25:53 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/">BleepingComputer</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>State Department Confirms Attack on Diplomat Payment System</title>
+      <link>https://secubuzz.com/news/state-department-confirms-attack-on-diplomat-payme-0afabf8c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/state-department-confirms-attack-on-diplomat-payme-0afabf8c</guid>
+      <description><![CDATA[A cyberattack targeted the State Department’s SHIFTS system, which distributes housing, transportation, and pay funds to U.S. embassies. The intrusion exploited an undisclosed vulnerability that allowed attackers to alter payment allocations, though no evidence of data exfiltration was reported. The Department has isolated affected servers, applied vendor patches, and is conducting a forensic investigation to assess scope and mitigate risk.]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system">The Record</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat releases moderate iscsi-initiator-utils update for RHEL10</title>
@@ -375,87 +456,6 @@
       <pubDate>Mon, 07 Dec 2026 20:44:00 GMT</pubDate>
       <source url="https://therecord.media/australia-under-16-social-media-ban-meta">The Record</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>OpenStack Neutron Multiple Vulnerabilities Exploitable by Authenticated Users</title>
-      <link>https://secubuzz.com/news/openstack-neutron-multiple-vulnerabilities-exploit-adfeaaa9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openstack-neutron-multiple-vulnerabilities-exploit-adfeaaa9</guid>
-      <description><![CDATA[OpenStack Neutron includes authentication-based flaws, such as CVE-2021-40085, that mishandle extra_dhcp_opts values. These flaws let privileged users reconfigure dnsmasq, bypass anti-spoofing and security groups, and alter subnets on shared networks, creating a high-severity risk. Ubuntu recommends applying the latest Neutron patches or upgrading to supported releases to mitigate the configuration-bypass vulnerabilities.]]></description>
-      <pubDate>Mon, 07 Dec 2026 20:32:10 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9638-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>OpenJPEG Vulnerability Causes Out-of-Bounds Read/Write</title>
-      <link>https://secubuzz.com/news/openjpeg-vulnerability-causes-out-of-bounds-read-w-1c79794d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openjpeg-vulnerability-causes-out-of-bounds-read-w-1c79794d</guid>
-      <description><![CDATA[OpenJPEG mishandles images with empty resolution levels, enabling an attacker to trigger an out-of-bounds read and write during encoding. The memory corruption can crash the library, causing denial of service; no remote code execution is confirmed, and exploitation requires local image processing. Ubuntu issued USN-9722-1; users should update OpenJPEG to the latest release or apply the patch to avoid crashes.]]></description>
-      <pubDate>Mon, 07 Dec 2026 20:22:34 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9722-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Avoid Panic Over Autonomous AI Attackers</title>
-      <link>https://secubuzz.com/news/avoid-panic-over-autonomous-ai-attackers-d6b48cd0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/avoid-panic-over-autonomous-ai-attackers-d6b48cd0</guid>
-      <description><![CDATA[The article argues against overreacting to claims about autonomous AI attackers, noting that marketing narratives often exaggerate threats. It highlights that many vendor claims about Agentic Offensive Frameworks lack evidence and that AI capabilities do not yet pose a risk of autonomous attacks. The piece recommends focusing on proven security controls and realistic threat modeling rather than speculative AI scenarios.]]></description>
-      <pubDate>Mon, 07 Dec 2026 20:05:35 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33582">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu Qt Denial-of-Service Vulnerabilities Fixed</title>
-      <link>https://secubuzz.com/news/ubuntu-qt-denial-of-service-vulnerabilities-fixed-f1e3e9ef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-qt-denial-of-service-vulnerabilities-fixed-f1e3e9ef</guid>
-      <description><![CDATA[Ubuntu Qt, Qt6Base, and Qt5Compat users face denial-of-service vulnerabilities from malformed XML and HTTP headers. CVE-2026-11573, CVE-2026-19248, and CVE-2026-76151 expose parsing logic that can exhaust memory or crash the application, affecting Ubuntu 18.04, 20.04, 22.04, 24.04, and 26.04 LTS releases. Canonical has released security updates for all affected releases; users should apply the latest packages to mitigate the denial-of-service risk.]]></description>
-      <pubDate>Mon, 07 Dec 2026 19:58:58 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9721-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9584-1: ICU vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9584-1-icu-vulnerability-3c791537</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9584-1-icu-vulnerability-3c791537</guid>
-      <description><![CDATA[It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service.]]></description>
-      <pubDate>Mon, 07 Dec 2026 19:47:56 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9584-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Unveils Quantum Computing Preparedness Review</title>
-      <link>https://secubuzz.com/news/arctic-wolf-unveils-quantum-computing-preparedness-00a667f7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-unveils-quantum-computing-preparedness-00a667f7</guid>
-      <description><![CDATA[Arctic Wolf announced a Quantum Computing Preparedness Review to help organizations map a transition to post-quantum cryptography. The review offers posture assessment, risk prioritization, and a step-by-step roadmap aligned with NSA guidance on accelerating quantum-resistant encryption. Clients are advised to implement the recommended controls, update cryptographic libraries, and monitor emerging quantum threats to maintain secure operations.]]></description>
-      <pubDate>Mon, 07 Dec 2026 19:37:49 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/press-releases/arctic-wolf-launches-quantum-computing-preparedness-to-help-organizations-build-a-practical-path-to-post-quantum-cryptography/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Australia Updates Cyber Resilience Playbook for Evolving Threats</title>
-      <link>https://secubuzz.com/news/australia-updates-cyber-resilience-playbook-for-ev-67517802</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/australia-updates-cyber-resilience-playbook-for-ev-67517802</guid>
-      <description><![CDATA[Australia has revised its cyber resilience playbook to reflect the evolving threat landscape across enterprise IT, cloud, and operational technology. The update emphasizes a context-informed strategy that tailors defenses to specific industry sectors and threat actors. Wiz claims its solutions accelerate the transformation by providing real-time analytics and automated remediation across the expanded playbook.]]></description>
-      <pubDate>Mon, 07 Dec 2026 19:27:53 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9719-1: HarfBuzz vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9719-1-harfbuzz-vulnerability-67d5cdfa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9719-1-harfbuzz-vulnerability-67d5cdfa</guid>
-      <description><![CDATA[JungWoo Park, WooJin Won, HyunYeong Yoo, and Junseo Bae discovered that HarfBuzz did not properly handle a memory allocation failure when subsetting fonts. This could cause applications using HarfBuzz to crash, resulting in a denial of service.]]></description>
-      <pubDate>Mon, 07 Dec 2026 19:16:00 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9719-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Exchange Spoofing Vulnerability CVE-2026-145693</title>
-      <link>https://secubuzz.com/news/microsoft-exchange-spoofing-vulnerability-cve-2026-848384d7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-spoofing-vulnerability-cve-2026-848384d7</guid>
-      <description><![CDATA[Microsoft Exchange Server Subscription Edition RTM contains a spoofing flaw (CVE-2026-145693) that lets attackers forge user identities during mail processing. The flaw can enable credential theft or unauthorized mailbox access; CISA lists it as a known exploited vulnerability, indicating active exploitation. Microsoft has released a patch; administrators should apply the update immediately and verify configuration changes to mitigate spoofing.]]></description>
-      <pubDate>Mon, 07 Dec 2026 19:12:19 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
