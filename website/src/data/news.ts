@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "teamviewer-vulnerability-affects-multiple-platform-43b760c2",
+    "title": "TeamViewer Vulnerability Affects Multiple Platforms Before 15.84.7",
+    "summary": "TeamViewer disclosed a vulnerability in client and host products before 15.84.7 on Windows, Linux, macOS, Android, iOS, and ARM. The flaw allows remote code execution through malformed input in remote sessions, scoring CVSS 8.2, and is documented but not yet exploited. TeamViewer recommends upgrading to 15.84.7 or later, applying the patch, and disabling remote control temporarily.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237",
+    "publishedAt": "2026-12-08T14:21:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "teamviewer-vulnerability-affects-multiple-platform",
+      "article-43b760c2",
+      "43b760c2",
+      "teamviewer-vulnerability-affects-multiple-platform-64a44b",
+      "teamviewer-vulnerability-affects-multiple-platforms-before-1"
+    ]
+  },
+  {
+    "slug": "paris-clinic-canceled-150-surgeries-after-suspecte-0ad9c847",
+    "title": "Paris Clinic Canceled 150 Surgeries After Suspected Ransomware",
+    "summary": "A suspected ransomware attack targeted Clinique Bizet in Paris, forcing the cancellation of nearly 150 scheduled surgeries. The cryptolocker payload encrypted patient records and operational files, with no confirmed data exfiltration. Clinic administrators are advised to isolate affected systems, apply the vendor’s ransomware mitigation guidelines, and coordinate with law enforcement for incident response.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+    "publishedAt": "2026-12-08T14:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "paris-clinic-canceled-150-surgeries-after-suspecte",
+      "article-0ad9c847",
+      "0ad9c847",
+      "paris-clinic-canceled-150-surgeries-after-suspecte-74bd68",
+      "paris-clinic-canceled-150-surgeries-after-suspected-ransomwa"
+    ]
+  },
+  {
+    "slug": "fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24",
+    "title": "Fortra Revokes Cobalt Strike Licenses After Incident",
+    "summary": "Fortra revoked all Cobalt Strike licenses after an AI-driven security incident, impacting current license holders. The incident stemmed from unauthorized use of Fortra’s download server, prompting a new Cobalt Strike build that rejects old keys. Fortra has taken the server offline, issued new license keys, and released the updated build; users must install the new keys and upgrade.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
+    "publishedAt": "2026-12-08T13:58:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortra-revokes-cobalt-strike-licenses-after-incide",
+      "article-4c3d2e24",
+      "4c3d2e24",
+      "fortra-revokes-cobalt-strike-licenses-after-incide-944acd",
+      "fortra-revokes-cobalt-strike-licenses-after-incident"
+    ]
+  },
+  {
     "slug": "legion-security-launches-ai-driven-security-workfo-b8bd5605",
     "title": "Legion Security Launches AI-Driven Security Workforce",
     "summary": "Legion Security announced the Legion Agentic Security Workforce, an AI-driven system automating security processes across an organization. The agents integrate with tools and signals, using shared knowledge to conduct investigation, response, extending coverage from alert triage to exposure management. Deploying the workforce connects agents to the enterprise security stack, after which continuous learning improves accuracy and reduces manual effort.",
@@ -81,25 +138,6 @@ export const news: NewsBrief[] = [
       "article-f1f6e535",
       "f1f6e535",
       "uk-sets-date-for-under-16-social-media-ban-586c62"
-    ]
-  },
-  {
-    "slug": "fortra-revokes-cobalt-strike-licenses-after-incide-807c4887",
-    "title": "Fortra Revokes Cobalt Strike Licenses After Incident",
-    "summary": "Fortra revoked all existing Cobalt Strike license keys and is reissuing them after a security incident that surfaced last week. The company disabled its Cobalt Strike download server on November 30, 2026, after detecting an AI-driven event and anomalous activity. Users should verify license status, apply vendor updates, and monitor for further anomalies to maintain security.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
-    "publishedAt": "2026-12-08T12:29:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortra-revokes-cobalt-strike-licenses-after-incide",
-      "article-807c4887",
-      "807c4887",
-      "fortra-revokes-cobalt-strike-licenses-after-incide-36beee",
-      "fortra-revokes-cobalt-strike-licenses-after-incident"
     ]
   },
   {
@@ -510,6 +548,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-gstreamer1-plugins-base-security-up-5e4f0b21",
+    "title": "Red Hat Issues gstreamer1-plugins-base Security Update",
+    "summary": "Red Hat released an important security update for gstreamer1-plugins-base on RHEL 10.2 EUS, addressing multiple vulnerabilities. The advisory cites CVSS base scores for each flaw, indicating moderate to high severity, but no active exploitation has been reported. Red Hat recommends applying the update immediately and reviewing affected systems for any residual configuration issues.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110459",
+    "publishedAt": "2026-12-08T08:55:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gstreamer1-plugins-base-security-up",
+      "article-5e4f0b21",
+      "5e4f0b21",
+      "red-hat-issues-gstreamer1-plugins-base-security-up-2eee95",
+      "red-hat-issues-gstreamer1-plugins-base-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-issues-firefox-security-update-f167a7c2",
     "title": "Red Hat Issues Firefox Security Update",
     "summary": "Red Hat released a security update for Firefox on RHEL 8.4 AMCS and EUS LLA platforms. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via referenced CVE links, indicating potential exploitation risk. Users should apply the update immediately through standard RHEL package channels to mitigate the identified weaknesses.",
@@ -525,6 +582,24 @@ export const news: NewsBrief[] = [
       "article-f167a7c2",
       "f167a7c2",
       "red-hat-issues-firefox-security-update-2eee95"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-thunderbird-security-update-f72efc57",
+    "title": "Red Hat Releases Thunderbird Security Update",
+    "summary": "Red Hat issued an important security update for Thunderbird on RHEL 10.0 EUS, fixing several identified vulnerabilities. The advisory references CVSS base scores that range from moderate to high, yet no active exploitation has been observed. Users should apply the patch promptly and verify that their email clients are correctly configured to prevent potential compromise.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110454",
+    "publishedAt": "2026-12-08T08:52:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-thunderbird-security-update",
+      "article-f72efc57",
+      "f72efc57",
+      "red-hat-releases-thunderbird-security-update-2eee95"
     ]
   },
   {
@@ -697,6 +772,43 @@ export const news: NewsBrief[] = [
       "668c62b9",
       "ai-vulnerability-discovery-runs-inside-the-windows-baee38",
       "ai-vulnerability-discovery-runs-inside-the-windows-build-pip"
+    ]
+  },
+  {
+    "slug": "thunderbird-security-update-for-rhel-8-6-ams-and-e-ed36539d",
+    "title": "Thunderbird Security Update for RHEL 8.6 AMS and EUS",
+    "summary": "Red Hat released a security update for Thunderbird on RHEL 8.6 AMS and EUS LLAO, fixing local privilege escalation flaws. Each flaw carries a CVSS base score, with the highest indicating high severity, yet no active exploitation has been reported. Apply the update via the RHEL package manager to ensure Thunderbird runs the patched version.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110473",
+    "publishedAt": "2026-12-08T07:16:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "thunderbird-security-update-for-rhel-8-6-ams-and-e",
+      "article-ed36539d",
+      "ed36539d",
+      "thunderbird-security-update-for-rhel-8-6-ams-and-e-2eee95",
+      "thunderbird-security-update-for-rhel-8-6-ams-and-eus"
+    ]
+  },
+  {
+    "slug": "flatpak-security-update-for-rhel-10-0-eus-c40f7b36",
+    "title": "Flatpak Security Update for RHEL 10.0 EUS",
+    "summary": "Red Hat released a security update for flatpak on RHEL 10.0 EUS, fixing vulnerabilities that could enable local privilege escalation or denial of service. Each flaw carries a CVSS base score, with the highest indicating high severity, though no active exploitation has been reported. Apply the update via the standard RHEL repositories to ensure flatpak runs the patched version.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110479",
+    "publishedAt": "2026-12-08T07:10:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "flatpak-security-update-for-rhel-10-0-eus",
+      "article-c40f7b36",
+      "c40f7b36",
+      "flatpak-security-update-for-rhel-10-0-eus-2eee95"
     ]
   },
   {
@@ -9452,144 +9564,6 @@ export const news: NewsBrief[] = [
       "bd39f304",
       "nsa-urges-immediate-shift-to-post-quantum-cryptogr-dc6495",
       "nsa-urges-immediate-shift-to-post-quantum-cryptography"
-    ]
-  },
-  {
-    "slug": "character-ai-bankruptcy-sale-may-transfer-adult-ch-2220ea9a",
-    "title": "Character.AI Bankruptcy Sale May Transfer Adult Chat Histories",
-    "summary": "If the court approves Character.AI’s bankruptcy sale, adult chat histories could transfer to the new owner. The transfer would involve private user conversations, raising privacy concerns for individuals who used the platform. Affected users should monitor data-breach notifications and consider changing passwords or disabling chat features until the sale outcome is finalized.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
-    "publishedAt": "2026-12-03T12:25:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "character-ai-bankruptcy-sale-may-transfer-adult-ch",
-      "article-2220ea9a",
-      "2220ea9a",
-      "character-ai-bankruptcy-sale-may-transfer-adult-ch-5c4901",
-      "character-ai-bankruptcy-sale-may-transfer-adult-chat-histori"
-    ]
-  },
-  {
-    "slug": "airbus-prefers-cso-over-ciso-says-pascal-andrei-4b8f962e",
-    "title": "Airbus Prefers CSO Over CISO, Says Pascal Andrei",
-    "summary": "Pascal Andrei, Airbus’ chief security officer, said the company’s evolving threat landscape led to replacing the traditional CISO role with a broader CSO position. The CSO model aligns security strategy with business objectives, addressing cyber risks alongside operational and supply-chain challenges. Security teams should assess if a CSO structure better matches their risk appetite and strategic goals.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-    "publishedAt": "2026-12-03T12:23:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "airbus-prefers-cso-over-ciso-says-pascal-andrei",
-      "article-4b8f962e",
-      "4b8f962e",
-      "airbus-prefers-cso-over-ciso-says-pascal-andrei-5547e2"
-    ]
-  },
-  {
-    "slug": "django4shell-rce-vulnerability-exposed-cd379d3d",
-    "title": "Django4Shell RCE Vulnerability Exposed",
-    "summary": "A flaw in Django 4.2, identified as CVE-2026-124827, permits remote code execution via crafted HTTP requests. The vulnerability stems from improper validation of template rendering parameters, allowing attackers to inject arbitrary code; a public PoC confirms exploitation. Django has released an immediate patch; administrators should apply the update or deploy the workaround to block exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-    "publishedAt": "2026-12-03T12:13:50.000Z",
-    "cves": [
-      "CVE-2026-124827"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "django4shell-rce-vulnerability-exposed",
-      "article-cd379d3d",
-      "cd379d3d",
-      "django4shell-rce-vulnerability-exposed-3aed62"
-    ]
-  },
-  {
-    "slug": "cloudflare-targets-full-post-quantum-deployment-by-3f7010cb",
-    "title": "Cloudflare Targets Full Post-Quantum Deployment by 2027",
-    "summary": "Cloudflare announced it will complete its transition to post-quantum cryptography by 2027, accelerating the timeline from the previously planned 2029. The shift follows AI-accelerated research that has shortened the development cycle for quantum-resistant algorithms, prompting the earlier deadline. Cloudflare recommends customers upgrade to the latest TLS 1.3 configuration and monitor for any compatibility issues during the transition.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/",
-    "publishedAt": "2026-12-03T12:13:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-targets-full-post-quantum-deployment-by",
-      "article-3f7010cb",
-      "3f7010cb",
-      "cloudflare-targets-full-post-quantum-deployment-by-c2ba34",
-      "cloudflare-targets-full-post-quantum-deployment-by-2027"
-    ]
-  },
-  {
-    "slug": "imagemagick-vulnerabilities-cause-denial-of-servic-6100bb9a",
-    "title": "ImageMagick Vulnerabilities Cause Denial of Service",
-    "summary": "ImageMagick 7.1.0-23 on Ubuntu 14.04 and 16.04 contains CVEs that let attackers crash the program with malformed images. The bugs stem from improper memory handling during image decoding and morphology, causing buffer overflows or undefined behavior; no remote code execution is confirmed. Ubuntu has released patches; users should upgrade ImageMagick or apply the vendor’s workaround to prevent crashes.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9469-1",
-    "publishedAt": "2026-12-03T12:11:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "imagemagick-vulnerabilities-cause-denial-of-servic",
-      "article-6100bb9a",
-      "6100bb9a",
-      "imagemagick-vulnerabilities-cause-denial-of-servic-7e4e81",
-      "imagemagick-vulnerabilities-cause-denial-of-service"
-    ]
-  },
-  {
-    "slug": "vtk-gltf-handling-vulnerabilities-enable-arbitrary-c57077ae",
-    "title": "VTK GLTF Handling Vulnerabilities Enable Arbitrary Code Execution",
-    "summary": "VTK incorrectly processes GLTF files, creating buffer overflow and use-after-free conditions that could allow attackers to crash the application or execute arbitrary code. The vulnerabilities are identified as CVE-2025-57106, CVE-2025-57107, CVE-2025-57108, and CVE-2025-57109, with no public exploit evidence reported yet. Users should upgrade to the latest VTK release that patches these CVEs; no workaround is documented.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9470-1",
-    "publishedAt": "2026-12-03T12:09:33.000Z",
-    "cves": [
-      "CVE-2025-57106",
-      "CVE-2025-57107",
-      "CVE-2025-57108",
-      "CVE-2025-57109"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vtk-gltf-handling-vulnerabilities-enable-arbitrary",
-      "article-c57077ae",
-      "c57077ae",
-      "vtk-gltf-handling-vulnerabilities-enable-arbitrary-7e4e2f",
-      "vtk-gltf-handling-vulnerabilities-enable-arbitrary-code-exec"
-    ]
-  },
-  {
-    "slug": "uk-government-discloses-secret-technical-capabilit-94b1e508",
-    "title": "UK Government Discloses Secret Technical Capability Notice to Apple",
-    "summary": "The UK Investigatory Powers Tribunal ruled that the government must disclose secret orders issued to Apple under the Investigatory Powers Act 2016. The statutory Technical Capability Notice under Section 253 mandates technology providers to modify platform services to facilitate legal interception capabilities. Security administrators and privacy officers should review statutory compliance obligations governing technology services operating within the UK jurisdiction.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-    "publishedAt": "2026-12-03T12:07:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-government-discloses-secret-technical-capabilit",
-      "article-94b1e508",
-      "94b1e508",
-      "uk-government-discloses-secret-technical-capabilit-75c20b",
-      "uk-government-discloses-secret-technical-capability-notice-t"
     ]
   }
 ];
