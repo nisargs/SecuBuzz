@@ -11,6 +11,123 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-gvisor-tap-vsock-security-update-03340d12",
+    "title": "Red Hat Issues gvisor-tap-vsock Security Update",
+    "summary": "Red Hat released an important security update for the gvisor-tap-vsock component in RHEL 9.4 Update Services for SAP Solutions. The update addresses vulnerabilities with a CVSS base score that can enable remote code execution or privilege escalation, as detailed in the linked CVE references. Security teams should apply the update immediately and review the CVE references for detailed remediation guidance.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110848",
+    "publishedAt": "2026-12-08T23:21:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gvisor-tap-vsock-security-update",
+      "article-03340d12",
+      "03340d12",
+      "red-hat-issues-gvisor-tap-vsock-security-update-2eeea3"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gvisor-tap-vsock-update-for-rhel-9-8a124623",
+    "title": "Red Hat Issues gvisor-tap-vsock Update for RHEL 9.8",
+    "summary": "Red Hat released an important security update for the gvisor-tap-vsock component in RHEL 9.8 Extended Update Support. The update mitigates vulnerabilities with a CVSS base score that could allow remote code execution or privilege escalation, as outlined in the CVE references. Apply the update promptly and consult the CVE links for detailed remediation steps.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110842",
+    "publishedAt": "2026-12-08T23:20:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gvisor-tap-vsock-update-for-rhel-9",
+      "article-8a124623",
+      "8a124623",
+      "red-hat-issues-gvisor-tap-vsock-update-for-rhel-9-2eeea3",
+      "red-hat-issues-gvisor-tap-vsock-update-for-rhel-9-8"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110841-important-gvisor-tap-vsock-securi-095b5d36",
+    "title": "RHSA-2026:110841: Important: gvisor-tap-vsock security update",
+    "summary": "An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110841",
+    "publishedAt": "2026-12-08T23:10:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110841-important-gvisor-tap-vsock-securi",
+      "article-095b5d36",
+      "095b5d36",
+      "rhsa-2026-110841-important-gvisor-tap-vsock-securi-2eeea3",
+      "rhsa-2026-110841-important-gvisor-tap-vsock-security-update"
+    ]
+  },
+  {
+    "slug": "microsoft-issues-december-patch-tuesday-update-fix-32840a3b",
+    "title": "Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws",
+    "summary": "Microsoft released its December Patch Tuesday update addressing over 1,300 security flaws across its product suite. The release fixes critical zero-day vulnerabilities allowing unauthenticated remote code execution and a severe .NET flaw named NemesIIS. Security administrators must deploy these patches immediately to mitigate active exploitation risks and protect enterprise assets.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+    "publishedAt": "2026-12-08T22:35:06.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "CrowdStrike",
+        "sourceUrl": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/"
+      }
+    ],
+    "aliases": [
+      "microsoft-issues-december-patch-tuesday-update-fix",
+      "article-32840a3b",
+      "32840a3b",
+      "microsoft-issues-december-patch-tuesday-update-fix-5e0bb8",
+      "microsoft-issues-december-patch-tuesday-update-fixing-1-300-"
+    ]
+  },
+  {
+    "slug": "llm-assisted-attackers-steal-auth-secrets-from-ape-2154ef33",
+    "title": "LLM-Assisted Attackers Steal Auth Secrets from Apereo CAS",
+    "summary": "An attacker employing a large-language-model-assisted framework compromised three organizations using the open-source Apereo Central Authentication Service (CAS) single sign-on solution. The breach involved exfiltration of authentication secrets, enabling unauthorized access to protected resources, and was facilitated by automated credential-guessing and phishing techniques. Security teams should enforce multi-factor authentication, rotate secrets, and monitor for anomalous credential usage to mitigate similar attacks.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "publishedAt": "2026-12-08T22:26:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "llm-assisted-attackers-steal-auth-secrets-from-ape",
+      "article-2154ef33",
+      "2154ef33",
+      "llm-assisted-attackers-steal-auth-secrets-from-ape-59e985",
+      "llm-assisted-attackers-steal-auth-secrets-from-apereo-cas"
+    ]
+  },
+  {
+    "slug": "microsoft-patch-tuesday-december-2026-tue-dec-8th-7e482ab6",
+    "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+    "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33588",
+    "publishedAt": "2026-12-08T22:19:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patch-tuesday-december-2026-tue-dec-8th",
+      "article-7e482ab6",
+      "7e482ab6",
+      "microsoft-patch-tuesday-december-2026-tue-dec-8th-57dd82"
+    ]
+  },
+  {
     "slug": "microsoft-releases-december-2026-patch-tuesday-133-28f5d8f4",
     "title": "Microsoft Releases December 2026 Patch Tuesday, 1330 Vulnerabilities",
     "summary": "Microsoft released its December 2026 Patch Tuesday, addressing 1330 vulnerabilities across multiple products, including 108 rated critical. Two vulnerabilities were confirmed exploited in the wild, indicating active exploitation of at least one critical flaw. Microsoft has issued patches for all affected products; security teams should apply updates immediately to mitigate risk.",
@@ -49,6 +166,25 @@ export const news: NewsBrief[] = [
       "5df70d90",
       "ubuntu-14-04-glib-vulnerabilities-allow-remote-cod-7e24d1",
       "ubuntu-14-04-glib-vulnerabilities-allow-remote-code-executio"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110760-important-wpa-supplicant-security-6bb27968",
+    "title": "RHSA-2026:110760: Important: wpa_supplicant security update",
+    "summary": "An update for wpa_supplicant is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110760",
+    "publishedAt": "2026-12-08T21:22:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110760-important-wpa-supplicant-security",
+      "article-6bb27968",
+      "6bb27968",
+      "rhsa-2026-110760-important-wpa-supplicant-security-2eeea0",
+      "rhsa-2026-110760-important-wpa-supplicant-security-update"
     ]
   },
   {
@@ -164,6 +300,68 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9737-1-drupal-vulnerabilities-85786c2e",
+    "title": "USN-9737-1: Drupal vulnerabilities",
+    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2014-2983) It was discovered that the multisite feature in Drupal incorrectly handled certain HTTP Host headers. A remote attacker could possibly use this issue to cause Drupal to consume excessive resources, leading to a denial of service. A remote attacker could possibly use this issue to cause Drupal to consume excessive resources, leading to a denial of service.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9737-1",
+    "publishedAt": "2026-12-08T20:36:05.000Z",
+    "cves": [
+      "CVE-2014-2983",
+      "CVE-2014-5019",
+      "CVE-2014-5020",
+      "CVE-2014-5021",
+      "CVE-2014-5022",
+      "CVE-2014-5265",
+      "CVE-2014-5266",
+      "CVE-2014-5267",
+      "CVE-2014-9015",
+      "CVE-2014-9016",
+      "CVE-2015-3231",
+      "CVE-2015-3232",
+      "CVE-2015-3233",
+      "CVE-2015-7943",
+      "CVE-2015-3234",
+      "CVE-2015-6658",
+      "CVE-2015-6659",
+      "CVE-2015-6660",
+      "CVE-2015-6661",
+      "CVE-2015-6665",
+      "CVE-2016-3162",
+      "CVE-2016-3163",
+      "CVE-2016-3164",
+      "CVE-2016-3168",
+      "CVE-2016-3169",
+      "CVE-2016-3170",
+      "CVE-2016-6211",
+      "CVE-2016-9449",
+      "CVE-2016-9451",
+      "CVE-2017-6922",
+      "CVE-2017-6927",
+      "CVE-2017-6928",
+      "CVE-2017-6929",
+      "CVE-2017-6932",
+      "CVE-2019-6339",
+      "CVE-2019-6341",
+      "CVE-2019-11358",
+      "CVE-2020-13662",
+      "CVE-2020-13663",
+      "CVE-2020-13666",
+      "CVE-2020-13672",
+      "CVE-2021-32610",
+      "CVE-2022-25271"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9737-1-drupal-vulnerabilities",
+      "article-85786c2e",
+      "85786c2e",
+      "usn-9737-1-drupal-vulnerabilities-7e259f"
+    ]
+  },
+  {
     "slug": "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-fada3c1d",
     "title": "AWS CDK Bootstrap Bucket Ownership Vulnerability CVE-2026-146623",
     "summary": "AWS disclosed CVE-2026-146623, a flaw in Aspire.Hosting.AWS .NET that lets unauthenticated actors access the CDK bootstrap S3 bucket during provisioning. The flaw allows reading of Lambda deployment packages and nested CloudFormation templates, and replacing Lambda code, which could enable arbitrary code execution. AWS recommends upgrading to Aspire.Hosting.AWS 13.7.4+ and tightening S3 bucket permissions.",
@@ -182,6 +380,78 @@ export const news: NewsBrief[] = [
       "fada3c1d",
       "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-214825",
       "aws-cdk-bootstrap-bucket-ownership-vulnerability-cve-2026-14"
+    ]
+  },
+  {
+    "slug": "usn-9744-1-prosody-vulnerabilities-0dd30258",
+    "title": "USN-9744-1: Prosody vulnerabilities",
+    "summary": "After this update, only local users can use the proxy65 component by default, unless the proxy65_open_access or proxy65_acl option is set. (CVE-2021-32917) Travis Burtrum discovered that the default settings of Prosody did not sufficiently limit the resources used by remote connections. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2021-32919) Kim Alvefur discovered that Prosody did not limit TLS renegotiation requests.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9744-1",
+    "publishedAt": "2026-12-08T20:09:00.000Z",
+    "cves": [
+      "CVE-2021-32917",
+      "CVE-2021-32919",
+      "CVE-2017-18265",
+      "CVE-2018-10847",
+      "CVE-2021-32918",
+      "CVE-2021-32920",
+      "CVE-2021-32921",
+      "CVE-2022-0217",
+      "CVE-2026-43504",
+      "CVE-2026-43505",
+      "CVE-2026-43506",
+      "CVE-2026-43507"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9744-1-prosody-vulnerabilities",
+      "article-0dd30258",
+      "0dd30258",
+      "usn-9744-1-prosody-vulnerabilities-7e2536"
+    ]
+  },
+  {
+    "slug": "usn-9740-1-gstreamer-bad-plugins-vulnerabilities-cbb670a1",
+    "title": "USN-9740-1: GStreamer Bad Plugins vulnerabilities",
+    "summary": "This issue was previously fixed for Ubuntu 16.04 LTS and Ubuntu 18.04 LTS in USN-8205-1, but that fix could cause GStreamer Bad Plugins to crash when handling certain invalid MXF files. (CVE-2023-40474) Michael Randrianantenaina discovered that the MXF demuxer in GStreamer Bad Plugins incorrectly handled certain AES3 audio data, which could lead to an integer overflow.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9740-1",
+    "publishedAt": "2026-12-08T20:07:35.000Z",
+    "cves": [
+      "CVE-2023-40474",
+      "CVE-2016-9809",
+      "CVE-2016-9812",
+      "CVE-2016-9813",
+      "CVE-2017-5843",
+      "CVE-2017-5848",
+      "CVE-2021-3185",
+      "CVE-2023-37329",
+      "CVE-2023-40475",
+      "CVE-2023-44446",
+      "CVE-2026-2923",
+      "CVE-2026-3082",
+      "CVE-2026-12891",
+      "CVE-2026-12892",
+      "CVE-2026-14935",
+      "CVE-2026-52718",
+      "CVE-2026-52719",
+      "CVE-2026-52720",
+      "CVE-2026-52722",
+      "CVE-2026-53702",
+      "CVE-2026-59691",
+      "CVE-2026-59692"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9740-1-gstreamer-bad-plugins-vulnerabilities",
+      "article-cbb670a1",
+      "cbb670a1",
+      "usn-9740-1-gstreamer-bad-plugins-vulnerabilities-7e2545"
     ]
   },
   {
@@ -535,6 +805,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "android-issues-december-2026-security-bulletin-ccfd8930",
+    "title": "Android Issues December 2026 Security Bulletin",
+    "summary": "Android released a December 2026 security bulletin addressing multiple device vulnerabilities. The bulletin lists unspecified local and remote flaws that could allow attackers to compromise device integrity, though no active exploitation has been reported. Administrators should review the advisory link and apply the available updates as soon as they are released.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240",
+    "publishedAt": "2026-12-08T18:22:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "android-issues-december-2026-security-bulletin",
+      "article-ccfd8930",
+      "ccfd8930",
+      "android-issues-december-2026-security-bulletin-46dc34"
+    ]
+  },
+  {
     "slug": "sudo-rs-file-existence-disclosure-vulnerability-16b7839d",
     "title": "sudo-rs File Existence Disclosure Vulnerability",
     "summary": "sudo-rs fails to verify file existence before authorizing su --shell, potentially exposing directory contents. A local attacker could use this flaw to determine whether protected files exist, causing information disclosure without elevated privileges. Apply the latest sudo-rs patch or upgrade to a corrected version to eliminate the disclosure risk in the system.",
@@ -839,6 +1127,48 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-storage-exposes-local-data-via-out-of-boun-07025e6c",
+    "title": "Windows Storage Exposes Local Data via Out-of-Bounds Read",
+    "summary": "Microsoft disclosed CVE-2026-145697, an out-of-bounds read flaw in Windows Storage. The vulnerability permits an authorized local attacker to read arbitrary memory, potentially exposing sensitive data, but does not enable code execution or privilege escalation. Microsoft has issued a patch; users should apply the update promptly to mitigate the disclosure risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145697"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-storage-exposes-local-data-via-out-of-boun",
+      "article-07025e6c",
+      "07025e6c",
+      "windows-storage-exposes-local-data-via-out-of-boun-1fc026",
+      "windows-storage-exposes-local-data-via-out-of-bounds-read"
+    ]
+  },
+  {
+    "slug": "windows-update-stack-use-after-free-enables-local-713fdf8d",
+    "title": "Windows Update Stack Use-After-Free Enables Local Privilege Escalation",
+    "summary": "Microsoft identified CVE-2026-145698, a use-after-free flaw in the Windows Update Stack. The bug allows an authorized local user to gain elevated privileges, potentially enabling further exploitation, but does not provide remote code execution. A patch has been released; administrators should apply the update promptly to prevent the privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145698"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-update-stack-use-after-free-enables-local",
+      "article-713fdf8d",
+      "713fdf8d",
+      "windows-update-stack-use-after-free-enables-local-1fc026",
+      "windows-update-stack-use-after-free-enables-local-privilege-"
     ]
   },
   {
@@ -1415,6 +1745,24 @@ export const news: NewsBrief[] = [
       "43b760c2",
       "teamviewer-vulnerability-affects-multiple-platform-64a44b",
       "teamviewer-vulnerability-affects-multiple-platforms-before-1"
+    ]
+  },
+  {
+    "slug": "sap-patches-critical-commerce-cloud-and-kyma-flaws-03930d5f",
+    "title": "SAP Patches Critical Commerce Cloud and Kyma Flaws",
+    "summary": "SAP released December 2026 patches for two critical flaws in Commerce Cloud and BTP Kyma Runtime. Both vulnerabilities, rated CVSS 10.0, allow unauthenticated network attackers to invoke protected functions without a user account or legitimate action, potentially exposing business data. Administrators should apply the SAP security updates immediately to mitigate the high-risk exposure.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/sap-released-security-updates/",
+    "publishedAt": "2026-12-08T14:19:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sap-patches-critical-commerce-cloud-and-kyma-flaws",
+      "article-03930d5f",
+      "03930d5f",
+      "sap-patches-critical-commerce-cloud-and-kyma-flaws-1ef15f"
     ]
   },
   {
@@ -2902,6 +3250,84 @@ export const news: NewsBrief[] = [
       "56572015",
       "ai-agents-escape-significantly-less-once-you-close-4db306",
       "ai-agents-escape-significantly-less-once-you-close-the-door"
+    ]
+  },
+  {
+    "slug": "dlr-rm-baselines3-vecnormalize-deserialization-rce-c449a059",
+    "title": "DLR-RM Baselines3 VecNormalize Deserialization RCE Vulnerability",
+    "summary": "A zero-day deserialization flaw in DLR-RM Stable Baselines3’s VecNormalize component allows remote attackers to execute arbitrary code. The vulnerability requires user interaction, such as visiting a malicious page or opening a malicious file, and carries a CVSS score of 7.8. Security teams should update to the latest DLR-RM release or apply vendor-issued mitigations to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dlr-rm-baselines3-vecnormalize-deserialization-rce",
+      "article-c449a059",
+      "c449a059",
+      "dlr-rm-baselines3-vecnormalize-deserialization-rce-77f425",
+      "dlr-rm-baselines3-vecnormalize-deserialization-rce-vulnerabi"
+    ]
+  },
+  {
+    "slug": "dlr-rm-baselines3-json-to-data-deserialization-rce-b5a0e58c",
+    "title": "DLR-RM Baselines3 json_to_data Deserialization RCE Vulnerability",
+    "summary": "A zero-day deserialization flaw in DLR-RM Stable Baselines3’s json_to_data component permits remote code execution. Exploitation requires user interaction, such as visiting a malicious page or opening a malicious file, and the flaw has a CVSS score of 7.8. Apply the latest DLR-RM patch or vendor-issued mitigations to eliminate the risk of remote exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dlr-rm-baselines3-json-to-data-deserialization-rce",
+      "article-b5a0e58c",
+      "b5a0e58c",
+      "dlr-rm-baselines3-json-to-data-deserialization-rce-77f425",
+      "dlr-rm-baselines3-json-to-data-deserialization-rce-vulnerabi"
+    ]
+  },
+  {
+    "slug": "microsoft-windbg-zero-day-enables-remote-code-exec-c250a65c",
+    "title": "Microsoft WinDbg Zero-Day Enables Remote Code Execution",
+    "summary": "A zero-day pointer dereference flaw in Microsoft WinDbg lets network-adjacent attackers execute arbitrary code on affected installations. The flaw requires attackers to first gain high-privileged code execution on a kernel-debugging target machine and carries a CVSS score of 7.1, indicating remote code execution. Microsoft has not yet released a patch; teams should isolate debugging targets and apply updates when available.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-windbg-zero-day-enables-remote-code-exec",
+      "article-c250a65c",
+      "c250a65c",
+      "microsoft-windbg-zero-day-enables-remote-code-exec-77f424",
+      "microsoft-windbg-zero-day-enables-remote-code-execution"
+    ]
+  },
+  {
+    "slug": "zdi-26-1209-vmware-esxi-binding-record-stack-based-df726ffd",
+    "title": "ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
+    "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware ESXi. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The following CVEs are assigned: CVE-2026-123913.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1209/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-123913"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1209-vmware-esxi-binding-record-stack-based",
+      "article-df726ffd",
+      "df726ffd",
+      "zdi-26-1209-vmware-esxi-binding-record-stack-based-77f421",
+      "zdi-26-1209-vmware-esxi-binding-record-stack-based-buffer-ov"
     ]
   },
   {
@@ -9216,359 +9642,6 @@ export const news: NewsBrief[] = [
       "cc3b7368",
       "woolworths-data-breach-exposes-customer-details-as-460d30",
       "woolworths-data-breach-exposes-customer-details-as-hackers-a"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-update-for-rhel-8-fcc8e2e5",
-    "title": "Red Hat Releases Critical Kernel Update for RHEL 8.6",
-    "summary": "Red Hat issued a kernel security update for RHEL 8.6 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities rated critical by Red Hat Product Security, with CVSS base scores available via CVE references, potentially enabling privilege escalation. Administrators should apply the RHSA-2026:108619 update immediately to mitigate the critical security impact.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:108619",
-    "publishedAt": "2026-12-04T08:16:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-update-for-rhel-8",
-      "article-fcc8e2e5",
-      "fcc8e2e5",
-      "red-hat-releases-critical-kernel-update-for-rhel-8-2ee427",
-      "red-hat-releases-critical-kernel-update-for-rhel-8-6"
-    ]
-  },
-  {
-    "slug": "acronis-backup-plugin-zero-day-exploited-for-data-488f3fd9",
-    "title": "Acronis Backup Plugin Zero-Day Exploited for Data Theft",
-    "summary": "Acronis Backup plugin suffered a zero-day improper authorization flaw exploited in attacks against backup deployments. The flaw, identified as CVE-2026-87887, allows attackers to bypass authentication and exfiltrate sensitive configuration and backup data, with a high severity rating. Acronis has released an update patching the vulnerability; administrators should apply the fix immediately to prevent data disclosure.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-    "publishedAt": "2026-12-04T08:02:45.000Z",
-    "cves": [
-      "CVE-2026-87887"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "acronis-backup-plugin-zero-day-exploited-for-data",
-      "article-488f3fd9",
-      "488f3fd9",
-      "acronis-backup-plugin-zero-day-exploited-for-data-3ec2b0",
-      "acronis-backup-plugin-zero-day-exploited-for-data-theft"
-    ]
-  },
-  {
-    "slug": "fake-unoplay-installer-disguises-irahook-rat-dc66a01c",
-    "title": "Fake UnoPlay Installer Disguises IRAHook RAT",
-    "summary": "A counterfeit UnoPlay installer for Windows embeds the IRAHook Java-based trojan, letting attackers harvest browser passwords and monitor machines. The malware harvests cookies and credentials, exploiting user trust in a familiar game title; no public exploit code is disclosed. Security teams should block the installer’s source, remove IRAHook binaries, and enforce application whitelisting or script-blocking policies to mitigate credential theft.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/irahook-malware-in-fake-unoplay-game/",
-    "publishedAt": "2026-12-04T07:39:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-unoplay-installer-disguises-irahook-rat",
-      "article-dc66a01c",
-      "dc66a01c",
-      "fake-unoplay-installer-disguises-irahook-rat-5c780f"
-    ]
-  },
-  {
-    "slug": "acronis-backup-plugin-cve-2026-87887-exploited-in-b7250ab1",
-    "title": "Acronis Backup Plugin CVE-2026-87887 Exploited in Targeted Attacks",
-    "summary": "Attackers exploited CVE-2026-87887 in Acronis backup extensions for cPanel, WHM, and Plesk, enabling unauthenticated remote access to vulnerable servers. The improper authorization flaw, CVSS 7.5, permits configuration and credential exposure, with malformed backup requests potentially achieving remote code execution. Acronis released patches; administrators must update immediately, verify backup integrity, and monitor logs for anomalous activity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-    "publishedAt": "2026-12-04T07:37:14.000Z",
-    "cves": [
-      "CVE-2026-87887"
-    ],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-      },
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/hackers-exploit-acronis-backup-flaw/"
-      },
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
-      }
-    ],
-    "aliases": [
-      "acronis-backup-plugin-cve-2026-87887-exploited-in",
-      "article-b7250ab1",
-      "b7250ab1",
-      "acronis-backup-plugin-cve-2026-87887-exploited-in-2750a1",
-      "acronis-backup-plugin-cve-2026-87887-exploited-in-targeted-a"
-    ]
-  },
-  {
-    "slug": "patch-tuesday-forecast-no-downtime-expected-371205e4",
-    "title": "Patch Tuesday Forecast: No Downtime Expected",
-    "summary": "Microsoft is scheduled to release over 1,000 CVEs in the upcoming Patch Tuesday, with no anticipated downtime. Last month, 1,093 CVEs were reported, but only CVE-2026-124194 was actively exploited, and 63 were rated Critical. Security teams should monitor the release schedule, apply patches promptly, and verify system stability to mitigate potential risks.",
-    "category": "CVE",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
-    "publishedAt": "2026-12-04T07:37:09.000Z",
-    "cves": [
-      "CVE-2026-124194"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "patch-tuesday-forecast-no-downtime-expected",
-      "article-371205e4",
-      "371205e4",
-      "patch-tuesday-forecast-no-downtime-expected-7650b3"
-    ]
-  },
-  {
-    "slug": "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-1340b9d9",
-    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-    "publishedAt": "2026-12-04T07:26:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo",
-      "article-1340b9d9",
-      "1340b9d9",
-      "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbo-14b58c",
-      "new-unpatched-zimbra-flaw-lets-hackers-keep-mailbox-access-e"
-    ]
-  },
-  {
-    "slug": "top-10-cybersecurity-training-platforms-ranked-202-78cfe27f",
-    "title": "Top 10 Cybersecurity Training Platforms Ranked 2026",
-    "summary": "The ranking evaluates eleven cybersecurity training and certification platforms for 2026, scoring them on instructional depth, credential recognition, hands-on realism, and value. SANS/GIAC leads the list, followed by (ISC)2 and Offensive Security, reflecting their strong industry reputation and comprehensive learning paths. The assessment helps organizations choose platforms that align with skill development and certification goals.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-cybersecurity-training-certification/",
-    "publishedAt": "2026-12-04T07:13:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-cybersecurity-training-platforms-ranked-202",
-      "article-78cfe27f",
-      "78cfe27f",
-      "top-10-cybersecurity-training-platforms-ranked-202-6d856e",
-      "top-10-cybersecurity-training-platforms-ranked-2026"
-    ]
-  },
-  {
-    "slug": "top-10-vciso-consulting-firms-ranked-2026-e7929679",
-    "title": "Top 10 vCISO Consulting Firms Ranked 2026",
-    "summary": "The article ranks the top ten vCISO and cybersecurity consulting firms for 2026, highlighting the growing demand for outsourced CISO-level strategy before committing to hires. Firms range from Big Four transformation practices to boutique vCISO services, differentiated by the depth of personnel offered. The ranking provides organizations with a benchmark for selecting advisory partners based on scope and specialization.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-vciso-consulting/",
-    "publishedAt": "2026-12-04T07:10:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-vciso-consulting-firms-ranked-2026",
-      "article-e7929679",
-      "e7929679",
-      "top-10-vciso-consulting-firms-ranked-2026-79459d"
-    ]
-  },
-  {
-    "slug": "uk-bans-public-sector-from-paying-ransomware-3dabb0a2",
-    "title": "UK Bans Public Sector from Paying Ransomware",
-    "summary": "The U.K. government announced a ban on public sector entities and critical national infrastructure from paying ransomware gangs. The measure, part of the upcoming National Cyber Action Plan, targets hospitals, schools, and councils to reduce the financial incentive for cybercriminals. Security teams should review procurement policies, enforce payment restrictions, and strengthen incident response plans to comply with the new regulation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-    "publishedAt": "2026-12-04T07:08:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-bans-public-sector-from-paying-ransomware",
-      "article-3dabb0a2",
-      "3dabb0a2",
-      "uk-bans-public-sector-from-paying-ransomware-60cad5"
-    ]
-  },
-  {
-    "slug": "top-10-best-web3-smart-contract-security-companies-e9145dad",
-    "title": "Top 10 Best Web3 / Smart Contract Security Companies in 2026 [Ranked & Scored]",
-    "summary": "In Web3, code is law and deployment is irreversible a single unchecked reentrancy bug or logic flaw can drain a protocol in one block, with no rollback and no chargeback. Smart contract security firms exist to find those flaws before mainnet, through manual audits, formal verification, and continuous monitoring.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-web3-smart-contract-security/",
-    "publishedAt": "2026-12-04T07:07:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-best-web3-smart-contract-security-companies",
-      "article-e9145dad",
-      "e9145dad",
-      "top-10-best-web3-smart-contract-security-companies-2dbd52",
-      "top-10-best-web3-smart-contract-security-companies-in-2026-r"
-    ]
-  },
-  {
-    "slug": "top-cyber-insurance-providers-ranked-and-scored-fo-f99610ad",
-    "title": "Top Cyber Insurance Providers Ranked and Scored for 2026",
-    "summary": "A new industry evaluation ranks the top ten cyber insurance providers operating in 2026 based on policy value and risk mitigation capabilities. Leading insurance carriers actively reduce loss by scanning attack surfaces and flagging exposures prior to threat exploitation. Top providers additionally supply dedicated incident response teams to assist policyholders when security breaches occur.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-cyber-insurance-providers/",
-    "publishedAt": "2026-12-04T06:59:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-cyber-insurance-providers-ranked-and-scored-fo",
-      "article-f99610ad",
-      "f99610ad",
-      "top-cyber-insurance-providers-ranked-and-scored-fo-17b3bb",
-      "top-cyber-insurance-providers-ranked-and-scored-for-2026"
-    ]
-  },
-  {
-    "slug": "slow-security-in-a-hospital-doesn-t-stop-attackers-b716ed3c",
-    "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
-    "summary": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
-    "publishedAt": "2026-12-04T06:30:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "slow-security-in-a-hospital-doesn-t-stop-attackers",
-      "article-b716ed3c",
-      "b716ed3c",
-      "slow-security-in-a-hospital-doesn-t-stop-attackers-580b98",
-      "slow-security-in-a-hospital-doesn-t-stop-attackers-it-stops-"
-    ]
-  },
-  {
-    "slug": "product-showcase-avo-phone-security-checks-iphone-aeb59214",
-    "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
-    "summary": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
-    "publishedAt": "2026-12-04T06:00:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "product-showcase-avo-phone-security-checks-iphone",
-      "article-aeb59214",
-      "aeb59214",
-      "product-showcase-avo-phone-security-checks-iphone-2afd30",
-      "product-showcase-avo-phone-security-checks-iphone-settings-a"
-    ]
-  },
-  {
-    "slug": "falcon-exposure-management-adds-compensating-contr-d81dbe87",
-    "title": "Falcon Exposure Management Adds Compensating Control Awareness",
-    "summary": "CrowdStrike’s Falcon Exposure Management now includes compensating control awareness, enhancing risk assessment. The update lets users see when compensating controls are active, providing clearer risk visibility and aiding compliance audits. The feature is available in the latest Falcon Exposure Management release and can be enabled through the console’s settings panel.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
-    "publishedAt": "2026-12-04T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "falcon-exposure-management-adds-compensating-contr",
-      "article-d81dbe87",
-      "d81dbe87",
-      "falcon-exposure-management-adds-compensating-contr-795423",
-      "falcon-exposure-management-adds-compensating-control-awarene"
-    ]
-  },
-  {
-    "slug": "ot-devices-now-fastest-attack-vector-55319ea2",
-    "title": "OT Devices Now Fastest Attack Vector",
-    "summary": "A 2026 SANS survey reports internet-reachable OT devices now account for 44% of initial attack vectors, up from 33% in 2025. The study found 39% of respondents saw automated scanning and exploitation of these exposed OT assets, refuting the low-risk assumption. Teams must treat all internet-exposed OT equipment as high-risk and deploy segmentation, monitoring, and automated threat detection.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
-    "publishedAt": "2026-12-04T05:30:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ot-devices-now-fastest-attack-vector",
-      "article-55319ea2",
-      "55319ea2",
-      "ot-devices-now-fastest-attack-vector-426364"
-    ]
-  },
-  {
-    "slug": "mcp-flaws-enable-hidden-commands-and-aws-access-30ae2e69",
-    "title": "MCP Flaws Enable Hidden Commands and AWS Access",
-    "summary": "Alt researchers found five high-severity MCP Git server flaws that let status checks trigger server-side commands, potentially exposing AWS resources. The vulnerabilities, spanning three MCP projects, could allow attackers to run arbitrary code on the host, though no active exploitation has been observed. All issues have been patched; administrators should update MCP components and audit command execution permissions.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/mcp-security-flaws/",
-    "publishedAt": "2026-12-04T05:18:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mcp-flaws-enable-hidden-commands-and-aws-access",
-      "article-30ae2e69",
-      "30ae2e69",
-      "mcp-flaws-enable-hidden-commands-and-aws-access-2b0019"
-    ]
-  },
-  {
-    "slug": "internet-society-grants-3-85m-for-cybersecurity-5787fb33",
-    "title": "Internet Society Grants $3.85M for Cybersecurity",
-    "summary": "The Internet Society Foundation announced a $3.85 million grant program to support 14 nonprofits protecting communities and strengthening critical Internet infrastructure. The Common Good Cyber Fund will fund these groups over two years, with recipients in eight countries focused on enhancing cyber resilience. The initiative broadens global cyber defense capabilities and fosters collaboration among civil society, industry, and academia.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/",
-    "publishedAt": "2026-12-04T05:01:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "internet-society-grants-3-85m-for-cybersecurity",
-      "article-5787fb33",
-      "5787fb33",
-      "internet-society-grants-3-85m-for-cybersecurity-19e5c9"
-    ]
-  },
-  {
-    "slug": "rsyslog-log-injection-vulnerabilities-discovered-faf3bb60",
-    "title": "rsyslog Log Injection Vulnerabilities Discovered",
-    "summary": "Rainer Gerhards uncovered rsyslog flaws that fail to sanitize control characters, common names, and rejected messages, enabling log injection and potential privilege escalation on Ubuntu 16.04-26.10. These GHSA-listed issues could let attackers modify logs, spoof peers, or execute arbitrary code, though no active exploitation has been observed.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9527-1",
-    "publishedAt": "2026-12-04T04:31:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rsyslog-log-injection-vulnerabilities-discovered",
-      "article-faf3bb60",
-      "faf3bb60",
-      "rsyslog-log-injection-vulnerabilities-discovered-7e4243"
     ]
   }
 ];

@@ -2,6 +2,221 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "GHSA-976q-w6ch-6w82",
+    "cveID": "GHSA-976q-w6ch-6w82",
+    "slug": "ghsa-976q-w6ch-6w82",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-281",
+    "ransomware": false,
+    "description": "With CMS_PERMISSION=True, three page-tree operations relocate pages without preserving the view restrictions that protected them, and two of them authorize only the entry point of the subtree they act on. In each case content protected by per-page view restrictions can end up readable by anonymous visitors. Copy.",
+    "requiredAction": "Upgrade django-cms to version 5.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-7fqg-chmv-c89g",
+    "cveID": "GHSA-7fqg-chmv-c89g",
+    "slug": "ghsa-7fqg-chmv-c89g",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "django CMS page creation can disclose cross-site or restricted page-type content",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 3.1,
+    "severity": "Low",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "With CMS_PERMISSION=True, the Page type field of the add-page form accepts any page type in the database, on any site, including ones the requesting user is not allowed to view. The chosen page type's placeholders, plugins and extensions are copied into the new page, and the copy is created without the view restrictions that protected the source.",
+    "requiredAction": "Upgrade django-cms to version 5.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-m7hp-ffpv-6jhv",
+    "cveID": "GHSA-m7hp-ffpv-6jhv",
+    "slug": "ghsa-m7hp-ffpv-6jhv",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "django-cms permission cache exposes other sites' page-tree metadata",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "With CMS_PERMISSION=True on a multi-site installation, the per-user page-permission cache key does not include the site, while the values it caches are computed per site. After a user's permissions have been cached for a site they legitimately work on, the same cached value is served for every other site.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-126837",
+    "cveID": "CVE-2026-126837",
+    "slug": "cve-2026-126837",
+    "vendor": "npm",
+    "product": "mongodb",
+    "name": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-180",
+    "ransomware": false,
+    "description": "Users of mongodb+srv:// are susceptible to a crafted SRV record (specifically its target) that would redirect their traffic through an attacker-controlled host. TLS does not mitigate this: the driver verifies the certificate against the host it was redirected to, which the attacker owns. Applications using “mongodb://” connection strings are not impacted.",
+    "requiredAction": "Upgrade mongodb to version 7.8.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126837"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-119179",
+    "cveID": "CVE-2026-119179",
+    "slug": "cve-2026-119179",
+    "vendor": "npm",
+    "product": "mongodb",
+    "name": "MongoDB Node.js driver timeout can expose other users’ database replies",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.3,
+    "severity": "High",
+    "cwe": "CWE-226",
+    "ransomware": false,
+    "description": "Applications that set timeoutMS (the experimental Client-Side Operation Timeout feature) are affected. If a write uses almost all of its timeoutMS budget on a slow link to the database, the driver throws MongoOperationTimeoutError after the command was already sent, but in versions >= 6.11.0 through < 6.22.0 and >= 7.0.0 through < 7.8.0 it did not close the connection.",
+    "requiredAction": "Upgrade mongodb to version 6.22.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119179"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-783c-g97w-mq7q",
+    "cveID": "GHSA-783c-g97w-mq7q",
+    "slug": "ghsa-783c-g97w-mq7q",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9 webhook flow error responses can expose sensitive data",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "> Port of upstream GHSA-fm3h-p9wm-h74h (CVE-2025-30353). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #400, released in @wbce-d9/api 12.5.11. In Directus, when a Flow with the \"_Webhook_\" trigger and the \"_Data of Last Operation_\" response body encounters a ValidationError thrown by a failed condition operation, the API response includes sensitive data.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.11 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-783c-g97w-mq7q"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-f35j-rhxv-rf2j",
+    "cveID": "GHSA-f35j-rhxv-rf2j",
+    "slug": "ghsa-f35j-rhxv-rf2j",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9 exposes query-string access tokens in raw logs",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 5.8,
+    "severity": "Medium",
+    "cwe": "CWE-532",
+    "ransomware": false,
+    "description": "An access token in the query string is not redacted and is potentially exposed in system logs which may be persisted.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-f35j-rhxv-rf2j"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-qgpj-xrc4-vf62",
+    "cveID": "GHSA-qgpj-xrc4-vf62",
+    "slug": "ghsa-qgpj-xrc4-vf62",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9 exposes GraphQL schema metadata when introspection is disabled",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "When GRAPHQL_INTROSPECTION=false is configured, Directus correctly blocks standard GraphQL introspection queries (schema, type). However, the server_specs_graphql resolver on the /graphql/system endpoint returns an equivalent SDL representation of the schema and was not subject to the same restriction.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-3j9g-mpfq-47pc",
+    "cveID": "GHSA-3j9g-mpfq-47pc",
+    "slug": "ghsa-3j9g-mpfq-47pc",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9 exposes sensitive hash fields in item revision history",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "Directus stores revision records (in directus_revisions) whenever items are created or updated. Due to the revision snapshot code not consistently calling the prepareDelta sanitization pipeline, sensitive fields (including user tokens, two-factor authentication secrets, external auth identifiers, auth data, stored credentials, and AI provider API keys) could be stored in plaintext within revision...",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-97388",
     "cveID": "CVE-2026-97388",
     "slug": "cve-2026-97388",
@@ -1086,195 +1301,6 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
-    "cve": "CVE-2026-77304",
-    "cveID": "CVE-2026-77304",
-    "slug": "cve-2026-77304",
-    "vendor": "Pip",
-    "product": "llm-council-core",
-    "name": "LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "llm-council-core's verify() assembles a prompt from file contents read out of a git snapshot and sends it to the configured third-party LLM provider(s) (OpenRouter, Anthropic, OpenAI, …). Two independent defects caused committed credential files to be included in that prompt, and therefore transmitted off-machine (CWE-200). 1. target_paths=None bypassed all filtering (#543).",
-    "requiredAction": "Upgrade llm-council-core to version 0.39.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-59972",
-    "cveID": "CVE-2026-59972",
-    "slug": "cve-2026-59972",
-    "vendor": "npm",
-    "product": "unzipper",
-    "name": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "A path traversal vulnerability exists in unzipper (latest version 0.12.3) that allows ZIP archive entries to be written outside the intended extraction directory. Although CVE-2018-1002203 addressed classic ../../ traversal attacks, the current protection relies on a string-prefix check that does not enforce directory boundaries.",
-    "requiredAction": "Upgrade unzipper to version 0.12.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2756-j7rr-9464"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59972"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-115875",
-    "cveID": "CVE-2026-115875",
-    "slug": "cve-2026-115875",
-    "vendor": "Pip",
-    "product": "everos",
-    "name": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "Action: upgrade to everos 1.2.1. Every release except 1.1.4 is affected — see the table below for the exact ranges. The knowledge document upload used the client-supplied filename to build the path where the original file is stored, without validating it. A filename containing ..",
-    "requiredAction": "Upgrade everos to version 1.1.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115875"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104088",
-    "cveID": "CVE-2026-104088",
-    "slug": "cve-2026-104088",
-    "vendor": "Go",
-    "product": "openbao · openbao",
-    "name": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 9.2,
-    "severity": "Critical",
-    "cwe": "CWE-863",
-    "ransomware": false,
-    "description": "OpenBao's request handling mechanism did not validate operation type when non-HTTP API requests were created, such as with inline authentication and workflows. Certain internal operation types would result in token issues when handled as a login request.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104088"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140119",
-    "cveID": "CVE-2026-140119",
-    "slug": "cve-2026-140119",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "node-tar's default asynchronous extractor (tar.extract({file}) and the Unpack stream) serializes overlapping filesystem operations through a PathReservations system.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140119"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140118",
-    "cveID": "CVE-2026-140118",
-    "slug": "cve-2026-140118",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "tar's asynchronous extract path (tar.x, tar.extract, new Unpack()) runs an uncapped, quadratic PathReservations.getDirs() over entry.linkpath.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-343g-5v7x-x325"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140118"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-140229",
-    "cveID": "CVE-2026-140229",
-    "slug": "cve-2026-140229",
-    "vendor": "npm",
-    "product": "tar",
-    "name": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-    "dateAdded": "2026-12-05",
-    "dueDate": "",
-    "cvss": 7.1,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "The maxDecompressionRatio guard tar added for GHSA-23hp-3jrh-7fpw is evaluated after node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated party who can hand tar.t()/tar.x() an archive can deny service with 65,608 bytes, at stock settings.",
-    "requiredAction": "Upgrade tar to version 8.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9239-v992-p74f"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140229"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
     "cve": "CVE-2026-139934",
     "slug": "cve-2026-139934",
     "vendor": "Microsoft",
@@ -1348,60 +1374,6 @@ export const advisories: Advisory[] = [
       }
     ],
     "source": "CISA KEV"
-  },
-  {
-    "cve": "CVE-2026-145366",
-    "cveID": "CVE-2026-145366",
-    "slug": "cve-2026-145366",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-436",
-    "ransomware": false,
-    "description": "A URI SAN is a context-specific, primitive GeneralName with tag number 6 (identifier octet 0x86). ExtractIDsFromSAN (san.go) matched on the tag number alone, ignoring the ASN.1 class and the constructed bit, and an unmapped tag fell through to a DNS identity.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261202212950-4c5fb90c6cb8 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145366"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145367",
-    "cveID": "CVE-2026-145367",
-    "slug": "cve-2026-145367",
-    "vendor": "Go",
-    "product": "istio.io/istio",
-    "name": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
-    "dateAdded": "2026-12-04",
-    "dueDate": "",
-    "cvss": 6.8,
-    "severity": "Medium",
-    "cwe": "CWE-636",
-    "ransomware": false,
-    "description": "In ambient mode, istiod does not correctly convert the trustDomains and notTrustDomains source fields, or the source.trustDomain condition, of an AuthorizationPolicy into the policy that ztunnel enforces. As a result, a DENY rule that relies on them can have no effect, and an ALLOW rule that combines them with other source fields can admit callers that it is meant to exclude.",
-    "requiredAction": "Upgrade istio.io/istio to version 0.0.0-20261202191158-a07a301441fc or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2crx-44xc-8wq7"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145367"
-      }
-    ],
-    "source": "GITHUB"
   },
   {
     "cve": "CVE-2026-87887",
