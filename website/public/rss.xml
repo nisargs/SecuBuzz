@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:45:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:44:49 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AARP Shuts Systems Offline Amid AI Security Concerns</title>
+      <link>https://secubuzz.com/news/aarp-shuts-systems-offline-amid-ai-security-concer-55d89fe1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/aarp-shuts-systems-offline-amid-ai-security-concer-55d89fe1</guid>
+      <description><![CDATA[AARP has taken several online systems offline to reinforce security in response to rapid artificial intelligence developments. The action temporarily disrupts member account access and service availability, but no breach or data loss has been reported. Security teams should monitor for potential AI-driven threats and plan for a phased re-introduction of affected services.]]></description>
+      <pubDate>Tue, 08 Dec 2026 01:25:53 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/">BleepingComputer</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Palo Alto AI Papers Accepted to NeurIPS 2026</title>
       <link>https://secubuzz.com/news/palo-alto-ai-papers-accepted-to-neurips-2026-517eec55</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[Cybercriminals use the hype around GTA VI to lure victims into installing infostealers and remote access malware. The malware harvests payment information, steals corporate credentials, and establishes persistent remote control over compromised gaming PCs. Security teams should enforce strict download policies, monitor for credential theft, and isolate affected systems to prevent lateral movement.]]></description>
       <pubDate>Mon, 07 Dec 2026 15:00:10 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>DoorDash Hack Exposes 274 Million Email Addresses</title>
-      <link>https://secubuzz.com/news/doordash-hack-exposes-274-million-email-addresses-f9d9e28f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/doordash-hack-exposes-274-million-email-addresses-f9d9e28f</guid>
-      <description><![CDATA[A DoorDash hack allegedly exposed 274 million unique email addresses, as reported by Have I Been Pwned. The breach involved credential data, potentially enabling phishing or credential stuffing attacks, though no confirmation of active exploitation was reported. Security teams should verify compromised accounts, enforce multi-factor authentication, and monitor for suspicious activity.]]></description>
-      <pubDate>Mon, 07 Dec 2026 14:51:42 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/">BleepingComputer</source>
       <category>Breach</category>
     </item>
   </channel>

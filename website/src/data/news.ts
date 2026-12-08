@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "aarp-shuts-systems-offline-amid-ai-security-concer-55d89fe1",
+    "title": "AARP Shuts Systems Offline Amid AI Security Concerns",
+    "summary": "AARP has taken several online systems offline to reinforce security in response to rapid artificial intelligence developments. The action temporarily disrupts member account access and service availability, but no breach or data loss has been reported. Security teams should monitor for potential AI-driven threats and plan for a phased re-introduction of affected services.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "publishedAt": "2026-12-08T01:25:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aarp-shuts-systems-offline-amid-ai-security-concer",
+      "article-55d89fe1",
+      "55d89fe1",
+      "aarp-shuts-systems-offline-amid-ai-security-concer-2ff86f",
+      "aarp-shuts-systems-offline-amid-ai-security-concerns"
+    ]
+  },
+  {
     "slug": "palo-alto-ai-papers-accepted-to-neurips-2026-517eec55",
     "title": "Palo Alto AI Papers Accepted to NeurIPS 2026",
     "summary": "Palo Alto Networks presented two original AI security papers at the NeurIPS 2026 main conference. The research introduces novel methods for testing model alignment and safeguarding AI evaluators against misalignment risks. The acceptance highlights Palo Alto’s commitment to advancing AI security research within the academic community, reinforcing industry-academic collaboration globally.",
@@ -2414,6 +2433,88 @@ export const news: NewsBrief[] = [
       "article-b84524e7",
       "b84524e7",
       "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
+    ]
+  },
+  {
+    "slug": "netdata-agent-local-privilege-escalation-via-untru-60465651",
+    "title": "Netdata Agent Local Privilege Escalation via Untrusted Control Sphere",
+    "summary": "A local privilege escalation flaw exists in Netdata Agent’s go.d.plugin, allowing attackers who can run low-privileged code to gain elevated rights. The flaw stems from inclusion of untrusted control sphere functionality, and the CVSS score is 7.8, indicating a high-severity risk. No patch is currently available; administrators should restrict local code execution and apply future updates when released.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1191/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "netdata-agent-local-privilege-escalation-via-untru",
+      "article-60465651",
+      "60465651",
+      "netdata-agent-local-privilege-escalation-via-untru-77f3ce",
+      "netdata-agent-local-privilege-escalation-via-untrusted-contr"
+    ]
+  },
+  {
+    "slug": "materialx-cgltfloader-heap-overflow-enables-remote-84ceaabc",
+    "title": "MaterialX CgltfLoader Heap Overflow Enables Remote Code Execution",
+    "summary": "A heap-based buffer overflow in Academy Software Foundation’s MaterialX CgltfLoader allows remote attackers to run code when a user opens a malicious file or visits a crafted page. CVE-2026-57477 carries a CVSS score of 7.8 and requires user interaction. No patch exists; users should avoid untrusted files and apply vendor updates when available.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1187/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-57477"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "materialx-cgltfloader-heap-overflow-enables-remote",
+      "article-84ceaabc",
+      "84ceaabc",
+      "materialx-cgltfloader-heap-overflow-enables-remote-77f3cb",
+      "materialx-cgltfloader-heap-overflow-enables-remote-code-exec"
+    ]
+  },
+  {
+    "slug": "materialx-cgltfloader-heap-overflow-allows-remote-677bfb7d",
+    "title": "MaterialX CgltfLoader Heap Overflow Allows Remote Code Execution",
+    "summary": "A heap-based buffer overflow in Academy Software Foundation’s MaterialX CgltfLoader permits remote attackers to execute code when a user opens a malicious file or visits a crafted page. CVE-2026-57479 has a CVSS score of 7.8 and requires user interaction. No patch is available; users should avoid untrusted files and apply updates when the vendor releases a fix.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1186/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-57479"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "materialx-cgltfloader-heap-overflow-allows-remote",
+      "article-677bfb7d",
+      "677bfb7d",
+      "materialx-cgltfloader-heap-overflow-allows-remote-77f3cb",
+      "materialx-cgltfloader-heap-overflow-allows-remote-code-execu"
+    ]
+  },
+  {
+    "slug": "materialx-cgltfloader-oob-write-enables-remote-cod-7c02d102",
+    "title": "MaterialX CgltfLoader OOB Write Enables Remote Code Execution",
+    "summary": "Academy Software Foundation’s MaterialX CgltfLoader has an out-of-bounds write that permits remote code execution when a malicious file is processed. Rated CVSS 7.8, the flaw requires user interaction and is identified as CVE-2026-57478, exposing installations to arbitrary code. Security teams should apply the Academy Software Foundation patch or upgrade MaterialX to the latest release to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1185/",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-57478"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "materialx-cgltfloader-oob-write-enables-remote-cod",
+      "article-7c02d102",
+      "7c02d102",
+      "materialx-cgltfloader-oob-write-enables-remote-cod-77f3cb",
+      "materialx-cgltfloader-oob-write-enables-remote-code-executio"
     ]
   },
   {
@@ -9450,102 +9551,6 @@ export const news: NewsBrief[] = [
       "article-58f0db2b",
       "58f0db2b",
       "top-10-brand-protection-tools-ranked-2026-40f366"
-    ]
-  },
-  {
-    "slug": "iranian-hackers-target-u-s-and-u-k-water-systems-323a25a3",
-    "title": "Iranian Hackers Target U.S. and U.K. Water Systems",
-    "summary": "A pro-Iranian threat cluster, identified by Palo Alto Networks as TGR-STA-1128, has intensified attacks against internet-exposed industrial control systems in U.S. and U.K. water, wastewater, and energy facilities. The actors exploit exposed remote access points and default credentials, risking operational disruption of critical infrastructure. Operators should harden exposed systems, enforce network segmentation, and monitor for TGR-STA-1128 indicators.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-    "publishedAt": "2026-12-03T05:44:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iranian-hackers-target-u-s-and-u-k-water-systems",
-      "article-323a25a3",
-      "323a25a3",
-      "iranian-hackers-target-u-s-and-u-k-water-systems-3cf1a2"
-    ]
-  },
-  {
-    "slug": "usn-9468-1-libtiff-vulnerabilities-2ed965d8",
-    "title": "USN-9468-1: LibTIFF vulnerabilities",
-    "summary": "If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause a denial of service or execute arbitrary code. (CVE-2026-18495) Satriyo Utomo discovered that LibTIFF did not correctly handle uncompressing certain images.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9468-1",
-    "publishedAt": "2026-12-03T05:39:44.000Z",
-    "cves": [
-      "CVE-2026-18495",
-      "CVE-2026-36849"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9468-1-libtiff-vulnerabilities",
-      "article-2ed965d8",
-      "2ed965d8",
-      "usn-9468-1-libtiff-vulnerabilities-7e4e85"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107432-important-mariadb11-8-security-up-7982896f",
-    "title": "RHSA-2026:107432: Important: mariadb11.8 security update",
-    "summary": "An update for mariadb11.8 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107432",
-    "publishedAt": "2026-12-03T05:34:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107432-important-mariadb11-8-security-up",
-      "article-7982896f",
-      "7982896f",
-      "rhsa-2026-107432-important-mariadb11-8-security-up-2ee3ab",
-      "rhsa-2026-107432-important-mariadb11-8-security-update"
-    ]
-  },
-  {
-    "slug": "drp-platforms-track-look-alike-domains-and-brand-a-b42abfcc",
-    "title": "DRP Platforms Track Look-Alike Domains and Brand Abuse",
-    "summary": "Digital risk protection platforms monitor beyond the perimeter, tracking look-alike domains, leaked data, spoofed social accounts, exposed assets, and brand abuse. The main differentiator is whether a platform can remove fake domains, not just report them, with intelligence depth varying across vendors. The article ranks and scores the ten DRP solutions for 2026, offering guidance for organizations selecting a platform.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-digital-risk-protection/",
-    "publishedAt": "2026-12-03T05:34:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "drp-platforms-track-look-alike-domains-and-brand-a",
-      "article-b42abfcc",
-      "b42abfcc",
-      "drp-platforms-track-look-alike-domains-and-brand-a-3afb75",
-      "drp-platforms-track-look-alike-domains-and-brand-abuse"
-    ]
-  },
-  {
-    "slug": "lapdogs-proxy-network-resurfaces-with-familiar-clu-02cd4470",
-    "title": "LapDogs Proxy Network Resurfaces with Familiar Clues",
-    "summary": "A Chinese proxy network known as LapDogs, used by state hackers, reappeared on new servers after previous nodes were shut down. Operators reused file names from burned servers, leaving forensic fingerprints that aid attribution, network continues to provide services espionage traffic. Security teams should monitor for LapDogs infrastructure and block traffic to known ORB nodes to disrupt the state-sponsored relay.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/chinese-orb-proxy-network-rebuilt/",
-    "publishedAt": "2026-12-03T05:30:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lapdogs-proxy-network-resurfaces-with-familiar-clu",
-      "article-02cd4470",
-      "02cd4470",
-      "lapdogs-proxy-network-resurfaces-with-familiar-clu-6cb0c8",
-      "lapdogs-proxy-network-resurfaces-with-familiar-clues"
     ]
   }
 ];
