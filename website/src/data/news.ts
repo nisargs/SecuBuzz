@@ -11,6 +11,156 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-important-update-for-osbuild-comp-f18504f7",
+    "title": "Red Hat Releases Important Update for osbuild-composer",
+    "summary": "Red Hat issued an important security update for osbuild-composer on RHEL 10 to address multiple vulnerabilities. The advisory references CVE identifiers and a CVSS base score, indicating the severity of the flaws, though specific CVE IDs are not listed in the brief. Administrators should apply the update immediately to mitigate the identified risks and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110631",
+    "publishedAt": "2026-12-08T15:24:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-update-for-osbuild-comp",
+      "article-f18504f7",
+      "f18504f7",
+      "red-hat-releases-important-update-for-osbuild-comp-2eee9c",
+      "red-hat-releases-important-update-for-osbuild-composer"
+    ]
+  },
+  {
+    "slug": "california-introduces-aggressive-ai-safety-bill-e86ba314",
+    "title": "California Introduces Aggressive AI Safety Bill",
+    "summary": "California lawmakers unveiled a new AI safety bill during the state’s legislative session. The bill mandates AI developers to publish periodic safety reports, track safety effort time, and engage independent third-party assessments to ensure compliance. The legislation aims to increase transparency and accountability in AI development, potentially influencing industry standards nationwide.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+    "publishedAt": "2026-12-08T15:08:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "california-introduces-aggressive-ai-safety-bill",
+      "article-e86ba314",
+      "e86ba314",
+      "california-introduces-aggressive-ai-safety-bill-1d31d3"
+    ]
+  },
+  {
+    "slug": "sap-releases-38-security-notes-for-58-vulnerabilit-4a6414be",
+    "title": "SAP Releases 38 Security Notes for 58 Vulnerabilities",
+    "summary": "SAP issued 38 security notes on its December 2026 Patch Day, covering 58 identified vulnerabilities across its product portfolio. The advisory does not list individual CVE identifiers in the brief, but the vulnerabilities span multiple components, indicating a broad security impact. Customers should review the SAP Security Notes and apply the recommended patches to close the exposed weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+    "publishedAt": "2026-12-08T15:02:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sap-releases-38-security-notes-for-58-vulnerabilit",
+      "article-4a6414be",
+      "4a6414be",
+      "sap-releases-38-security-notes-for-58-vulnerabilit-4e5e25",
+      "sap-releases-38-security-notes-for-58-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "msps-adopt-five-layer-defense-against-zero-day-att-288078ee",
+    "title": "MSPs Adopt Five-Layer Defense Against Zero-Day Attacks",
+    "summary": "Zero-day attacks expose managed service providers to client environment compromise when vendor patches are unavailable. Acronis outlines a five-layer defense strategy-detection, containment, impact limitation, and recovery-to mitigate exploitation risk, though no specific CVE is cited. MSPs should deploy these layers, including behavioral monitoring, network segmentation, and rapid incident response, to safeguard assets until vendor fixes appear.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "publishedAt": "2026-12-08T15:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "msps-adopt-five-layer-defense-against-zero-day-att",
+      "article-288078ee",
+      "288078ee",
+      "msps-adopt-five-layer-defense-against-zero-day-att-78ad72",
+      "msps-adopt-five-layer-defense-against-zero-day-attacks"
+    ]
+  },
+  {
+    "slug": "transnet-port-terminals-takes-navis-offline-after-e5103619",
+    "title": "Transnet Port Terminals Takes NAVIS Offline After Attack",
+    "summary": "Transnet Port Terminals discovered malicious software on its NAVIS terminal operating system and took the platform offline. The malware likely leveraged a known vulnerability in the NAVIS codebase, but no evidence of data exfiltration has been reported. Transnet has implemented a temporary shutdown, plans a system audit, and recommends applying vendor security patches and monitoring for anomalous activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+    "publishedAt": "2026-12-08T14:47:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "transnet-port-terminals-takes-navis-offline-after",
+      "article-e5103619",
+      "e5103619",
+      "transnet-port-terminals-takes-navis-offline-after-41dbee",
+      "transnet-port-terminals-takes-navis-offline-after-attack"
+    ]
+  },
+  {
+    "slug": "hitachi-issues-advisory-for-multiple-hirdb-product-43281055",
+    "title": "Hitachi Issues Advisory for Multiple HiRDB Product Vulnerabilities",
+    "summary": "Hitachi released advisory AV26-1238 on December 8, 2026, detailing vulnerabilities affecting several HiRDB and HiRDB/Developer's Kit product versions. The advisory lists affected releases, such as HiRDB Developer's Suite 10 prior to 10-12-01 and HiRDB Server 9 prior to 09-66-22, but does not provide CVE identifiers.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238",
+    "publishedAt": "2026-12-08T14:41:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hitachi-issues-advisory-for-multiple-hirdb-product",
+      "article-43281055",
+      "43281055",
+      "hitachi-issues-advisory-for-multiple-hirdb-product-5c7d5d",
+      "hitachi-issues-advisory-for-multiple-hirdb-product-vulnerabi"
+    ]
+  },
+  {
+    "slug": "nycers-data-exposed-by-vendor-incident-55225c5d",
+    "title": "NYCERS Data Exposed by Vendor Incident",
+    "summary": "A vendor incident at NYCERS, the largest municipal public employee retirement system, exposed member data. The breach, confirmed after a ransomware gang claimed responsibility, shows the vendor’s controls failed to protect sensitive personal information, risking identities and financial details of thousands. NYCERS has acknowledged the exposure, is investigating with the vendor, and will notify affected members while tightening data protection.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+    "publishedAt": "2026-12-08T14:41:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nycers-data-exposed-by-vendor-incident",
+      "article-55225c5d",
+      "55225c5d",
+      "nycers-data-exposed-by-vendor-incident-3a335b"
+    ]
+  },
+  {
+    "slug": "munich-re-shuts-systems-worldwide-after-cyberattac-f14a6fe7",
+    "title": "Munich Re Shuts Systems Worldwide After Cyberattacks",
+    "summary": "Munich Re detected cyberattacks targeting several group entities and shut down its global systems as a precaution. The attacks likely exploited unknown vulnerabilities or credential misuse, but no public exploit details or data breach were confirmed. Munich Re has initiated a controlled restart and urges customers to monitor for suspicious activity and apply any pending security updates.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/munich-re-cyber-insurance-offline",
+    "publishedAt": "2026-12-08T14:40:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "munich-re-shuts-systems-worldwide-after-cyberattac",
+      "article-f14a6fe7",
+      "f14a6fe7",
+      "munich-re-shuts-systems-worldwide-after-cyberattac-68073f",
+      "munich-re-shuts-systems-worldwide-after-cyberattacks"
+    ]
+  },
+  {
     "slug": "teamviewer-vulnerability-affects-multiple-platform-43b760c2",
     "title": "TeamViewer Vulnerability Affects Multiple Platforms Before 15.84.7",
     "summary": "TeamViewer disclosed a vulnerability in client and host products before 15.84.7 on Windows, Linux, macOS, Android, iOS, and ARM. The flaw allows remote code execution through malformed input in remote sessions, scoring CVSS 8.2, and is documented but not yet exploited. TeamViewer recommends upgrading to 15.84.7 or later, applying the patch, and disabling remote control temporarily.",
@@ -211,6 +361,28 @@ export const news: NewsBrief[] = [
       "article-71f1b27c",
       "71f1b27c",
       "p0-security-adds-self-learning-ai-access-controls-30d43d"
+    ]
+  },
+  {
+    "slug": "ubuntu-libsndfile-vulnerabilities-cause-dos-c95c877a",
+    "title": "Ubuntu libsndfile Vulnerabilities Cause DoS",
+    "summary": "Ubuntu 24.04, 26.04, and 26.10 LTS users face libsndfile vulnerabilities that can trigger denial of service. The flaws, CVE-2024-50613, CVE-2025-56226, and CVE-2025-52194, arise from improper sanitization, memory release, and sample-rate handling, enabling crashes or resource exhaustion. Ubuntu has issued patches; administrators should apply them promptly to avoid potential service disruption.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9220-1",
+    "publishedAt": "2026-12-08T11:40:33.000Z",
+    "cves": [
+      "CVE-2024-50613",
+      "CVE-2025-56226",
+      "CVE-2025-52194"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-libsndfile-vulnerabilities-cause-dos",
+      "article-c95c877a",
+      "c95c877a",
+      "ubuntu-libsndfile-vulnerabilities-cause-dos-7e6ca3"
     ]
   },
   {
@@ -700,6 +872,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-recommends-thunderbird-update-for-rhel-9-6-3e2fafb7",
+    "title": "Red Hat Recommends Thunderbird Update for RHEL 9.6",
+    "summary": "Red Hat released an important security update for Thunderbird on Red Hat Enterprise Linux 9.6 Extended Update Support. The advisory references multiple CVEs that expose Thunderbird to potential remote code execution or privilege escalation, with CVSS scores indicating significant risk. Administrators should apply the available patch immediately and review system logs for any anomalous activity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110480",
+    "publishedAt": "2026-12-08T07:58:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-recommends-thunderbird-update-for-rhel-9-6",
+      "article-3e2fafb7",
+      "3e2fafb7",
+      "red-hat-recommends-thunderbird-update-for-rhel-9-6-2eee95"
+    ]
+  },
+  {
     "slug": "infosecurity-europe-2027-conference-cd44d544",
     "title": "Infosecurity Europe 2027 Conference",
     "summary": "Infosecurity Europe 2027 is a major cybersecurity conference scheduled for the upcoming year, drawing global participants. The event will feature industry leaders, product showcases, and sessions on emerging threats, regulatory changes, and defense strategies. Attendees should plan early to secure participation, network with vendors, and stay informed on the latest security developments.",
@@ -754,6 +944,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "thunderbird-vulnerability-allows-code-execution-on-c35985da",
+    "title": "Thunderbird Vulnerability Allows Code Execution on RHEL 9.4",
+    "summary": "Red Enterprise Linux 9.4 users encounter a thunderbird flaw that could allow arbitrary code execution through crafted email attachments. Red Product Security labels the issue Important, with a CVSS base score in the CVE references and no public exploit yet. Install the thunderbird update immediately; it is available for RHEL 9.4 Update Services for SAP Solutions.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110474",
+    "publishedAt": "2026-12-08T07:33:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "thunderbird-vulnerability-allows-code-execution-on",
+      "article-c35985da",
+      "c35985da",
+      "thunderbird-vulnerability-allows-code-execution-on-2eee95",
+      "thunderbird-vulnerability-allows-code-execution-on-rhel-9-4"
+    ]
+  },
+  {
     "slug": "ai-vulnerability-discovery-runs-inside-the-windows-668c62b9",
     "title": "AI vulnerability discovery runs inside the Windows build pipeline",
     "summary": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution.",
@@ -772,6 +981,25 @@ export const news: NewsBrief[] = [
       "668c62b9",
       "ai-vulnerability-discovery-runs-inside-the-windows-baee38",
       "ai-vulnerability-discovery-runs-inside-the-windows-build-pip"
+    ]
+  },
+  {
+    "slug": "flatpak-flaw-enables-privilege-escalation-on-rhel-5c27ef6d",
+    "title": "Flatpak Flaw Enables Privilege Escalation on RHEL 8.4",
+    "summary": "Red Enterprise Linux 8.4 users face a flatpak flaw that could enable privilege escalation via malformed package metadata. Red Product Security rates it Important, with a CVSS base score in the CVE references but no public exploit. Apply the flatpak update now; it is available for RHEL 8.4 Advanced Mission Critical and Extended Update Support.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110478",
+    "publishedAt": "2026-12-08T07:29:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "flatpak-flaw-enables-privilege-escalation-on-rhel",
+      "article-5c27ef6d",
+      "5c27ef6d",
+      "flatpak-flaw-enables-privilege-escalation-on-rhel-2eee95",
+      "flatpak-flaw-enables-privilege-escalation-on-rhel-8-4"
     ]
   },
   {
@@ -9340,230 +9568,6 @@ export const news: NewsBrief[] = [
       "83469948",
       "lunex-stealer-uses-fake-translate-extension-in-eur-17b7e0",
       "lunex-stealer-uses-fake-translate-extension-in-europe"
-    ]
-  },
-  {
-    "slug": "governments-urge-rapid-post-quantum-cryptography-a-4dbe1b17",
-    "title": "Governments Urge Rapid Post-Quantum Cryptography Adoption",
-    "summary": "The NSA revealed that AI developers privately disclosed cryptographic weaknesses, prompting governments and tech giants to accelerate post-quantum cryptography adoption. Current public-key schemes may become vulnerable to quantum attacks, so stakeholders are urged to transition to PQC standards before exploitation. Organizations should evaluate PQC libraries, adopt algorithms like Kyber or Dilithium, and test compatibility with legacy systems.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-    "publishedAt": "2026-12-03T13:51:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "governments-urge-rapid-post-quantum-cryptography-a",
-      "article-4dbe1b17",
-      "4dbe1b17",
-      "governments-urge-rapid-post-quantum-cryptography-a-1cac71",
-      "governments-urge-rapid-post-quantum-cryptography-adoption"
-    ]
-  },
-  {
-    "slug": "fake-captcha-triggers-malware-on-windows-and-mac-f5eff887",
-    "title": "Fake CAPTCHA Triggers Malware on Windows and Mac",
-    "summary": "A social engineering campaign places fake ‘I’m not a robot’ checks on compromised sites to prompt users to execute malicious commands. The technique copies a malicious command to the clipboard, leading users to paste and run it, installing malware on Windows PCs and Macs. Educate users against unexpected clipboard prompts and deploy endpoint protection that blocks unauthorized command execution.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-captcha-checks/",
-    "publishedAt": "2026-12-03T13:34:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-captcha-triggers-malware-on-windows-and-mac",
-      "article-f5eff887",
-      "f5eff887",
-      "fake-captcha-triggers-malware-on-windows-and-mac-287f23"
-    ]
-  },
-  {
-    "slug": "uk-advances-ransomware-payment-ban-lowers-reportin-7027f10c",
-    "title": "UK Advances Ransomware Payment Ban, Lowers Reporting",
-    "summary": "The UK government is progressing a ban that prohibits hospitals, schools, councils, and critical infrastructure operators from making ransomware payments. The policy also scales back earlier plans that would have required victims to report ransomware attacks, reducing mandatory disclosure obligations. Stakeholders should review the updated regulations and adjust incident response plans accordingly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/ransomware-united-kingdom-ban",
-    "publishedAt": "2026-12-03T13:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-advances-ransomware-payment-ban-lowers-reportin",
-      "article-7027f10c",
-      "7027f10c",
-      "uk-advances-ransomware-payment-ban-lowers-reportin-3b4184",
-      "uk-advances-ransomware-payment-ban-lowers-reporting"
-    ]
-  },
-  {
-    "slug": "releak-zero-click-attacks-exfiltrate-microsoft-365-5ef3c5ea",
-    "title": "ReLeak Zero-Click Attacks Exfiltrate Microsoft 365 Copilot Data",
-    "summary": "Microsoft 365 Copilot suffered three zero-click attacks, ReLeak, that bypassed prompt-injection safeguards to read internal emails. The flaw exploits a logic error in Copilot’s prompt handling, allowing attackers to exfiltrate confidential data without interaction. Microsoft released an update patching the prompt-injection logic; users should apply the latest Copilot update and monitor for anomalous access.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-    "publishedAt": "2026-12-03T13:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "releak-zero-click-attacks-exfiltrate-microsoft-365",
-      "article-5ef3c5ea",
-      "5ef3c5ea",
-      "releak-zero-click-attacks-exfiltrate-microsoft-365-27167f",
-      "releak-zero-click-attacks-exfiltrate-microsoft-365-copilot-d"
-    ]
-  },
-  {
-    "slug": "industry-pushes-faster-post-quantum-encryption-ado-b388d64d",
-    "title": "Industry Pushes Faster Post-Quantum Encryption Adoption",
-    "summary": "Tech giants, AI firms, and the NSA are calling for accelerated adoption of post-quantum encryption standards. The shift aims to mitigate future quantum-computing threats that could break current asymmetric algorithms used in secure communications. Security teams should evaluate their cryptographic libraries, plan migration to quantum-resistant algorithms, and monitor vendor guidance for implementation timelines.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades",
-    "publishedAt": "2026-12-03T13:26:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "industry-pushes-faster-post-quantum-encryption-ado",
-      "article-b388d64d",
-      "b388d64d",
-      "industry-pushes-faster-post-quantum-encryption-ado-493d47",
-      "industry-pushes-faster-post-quantum-encryption-adoption"
-    ]
-  },
-  {
-    "slug": "uk-bans-ransomware-payments-for-public-sector-4e7a912b",
-    "title": "UK Bans Ransomware Payments for Public Sector",
-    "summary": "The UK government has banned paying ransomware demands to actors targeting public sector and critical national infrastructure organizations. The policy seeks to undercut the lucrative business model that fuels ransomware, making these sectors a less attractive target. By positioning the UK as the hardest place to conduct ransomware attacks, the ban reinforces regulatory deterrence for critical infrastructure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
-    "publishedAt": "2026-12-03T13:15:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-bans-ransomware-payments-for-public-sector",
-      "article-4e7a912b",
-      "4e7a912b",
-      "uk-bans-ransomware-payments-for-public-sector-7cd8ab"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-freeradius-on-rhel-9-for-vulnerabi-dd852c65",
-    "title": "Red Hat Updates freeradius on RHEL 9 for Vulnerabilities",
-    "summary": "Red Hat released a security update for freeradius on RHEL 9, fixing vulnerabilities that could allow unauthorized access. The advisory rates the impact as Important, with CVSS scores linked to CVE references, but no public exploits are known. Red Hat recommends installing the updated freeradius package immediately; no workaround is provided.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107673",
-    "publishedAt": "2026-12-03T13:10:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-freeradius-on-rhel-9-for-vulnerabi",
-      "article-dd852c65",
-      "dd852c65",
-      "red-hat-updates-freeradius-on-rhel-9-for-vulnerabi-2ee3b3",
-      "red-hat-updates-freeradius-on-rhel-9-for-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-insights-core-on-rhel-9-8-eus-5d18143a",
-    "title": "Red Hat Updates insights-core on RHEL 9.8 EUS",
-    "summary": "Red Hat released an update for insights-core on RHEL 9.8 EUS, addressing security and bug issues that could affect system monitoring. The advisory assigns a Moderate impact rating, with CVSS base scores linked to CVE references, but no active exploitation is reported. Users should install the latest insights-core package promptly; no workaround is documented.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107671",
-    "publishedAt": "2026-12-03T12:58:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-insights-core-on-rhel-9-8-eus",
-      "article-5d18143a",
-      "5d18143a",
-      "red-hat-updates-insights-core-on-rhel-9-8-eus-2ee3b3"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-freeradius-security-update-for-rh-b08568c5",
-    "title": "Red Hat Releases Freeradius Security Update for RHEL 10",
-    "summary": "Red Hat released a security update for freeradius on RHEL 10, addressing multiple authentication flaws. The update fixes vulnerabilities that could be exploited via crafted requests, potentially enabling privilege escalation or denial of service. Apply the latest freeradius package immediately and verify its integrity with the provided checksum or RPM signature.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107672",
-    "publishedAt": "2026-12-03T12:54:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-freeradius-security-update-for-rh",
-      "article-b08568c5",
-      "b08568c5",
-      "red-hat-releases-freeradius-security-update-for-rh-2ee3b3",
-      "red-hat-releases-freeradius-security-update-for-rhel-10"
-    ]
-  },
-  {
-    "slug": "pcloud-pass-breach-exposes-encrypted-user-vaults-4c568aeb",
-    "title": "pCloud Pass Breach Exposes Encrypted User Vaults",
-    "summary": "pCloud Pass exposed encrypted copies of users’ vault data, extending beyond the initial disclosure of email addresses. The breach involved unauthorized access to encrypted storage, but pCloud states the data itself was not compromised and no credential theft was reported. pCloud advises customers to monitor activity, change passwords, and review the security advisory for mitigations.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
-    "publishedAt": "2026-12-03T12:42:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pcloud-pass-breach-exposes-encrypted-user-vaults",
-      "article-4c568aeb",
-      "4c568aeb",
-      "pcloud-pass-breach-exposes-encrypted-user-vaults-2f3f92"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-107670-moderate-insights-core-security-b-5cc85b55",
-    "title": "RHSA-2026:107670: Moderate: insights-core security, bug fix, and enhancement update",
-    "summary": "An update for insights-core is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:107670",
-    "publishedAt": "2026-12-03T12:38:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-107670-moderate-insights-core-security-b",
-      "article-5cc85b55",
-      "5cc85b55",
-      "rhsa-2026-107670-moderate-insights-core-security-b-2ee3b3",
-      "rhsa-2026-107670-moderate-insights-core-security-bug-fix-and"
-    ]
-  },
-  {
-    "slug": "nsa-urges-immediate-shift-to-post-quantum-cryptogr-bd39f304",
-    "title": "NSA Urges Immediate Shift to Post-Quantum Cryptography",
-    "summary": "The NSA urged an immediate shift to post-quantum cryptography to protect security systems from quantum computing threats. Existing cryptographic algorithms are vulnerable to quantum attacks, and adversaries are collecting encrypted data to decrypt once quantum capabilities mature. Teams must assess current cryptographic assets, adopt quantum-resistant algorithms, and coordinate with vendors to deploy post-quantum solutions before threats materialize.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-    "publishedAt": "2026-12-03T12:25:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nsa-urges-immediate-shift-to-post-quantum-cryptogr",
-      "article-bd39f304",
-      "bd39f304",
-      "nsa-urges-immediate-shift-to-post-quantum-cryptogr-dc6495",
-      "nsa-urges-immediate-shift-to-post-quantum-cryptography"
     ]
   }
 ];

@@ -5,8 +5,80 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:44:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:43:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Releases Important Update for osbuild-composer</title>
+      <link>https://secubuzz.com/news/red-hat-releases-important-update-for-osbuild-comp-f18504f7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-update-for-osbuild-comp-f18504f7</guid>
+      <description><![CDATA[Red Hat issued an important security update for osbuild-composer on RHEL 10 to address multiple vulnerabilities. The advisory references CVE identifiers and a CVSS base score, indicating the severity of the flaws, though specific CVE IDs are not listed in the brief. Administrators should apply the update immediately to mitigate the identified risks and maintain system integrity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:24:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110631">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>California Introduces Aggressive AI Safety Bill</title>
+      <link>https://secubuzz.com/news/california-introduces-aggressive-ai-safety-bill-e86ba314</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/california-introduces-aggressive-ai-safety-bill-e86ba314</guid>
+      <description><![CDATA[California lawmakers unveiled a new AI safety bill during the state’s legislative session. The bill mandates AI developers to publish periodic safety reports, track safety effort time, and engage independent third-party assessments to ensure compliance. The legislation aims to increase transparency and accountability in AI development, potentially influencing industry standards nationwide.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:08:00 GMT</pubDate>
+      <source url="https://therecord.media/california-lawmakers-push-ai-safety-legislation">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>SAP Releases 38 Security Notes for 58 Vulnerabilities</title>
+      <link>https://secubuzz.com/news/sap-releases-38-security-notes-for-58-vulnerabilit-4a6414be</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sap-releases-38-security-notes-for-58-vulnerabilit-4a6414be</guid>
+      <description><![CDATA[SAP issued 38 security notes on its December 2026 Patch Day, covering 58 identified vulnerabilities across its product portfolio. The advisory does not list individual CVE identifiers in the brief, but the vulnerabilities span multiple components, indicating a broad security impact. Customers should review the SAP Security Notes and apply the recommended patches to close the exposed weaknesses.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:02:56 GMT</pubDate>
+      <source url="https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>MSPs Adopt Five-Layer Defense Against Zero-Day Attacks</title>
+      <link>https://secubuzz.com/news/msps-adopt-five-layer-defense-against-zero-day-att-288078ee</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/msps-adopt-five-layer-defense-against-zero-day-att-288078ee</guid>
+      <description><![CDATA[Zero-day attacks expose managed service providers to client environment compromise when vendor patches are unavailable. Acronis outlines a five-layer defense strategy-detection, containment, impact limitation, and recovery-to mitigate exploitation risk, though no specific CVE is cited. MSPs should deploy these layers, including behavioral monitoring, network segmentation, and rapid incident response, to safeguard assets until vendor fixes appear.]]></description>
+      <pubDate>Tue, 08 Dec 2026 15:01:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Transnet Port Terminals Takes NAVIS Offline After Attack</title>
+      <link>https://secubuzz.com/news/transnet-port-terminals-takes-navis-offline-after-e5103619</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/transnet-port-terminals-takes-navis-offline-after-e5103619</guid>
+      <description><![CDATA[Transnet Port Terminals discovered malicious software on its NAVIS terminal operating system and took the platform offline. The malware likely leveraged a known vulnerability in the NAVIS codebase, but no evidence of data exfiltration has been reported. Transnet has implemented a temporary shutdown, plans a system audit, and recommends applying vendor security patches and monitoring for anomalous activity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 14:47:00 GMT</pubDate>
+      <source url="https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Hitachi Issues Advisory for Multiple HiRDB Product Vulnerabilities</title>
+      <link>https://secubuzz.com/news/hitachi-issues-advisory-for-multiple-hirdb-product-43281055</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hitachi-issues-advisory-for-multiple-hirdb-product-43281055</guid>
+      <description><![CDATA[Hitachi released advisory AV26-1238 on December 8, 2026, detailing vulnerabilities affecting several HiRDB and HiRDB/Developer's Kit product versions. The advisory lists affected releases, such as HiRDB Developer's Suite 10 prior to 10-12-01 and HiRDB Server 9 prior to 09-66-22, but does not provide CVE identifiers.]]></description>
+      <pubDate>Tue, 08 Dec 2026 14:41:24 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>NYCERS Data Exposed by Vendor Incident</title>
+      <link>https://secubuzz.com/news/nycers-data-exposed-by-vendor-incident-55225c5d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nycers-data-exposed-by-vendor-incident-55225c5d</guid>
+      <description><![CDATA[A vendor incident at NYCERS, the largest municipal public employee retirement system, exposed member data. The breach, confirmed after a ransomware gang claimed responsibility, shows the vendor’s controls failed to protect sensitive personal information, risking identities and financial details of thousands. NYCERS has acknowledged the exposure, is investigating with the vendor, and will notify affected members while tightening data protection.]]></description>
+      <pubDate>Tue, 08 Dec 2026 14:41:00 GMT</pubDate>
+      <source url="https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Munich Re Shuts Systems Worldwide After Cyberattacks</title>
+      <link>https://secubuzz.com/news/munich-re-shuts-systems-worldwide-after-cyberattac-f14a6fe7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/munich-re-shuts-systems-worldwide-after-cyberattac-f14a6fe7</guid>
+      <description><![CDATA[Munich Re detected cyberattacks targeting several group entities and shut down its global systems as a precaution. The attacks likely exploited unknown vulnerabilities or credential misuse, but no public exploit details or data breach were confirmed. Munich Re has initiated a controlled restart and urges customers to monitor for suspicious activity and apply any pending security updates.]]></description>
+      <pubDate>Tue, 08 Dec 2026 14:40:00 GMT</pubDate>
+      <source url="https://therecord.media/munich-re-cyber-insurance-offline">The Record</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>TeamViewer Vulnerability Affects Multiple Platforms Before 15.84.7</title>
       <link>https://secubuzz.com/news/teamviewer-vulnerability-affects-multiple-platform-43b760c2</link>
@@ -104,6 +176,15 @@
       <description><![CDATA[P0 Security introduced self-learning capabilities to its Runtime Access platform, enabling refinement of AI agent access policies. The update addresses gaps where agents retained excessive privileges, causing production data deletions and infrastructure damage, and highlights the need for privilege management. Security teams should deploy the new policy testing feature, enforce least-privilege defaults, and monitor agent activity for anomalous access patterns.]]></description>
       <pubDate>Tue, 08 Dec 2026 11:46:16 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubuntu libsndfile Vulnerabilities Cause DoS</title>
+      <link>https://secubuzz.com/news/ubuntu-libsndfile-vulnerabilities-cause-dos-c95c877a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-libsndfile-vulnerabilities-cause-dos-c95c877a</guid>
+      <description><![CDATA[Ubuntu 24.04, 26.04, and 26.10 LTS users face libsndfile vulnerabilities that can trigger denial of service. The flaws, CVE-2024-50613, CVE-2025-56226, and CVE-2025-52194, arise from improper sanitization, memory release, and sample-rate handling, enabling crashes or resource exhaustion. Ubuntu has issued patches; administrators should apply them promptly to avoid potential service disruption.]]></description>
+      <pubDate>Tue, 08 Dec 2026 11:40:33 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9220-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -341,6 +422,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Red Hat Recommends Thunderbird Update for RHEL 9.6</title>
+      <link>https://secubuzz.com/news/red-hat-recommends-thunderbird-update-for-rhel-9-6-3e2fafb7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-recommends-thunderbird-update-for-rhel-9-6-3e2fafb7</guid>
+      <description><![CDATA[Red Hat released an important security update for Thunderbird on Red Hat Enterprise Linux 9.6 Extended Update Support. The advisory references multiple CVEs that expose Thunderbird to potential remote code execution or privilege escalation, with CVSS scores indicating significant risk. Administrators should apply the available patch immediately and review system logs for any anomalous activity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 07:58:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110480">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Infosecurity Europe 2027 Conference</title>
       <link>https://secubuzz.com/news/infosecurity-europe-2027-conference-cd44d544</link>
       <guid isPermaLink="true">https://secubuzz.com/news/infosecurity-europe-2027-conference-cd44d544</guid>
@@ -365,96 +455,6 @@
       <description><![CDATA[Fortra took its Cobalt Strike download server offline and revoked all license keys after an AI-driven cybersecurity event that compromised the platform. The incident exposed a flaw that let attackers misuse credentials, enabling remote code execution. Fortra recommends users delete existing keys, download fresh ones, and apply vendor hardening guidelines to mitigate future exploitation.]]></description>
       <pubDate>Tue, 08 Dec 2026 07:36:09 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI vulnerability discovery runs inside the Windows build pipeline</title>
-      <link>https://secubuzz.com/news/ai-vulnerability-discovery-runs-inside-the-windows-668c62b9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-vulnerability-discovery-runs-inside-the-windows-668c62b9</guid>
-      <description><![CDATA[Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:30:59 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Thunderbird Security Update for RHEL 8.6 AMS and EUS</title>
-      <link>https://secubuzz.com/news/thunderbird-security-update-for-rhel-8-6-ams-and-e-ed36539d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/thunderbird-security-update-for-rhel-8-6-ams-and-e-ed36539d</guid>
-      <description><![CDATA[Red Hat released a security update for Thunderbird on RHEL 8.6 AMS and EUS LLAO, fixing local privilege escalation flaws. Each flaw carries a CVSS base score, with the highest indicating high severity, yet no active exploitation has been reported. Apply the update via the RHEL package manager to ensure Thunderbird runs the patched version.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:16:13 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110473">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Flatpak Security Update for RHEL 10.0 EUS</title>
-      <link>https://secubuzz.com/news/flatpak-security-update-for-rhel-10-0-eus-c40f7b36</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/flatpak-security-update-for-rhel-10-0-eus-c40f7b36</guid>
-      <description><![CDATA[Red Hat released a security update for flatpak on RHEL 10.0 EUS, fixing vulnerabilities that could enable local privilege escalation or denial of service. Each flaw carries a CVSS base score, with the highest indicating high severity, though no active exploitation has been reported. Apply the update via the standard RHEL repositories to ensure flatpak runs the patched version.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:10:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110479">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Thunderbird Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-thunderbird-security-update-7416daf0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-thunderbird-security-update-7416daf0</guid>
-      <description><![CDATA[A flaw in Red Hat Enterprise Linux 8.4’s Thunderbird client enables attackers to execute arbitrary code via malformed email content. Red Hat Product Security rates the issue as Important, assigning a CVSS base score of 7.8 and linking to CVE references. The vendor has released an update for RHEL 8.4; administrators should install Thunderbird package to eliminate the vulnerability.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:06:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110475">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Vendor Outage Exposes Health Data Gaps</title>
-      <link>https://secubuzz.com/news/vendor-outage-exposes-health-data-gaps-a05210a7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vendor-outage-exposes-health-data-gaps-a05210a7</guid>
-      <description><![CDATA[The interview with xCures CEO Mika Newton shows most hospital recovery plans cover internal systems, leaving patient data stranded when a vendor goes offline. Newton proposes a low-cost contingency for a small oncology clinic and suggests tracking “time to a usable patient history” as a metric. She tests her outage plan, underscoring cross-vendor resilience and realistic recovery timelines.]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:00:57 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top XDR Alternatives to Microsoft Defender in 2027</title>
-      <link>https://secubuzz.com/news/top-xdr-alternatives-to-microsoft-defender-in-2027-87289d14</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-xdr-alternatives-to-microsoft-defender-in-2027-87289d14</guid>
-      <description><![CDATA[The article lists ten third-party XDR platforms that can replace Microsoft Defender XDR for non-Microsoft 365 E5 environments. It emphasizes autonomous response, deeper third-party correlation, and vendor focus on security, noting that many teams seek alternatives to avoid lock-in. Security teams should evaluate integration complexity, cost, and support before migrating from Defender XDR.]]></description>
-      <pubDate>Tue, 08 Dec 2026 06:58:35 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Financial Institutions Adopt XDR for Regulatory Compliance</title>
-      <link>https://secubuzz.com/news/financial-institutions-adopt-xdr-for-regulatory-co-21cfea65</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/financial-institutions-adopt-xdr-for-regulatory-co-21cfea65</guid>
-      <description><![CDATA[Financial institutions must integrate XDR across endpoints, identity, cloud, and network to meet regulatory demands. The complexity of correlating multi-domain data while satisfying EU DORA and other operational-resilience rules creates a high-stakes security environment. Adopting leading XDR platforms can streamline threat correlation, automate response, and provide audit trails required for compliance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 06:56:07 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-xdr-platforms-for-financial-services-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Healthcare Uses XDR to Protect Patient Care</title>
-      <link>https://secubuzz.com/news/healthcare-uses-xdr-to-protect-patient-care-8c806bce</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/healthcare-uses-xdr-to-protect-patient-care-8c806bce</guid>
-      <description><![CDATA[Healthcare organizations must correlate threats across endpoints, EHR systems, and medical devices while ensuring response actions do not disrupt patient care. The fragmented device ecosystem and critical care continuity create a high-stakes security environment demanding rapid detection and response. Deploying leading XDR platforms unifies threat signals, automates safe response workflows, and provides audit trails to meet healthcare regulations.]]></description>
-      <pubDate>Tue, 08 Dec 2026 06:53:42 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-xdr-platforms-for-healthcare-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top XDR Platforms for Startups 2027</title>
-      <link>https://secubuzz.com/news/top-xdr-platforms-for-startups-2027-94458f93</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-xdr-platforms-for-startups-2027-94458f93</guid>
-      <description><![CDATA[The article reviews ten XDR platforms tailored for startup environments, highlighting their autonomous operation and ease of deployment. It emphasizes that by 2027, XDR solutions have become accessible to lean teams, offering integrated detection and response without extensive infrastructure. Security teams should evaluate these options based on scalability, cost, and vendor support to align with their threat detection requirements.]]></description>
-      <pubDate>Tue, 08 Dec 2026 06:51:00 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/xdr-platforms-for-startups-10-leading-options-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Alerts PCs to Update Certificates Before 2027</title>
-      <link>https://secubuzz.com/news/microsoft-alerts-pcs-to-update-certificates-before-020d569f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-alerts-pcs-to-update-certificates-before-020d569f</guid>
-      <description><![CDATA[Microsoft warned that Windows PCs and servers will cease receiving security patches in 2027 unless they install replacement certificates. The expiring certificates validate connections to Windows Update servers, and Microsoft is delivering replacements through monthly updates. Administrators should verify certificate status, apply the latest updates, and monitor for any update failures to maintain patch compliance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 06:47:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/">Cyber Security News</source>
       <category>General</category>
     </item>
   </channel>
