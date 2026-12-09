@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:44:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:44:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>IIS2Bleed Turns Windows Memory Leak into Unauthenticated RCE</title>
+      <link>https://secubuzz.com/news/iis2bleed-turns-windows-memory-leak-into-unauthent-06e96f3f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/iis2bleed-turns-windows-memory-leak-into-unauthent-06e96f3f</guid>
+      <description><![CDATA[A flaw in HTTP.sys, the Windows driver for IIS, can leak server memory to any network user. Researchers showed the leak exposes ASP.NET cryptographic keys, enabling unauthenticated command execution, a 7.5-rated vulnerability. Microsoft has issued a patch; apply it immediately to block exploitation in the wild for all affected servers and monitor logs daily.]]></description>
+      <pubDate>Wed, 09 Dec 2026 07:04:21 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RawTrail Monitors Claude Code Activity on macOS</title>
+      <link>https://secubuzz.com/news/rawtrail-monitors-claude-code-activity-on-macos-71362a75</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rawtrail-monitors-claude-code-activity-on-macos-71362a75</guid>
+      <description><![CDATA[RawTrail is a macOS tool that records processes, file changes, and network connections initiated by the Claude Code coding agent. It correlates activity to the Claude session, alerting when the session accesses an SSH key or cloud credential via an external program, and can block such reads in protect mode. Deploy RawTrail to monitor workflows and prevent accidental credential exposure.]]></description>
+      <pubDate>Wed, 09 Dec 2026 07:00:50 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Fixes Critical ASP.NET RCE Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-fixes-critical-asp-net-rce-vulnerability-5f895541</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-fixes-critical-asp-net-rce-vulnerability-5f895541</guid>
+      <description><![CDATA[A critical flaw in classic ASP.NET allows unauthenticated code execution on IIS servers with ASP.NET enabled. The vulnerability, identified as CVE-2026-142748 (NemesIIS), carries a CVSS score of 9.8 and has no known active exploitation. Microsoft released a patch in the latest security update; apply it immediately to eliminate the risk for all affected systems.]]></description>
+      <pubDate>Wed, 09 Dec 2026 06:42:54 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Addresses 1,329 Flaws, Two Actively Exploited</title>
+      <link>https://secubuzz.com/news/microsoft-addresses-1-329-flaws-two-actively-explo-e1c9dd02</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-addresses-1-329-flaws-two-actively-explo-e1c9dd02</guid>
+      <description><![CDATA[Microsoft released a security update fixing a record 1,329 flaws across Windows, Office, SQL Server, Developer Tools, and SharePoint. Two publicly known vulnerabilities were actively exploited at the time of release, underscoring the urgency of applying the patches. Security teams should deploy the update immediately and verify that all affected components are patched.]]></description>
+      <pubDate>Wed, 09 Dec 2026 06:22:36 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ivanti, SAP, WatchGuard Patch Critical CVSS 10.0 Flaws</title>
+      <link>https://secubuzz.com/news/ivanti-sap-watchguard-patch-critical-cvss-10-0-fla-190de777</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-sap-watchguard-patch-critical-cvss-10-0-fla-190de777</guid>
+      <description><![CDATA[Ivanti, SAP, and WatchGuard issued patches for three CVSS 10.0 bugs that require no login. The most severe flaw permits remote code execution on Ivanti IT Service Management servers, while the others allow data read and modification in SAP Commerce Cloud. Apply the vendor patches immediately and verify that all affected systems are updated to mitigate the high-risk vulnerabilities.]]></description>
+      <pubDate>Wed, 09 Dec 2026 06:22:09 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Boards Question AI Agent Reach in 2027</title>
       <link>https://secubuzz.com/news/boards-question-ai-agent-reach-in-2027-add267cb</link>
@@ -105,6 +150,15 @@
       <pubDate>Wed, 09 Dec 2026 01:45:15 GMT</pubDate>
       <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01806572868.html">Google Chrome Releases</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Ubuntu PHP Regression Fixes Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-php-regression-fixes-multiple-vulnerabiliti-8b3f294b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-php-regression-fixes-multiple-vulnerabiliti-8b3f294b</guid>
+      <description><![CDATA[Ubuntu 26.10 and 26.04 LTS face PHP regression vulnerabilities in worker shutdown, OpenSSL-signed Phar archives, and CGI path handling. The flaws stem from improper memory management and signature verification, enabling arbitrary code execution or denial of service; CVE-2026-129182 is identified. Ubuntu has released an update correcting these regressions; administrators should apply the latest PHP package to mitigate the risks.]]></description>
+      <pubDate>Wed, 09 Dec 2026 00:54:11 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9185-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>GitLab Patch Release: 19.6.3, 19.5.10, 19.4.12</title>
@@ -402,60 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 20:06:26 GMT</pubDate>
       <source url="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/">GitHub Security Blog</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Ubuntu patches mod_auth_openidc redirect, XSS, DoS flaws</title>
-      <link>https://secubuzz.com/news/ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-b0aea11e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-b0aea11e</guid>
-      <description><![CDATA[Ubuntu disclosed three mod_auth_openidc flaws in Apache on 16.04, 18.04, and 20.04 LTS, allowing remote attackers to redirect users, inject XSS, or crash the server. CVE-2019-14857, CVE-2019-1010247, and CVE-2021-32785 stem from validation, parameters, and unencrypted Redis cache keys, enabling phishing, XSS, and DoS.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:04:53 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9742-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9747-1: Salt vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9747-1-salt-vulnerabilities-355ee6cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9747-1-salt-vulnerabilities-355ee6cc</guid>
-      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS. (CVE-2020-17490) It was discovered that Salt incorrectly handled crafted paths in the file client cache. On Ubuntu 18.04 LTS, this update also fixes a regression introduced by the previous fix for this issue in USN-6948-1, which prevented pillar files from being written into subdirectories. (CVE-2021-25282) It was discovered that Salt incorrectly handled template rendering.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:04:16 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9747-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Releases December 2026 Vulnerability Rollup</title>
-      <link>https://secubuzz.com/news/microsoft-releases-december-2026-vulnerability-rol-9ad2faab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-releases-december-2026-vulnerability-rol-9ad2faab</guid>
-      <description><![CDATA[Microsoft disclosed a December 2026 vulnerability rollup affecting .NET, Azure services, Microsoft 365, and Office products across multiple platforms. The advisory lists multiple unspecified flaws that could enable unauthorized access or data disclosure if exploited. Microsoft urges users to apply the released patches for each affected component promptly, as soon as available.]]></description>
-      <pubDate>Tue, 08 Dec 2026 19:58:54 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Important flatpak Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-important-flatpak-security-update-ba8434ee</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-flatpak-security-update-ba8434ee</guid>
-      <description><![CDATA[Red Hat issued security advisory RHSA-2026:110690 for flatpak on Red Hat Enterprise Linux 9. Red Hat Product Security rated the update as Important security impact, with CVSS base scores available for each vulnerability through CVE links in the References section. Administrators should apply the available flatpak update for Red Hat Enterprise Linux 9 to address the rated vulnerabilities.]]></description>
-      <pubDate>Tue, 08 Dec 2026 19:56:44 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110690">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Issues KB5134642 Windows 10 Security Update</title>
-      <link>https://secubuzz.com/news/microsoft-issues-kb5134642-windows-10-security-upd-f10c8422</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-kb5134642-windows-10-security-upd-f10c8422</guid>
-      <description><![CDATA[Microsoft released the Windows 10 KB5134642 extended security update, adding December 2026 Patch Tuesday fixes and bug and security changes. The update addresses multiple reported vulnerabilities and stability issues, though no specific CVE identifiers are cited in the release notes. Security teams should apply the KB5134642 package immediately to maintain system integrity and comply with the latest Microsoft security baseline.]]></description>
-      <pubDate>Tue, 08 Dec 2026 19:55:16 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Important netpbm Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-important-netpbm-security-update-e729c4f6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-important-netpbm-security-update-e729c4f6</guid>
-      <description><![CDATA[Red Hat issued security advisory RHSA-2026:110677 for netpbm on Red Hat Enterprise Linux 9. Red Hat Product Security rated the update as Important security impact, with CVSS base scores available for each vulnerability through CVE links in the References section. Administrators should apply the available netpbm update for Red Hat Enterprise Linux 9 to address the rated vulnerabilities.]]></description>
-      <pubDate>Tue, 08 Dec 2026 19:55:09 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110677">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

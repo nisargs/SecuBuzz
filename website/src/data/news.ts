@@ -11,6 +11,101 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "iis2bleed-turns-windows-memory-leak-into-unauthent-06e96f3f",
+    "title": "IIS2Bleed Turns Windows Memory Leak into Unauthenticated RCE",
+    "summary": "A flaw in HTTP.sys, the Windows driver for IIS, can leak server memory to any network user. Researchers showed the leak exposes ASP.NET cryptographic keys, enabling unauthenticated command execution, a 7.5-rated vulnerability. Microsoft has issued a patch; apply it immediately to block exploitation in the wild for all affected servers and monitor logs daily.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "publishedAt": "2026-12-09T07:04:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iis2bleed-turns-windows-memory-leak-into-unauthent",
+      "article-06e96f3f",
+      "06e96f3f",
+      "iis2bleed-turns-windows-memory-leak-into-unauthent-24c067",
+      "iis2bleed-turns-windows-memory-leak-into-unauthenticated-rce"
+    ]
+  },
+  {
+    "slug": "rawtrail-monitors-claude-code-activity-on-macos-71362a75",
+    "title": "RawTrail Monitors Claude Code Activity on macOS",
+    "summary": "RawTrail is a macOS tool that records processes, file changes, and network connections initiated by the Claude Code coding agent. It correlates activity to the Claude session, alerting when the session accesses an SSH key or cloud credential via an external program, and can block such reads in protect mode. Deploy RawTrail to monitor workflows and prevent accidental credential exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
+    "publishedAt": "2026-12-09T07:00:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rawtrail-monitors-claude-code-activity-on-macos",
+      "article-71362a75",
+      "71362a75",
+      "rawtrail-monitors-claude-code-activity-on-macos-42cc9f"
+    ]
+  },
+  {
+    "slug": "microsoft-fixes-critical-asp-net-rce-vulnerability-5f895541",
+    "title": "Microsoft Fixes Critical ASP.NET RCE Vulnerability",
+    "summary": "A critical flaw in classic ASP.NET allows unauthenticated code execution on IIS servers with ASP.NET enabled. The vulnerability, identified as CVE-2026-142748 (NemesIIS), carries a CVSS score of 9.8 and has no known active exploitation. Microsoft released a patch in the latest security update; apply it immediately to eliminate the risk for all affected systems.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "publishedAt": "2026-12-09T06:42:54.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-critical-asp-net-rce-vulnerability",
+      "article-5f895541",
+      "5f895541",
+      "microsoft-fixes-critical-asp-net-rce-vulnerability-22cfdd"
+    ]
+  },
+  {
+    "slug": "microsoft-addresses-1-329-flaws-two-actively-explo-e1c9dd02",
+    "title": "Microsoft Addresses 1,329 Flaws, Two Actively Exploited",
+    "summary": "Microsoft released a security update fixing a record 1,329 flaws across Windows, Office, SQL Server, Developer Tools, and SharePoint. Two publicly known vulnerabilities were actively exploited at the time of release, underscoring the urgency of applying the patches. Security teams should deploy the update immediately and verify that all affected components are patched.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "publishedAt": "2026-12-09T06:22:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-addresses-1-329-flaws-two-actively-explo",
+      "article-e1c9dd02",
+      "e1c9dd02",
+      "microsoft-addresses-1-329-flaws-two-actively-explo-2c527e",
+      "microsoft-addresses-1-329-flaws-two-actively-exploited"
+    ]
+  },
+  {
+    "slug": "ivanti-sap-watchguard-patch-critical-cvss-10-0-fla-190de777",
+    "title": "Ivanti, SAP, WatchGuard Patch Critical CVSS 10.0 Flaws",
+    "summary": "Ivanti, SAP, and WatchGuard issued patches for three CVSS 10.0 bugs that require no login. The most severe flaw permits remote code execution on Ivanti IT Service Management servers, while the others allow data read and modification in SAP Commerce Cloud. Apply the vendor patches immediately and verify that all affected systems are updated to mitigate the high-risk vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "publishedAt": "2026-12-09T06:22:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-sap-watchguard-patch-critical-cvss-10-0-fla",
+      "article-190de777",
+      "190de777",
+      "ivanti-sap-watchguard-patch-critical-cvss-10-0-fla-511067",
+      "ivanti-sap-watchguard-patch-critical-cvss-10-0-flaws"
+    ]
+  },
+  {
     "slug": "boards-question-ai-agent-reach-in-2027-add267cb",
     "title": "Boards Question AI Agent Reach in 2027",
     "summary": "Employees built AI agents in 2026, prompting boards in 2027 to demand visibility into their reach and security posture. The advisory outlines questions around data access, control, and compliance that security teams must answer to satisfy auditors and mitigate potential misuse. Security teams should document agent capabilities, implement monitoring, and prepare governance frameworks to address board inquiries.",
@@ -213,6 +308,27 @@ export const news: NewsBrief[] = [
       "article-42397f6d",
       "42397f6d",
       "chrome-159-released-for-android-3babe0"
+    ]
+  },
+  {
+    "slug": "ubuntu-php-regression-fixes-multiple-vulnerabiliti-8b3f294b",
+    "title": "Ubuntu PHP Regression Fixes Multiple Vulnerabilities",
+    "summary": "Ubuntu 26.10 and 26.04 LTS face PHP regression vulnerabilities in worker shutdown, OpenSSL-signed Phar archives, and CGI path handling. The flaws stem from improper memory management and signature verification, enabling arbitrary code execution or denial of service; CVE-2026-129182 is identified. Ubuntu has released an update correcting these regressions; administrators should apply the latest PHP package to mitigate the risks.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9185-2",
+    "publishedAt": "2026-12-09T00:54:11.000Z",
+    "cves": [
+      "CVE-2026-129182"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-php-regression-fixes-multiple-vulnerabiliti",
+      "article-8b3f294b",
+      "8b3f294b",
+      "ubuntu-php-regression-fixes-multiple-vulnerabiliti-7e77ee",
+      "ubuntu-php-regression-fixes-multiple-vulnerabilities"
     ]
   },
   {
@@ -1731,6 +1847,26 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "cve-2026-135333-privilege-escalation-in-sharepoint-db1af385",
+    "title": "CVE-2026-135333 Privilege Escalation in SharePoint",
+    "summary": "CVE-2026-135333 allows privilege escalation in Microsoft Office SharePoint via cross-site scripting during page generation, impacting authorized users. Improper input neutralization lets attackers inject malicious scripts that elevate privileges, potentially granting admin rights; no public exploit reported yet. Microsoft has issued a patch in the latest Office update; apply it immediately and enforce least-privilege controls now today.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135333"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-135333-privilege-escalation-in-sharepoint",
+      "article-db1af385",
+      "db1af385",
+      "cve-2026-135333-privilege-escalation-in-sharepoint-1fce4a"
     ]
   },
   {
@@ -9516,146 +9652,6 @@ export const news: NewsBrief[] = [
       "article-c0f99644",
       "c0f99644",
       "ai-lowers-barriers-to-device-hacking-3b225a"
-    ]
-  },
-  {
-    "slug": "texas-agency-faces-cyberattack-causing-office-outa-4e4721dd",
-    "title": "Texas Agency Faces Cyberattack Causing Office Outages",
-    "summary": "Texas officials investigate a cyberattack on the Texas Commission on Environmental Quality that has disrupted office operations. The attack likely involved unauthorized access or denial-of-service tactics, though specific techniques remain under investigation. Agencies are advised to review network segmentation, apply recent patches, and monitor for anomalous traffic and alerts daily.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/texas-cyberattack-environmental-outage",
-    "publishedAt": "2026-12-04T15:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "texas-agency-faces-cyberattack-causing-office-outa",
-      "article-4e4721dd",
-      "4e4721dd",
-      "texas-agency-faces-cyberattack-causing-office-outa-1c8be3",
-      "texas-agency-faces-cyberattack-causing-office-outages"
-    ]
-  },
-  {
-    "slug": "ai-agents-require-clear-accountability-before-depl-2fa4c973",
-    "title": "AI Agents Require Clear Accountability Before Deployment",
-    "summary": "The article warns that AI agents in networks must have clear authorization, change control, stoppage procedures, and accountability. Without governance, AI agents can make unauthorized changes and remain undetected, increasing risk. Teams should enforce strict access controls, audit trails, and incident response plans to manage AI agent risks comprehensively daily.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-    "publishedAt": "2026-12-04T15:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-require-clear-accountability-before-depl",
-      "article-2fa4c973",
-      "2fa4c973",
-      "ai-agents-require-clear-accountability-before-depl-7d9737",
-      "ai-agents-require-clear-accountability-before-deployment"
-    ]
-  },
-  {
-    "slug": "acronis-vulnerability-cve-2026-87887-exposes-sensi-31c5cae3",
-    "title": "Acronis Vulnerability CVE-2026-87887 Exposes Sensitive Data",
-    "summary": "Acronis Backup plugin for cPanel/WHM and Plesk extensions are vulnerable to CVE-2026-87887, a sensitive information disclosure flaw due to improper authorization. The flaw permits unauthenticated attackers to read protected data, and CISA has added it to the Known Exploited Vulnerabilities catalog. Administrators should apply the latest plugin or extension updates and enforce strict access controls to mitigate exposure.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230",
-    "publishedAt": "2026-12-04T14:59:35.000Z",
-    "cves": [
-      "CVE-2026-87887"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "acronis-vulnerability-cve-2026-87887-exposes-sensi",
-      "article-31c5cae3",
-      "31c5cae3",
-      "acronis-vulnerability-cve-2026-87887-exposes-sensi-3a037e",
-      "acronis-vulnerability-cve-2026-87887-exposes-sensitive-data"
-    ]
-  },
-  {
-    "slug": "socket-zero-automates-github-vulnerability-remedia-1870018b",
-    "title": "Socket Zero Automates GitHub Vulnerability Remediation",
-    "summary": "Socket Zero launches a service that automatically generates pull requests to remediate vulnerabilities in GitHub repositories. The tool applies patches and performs intelligent dependency upgrades, reducing manual effort and ensuring timely fixes for known security issues. Developers can integrate Socket Zero into CI/CD pipelines to maintain secure codebases without manual intervention.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/automated-remediation-prs",
-    "publishedAt": "2026-12-04T14:43:37.251Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "socket-zero-automates-github-vulnerability-remedia",
-      "article-1870018b",
-      "1870018b",
-      "socket-zero-automates-github-vulnerability-remedia-6101e6",
-      "socket-zero-automates-github-vulnerability-remediation"
-    ]
-  },
-  {
-    "slug": "80-409-espionage-commands-by-chinese-speaking-hack-4abf968a",
-    "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
-    "summary": "A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years. In a December 2 report, Apiiro said it recovered 80,409 commands linked to organizations in at least 23 countries.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
-    "publishedAt": "2026-12-04T14:24:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "80-409-espionage-commands-by-chinese-speaking-hack",
-      "article-4abf968a",
-      "4abf968a",
-      "80-409-espionage-commands-by-chinese-speaking-hack-49ae2d",
-      "80-409-espionage-commands-by-chinese-speaking-hackers-expose"
-    ]
-  },
-  {
-    "slug": "malicious-chrome-extensions-target-roblox-players-1fb4237a",
-    "title": "Malicious Chrome Extensions Target Roblox Players via YouTube Campaign",
-    "summary": "A coordinated campaign distributed malicious Chrome extensions through 820 YouTube videos, targeting Roblox players. The extensions harvest credentials and personal data via social engineering, requiring user interaction but exploiting no known vulnerability. Security teams should block the identified extensions, enforce browser whitelisting, and educate users to avoid suspicious online downloads.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-    "publishedAt": "2026-12-04T14:15:23.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Check Point Research",
-        "sourceUrl": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/"
-      }
-    ],
-    "aliases": [
-      "malicious-chrome-extensions-target-roblox-players",
-      "article-1fb4237a",
-      "1fb4237a",
-      "malicious-chrome-extensions-target-roblox-players-726601",
-      "malicious-chrome-extensions-target-roblox-players-via-youtub"
-    ]
-  },
-  {
-    "slug": "ai-reveals-potential-weaknesses-in-common-encrypti-caf03196",
-    "title": "AI Reveals Potential Weaknesses in Common Encryption Standards",
-    "summary": "AI analysis has identified potential weaknesses in widely used encryption standards, raising concerns about post-quantum cryptography readiness. The specific vulnerabilities remain unclear, but experts warn that current algorithms may be vulnerable to future quantum attacks. Organizations should review cryptographic libraries, plan for PQC migration, and monitor updates from NIST and vendors.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-    "publishedAt": "2026-12-04T14:14:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-reveals-potential-weaknesses-in-common-encrypti",
-      "article-caf03196",
-      "caf03196",
-      "ai-reveals-potential-weaknesses-in-common-encrypti-104d58",
-      "ai-reveals-potential-weaknesses-in-common-encryption-standar"
     ]
   }
 ];
