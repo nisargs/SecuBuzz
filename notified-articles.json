@@ -8428,5 +8428,10 @@
   "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
   "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
   "https://access.redhat.com/errata/RHSA-2026:111478",
-  "https://access.redhat.com/errata/RHSA-2026:111321"
+  "https://access.redhat.com/errata/RHSA-2026:111321",
+  "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
+  "https://access.redhat.com/errata/RHSA-2026:111464",
+  "https://access.redhat.com/errata/RHSA-2026:111487",
+  "https://access.redhat.com/errata/RHSA-2026:111322",
+  "https://access.redhat.com/errata/RHSA-2026:111387"
 ]

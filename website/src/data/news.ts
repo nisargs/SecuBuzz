@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "arctic-wolf-reports-rapid-exploitation-of-nemesiis-b284afb9",
+    "title": "Arctic Wolf Reports Rapid Exploitation of NemesIIS RCE",
+    "summary": "Arctic Wolf observed exploitation of 'CVE-2026-142748' ('NemesIIS') within hours, enabling unauthenticated RCE on 'ASP.NET'. Attackers executed arbitrary commands, enumerated systems, harvested 'ASP.NET' machine keys, and searched for credentials, API keys, and other sensitive data. Microsoft released an 'out-of-band' patch; administrators must apply it immediately and disable remote 'ASP.NET' endpoints as a temporary mitigation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
+    "publishedAt": "2026-12-09T23:29:40.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-reports-rapid-exploitation-of-nemesiis",
+      "article-b284afb9",
+      "b284afb9",
+      "arctic-wolf-reports-rapid-exploitation-of-nemesiis-4be322",
+      "arctic-wolf-reports-rapid-exploitation-of-nemesiis-rce"
+    ]
+  },
+  {
     "slug": "usn-9755-1-tar-vulnerabilities-2423ccab",
     "title": "USN-9755-1: tar vulnerabilities",
     "summary": "A local attacker with write access to a directory being backed up could possibly use this issue to influence the restore process and create, rename or overwrite files outside the intended extraction directory, resulting in unauthorized file modification or privilege escalation. (CVE-2026-18477) It was discovered that tar incorrectly handled hardlink targets when extracting an archive with the --one-top-level option.",
@@ -436,6 +457,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111464-moderate-luksmeta-security-update-215f2817",
+    "title": "RHSA-2026:111464: Moderate: luksmeta security update",
+    "summary": "An update for luksmeta is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111464",
+    "publishedAt": "2026-12-09T18:01:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111464-moderate-luksmeta-security-update",
+      "article-215f2817",
+      "215f2817",
+      "rhsa-2026-111464-moderate-luksmeta-security-update-2eef09"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111487-important-gstreamer1-plugins-base-666e20ef",
+    "title": "RHSA-2026:111487: Important: gstreamer1-plugins-base security update",
+    "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111487",
+    "publishedAt": "2026-12-09T17:52:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111487-important-gstreamer1-plugins-base",
+      "article-666e20ef",
+      "666e20ef",
+      "rhsa-2026-111487-important-gstreamer1-plugins-base-2eef09",
+      "rhsa-2026-111487-important-gstreamer1-plugins-base-security-"
+    ]
+  },
+  {
     "slug": "usn-9753-1-cups-vulnerabilities-a9bc05d7",
     "title": "USN-9753-1: CUPS vulnerabilities",
     "summary": "This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. This update disables support for job ticket comments by default. (CVE-2026-107655) It was discovered that CUPS did not properly handle job submission timeouts while a Send-Document request was in progress.",
@@ -601,6 +659,44 @@ export const news: NewsBrief[] = [
       "328acc80",
       "old-glibc-flaws-enable-privilege-escalation-code-e-d34200",
       "old-glibc-flaws-enable-privilege-escalation-code-execution"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111387-important-gstreamer1-plugins-base-bcc90143",
+    "title": "RHSA-2026:111387: Important: gstreamer1-plugins-base security update",
+    "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111387",
+    "publishedAt": "2026-12-09T16:16:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111387-important-gstreamer1-plugins-base",
+      "article-bcc90143",
+      "bcc90143",
+      "rhsa-2026-111387-important-gstreamer1-plugins-base-2eef05",
+      "rhsa-2026-111387-important-gstreamer1-plugins-base-security-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111322-important-libimobiledevice-securi-81f93901",
+    "title": "RHSA-2026:111322: Important: libimobiledevice security update",
+    "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111322",
+    "publishedAt": "2026-12-09T16:13:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111322-important-libimobiledevice-securi",
+      "article-81f93901",
+      "81f93901",
+      "rhsa-2026-111322-important-libimobiledevice-securi-2eef05",
+      "rhsa-2026-111322-important-libimobiledevice-security-update"
     ]
   },
   {
@@ -9665,96 +9761,6 @@ export const news: NewsBrief[] = [
       "article-0e193703",
       "0e193703",
       "red-hat-releases-spice-security-update-2ee491"
-    ]
-  },
-  {
-    "slug": "ai-models-reveal-internet-cryptography-flaws-6930f91b",
-    "title": "AI Models Reveal Internet Cryptography Flaws",
-    "summary": "OpenAI and Anthropic confirmed that researchers testing unreleased AI models discovered weaknesses in some internet cryptography. The flaws, described as underlying mathematical issues that have always existed, do not affect NIST post-quantum standards or Anthropic’s recent lattice papers. No immediate threat is posed, and the companies have not identified affected algorithms, leaving security teams to monitor developments.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
-    "publishedAt": "2026-12-07T12:53:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-models-reveal-internet-cryptography-flaws",
-      "article-6930f91b",
-      "6930f91b",
-      "ai-models-reveal-internet-cryptography-flaws-491bd1"
-    ]
-  },
-  {
-    "slug": "nrg-exposes-customer-data-theft-by-lockbit-24654433",
-    "title": "NRG Exposes Customer Data Theft by LockBit",
-    "summary": "A LockBit ransomware group claimed to have compromised Direct Energy, a subsidiary of NRG, exposing customer data. The attack leveraged a credential theft vector, potentially allowing attackers to access sensitive personal information, though no exploit or CVE is cited. NRG has announced a data breach and is working with law enforcement, urging affected customers to monitor accounts and change credentials.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-    "publishedAt": "2026-12-07T12:49:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nrg-exposes-customer-data-theft-by-lockbit",
-      "article-24654433",
-      "24654433",
-      "nrg-exposes-customer-data-theft-by-lockbit-a52532"
-    ]
-  },
-  {
-    "slug": "hisense-tv-tracks-users-even-after-ad-opt-out-f801c730",
-    "title": "Hisense TV Tracks Users Even After Ad Opt-Out",
-    "summary": "A teardown of a UK Hisense 55U65QEVS model showed the TV still sends screen-content fingerprints to an advertising company after users disable personalized ads. The tracking uses the TV’s audio channel, meaning any connected audio device could also transmit viewing data, exposing users to collection. Users should disable network connectivity or await a firmware update to stop the data transmission.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/",
-    "publishedAt": "2026-12-07T12:36:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hisense-tv-tracks-users-even-after-ad-opt-out",
-      "article-f801c730",
-      "f801c730",
-      "hisense-tv-tracks-users-even-after-ad-opt-out-12275e"
-    ]
-  },
-  {
-    "slug": "liberty-mutual-customers-photos-leaked-by-redwire-3acf784d",
-    "title": "Liberty Mutual Customers’ Photos Leaked by Redwire",
-    "summary": "Liberty Mutual customers’ home photos were allegedly leaked by the Redwire extortion group, according to the company’s investigation. The breach involved a vendor that handled insurance claim photos within the Liberty Mutual app, but no specific exploit or CVE is disclosed. Liberty Mutual is reviewing vendor security practices and advising customers to monitor accounts for unauthorized activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos",
-    "publishedAt": "2026-12-07T12:36:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "liberty-mutual-customers-photos-leaked-by-redwire",
-      "article-3acf784d",
-      "3acf784d",
-      "liberty-mutual-customers-photos-leaked-by-redwire-48cdef"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-mariadb-10-11-security-update-985b27ed",
-    "title": "Red Hat Releases MariaDB 10.11 Security Update",
-    "summary": "Red Hat issued a security update for the mariadb:10.11 module on RHEL 9.4 Update Services for SAP Solutions, addressing critical vulnerabilities. Red Hat Product Security rated the update as Important, with CVSS base scores available via the referenced CVE links for each affected flaw. Security teams should apply the update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109355",
-    "publishedAt": "2026-12-07T12:22:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-mariadb-10-11-security-update",
-      "article-985b27ed",
-      "985b27ed",
-      "red-hat-releases-mariadb-10-11-security-update-2ee491"
     ]
   }
 ];
