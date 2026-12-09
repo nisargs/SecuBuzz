@@ -11,6 +11,79 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "watchguard-security-advisory-av26-1244-497440c2",
+    "title": "WatchGuard security advisory (AV26-1244)",
+    "summary": "Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244",
+    "publishedAt": "2026-12-09T18:32:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "watchguard-security-advisory-av26-1244",
+      "article-497440c2",
+      "497440c2",
+      "watchguard-security-advisory-av26-1244-3353fc"
+    ]
+  },
+  {
+    "slug": "usn-9753-1-cups-vulnerabilities-a9bc05d7",
+    "title": "USN-9753-1: CUPS vulnerabilities",
+    "summary": "This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. This update disables support for job ticket comments by default. (CVE-2026-107655) It was discovered that CUPS did not properly handle job submission timeouts while a Send-Document request was in progress.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9753-1",
+    "publishedAt": "2026-12-09T17:45:59.000Z",
+    "cves": [
+      "CVE-2026-34980",
+      "CVE-2026-107655",
+      "CVE-2026-27447",
+      "CVE-2026-34978",
+      "CVE-2026-34979",
+      "CVE-2026-39314",
+      "CVE-2026-39316",
+      "CVE-2026-41079",
+      "CVE-2026-55453",
+      "CVE-2026-55480",
+      "CVE-2026-61702",
+      "CVE-2026-87875",
+      "CVE-2026-105326",
+      "CVE-2026-107885",
+      "CVE-2026-107886",
+      "CVE-2026-107888",
+      "CVE-2026-107890",
+      "CVE-2026-118978"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9753-1-cups-vulnerabilities",
+      "article-a9bc05d7",
+      "a9bc05d7",
+      "usn-9753-1-cups-vulnerabilities-7e24c6"
+    ]
+  },
+  {
+    "slug": "agentic-ai-accelerates-healthcare-threats-5550fd31",
+    "title": "Agentic AI Accelerates Healthcare Threats",
+    "summary": "Adversaries now employ agentic AI to target healthcare systems at machine speed, enabling rapid exploitation of clinical AI workflows. The technique leverages automated prompt injection, increasing the likelihood of unauthorized access to patient records and disrupting care delivery. Security teams should harden AI models, enforce strict data-access controls, and monitor for anomalous inference patterns to close the defensive window.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+    "publishedAt": "2026-12-09T17:40:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "agentic-ai-accelerates-healthcare-threats",
+      "article-5550fd31",
+      "5550fd31",
+      "agentic-ai-accelerates-healthcare-threats-1a0cd4"
+    ]
+  },
+  {
     "slug": "bank-data-stolen-before-extortion-threat-7a9fa3be",
     "title": "Bank Data Stolen Before Extortion Threat",
     "summary": "Hackers stole Social Security numbers and account details from International Bank of Commerce customers during a November incident. The breach exposed sensitive personal data, potentially enabling identity theft and financial fraud, though no exploitation of a specific vulnerability was disclosed. The bank has not released a patch but has notified affected customers and is investigating the intrusion source.",
@@ -29,6 +102,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "russia-linked-caspian-raven-hackers-target-36-enti-476339b5",
+    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "publishedAt": "2026-12-09T17:28:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russia-linked-caspian-raven-hackers-target-36-enti",
+      "article-476339b5",
+      "476339b5",
+      "russia-linked-caspian-raven-hackers-target-36-enti-4fbd48",
+      "russia-linked-caspian-raven-hackers-target-36-entities-in-cy"
+    ]
+  },
+  {
     "slug": "12-years-of-the-github-security-bug-bounty-program-55f5922c",
     "title": "12 years of the GitHub Security Bug Bounty program",
     "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.",
@@ -44,6 +136,24 @@ export const news: NewsBrief[] = [
       "article-55f5922c",
       "55f5922c",
       "12-years-of-the-github-security-bug-bounty-program-77d24f"
+    ]
+  },
+  {
+    "slug": "dolos-ai-attack-conceals-malicious-code-in-images-843c9d82",
+    "title": "Dolos AI Attack Conceals Malicious Code in Images",
+    "summary": "The Dolos threat uses steganography to embed malicious instructions within image files, targeting AI agents. This obfuscated prompt-injection vector can bypass conventional input validation, enabling attackers to alter AI behavior without detection. Defenders should implement image sanitization, monitor for anomalous model outputs, and enforce strict input-validation policies to mitigate the risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+    "publishedAt": "2026-12-09T16:58:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dolos-ai-attack-conceals-malicious-code-in-images",
+      "article-843c9d82",
+      "843c9d82",
+      "dolos-ai-attack-conceals-malicious-code-in-images-35337a"
     ]
   },
   {
@@ -245,6 +355,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "bedrock-data-launches-post-quantum-readiness-in-ar-125c9fa9",
+    "title": "Bedrock Data Launches Post-Quantum Readiness in ArgusAI",
+    "summary": "Bedrock Data introduced readiness features in its ArgusAI platform, targeting AI agents that rely on classical cryptography. The Agent DLP component enforces prevention, stopping AI agents from integrating services that use quantum-vulnerable encryption, thereby reducing data exposure risk. Security teams should adopt metadata lake to map data sensitivity and lineage, and apply DLP rules to secure AI workflows during migration.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/",
+    "publishedAt": "2026-12-09T14:46:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bedrock-data-launches-post-quantum-readiness-in-ar",
+      "article-125c9fa9",
+      "125c9fa9",
+      "bedrock-data-launches-post-quantum-readiness-in-ar-1109be",
+      "bedrock-data-launches-post-quantum-readiness-in-argusai"
+    ]
+  },
+  {
     "slug": "wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d",
     "title": "Wiz Launches Vulnerability Intel Exchange with OpenVEX",
     "summary": "Wiz has introduced the Vulnerability Intel Exchange, a platform that aggregates vendor-reported vulnerability data using the OpenVEX format. The exchange automatically applies verified vulnerability information across all shared customers, ensuring accurate impact assessments for affected products. Customers can subscribe to receive real-time updates and integrate the data into their own security workflows.",
@@ -261,6 +390,24 @@ export const news: NewsBrief[] = [
       "2d35a92d",
       "wiz-launches-vulnerability-intel-exchange-with-ope-e12e77",
       "wiz-launches-vulnerability-intel-exchange-with-openvex"
+    ]
+  },
+  {
+    "slug": "woolworths-halts-shopping-after-second-data-breach-34f3c260",
+    "title": "Woolworths Halts Shopping After Second Data Breach",
+    "summary": "Woolworths shut down its loyalty program after a second cyberattack exposed a customer database containing roughly 14 million Australian records. The compromised data included names, addresses, emails, phone numbers, loyalty card numbers, credit card details, and bank information, posing identity-theft risk. Security teams should enforce multi-factor authentication, conduct a forensic investigation, and notify affected customers while applying patches to systems.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
+    "publishedAt": "2026-12-09T14:42:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "woolworths-halts-shopping-after-second-data-breach",
+      "article-34f3c260",
+      "34f3c260",
+      "woolworths-halts-shopping-after-second-data-breach-6bcf33"
     ]
   },
   {
@@ -717,6 +864,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111337-moderate-cups-security-bug-fix-an-0d3969ab",
+    "title": "RHSA-2026:111337: Moderate: cups security, bug fix, and enhancement update",
+    "summary": "An update for cups is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111337",
+    "publishedAt": "2026-12-09T12:35:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111337-moderate-cups-security-bug-fix-an",
+      "article-0d3969ab",
+      "0d3969ab",
+      "rhsa-2026-111337-moderate-cups-security-bug-fix-an-2eef05",
+      "rhsa-2026-111337-moderate-cups-security-bug-fix-and-enhancem"
+    ]
+  },
+  {
     "slug": "red-hat-kernel-update-fixes-important-security-fla-92bf0857",
     "title": "Red Hat Kernel Update Fixes Important Security Flaws",
     "summary": "Red Hat issued a kernel update for RHEL 9, addressing security issues rated as Important. The advisory cites multiple CVE references with high CVSS scores, though specific identifiers are not enumerated in the description and mitigate potential exploitation. Install the kernel update immediately to close the vulnerabilities and preserve system stability.",
@@ -871,6 +1037,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111439-important-resource-agents-securit-9857a67e",
+    "title": "RHSA-2026:111439: Important: resource-agents security update",
+    "summary": "An update for resource-agents is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111439",
+    "publishedAt": "2026-12-09T11:53:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111439-important-resource-agents-securit",
+      "article-9857a67e",
+      "9857a67e",
+      "rhsa-2026-111439-important-resource-agents-securit-2eef09",
+      "rhsa-2026-111439-important-resource-agents-security-update"
+    ]
+  },
+  {
     "slug": "nemesiis-rce-exploitation-observed-in-wild-9ad78f25",
     "title": "NemesIIS RCE Exploitation Observed in Wild",
     "summary": "Hackers have exploited the NemesIIS pre-authentication RCE flaw affecting IIS servers running classic ASP.NET. CVE-2026-142748 allows attackers to execute arbitrary code on internet-facing hosts without credentials, with a CVSS score of 9.8, and has been observed in the wild. Microsoft released a patch on December 8, 2026; administrators should apply the cumulative update or install the specific security bulletin.",
@@ -888,6 +1073,25 @@ export const news: NewsBrief[] = [
       "article-9ad78f25",
       "9ad78f25",
       "nemesiis-rce-exploitation-observed-in-wild-232719"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111423-important-resource-agents-securit-b2950a1e",
+    "title": "RHSA-2026:111423: Important: resource-agents security update",
+    "summary": "An update for resource-agents is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111423",
+    "publishedAt": "2026-12-09T11:46:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111423-important-resource-agents-securit",
+      "article-b2950a1e",
+      "b2950a1e",
+      "rhsa-2026-111423-important-resource-agents-securit-2eef09",
+      "rhsa-2026-111423-important-resource-agents-security-update"
     ]
   },
   {
@@ -909,6 +1113,25 @@ export const news: NewsBrief[] = [
       "a4a27360",
       "nemesiis-vulnerability-exploited-hours-after-discl-34667b",
       "nemesiis-vulnerability-exploited-hours-after-disclosure"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111395-important-glib-networking-securit-cb776baa",
+    "title": "RHSA-2026:111395: Important: glib-networking security update",
+    "summary": "An update for glib-networking is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111395",
+    "publishedAt": "2026-12-09T11:41:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111395-important-glib-networking-securit",
+      "article-cb776baa",
+      "cb776baa",
+      "rhsa-2026-111395-important-glib-networking-securit-2eef06",
+      "rhsa-2026-111395-important-glib-networking-security-update"
     ]
   },
   {
@@ -9515,224 +9738,6 @@ export const news: NewsBrief[] = [
       "article-5ff0b9f5",
       "5ff0b9f5",
       "red-hat-issues-freerdp-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-osbuild-composer-security-update-ab7dd705",
-    "title": "Red Hat Releases osbuild-composer Security Update",
-    "summary": "Red Hat released a security update for osbuild-composer on RHEL 9.8 EUS, fixing vulnerabilities that could enable exploitation. The update addresses multiple flaws rated Important, with CVSS base scores linked via CVE references, indicating high potential for unauthorized code execution. Apply the patch immediately and verify installation to protect systems from the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109210",
-    "publishedAt": "2026-12-07T06:31:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-osbuild-composer-security-update",
-      "article-ab7dd705",
-      "ab7dd705",
-      "red-hat-releases-osbuild-composer-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "ciso-board-reporting-must-address-strategy-exposur-d473d0ef",
-    "title": "CISO Board Reporting Must Address Strategy, Exposure, Budget",
-    "summary": "The video explains how CISO board reporting should focus on strategy, exposure, and budget decisions. It demonstrates rebuilding failed slides by applying a maturity score of 2.14/5 to generate key risk indicators linked to business goals. Security teams should adopt this slide framework to ensure board decisions align with measurable risk metrics and recovery objectives.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/",
-    "publishedAt": "2026-12-07T06:30:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ciso-board-reporting-must-address-strategy-exposur",
-      "article-d473d0ef",
-      "d473d0ef",
-      "ciso-board-reporting-must-address-strategy-exposur-3729e2",
-      "ciso-board-reporting-must-address-strategy-exposure-budget"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-zero-day-cve-2026-145693-expose-4cdb9bb0",
-    "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Exposes 212,000 Webmail Sites",
-    "summary": "Microsoft Exchange Zero-Day CVE-2026-145693 exposed 212,000 webmail sites to the internet, allowing attackers to read or send email via victim browsers. The flaw permits credential theft and data exfiltration, and Microsoft issued emergency guidance and a patch on December 6, 2026. Security teams must apply the patch immediately and monitor for suspicious activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-    "publishedAt": "2026-12-07T06:16:21.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/"
-      }
-    ],
-    "aliases": [
-      "microsoft-exchange-zero-day-cve-2026-145693-expose",
-      "article-4cdb9bb0",
-      "4cdb9bb0",
-      "microsoft-exchange-zero-day-cve-2026-145693-expose-6434f1",
-      "microsoft-exchange-zero-day-cve-2026-145693-exposes-212-000-"
-    ]
-  },
-  {
-    "slug": "zizmor-analyzes-ci-cd-configs-for-security-flaws-b84524e7",
-    "title": "Zizmor Analyzes CI/CD Configs for Security Flaws",
-    "summary": "Zizmor is an open-source static analysis tool that scans GitHub Actions workflows, Dependabot, and pre-commit configurations for security issues. It detects misconfigurations such as template injection that expose repository tokens, enabling attackers to inject malicious code into CI pipelines. Integrating Zizmor into CI/CD workflows allows teams to identify and remediate these flaws before code execution, reducing credential theft risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
-    "publishedAt": "2026-12-07T06:00:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zizmor-analyzes-ci-cd-configs-for-security-flaws",
-      "article-b84524e7",
-      "b84524e7",
-      "zizmor-analyzes-ci-cd-configs-for-security-flaws-60ca11"
-    ]
-  },
-  {
-    "slug": "music-assistant-plex-provider-vulnerability-expose-a4f13971",
-    "title": "Music Assistant Plex Provider Vulnerability Exposes Sensitive Data",
-    "summary": "A CRLF injection flaw in Music Assistant’s Plex provider allows network-adjacent attackers to disclose sensitive information. Authentication is required to exploit the vulnerability, which has a CVSS score of 6.3, indicating medium-severity risk. Users should update to the latest Music Assistant release or apply vendor-issued patches to prevent data exposure.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1190/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "music-assistant-plex-provider-vulnerability-expose",
-      "article-a4f13971",
-      "a4f13971",
-      "music-assistant-plex-provider-vulnerability-expose-77f3ce",
-      "music-assistant-plex-provider-vulnerability-exposes-sensitiv"
-    ]
-  },
-  {
-    "slug": "music-assistant-airplay-vulnerability-exposes-sens-3c571ba9",
-    "title": "Music Assistant AirPlay Vulnerability Exposes Sensitive Data",
-    "summary": "A CRLF injection flaw in Music Assistant’s AirPlay component permits network-adjacent attackers to disclose sensitive information. Authentication is not required to exploit the flaw, which has a CVSS score of 5.3, indicating medium-severity risk. Users should upgrade to the latest Music Assistant version or apply vendor-issued patches to mitigate data exposure.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1189/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "music-assistant-airplay-vulnerability-exposes-sens",
-      "article-3c571ba9",
-      "3c571ba9",
-      "music-assistant-airplay-vulnerability-exposes-sens-77f3cb",
-      "music-assistant-airplay-vulnerability-exposes-sensitive-data"
-    ]
-  },
-  {
-    "slug": "music-assistant-imageproxy-ssrf-exposes-sensitive-d8981e96",
-    "title": "Music Assistant Imageproxy SSRF Exposes Sensitive Data",
-    "summary": "A server-side request forgery flaw in Music Assistant’s imageproxy lets attackers retrieve sensitive configuration data. Authentication is required, the flaw scores 6.8 CVSS, and could expose credentials if exploited, though no active exploitation has been seen. Music Assistant released a patch for imageproxy; administrators should apply it or disable external image requests to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1188/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "music-assistant-imageproxy-ssrf-exposes-sensitive",
-      "article-d8981e96",
-      "d8981e96",
-      "music-assistant-imageproxy-ssrf-exposes-sensitive-77f3cb",
-      "music-assistant-imageproxy-ssrf-exposes-sensitive-data"
-    ]
-  },
-  {
-    "slug": "linux-kernel-vmwgfx-driver-privilege-escalation-ex-ef8d2c49",
-    "title": "Linux Kernel vmwgfx Driver Privilege Escalation Exploit",
-    "summary": "A local privilege escalation flaw in Linux Kernel’s vmwgfx driver lets attackers who can run low-privileged code gain root privileges. The bug is an out-of-bounds write in dirty tracking, rated CVSS 8.8, and requires local code execution to trigger. Kernel maintainers released a patch; administrators should update to the latest kernel to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1184/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-vmwgfx-driver-privilege-escalation-ex",
-      "article-ef8d2c49",
-      "ef8d2c49",
-      "linux-kernel-vmwgfx-driver-privilege-escalation-ex-77f3cb",
-      "linux-kernel-vmwgfx-driver-privilege-escalation-exploit"
-    ]
-  },
-  {
-    "slug": "libreoffice-pdf-parser-integer-overflow-rce-ead6cf15",
-    "title": "LibreOffice PDF Parser Integer Overflow RCE",
-    "summary": "A remote code execution vulnerability in LibreOffice’s PDF parser allows attackers to run arbitrary code when a user opens a malicious file. The flaw is an integer overflow in PDF file parsing, rated CVSS 7.8, and is identified as CVE-2026-84234. LibreOffice has issued a patch; users should update to the latest version or apply the vendor’s fix to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1183/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-84234"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "libreoffice-pdf-parser-integer-overflow-rce",
-      "article-ead6cf15",
-      "ead6cf15",
-      "libreoffice-pdf-parser-integer-overflow-rce-77f3ca"
-    ]
-  },
-  {
-    "slug": "netbsd-lua-module-out-of-bounds-write-escalation-379f43bf",
-    "title": "NetBSD Lua Module Out-of-Bounds Write Escalation",
-    "summary": "A local privilege escalation vulnerability in NetBSD Kernel’s Lua module lets attackers who can execute low-privileged code gain root privileges. The bug is an out-of-bounds write, rated CVSS 8.8, and requires local code execution to trigger, identified as CVE-2026-92201. NetBSD maintainers released a patch; administrators should update to the latest kernel release to mitigate the flaw.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1182/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-92201"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "netbsd-lua-module-out-of-bounds-write-escalation",
-      "article-379f43bf",
-      "379f43bf",
-      "netbsd-lua-module-out-of-bounds-write-escalation-77f3ca"
-    ]
-  },
-  {
-    "slug": "octopus-deploy-ssrf-vulnerability-exposes-sensitiv-32ab7f9b",
-    "title": "Octopus Deploy SSRF Vulnerability Exposes Sensitive Data",
-    "summary": "A server-side request forgery flaw in Octopus Deploy’s ValidateCredentials endpoint allows unauthenticated remote attackers to disclose sensitive information. The vulnerability, assigned CVE-2026-144700, carries a CVSS score of 9.3 and is publicly documented with proof-of-concept code. Octopus Deploy has released a patch; administrators should update immediately or apply the provided mitigations.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1197/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-144700"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "octopus-deploy-ssrf-vulnerability-exposes-sensitiv",
-      "article-32ab7f9b",
-      "32ab7f9b",
-      "octopus-deploy-ssrf-vulnerability-exposes-sensitiv-77f3cf",
-      "octopus-deploy-ssrf-vulnerability-exposes-sensitive-data"
     ]
   }
 ];
