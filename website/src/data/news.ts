@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671",
+    "title": "Microsoft AI Safety Framework Treats Agents as Insider Risks",
+    "summary": "Microsoft unveiled its 'AI Safety Can't Wait' framework, treating AI agents as insider threats. The framework requires AI agents to have identities, enforce kill switches on systems, and mandates government testing of advanced models before release, with mandatory incident reporting. Adopting organizations must implement identity controls, enforce kill switches, and comply with testing and reporting obligations to mitigate insider risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/",
+    "publishedAt": "2026-12-09T07:30:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-ai-safety-framework-treats-agents-as-ins",
+      "article-51ff0671",
+      "51ff0671",
+      "microsoft-ai-safety-framework-treats-agents-as-ins-317e43",
+      "microsoft-ai-safety-framework-treats-agents-as-insider-risks"
+    ]
+  },
+  {
     "slug": "iis2bleed-turns-windows-memory-leak-into-unauthent-06e96f3f",
     "title": "IIS2Bleed Turns Windows Memory Leak into Unauthenticated RCE",
     "summary": "A flaw in HTTP.sys, the Windows driver for IIS, can leak server memory to any network user. Researchers showed the leak exposes ASP.NET cryptographic keys, enabling unauthenticated command execution, a 7.5-rated vulnerability. Microsoft has issued a patch; apply it immediately to block exploitation in the wild for all affected servers and monitor logs daily.",
@@ -68,6 +87,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "adversa-ai-aidr-platform-mitigates-coding-agent-ri-e1800982",
+    "title": "Adversa AI AIDR Platform Mitigates Coding Agent Risks",
+    "summary": "Adversa introduced its AIDR platform to monitor AI coding agents that operate with employee permissions. The platform tracks agents like Claude Code, Copilot, Cursor, and Codex, monitoring their interactions with MCP servers and other tools to detect configuration drift and damage. Security teams should deploy AIDR to observe agent behavior, enforce consistent configurations, and reduce the backlog of incident investigations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
+    "publishedAt": "2026-12-09T06:30:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adversa-ai-aidr-platform-mitigates-coding-agent-ri",
+      "article-e1800982",
+      "e1800982",
+      "adversa-ai-aidr-platform-mitigates-coding-agent-ri-2a640a",
+      "adversa-ai-aidr-platform-mitigates-coding-agent-risks"
+    ]
+  },
+  {
     "slug": "microsoft-addresses-1-329-flaws-two-actively-explo-e1c9dd02",
     "title": "Microsoft Addresses 1,329 Flaws, Two Actively Exploited",
     "summary": "Microsoft released a security update fixing a record 1,329 flaws across Windows, Office, SQL Server, Developer Tools, and SharePoint. Two publicly known vulnerabilities were actively exploited at the time of release, underscoring the urgency of applying the patches. Security teams should deploy the update immediately and verify that all affected components are patched.",
@@ -103,6 +141,24 @@ export const news: NewsBrief[] = [
       "190de777",
       "ivanti-sap-watchguard-patch-critical-cvss-10-0-fla-511067",
       "ivanti-sap-watchguard-patch-critical-cvss-10-0-flaws"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-gcc-toolset-16-for-security-7bc4d816",
+    "title": "Red Hat Updates GCC Toolset 16 for Security",
+    "summary": "Red Hat released a security update for gcc-toolset-16-gcc on RHEL 8, rated Moderate by Product Security. The update addresses multiple vulnerabilities, each with a CVSS base score listed in the CVE references, and mitigates potential code-execution risks. Administrators should apply the patch to all affected gcc-toolset installations to ensure compliance with the latest security posture.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111088",
+    "publishedAt": "2026-12-09T06:09:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-gcc-toolset-16-for-security",
+      "article-7bc4d816",
+      "7bc4d816",
+      "red-hat-updates-gcc-toolset-16-for-security-2eeefa"
     ]
   },
   {
@@ -198,6 +254,24 @@ export const news: NewsBrief[] = [
       "a128aa98",
       "anthropic-blocks-claude-ai-for-cryptography-attack-11b66e",
       "anthropic-blocks-claude-ai-for-cryptography-attacks"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-gstreamer1-for-security-f2e71f8e",
+    "title": "Red Hat Updates GStreamer1 for Security",
+    "summary": "Red Hat issued a security update for gstreamer1 on RHEL 8.4, rated Important by Product Security. The patch addresses multiple vulnerabilities, each with a CVSS base score provided in the CVE references, preventing potential remote code execution. Administrators should apply the update to all gstreamer1 installations to maintain system integrity and comply with security guidelines.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111081",
+    "publishedAt": "2026-12-09T04:22:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-gstreamer1-for-security",
+      "article-f2e71f8e",
+      "f2e71f8e",
+      "red-hat-updates-gstreamer1-for-security-2eeefa"
     ]
   },
   {
@@ -1850,6 +1924,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "windows-maps-use-after-free-enables-local-privileg-800761cc",
+    "title": "Windows Maps Use-After-Free Enables Local Privilege Escalation",
+    "summary": "A use-after-free flaw in Windows Maps (CVE-2026-85944) lets an authorized user locally elevate privileges. The flaw stems from improper memory handling during map rendering, enabling privileged code execution without authentication; no public exploit is known. Microsoft issued an out-of-band patch; apply it immediately and monitor for privilege changes in the environment.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-85944"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-maps-use-after-free-enables-local-privileg",
+      "article-800761cc",
+      "800761cc",
+      "windows-maps-use-after-free-enables-local-privileg-743ff2",
+      "windows-maps-use-after-free-enables-local-privilege-escalati"
+    ]
+  },
+  {
     "slug": "cve-2026-135333-privilege-escalation-in-sharepoint-db1af385",
     "title": "CVE-2026-135333 Privilege Escalation in SharePoint",
     "summary": "CVE-2026-135333 allows privilege escalation in Microsoft Office SharePoint via cross-site scripting during page generation, impacting authorized users. Improper input neutralization lets attackers inject malicious scripts that elevate privileges, potentially granting admin rights; no public exploit reported yet. Microsoft has issued a patch in the latest Office update; apply it immediately and enforce least-privilege controls now today.",
@@ -1867,27 +1962,6 @@ export const news: NewsBrief[] = [
       "article-db1af385",
       "db1af385",
       "cve-2026-135333-privilege-escalation-in-sharepoint-1fce4a"
-    ]
-  },
-  {
-    "slug": "windows-maps-use-after-free-enables-local-privileg-fc9ed0e1",
-    "title": "Windows Maps Use-After-Free Enables Local Privilege Escalation",
-    "summary": "A use-after-free flaw in Windows Maps lets an authorized attacker locally elevate privileges without user interaction. CVE-2026-87703 exploits a memory corruption bug triggered by a malicious Maps package, potentially granting SYSTEM rights in the Windows 11 environment. Microsoft released a patch in the latest cumulative update; apply it immediately to block privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-87703"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-maps-use-after-free-enables-local-privileg",
-      "article-fc9ed0e1",
-      "fc9ed0e1",
-      "windows-maps-use-after-free-enables-local-privileg-743f11",
-      "windows-maps-use-after-free-enables-local-privilege-escalati"
     ]
   },
   {
@@ -2577,21 +2651,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "sap-patches-critical-commerce-cloud-and-kyma-flaws-03930d5f",
-    "title": "SAP Patches Critical Commerce Cloud and Kyma Flaws",
-    "summary": "SAP released December 2026 patches for two critical flaws in Commerce Cloud and BTP Kyma Runtime. Both vulnerabilities, rated CVSS 10.0, allow unauthenticated network attackers to invoke protected functions without a user account or legitimate action, potentially exposing business data. Administrators should apply the SAP security updates immediately to mitigate the high-risk exposure.",
+    "slug": "sap-releases-critical-patches-for-commerce-cloud-a-8a67d3fd",
+    "title": "SAP Releases Critical Patches for Commerce Cloud and Kyma Runtime Vulnerabilities",
+    "summary": "SAP has issued critical patches for two vulnerabilities affecting its Commerce Cloud and Kyma Runtime services. The flaws, rated CVSS 10.0, allow unauthenticated attackers to execute arbitrary code via crafted requests, exposing sensitive business data. Administrators must immediately apply the updates and verify the new API Gateway and Commerce Cloud versions to mitigate the high-risk exposure.",
     "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/sap-released-security-updates/",
     "publishedAt": "2026-12-08T14:19:01.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+      }
+    ],
     "aliases": [
-      "sap-patches-critical-commerce-cloud-and-kyma-flaws",
-      "article-03930d5f",
-      "03930d5f",
-      "sap-patches-critical-commerce-cloud-and-kyma-flaws-1ef15f"
+      "sap-releases-critical-patches-for-commerce-cloud-a",
+      "article-8a67d3fd",
+      "8a67d3fd",
+      "sap-releases-critical-patches-for-commerce-cloud-a-1ef15f",
+      "sap-releases-critical-patches-for-commerce-cloud-and-kyma-ru"
     ]
   },
   {
@@ -3411,6 +3491,43 @@ export const news: NewsBrief[] = [
       "article-761b5b0c",
       "761b5b0c",
       "whatsapp-adds-on-device-ai-scam-alerts-575417"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110542-important-fence-agents-security-u-e564a97c",
+    "title": "RHSA-2026:110542: Important: fence-agents security update",
+    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110542",
+    "publishedAt": "2026-12-08T10:16:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110542-important-fence-agents-security-u",
+      "article-e564a97c",
+      "e564a97c",
+      "rhsa-2026-110542-important-fence-agents-security-u-2eee98",
+      "rhsa-2026-110542-important-fence-agents-security-update"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-important-sqlite-security-update-fff315ad",
+    "title": "Red Hat Releases Important SQLite Security Update",
+    "summary": "Red Hat issued security update RHSA-2026:110544 for sqlite affecting Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security rated impact Important, with CVSS base scores available via CVE links in References section for each vulnerability addressed. Administrators should apply the available sqlite update to systems running the affected RHEL 9.4 SAP Solutions release.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110544",
+    "publishedAt": "2026-12-08T10:11:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-important-sqlite-security-update",
+      "article-fff315ad",
+      "fff315ad",
+      "red-hat-releases-important-sqlite-security-update-2eee98"
     ]
   },
   {
@@ -9521,137 +9638,6 @@ export const news: NewsBrief[] = [
       "26209877",
       "exposing-a-vulnerable-keycloak-server-to-the-inter-57dd82",
       "exposing-a-vulnerable-keycloak-server-to-the-internet-fri-de"
-    ]
-  },
-  {
-    "slug": "doordash-reports-ai-driven-user-data-theft-201ed69a",
-    "title": "DoorDash Reports AI-Driven User Data Theft",
-    "summary": "DoorDash disclosed that cybercriminals used AI tools to exfiltrate customer names, phone numbers, and addresses. The breach did not compromise bank account details, payment card information, or passwords, but exposed personal identifiers that could facilitate phishing or identity theft. DoorDash should notify affected users, enhance AI monitoring, and enforce stricter access controls to protect personal data.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/doordash-data-breach-used-ai-tools",
-    "publishedAt": "2026-12-04T16:47:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "doordash-reports-ai-driven-user-data-theft",
-      "article-201ed69a",
-      "201ed69a",
-      "doordash-reports-ai-driven-user-data-theft-591200"
-    ]
-  },
-  {
-    "slug": "outages-reveal-vulnerability-of-authorized-network-87a31b0c",
-    "title": "Outages Reveal Vulnerability of Authorized Network Changes",
-    "summary": "A series of outages across FAA and Microsoft systems in November were caused by misconfigured authorized updates, exposing network fragility. The failures stemmed from improperly validated configuration changes that triggered cascading service disruptions, with no known public exploit but significant downtime for critical infrastructure. Both organizations have issued corrective patches and are reviewing change-management processes to prevent future incidents.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-    "publishedAt": "2026-12-04T16:25:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "outages-reveal-vulnerability-of-authorized-network",
-      "article-87a31b0c",
-      "87a31b0c",
-      "outages-reveal-vulnerability-of-authorized-network-5ff5d0",
-      "outages-reveal-vulnerability-of-authorized-network-changes"
-    ]
-  },
-  {
-    "slug": "hackers-target-russia-and-belarus-with-eagerbee-ba-943fccb7",
-    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-    "publishedAt": "2026-12-04T16:16:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-target-russia-and-belarus-with-eagerbee-ba",
-      "article-943fccb7",
-      "943fccb7",
-      "hackers-target-russia-and-belarus-with-eagerbee-ba-29748f",
-      "hackers-target-russia-and-belarus-with-eagerbee-backdoor-fea"
-    ]
-  },
-  {
-    "slug": "extortion-gang-sends-leaked-data-links-to-lifestan-a4ea2316",
-    "title": "Extortion Gang Sends Leaked Data Links to LifeStance Patients",
-    "summary": "A vendor breach exposed patient data, leading an extortion gang to email LifeStance patients a link to the leaked information. The phishing link could deliver malware or steal credentials, but no confirmed exploitation of LifeStance’s systems has been reported. LifeStance urges patients to avoid the link and monitor accounts while the vendor applies patches and notifies affected parties.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
-    "publishedAt": "2026-12-04T15:52:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "extortion-gang-sends-leaked-data-links-to-lifestan",
-      "article-a4ea2316",
-      "a4ea2316",
-      "extortion-gang-sends-leaked-data-links-to-lifestan-4aa8bf",
-      "extortion-gang-sends-leaked-data-links-to-lifestance-patient"
-    ]
-  },
-  {
-    "slug": "google-chrome-vulnerability-affects-versions-befor-02da9f0d",
-    "title": "Google Chrome Vulnerability Affects Versions Before 158.0.8127.107",
-    "summary": "A vulnerability in Google Chrome channel versions prior to 158.0.8127.107/108 for Windows/Mac and 158.0.8127.107 for Linux was identified. The flaw permits potential exploitation of browser code, yet no active exploitation has been reported and no CVE or CVSS score is disclosed. Google advises users and administrators to review the advisory link and apply updates as they become available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
-    "publishedAt": "2026-12-04T15:18:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-chrome-vulnerability-affects-versions-befor",
-      "article-02da9f0d",
-      "02da9f0d",
-      "google-chrome-vulnerability-affects-versions-befor-170ca6",
-      "google-chrome-vulnerability-affects-versions-before-158-0-81"
-    ]
-  },
-  {
-    "slug": "veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit-91d8d516",
-    "title": "Veeam Bugs, AI Linux Hacking, PLC2Shell Vulnerabilities",
-    "summary": "The advisory highlights exploited Veeam backup bugs, AI-assisted Linux hacking attempts, and PLC2Shell vulnerabilities affecting industrial control systems. These flaws allow attackers to gain unauthorized access or execute code, though no CVE identifiers or CVSS scores are disclosed. Affected vendors should review advisories, apply patches, and monitor for suspicious activity to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-    "publishedAt": "2026-12-04T15:13:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit",
-      "article-91d8d516",
-      "91d8d516",
-      "veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilit-77fd99",
-      "veeam-bugs-ai-linux-hacking-plc2shell-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "ai-lowers-barriers-to-device-hacking-c0f99644",
-    "title": "AI Lowers Barriers to Device Hacking",
-    "summary": "AI-assisted 'vibe hacking' enables individuals to modify devices and launch attacks with reduced technical skill. The trend leverages generative models to automate firmware exploitation, increasing the frequency and scale of potential breaches. Security teams should monitor AI agent behavior, enforce strict access controls, and adopt defensive tooling to mitigate emerging threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-    "publishedAt": "2026-12-04T15:00:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-lowers-barriers-to-device-hacking",
-      "article-c0f99644",
-      "c0f99644",
-      "ai-lowers-barriers-to-device-hacking-3b225a"
     ]
   }
 ];

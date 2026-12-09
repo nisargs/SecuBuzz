@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:44:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:48:51 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft AI Safety Framework Treats Agents as Insider Risks</title>
+      <link>https://secubuzz.com/news/microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671</guid>
+      <description><![CDATA[Microsoft unveiled its 'AI Safety Can't Wait' framework, treating AI agents as insider threats. The framework requires AI agents to have identities, enforce kill switches on systems, and mandates government testing of advanced models before release, with mandatory incident reporting. Adopting organizations must implement identity controls, enforce kill switches, and comply with testing and reporting obligations to mitigate insider risk.]]></description>
+      <pubDate>Wed, 09 Dec 2026 07:30:53 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>IIS2Bleed Turns Windows Memory Leak into Unauthenticated RCE</title>
       <link>https://secubuzz.com/news/iis2bleed-turns-windows-memory-leak-into-unauthent-06e96f3f</link>
@@ -35,6 +44,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Adversa AI AIDR Platform Mitigates Coding Agent Risks</title>
+      <link>https://secubuzz.com/news/adversa-ai-aidr-platform-mitigates-coding-agent-ri-e1800982</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adversa-ai-aidr-platform-mitigates-coding-agent-ri-e1800982</guid>
+      <description><![CDATA[Adversa introduced its AIDR platform to monitor AI coding agents that operate with employee permissions. The platform tracks agents like Claude Code, Copilot, Cursor, and Codex, monitoring their interactions with MCP servers and other tools to detect configuration drift and damage. Security teams should deploy AIDR to observe agent behavior, enforce consistent configurations, and reduce the backlog of incident investigations.]]></description>
+      <pubDate>Wed, 09 Dec 2026 06:30:47 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Microsoft Addresses 1,329 Flaws, Two Actively Exploited</title>
       <link>https://secubuzz.com/news/microsoft-addresses-1-329-flaws-two-actively-explo-e1c9dd02</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-addresses-1-329-flaws-two-actively-explo-e1c9dd02</guid>
@@ -50,6 +68,15 @@
       <description><![CDATA[Ivanti, SAP, and WatchGuard issued patches for three CVSS 10.0 bugs that require no login. The most severe flaw permits remote code execution on Ivanti IT Service Management servers, while the others allow data read and modification in SAP Commerce Cloud. Apply the vendor patches immediately and verify that all affected systems are updated to mitigate the high-risk vulnerabilities.]]></description>
       <pubDate>Wed, 09 Dec 2026 06:22:09 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates GCC Toolset 16 for Security</title>
+      <link>https://secubuzz.com/news/red-hat-updates-gcc-toolset-16-for-security-7bc4d816</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gcc-toolset-16-for-security-7bc4d816</guid>
+      <description><![CDATA[Red Hat released a security update for gcc-toolset-16-gcc on RHEL 8, rated Moderate by Product Security. The update addresses multiple vulnerabilities, each with a CVSS base score listed in the CVE references, and mitigates potential code-execution risks. Administrators should apply the patch to all affected gcc-toolset installations to ensure compliance with the latest security posture.]]></description>
+      <pubDate>Wed, 09 Dec 2026 06:09:07 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111088">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -96,6 +123,15 @@
       <pubDate>Wed, 09 Dec 2026 04:52:38 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html">The Hacker News</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Updates GStreamer1 for Security</title>
+      <link>https://secubuzz.com/news/red-hat-updates-gstreamer1-for-security-f2e71f8e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-gstreamer1-for-security-f2e71f8e</guid>
+      <description><![CDATA[Red Hat issued a security update for gstreamer1 on RHEL 8.4, rated Important by Product Security. The patch addresses multiple vulnerabilities, each with a CVSS base score provided in the CVE references, preventing potential remote code execution. Administrators should apply the update to all gstreamer1 installations to maintain system integrity and comply with security guidelines.]]></description>
+      <pubDate>Wed, 09 Dec 2026 04:22:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111081">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts</title>
@@ -420,42 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 20:09:00 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9744-1">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome 159 Adds 273 Security Fixes, Including ANGLE Overflow</title>
-      <link>https://secubuzz.com/news/chrome-159-adds-273-security-fixes-including-angle-60e7c1a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-159-adds-273-security-fixes-including-angle-60e7c1a9</guid>
-      <description><![CDATA[Google Chrome 159 is promoted to the stable channel, delivering 273 security fixes across Windows, Mac, and Linux platforms. Among the updates, CVE-2026-147933, a buffer overflow in the ANGLE graphics layer, is addressed, preventing potential remote code execution. Users should update to Chrome 159.0.8154.58 or later to apply the patches and maintain system integrity.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:08:25 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Chrome Extended Stable Update Addresses 25 CVEs</title>
-      <link>https://secubuzz.com/news/chrome-extended-stable-update-addresses-25-cves-e921d925</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-extended-stable-update-addresses-25-cves-e921d925</guid>
-      <description><![CDATA[Google Chrome released Extended Stable update 156.0.8078.149 for Windows and Mac, fixing 25 security issues. The update patches multiple vulnerabilities, notably CVE-2026-141683, CVE-2026-141692, and CVE-2026-147989, all rated Critical, plus several High CVEs. Users should install the update promptly to mitigate the identified critical risks via the Chrome update channel today.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:08:16 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01679392821.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9740-1: GStreamer Bad Plugins vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9740-1-gstreamer-bad-plugins-vulnerabilities-cbb670a1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9740-1-gstreamer-bad-plugins-vulnerabilities-cbb670a1</guid>
-      <description><![CDATA[This issue was previously fixed for Ubuntu 16.04 LTS and Ubuntu 18.04 LTS in USN-8205-1, but that fix could cause GStreamer Bad Plugins to crash when handling certain invalid MXF files. (CVE-2023-40474) Michael Randrianantenaina discovered that the MXF demuxer in GStreamer Bad Plugins incorrectly handled certain AES3 audio data, which could lead to an integer overflow.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:07:35 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9740-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>GitHub Releases gh Secure Repository Tool</title>
-      <link>https://secubuzz.com/news/github-releases-gh-secure-repository-tool-93fb3202</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-releases-gh-secure-repository-tool-93fb3202</guid>
-      <description><![CDATA[GitHub has released gh secure, a free command-line extension that enables core security settings for public repositories with a single command. The tool automates configuration of vulnerability alerts, secret scanning, and dependency review, streamlining initial security hardening. Security teams should run gh secure on new repositories and review the resulting settings to maintain compliance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:06:26 GMT</pubDate>
-      <source url="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/">GitHub Security Blog</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

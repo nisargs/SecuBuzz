@@ -8245,5 +8245,13 @@
   "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
   "https://ubuntu.com/security/notices/USN-9185-2",
   "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
-  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333"
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
+  "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+  "https://access.redhat.com/errata/RHSA-2026:111088",
+  "https://access.redhat.com/errata/RHSA-2026:111081",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
+  "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/",
+  "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
+  "https://access.redhat.com/errata/RHSA-2026:110544",
+  "https://access.redhat.com/errata/RHSA-2026:110542"
 ]
