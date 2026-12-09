@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ivanti-itsm-exploit-attempt-captured-after-cvss-10-3e3555c9",
+    "title": "Ivanti ITSM Exploit Attempt Captured After CVSS 10 Flaw",
+    "summary": "A honeypot captured an exploit attempt against Ivanti ITSM a day after a CVSS 10 flaw was disclosed, though the specific bug remains unknown. The flaw likely enables remote code execution, but no public proof-of-concept or CVE ID is available, leaving the precise impact unclear. Administrators should disable exposed ITSM interfaces and monitor traffic until an official patch is issued.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+    "publishedAt": "2026-12-09T14:23:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-itsm-exploit-attempt-captured-after-cvss-10",
+      "article-3e3555c9",
+      "3e3555c9",
+      "ivanti-itsm-exploit-attempt-captured-after-cvss-10-5547cd",
+      "ivanti-itsm-exploit-attempt-captured-after-cvss-10-flaw"
+    ]
+  },
+  {
+    "slug": "hackers-abuse-docsend-to-spread-fake-ledger-and-tr-872a639e",
+    "title": "Hackers Abuse DocSend to Spread Fake Ledger and Trezor Apps That Can Steal Crypto Wallet Recovery Phrases",
+    "summary": "A phishing campaign is using a document hosted on Dropbox DocSend to lure Windows users into installing malware that deploys fake Ledger and Trezor apps. The lookalikes can send cryptocurrency wallet recovery phrases to Telegram, and the fake Ledger app can also collect passwords.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-abuse-docsend/",
+    "publishedAt": "2026-12-09T13:51:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-abuse-docsend-to-spread-fake-ledger-and-tr",
+      "article-872a639e",
+      "872a639e",
+      "hackers-abuse-docsend-to-spread-fake-ledger-and-tr-741212",
+      "hackers-abuse-docsend-to-spread-fake-ledger-and-trezor-apps-"
+    ]
+  },
+  {
     "slug": "japanese-party-exposes-900-member-data-breach-d39e6ccc",
     "title": "Japanese Party Exposes 900 Member Data Breach",
     "summary": "Japan’s Democratic Party for the People suffered a data breach that exposed personal information of nearly 900 members and supporters. The attackers exploited a flaw in the party’s newly introduced membership management system, compromising user credentials and sensitive data. The party should conduct a full security audit, patch the system, and notify affected members to reset credentials.",
@@ -26,6 +64,29 @@ export const news: NewsBrief[] = [
       "article-d39e6ccc",
       "d39e6ccc",
       "japanese-party-exposes-900-member-data-breach-3f25b4"
+    ]
+  },
+  {
+    "slug": "ubuntu-d-bus-denial-of-service-vulnerabilities-fix-783677ee",
+    "title": "Ubuntu D-Bus Denial-of-Service Vulnerabilities Fixed in USN-9728-2",
+    "summary": "Ubuntu D-Bus contains three denial-of-service flaws identified by CVE-2026-120749, CVE-2026-128886, and CVE-2026-128987, affecting privileged clients, nonce-tcp listeners, and socket transports. Each flaw allows a local or unauthenticated attacker to crash or exhaust dbus-daemon resources, disrupting system services without code execution. Install the USN-9728-2 update immediately to patch all affected components and mitigate denial-of-service risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9728-2",
+    "publishedAt": "2026-12-09T13:27:12.000Z",
+    "cves": [
+      "CVE-2026-120749",
+      "CVE-2026-128886",
+      "CVE-2026-128987"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-d-bus-denial-of-service-vulnerabilities-fix",
+      "article-783677ee",
+      "783677ee",
+      "ubuntu-d-bus-denial-of-service-vulnerabilities-fix-7e2610",
+      "ubuntu-d-bus-denial-of-service-vulnerabilities-fixed-in-usn-"
     ]
   },
   {
@@ -67,6 +128,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-kernel-update-addresses-important-security-ec62869b",
+    "title": "Red Hat Kernel Update Addresses Important Security Issues",
+    "summary": "Red Hat released a kernel update for RHEL 10.0 Extended Update Support, addressing multiple security bugs classified as Important. The advisory references several CVE identifiers, each with a CVSS base score indicating high severity, but no specific CVE IDs are listed in the description. Apply the kernel update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111445",
+    "publishedAt": "2026-12-09T12:45:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-addresses-important-security",
+      "article-ec62869b",
+      "ec62869b",
+      "red-hat-kernel-update-addresses-important-security-2eef09",
+      "red-hat-kernel-update-addresses-important-security-issues"
+    ]
+  },
+  {
     "slug": "gvisor-flaws-chain-to-escalate-host-root-af63e918",
     "title": "gVisor Flaws Chain to Escalate Host Root",
     "summary": "Researchers found four gVisor vulnerabilities that let malicious containers escape and run code as host root. The flaws operated in default gVisor settings; the latest patch was released last week, but the chain remains exploitable. Administrators should apply the newest update, disable default sandboxing, and monitor host logs for suspicious activity.",
@@ -82,6 +162,25 @@ export const news: NewsBrief[] = [
       "article-af63e918",
       "af63e918",
       "gvisor-flaws-chain-to-escalate-host-root-16b98f"
+    ]
+  },
+  {
+    "slug": "red-hat-kernel-update-fixes-important-security-fla-92bf0857",
+    "title": "Red Hat Kernel Update Fixes Important Security Flaws",
+    "summary": "Red Hat issued a kernel update for RHEL 9, addressing security issues rated as Important. The advisory cites multiple CVE references with high CVSS scores, though specific identifiers are not enumerated in the description and mitigate potential exploitation. Install the kernel update immediately to close the vulnerabilities and preserve system stability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111239",
+    "publishedAt": "2026-12-09T12:28:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-kernel-update-fixes-important-security-fla",
+      "article-92bf0857",
+      "92bf0857",
+      "red-hat-kernel-update-fixes-important-security-fla-2eef01",
+      "red-hat-kernel-update-fixes-important-security-flaws"
     ]
   },
   {
@@ -625,6 +724,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111227-moderate-gcc-security-update-4ff509cc",
+    "title": "RHSA-2026:111227: Moderate: gcc security update",
+    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111227",
+    "publishedAt": "2026-12-09T08:12:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111227-moderate-gcc-security-update",
+      "article-4ff509cc",
+      "4ff509cc",
+      "rhsa-2026-111227-moderate-gcc-security-update-2eef01"
+    ]
+  },
+  {
     "slug": "microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671",
     "title": "Microsoft AI Safety Framework Treats Agents as Insider Risks",
     "summary": "Microsoft unveiled its 'AI Safety Can't Wait' framework, treating AI agents as insider threats. The framework requires AI agents to have identities, enforce kill switches on systems, and mandates government testing of advanced models before release, with mandatory incident reporting. Adopting organizations must implement identity controls, enforce kill switches, and comply with testing and reporting obligations to mitigate insider risk.",
@@ -641,6 +758,24 @@ export const news: NewsBrief[] = [
       "51ff0671",
       "microsoft-ai-safety-framework-treats-agents-as-ins-317e43",
       "microsoft-ai-safety-framework-treats-agents-as-insider-risks"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111139-moderate-gcc-security-update-84082c90",
+    "title": "RHSA-2026:111139: Moderate: gcc security update",
+    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111139",
+    "publishedAt": "2026-12-09T07:11:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111139-moderate-gcc-security-update",
+      "article-84082c90",
+      "84082c90",
+      "rhsa-2026-111139-moderate-gcc-security-update-2eeefd"
     ]
   },
   {
@@ -9549,134 +9684,6 @@ export const news: NewsBrief[] = [
       "9c5fe76d",
       "rhsa-2026-109215-important-xorg-x11-server-xwaylan-2ee48c",
       "rhsa-2026-109215-important-xorg-x11-server-xwayland-security"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109212-important-xorg-x11-server-xwaylan-4aea3131",
-    "title": "RHSA-2026:109212: Important: xorg-x11-server-Xwayland security update",
-    "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109212",
-    "publishedAt": "2026-12-07T03:39:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109212-important-xorg-x11-server-xwaylan",
-      "article-4aea3131",
-      "4aea3131",
-      "rhsa-2026-109212-important-xorg-x11-server-xwaylan-2ee48c",
-      "rhsa-2026-109212-important-xorg-x11-server-xwayland-security"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-freerdp-security-update-dbae36b9",
-    "title": "Red Hat Releases Important freerdp Security Update",
-    "summary": "Red Hat issued an important security update for the freerdp remote desktop client on RHEL 9.4 Update Services for SAP Solutions. The update addresses multiple vulnerabilities with CVSS scores indicated in the CVE references, though specific CVE IDs are not listed in the advisory. Red Hat recommends applying the update immediately to mitigate potential remote code execution risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109221",
-    "publishedAt": "2026-12-07T03:34:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-freerdp-security-update",
-      "article-dbae36b9",
-      "dbae36b9",
-      "red-hat-releases-important-freerdp-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109223-important-ghostscript-security-up-5d92091c",
-    "title": "RHSA-2026:109223: Important: ghostscript security update",
-    "summary": "An update for ghostscript is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109223",
-    "publishedAt": "2026-12-07T03:20:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109223-important-ghostscript-security-up",
-      "article-5d92091c",
-      "5d92091c",
-      "rhsa-2026-109223-important-ghostscript-security-up-2ee48c",
-      "rhsa-2026-109223-important-ghostscript-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-glib2-security-update-d768a843",
-    "title": "Red Hat Releases Moderate glib2 Security Update",
-    "summary": "Red Hat released a moderate security update for glib2 on RHEL8. The update addresses multiple vulnerabilities with a CVSS base score ranging from 5.0 to 7.5, mitigating potential denial-of-service and memory corruption risks that could compromise stability. Security teams should apply the glib2 patch, verify installation via Red Hat's advisory, and monitor for any residual issues to maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109206",
-    "publishedAt": "2026-12-07T02:59:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-glib2-security-update",
-      "article-d768a843",
-      "d768a843",
-      "red-hat-releases-moderate-glib2-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-xwayland-update-for-rhel-9-6-26b0a62c",
-    "title": "Red Hat Issues Xwayland Update for RHEL 9.6",
-    "summary": "Red Hat released an update for the Xorg Xwayland server on RHEL 9.6 Extended Update Support, addressing a security flaw identified by Red Hat Product Security. The flaw, rated Important, could allow an attacker to exploit the Xwayland rendering subsystem, potentially leading to privilege escalation or denial of service. Red Hat recommends applying the update immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109216",
-    "publishedAt": "2026-12-07T02:53:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-xwayland-update-for-rhel-9-6",
-      "article-26b0a62c",
-      "26b0a62c",
-      "red-hat-issues-xwayland-update-for-rhel-9-6-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-xwayland-security-update-19c50839",
-    "title": "Red Hat Releases Xwayland Security Update",
-    "summary": "Red Hat released an update for the Xorg Xwayland server on RHEL 10.0 Extended Update Support, addressing a security flaw identified by Red Hat Product Security. The flaw, rated Important, could allow an attacker to exploit the Xwayland rendering subsystem, potentially leading to privilege escalation or denial of service. Red Hat recommends applying the update immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109213",
-    "publishedAt": "2026-12-07T02:49:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-xwayland-security-update",
-      "article-19c50839",
-      "19c50839",
-      "red-hat-releases-xwayland-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "zstd-update-for-rhel-10-7264c4a7",
-    "title": "zstd update for RHEL 10",
-    "summary": "An update for zstd on RHEL 10 addresses security issues identified by Red Hat Product Security, referencing multiple CVE entries. The vulnerabilities carry an Important impact rating, with CVSS base scores available via the linked CVE references. Red Hat recommends applying the patch promptly to prevent exploitation of the compression library.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109203",
-    "publishedAt": "2026-12-07T02:22:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zstd-update-for-rhel-10",
-      "article-7264c4a7",
-      "7264c4a7",
-      "zstd-update-for-rhel-10-2ee48c"
     ]
   }
 ];
