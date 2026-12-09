@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:46:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:45:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bank Data Stolen Before Extortion Threat</title>
+      <link>https://secubuzz.com/news/bank-data-stolen-before-extortion-threat-7a9fa3be</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bank-data-stolen-before-extortion-threat-7a9fa3be</guid>
+      <description><![CDATA[Hackers stole Social Security numbers and account details from International Bank of Commerce customers during a November incident. The breach exposed sensitive personal data, potentially enabling identity theft and financial fraud, though no exploitation of a specific vulnerability was disclosed. The bank has not released a patch but has notified affected customers and is investigating the intrusion source.]]></description>
+      <pubDate>Wed, 09 Dec 2026 17:30:00 GMT</pubDate>
+      <source url="https://therecord.media/texas-bank-cyberattack-ransomware">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>12 years of the GitHub Security Bug Bounty program</title>
+      <link>https://secubuzz.com/news/12-years-of-the-github-security-bug-bounty-program-55f5922c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/12-years-of-the-github-security-bug-bounty-program-55f5922c</guid>
+      <description><![CDATA[2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.]]></description>
+      <pubDate>Wed, 09 Dec 2026 17:01:50 GMT</pubDate>
+      <source url="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chrome Update Addresses Six Critical Vulnerabilities</title>
+      <link>https://secubuzz.com/news/chrome-update-addresses-six-critical-vulnerabiliti-a117c0bc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-update-addresses-six-critical-vulnerabiliti-a117c0bc</guid>
+      <description><![CDATA[Google released a December 8 Chrome update that incorporates 273 security fixes, including six flaws rated as critical. The critical issues, though not publicly exploited at the time, could have enabled remote code execution or privilege escalation if left unpatched. Users are advised to install the latest Chrome version immediately to mitigate potential risks.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:33:04 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Old glibc Flaws Enable Privilege Escalation, Code Execution</title>
       <link>https://secubuzz.com/news/old-glibc-flaws-enable-privilege-escalation-code-e-328acc80</link>
@@ -98,6 +125,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Emperador Ransomware Disables 30 Vendors&apos; Security Software</title>
+      <link>https://secubuzz.com/news/emperador-ransomware-disables-30-vendors-security-986a3782</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/emperador-ransomware-disables-30-vendors-security-986a3782</guid>
+      <description><![CDATA[Emperador ransomware operators deploy a Windows utility named SystemKiller to terminate endpoint protection from 30 vendors before encrypting victim files. SystemKiller exploits a Microsoft-signed driver to bypass security controls, enabling the malware to operate undetected during encryption. Security teams should update endpoint protection signatures, disable the vulnerable driver, and monitor for SystemKiller activity to prevent compromise.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:39:59 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/emperador-ransomware-uses-systemkiller/">Cyber Security News</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
       <title>Zenity Adds Sandbox for AI Agent Skill Testing</title>
       <link>https://secubuzz.com/news/zenity-adds-sandbox-for-ai-agent-skill-testing-c928ed31</link>
       <guid isPermaLink="true">https://secubuzz.com/news/zenity-adds-sandbox-for-ai-agent-skill-testing-c928ed31</guid>
@@ -113,6 +149,15 @@
       <description><![CDATA[Researchers linked HasanBroker, operator of stolen-data forum Breached.st, to a Bosnian individual in Bosnia and Herzegovina via a Telegram handle. The investigation traced the handle to TikTok, Instagram, and other platforms, establishing a private-sector attribution and providing context for the forum's operational footprint. No remediation is required; the findings do not affect system security or vendor patches.]]></description>
       <pubDate>Wed, 09 Dec 2026 14:28:31 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hasanbrokers-hidden-identity/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>TURNTAG Malware Alters Safety Settings on Internet-Exposed PLCs</title>
+      <link>https://secubuzz.com/news/turntag-malware-alters-safety-settings-on-internet-f240056e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/turntag-malware-alters-safety-settings-on-internet-f240056e</guid>
+      <description><![CDATA[Dragos researchers identified TURNTAG, an industrial control systems malware that targets internet-exposed Rockwell Automation PLCs across water, wastewater, oil and gas manufacturing facilities. The malware modifies alarm and safety parameters, potentially disabling critical safety interlocks and enabling attackers to manipulate process operations. Operators should update PLC firmware, enforce network segmentation, and monitor for anomalous configuration changes to mitigate TURNTAG threats.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:27:04 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html">The Hacker News</source>
       <category>General</category>
     </item>
     <item>
@@ -233,6 +278,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Issues Update for gstreamer1-plugins-base Vulnerability</title>
+      <link>https://secubuzz.com/news/red-hat-issues-update-for-gstreamer1-plugins-base-39808019</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-update-for-gstreamer1-plugins-base-39808019</guid>
+      <description><![CDATA[Red Enterprise Linux 10.0 Extended Update Support users face a vulnerability in gstreamer1-plugins-base that could allow remote code execution. The flaw stems from improper input validation during media processing, potentially enabling attackers to trigger arbitrary code execution; CVSS base score is provided via linked CVE references. Red Hat recommends applying the available update immediately; no work-arounds are published.]]></description>
+      <pubDate>Wed, 09 Dec 2026 12:54:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111448">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:111449: Important: webkit2gtk3 security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-111449-important-webkit2gtk3-security-up-73065049</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111449-important-webkit2gtk3-security-up-73065049</guid>
@@ -249,6 +303,15 @@
       <pubDate>Wed, 09 Dec 2026 12:50:53 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/">Help Net Security</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Update for webkit2gtk3 Vulnerability</title>
+      <link>https://secubuzz.com/news/red-hat-issues-update-for-webkit2gtk3-vulnerabilit-db3cd5dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-update-for-webkit2gtk3-vulnerabilit-db3cd5dd</guid>
+      <description><![CDATA[Red Enterprise Linux 8.4 Advanced Mission Critical Update Support users encounter a vulnerability in webkit2gtk3 that could enable remote code execution. The flaw arises from insufficient bounds checking during HTML rendering, potentially allowing attackers to execute arbitrary code; CVSS base score is available via CVE references. Red Hat advises installing the released patch immediately; no work-arounds are documented.]]></description>
+      <pubDate>Wed, 09 Dec 2026 12:50:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111450">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Kernel Update Addresses Important Security Issues</title>
@@ -368,6 +431,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>RHSA-2026:111339: Moderate: cups security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111339-moderate-cups-security-update-eb13e90e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111339-moderate-cups-security-update-eb13e90e</guid>
+      <description><![CDATA[An update for cups is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:36:48 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111339">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Fake Payment Docs Deliver Farfli RAT to Windows PCs</title>
+      <link>https://secubuzz.com/news/fake-payment-docs-deliver-farfli-rat-to-windows-pc-721963ea</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-payment-docs-deliver-farfli-rat-to-windows-pc-721963ea</guid>
+      <description><![CDATA[Hackers used ZIP archives disguised as payment summaries to deliver Farfli RAT to Windows PCs via a messaging platform. The payload, masquerading as a financial document, runs on execution and loads a 64-bit remote access trojan into memory, granting attackers persistent control. Security teams should block ZIP attachments, enforce strict attachment policies, and use endpoint detection to remove the RAT.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:31:45 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-payment-documents-farfli-rat/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Chrome, Firefox Patch 387 Vulnerabilities</title>
       <link>https://secubuzz.com/news/chrome-firefox-patch-387-vulnerabilities-ccfa7da9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/chrome-firefox-patch-387-vulnerabilities-ccfa7da9</guid>
@@ -375,87 +456,6 @@
       <pubDate>Wed, 09 Dec 2026 11:30:21 GMT</pubDate>
       <source url="https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/">SecurityWeek</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Penetration Testing Predictions Address Shortening Exploitation Windows</title>
-      <link>https://secubuzz.com/news/ai-penetration-testing-predictions-address-shorten-0bb52f3a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-penetration-testing-predictions-address-shorten-0bb52f3a</guid>
-      <description><![CDATA[Enterprise infrastructure security models face challenges as the timeframe between vulnerability discovery and threat exploitation narrows to three days or less. Annual penetration testing checkpoints fail to maintain accurate defensive coverage against rapid exploit developments in modern environments. Security teams must implement continuous validation capabilities and adopt AI-driven testing frameworks to maintain dynamic defensive readiness.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:30:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CVE-2026-142748 Exploited Within Hours of Disclosure</title>
-      <link>https://secubuzz.com/news/cve-2026-142748-exploited-within-hours-of-disclosu-a377e4d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-142748-exploited-within-hours-of-disclosu-a377e4d4</guid>
-      <description><![CDATA[CVE-2026-142748, a critical unauthenticated RCE flaw in Microsoft IIS with classic ASP.NET, has been actively exploited within hours of its public disclosure. Scoring CVSS 9.8, the flaw lets attackers run arbitrary code via malformed HTTP requests without authentication, compromising exposed IIS instances. Microsoft released a patch; admins should apply it immediately and disable ASP.NET on non-ASP.NET sites.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:26:24 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows Lock Screen Bypass Flaw Fixed in Latest Update</title>
-      <link>https://secubuzz.com/news/windows-lock-screen-bypass-flaw-fixed-in-latest-up-3b88ca4a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-lock-screen-bypass-flaw-fixed-in-latest-up-3b88ca4a</guid>
-      <description><![CDATA[Microsoft released a Windows update that patches a flaw allowing attackers to bypass the lock screen and gain unauthorized access without authentication. The vulnerability, which could be exploited remotely via crafted input to the lock screen service, undermines the OS's authentication chain. Administrators should apply the latest cumulative update immediately and verify that lock screen authentication is functioning correctly.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:24:56 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111343: Important: libimobiledevice security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111343-important-libimobiledevice-securi-985e54f9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111343-important-libimobiledevice-securi-985e54f9</guid>
-      <description><![CDATA[An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:23:46 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111343">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top XDR Platforms Highlighted for Indian Regulatory Compliance</title>
-      <link>https://secubuzz.com/news/top-xdr-platforms-highlighted-for-indian-regulator-02927621</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-xdr-platforms-highlighted-for-indian-regulator-02927621</guid>
-      <description><![CDATA[Indian enterprises are rapidly deploying Extended Detection and Response solutions to mitigate rising cyber threats across digital operations. Compliance requirements under the DPDP Act and CERT-In mandates directing six-hour incident reporting drive the adoption of automated detection capabilities. Security teams are evaluating top XDR platforms to accelerate incident response workflows and fulfill local statutory data security obligations.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:15:55 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-xdr-platforms-for-indian-businesses-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Analysis Compares Pricing Models of 10 XDR Platforms</title>
-      <link>https://secubuzz.com/news/analysis-compares-pricing-models-of-10-xdr-platfor-a8d98bb4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/analysis-compares-pricing-models-of-10-xdr-platfor-a8d98bb4</guid>
-      <description><![CDATA[Security research evaluates the complex pricing structures and value propositions of 10 Extended Detection and Response (XDR) platforms. Vendor pricing models often obscure total costs through unlisted quotes, feature bundling, tiered modules, and data-retention surcharges that drive up data economics at enterprise scale.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:13:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-xdr-platforms-compared-on-pricing-value-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>WordPress Plugin Feeds Poisoned to Create Rogue Admins</title>
-      <link>https://secubuzz.com/news/wordpress-plugin-feeds-poisoned-to-create-rogue-ad-a240a5a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wordpress-plugin-feeds-poisoned-to-create-rogue-ad-a240a5a9</guid>
-      <description><![CDATA[A supply-chain attack poisoned notification feeds for eight WordPress plugins, injecting malicious JavaScript that creates hidden administrator accounts. Attackers avoided modifying plugin code on WordPress.org, instead compromising the remote feed delivery to inject the payload without user interaction. Security teams should verify plugin notification URLs, block malicious feeds, and audit administrator accounts for unauthorized additions.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:07:42 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Anthropic Enables Claude Agents to Use Individual Credentials</title>
-      <link>https://secubuzz.com/news/anthropic-enables-claude-agents-to-use-individual-e1c40b5d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-enables-claude-agents-to-use-individual-e1c40b5d</guid>
-      <description><![CDATA[Anthropic introduced Workload Authorization Grant (WAG), an OAuth-based mechanism that lets Claude agents request service access under their own identities, replacing shared API keys. The change resolves ambiguity where shared credentials obscure which agent performed a request, potentially granting excessive permissions.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:05:17 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Emperador Ransomware Disables Security with SystemKiller</title>
-      <link>https://secubuzz.com/news/emperador-ransomware-disables-security-with-system-9ba8777e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/emperador-ransomware-disables-security-with-system-9ba8777e</guid>
-      <description><![CDATA[The Emperador ransomware group employs a Microsoft-signed custom tool called SystemKiller to disable security products from 30 vendors before encrypting victim files. SystemKiller leverages legitimate signed binaries to evade detection, terminating antivirus, endpoint protection, and security-information-event-management services. Security teams should block SystemKiller binaries, enforce application whitelisting, and monitor for process termination events to defend against this threat.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/">BleepingComputer</source>
-      <category>Ransomware</category>
     </item>
   </channel>
 </rss>

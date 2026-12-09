@@ -11,6 +11,61 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "bank-data-stolen-before-extortion-threat-7a9fa3be",
+    "title": "Bank Data Stolen Before Extortion Threat",
+    "summary": "Hackers stole Social Security numbers and account details from International Bank of Commerce customers during a November incident. The breach exposed sensitive personal data, potentially enabling identity theft and financial fraud, though no exploitation of a specific vulnerability was disclosed. The bank has not released a patch but has notified affected customers and is investigating the intrusion source.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/texas-bank-cyberattack-ransomware",
+    "publishedAt": "2026-12-09T17:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bank-data-stolen-before-extortion-threat",
+      "article-7a9fa3be",
+      "7a9fa3be",
+      "bank-data-stolen-before-extortion-threat-5dfc2a"
+    ]
+  },
+  {
+    "slug": "12-years-of-the-github-security-bug-bounty-program-55f5922c",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "publishedAt": "2026-12-09T17:01:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "12-years-of-the-github-security-bug-bounty-program",
+      "article-55f5922c",
+      "55f5922c",
+      "12-years-of-the-github-security-bug-bounty-program-77d24f"
+    ]
+  },
+  {
+    "slug": "chrome-update-addresses-six-critical-vulnerabiliti-a117c0bc",
+    "title": "Chrome Update Addresses Six Critical Vulnerabilities",
+    "summary": "Google released a December 8 Chrome update that incorporates 273 security fixes, including six flaws rated as critical. The critical issues, though not publicly exploited at the time, could have enabled remote code execution or privilege escalation if left unpatched. Users are advised to install the latest Chrome version immediately to mitigate potential risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
+    "publishedAt": "2026-12-09T16:33:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-update-addresses-six-critical-vulnerabiliti",
+      "article-a117c0bc",
+      "a117c0bc",
+      "chrome-update-addresses-six-critical-vulnerabiliti-7b137f",
+      "chrome-update-addresses-six-critical-vulnerabilities"
+    ]
+  },
+  {
     "slug": "old-glibc-flaws-enable-privilege-escalation-code-e-328acc80",
     "title": "Old glibc Flaws Enable Privilege Escalation, Code Execution",
     "summary": "Four long-standing glibc vulnerabilities, including CVE-2026-136270, allow local attackers to gain elevated privileges or execute code with application permissions on Linux systems. The flaws stem from improper handling of legacy glibc functions, enabling attackers to bypass security checks in affected applications. Linux distributions have released patches; administrators should update glibc to the latest version and audit systems for legacy usage.",
@@ -209,6 +264,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "emperador-ransomware-disables-30-vendors-security-986a3782",
+    "title": "Emperador Ransomware Disables 30 Vendors' Security Software",
+    "summary": "Emperador ransomware operators deploy a Windows utility named SystemKiller to terminate endpoint protection from 30 vendors before encrypting victim files. SystemKiller exploits a Microsoft-signed driver to bypass security controls, enabling the malware to operate undetected during encryption. Security teams should update endpoint protection signatures, disable the vulnerable driver, and monitor for SystemKiller activity to prevent compromise.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/emperador-ransomware-uses-systemkiller/",
+    "publishedAt": "2026-12-09T14:39:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "emperador-ransomware-disables-30-vendors-security",
+      "article-986a3782",
+      "986a3782",
+      "emperador-ransomware-disables-30-vendors-security-2ef049",
+      "emperador-ransomware-disables-30-vendors-security-software"
+    ]
+  },
+  {
     "slug": "zenity-adds-sandbox-for-ai-agent-skill-testing-c928ed31",
     "title": "Zenity Adds Sandbox for AI Agent Skill Testing",
     "summary": "Zenity expanded its AI agent security platform by adding a Detonation Chamber sandbox to evaluate AI skills before deployment. The sandbox detects malicious or vulnerable behaviors, preventing installation of unsafe AI packages and reducing supply-chain risk. Organizations can enable the sandbox and updated Software Package Protection to safely integrate AI agents into their environments.",
@@ -243,6 +317,25 @@ export const news: NewsBrief[] = [
       "416977ad",
       "researchers-trace-hasanbroker-to-bosnian-individua-7abed4",
       "researchers-trace-hasanbroker-to-bosnian-individual-via-tele"
+    ]
+  },
+  {
+    "slug": "turntag-malware-alters-safety-settings-on-internet-f240056e",
+    "title": "TURNTAG Malware Alters Safety Settings on Internet-Exposed PLCs",
+    "summary": "Dragos researchers identified TURNTAG, an industrial control systems malware that targets internet-exposed Rockwell Automation PLCs across water, wastewater, oil and gas manufacturing facilities. The malware modifies alarm and safety parameters, potentially disabling critical safety interlocks and enabling attackers to manipulate process operations. Operators should update PLC firmware, enforce network segmentation, and monitor for anomalous configuration changes to mitigate TURNTAG threats.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "publishedAt": "2026-12-09T14:27:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "turntag-malware-alters-safety-settings-on-internet",
+      "article-f240056e",
+      "f240056e",
+      "turntag-malware-alters-safety-settings-on-internet-f751f4",
+      "turntag-malware-alters-safety-settings-on-internet-exposed-p"
     ]
   },
   {
@@ -492,6 +585,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-update-for-gstreamer1-plugins-base-39808019",
+    "title": "Red Hat Issues Update for gstreamer1-plugins-base Vulnerability",
+    "summary": "Red Enterprise Linux 10.0 Extended Update Support users face a vulnerability in gstreamer1-plugins-base that could allow remote code execution. The flaw stems from improper input validation during media processing, potentially enabling attackers to trigger arbitrary code execution; CVSS base score is provided via linked CVE references. Red Hat recommends applying the available update immediately; no work-arounds are published.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111448",
+    "publishedAt": "2026-12-09T12:54:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-update-for-gstreamer1-plugins-base",
+      "article-39808019",
+      "39808019",
+      "red-hat-issues-update-for-gstreamer1-plugins-base-2eef09",
+      "red-hat-issues-update-for-gstreamer1-plugins-base-vulnerabil"
+    ]
+  },
+  {
     "slug": "rhsa-2026-111449-important-webkit2gtk3-security-up-73065049",
     "title": "RHSA-2026:111449: Important: webkit2gtk3 security update",
     "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -527,6 +639,25 @@ export const news: NewsBrief[] = [
       "5aa06546",
       "github-accounts-stockpiled-to-distribute-mops-stea-62a10d",
       "github-accounts-stockpiled-to-distribute-mops-stealer"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-update-for-webkit2gtk3-vulnerabilit-db3cd5dd",
+    "title": "Red Hat Issues Update for webkit2gtk3 Vulnerability",
+    "summary": "Red Enterprise Linux 8.4 Advanced Mission Critical Update Support users encounter a vulnerability in webkit2gtk3 that could enable remote code execution. The flaw arises from insufficient bounds checking during HTML rendering, potentially allowing attackers to execute arbitrary code; CVSS base score is available via CVE references. Red Hat advises installing the released patch immediately; no work-arounds are documented.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111450",
+    "publishedAt": "2026-12-09T12:50:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-update-for-webkit2gtk3-vulnerabilit",
+      "article-db3cd5dd",
+      "db3cd5dd",
+      "red-hat-issues-update-for-webkit2gtk3-vulnerabilit-2eef09",
+      "red-hat-issues-update-for-webkit2gtk3-vulnerability"
     ]
   },
   {
@@ -781,6 +912,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111339-moderate-cups-security-update-eb13e90e",
+    "title": "RHSA-2026:111339: Moderate: cups security update",
+    "summary": "An update for cups is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111339",
+    "publishedAt": "2026-12-09T11:36:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111339-moderate-cups-security-update",
+      "article-eb13e90e",
+      "eb13e90e",
+      "rhsa-2026-111339-moderate-cups-security-update-2eef05"
+    ]
+  },
+  {
+    "slug": "fake-payment-docs-deliver-farfli-rat-to-windows-pc-721963ea",
+    "title": "Fake Payment Docs Deliver Farfli RAT to Windows PCs",
+    "summary": "Hackers used ZIP archives disguised as payment summaries to deliver Farfli RAT to Windows PCs via a messaging platform. The payload, masquerading as a financial document, runs on execution and loads a 64-bit remote access trojan into memory, granting attackers persistent control. Security teams should block ZIP attachments, enforce strict attachment policies, and use endpoint detection to remove the RAT.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-payment-documents-farfli-rat/",
+    "publishedAt": "2026-12-09T11:31:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-payment-docs-deliver-farfli-rat-to-windows-pc",
+      "article-721963ea",
+      "721963ea",
+      "fake-payment-docs-deliver-farfli-rat-to-windows-pc-270c3b",
+      "fake-payment-docs-deliver-farfli-rat-to-windows-pcs"
+    ]
+  },
+  {
     "slug": "chrome-firefox-patch-387-vulnerabilities-ccfa7da9",
     "title": "Chrome, Firefox Patch 387 Vulnerabilities",
     "summary": "Chrome and Firefox update 387 patches nearly 170 critical and high-severity vulnerabilities that could enable remote code execution. The flaws arise from improper input validation and memory handling in rendering engines, yet no public exploits have surfaced. Users should install the update immediately and monitor browsers for anomalous activity to mitigate potential exploitation.",
@@ -815,6 +983,25 @@ export const news: NewsBrief[] = [
       "0bb52f3a",
       "ai-penetration-testing-predictions-address-shorten-6b2e36",
       "ai-penetration-testing-predictions-address-shortening-exploi"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111361-important-gstreamer1-security-upd-da07c001",
+    "title": "RHSA-2026:111361: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111361",
+    "publishedAt": "2026-12-09T11:26:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111361-important-gstreamer1-security-upd",
+      "article-da07c001",
+      "da07c001",
+      "rhsa-2026-111361-important-gstreamer1-security-upd-2eef05",
+      "rhsa-2026-111361-important-gstreamer1-security-update"
     ]
   },
   {
@@ -1006,6 +1193,29 @@ export const news: NewsBrief[] = [
       "article-2aa4335d",
       "2aa4335d",
       "ivanti-itsm-remote-code-execution-flaw-patched-3c87ad"
+    ]
+  },
+  {
+    "slug": "ubuntu-26-04-affected-by-libheif-cve-denial-of-ser-135d0e5e",
+    "title": "Ubuntu 26.04 Affected by libheif CVE Denial of Service",
+    "summary": "Ubuntu 26.04 LTS users face multiple CVE-2026-142494, CVE-2026-142495, and CVE-2026-142496 vulnerabilities in libheif that can trigger denial of service. Each flaw arises from improper handling of crafted HEIF or AVIF files, leading to excessive CPU usage, memory exhaustion, or null pointer dereference. Ubuntu recommends installing the latest libheif update immediately; no work-arounds are available.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9752-1",
+    "publishedAt": "2026-12-09T10:46:02.000Z",
+    "cves": [
+      "CVE-2026-142494",
+      "CVE-2026-142495",
+      "CVE-2026-142496"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-26-04-affected-by-libheif-cve-denial-of-ser",
+      "article-135d0e5e",
+      "135d0e5e",
+      "ubuntu-26-04-affected-by-libheif-cve-denial-of-ser-7e24c9",
+      "ubuntu-26-04-affected-by-libheif-cve-denial-of-service"
     ]
   },
   {
@@ -3391,6 +3601,27 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "microsoft-windows-search-vulnerability-cve-2026-13-3af0af86",
+    "title": "Microsoft Windows Search Vulnerability CVE-2026-135302 Discloses Information",
+    "summary": "Microsoft disclosed CVE-2026-135302, an information disclosure vulnerability in the Microsoft Windows Search Component affecting Windows systems. The flaw stems from access of resource using incompatible type, classified as type confusion, allowing an authorized attacker to disclose information locally. Security teams should review Microsoft guidance for CVE-2026-135302 and restrict local access to trusted authorized users on affected systems.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135302",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135302"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-windows-search-vulnerability-cve-2026-13",
+      "article-3af0af86",
+      "3af0af86",
+      "microsoft-windows-search-vulnerability-cve-2026-13-1fce4a",
+      "microsoft-windows-search-vulnerability-cve-2026-135302-discl"
     ]
   },
   {
@@ -9502,225 +9733,6 @@ export const news: NewsBrief[] = [
       "32ab7f9b",
       "octopus-deploy-ssrf-vulnerability-exposes-sensitiv-77f3cf",
       "octopus-deploy-ssrf-vulnerability-exposes-sensitive-data"
-    ]
-  },
-  {
-    "slug": "netdata-agent-local-privilege-escalation-via-untru-60465651",
-    "title": "Netdata Agent Local Privilege Escalation via Untrusted Control Sphere",
-    "summary": "A local privilege escalation flaw exists in Netdata Agent’s go.d.plugin, allowing attackers who can run low-privileged code to gain elevated rights. The flaw stems from inclusion of untrusted control sphere functionality, and the CVSS score is 7.8, indicating a high-severity risk. No patch is currently available; administrators should restrict local code execution and apply future updates when released.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1191/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "netdata-agent-local-privilege-escalation-via-untru",
-      "article-60465651",
-      "60465651",
-      "netdata-agent-local-privilege-escalation-via-untru-77f3ce",
-      "netdata-agent-local-privilege-escalation-via-untrusted-contr"
-    ]
-  },
-  {
-    "slug": "materialx-cgltfloader-heap-overflow-enables-remote-84ceaabc",
-    "title": "MaterialX CgltfLoader Heap Overflow Enables Remote Code Execution",
-    "summary": "A heap-based buffer overflow in Academy Software Foundation’s MaterialX CgltfLoader allows remote attackers to run code when a user opens a malicious file or visits a crafted page. CVE-2026-57477 carries a CVSS score of 7.8 and requires user interaction. No patch exists; users should avoid untrusted files and apply vendor updates when available.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1187/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-57477"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "materialx-cgltfloader-heap-overflow-enables-remote",
-      "article-84ceaabc",
-      "84ceaabc",
-      "materialx-cgltfloader-heap-overflow-enables-remote-77f3cb",
-      "materialx-cgltfloader-heap-overflow-enables-remote-code-exec"
-    ]
-  },
-  {
-    "slug": "materialx-cgltfloader-heap-overflow-allows-remote-677bfb7d",
-    "title": "MaterialX CgltfLoader Heap Overflow Allows Remote Code Execution",
-    "summary": "A heap-based buffer overflow in Academy Software Foundation’s MaterialX CgltfLoader permits remote attackers to execute code when a user opens a malicious file or visits a crafted page. CVE-2026-57479 has a CVSS score of 7.8 and requires user interaction. No patch is available; users should avoid untrusted files and apply updates when the vendor releases a fix.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1186/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-57479"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "materialx-cgltfloader-heap-overflow-allows-remote",
-      "article-677bfb7d",
-      "677bfb7d",
-      "materialx-cgltfloader-heap-overflow-allows-remote-77f3cb",
-      "materialx-cgltfloader-heap-overflow-allows-remote-code-execu"
-    ]
-  },
-  {
-    "slug": "langgenius-dify-remote-code-execution-via-hard-cod-b5caedc6",
-    "title": "LangGenius Dify Remote Code Execution via Hard-Coded Credentials",
-    "summary": "A remote code execution flaw in LangGenius Dify’s sandbox service allows attackers to run arbitrary code without authentication. The vulnerability, identified as CVE-2026-123135, carries a CVSS score of 5.9 and exploits hard-coded credentials, enabling unauthenticated remote exploitation. No vendor patch has been released yet; security teams should monitor for updates and apply network segmentation until a fix is available.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1195/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-123135"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "langgenius-dify-remote-code-execution-via-hard-cod",
-      "article-b5caedc6",
-      "b5caedc6",
-      "langgenius-dify-remote-code-execution-via-hard-cod-77f3ce",
-      "langgenius-dify-remote-code-execution-via-hard-coded-credent"
-    ]
-  },
-  {
-    "slug": "netdata-agent-cgroup-network-privilege-escalation-4818cdea",
-    "title": "Netdata Agent cgroup-Network Privilege Escalation Vulnerability",
-    "summary": "A local privilege escalation flaw in Netdata Agent’s cgroup-network component allows attackers with low-privileged code execution to gain elevated privileges. The vulnerability, rated CVSS 7.8, exploits an untrusted search path that permits execution of arbitrary binaries when the agent runs with insufficient isolation. No patch information is provided; administrators should restrict low-privileged code execution and monitor for vendor updates.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1194/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "netdata-agent-cgroup-network-privilege-escalation",
-      "article-4818cdea",
-      "4818cdea",
-      "netdata-agent-cgroup-network-privilege-escalation-77f3ce",
-      "netdata-agent-cgroup-network-privilege-escalation-vulnerabil"
-    ]
-  },
-  {
-    "slug": "netdata-agent-ndsudo-directory-traversal-privilege-7a70a7ec",
-    "title": "Netdata Agent ndsudo Directory Traversal Privilege Escalation",
-    "summary": "A local privilege escalation flaw in Netdata Agent’s ndsudo command lets low-privileged attackers traverse directories to gain elevated rights. Rated CVSS 7.8, the vulnerability exploits a directory traversal in ndsudo that permits arbitrary command execution when the agent runs with insufficient isolation. No patch is announced; operators should limit low-privileged code execution and monitor for vendor updates.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1193/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "netdata-agent-ndsudo-directory-traversal-privilege",
-      "article-7a70a7ec",
-      "7a70a7ec",
-      "netdata-agent-ndsudo-directory-traversal-privilege-77f3ce",
-      "netdata-agent-ndsudo-directory-traversal-privilege-escalatio"
-    ]
-  },
-  {
-    "slug": "music-assistant-authentication-bypass-vulnerabilit-3dad8273",
-    "title": "Music Assistant Authentication Bypass Vulnerability Exposed",
-    "summary": "A network-adjacent authentication bypass flaw in Music Assistant permits attackers to access the application without credentials. The vulnerability, rated CVSS 8.8, allows exploitation without authentication in the field, enabling unauthorized control over affected installations. No patch is currently available; users should disable network access or apply vendor-issued fixes when released.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1192/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "music-assistant-authentication-bypass-vulnerabilit",
-      "article-3dad8273",
-      "3dad8273",
-      "music-assistant-authentication-bypass-vulnerabilit-77f3ce",
-      "music-assistant-authentication-bypass-vulnerability-exposed"
-    ]
-  },
-  {
-    "slug": "infiniflow-ragflow-lacks-authentication-enabling-r-f723a6a7",
-    "title": "InfiniFlow RAGFlow Lacks Authentication, Enabling Remote RCE",
-    "summary": "A missing authentication flaw in InfiniFlow RAGFlow Sandbox Executor Manager permits remote attackers to run arbitrary code on affected installations. The vulnerability, rated CVSS 7.3, requires no credentials and is exploitable via unauthenticated network traffic, enabling full system compromise. InfiniFlow has released a patch; administrators should apply the update immediately and verify configuration changes to enforce authentication.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1200/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "infiniflow-ragflow-lacks-authentication-enabling-r",
-      "article-f723a6a7",
-      "f723a6a7",
-      "infiniflow-ragflow-lacks-authentication-enabling-r-77f420",
-      "infiniflow-ragflow-lacks-authentication-enabling-remote-rce"
-    ]
-  },
-  {
-    "slug": "infiniflow-ragflow-stringtransform-satisfies-authe-9059cbbe",
-    "title": "InfiniFlow RAGFlow StringTransform Satisfies Authenticated RCE",
-    "summary": "A server-side template injection flaw in InfiniFlow RAGFlow StringTransform allows authenticated attackers to execute arbitrary code on affected systems. The flaw, identified as CVE-2026-28797 and CVE-2026-45312, carries a CVSS score of 8.8 and requires valid credentials to exploit, enabling full system compromise. InfiniFlow has issued a patch; security teams should apply the update promptly and enforce least-privilege access controls.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1199/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-28797",
-      "CVE-2026-45312"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "infiniflow-ragflow-stringtransform-satisfies-authe",
-      "article-9059cbbe",
-      "9059cbbe",
-      "infiniflow-ragflow-stringtransform-satisfies-authe-77f3cf",
-      "infiniflow-ragflow-stringtransform-satisfies-authenticated-r"
-    ]
-  },
-  {
-    "slug": "nvidia-nvtabular-unsafe-reflection-enables-remote-09c46327",
-    "title": "NVIDIA NVTabular Unsafe Reflection Enables Remote RCE",
-    "summary": "An unsafe reflection flaw in NVIDIA NVTabular Workflow allows remote attackers to run arbitrary code when a user opens a malicious file or visits a malicious page. The flaw, CVE-2026-100961, carries a CVSS 7.8 score and requires user interaction, enabling full system compromise. NVIDIA has issued a patch; administrators should update NVTabular and disable unsafe reflection to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1198/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-100961"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nvidia-nvtabular-unsafe-reflection-enables-remote",
-      "article-09c46327",
-      "09c46327",
-      "nvidia-nvtabular-unsafe-reflection-enables-remote-77f3cf",
-      "nvidia-nvtabular-unsafe-reflection-enables-remote-rce"
-    ]
-  },
-  {
-    "slug": "netdata-agent-ebpf-plugin-privilege-escalation-31d02b76",
-    "title": "Netdata Agent ebpf.plugin Privilege Escalation",
-    "summary": "Netdata Agent’s ebpf.plugin has an untrusted search path flaw that local attackers can exploit to elevate privileges. The flaw requires initial low-privilege code execution and allows arbitrary code execution with system rights; CVSS is 7.8. Netdata advises installing the latest patch that corrects the search path handling or disabling the ebpf.plugin until the fix is available.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1196/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "netdata-agent-ebpf-plugin-privilege-escalation",
-      "article-31d02b76",
-      "31d02b76",
-      "netdata-agent-ebpf-plugin-privilege-escalation-77f3cf"
     ]
   }
 ];
