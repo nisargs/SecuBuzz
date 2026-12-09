@@ -19,9 +19,20 @@ interface ReleaseItem {
 
 const RELEASES: ReleaseItem[] = [
   {
-    version: 'Slack & Teams RSS',
+    version: 'v1.2.0',
     date: 'December 2026',
     badge: 'LATEST',
+    tagline: 'Android Home Screen Widget (SecuBuzz Threat Radar)',
+    highlights: [
+      {
+        title: 'Android Home Screen Widget',
+        desc: 'Pin SecuBuzz Threat Radar to your home screen for instant visibility into the latest CRITICAL and HIGH briefs. Long-press your home screen → Widgets → SecuBuzz to add it.',
+      },
+    ],
+  },
+  {
+    version: 'Slack & Teams RSS',
+    date: 'December 2026',
     tagline: 'Shareable Digest URLs, Weekly Digest RSS & Custom My Stack Feeds',
     highlights: [
       {
