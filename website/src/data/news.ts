@@ -83,6 +83,55 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "gitlab-patch-release-19-6-3-19-5-10-19-4-12-fe2a61fc",
+    "title": "GitLab Patch Release: 19.6.3, 19.5.10, 19.4.12",
+    "summary": "On December 9, 2026, we released versions 19.6.3, 19.5.10, 19.4.12 for GitLab Community Edition (CE) and Enterprise Edition (EE). These versions contain important bug and security fixes, and we strongly recommend that all self-managed GitLab installations be upgraded to one of these versions immediately. GitLab releases fixes for vulnerabilities in patch releases. The vulnerabilities are tracked as CVE-2026-109113, CVE-2026-137111, CVE-2026-137112.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "GitLab Security Releases",
+    "sourceUrl": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-109113",
+      "CVE-2026-137111",
+      "CVE-2026-137112",
+      "CVE-2026-1006",
+      "CVE-2026-13349",
+      "CVE-2026-100167",
+      "CVE-2026-144707",
+      "CVE-2026-92884",
+      "CVE-2026-137740",
+      "CVE-2026-141365",
+      "CVE-2026-145260",
+      "CVE-2026-141181",
+      "CVE-2026-110942",
+      "CVE-2026-135063",
+      "CVE-2026-107339",
+      "CVE-2026-146781",
+      "CVE-2026-108294",
+      "CVE-2026-102431",
+      "CVE-2026-140331",
+      "CVE-2026-18735",
+      "CVE-2026-102494",
+      "CVE-2026-137125",
+      "CVE-2026-137811",
+      "CVE-2026-108091",
+      "CVE-2026-19227",
+      "CVE-2026-104903",
+      "CVE-2026-103689",
+      "CVE-2026-144987",
+      "CVE-2026-144986",
+      "CVE-2026-139868"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-patch-release-19-6-3-19-5-10-19-4-12",
+      "article-fe2a61fc",
+      "fe2a61fc",
+      "gitlab-patch-release-19-6-3-19-5-10-19-4-12-1f34b0"
+    ]
+  },
+  {
     "slug": "red-hat-issues-gvisor-tap-vsock-security-update-03340d12",
     "title": "Red Hat Issues gvisor-tap-vsock Security Update",
     "summary": "Red Hat released an important security update for the gvisor-tap-vsock component in RHEL 9.4 Update Services for SAP Solutions. The update addresses vulnerabilities with a CVSS base score that can enable remote code execution or privilege escalation, as detailed in the linked CVE references. Security teams should apply the update immediately and review the CVE references for detailed remediation guidance.",
@@ -192,6 +241,24 @@ export const news: NewsBrief[] = [
       "095b5d36",
       "rhsa-2026-110841-important-gvisor-tap-vsock-securi-2eeea3",
       "rhsa-2026-110841-important-gvisor-tap-vsock-security-update"
+    ]
+  },
+  {
+    "slug": "anthropic-blocks-ai-cryptanalysis-of-ecc-5c8ed7b5",
+    "title": "Anthropic Blocks AI Cryptanalysis of ECC",
+    "summary": "Anthropic updated its usage policy to block Claude AI models from developing new methods to break widely used cryptography amid concerns over a reported ECC weakness. The change targets potential AI-assisted cryptanalysis but does not reference a specific vulnerability or CVE. Security teams should review Anthropic’s policy updates and monitor for future ECC disclosures.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+    "publishedAt": "2026-12-08T22:56:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-blocks-ai-cryptanalysis-of-ecc",
+      "article-5c8ed7b5",
+      "5c8ed7b5",
+      "anthropic-blocks-ai-cryptanalysis-of-ecc-2121d0"
     ]
   },
   {
@@ -337,6 +404,24 @@ export const news: NewsBrief[] = [
       "5df70d90",
       "ubuntu-14-04-glib-vulnerabilities-allow-remote-cod-7e24d1",
       "ubuntu-14-04-glib-vulnerabilities-allow-remote-code-executio"
+    ]
+  },
+  {
+    "slug": "uk-bans-under-16s-from-social-media-426346a4",
+    "title": "UK Bans Under-16s from Social Media",
+    "summary": "The UK government has introduced regulations that will prohibit users under 16 from accessing social media platforms, effective from May. The proposal follows months of work by the executive branch, which announced its drafting in June. Stakeholders should review the forthcoming legislation, adjust compliance programs, and ensure alignment with the new rules.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+    "publishedAt": "2026-12-08T21:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-bans-under-16s-from-social-media",
+      "article-426346a4",
+      "426346a4",
+      "uk-bans-under-16s-from-social-media-e8f8de"
     ]
   },
   {
@@ -765,6 +850,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "github-releases-gh-secure-repository-tool-93fb3202",
+    "title": "GitHub Releases gh Secure Repository Tool",
+    "summary": "GitHub has released gh secure, a free command-line extension that enables core security settings for public repositories with a single command. The tool automates configuration of vulnerability alerts, secret scanning, and dependency review, streamlining initial security hardening. Security teams should run gh secure on new repositories and review the resulting settings to maintain compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "publishedAt": "2026-12-08T20:06:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-releases-gh-secure-repository-tool",
+      "article-93fb3202",
+      "93fb3202",
+      "github-releases-gh-secure-repository-tool-2e44ef"
+    ]
+  },
+  {
     "slug": "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-b0aea11e",
     "title": "Ubuntu patches mod_auth_openidc redirect, XSS, DoS flaws",
     "summary": "Ubuntu disclosed three mod_auth_openidc flaws in Apache on 16.04, 18.04, and 20.04 LTS, allowing remote attackers to redirect users, inject XSS, or crash the server. CVE-2019-14857, CVE-2019-1010247, and CVE-2021-32785 stem from validation, parameters, and unencrypted Redis cache keys, enabling phishing, XSS, and DoS.",
@@ -850,6 +953,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-issues-kb5134642-windows-10-security-upd-f10c8422",
+    "title": "Microsoft Issues KB5134642 Windows 10 Security Update",
+    "summary": "Microsoft released the Windows 10 KB5134642 extended security update, adding December 2026 Patch Tuesday fixes and bug and security changes. The update addresses multiple reported vulnerabilities and stability issues, though no specific CVE identifiers are cited in the release notes. Security teams should apply the KB5134642 package immediately to maintain system integrity and comply with the latest Microsoft security baseline.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+    "publishedAt": "2026-12-08T19:55:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-issues-kb5134642-windows-10-security-upd",
+      "article-f10c8422",
+      "f10c8422",
+      "microsoft-issues-kb5134642-windows-10-security-upd-14fa1c",
+      "microsoft-issues-kb5134642-windows-10-security-update"
+    ]
+  },
+  {
     "slug": "red-hat-releases-important-netpbm-security-update-e729c4f6",
     "title": "Red Hat Releases Important netpbm Security Update",
     "summary": "Red Hat issued security advisory RHSA-2026:110677 for netpbm on Red Hat Enterprise Linux 9. Red Hat Product Security rated the update as Important security impact, with CVSS base scores available for each vulnerability through CVE links in the References section. Administrators should apply the available netpbm update for Red Hat Enterprise Linux 9 to address the rated vulnerabilities.",
@@ -902,6 +1024,25 @@ export const news: NewsBrief[] = [
       "article-fcee7207",
       "fcee7207",
       "twc-portal-outage-follows-account-hijack-reports-3097e9"
+    ]
+  },
+  {
+    "slug": "clickfix-campaign-leverages-ai-agent-to-steal-cryp-05ecd52f",
+    "title": "ClickFix Campaign Leverages AI Agent to Steal Crypto Data",
+    "summary": "Microsoft Threat Intelligence uncovered a ClickFix campaign that targets cryptocurrency users by installing a malicious browser extension. The attackers abuse a legitimate AI coding agent to exfiltrate sensitive data, exploiting user interaction and trust in the extension. Security teams should block the malicious extension, disable the AI agent integration, and monitor for credential theft or data exfiltration.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "publishedAt": "2026-12-08T19:31:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "clickfix-campaign-leverages-ai-agent-to-steal-cryp",
+      "article-05ecd52f",
+      "05ecd52f",
+      "clickfix-campaign-leverages-ai-agent-to-steal-cryp-49bea4",
+      "clickfix-campaign-leverages-ai-agent-to-steal-crypto-data"
     ]
   },
   {
@@ -1824,21 +1965,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "agco-reports-disruption-after-cyberattack-on-ptx-4b4bf62f",
-    "title": "AGCO Reports Disruption After Cyberattack on PTx",
-    "summary": "AGCO disclosed a cyberattack that has disabled its PTx smart farming and autonomous system since November. The incident disrupted manufacturing and business operations, but no data exfiltration or credential theft was reported. AGCO notified the SEC and is investigating the attack while maintaining system integrity through comprehensive contingency measures ongoing.",
-    "category": "Breach",
-    "severity": "MEDIUM",
+    "slug": "agco-cyberattack-disrupts-ptx-manufacturing-operat-e9586b42",
+    "title": "AGCO Cyberattack Disrupts PTx Manufacturing Operations",
+    "summary": "AGCO Corporation suffered a cyberattack on its PTx precision agriculture platform, disabling production lines and delaying customer orders. The breach, likely exploiting unknown vulnerabilities in the manufacturing control system, halted automated processes but did not involve data theft. AGCO notified regulators, applied vendor patches, and implemented contingency measures to restore operations while investigating the intrusion.",
+    "category": "General",
+    "severity": "HIGH",
     "source": "The Record",
     "sourceUrl": "https://therecord.media/agco-agriculture-company-ptx-hacked",
     "publishedAt": "2026-12-08T15:45:00.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+      }
+    ],
     "aliases": [
-      "agco-reports-disruption-after-cyberattack-on-ptx",
-      "article-4b4bf62f",
-      "4b4bf62f",
-      "agco-reports-disruption-after-cyberattack-on-ptx-19ecc7"
+      "agco-cyberattack-disrupts-ptx-manufacturing-operat",
+      "article-e9586b42",
+      "e9586b42",
+      "agco-cyberattack-disrupts-ptx-manufacturing-operat-19ecc7",
+      "agco-cyberattack-disrupts-ptx-manufacturing-operations"
     ]
   },
   {
@@ -9524,118 +9671,6 @@ export const news: NewsBrief[] = [
       "7395a5c3",
       "chinese-hackers-target-russian-belarusian-organiza-5a7240",
       "chinese-hackers-target-russian-belarusian-organizations"
-    ]
-  },
-  {
-    "slug": "openemr-vulnerabilities-exploited-for-credential-t-b797bf64",
-    "title": "OpenEMR Vulnerabilities Exploited for Credential Theft",
-    "summary": "Threat actors exploited multiple OpenEMR vulnerabilities within 24 hours of disclosure to harvest user credentials. The flaws allowed unauthenticated remote code execution via malformed database queries, enabling attackers to read session tokens and login credentials, potentially compromising patient data. OpenEMR maintainers released patches for the affected modules; administrators should apply the latest updates and enforce strict access controls.",
-    "category": "Breach",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-    "publishedAt": "2026-12-04T13:05:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openemr-vulnerabilities-exploited-for-credential-t",
-      "article-b797bf64",
-      "b797bf64",
-      "openemr-vulnerabilities-exploited-for-credential-t-37119c",
-      "openemr-vulnerabilities-exploited-for-credential-theft"
-    ]
-  },
-  {
-    "slug": "wiz-launches-fast-cloud-remediation-tool-1492c557",
-    "title": "Wiz Launches Fast Cloud Remediation Tool",
-    "summary": "Wiz has released its Cloud Remediation and Response platform, now generally available, to enable security teams to dismantle attack paths within their cloud environments. The solution applies least-privilege principles and deploys revertible actions, orchestrated through Green Agent and Wiz Workflows, to contain threats. Teams should integrate the tool into their security operations, configure workflows, and monitor remediation outcomes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
-    "publishedAt": "2026-12-04T13:00:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-launches-fast-cloud-remediation-tool",
-      "article-1492c557",
-      "1492c557",
-      "wiz-launches-fast-cloud-remediation-tool-63ae9d"
-    ]
-  },
-  {
-    "slug": "chrome-dev-161-released-for-android-79df0f46",
-    "title": "Chrome Dev 161 Released for Android",
-    "summary": "Google has released Chrome Dev 161 (161.0.8198.0) for Android, adding new features and platform updates. The update includes changes documented in the Git log and enhancements discussed on the Chromium blog, improving performance and security for developers. Users should download the new build from Google Play and report any issues through the bug-tracking system.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update.html",
-    "publishedAt": "2026-12-04T12:13:32.330Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-dev-161-released-for-android",
-      "article-79df0f46",
-      "79df0f46",
-      "chrome-dev-161-released-for-android-60dfa6"
-    ]
-  },
-  {
-    "slug": "exposed-artex-servers-reveal-19-ai-hacking-skills-8c0e4085",
-    "title": "Exposed ARTEX Servers Reveal 19 AI Hacking Skills Used in South Korean Bank Attack",
-    "summary": "Exposed servers linked to the ARTEX attacks on South Korean financial institutions revealed 19 custom AI skills, ranging from web application testing to Android device automation. Hunt.io found the skills in records on a Hong Kong staging server linked to the ARTEX console.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/",
-    "publishedAt": "2026-12-04T12:09:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "exposed-artex-servers-reveal-19-ai-hacking-skills",
-      "article-8c0e4085",
-      "8c0e4085",
-      "exposed-artex-servers-reveal-19-ai-hacking-skills-66135d",
-      "exposed-artex-servers-reveal-19-ai-hacking-skills-used-in-so"
-    ]
-  },
-  {
-    "slug": "android-app-detects-police-vehicles-via-wireless-s-4666c941",
-    "title": "Android App Detects Police Vehicles via Wireless Signal Broadcasting",
-    "summary": "Security researchers highlighted SØPHIA, an Android application designed to detect police vehicles and equipment by monitoring unencrypted Wi-Fi and Bluetooth broadcasts. Modern emergency vehicles continuously emit wireless signals from laptops, dash cams, body cameras, and in-car telematics systems to facilitate device pairing.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-    "publishedAt": "2026-12-04T12:02:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-app-detects-police-vehicles-via-wireless-s",
-      "article-4666c941",
-      "4666c941",
-      "android-app-detects-police-vehicles-via-wireless-s-36ee05",
-      "android-app-detects-police-vehicles-via-wireless-signal-broa"
-    ]
-  },
-  {
-    "slug": "chinese-hackers-abused-github-for-government-cyber-ac081c78",
-    "title": "Chinese Hackers Abused GitHub for Government Cyber Espionage",
-    "summary": "Chinese-speaking threat actors leveraged GitHub repository commit histories as command-and-control infrastructure in a two-year espionage campaign dubbed Operation ShadowCloud. Analysis revealed 80,409 exposed commands used alongside backdoors to target government sectors across Asia and Africa. Organizations should monitor developer platform traffic for unauthorized API interactions and deploy enhanced endpoint detection for custom backdoors.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-    "publishedAt": "2026-12-04T12:02:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-hackers-abused-github-for-government-cyber",
-      "article-ac081c78",
-      "ac081c78",
-      "chinese-hackers-abused-github-for-government-cyber-3d0b17",
-      "chinese-hackers-abused-github-for-government-cyber-espionage"
     ]
   }
 ];
