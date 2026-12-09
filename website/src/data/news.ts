@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d",
+    "title": "Wiz Launches Vulnerability Intel Exchange with OpenVEX",
+    "summary": "Wiz has introduced the Vulnerability Intel Exchange, a platform that aggregates vendor-reported vulnerability data using the OpenVEX format. The exchange automatically applies verified vulnerability information across all shared customers, ensuring accurate impact assessments for affected products. Customers can subscribe to receive real-time updates and integrate the data into their own security workflows.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/wiz-openvex",
+    "publishedAt": "2026-12-09T14:42:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-launches-vulnerability-intel-exchange-with-ope",
+      "article-2d35a92d",
+      "2d35a92d",
+      "wiz-launches-vulnerability-intel-exchange-with-ope-e12e77",
+      "wiz-launches-vulnerability-intel-exchange-with-openvex"
+    ]
+  },
+  {
+    "slug": "zenity-adds-sandbox-for-ai-agent-skill-testing-c928ed31",
+    "title": "Zenity Adds Sandbox for AI Agent Skill Testing",
+    "summary": "Zenity expanded its AI agent security platform by adding a Detonation Chamber sandbox to evaluate AI skills before deployment. The sandbox detects malicious or vulnerable behaviors, preventing installation of unsafe AI packages and reducing supply-chain risk. Organizations can enable the sandbox and updated Software Package Protection to safely integrate AI agents into their environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/",
+    "publishedAt": "2026-12-09T14:38:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zenity-adds-sandbox-for-ai-agent-skill-testing",
+      "article-c928ed31",
+      "c928ed31",
+      "zenity-adds-sandbox-for-ai-agent-skill-testing-1db6dd"
+    ]
+  },
+  {
     "slug": "ivanti-itsm-exploit-attempt-captured-after-cvss-10-3e3555c9",
     "title": "Ivanti ITSM Exploit Attempt Captured After CVSS 10 Flaw",
     "summary": "A honeypot captured an exploit attempt against Ivanti ITSM a day after a CVSS 10 flaw was disclosed, though the specific bug remains unknown. The flaw likely enables remote code execution, but no public proof-of-concept or CVE ID is available, leaving the precise impact unclear. Administrators should disable exposed ITSM interfaces and monitor traffic until an official patch is issued.",
@@ -27,6 +64,43 @@ export const news: NewsBrief[] = [
       "3e3555c9",
       "ivanti-itsm-exploit-attempt-captured-after-cvss-10-5547cd",
       "ivanti-itsm-exploit-attempt-captured-after-cvss-10-flaw"
+    ]
+  },
+  {
+    "slug": "neural-override-ai-malware-chooses-encryption-and-b4793ed1",
+    "title": "Neural Override AI Malware Chooses Encryption and Security Disable",
+    "summary": "Neural Override, a Windows Trojan, embeds an AI model that autonomously chooses to encrypt files or disable Windows security services. It receives Telegram commands but also runs an autopilot mode selecting built-in actions, allowing stealthy operation without operator input. Defenders should block Telegram bot traffic and apply the latest Windows security patches to reduce infection risk.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-powered-malware-2/",
+    "publishedAt": "2026-12-09T14:08:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "neural-override-ai-malware-chooses-encryption-and",
+      "article-b4793ed1",
+      "b4793ed1",
+      "neural-override-ai-malware-chooses-encryption-and-5912b7",
+      "neural-override-ai-malware-chooses-encryption-and-security-d"
+    ]
+  },
+  {
+    "slug": "australia-post-breach-exposes-5-3-million-users-ff1d065c",
+    "title": "Australia Post Breach Exposes 5.3 Million Users",
+    "summary": "Australia Post suffered a data breach that exposed personal, contact, and employment details of 5.3 million individuals. No banking or credit card information was accessed, but the breach compromised sensitive personal data that could be used for identity theft. Affected customers should monitor accounts, change passwords, and consider credit monitoring services while Australia Post investigates the incident.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+    "publishedAt": "2026-12-09T13:59:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australia-post-breach-exposes-5-3-million-users",
+      "article-ff1d065c",
+      "ff1d065c",
+      "australia-post-breach-exposes-5-3-million-users-1d9fe7"
     ]
   },
   {
@@ -90,6 +164,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111457-important-libreswan-security-upda-aa110d34",
+    "title": "RHSA-2026:111457: Important: libreswan security update",
+    "summary": "An update for libreswan is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111457",
+    "publishedAt": "2026-12-09T13:25:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111457-important-libreswan-security-upda",
+      "article-aa110d34",
+      "aa110d34",
+      "rhsa-2026-111457-important-libreswan-security-upda-2eef09",
+      "rhsa-2026-111457-important-libreswan-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111458-important-gstreamer-plugins-base-5cff8394",
+    "title": "RHSA-2026:111458: Important: gstreamer-plugins-base security update",
+    "summary": "An update for gstreamer-plugins-base is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111458",
+    "publishedAt": "2026-12-09T13:23:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111458-important-gstreamer-plugins-base",
+      "article-5cff8394",
+      "5cff8394",
+      "rhsa-2026-111458-important-gstreamer-plugins-base-2eef09",
+      "rhsa-2026-111458-important-gstreamer-plugins-base-security-u"
+    ]
+  },
+  {
     "slug": "chinese-open-weight-ai-model-matches-anthropic-s-m-eb31c758",
     "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
     "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
@@ -144,6 +256,25 @@ export const news: NewsBrief[] = [
       "ec62869b",
       "red-hat-kernel-update-addresses-important-security-2eef09",
       "red-hat-kernel-update-addresses-important-security-issues"
+    ]
+  },
+  {
+    "slug": "pomeroy-launches-ai-driven-incident-response-platf-05e102c4",
+    "title": "Pomeroy Launches AI-Driven Incident Response Platform",
+    "summary": "Pomeroy Technologies introduced SmartCyber, an AI-native managed security service that embeds agentic AI into enterprise security operations. The platform leverages BanzAI’s adaptive model to autonomously execute approved security tasks, reducing manual intervention and alert fatigue. Organizations can adopt SmartCyber to streamline threat response, but must maintain human oversight for policy compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
+    "publishedAt": "2026-12-09T12:43:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pomeroy-launches-ai-driven-incident-response-platf",
+      "article-05e102c4",
+      "05e102c4",
+      "pomeroy-launches-ai-driven-incident-response-platf-5ae0c8",
+      "pomeroy-launches-ai-driven-incident-response-platform"
     ]
   },
   {
@@ -721,6 +852,42 @@ export const news: NewsBrief[] = [
       "36e51ae2",
       "nemesiis-vulnerability-enables-zero-click-iis-atta-393b86",
       "nemesiis-vulnerability-enables-zero-click-iis-attacks"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111229-moderate-gcc-security-update-718593ec",
+    "title": "RHSA-2026:111229: Moderate: gcc security update",
+    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111229",
+    "publishedAt": "2026-12-09T08:23:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111229-moderate-gcc-security-update",
+      "article-718593ec",
+      "718593ec",
+      "rhsa-2026-111229-moderate-gcc-security-update-2eef01"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111173-moderate-gcc-security-update-a2adf274",
+    "title": "RHSA-2026:111173: Moderate: gcc security update",
+    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111173",
+    "publishedAt": "2026-12-09T08:12:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111173-moderate-gcc-security-update",
+      "article-a2adf274",
+      "a2adf274",
+      "rhsa-2026-111173-moderate-gcc-security-update-2eeefe"
     ]
   },
   {
@@ -9530,160 +9697,6 @@ export const news: NewsBrief[] = [
       "article-c65bb505",
       "c65bb505",
       "rhsa-2026-109208-moderate-glib2-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109207-moderate-glib2-security-update-0ae0c5ab",
-    "title": "RHSA-2026:109207: Moderate: glib2 security update",
-    "summary": "An update for glib2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109207",
-    "publishedAt": "2026-12-07T04:11:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109207-moderate-glib2-security-update",
-      "article-0ae0c5ab",
-      "0ae0c5ab",
-      "rhsa-2026-109207-moderate-glib2-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-freerdp-security-update-released-c9606c3c",
-    "title": "Red Hat Freerdp Security Update Released",
-    "summary": "Red Hat released an Important security update for freerdp on Red Hat Enterprise Linux 9.6 Extended Update Support. The update addresses multiple vulnerabilities, each with a CVSS base score listed in the referenced CVE links, but no specific CVE IDs are named. Security teams should apply the freerdp update immediately to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109220",
-    "publishedAt": "2026-12-07T04:10:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-freerdp-security-update-released",
-      "article-c9606c3c",
-      "c9606c3c",
-      "red-hat-freerdp-security-update-released-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-nodejs24-security-update-available-ee9c1719",
-    "title": "Red Hat Nodejs24 Security Update Available",
-    "summary": "Red Hat issued an Important security update for nodejs24 on Red Hat Enterprise Linux 10.2 Extended Update Support. The update patches multiple vulnerabilities, each with a CVSS base score provided in the CVE references, though no specific CVE IDs are listed. Apply the nodejs24 update promptly to eliminate the exposed security weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109224",
-    "publishedAt": "2026-12-07T04:03:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-nodejs24-security-update-available",
-      "article-ee9c1719",
-      "ee9c1719",
-      "red-hat-nodejs24-security-update-available-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-haproxy-update-42b791b4",
-    "title": "Red Hat Releases Important haproxy Update",
-    "summary": "Red Hat issued an important haproxy update for RHEL 10, fixing vulnerabilities that could enable remote exploitation of the load balancer. The advisory lists CVE references with CVSS scores, labeling the flaws as high-severity and enabling remote code execution. Administrators should apply the patch immediately, verify the new haproxy version, and monitor traffic for anomalies to confirm remediation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109228",
-    "publishedAt": "2026-12-07T04:02:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-haproxy-update",
-      "article-42b791b4",
-      "42b791b4",
-      "red-hat-releases-important-haproxy-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-tigervnc-security-update-for-rhel-f65f72b6",
-    "title": "Red Hat Releases Tigervnc Security Update for RHEL 8",
-    "summary": "Red Hat released an important security update for Tigervnc on RHEL 8, addressing vulnerabilities identified in the product. The update mitigates potential exploitation paths, with CVSS base scores available via referenced CVE links, though specific identifiers are not disclosed. Red Hat recommends applying the update immediately to prevent exploitation of the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109225",
-    "publishedAt": "2026-12-07T03:56:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-tigervnc-security-update-for-rhel",
-      "article-f65f72b6",
-      "f65f72b6",
-      "red-hat-releases-tigervnc-security-update-for-rhel-2ee48c",
-      "red-hat-releases-tigervnc-security-update-for-rhel-8"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-zero-day-cve-2026-145693-enable-cc866894",
-    "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Enables Remote Code Execution via Outlook Web Access",
-    "summary": "Microsoft Exchange Server suffered a zero-day vulnerability (CVE-2026-145693) that allows unauthenticated attackers to read or send email via Outlook Web Access. The flaw exploits a message-handling logic error, enabling remote code execution and cross-site scripting that can steal session cookies. Microsoft released emergency mitigations and a full patch; administrators must apply updates immediately to prevent exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
-    "publishedAt": "2026-12-07T03:55:05.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-      }
-    ],
-    "aliases": [
-      "microsoft-exchange-zero-day-cve-2026-145693-enable",
-      "article-cc866894",
-      "cc866894",
-      "microsoft-exchange-zero-day-cve-2026-145693-enable-5d3087",
-      "microsoft-exchange-zero-day-cve-2026-145693-enables-remote-c"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-openssh-update-for-rhel7-els-779ea8ea",
-    "title": "Red Hat Issues OpenSSH Update for RHEL7 ELS",
-    "summary": "Red Hat released an OpenSSH update for Red Enterprise Linux 7 Extended Lifecycle Support. The advisory lists multiple OpenSSH vulnerabilities with CVSS scores, rated as Important, but no CVE IDs are named in the brief. Red Hat recommends applying the update immediately; detailed CVSS data is available via the referenced CVE links.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109233",
-    "publishedAt": "2026-12-07T03:54:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-openssh-update-for-rhel7-els",
-      "article-779ea8ea",
-      "779ea8ea",
-      "red-hat-issues-openssh-update-for-rhel7-els-2ee48d"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109215-important-xorg-x11-server-xwaylan-9c5fe76d",
-    "title": "RHSA-2026:109215: Important: xorg-x11-server-Xwayland security update",
-    "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109215",
-    "publishedAt": "2026-12-07T03:50:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109215-important-xorg-x11-server-xwaylan",
-      "article-9c5fe76d",
-      "9c5fe76d",
-      "rhsa-2026-109215-important-xorg-x11-server-xwaylan-2ee48c",
-      "rhsa-2026-109215-important-xorg-x11-server-xwayland-security"
     ]
   }
 ];
