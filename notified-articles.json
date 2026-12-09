@@ -8348,5 +8348,17 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157",
   "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
   "https://access.redhat.com/errata/RHSA-2026:111228",
-  "https://access.redhat.com/errata/RHSA-2026:111140"
+  "https://access.redhat.com/errata/RHSA-2026:111140",
+  "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
+  "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+  "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1",
+  "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+  "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
+  "https://access.redhat.com/errata/RHSA-2026:111449",
+  "https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker",
+  "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+  "https://access.redhat.com/errata/RHSA-2026:111226",
+  "https://access.redhat.com/errata/RHSA-2026:111343",
+  "https://cybersecuritynews.com/hasanbrokers-hidden-identity/"
 ]

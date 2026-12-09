@@ -11,6 +11,105 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "old-glibc-flaws-enable-privilege-escalation-code-e-328acc80",
+    "title": "Old glibc Flaws Enable Privilege Escalation, Code Execution",
+    "summary": "Four long-standing glibc vulnerabilities, including CVE-2026-136270, allow local attackers to gain elevated privileges or execute code with application permissions on Linux systems. The flaws stem from improper handling of legacy glibc functions, enabling attackers to bypass security checks in affected applications. Linux distributions have released patches; administrators should update glibc to the latest version and audit systems for legacy usage.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
+    "publishedAt": "2026-12-09T16:19:47.000Z",
+    "cves": [
+      "CVE-2026-136270"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "old-glibc-flaws-enable-privilege-escalation-code-e",
+      "article-328acc80",
+      "328acc80",
+      "old-glibc-flaws-enable-privilege-escalation-code-e-d34200",
+      "old-glibc-flaws-enable-privilege-escalation-code-execution"
+    ]
+  },
+  {
+    "slug": "microsoft-net-framework-vulnerability-cve-2026-142-f1731cf0",
+    "title": "Microsoft .NET Framework Vulnerability CVE-2026-142748",
+    "summary": "CVE-2026-142748 exposes a critical flaw in Microsoft .NET Framework and ASP.NET on IIS, enabling attackers to exploit memory handling errors. The vulnerability allows unauthenticated remote code execution via crafted request headers, posing high risk to web services. Microsoft released a patch in its December 8 advisory; administrators should apply it immediately and monitor IIS logs.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
+    "publishedAt": "2026-12-09T16:00:36.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-net-framework-vulnerability-cve-2026-142",
+      "article-f1731cf0",
+      "f1731cf0",
+      "microsoft-net-framework-vulnerability-cve-2026-142-215508",
+      "microsoft-net-framework-vulnerability-cve-2026-142748"
+    ]
+  },
+  {
+    "slug": "cisco-secure-email-gateway-allows-root-code-inject-ca154162",
+    "title": "Cisco Secure Email Gateway Allows Root Code Injection",
+    "summary": "A code injection flaw in Cisco AsyncOS’s Anti-Spam engine lets unauthenticated attackers embed malicious SMTP headers, executing arbitrary commands with root privileges. The issue stems from inadequate header parsing, allowing crafted emails to bypass validation and trigger the injection. Cisco released a patch; administrators should apply it immediately and consider disabling legacy header processing temporarily.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cisco PSIRT",
+    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1",
+    "publishedAt": "2026-12-09T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-secure-email-gateway-allows-root-code-inject",
+      "article-ca154162",
+      "ca154162",
+      "cisco-secure-email-gateway-allows-root-code-inject-4cb62a",
+      "cisco-secure-email-gateway-allows-root-code-injection"
+    ]
+  },
+  {
+    "slug": "iis2bleed-exploits-asp-net-keys-enables-rce-36ff4e59",
+    "title": "IIS2Bleed Exploits ASP.NET Keys, Enables RCE",
+    "summary": "IIS2Bleed (CVE-2026-145705) lets unauthenticated attackers read server memory on Windows IIS, exposing ASP.NET cryptographic keys. In certain IIS/ASP.NET setups, the flaw can trigger remote code execution, granting attackers full control of the web server. Microsoft released a patch; administrators should apply it immediately and ensure ASP.NET keys are not exposed in memory dumps.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "publishedAt": "2026-12-09T15:52:58.000Z",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "iis2bleed-exploits-asp-net-keys-enables-rce",
+      "article-36ff4e59",
+      "36ff4e59",
+      "iis2bleed-exploits-asp-net-keys-enables-rce-3b43ec"
+    ]
+  },
+  {
+    "slug": "linux-bug-enables-sandbox-escape-in-claude-cowork-6bd5154f",
+    "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+    "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+    "publishedAt": "2026-12-09T15:41:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-bug-enables-sandbox-escape-in-claude-cowork",
+      "article-6bd5154f",
+      "6bd5154f",
+      "linux-bug-enables-sandbox-escape-in-claude-cowork-558e07"
+    ]
+  },
+  {
     "slug": "microsoft-iis-vulnerability-cve-2026-142748-enable-1bebe4d8",
     "title": "Microsoft IIS Vulnerability CVE-2026-142748 Enables Wormable RCE",
     "summary": "A full remote code execution flaw in Microsoft IIS, identified as CVE-2026-142748, has been publicly disclosed and is actively exploitable. The vulnerability allows attackers to execute arbitrary code with system privileges, and its simplicity enables wormable propagation across unpatched servers. Microsoft has released an out-of-band patch; administrators should apply the update immediately and monitor for suspicious activity.",
@@ -51,6 +150,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "glibc-26-year-flaw-enables-local-privilege-escalat-e25433e3",
+    "title": "Glibc 26-Year Flaw Enables Local Privilege Escalation",
+    "summary": "A 26-year-old flaw in glibc allows local attackers to elevate privileges via setuid programs on Ubuntu and Debian. Tracked as CVE-2026-136270 with CVSS 7.8, the flaw affects glibc 2.2-2.39 and allows local privilege escalation via setuid binaries. Red Hat and other vendors have released patched glibc packages; users should update to the latest version to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "publishedAt": "2026-12-09T14:54:01.000Z",
+    "cves": [
+      "CVE-2026-136270"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "glibc-26-year-flaw-enables-local-privilege-escalat",
+      "article-e25433e3",
+      "e25433e3",
+      "glibc-26-year-flaw-enables-local-privilege-escalat-2262aa",
+      "glibc-26-year-flaw-enables-local-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "fortinet-vulnerabilities-enable-remote-code-execut-3d484d29",
+    "title": "Fortinet Vulnerabilities Enable Remote Code Execution",
+    "summary": "Two critical Fortinet vulnerabilities allow remote attackers to execute code on FortiAnalyzer and FortiManager appliances without authentication. Censys identified publicly 3,065 exposed hosts, with roughly half exposing the vulnerable TCP ports, indicating widespread risk. Fortinet has released patches for the flaws; administrators should apply the updates immediately to prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
+    "publishedAt": "2026-12-09T14:52:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-vulnerabilities-enable-remote-code-execut",
+      "article-3d484d29",
+      "3d484d29",
+      "fortinet-vulnerabilities-enable-remote-code-execut-1732c5",
+      "fortinet-vulnerabilities-enable-remote-code-execution"
+    ]
+  },
+  {
     "slug": "wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d",
     "title": "Wiz Launches Vulnerability Intel Exchange with OpenVEX",
     "summary": "Wiz has introduced the Vulnerability Intel Exchange, a platform that aggregates vendor-reported vulnerability data using the OpenVEX format. The exchange automatically applies verified vulnerability information across all shared customers, ensuring accurate impact assessments for affected products. Customers can subscribe to receive real-time updates and integrate the data into their own security workflows.",
@@ -85,6 +224,25 @@ export const news: NewsBrief[] = [
       "article-c928ed31",
       "c928ed31",
       "zenity-adds-sandbox-for-ai-agent-skill-testing-1db6dd"
+    ]
+  },
+  {
+    "slug": "researchers-trace-hasanbroker-to-bosnian-individua-416977ad",
+    "title": "Researchers Trace HasanBroker to Bosnian Individual via Telegram",
+    "summary": "Researchers linked HasanBroker, operator of stolen-data forum Breached.st, to a Bosnian individual in Bosnia and Herzegovina via a Telegram handle. The investigation traced the handle to TikTok, Instagram, and other platforms, establishing a private-sector attribution and providing context for the forum's operational footprint. No remediation is required; the findings do not affect system security or vendor patches.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hasanbrokers-hidden-identity/",
+    "publishedAt": "2026-12-09T14:28:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "researchers-trace-hasanbroker-to-bosnian-individua",
+      "article-416977ad",
+      "416977ad",
+      "researchers-trace-hasanbroker-to-bosnian-individua-7abed4",
+      "researchers-trace-hasanbroker-to-bosnian-individual-via-tele"
     ]
   },
   {
@@ -331,6 +489,25 @@ export const news: NewsBrief[] = [
       "article-d22e34dd",
       "d22e34dd",
       "red-hat-issues-moderate-cups-update-for-rhel-10-2eef05"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111449-important-webkit2gtk3-security-up-73065049",
+    "title": "RHSA-2026:111449: Important: webkit2gtk3 security update",
+    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111449",
+    "publishedAt": "2026-12-09T12:53:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111449-important-webkit2gtk3-security-up",
+      "article-73065049",
+      "73065049",
+      "rhsa-2026-111449-important-webkit2gtk3-security-up-2eef09",
+      "rhsa-2026-111449-important-webkit2gtk3-security-update"
     ]
   },
   {
@@ -681,6 +858,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111343-important-libimobiledevice-securi-985e54f9",
+    "title": "RHSA-2026:111343: Important: libimobiledevice security update",
+    "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111343",
+    "publishedAt": "2026-12-09T11:23:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111343-important-libimobiledevice-securi",
+      "article-985e54f9",
+      "985e54f9",
+      "rhsa-2026-111343-important-libimobiledevice-securi-2eef05",
+      "rhsa-2026-111343-important-libimobiledevice-security-update"
+    ]
+  },
+  {
     "slug": "top-xdr-platforms-highlighted-for-indian-regulator-02927621",
     "title": "Top XDR Platforms Highlighted for Indian Regulatory Compliance",
     "summary": "Indian enterprises are rapidly deploying Extended Detection and Response solutions to mitigate rising cyber threats across digital operations. Compliance requirements under the DPDP Act and CERT-In mandates directing six-hour incident reporting drive the adoption of automated detection capabilities. Security teams are evaluating top XDR platforms to accelerate incident response workflows and fulfill local statutory data security obligations.",
@@ -965,6 +1161,25 @@ export const news: NewsBrief[] = [
       "36e51ae2",
       "nemesiis-vulnerability-enables-zero-click-iis-atta-393b86",
       "nemesiis-vulnerability-enables-zero-click-iis-attacks"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111226-important-glib-networking-securit-1ea3daee",
+    "title": "RHSA-2026:111226: Important: glib-networking security update",
+    "summary": "An update for glib-networking is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111226",
+    "publishedAt": "2026-12-09T08:29:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111226-important-glib-networking-securit",
+      "article-1ea3daee",
+      "1ea3daee",
+      "rhsa-2026-111226-important-glib-networking-securit-2eef01",
+      "rhsa-2026-111226-important-glib-networking-security-update"
     ]
   },
   {
@@ -1492,6 +1707,26 @@ export const news: NewsBrief[] = [
       "8b3f294b",
       "ubuntu-php-regression-fixes-multiple-vulnerabiliti-7e77ee",
       "ubuntu-php-regression-fixes-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "threatwatch-nemesiis-cve-2026-142748-tracker-464ebce0",
+    "title": "ThreatWatch: NemesIIS (CVE-2026-142748) Tracker",
+    "summary": "GreyNoise is tracking threat activity assessed to be related to CVE-2026-142748, also known as NemesIIS: IPs targeting the vulnerability, IPs focused on Microsoft IIS and Exchange, and the disclosure timeline.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "GreyNoise Labs",
+    "sourceUrl": "https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "threatwatch-nemesiis-cve-2026-142748-tracker",
+      "article-464ebce0",
+      "464ebce0",
+      "threatwatch-nemesiis-cve-2026-142748-tracker-7a3cea"
     ]
   },
   {
@@ -9486,242 +9721,6 @@ export const news: NewsBrief[] = [
       "article-31d02b76",
       "31d02b76",
       "netdata-agent-ebpf-plugin-privilege-escalation-77f3cf"
-    ]
-  },
-  {
-    "slug": "mlflow-spark-rce-vulnerability-discovered-1bd19615",
-    "title": "MLflow Spark RCE Vulnerability Discovered",
-    "summary": "MLflow installations are vulnerable to a code injection flaw in the Spark _load_spark_connect_model function, allowing remote attackers to execute arbitrary code. The vulnerability, identified as CVE-2026-134000, requires user interaction to trigger and carries a CVSS score of 7.8, indicating high exploitation potential. Administrators should apply the vendor-issued patch or upgrade to the latest MLflow release to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1204/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-134000"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mlflow-spark-rce-vulnerability-discovered",
-      "article-1bd19615",
-      "1bd19615",
-      "mlflow-spark-rce-vulnerability-discovered-77f421"
-    ]
-  },
-  {
-    "slug": "mlflow-pyfunc-rce-vulnerability-identified-ec8cd1a5",
-    "title": "MLflow PyFunc RCE Vulnerability Identified",
-    "summary": "MLflow PyFunc components are susceptible to a code injection flaw in the _load_context_model_and_signature method, enabling remote code execution. CVE-2026-133999 requires user interaction and has a CVSS score of 7.8, reflecting a high exploitation risk. Apply the vendor patch or upgrade to the latest MLflow release immediately to eliminate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1203/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-133999"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mlflow-pyfunc-rce-vulnerability-identified",
-      "article-ec8cd1a5",
-      "ec8cd1a5",
-      "mlflow-pyfunc-rce-vulnerability-identified-77f421"
-    ]
-  },
-  {
-    "slug": "mlflow-llamaindex-rce-vulnerability-reported-25cf0d70",
-    "title": "MLflow LlamaIndex RCE Vulnerability Reported",
-    "summary": "MLflow LlamaIndex components contain a code injection flaw in the load_model function, permitting remote attackers to execute arbitrary code. CVE-2026-133998 demands user interaction and carries a CVSS score of 7.8, indicating a high exploitation potential. Apply the vendor-issued patch or upgrade to the latest MLflow release immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1202/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-133998"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mlflow-llamaindex-rce-vulnerability-reported",
-      "article-25cf0d70",
-      "25cf0d70",
-      "mlflow-llamaindex-rce-vulnerability-reported-77f421"
-    ]
-  },
-  {
-    "slug": "mlflow-pyfunc-loader-module-code-injection-vulnera-f3e523ea",
-    "title": "MLflow PyFunc Loader Module Code Injection Vulnerability",
-    "summary": "A code injection flaw in MLflow’s PyFunc Model loader_module permits remote attackers to execute arbitrary code when a user opens a malicious file. The vulnerability, rated CVSS 7.8 and assigned CVE-2026-133997, requires user interaction and is not currently exploited in the wild. Until a patch is released, users should avoid opening malicious files and monitor MLflow’s security advisories for updates.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1201/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-133997"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mlflow-pyfunc-loader-module-code-injection-vulnera",
-      "article-f3e523ea",
-      "f3e523ea",
-      "mlflow-pyfunc-loader-module-code-injection-vulnera-77f421",
-      "mlflow-pyfunc-loader-module-code-injection-vulnerability"
-    ]
-  },
-  {
-    "slug": "mlflow-pytorch-module-code-injection-vulnerability-8773bd58",
-    "title": "MLflow PyTorch Module Code Injection Vulnerability",
-    "summary": "A code injection flaw in MLflow’s PyTorch pickle_module_info allows code execution when a user opens a malicious file. The flaw stems from unsanitized pickle deserialization, rated CVSS 7.8, and requires user interaction, posing high-severity risk. ZDI assigned CVE-2026-134004; apply the vendor patch or upgrade MLflow to the latest release to mitigate the threat.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1208/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-134004"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mlflow-pytorch-module-code-injection-vulnerability",
-      "article-8773bd58",
-      "8773bd58",
-      "mlflow-pytorch-module-code-injection-vulnerability-77f421"
-    ]
-  },
-  {
-    "slug": "mlflow-xgboost-model-injection-vulnerability-45bd855f",
-    "title": "MLflow XGBoost Model Injection Vulnerability",
-    "summary": "A code injection flaw in MLflow’s XGBoost model_class allows code execution when a user opens a malicious file. The flaw arises from unsanitized pickle deserialization, rated CVSS 7.8, and requires user interaction, posing high-severity risk. ZDI assigned CVE-2026-134003; apply the vendor patch or upgrade MLflow to the latest release to mitigate the threat.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1207/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-134003"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mlflow-xgboost-model-injection-vulnerability",
-      "article-45bd855f",
-      "45bd855f",
-      "mlflow-xgboost-model-injection-vulnerability-77f421"
-    ]
-  },
-  {
-    "slug": "mlflow-tensorflow-keras-module-injection-vulnerabi-309417a1",
-    "title": "MLflow TensorFlow Keras Module Injection Vulnerability",
-    "summary": "A code injection flaw in MLflow’s TensorFlow keras_module allows code execution when a user opens a malicious file. The flaw arises from unsanitized pickle deserialization, rated CVSS 7.8, and requires user interaction, posing high-severity risk. ZDI assigned CVE-2026-134002; apply the vendor patch or upgrade MLflow to the latest release to mitigate the threat.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1206/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-134002"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mlflow-tensorflow-keras-module-injection-vulnerabi",
-      "article-309417a1",
-      "309417a1",
-      "mlflow-tensorflow-keras-module-injection-vulnerabi-77f421",
-      "mlflow-tensorflow-keras-module-injection-vulnerability"
-    ]
-  },
-  {
-    "slug": "mlflow-code-injection-vulnerability-enables-remote-dd22b404",
-    "title": "MLflow Code Injection Vulnerability Enables Remote Execution",
-    "summary": "A code injection flaw in MLflow’s TensorFlow keras_module lets remote attackers run arbitrary code when a user opens a malicious file. Rated CVSS 7.8, the high-severity flaw requires user interaction but delivers remote code execution, posing significant risk in enterprise environments. MLflow released a patch for CVE-2026-134001; administrators should apply it today to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1205/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-134001"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mlflow-code-injection-vulnerability-enables-remote",
-      "article-dd22b404",
-      "dd22b404",
-      "mlflow-code-injection-vulnerability-enables-remote-77f421",
-      "mlflow-code-injection-vulnerability-enables-remote-execution"
-    ]
-  },
-  {
-    "slug": "crowdstrike-integrates-sgnl-for-continuous-identit-a2a088a8",
-    "title": "CrowdStrike Integrates SGNL for Continuous Identity",
-    "summary": "CrowdStrike has integrated SGNL into its Falcon platform to enhance continuous identity verification for endpoint security. The integration enables real-time credential monitoring and adaptive authentication, reducing the risk of credential compromise across the enterprise. Security teams should enable SGNL modules in Falcon, configure identity policies, and monitor alerts to maintain continuous identity assurance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-integrates-sgnl-for-continuous-identit",
-      "article-a2a088a8",
-      "a2a088a8",
-      "crowdstrike-integrates-sgnl-for-continuous-identit-2a3148",
-      "crowdstrike-integrates-sgnl-for-continuous-identity"
-    ]
-  },
-  {
-    "slug": "llm-assisted-attack-targets-apereo-cas-5b64ce9d",
-    "title": "LLM-Assisted Attack Targets Apereo CAS",
-    "summary": "An LLM-driven campaign exploited weaknesses in Apereo CAS authentication to gain unauthorized access. Attackers used iterative prompt engineering to bypass multi-factor checks, revealing AI-assisted credential abuse; the flaw permits remote code execution via crafted authentication requests. Apereo released a patch tightening input validation and recommends disabling legacy authentication endpoints; teams should apply the update and monitor for anomalous login patterns.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "llm-assisted-attack-targets-apereo-cas",
-      "article-5b64ce9d",
-      "5b64ce9d",
-      "llm-assisted-attack-targets-apereo-cas-73ef46"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-glib2-security-update-e521fcba",
-    "title": "Red Hat Releases glib2 Security Update",
-    "summary": "Red Hat released a security update for glib2 on RHEL 9.8 EUS, addressing vulnerabilities that could allow exploitation. The update mitigates multiple flaws rated Moderate, with CVSS base scores linked via CVE references, indicating medium potential for unauthorized code execution. Apply the patch promptly and verify installation to secure systems against the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109205",
-    "publishedAt": "2026-12-07T05:57:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-glib2-security-update",
-      "article-e521fcba",
-      "e521fcba",
-      "red-hat-releases-glib2-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-xwayland-security-update-5dd58d8d",
-    "title": "Red Hat Issues Xwayland Security Update",
-    "summary": "Red Hat released a security update for xorg-x11-server-Xwayland on RHEL 8.8 and RHEL 8.8 SAP, addressing multiple CVE-referenced vulnerabilities. The update is rated Important and contains fixes for critical flaws that could enable remote code execution or privilege escalation. Apply the update promptly to eliminate the identified security risks and preserve system stability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109268",
-    "publishedAt": "2026-12-07T05:51:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-xwayland-security-update",
-      "article-5dd58d8d",
-      "5dd58d8d",
-      "red-hat-issues-xwayland-security-update-2ee48d"
     ]
   }
 ];

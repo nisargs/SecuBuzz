@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:48:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:46:40 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Old glibc Flaws Enable Privilege Escalation, Code Execution</title>
+      <link>https://secubuzz.com/news/old-glibc-flaws-enable-privilege-escalation-code-e-328acc80</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/old-glibc-flaws-enable-privilege-escalation-code-e-328acc80</guid>
+      <description><![CDATA[Four long-standing glibc vulnerabilities, including CVE-2026-136270, allow local attackers to gain elevated privileges or execute code with application permissions on Linux systems. The flaws stem from improper handling of legacy glibc functions, enabling attackers to bypass security checks in affected applications. Linux distributions have released patches; administrators should update glibc to the latest version and audit systems for legacy usage.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:19:47 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft .NET Framework Vulnerability CVE-2026-142748</title>
+      <link>https://secubuzz.com/news/microsoft-net-framework-vulnerability-cve-2026-142-f1731cf0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-net-framework-vulnerability-cve-2026-142-f1731cf0</guid>
+      <description><![CDATA[CVE-2026-142748 exposes a critical flaw in Microsoft .NET Framework and ASP.NET on IIS, enabling attackers to exploit memory handling errors. The vulnerability allows unauthenticated remote code execution via crafted request headers, posing high risk to web services. Microsoft released a patch in its December 8 advisory; administrators should apply it immediately and monitor IIS logs.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:00:36 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Cisco Secure Email Gateway Allows Root Code Injection</title>
+      <link>https://secubuzz.com/news/cisco-secure-email-gateway-allows-root-code-inject-ca154162</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-secure-email-gateway-allows-root-code-inject-ca154162</guid>
+      <description><![CDATA[A code injection flaw in Cisco AsyncOS’s Anti-Spam engine lets unauthenticated attackers embed malicious SMTP headers, executing arbitrary commands with root privileges. The issue stems from inadequate header parsing, allowing crafted emails to bypass validation and trigger the injection. Cisco released a patch; administrators should apply it immediately and consider disabling legacy header processing temporarily.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1">Cisco PSIRT</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>IIS2Bleed Exploits ASP.NET Keys, Enables RCE</title>
+      <link>https://secubuzz.com/news/iis2bleed-exploits-asp-net-keys-enables-rce-36ff4e59</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/iis2bleed-exploits-asp-net-keys-enables-rce-36ff4e59</guid>
+      <description><![CDATA[IIS2Bleed (CVE-2026-145705) lets unauthenticated attackers read server memory on Windows IIS, exposing ASP.NET cryptographic keys. In certain IIS/ASP.NET setups, the flaw can trigger remote code execution, granting attackers full control of the web server. Microsoft released a patch; administrators should apply it immediately and ensure ASP.NET keys are not exposed in memory dumps.]]></description>
+      <pubDate>Wed, 09 Dec 2026 15:52:58 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Linux Bug Enables Sandbox Escape in Claude Cowork</title>
+      <link>https://secubuzz.com/news/linux-bug-enables-sandbox-escape-in-claude-cowork-6bd5154f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-bug-enables-sandbox-escape-in-claude-cowork-6bd5154f</guid>
+      <description><![CDATA[Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.]]></description>
+      <pubDate>Wed, 09 Dec 2026 15:41:45 GMT</pubDate>
+      <source url="https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork">Dark Reading</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Microsoft IIS Vulnerability CVE-2026-142748 Enables Wormable RCE</title>
       <link>https://secubuzz.com/news/microsoft-iis-vulnerability-cve-2026-142748-enable-1bebe4d8</link>
@@ -26,6 +71,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Glibc 26-Year Flaw Enables Local Privilege Escalation</title>
+      <link>https://secubuzz.com/news/glibc-26-year-flaw-enables-local-privilege-escalat-e25433e3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/glibc-26-year-flaw-enables-local-privilege-escalat-e25433e3</guid>
+      <description><![CDATA[A 26-year-old flaw in glibc allows local attackers to elevate privileges via setuid programs on Ubuntu and Debian. Tracked as CVE-2026-136270 with CVSS 7.8, the flaw affects glibc 2.2-2.39 and allows local privilege escalation via setuid binaries. Red Hat and other vendors have released patched glibc packages; users should update to the latest version to mitigate the risk.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:54:01 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Fortinet Vulnerabilities Enable Remote Code Execution</title>
+      <link>https://secubuzz.com/news/fortinet-vulnerabilities-enable-remote-code-execut-3d484d29</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-vulnerabilities-enable-remote-code-execut-3d484d29</guid>
+      <description><![CDATA[Two critical Fortinet vulnerabilities allow remote attackers to execute code on FortiAnalyzer and FortiManager appliances without authentication. Censys identified publicly 3,065 exposed hosts, with roughly half exposing the vulnerable TCP ports, indicating widespread risk. Fortinet has released patches for the flaws; administrators should apply the updates immediately to prevent exploitation.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:52:14 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/critical-fortinet-vulnerabilities/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Wiz Launches Vulnerability Intel Exchange with OpenVEX</title>
       <link>https://secubuzz.com/news/wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d</guid>
@@ -41,6 +104,15 @@
       <description><![CDATA[Zenity expanded its AI agent security platform by adding a Detonation Chamber sandbox to evaluate AI skills before deployment. The sandbox detects malicious or vulnerable behaviors, preventing installation of unsafe AI packages and reducing supply-chain risk. Organizations can enable the sandbox and updated Software Package Protection to safely integrate AI agents into their environments.]]></description>
       <pubDate>Wed, 09 Dec 2026 14:38:06 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Researchers Trace HasanBroker to Bosnian Individual via Telegram</title>
+      <link>https://secubuzz.com/news/researchers-trace-hasanbroker-to-bosnian-individua-416977ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/researchers-trace-hasanbroker-to-bosnian-individua-416977ad</guid>
+      <description><![CDATA[Researchers linked HasanBroker, operator of stolen-data forum Breached.st, to a Bosnian individual in Bosnia and Herzegovina via a Telegram handle. The investigation traced the handle to TikTok, Instagram, and other platforms, establishing a private-sector attribution and providing context for the forum's operational footprint. No remediation is required; the findings do not affect system security or vendor patches.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:28:31 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hasanbrokers-hidden-identity/">Cyber Security News</source>
       <category>General</category>
     </item>
     <item>
@@ -159,6 +231,15 @@
       <pubDate>Wed, 09 Dec 2026 12:57:35 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:111340">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:111449: Important: webkit2gtk3 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111449-important-webkit2gtk3-security-up-73065049</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111449-important-webkit2gtk3-security-up-73065049</guid>
+      <description><![CDATA[An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Wed, 09 Dec 2026 12:53:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111449">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>GitHub Accounts Stockpiled to Distribute Mops Stealer</title>
@@ -323,6 +404,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:111343: Important: libimobiledevice security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111343-important-libimobiledevice-securi-985e54f9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111343-important-libimobiledevice-securi-985e54f9</guid>
+      <description><![CDATA[An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:23:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111343">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Top XDR Platforms Highlighted for Indian Regulatory Compliance</title>
       <link>https://secubuzz.com/news/top-xdr-platforms-highlighted-for-indian-regulator-02927621</link>
       <guid isPermaLink="true">https://secubuzz.com/news/top-xdr-platforms-highlighted-for-indian-regulator-02927621</guid>
@@ -366,96 +456,6 @@
       <pubDate>Wed, 09 Dec 2026 11:00:00 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/">BleepingComputer</source>
       <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Munich Re Offline After Cyberattacks on Multiple Companies</title>
-      <link>https://secubuzz.com/news/munich-re-offline-after-cyberattacks-on-multiple-c-eff0beeb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/munich-re-offline-after-cyberattacks-on-multiple-c-eff0beeb</guid>
-      <description><![CDATA[Cyberattacks forced Munich Re Group to take its internet-facing systems offline worldwide, impacting several subsidiary companies. The attacks remain under investigation, with the insurer probing whether customer data was accessed or exfiltrated during the incidents. Munich Re has not confirmed a data breach yet but has advised affected clients to monitor accounts and report suspicious activity.]]></description>
-      <pubDate>Wed, 09 Dec 2026 10:54:02 GMT</pubDate>
-      <source url="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ivanti ITSM Remote Code Execution Flaw Patched</title>
-      <link>https://secubuzz.com/news/ivanti-itsm-remote-code-execution-flaw-patched-2aa4335d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-itsm-remote-code-execution-flaw-patched-2aa4335d</guid>
-      <description><![CDATA[Ivanti issued a patch for a maximum-severity remote code execution flaw in its IT Service Management platforms that could let attackers run arbitrary code on unpatched systems. The flaw stems from inadequate input validation in the web interface, permitting unauthenticated payload injection. Apply the patch immediately and restrict web interface exposure to mitigate exploitation.]]></description>
-      <pubDate>Wed, 09 Dec 2026 10:50:25 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Node.js Releases 17 Vulnerabilities Fixes</title>
-      <link>https://secubuzz.com/news/node-js-releases-17-vulnerabilities-fixes-10626fa9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/node-js-releases-17-vulnerabilities-fixes-10626fa9</guid>
-      <description><![CDATA[Node.js released security updates on December 9, 2026, addressing 17 vulnerabilities across its 26.x, 24.x, and 22.x release lines. The advisory lists four high-severity flaws, 12 medium-severity, and one low-severity issue that could allow remote attackers to crash HTTP/2 servers or bypass authentication. Administrators should apply Node.js security patches or upgrade to supported release lines to mitigate the vulnerabilities.]]></description>
-      <pubDate>Wed, 09 Dec 2026 10:32:38 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/node-js-discloses-17-security-vulnerabilities/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Nestlé Investigates Breach Claims by Two Hacking Groups</title>
-      <link>https://secubuzz.com/news/nestl-investigates-breach-claims-by-two-hacking-gr-476650a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nestl-investigates-breach-claims-by-two-hacking-gr-476650a6</guid>
-      <description><![CDATA[Nestlé is investigating claims that two hacking groups breached its systems, with one group demanding an $80 million ransom. The company has not reported any operational impact or data exfiltration yet, and has engaged third-party cybersecurity experts to assess the incident.]]></description>
-      <pubDate>Wed, 09 Dec 2026 10:08:39 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/">Help Net Security</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Microsoft Resolves Boot Issues from Windows 11 Updates</title>
-      <link>https://secubuzz.com/news/microsoft-resolves-boot-issues-from-windows-11-upd-6d49562f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-resolves-boot-issues-from-windows-11-upd-6d49562f</guid>
-      <description><![CDATA[Microsoft resolved a boot failure issue affecting Windows 11 systems with PxHlpa64.sys drivers after recent updates. The flaw caused kernel driver incompatibility, leading to system hangs during POST; no remote code execution or data loss was reported, but affected machines could not boot. Microsoft released a patch that updates PxHlpa64.sys and recommends applying the cumulative update to all affected devices.]]></description>
-      <pubDate>Wed, 09 Dec 2026 09:44:22 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Hijack OpenCode AI Agent to Steal Browser Data in ClickFix Attacks on Crypto Users</title>
-      <link>https://secubuzz.com/news/hackers-hijack-opencode-ai-agent-to-steal-browser-d713c892</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-hijack-opencode-ai-agent-to-steal-browser-d713c892</guid>
-      <description><![CDATA[Hackers are targeting people looking up cryptocurrency prices with fake CAPTCHA checks that install a malicious browser extension and put OpenCode, a legitimate AI coding agent, to work on infected Windows PCs. The extension masquerades as a PDF viewer, but it can collect browser cookies, capture screenshots and read information users enter into web forms.]]></description>
-      <pubDate>Wed, 09 Dec 2026 09:44:14 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>NIST Updates Privacy Framework to Address AI Data Risks</title>
-      <link>https://secubuzz.com/news/nist-updates-privacy-framework-to-address-ai-data-4491756d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nist-updates-privacy-framework-to-address-ai-data-4491756d</guid>
-      <description><![CDATA[The National Institute of Standards and Technology released version 1.1 of its Privacy Framework addressing artificial intelligence risks. The updated guidance outlines mechanisms where artificial intelligence systems infer undisclosed sensitive personal data or introduce algorithmic bias while tracking information throughout its lifecycle. Organizations can utilize the voluntary framework alongside Cybersecurity Framework 2.0 to evaluate internal data processing practices.]]></description>
-      <pubDate>Wed, 09 Dec 2026 09:36:58 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Adobe, Fortra, Ivanti, Nvidia Patch Tuesday Vulnerabilities</title>
-      <link>https://secubuzz.com/news/adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi-22ef7030</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi-22ef7030</guid>
-      <description><![CDATA[Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard issued Patch Tuesday advisories addressing multiple vulnerabilities in their respective software stacks. The flaws involve authentication bypass, buffer overflows, and privilege escalation, but no active exploitation reports were cited. All vendors have released patches; security teams should apply updates promptly to mitigate potential risks.]]></description>
-      <pubDate>Wed, 09 Dec 2026 09:11:10 GMT</pubDate>
-      <source url="https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitHub Releases gh secure CLI for Repository Settings Check</title>
-      <link>https://secubuzz.com/news/github-releases-gh-secure-cli-for-repository-setti-5f8310e4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-releases-gh-secure-cli-for-repository-setti-5f8310e4</guid>
-      <description><![CDATA[GitHub Security Lab introduced gh secure, a CLI extension that audits five core security settings in public repositories. The tool verifies branch protection, private vulnerability reporting, secret scanning, Dependabot alerts, and CodeQL code scanning, flagging any disabled configuration linked to known failures, including CVE-2026-145693. Security teams should run gh secure to identify gaps and enable missing safeguards before potential exploitation.]]></description>
-      <pubDate>Wed, 09 Dec 2026 09:09:03 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>NemesIIS Vulnerability Enables Zero-Click IIS Attacks</title>
-      <link>https://secubuzz.com/news/nemesiis-vulnerability-enables-zero-click-iis-atta-36e51ae2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-vulnerability-enables-zero-click-iis-atta-36e51ae2</guid>
-      <description><![CDATA[Microsoft IIS and ASP.NET servers suffer NemesIIS (CVE-2026-142748), enabling attackers to execute code via a single unauthenticated HTTP request. The flaw permits remote code execution with a CVSS score of 9.8, threatening Exchange, RD Web Access, and Citrix portals. Microsoft has issued a patch; administrators should update IIS immediately and disable remote management services as a temporary safeguard.]]></description>
-      <pubDate>Wed, 09 Dec 2026 09:00:37 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/">BleepingComputer</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
