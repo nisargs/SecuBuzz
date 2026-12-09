@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:05:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:48:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft IIS Vulnerability CVE-2026-142748 Enables Wormable RCE</title>
+      <link>https://secubuzz.com/news/microsoft-iis-vulnerability-cve-2026-142748-enable-1bebe4d8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-iis-vulnerability-cve-2026-142748-enable-1bebe4d8</guid>
+      <description><![CDATA[A full remote code execution flaw in Microsoft IIS, identified as CVE-2026-142748, has been publicly disclosed and is actively exploitable. The vulnerability allows attackers to execute arbitrary code with system privileges, and its simplicity enables wormable propagation across unpatched servers. Microsoft has released an out-of-band patch; administrators should apply the update immediately and monitor for suspicious activity.]]></description>
+      <pubDate>Wed, 09 Dec 2026 15:34:03 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33592">SANS Internet Storm Center</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>2026 Social Engineering Reveals Identity Verification Weaknesses</title>
+      <link>https://secubuzz.com/news/2026-social-engineering-reveals-identity-verificat-aa6e2dbe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/2026-social-engineering-reveals-identity-verificat-aa6e2dbe</guid>
+      <description><![CDATA[Social engineering incidents in 2026 exposed significant gaps in employee identity verification, including IT support impersonation and fraudulent recruitment. Specops Software analyzed these attacks, highlighting that weak onboarding procedures and inadequate account recovery controls enable credential misuse. Organizations should review and tighten onboarding workflows, enforce multi-factor authentication, and update recovery policies to mitigate future social engineering threats.]]></description>
+      <pubDate>Wed, 09 Dec 2026 15:01:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/">BleepingComputer</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Wiz Launches Vulnerability Intel Exchange with OpenVEX</title>
       <link>https://secubuzz.com/news/wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d</link>
@@ -71,6 +89,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Redwire Sends Stolen Health Data Links to Patients</title>
+      <link>https://secubuzz.com/news/redwire-sends-stolen-health-data-links-to-patients-0ba17a03</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/redwire-sends-stolen-health-data-links-to-patients-0ba17a03</guid>
+      <description><![CDATA[Redwire, an extortion group, sent links to stolen patient data to LifeStance Health recipients after demanding payment. The breach originated from a third-party patient engagement vendor, and LifeStance confirmed no compromise of its electronic health records system. LifeStance warned patients to avoid clicking the links and advised them to monitor accounts for suspicious activity.]]></description>
+      <pubDate>Wed, 09 Dec 2026 13:29:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-email-patients-links/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Ubuntu D-Bus Denial-of-Service Vulnerabilities Fixed in USN-9728-2</title>
       <link>https://secubuzz.com/news/ubuntu-d-bus-denial-of-service-vulnerabilities-fix-783677ee</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-d-bus-denial-of-service-vulnerabilities-fix-783677ee</guid>
@@ -98,6 +125,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>SCMBANKER Hijacks Banking Sessions to Redirect Transfers</title>
+      <link>https://secubuzz.com/news/scmbanker-hijacks-banking-sessions-to-redirect-tra-dfb1e801</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/scmbanker-hijacks-banking-sessions-to-redirect-tra-dfb1e801</guid>
+      <description><![CDATA[The SCMBANKER Windows malware toolkit hijacks active banking sessions to alter transfer destinations without detaching users from the legitimate website. It monitors copied payment details and substitutes them with attacker-controlled account numbers, enabling covert fund diversion during user approval. Security teams should enforce multi-factor authentication, monitor outbound transfer logs, and educate users to verify destination accounts before confirming transactions.]]></description>
+      <pubDate>Wed, 09 Dec 2026 13:06:04 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/scmbanker-malware/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Moderate rpm Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-0c9bc953</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-0c9bc953</guid>
+      <description><![CDATA[Red Hat Enterprise Linux 9 users receive a moderate-impact rpm package update addressing multiple security issues. The advisory references several CVE identifiers, each with a CVSS base score, but no active exploitation is reported. Administrators should download and install the rpm update promptly to mitigate the identified vulnerabilities and maintain system integrity.]]></description>
+      <pubDate>Wed, 09 Dec 2026 13:04:08 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111400">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find</title>
       <link>https://secubuzz.com/news/chinese-open-weight-ai-model-matches-anthropic-s-m-eb31c758</link>
       <guid isPermaLink="true">https://secubuzz.com/news/chinese-open-weight-ai-model-matches-anthropic-s-m-eb31c758</guid>
@@ -105,6 +150,15 @@
       <pubDate>Wed, 09 Dec 2026 13:00:00 GMT</pubDate>
       <source url="https://therecord.media/china-anthropic-mythos-kimi">The Record</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Moderate Cups Update for RHEL 10</title>
+      <link>https://secubuzz.com/news/red-hat-issues-moderate-cups-update-for-rhel-10-d22e34dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-moderate-cups-update-for-rhel-10-d22e34dd</guid>
+      <description><![CDATA[Red Hat released a cups update for Red Enterprise Linux 10 addressing multiple security bugs. The update contains fixes for several CVE-linked vulnerabilities, each rated moderate by CVSS, but no active exploitation is reported. Security teams should apply the patch immediately to mitigate potential local privilege escalation or denial of service risks and update system packages accordingly.]]></description>
+      <pubDate>Wed, 09 Dec 2026 12:57:35 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111340">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>GitHub Accounts Stockpiled to Distribute Mops Stealer</title>
@@ -402,60 +456,6 @@
       <pubDate>Wed, 09 Dec 2026 09:00:37 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/">BleepingComputer</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111229: Moderate: gcc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111229-moderate-gcc-security-update-718593ec</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111229-moderate-gcc-security-update-718593ec</guid>
-      <description><![CDATA[An update for gcc is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
-      <pubDate>Wed, 09 Dec 2026 08:23:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111229">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111173: Moderate: gcc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111173-moderate-gcc-security-update-a2adf274</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111173-moderate-gcc-security-update-a2adf274</guid>
-      <description><![CDATA[An update for gcc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
-      <pubDate>Wed, 09 Dec 2026 08:12:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111173">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111227: Moderate: gcc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111227-moderate-gcc-security-update-4ff509cc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111227-moderate-gcc-security-update-4ff509cc</guid>
-      <description><![CDATA[An update for gcc is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
-      <pubDate>Wed, 09 Dec 2026 08:12:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111227">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft AI Safety Framework Treats Agents as Insider Risks</title>
-      <link>https://secubuzz.com/news/microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671</guid>
-      <description><![CDATA[Microsoft unveiled its 'AI Safety Can't Wait' framework, treating AI agents as insider threats. The framework requires AI agents to have identities, enforce kill switches on systems, and mandates government testing of advanced models before release, with mandatory incident reporting. Adopting organizations must implement identity controls, enforce kill switches, and comply with testing and reporting obligations to mitigate insider risk.]]></description>
-      <pubDate>Wed, 09 Dec 2026 07:30:53 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111139: Moderate: gcc security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111139-moderate-gcc-security-update-84082c90</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111139-moderate-gcc-security-update-84082c90</guid>
-      <description><![CDATA[An update for gcc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 07:11:49 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111139">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>IIS2Bleed Turns Windows Memory Leak into Unauthenticated RCE</title>
-      <link>https://secubuzz.com/news/iis2bleed-turns-windows-memory-leak-into-unauthent-06e96f3f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/iis2bleed-turns-windows-memory-leak-into-unauthent-06e96f3f</guid>
-      <description><![CDATA[A flaw in HTTP.sys, the Windows driver for IIS, can leak server memory to any network user. Researchers showed the leak exposes ASP.NET cryptographic keys, enabling unauthenticated command execution, a 7.5-rated vulnerability. Microsoft has issued a patch; apply it immediately to block exploitation in the wild for all affected servers and monitor logs daily.]]></description>
-      <pubDate>Wed, 09 Dec 2026 07:04:21 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html">The Hacker News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

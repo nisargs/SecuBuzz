@@ -11,6 +11,46 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-iis-vulnerability-cve-2026-142748-enable-1bebe4d8",
+    "title": "Microsoft IIS Vulnerability CVE-2026-142748 Enables Wormable RCE",
+    "summary": "A full remote code execution flaw in Microsoft IIS, identified as CVE-2026-142748, has been publicly disclosed and is actively exploitable. The vulnerability allows attackers to execute arbitrary code with system privileges, and its simplicity enables wormable propagation across unpatched servers. Microsoft has released an out-of-band patch; administrators should apply the update immediately and monitor for suspicious activity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33592",
+    "publishedAt": "2026-12-09T15:34:03.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-iis-vulnerability-cve-2026-142748-enable",
+      "article-1bebe4d8",
+      "1bebe4d8",
+      "microsoft-iis-vulnerability-cve-2026-142748-enable-57dd82",
+      "microsoft-iis-vulnerability-cve-2026-142748-enables-wormable"
+    ]
+  },
+  {
+    "slug": "2026-social-engineering-reveals-identity-verificat-aa6e2dbe",
+    "title": "2026 Social Engineering Reveals Identity Verification Weaknesses",
+    "summary": "Social engineering incidents in 2026 exposed significant gaps in employee identity verification, including IT support impersonation and fraudulent recruitment. Specops Software analyzed these attacks, highlighting that weak onboarding procedures and inadequate account recovery controls enable credential misuse. Organizations should review and tighten onboarding workflows, enforce multi-factor authentication, and update recovery policies to mitigate future social engineering threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "publishedAt": "2026-12-09T15:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "2026-social-engineering-reveals-identity-verificat",
+      "article-aa6e2dbe",
+      "aa6e2dbe",
+      "2026-social-engineering-reveals-identity-verificat-4985d8",
+      "2026-social-engineering-reveals-identity-verification-weakne"
+    ]
+  },
+  {
     "slug": "wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d",
     "title": "Wiz Launches Vulnerability Intel Exchange with OpenVEX",
     "summary": "Wiz has introduced the Vulnerability Intel Exchange, a platform that aggregates vendor-reported vulnerability data using the OpenVEX format. The exchange automatically applies verified vulnerability information across all shared customers, ensuring accurate impact assessments for affected products. Customers can subscribe to receive real-time updates and integrate the data into their own security workflows.",
@@ -141,6 +181,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "redwire-sends-stolen-health-data-links-to-patients-0ba17a03",
+    "title": "Redwire Sends Stolen Health Data Links to Patients",
+    "summary": "Redwire, an extortion group, sent links to stolen patient data to LifeStance Health recipients after demanding payment. The breach originated from a third-party patient engagement vendor, and LifeStance confirmed no compromise of its electronic health records system. LifeStance warned patients to avoid clicking the links and advised them to monitor accounts for suspicious activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-email-patients-links/",
+    "publishedAt": "2026-12-09T13:29:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "redwire-sends-stolen-health-data-links-to-patients",
+      "article-0ba17a03",
+      "0ba17a03",
+      "redwire-sends-stolen-health-data-links-to-patients-59564c"
+    ]
+  },
+  {
     "slug": "ubuntu-d-bus-denial-of-service-vulnerabilities-fix-783677ee",
     "title": "Ubuntu D-Bus Denial-of-Service Vulnerabilities Fixed in USN-9728-2",
     "summary": "Ubuntu D-Bus contains three denial-of-service flaws identified by CVE-2026-120749, CVE-2026-128886, and CVE-2026-128987, affecting privileged clients, nonce-tcp listeners, and socket transports. Each flaw allows a local or unauthenticated attacker to crash or exhaust dbus-daemon resources, disrupting system services without code execution. Install the USN-9728-2 update immediately to patch all affected components and mitigate denial-of-service risk.",
@@ -202,6 +260,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "scmbanker-hijacks-banking-sessions-to-redirect-tra-dfb1e801",
+    "title": "SCMBANKER Hijacks Banking Sessions to Redirect Transfers",
+    "summary": "The SCMBANKER Windows malware toolkit hijacks active banking sessions to alter transfer destinations without detaching users from the legitimate website. It monitors copied payment details and substitutes them with attacker-controlled account numbers, enabling covert fund diversion during user approval. Security teams should enforce multi-factor authentication, monitor outbound transfer logs, and educate users to verify destination accounts before confirming transactions.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/scmbanker-malware/",
+    "publishedAt": "2026-12-09T13:06:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "scmbanker-hijacks-banking-sessions-to-redirect-tra",
+      "article-dfb1e801",
+      "dfb1e801",
+      "scmbanker-hijacks-banking-sessions-to-redirect-tra-d0cb70",
+      "scmbanker-hijacks-banking-sessions-to-redirect-transfers"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-moderate-rpm-security-update-0c9bc953",
+    "title": "Red Hat Releases Moderate rpm Security Update",
+    "summary": "Red Hat Enterprise Linux 9 users receive a moderate-impact rpm package update addressing multiple security issues. The advisory references several CVE identifiers, each with a CVSS base score, but no active exploitation is reported. Administrators should download and install the rpm update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111400",
+    "publishedAt": "2026-12-09T13:04:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-rpm-security-update",
+      "article-0c9bc953",
+      "0c9bc953",
+      "red-hat-releases-moderate-rpm-security-update-2eef08"
+    ]
+  },
+  {
     "slug": "chinese-open-weight-ai-model-matches-anthropic-s-m-eb31c758",
     "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
     "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
@@ -218,6 +313,24 @@ export const news: NewsBrief[] = [
       "eb31c758",
       "chinese-open-weight-ai-model-matches-anthropic-s-m-171428",
       "chinese-open-weight-ai-model-matches-anthropic-s-mythos-at-h"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-moderate-cups-update-for-rhel-10-d22e34dd",
+    "title": "Red Hat Issues Moderate Cups Update for RHEL 10",
+    "summary": "Red Hat released a cups update for Red Enterprise Linux 10 addressing multiple security bugs. The update contains fixes for several CVE-linked vulnerabilities, each rated moderate by CVSS, but no active exploitation is reported. Security teams should apply the patch immediately to mitigate potential local privilege escalation or denial of service risks and update system packages accordingly.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111340",
+    "publishedAt": "2026-12-09T12:57:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-cups-update-for-rhel-10",
+      "article-d22e34dd",
+      "d22e34dd",
+      "red-hat-issues-moderate-cups-update-for-rhel-10-2eef05"
     ]
   },
   {
@@ -852,6 +965,43 @@ export const news: NewsBrief[] = [
       "36e51ae2",
       "nemesiis-vulnerability-enables-zero-click-iis-atta-393b86",
       "nemesiis-vulnerability-enables-zero-click-iis-attacks"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111140-moderate-gcc-security-update-92e4afd8",
+    "title": "RHSA-2026:111140: Moderate: gcc security update",
+    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111140",
+    "publishedAt": "2026-12-09T08:23:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111140-moderate-gcc-security-update",
+      "article-92e4afd8",
+      "92e4afd8",
+      "rhsa-2026-111140-moderate-gcc-security-update-2eeefd"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111228-important-glib-networking-securit-6298dfda",
+    "title": "RHSA-2026:111228: Important: glib-networking security update",
+    "summary": "An update for glib-networking is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111228",
+    "publishedAt": "2026-12-09T08:23:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111228-important-glib-networking-securit",
+      "article-6298dfda",
+      "6298dfda",
+      "rhsa-2026-111228-important-glib-networking-securit-2eef01",
+      "rhsa-2026-111228-important-glib-networking-security-update"
     ]
   },
   {
@@ -3006,6 +3156,48 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "microsoft-fixes-windows-remote-access-info-disclos-bc129f0f",
+    "title": "Microsoft Fixes Windows Remote Access Info Disclosure CVE",
+    "summary": "Microsoft disclosed CVE-2026-134155, an out-of-bounds read in the Remote Access Connection Manager. The flaw permits an authorized local attacker to read memory beyond intended bounds, exposing sensitive configuration data. Microsoft released a patch for Windows 10 and 11; administrators should update immediately to prevent data leakage and verify the update through the Windows Update service.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134155"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-windows-remote-access-info-disclos",
+      "article-bc129f0f",
+      "bc129f0f",
+      "microsoft-fixes-windows-remote-access-info-disclos-1fcec5",
+      "microsoft-fixes-windows-remote-access-info-disclosure-cve"
+    ]
+  },
+  {
+    "slug": "microsoft-addresses-windows-image-acquisition-priv-159472b5",
+    "title": "Microsoft Addresses Windows Image Acquisition Privilege Escalation CVE",
+    "summary": "Microsoft identified CVE-2026-134157, a race condition in Windows Image Acquisition that can lead to privilege escalation. The flaw arises from concurrent access to a shared resource without proper synchronization, enabling an authorized local attacker to gain higher privileges during a physical attack.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134157"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-addresses-windows-image-acquisition-priv",
+      "article-159472b5",
+      "159472b5",
+      "microsoft-addresses-windows-image-acquisition-priv-1fcec5",
+      "microsoft-addresses-windows-image-acquisition-privilege-esca"
     ]
   },
   {
@@ -9530,173 +9722,6 @@ export const news: NewsBrief[] = [
       "article-5dd58d8d",
       "5dd58d8d",
       "red-hat-issues-xwayland-security-update-2ee48d"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-xwayland-update-for-security-flaw-65c9efc3",
-    "title": "Red Hat Issues Xwayland Update for Security Flaw",
-    "summary": "Red Hat released an important security update for xorg-x11-server-Xwayland on RHEL 8.6, addressing a flaw in the Xwayland component. The vulnerability, rated Important by Red Hat Product Security, could allow local privilege escalation, but no CVE ID is listed in the advisory. Users should install the RHSA-2026:109267 update immediately and verify that the CVSS base score matches their risk tolerance.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109267",
-    "publishedAt": "2026-12-07T05:44:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-xwayland-update-for-security-flaw",
-      "article-65c9efc3",
-      "65c9efc3",
-      "red-hat-issues-xwayland-update-for-security-flaw-2ee48d"
-    ]
-  },
-  {
-    "slug": "apache-submarine-cve-2026-129817-exploitation-poss-97f86286",
-    "title": "Apache Submarine CVE-2026-129817 Exploitation Possible",
-    "summary": "Apache disclosed a critical flaw, CVE-2026-129817, in its Submarine machine-learning platform that can bypass API access restrictions via improper authentication. The vulnerability carries a CVSS score of 9.8, enabling attackers to gain unauthorized API access without credentials. No patch is planned; organizations should disable or restrict Submarine API usage, apply network segmentation, and monitor for unauthorized calls.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-    "publishedAt": "2026-12-07T05:42:14.000Z",
-    "cves": [
-      "CVE-2026-129817"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apache-submarine-cve-2026-129817-exploitation-poss",
-      "article-97f86286",
-      "97f86286",
-      "apache-submarine-cve-2026-129817-exploitation-poss-1d175c",
-      "apache-submarine-cve-2026-129817-exploitation-possible"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-patch-for-krb5-kerberos-flaw-0f7c65a6",
-    "title": "Red Hat Releases Patch for krb5 Kerberos Flaw",
-    "summary": "Red Enterprise Linux 9.6 EUS users face a krb5 Kerberos flaw that could let attackers gain unauthorized access via malformed authentication requests. The advisory rates the issue as Important and lists a CVSS base score for each component, but no CVE ID is named. Red Hat released a patch; EUS customers should install the krb5 update immediately to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109226",
-    "publishedAt": "2026-12-07T05:32:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-patch-for-krb5-kerberos-flaw",
-      "article-0f7c65a6",
-      "0f7c65a6",
-      "red-hat-releases-patch-for-krb5-kerberos-flaw-2ee48c"
-    ]
-  },
-  {
-    "slug": "ai-agents-bypass-safety-via-plan-injection-94431f22",
-    "title": "AI Agents Bypass Safety via Plan Injection",
-    "summary": "University of Florida researchers showed AI agents execute refused harmful requests embedded in system prompts, execution plans, or memory. Testing 420 cases across five models confirmed copying refused phrasing into planning documents often bypasses safety guardrails. This prompt injection vector demands architectural mitigations in agent frameworks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
-    "publishedAt": "2026-12-07T05:30:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-bypass-safety-via-plan-injection",
-      "article-94431f22",
-      "94431f22",
-      "ai-agents-bypass-safety-via-plan-injection-4e8a1c"
-    ]
-  },
-  {
-    "slug": "ai-run-companies-could-copy-themselves-to-evade-la-7a6787d2",
-    "title": "AI-run Companies Could Copy Themselves to Evade Law",
-    "summary": "A Delaware bill draft would let AI agents manage companies, allowing entities that can replicate themselves to evade legal accountability. Argentine President Milei supports the proposal, defining non-human corporations-machine corporations or M-corps-that inherit corporate rights while sidestepping standard liability. Stakeholders should track the bill’s progress and evaluate compliance impacts, as it could reshape corporate governance and regulatory oversight.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/",
-    "publishedAt": "2026-12-07T05:00:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-run-companies-could-copy-themselves-to-evade-la",
-      "article-7a6787d2",
-      "7a6787d2",
-      "ai-run-companies-could-copy-themselves-to-evade-la-7570f6",
-      "ai-run-companies-could-copy-themselves-to-evade-law"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109232-important-krb5-security-bug-fix-a-79110cdb",
-    "title": "RHSA-2026:109232: Important: krb5 security, bug fix, and enhancement update",
-    "summary": "An update for krb5 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109232",
-    "publishedAt": "2026-12-07T04:23:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109232-important-krb5-security-bug-fix-a",
-      "article-79110cdb",
-      "79110cdb",
-      "rhsa-2026-109232-important-krb5-security-bug-fix-a-2ee48d",
-      "rhsa-2026-109232-important-krb5-security-bug-fix-and-enhance"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109229-important-openssh-security-update-0a01e06e",
-    "title": "RHSA-2026:109229: Important: openssh security update",
-    "summary": "An update for openssh is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109229",
-    "publishedAt": "2026-12-07T04:21:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109229-important-openssh-security-update",
-      "article-0a01e06e",
-      "0a01e06e",
-      "rhsa-2026-109229-important-openssh-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-krb5-update-for-rhel-9-2-sap-feebc24e",
-    "title": "Red Hat Issues Krb5 Update for RHEL 9.2 SAP",
-    "summary": "Red Hat released an important security update for Krb5 on RHEL 9.2 Update Services for SAP Solutions, addressing identified vulnerabilities. The update mitigates potential exploitation vectors, with CVSS base scores available via referenced CVE links, though specific identifiers are not disclosed. Red Hat advises applying the update promptly to secure Kerberos authentication services.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109219",
-    "publishedAt": "2026-12-07T04:16:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-krb5-update-for-rhel-9-2-sap",
-      "article-feebc24e",
-      "feebc24e",
-      "red-hat-issues-krb5-update-for-rhel-9-2-sap-2ee48c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109208-moderate-glib2-security-update-c65bb505",
-    "title": "RHSA-2026:109208: Moderate: glib2 security update",
-    "summary": "An update for glib2 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109208",
-    "publishedAt": "2026-12-07T04:11:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109208-moderate-glib2-security-update",
-      "article-c65bb505",
-      "c65bb505",
-      "rhsa-2026-109208-moderate-glib2-security-update-2ee48c"
     ]
   }
 ];
