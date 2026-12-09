@@ -8214,5 +8214,13 @@
   "https://ubuntu.com/security/notices/USN-9736-1",
   "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
-  "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01000898261.html"
+  "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01000898261.html",
+  "https://access.redhat.com/errata/RHSA-2026:111015",
+  "https://access.redhat.com/errata/RHSA-2026:111011",
+  "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01679392821.html",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+  "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+  "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01806572868.html"
 ]

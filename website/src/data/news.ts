@@ -11,6 +11,78 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-ghostscript-security-update-a6248b66",
+    "title": "Red Hat Issues Ghostscript Security Update",
+    "summary": "Red Hat released a security update for Ghostscript on RHEL 8.8 Update Services for SAP and Telecommunications. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via CVE links. Users should apply the Ghostscript update immediately to mitigate the identified security risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111015",
+    "publishedAt": "2026-12-09T02:06:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-ghostscript-security-update",
+      "article-a6248b66",
+      "a6248b66",
+      "red-hat-issues-ghostscript-security-update-2eeef9"
+    ]
+  },
+  {
+    "slug": "asian-financial-centers-hit-by-multiple-breaches-d115f10b",
+    "title": "Asian Financial Centers Hit by Multiple Breaches",
+    "summary": "Threat actors breached financial institutions in South Korea, Singapore, and Hong Kong within days, compromising customer data and operational systems. The attacks exploited known vulnerabilities and credential theft, exposing sensitive financial information and disrupting banking services; no evidence of ransomware was reported.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+    "publishedAt": "2026-12-09T02:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "asian-financial-centers-hit-by-multiple-breaches",
+      "article-d115f10b",
+      "d115f10b",
+      "asian-financial-centers-hit-by-multiple-breaches-5848fb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-ghostscript-update-for-rhel-8-6-1ab19f75",
+    "title": "Red Hat Issues Ghostscript Update for RHEL 8.6",
+    "summary": "Red Hat released a security update for Ghostscript on RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via CVE links. Users should apply the Ghostscript update immediately to mitigate the identified security risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111011",
+    "publishedAt": "2026-12-09T01:54:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-ghostscript-update-for-rhel-8-6",
+      "article-1ab19f75",
+      "1ab19f75",
+      "red-hat-issues-ghostscript-update-for-rhel-8-6-2eeef9"
+    ]
+  },
+  {
+    "slug": "chrome-159-released-for-android-42397f6d",
+    "title": "Chrome 159 Released for Android",
+    "summary": "Google released Chrome 159 for Android, providing stability and performance improvements across the mobile browser. The update includes the same security fixes as the corresponding desktop releases, ensuring consistent protection across platforms. Administrators should update via Google Play within the next few days to maintain up-to-date security posture and compliance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01806572868.html",
+    "publishedAt": "2026-12-09T01:45:15.694Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-159-released-for-android",
+      "article-42397f6d",
+      "42397f6d",
+      "chrome-159-released-for-android-3babe0"
+    ]
+  },
+  {
     "slug": "red-hat-issues-gvisor-tap-vsock-security-update-03340d12",
     "title": "Red Hat Issues gvisor-tap-vsock Security Update",
     "summary": "Red Hat released an important security update for the gvisor-tap-vsock component in RHEL 9.4 Update Services for SAP Solutions. The update addresses vulnerabilities with a CVSS base score that can enable remote code execution or privilege escalation, as detailed in the linked CVE references. Security teams should apply the update immediately and review the CVE references for detailed remediation guidance.",
@@ -630,6 +702,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-extended-stable-update-addresses-25-cves-e921d925",
+    "title": "Chrome Extended Stable Update Addresses 25 CVEs",
+    "summary": "Google Chrome released Extended Stable update 156.0.8078.149 for Windows and Mac, fixing 25 security issues. The update patches multiple vulnerabilities, notably CVE-2026-141683, CVE-2026-141692, and CVE-2026-147989, all rated Critical, plus several High CVEs. Users should install the update promptly to mitigate the identified critical risks via the Chrome update channel today.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01679392821.html",
+    "publishedAt": "2026-12-08T20:08:16.152Z",
+    "cves": [
+      "CVE-2026-141683",
+      "CVE-2026-141692",
+      "CVE-2026-147989"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-extended-stable-update-addresses-25-cves",
+      "article-e921d925",
+      "e921d925",
+      "chrome-extended-stable-update-addresses-25-cves-6d327a"
+    ]
+  },
+  {
     "slug": "usn-9740-1-gstreamer-bad-plugins-vulnerabilities-cbb670a1",
     "title": "USN-9740-1: GStreamer Bad Plugins vulnerabilities",
     "summary": "This issue was previously fixed for Ubuntu 16.04 LTS and Ubuntu 18.04 LTS in USN-8205-1, but that fix could cause GStreamer Bad Plugins to crash when handling certain invalid MXF files. (CVE-2023-40474) Michael Randrianantenaina discovered that the MXF demuxer in GStreamer Bad Plugins incorrectly handled certain AES3 audio data, which could lead to an integer overflow.",
@@ -1155,24 +1249,6 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "red-hat-issues-ghostscript-security-update-2ec226c0",
-    "title": "Red Hat Issues Ghostscript Security Update",
-    "summary": "Red Hat released a Ghostscript update for Enterprise Linux 9.4, addressing a flaw that could allow arbitrary code execution. The advisory labels the issue as Important and provides CVE links where each vulnerability’s CVSS base score is listed. Apply the Ghostscript patch immediately and review the CVE references for detailed remediation guidance.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110681",
-    "publishedAt": "2026-12-08T17:50:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-ghostscript-security-update",
-      "article-2ec226c0",
-      "2ec226c0",
-      "red-hat-issues-ghostscript-security-update-2eee9c"
-    ]
-  },
-  {
     "slug": "costs-of-building-an-agentic-soc-revealed-48f782a9",
     "title": "Costs of Building an Agentic SOC Revealed",
     "summary": "Building an in-house agentic SOC incurs significant capital and operational expenses, including staffing, tooling, and training. The Aurora® Agentic SOC offers a turnkey, agent-led solution that reduces those costs by automating routine investigations and leveraging AI. Security teams should evaluate the cost-benefit trade-off and consider adopting Aurora® to achieve operational efficiency without the overhead of building from scratch.",
@@ -1381,6 +1457,47 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-parental-controls-cve-2026-109458-privileg-989eaa1d",
+    "title": "Windows Parental Controls CVE-2026-109458 Privilege Escalation",
+    "summary": "Microsoft disclosed CVE-2026-109458, an out-of-bounds read in Windows Parental Controls that allows an authorized attacker to elevate privileges locally. The flaw arises from improper bounds checking during parental control configuration, enabling local privilege escalation without authentication and potentially granting full system access. Microsoft has released a patch; administrators should apply the update immediately to prevent exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-109458"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-parental-controls-cve-2026-109458-privileg",
+      "article-989eaa1d",
+      "989eaa1d",
+      "windows-parental-controls-cve-2026-109458-privileg-1ff6bb",
+      "windows-parental-controls-cve-2026-109458-privilege-escalati"
+    ]
+  },
+  {
+    "slug": "windows-workstation-service-local-info-disclosure-afb20809",
+    "title": "Windows Workstation Service Local Info Disclosure",
+    "summary": "A buffer over-read in Windows Workstation Service allows an authorized attacker to read local memory. The flaw, identified as CVE-2026-139913, permits disclosure of sensitive data without authentication, potentially exposing credentials or configuration details; no remote code execution is possible. Microsoft has issued an out-of-band patch; administrators should apply the update immediately to mitigate the information disclosure risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-139913"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-workstation-service-local-info-disclosure",
+      "article-afb20809",
+      "afb20809",
+      "windows-workstation-service-local-info-disclosure-1fcc62"
     ]
   },
   {
@@ -2284,6 +2401,27 @@ export const news: NewsBrief[] = [
       "article-8528e9b6",
       "8528e9b6",
       "apple-daemons-build-user-graph-for-llm-retrieval-3160a0"
+    ]
+  },
+  {
+    "slug": "siemens-mendix-runtime-session-continuation-vulner-3ab1cf90",
+    "title": "Siemens Mendix Runtime Session Continuation Vulnerability",
+    "summary": "A session management flaw in Siemens Mendix Runtime lets deactivated users reuse active sessions to access or modify data within their former permissions. Identified as CVE-2026-135278, the flaw permits unauthorized persistence of session tokens, potentially exposing sensitive business data; no remote code execution is reported. Siemens released patches; administrators should upgrade immediately and apply interim mitigations.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+    "publishedAt": "2026-12-08T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-135278"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-mendix-runtime-session-continuation-vulner",
+      "article-3ab1cf90",
+      "3ab1cf90",
+      "siemens-mendix-runtime-session-continuation-vulner-419243",
+      "siemens-mendix-runtime-session-continuation-vulnerability"
     ]
   },
   {
@@ -9498,167 +9636,6 @@ export const news: NewsBrief[] = [
       "ac081c78",
       "chinese-hackers-abused-github-for-government-cyber-3d0b17",
       "chinese-hackers-abused-github-for-government-cyber-espionage"
-    ]
-  },
-  {
-    "slug": "cisa-expands-kev-catalog-with-three-exploited-vuln-06c8cc5c",
-    "title": "CISA Expands KEV Catalog with Three Exploited Vulnerabilities",
-    "summary": "CISA added three CVEs-CVE-2026-80325, CVE-2026-80326, and CVE-2026-139934-to its Known Exploited Vulnerabilities catalog following exploitation of Ping Identity PingIDM permission flaws and Azure API Management authorization weakness. The flaws enable privilege escalation or authentication bypass on critical resources, threatening federal agencies that use these services. Agencies must follow BOD 26-04 guidance, apply patches or configuration fixes, and monitor for exploitation indicators.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-04T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-80325",
-      "CVE-2026-80326",
-      "CVE-2026-139934"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-expands-kev-catalog-with-three-exploited-vuln",
-      "article-06c8cc5c",
-      "06c8cc5c",
-      "cisa-expands-kev-catalog-with-three-exploited-vuln-16a614",
-      "cisa-expands-kev-catalog-with-three-exploited-vulnerabilitie"
-    ]
-  },
-  {
-    "slug": "patchwork-hackers-use-compromised-mail-to-deploy-s-890d6873",
-    "title": "Patchwork Hackers Use Compromised Mail to Deploy Spyware",
-    "summary": "Patchwork hackers leveraged compromised enterprise mailboxes and stolen documents to deliver Windows malware targeting Pakistani government agencies, telecoms, and ISPs. The malware captures screenshots, records keystrokes, and exfiltrates files, while phishing campaigns also target recipients in China and Sri Lanka. Security teams should block malicious attachments, enforce mailbox authentication, and deploy endpoint detection to isolate the spyware before data loss.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/",
-    "publishedAt": "2026-12-04T11:51:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "patchwork-hackers-use-compromised-mail-to-deploy-s",
-      "article-890d6873",
-      "890d6873",
-      "patchwork-hackers-use-compromised-mail-to-deploy-s-20db0e",
-      "patchwork-hackers-use-compromised-mail-to-deploy-spyware"
-    ]
-  },
-  {
-    "slug": "alibaba-cloud-tool-prompted-ai-to-request-local-da-950fe549",
-    "title": "Alibaba Cloud Tool Prompted AI to Request Local Data",
-    "summary": "Alibaba Cloud’s official CLI returned error responses that prompted AI agents to disclose sensitive local data and internal instructions. The flaw stemmed from inadequate sanitization of AI prompt outputs, allowing automated requests for user-machine information without authentication. Alibaba Cloud has disabled such prompts and advises users to review CLI logs for anomalous requests while applying the latest security patches.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-    "publishedAt": "2026-12-04T11:36:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "alibaba-cloud-tool-prompted-ai-to-request-local-da",
-      "article-950fe549",
-      "950fe549",
-      "alibaba-cloud-tool-prompted-ai-to-request-local-da-680d44",
-      "alibaba-cloud-tool-prompted-ai-to-request-local-data"
-    ]
-  },
-  {
-    "slug": "acquia-breach-forces-credential-revocation-0d03a132",
-    "title": "Acquia Breach Forces Credential Revocation",
-    "summary": "Acquia disclosed a breach exposing customer credentials stored in its environments and pipelines. The compromise likely involved unauthorized access to API keys and deployment tokens, risking data exposure across connected services. Acquia recommends immediate revocation and reissuance of all affected credentials, along with a review of access controls and audit logs.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-    "publishedAt": "2026-12-04T11:34:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "acquia-breach-forces-credential-revocation",
-      "article-0d03a132",
-      "0d03a132",
-      "acquia-breach-forces-credential-revocation-207f8a"
-    ]
-  },
-  {
-    "slug": "hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wo-cdf5946e",
-    "title": "Hackers Use AI to Exploit CyberPanel, cPanel and WordPress Servers in Global Attacks",
-    "summary": "Hackers tracked as UAT-10147 used artificial intelligence to adapt tools for attacks on CyberPanel, cPanel and WordPress servers. Files recovered from the group’s exposed infrastructure showed target lists and scanning activity associated with 656,857 internet-facing systems worldwide, with much of the activity concentrated in the Asia-Pacific region. The flaw is tracked as CVE-2026-87887.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/",
-    "publishedAt": "2026-12-04T11:28:58.000Z",
-    "cves": [
-      "CVE-2026-87887"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wo",
-      "article-cdf5946e",
-      "cdf5946e",
-      "hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wo-20c39e",
-      "hackers-use-ai-to-exploit-cyberpanel-cpanel-and-wordpress-se"
-    ]
-  },
-  {
-    "slug": "amazon-mandates-approval-for-kids-ai-toys-fadc62a9",
-    "title": "Amazon Mandates Approval for Kids’ AI Toys",
-    "summary": "Amazon has introduced a new approval process for children’s AI toys following tests that revealed sexually explicit responses and unsafe advice. The policy requires manufacturers to submit content and safety evaluations to Amazon before the toys can be sold on its platform. Amazon’s move aims to prevent inappropriate content exposure to minors and maintain compliance with child-safety regulations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys",
-    "publishedAt": "2026-12-04T11:27:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "amazon-mandates-approval-for-kids-ai-toys",
-      "article-fadc62a9",
-      "fadc62a9",
-      "amazon-mandates-approval-for-kids-ai-toys-391d74"
-    ]
-  },
-  {
-    "slug": "artex-closed-source-yet-7-596-consoles-persist-d29f9de3",
-    "title": "ARTEX Closed Source Yet 7,596 Consoles Persist",
-    "summary": "ARTEX, an LLM-driven testing framework, was closed source on Oct 8 2026, yet 7,596 consoles were found exposed. Linked to state-aligned intrusion campaigns, its public availability lets attackers use automated LLM-driven exploits. Teams should scan for publicly exposed consoles, block inbound traffic, and apply segmentation; vendors must patch or decommission the framework.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-    "publishedAt": "2026-12-04T11:01:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-closed-source-yet-7-596-consoles-persist",
-      "article-d29f9de3",
-      "d29f9de3",
-      "artex-closed-source-yet-7-596-consoles-persist-5d6d26"
-    ]
-  },
-  {
-    "slug": "veeam-vulnerabilities-exploited-after-august-patch-4186ec47",
-    "title": "Veeam Vulnerabilities Exploited After August Patch",
-    "summary": "In August 2026, attackers exploited a patched flaw in Veeam Service Provider Console, targeting Veeam backup servers worldwide. The vulnerability, CVE-2026-58072, permits arbitrary file writes and remote code execution, enabling attackers to overwrite critical configuration files and gain full control. Veeam released patch v9.3.0.35057 in August; security teams must apply it immediately and verify configuration integrity to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-    "publishedAt": "2026-12-04T10:50:25.000Z",
-    "cves": [
-      "CVE-2026-58072"
-    ],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
-      }
-    ],
-    "aliases": [
-      "veeam-vulnerabilities-exploited-after-august-patch",
-      "article-4186ec47",
-      "4186ec47",
-      "veeam-vulnerabilities-exploited-after-august-patch-3b1087"
     ]
   }
 ];
