@@ -11,6 +11,65 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-releases-exchange-server-security-update-aeaba352",
+    "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+    "summary": "Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deliver a permanent fix in a future Exchange SE update.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
+    "publishedAt": "2026-12-09T05:15:30.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-releases-exchange-server-security-update",
+      "article-aeaba352",
+      "aeaba352",
+      "microsoft-releases-exchange-server-security-update-2da14c",
+      "microsoft-releases-exchange-server-security-updates-but-acti"
+    ]
+  },
+  {
+    "slug": "microsoft-teams-android-vulnerability-could-let-ha-514c7b71",
+    "title": "Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts",
+    "summary": "Microsoft patched a vulnerability in Teams for Android that could let a signed-in attacker steal another participant’s login tokens through an alert displayed during a meeting. The attacker needs permission to send messages in the meeting, and the target must tap the alert in the Android app.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-teams-android-flaw/",
+    "publishedAt": "2026-12-09T03:46:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-teams-android-vulnerability-could-let-ha",
+      "article-514c7b71",
+      "514c7b71",
+      "microsoft-teams-android-vulnerability-could-let-ha-3a31e3",
+      "microsoft-teams-android-vulnerability-could-let-hackers-stea"
+    ]
+  },
+  {
+    "slug": "microsoft-iis-nemesiis-flaw-lets-hackers-take-over-74a115f6",
+    "title": "Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request",
+    "summary": "Microsoft has released a security update for NemesIIS, a critical vulnerability that lets an attacker run code on an affected Microsoft Internet Information Services (IIS) web server with a single HTTP request. Searchlight Cyber reproduced the issue on a fresh Windows installation with IIS and ASP.NET enabled and the default website configuration left unchanged.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nemesiis-vulnerability/",
+    "publishedAt": "2026-12-09T02:56:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-iis-nemesiis-flaw-lets-hackers-take-over",
+      "article-74a115f6",
+      "74a115f6",
+      "microsoft-iis-nemesiis-flaw-lets-hackers-take-over-2a170a",
+      "microsoft-iis-nemesiis-flaw-lets-hackers-take-over-web-serve"
+    ]
+  },
+  {
     "slug": "red-hat-issues-ghostscript-security-update-a6248b66",
     "title": "Red Hat Issues Ghostscript Security Update",
     "summary": "Red Hat released a security update for Ghostscript on RHEL 8.8 Update Services for SAP and Telecommunications. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via CVE links. Users should apply the Ghostscript update immediately to mitigate the identified security risks.",
@@ -9615,62 +9674,6 @@ export const news: NewsBrief[] = [
       "4ccc44cb",
       "phantomscan-malware-abuses-signed-canon-utility-to-58f9a0",
       "phantomscan-malware-abuses-signed-canon-utility-to-execute-m"
-    ]
-  },
-  {
-    "slug": "cjdoor-backdoor-enables-encrypted-p2p-device-contr-d789990a",
-    "title": "CJDoor Backdoor Enables Encrypted P2P Device Control",
-    "summary": "The CJDoor backdoor compromises Linux systems, allowing attackers to execute commands via an encrypted peer-to-peer UDP network. It establishes a covert command channel by listening on randomly selected UDP ports, evading standard monitoring and granting persistent remote control over compromised hosts. Organizations must monitor UDP traffic anomalies and remediate by isolating or reinstalling the OS, as no vendor patch exists.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/new-linux-backdoor/",
-    "publishedAt": "2026-12-04T13:27:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cjdoor-backdoor-enables-encrypted-p2p-device-contr",
-      "article-d789990a",
-      "d789990a",
-      "cjdoor-backdoor-enables-encrypted-p2p-device-contr-4b73bf",
-      "cjdoor-backdoor-enables-encrypted-p2p-device-control"
-    ]
-  },
-  {
-    "slug": "industry-reacts-to-ai-driven-encryption-warnings-a2e77ad6",
-    "title": "Industry Reacts to AI-Driven Encryption Warnings",
-    "summary": "The NSA has urged a rapid post-quantum transition amid concerns over AI-driven encryption vulnerabilities, prompting industry experts to weigh in. Analysts highlighted Anthropic’s research on quantum-resistant algorithms and the need for agile cryptographic standards to mitigate emerging threats. Organizations should review their encryption stacks, adopt post-quantum primitives, and monitor AI-based cryptanalysis developments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-    "publishedAt": "2026-12-04T13:18:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "industry-reacts-to-ai-driven-encryption-warnings",
-      "article-a2e77ad6",
-      "a2e77ad6",
-      "industry-reacts-to-ai-driven-encryption-warnings-39917e"
-    ]
-  },
-  {
-    "slug": "chinese-hackers-target-russian-belarusian-organiza-7395a5c3",
-    "title": "Chinese Hackers Target Russian, Belarusian Organizations",
-    "summary": "Chinese-speaking hackers targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, according to Kaspersky researchers. The operation likely involved credential theft and data exfiltration, though specific techniques remain undisclosed. Kaspersky recommends monitoring for suspicious lateral movement and strengthening MFA on critical systems.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/china-hackers-russia-belarus",
-    "publishedAt": "2026-12-04T13:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-hackers-target-russian-belarusian-organiza",
-      "article-7395a5c3",
-      "7395a5c3",
-      "chinese-hackers-target-russian-belarusian-organiza-5a7240",
-      "chinese-hackers-target-russian-belarusian-organizations"
     ]
   }
 ];

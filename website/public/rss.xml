@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:45:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:45:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed</title>
+      <link>https://secubuzz.com/news/microsoft-releases-exchange-server-security-update-aeaba352</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-releases-exchange-server-security-update-aeaba352</guid>
+      <description><![CDATA[Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deliver a permanent fix in a future Exchange SE update.]]></description>
+      <pubDate>Wed, 09 Dec 2026 05:15:30 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts</title>
+      <link>https://secubuzz.com/news/microsoft-teams-android-vulnerability-could-let-ha-514c7b71</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-teams-android-vulnerability-could-let-ha-514c7b71</guid>
+      <description><![CDATA[Microsoft patched a vulnerability in Teams for Android that could let a signed-in attacker steal another participant’s login tokens through an alert displayed during a meeting. The attacker needs permission to send messages in the meeting, and the target must tap the alert in the Android app.]]></description>
+      <pubDate>Wed, 09 Dec 2026 03:46:57 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-teams-android-flaw/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request</title>
+      <link>https://secubuzz.com/news/microsoft-iis-nemesiis-flaw-lets-hackers-take-over-74a115f6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-iis-nemesiis-flaw-lets-hackers-take-over-74a115f6</guid>
+      <description><![CDATA[Microsoft has released a security update for NemesIIS, a critical vulnerability that lets an attacker run code on an affected Microsoft Internet Information Services (IIS) web server with a single HTTP request. Searchlight Cyber reproduced the issue on a fresh Windows installation with IIS and ASP.NET enabled and the default website configuration left unchanged.]]></description>
+      <pubDate>Wed, 09 Dec 2026 02:56:45 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nemesiis-vulnerability/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Issues Ghostscript Security Update</title>
       <link>https://secubuzz.com/news/red-hat-issues-ghostscript-security-update-a6248b66</link>
@@ -428,33 +455,6 @@
       <description><![CDATA[The United States House of Representatives included the Cybersecurity Information Sharing Act of 2015 in its proposed stopgap spending bill. The legislation provides essential legal safeguards enabling commercial organizations to exchange technical threat data with federal agencies and industry peers. Enterprise security leaders should track the bill to ensure continuous legal protections for public-private threat intelligence sharing.]]></description>
       <pubDate>Tue, 08 Dec 2026 19:23:00 GMT</pubDate>
       <source url="https://therecord.media/cisa-2015-info-sharing-renewal-house-cr">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:110695: Important: cockpit-image-builder security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-110695-important-cockpit-image-builder-s-1b526992</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110695-important-cockpit-image-builder-s-1b526992</guid>
-      <description><![CDATA[An update for cockpit-image-builder is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 08 Dec 2026 19:13:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110695">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ivanti Issues CVE-2026-141275, CVE-2026-142393 Advisory</title>
-      <link>https://secubuzz.com/news/ivanti-issues-cve-2026-141275-cve-2026-142393-advi-312adce1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ivanti-issues-cve-2026-141275-cve-2026-142393-advi-312adce1</guid>
-      <description><![CDATA[Ivanti released a security advisory for its IT Service Management and Virtual Traffic Manager products, citing CVE-2026-141275 and CVE-2026-142393. The CVEs involve unspecified vulnerabilities that could allow attackers to gain unauthorized access or disrupt service functionality if exploited. Ivanti recommends applying the available security patches for the affected versions as soon as they are released, following the advisory guidance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 19:06:37 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Cloudflare Expands Site Discovery Capabilities Across Network</title>
-      <link>https://secubuzz.com/news/cloudflare-expands-site-discovery-capabilities-acr-a08499fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-expands-site-discovery-capabilities-acr-a08499fb</guid>
-      <description><![CDATA[Cloudflare announced the expansion of its site discovery initiative to cover all web properties on its network. The initial pilot successfully indexed hundreds of millions of new pages using only one percent of network capacity. The deployment brings automated web content discovery capabilities to all administrators managing sites on the platform.]]></description>
-      <pubDate>Tue, 08 Dec 2026 19:06:08 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/ai-discovery/">Cloudflare Security</source>
       <category>General</category>
     </item>
   </channel>
