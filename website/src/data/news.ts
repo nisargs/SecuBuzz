@@ -406,6 +406,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "uk-unveils-national-cyber-action-plan-75eb324a",
+    "title": "UK Unveils National Cyber Action Plan",
+    "summary": "The UK government has launched its National Cyber Action Plan, a policy aimed at strengthening cyber defenses across the country. The plan emphasizes mandatory adoption of basic security controls by all organizations to counter criminal and state-sponsored hacking threats. Implementation will involve guidance, compliance monitoring, and potential regulatory enforcement to ensure widespread baseline security practices.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/uk-national-cyber-action-plan",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-unveils-national-cyber-action-plan",
+      "article-75eb324a",
+      "75eb324a",
+      "uk-unveils-national-cyber-action-plan-5c8f5b"
+    ]
+  },
+  {
     "slug": "gitlab-patch-release-19-6-3-19-5-10-19-4-12-fe2a61fc",
     "title": "GitLab Patch Release: 19.6.3, 19.5.10, 19.4.12",
     "summary": "On December 9, 2026, we released versions 19.6.3, 19.5.10, 19.4.12 for GitLab Community Edition (CE) and Enterprise Edition (EE). These versions contain important bug and security fixes, and we strongly recommend that all self-managed GitLab installations be upgraded to one of these versions immediately. GitLab releases fixes for vulnerabilities in patch releases. The vulnerabilities are tracked as CVE-2026-109113, CVE-2026-137111, CVE-2026-137112.",
@@ -452,6 +470,24 @@ export const news: NewsBrief[] = [
       "article-fe2a61fc",
       "fe2a61fc",
       "gitlab-patch-release-19-6-3-19-5-10-19-4-12-1f34b0"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-flatpak-security-update-a0702fe8",
+    "title": "Red Hat Releases Flatpak Security Update",
+    "summary": "Red Enterprise Linux 10 now receives a flatpak security update addressing multiple vulnerabilities. The update, rated Important by Red Hat Product Security, mitigates unspecified flaws that could allow privilege escalation or code execution, though no CVE identifiers are listed. Users should apply the latest flatpak package via the RHEL package manager to ensure protection against the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110820",
+    "publishedAt": "2026-12-08T23:48:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-flatpak-security-update",
+      "article-a0702fe8",
+      "a0702fe8",
+      "red-hat-releases-flatpak-security-update-2eeea3"
     ]
   },
   {
@@ -508,6 +544,24 @@ export const news: NewsBrief[] = [
       "273769de",
       "rhsa-2026-110850-moderate-container-tools-rhel8-se-2eeea4",
       "rhsa-2026-110850-moderate-container-tools-rhel8-security-upd"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gvisor-tap-vsock-update-27270021",
+    "title": "Red Hat Issues gvisor-tap-vsock Update",
+    "summary": "Red Enterprise Linux 9.6 EUS now includes a gvisor-tap-vsock security patch. The Important update addresses multiple vulnerabilities that could enable unauthorized code execution or privilege escalation, though specific CVE identifiers are not disclosed. Administrators should install the updated gvisor-tap-vsock package via the RHEL package manager to mitigate the risks system.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110846",
+    "publishedAt": "2026-12-08T23:16:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gvisor-tap-vsock-update",
+      "article-27270021",
+      "27270021",
+      "red-hat-issues-gvisor-tap-vsock-update-2eeea3"
     ]
   },
   {
@@ -1921,6 +1975,27 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "microsoft-sql-server-dos-vulnerability-cve-2026-58-f5474d73",
+    "title": "Microsoft SQL Server DoS Vulnerability CVE-2026-58648",
+    "summary": "Microsoft SQL Server contains a DoS flaw, CVE-2026-58648, that lets an authorized attacker exhaust server resources over a network. The flaw arises from uncontrolled resource allocation during query processing, allowing a single malicious request to crash the service without elevated privileges. Microsoft has released a patch for SQL Server 2026; administrators should apply it promptly to prevent service disruption.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-58648"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-sql-server-dos-vulnerability-cve-2026-58",
+      "article-f5474d73",
+      "f5474d73",
+      "microsoft-sql-server-dos-vulnerability-cve-2026-58-7468e7",
+      "microsoft-sql-server-dos-vulnerability-cve-2026-58648"
     ]
   },
   {
@@ -3401,6 +3476,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-110547-important-fence-agents-security-u-abfeb388",
+    "title": "RHSA-2026:110547: Important: fence-agents security update",
+    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110547",
+    "publishedAt": "2026-12-08T10:49:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110547-important-fence-agents-security-u",
+      "article-abfeb388",
+      "abfeb388",
+      "rhsa-2026-110547-important-fence-agents-security-u-2eee98",
+      "rhsa-2026-110547-important-fence-agents-security-update"
+    ]
+  },
+  {
     "slug": "google-adds-nfc-relay-protections-in-android-18-be-bf8d2bf3",
     "title": "Google Adds NFC Relay Protections in Android 18 Beta",
     "summary": "Google released Android 18 Beta 1, adding protections against near-field communication (NFC) relay attacks that enabled card data theft. The update also introduces a Rust PNG codec in the Skia 2D graphics library, enhancing security and performance for image handling. Users should install the beta to benefit from NFC safeguards, and developers should test payment flows against the new protections.",
@@ -3435,6 +3529,24 @@ export const news: NewsBrief[] = [
       "article-73b236d0",
       "73b236d0",
       "google-com-server-side-template-injection-pays-75k-7bb299"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110559-important-raptor2-security-update-cb8adc42",
+    "title": "RHSA-2026:110559: Important: raptor2 security update",
+    "summary": "An update for raptor2 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110559",
+    "publishedAt": "2026-12-08T10:37:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110559-important-raptor2-security-update",
+      "article-cb8adc42",
+      "cb8adc42",
+      "rhsa-2026-110559-important-raptor2-security-update-2eee98"
     ]
   },
   {
@@ -9526,118 +9638,6 @@ export const news: NewsBrief[] = [
       "article-e04159c8",
       "e04159c8",
       "red-hat-issues-critical-kernel-update-for-rhel7-2ee42b"
-    ]
-  },
-  {
-    "slug": "fbi-countershift-agentic-attacks-nsa-post-quantum-6aafbfa4",
-    "title": "FBI Countershift, Agentic Attacks, NSA Post-Quantum Urgency",
-    "summary": "FBI launches Countershift to counter AI-speed attacks targeting federal agencies. Agentic attack frameworks exploit accelerated AI to breach systems, while NSA warns that existing cryptography is vulnerable to quantum attacks, urging immediate post-quantum migration. Countershift offers mitigation guidance; agencies should adopt post-quantum algorithms and monitor for AI-driven exploitation in 2026.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SentinelOne",
-    "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
-    "publishedAt": "2026-12-04T18:30:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-countershift-agentic-attacks-nsa-post-quantum",
-      "article-6aafbfa4",
-      "6aafbfa4",
-      "fbi-countershift-agentic-attacks-nsa-post-quantum-71fb0b",
-      "fbi-countershift-agentic-attacks-nsa-post-quantum-urgency"
-    ]
-  },
-  {
-    "slug": "frontier-ai-claims-reviewed-no-immediate-threat-2207af17",
-    "title": "Frontier AI Claims Reviewed, No Immediate Threat",
-    "summary": "The article reviews prevailing claims that frontier AI models will generate new cybersecurity challenges. It argues that while additional vulnerabilities may emerge, current defensive practices remain effective and no immediate existential threat is evident. Practitioners should monitor developments but continue to rely on established threat-detection frameworks in the near term.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-    "publishedAt": "2026-12-04T18:15:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "frontier-ai-claims-reviewed-no-immediate-threat",
-      "article-2207af17",
-      "2207af17",
-      "frontier-ai-claims-reviewed-no-immediate-threat-463445"
-    ]
-  },
-  {
-    "slug": "chrome-dev-channel-updated-to-161-0-8198-0-c43c8a50",
-    "title": "Chrome Dev Channel Updated to 161.0.8198.0",
-    "summary": "Google released a new version of Chrome Dev for Desktop, updating the channel to 161.0.8198.0 across Windows, Mac, and Linux. The update includes various bug fixes and performance improvements, with a partial list of changes documented in the Git log. Users can switch release channels or report new issues via the Chrome Release Team or community help forum.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update.html",
-    "publishedAt": "2026-12-04T18:13:32.569Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-dev-channel-updated-to-161-0-8198-0",
-      "article-c43c8a50",
-      "c43c8a50",
-      "chrome-dev-channel-updated-to-161-0-8198-0-176a68"
-    ]
-  },
-  {
-    "slug": "chrome-blocks-ecdsa-p-256-ca-certificates-c9ce73fb",
-    "title": "Chrome Blocks ECDSA P-256 CA Certificates",
-    "summary": "Google Chrome will discontinue trust in certificates issued by CAs using ECDSA P-256 keys, effective March 2027. The change addresses cryptographic weaknesses exposed by quantum threats and mitigates potential exploitation of ECDSA P-256 signatures. Chrome will enforce the update; users should migrate to post-quantum compatible certificates and verify certificate chains in 2026.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-    "publishedAt": "2026-12-04T18:09:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-blocks-ecdsa-p-256-ca-certificates",
-      "article-c9ce73fb",
-      "c9ce73fb",
-      "chrome-blocks-ecdsa-p-256-ca-certificates-13aa47"
-    ]
-  },
-  {
-    "slug": "doj-clarifies-ai-guidance-not-general-regulator-7de9a0ad",
-    "title": "DOJ Clarifies AI Guidance, Not General Regulator",
-    "summary": "The Department of Justice released guidance for corporations on AI deployment compliance with existing laws. The guidance clarifies DOJ will not serve as a general regulator, focusing instead on enforcement of current statutes. Companies should review the guidance, align AI practices with applicable regulations, and document compliance today in 2026.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/artificial-intelligence-doj-regulation",
-    "publishedAt": "2026-12-04T17:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "doj-clarifies-ai-guidance-not-general-regulator",
-      "article-7de9a0ad",
-      "7de9a0ad",
-      "doj-clarifies-ai-guidance-not-general-regulator-374e28"
-    ]
-  },
-  {
-    "slug": "exposing-a-vulnerable-keycloak-server-to-the-inter-26209877",
-    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-    "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23;x26;&#x23;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33576",
-    "publishedAt": "2026-12-04T17:26:31.000Z",
-    "cves": [
-      "CVE-2026-114938"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "exposing-a-vulnerable-keycloak-server-to-the-inter",
-      "article-26209877",
-      "26209877",
-      "exposing-a-vulnerable-keycloak-server-to-the-inter-57dd82",
-      "exposing-a-vulnerable-keycloak-server-to-the-internet-fri-de"
     ]
   }
 ];
