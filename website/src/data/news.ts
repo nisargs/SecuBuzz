@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nemesiis-vulnerability-exploited-hours-after-discl-a4a27360",
+    "title": "NemesIIS Vulnerability Exploited Hours After Disclosure",
+    "summary": "CVE-2026-142748, a critical unauthenticated remote code execution flaw in Microsoft IIS with classic ASP.NET, was exploited within hours of its public disclosure. The flaw, scoring CVSS 9.8, allows attackers to run arbitrary code via malformed HTTP requests without authentication, potentially compromising exposed IIS instances. Microsoft released a patch; administrators should apply it immediately and disable ASP.NET on non-ASP.NET sites.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+    "publishedAt": "2026-12-09T11:41:47.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-vulnerability-exploited-hours-after-discl",
+      "article-a4a27360",
+      "a4a27360",
+      "nemesiis-vulnerability-exploited-hours-after-discl-34667b",
+      "nemesiis-vulnerability-exploited-hours-after-disclosure"
+    ]
+  },
+  {
     "slug": "chrome-firefox-patch-387-vulnerabilities-ccfa7da9",
     "title": "Chrome, Firefox Patch 387 Vulnerabilities",
     "summary": "Chrome and Firefox update 387 patches nearly 170 critical and high-severity vulnerabilities that could enable remote code execution. The flaws arise from improper input validation and memory handling in rendering engines, yet no public exploits have surfaced. Users should install the update immediately and monitor browsers for anomalous activity to mitigate potential exploitation.",
@@ -26,6 +47,84 @@ export const news: NewsBrief[] = [
       "article-ccfa7da9",
       "ccfa7da9",
       "chrome-firefox-patch-387-vulnerabilities-7a3411"
+    ]
+  },
+  {
+    "slug": "ai-penetration-testing-predictions-address-shorten-0bb52f3a",
+    "title": "AI Penetration Testing Predictions Address Shortening Exploitation Windows",
+    "summary": "Enterprise infrastructure security models face challenges as the timeframe between vulnerability discovery and threat exploitation narrows to three days or less. Annual penetration testing checkpoints fail to maintain accurate defensive coverage against rapid exploit developments in modern environments. Security teams must implement continuous validation capabilities and adopt AI-driven testing frameworks to maintain dynamic defensive readiness.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "publishedAt": "2026-12-09T11:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-penetration-testing-predictions-address-shorten",
+      "article-0bb52f3a",
+      "0bb52f3a",
+      "ai-penetration-testing-predictions-address-shorten-6b2e36",
+      "ai-penetration-testing-predictions-address-shortening-exploi"
+    ]
+  },
+  {
+    "slug": "cve-2026-142748-exploited-within-hours-of-disclosu-a377e4d4",
+    "title": "CVE-2026-142748 Exploited Within Hours of Disclosure",
+    "summary": "CVE-2026-142748, a critical unauthenticated RCE flaw in Microsoft IIS with classic ASP.NET, has been actively exploited within hours of its public disclosure. Scoring CVSS 9.8, the flaw lets attackers run arbitrary code via malformed HTTP requests without authentication, compromising exposed IIS instances. Microsoft released a patch; admins should apply it immediately and disable ASP.NET on non-ASP.NET sites.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "publishedAt": "2026-12-09T11:26:24.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-142748-exploited-within-hours-of-disclosu",
+      "article-a377e4d4",
+      "a377e4d4",
+      "cve-2026-142748-exploited-within-hours-of-disclosu-643a87",
+      "cve-2026-142748-exploited-within-hours-of-disclosure"
+    ]
+  },
+  {
+    "slug": "windows-lock-screen-bypass-flaw-fixed-in-latest-up-3b88ca4a",
+    "title": "Windows Lock Screen Bypass Flaw Fixed in Latest Update",
+    "summary": "Microsoft released a Windows update that patches a flaw allowing attackers to bypass the lock screen and gain unauthorized access without authentication. The vulnerability, which could be exploited remotely via crafted input to the lock screen service, undermines the OS's authentication chain. Administrators should apply the latest cumulative update immediately and verify that lock screen authentication is functioning correctly.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in",
+    "publishedAt": "2026-12-09T11:24:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-lock-screen-bypass-flaw-fixed-in-latest-up",
+      "article-3b88ca4a",
+      "3b88ca4a",
+      "windows-lock-screen-bypass-flaw-fixed-in-latest-up-1bee4d",
+      "windows-lock-screen-bypass-flaw-fixed-in-latest-update"
+    ]
+  },
+  {
+    "slug": "wordpress-plugin-feeds-poisoned-to-create-rogue-ad-a240a5a9",
+    "title": "WordPress Plugin Feeds Poisoned to Create Rogue Admins",
+    "summary": "A supply-chain attack poisoned notification feeds for eight WordPress plugins, injecting malicious JavaScript that creates hidden administrator accounts. Attackers avoided modifying plugin code on WordPress.org, instead compromising the remote feed delivery to inject the payload without user interaction. Security teams should verify plugin notification URLs, block malicious feeds, and audit administrator accounts for unauthorized additions.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "publishedAt": "2026-12-09T11:07:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wordpress-plugin-feeds-poisoned-to-create-rogue-ad",
+      "article-a240a5a9",
+      "a240a5a9",
+      "wordpress-plugin-feeds-poisoned-to-create-rogue-ad-1b2a72",
+      "wordpress-plugin-feeds-poisoned-to-create-rogue-admins"
     ]
   },
   {
@@ -2130,6 +2229,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-110659-important-osbuild-composer-securi-b2cfe07a",
+    "title": "RHSA-2026:110659: Important: osbuild-composer security update",
+    "summary": "An update for osbuild-composer is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110659",
+    "publishedAt": "2026-12-08T17:14:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110659-important-osbuild-composer-securi",
+      "article-b2cfe07a",
+      "b2cfe07a",
+      "rhsa-2026-110659-important-osbuild-composer-securi-2eee9c",
+      "rhsa-2026-110659-important-osbuild-composer-security-update"
+    ]
+  },
+  {
     "slug": "arctic-wolf-drives-autonomous-security-operations-6576b888",
     "title": "Arctic Wolf Drives Autonomous Security Operations Shift",
     "summary": "Arctic Wolf highlights the growing need for autonomous security operations to manage the volume of alerts analysts face daily. The firm emphasizes that many alerts are benign, requiring analysts to discern true threats from routine noise, a task suited for AI-driven triage. Adopting autonomous tools can reduce analyst fatigue, improve detection accuracy, and free resources for higher-value investigations.",
@@ -2282,6 +2400,27 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-app-client-vulnerable-to-remote-denial-of-2db57cea",
+    "title": "Windows App Client Vulnerable to Remote Denial of Service",
+    "summary": "Microsoft disclosed a denial of service vulnerability in the Windows App Client for Windows Desktop. Identified as CVE-2026-134156, the weakness stems from a race condition due to improper synchronization during concurrent resource execution over a network. An authorized remote attacker can exploit this flaw to cause operational disruption, requiring administrators to apply official vendor mitigations.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134156"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-app-client-vulnerable-to-remote-denial-of",
+      "article-2db57cea",
+      "2db57cea",
+      "windows-app-client-vulnerable-to-remote-denial-of-1fcec5",
+      "windows-app-client-vulnerable-to-remote-denial-of-service"
     ]
   },
   {
@@ -2835,6 +2974,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-110584-important-gstreamer1-security-upd-020acc89",
+    "title": "RHSA-2026:110584: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110584",
+    "publishedAt": "2026-12-08T15:50:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110584-important-gstreamer1-security-upd",
+      "article-020acc89",
+      "020acc89",
+      "rhsa-2026-110584-important-gstreamer1-security-upd-2eee99",
+      "rhsa-2026-110584-important-gstreamer1-security-update"
+    ]
+  },
+  {
     "slug": "agco-cyberattack-disrupts-ptx-manufacturing-operat-e9586b42",
     "title": "AGCO Cyberattack Disrupts PTx Manufacturing Operations",
     "summary": "AGCO Corporation suffered a cyberattack on its PTx precision agriculture platform, disabling production lines and delaying customer orders. The breach, likely exploiting unknown vulnerabilities in the manufacturing control system, halted automated processes but did not involve data theft. AGCO notified regulators, applied vendor patches, and implemented contingency measures to restore operations while investigating the intrusion.",
@@ -3372,6 +3530,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-110569-critical-kpatch-patch-5-14-0-741-bdbe0e4a",
+    "title": "RHSA-2026:110569: Critical: kpatch-patch-5_14_0-741_27_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-741_27_1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110569",
+    "publishedAt": "2026-12-08T12:53:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110569-critical-kpatch-patch-5-14-0-741",
+      "article-bdbe0e4a",
+      "bdbe0e4a",
+      "rhsa-2026-110569-critical-kpatch-patch-5-14-0-741-2eee98",
+      "rhsa-2026-110569-critical-kpatch-patch-5-14-0-741-27-1-secur"
+    ]
+  },
+  {
     "slug": "latitude-sh-disables-virtual-machines-following-se-627c22d9",
     "title": "Latitude.sh Disables Virtual Machines Following Security Incident",
     "summary": "Cloud infrastructure provider Latitude.sh suspended virtual machine access and taken management services offline following a severe security incident. The operational disruption impacted cloud management platforms, prompting parent company Megaport to halt trading during the ongoing forensic investigation. Customers must immediately rotate all root passwords, audit authorized SSH keys, replace stored API secrets, and monitor infrastructure for unauthorized access.",
@@ -3388,6 +3565,25 @@ export const news: NewsBrief[] = [
       "627c22d9",
       "latitude-sh-disables-virtual-machines-following-se-4448cd",
       "latitude-sh-disables-virtual-machines-following-security-inc"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110568-important-mysql-8-4-security-upda-7ec3080d",
+    "title": "RHSA-2026:110568: Important: mysql:8.4 security update",
+    "summary": "An update for the mysql:8.4 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110568",
+    "publishedAt": "2026-12-08T12:42:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110568-important-mysql-8-4-security-upda",
+      "article-7ec3080d",
+      "7ec3080d",
+      "rhsa-2026-110568-important-mysql-8-4-security-upda-2eee98",
+      "rhsa-2026-110568-important-mysql-8-4-security-update"
     ]
   },
   {
@@ -9419,201 +9615,6 @@ export const news: NewsBrief[] = [
       "article-f7682d8a",
       "f7682d8a",
       "chromium-memory-corruption-in-v8-743f1b"
-    ]
-  },
-  {
-    "slug": "microsoft-net-core-remote-code-execution-cve-2021-dc1287af",
-    "title": "Microsoft .NET Core Remote Code Execution CVE-2021-24112",
-    "summary": "Microsoft disclosed a remote code execution flaw in .NET Core, identified as CVE-2021-24112, exploitable via malformed runtime input. The flaw arises from unchecked buffer handling, enabling unauthenticated code execution; no public exploit exists yet, but the risk is high. Microsoft recommends installing the latest .NET Core update and validating input to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
-    "publishedAt": "2026-12-06T09:18:01.000Z",
-    "cves": [
-      "CVE-2021-24112"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-net-core-remote-code-execution-cve-2021",
-      "article-dc1287af",
-      "dc1287af",
-      "microsoft-net-core-remote-code-execution-cve-2021-7d143a",
-      "microsoft-net-core-remote-code-execution-cve-2021-24112"
-    ]
-  },
-  {
-    "slug": "chromium-angle-use-after-free-cve-2024-4558-f2dcfa86",
-    "title": "Chromium ANGLE Use-After-Free CVE-2024-4558",
-    "summary": "Chromium’s ANGLE graphics layer contains a use-after-free bug that can corrupt memory during shader compilation. CVE-2024-4558 could enable remote code execution if an attacker supplies crafted graphics commands, yet no active exploits are known. The fix introduces bounds checks in the shader compiler; users should update Chromium to the latest release to mitigate the flaw.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
-    "publishedAt": "2026-12-06T09:14:56.000Z",
-    "cves": [
-      "CVE-2024-4558"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-angle-use-after-free-cve-2024-4558",
-      "article-f2dcfa86",
-      "f2dcfa86",
-      "chromium-angle-use-after-free-cve-2024-4558-432711"
-    ]
-  },
-  {
-    "slug": "newtonsoft-json-improper-exception-handling-cve-20-c0ef77dd",
-    "title": "Newtonsoft.Json Improper Exception Handling CVE-2024-21907",
-    "summary": "Newtonsoft.Json suffers from improper handling of exceptional conditions that can lead to uncontrolled recursion during deserialization. CVE-2024-21907 may allow attackers to cause a stack overflow or denial of service, but no exploitation evidence exists. Microsoft advises installing the updated Newtonsoft.Json library, which includes a guard against recursive calls, and reviewing deserialization settings.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
-    "publishedAt": "2026-12-06T09:10:11.000Z",
-    "cves": [
-      "CVE-2024-21907"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "newtonsoft-json-improper-exception-handling-cve-20",
-      "article-c0ef77dd",
-      "c0ef77dd",
-      "newtonsoft-json-improper-exception-handling-cve-20-219d38",
-      "newtonsoft-json-improper-exception-handling-cve-2024-21907"
-    ]
-  },
-  {
-    "slug": "github-container-breakout-via-process-cwd-exploit-493ca929",
-    "title": "GitHub Container Breakout via process.cwd Exploit",
-    "summary": "CVE-2024-21626 enables attackers to escape GitHub-hosted containers by manipulating process.cwd and leaking file descriptors. The flaw allows arbitrary code execution outside the container, granting full host access; a public PoC demonstrates the exploit. GitHub has issued a patch that validates process.cwd paths and closes leaked descriptors; users should update immediately to prevent breakout.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
-    "publishedAt": "2026-12-06T09:10:05.000Z",
-    "cves": [
-      "CVE-2024-21626"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "github-container-breakout-via-process-cwd-exploit",
-      "article-493ca929",
-      "493ca929",
-      "github-container-breakout-via-process-cwd-exploit-219d2d"
-    ]
-  },
-  {
-    "slug": "dnssec-complexity-exploitation-stalls-dns-resolver-dc22e358",
-    "title": "DNSSEC Complexity Exploitation Stalls DNS Resolvers",
-    "summary": "CVE-2023-50387 lets attackers trigger DNSSEC verification complexity against DNS resolver software. The flaw forces excessive CPU usage, causing denial of service when resolvers handle crafted DNSSEC records; no code execution occurs. Microsoft released a patch limiting verification depth; administrators should apply it immediately and monitor resolver performance to mitigate impact.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
-    "publishedAt": "2026-12-06T09:07:57.000Z",
-    "cves": [
-      "CVE-2023-50387"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "dnssec-complexity-exploitation-stalls-dns-resolver",
-      "article-dc22e358",
-      "dc22e358",
-      "dnssec-complexity-exploitation-stalls-dns-resolver-131f46",
-      "dnssec-complexity-exploitation-stalls-dns-resolvers"
-    ]
-  },
-  {
-    "slug": "sap-github-breach-review-and-patch-tuesday-forecas-335862ae",
-    "title": "SAP GitHub Breach Review and Patch Tuesday Forecast",
-    "summary": "Help Net Security published a week-in-review covering SAP’s silence over a GitHub environment breach and upcoming Patch Tuesday updates. It also covers Zurich’s CISO on Microsoft 365, rogue AI projects, and 3 a.m. incidents, providing context for security trends. Readers are encouraged to review the detailed analysis and apply relevant Patch Tuesday advisories to maintain system resilience.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
-    "publishedAt": "2026-12-06T09:00:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sap-github-breach-review-and-patch-tuesday-forecas",
-      "article-335862ae",
-      "335862ae",
-      "sap-github-breach-review-and-patch-tuesday-forecas-6053ed",
-      "sap-github-breach-review-and-patch-tuesday-forecast"
-    ]
-  },
-  {
-    "slug": "fbi-alerts-artex-ai-fuels-automated-attacks-e5d8faf7",
-    "title": "FBI Alerts: ARTEX AI Fuels Automated Attacks",
-    "summary": "The FBI warned that threat actors use ARTEX AI to automate attacks on U.S. government agencies and private firms. ARTEX leverages machine-learning to generate phishing, credential-stealing, and malware scripts, enabling attackers to scale operations without manual coding. Security teams should monitor AI-generated anomalies, enforce strict email filtering, and enable multi-factor authentication to mitigate automated attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
-    "publishedAt": "2026-12-06T06:08:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-alerts-artex-ai-fuels-automated-attacks",
-      "article-e5d8faf7",
-      "e5d8faf7",
-      "fbi-alerts-artex-ai-fuels-automated-attacks-190f54"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-security-update-276a75d9",
-    "title": "Red Hat Releases Critical Kernel Security Update",
-    "summary": "Red Hat issued a critical kernel security update for Enterprise Linux 9.6 Extended Update Support, addressing multiple high-impact vulnerabilities. The update mitigates CVEs that allow unauthenticated local privilege escalation and kernel memory corruption, with CVSS scores ranging from 7.5 to 9.0. Administrators should apply the RHSA-2026:109177 package immediately and verify kernel integrity to ensure system security.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109177",
-    "publishedAt": "2026-12-06T04:41:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-security-update",
-      "article-276a75d9",
-      "276a75d9",
-      "red-hat-releases-critical-kernel-security-update-2ee489"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-update-for-rhel-9-2-5ddf5199",
-    "title": "Red Hat Issues Critical Kernel Update for RHEL 9.2",
-    "summary": "Red Hat issued a critical kernel security update for RHEL 9.2 Update Services for SAP Solutions, fixing multiple kernel flaws. The vulnerabilities could enable privilege escalation or denial of service; Red Hat Product Security rated the impact as Critical, with CVSS base scores for each CVE. Apply the RHSA-2026:109179 update immediately and consult the CVE references for patch details.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109179",
-    "publishedAt": "2026-12-06T03:30:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-update-for-rhel-9-2",
-      "article-5ddf5199",
-      "5ddf5199",
-      "red-hat-issues-critical-kernel-update-for-rhel-9-2-2ee489"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-rt-update-for-rhel-a8c0d9cc",
-    "title": "Red Hat Issues Critical Kernel-RT Update for RHEL 9.2",
-    "summary": "Red Hat released a critical kernel-rt security update for RHEL 9.2 Update Services for SAP Solutions, addressing kernel-rt vulnerabilities. The flaws could allow privilege escalation or denial of service; the update is rated Critical by Red Hat Product Security, with CVSS base scores per CVE. Install RHSA-2026:109178 immediately and review the CVE references for detailed patch information.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109178",
-    "publishedAt": "2026-12-06T03:01:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-rt-update-for-rhel",
-      "article-a8c0d9cc",
-      "a8c0d9cc",
-      "red-hat-issues-critical-kernel-rt-update-for-rhel-2ee489",
-      "red-hat-issues-critical-kernel-rt-update-for-rhel-9-2"
     ]
   }
 ];

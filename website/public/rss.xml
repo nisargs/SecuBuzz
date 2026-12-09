@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:46:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:01:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NemesIIS Vulnerability Exploited Hours After Disclosure</title>
+      <link>https://secubuzz.com/news/nemesiis-vulnerability-exploited-hours-after-discl-a4a27360</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-vulnerability-exploited-hours-after-discl-a4a27360</guid>
+      <description><![CDATA[CVE-2026-142748, a critical unauthenticated remote code execution flaw in Microsoft IIS with classic ASP.NET, was exploited within hours of its public disclosure. The flaw, scoring CVSS 9.8, allows attackers to run arbitrary code via malformed HTTP requests without authentication, potentially compromising exposed IIS instances. Microsoft released a patch; administrators should apply it immediately and disable ASP.NET on non-ASP.NET sites.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:41:47 GMT</pubDate>
+      <source url="https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Chrome, Firefox Patch 387 Vulnerabilities</title>
       <link>https://secubuzz.com/news/chrome-firefox-patch-387-vulnerabilities-ccfa7da9</link>
@@ -15,6 +24,42 @@
       <pubDate>Wed, 09 Dec 2026 11:30:21 GMT</pubDate>
       <source url="https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/">SecurityWeek</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Penetration Testing Predictions Address Shortening Exploitation Windows</title>
+      <link>https://secubuzz.com/news/ai-penetration-testing-predictions-address-shorten-0bb52f3a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-penetration-testing-predictions-address-shorten-0bb52f3a</guid>
+      <description><![CDATA[Enterprise infrastructure security models face challenges as the timeframe between vulnerability discovery and threat exploitation narrows to three days or less. Annual penetration testing checkpoints fail to maintain accurate defensive coverage against rapid exploit developments in modern environments. Security teams must implement continuous validation capabilities and adopt AI-driven testing frameworks to maintain dynamic defensive readiness.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html">The Hacker News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>CVE-2026-142748 Exploited Within Hours of Disclosure</title>
+      <link>https://secubuzz.com/news/cve-2026-142748-exploited-within-hours-of-disclosu-a377e4d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-142748-exploited-within-hours-of-disclosu-a377e4d4</guid>
+      <description><![CDATA[CVE-2026-142748, a critical unauthenticated RCE flaw in Microsoft IIS with classic ASP.NET, has been actively exploited within hours of its public disclosure. Scoring CVSS 9.8, the flaw lets attackers run arbitrary code via malformed HTTP requests without authentication, compromising exposed IIS instances. Microsoft released a patch; admins should apply it immediately and disable ASP.NET on non-ASP.NET sites.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:26:24 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Windows Lock Screen Bypass Flaw Fixed in Latest Update</title>
+      <link>https://secubuzz.com/news/windows-lock-screen-bypass-flaw-fixed-in-latest-up-3b88ca4a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-lock-screen-bypass-flaw-fixed-in-latest-up-3b88ca4a</guid>
+      <description><![CDATA[Microsoft released a Windows update that patches a flaw allowing attackers to bypass the lock screen and gain unauthorized access without authentication. The vulnerability, which could be exploited remotely via crafted input to the lock screen service, undermines the OS's authentication chain. Administrators should apply the latest cumulative update immediately and verify that lock screen authentication is functioning correctly.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:24:56 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>WordPress Plugin Feeds Poisoned to Create Rogue Admins</title>
+      <link>https://secubuzz.com/news/wordpress-plugin-feeds-poisoned-to-create-rogue-ad-a240a5a9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wordpress-plugin-feeds-poisoned-to-create-rogue-ad-a240a5a9</guid>
+      <description><![CDATA[A supply-chain attack poisoned notification feeds for eight WordPress plugins, injecting malicious JavaScript that creates hidden administrator accounts. Attackers avoided modifying plugin code on WordPress.org, instead compromising the remote feed delivery to inject the payload without user interaction. Security teams should verify plugin notification URLs, block malicious feeds, and audit administrator accounts for unauthorized additions.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:07:42 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html">The Hacker News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Anthropic Enables Claude Agents to Use Individual Credentials</title>
@@ -411,51 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 22:56:57 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/">BleepingComputer</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws, Including Critical Exchange Zero-Day CVE-2026-145693</title>
-      <link>https://secubuzz.com/news/microsoft-issues-december-patch-tuesday-update-fix-32840a3b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-december-patch-tuesday-update-fix-32840a3b</guid>
-      <description><![CDATA[Microsoft released a December Patch Tuesday update addressing over 1,300 security flaws, including a critical, unpatched CVE-2026-145693 that allows attackers to read or send email via vulnerable Exchange Server mailboxes. The update also fixes other zero-day vulnerabilities and a severe .NET flaw named NemesIIS. Administrators must apply the patches immediately to mitigate exploitation risks.]]></description>
-      <pubDate>Tue, 08 Dec 2026 22:35:06 GMT</pubDate>
-      <source url="https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes">Dark Reading</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>LLM-Assisted Attackers Steal Auth Secrets from Apereo CAS</title>
-      <link>https://secubuzz.com/news/llm-assisted-attackers-steal-auth-secrets-from-ape-2154ef33</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/llm-assisted-attackers-steal-auth-secrets-from-ape-2154ef33</guid>
-      <description><![CDATA[An attacker employing a large-language-model-assisted framework compromised three organizations using the open-source Apereo Central Authentication Service (CAS) single sign-on solution. The breach involved exfiltration of authentication secrets, enabling unauthorized access to protected resources, and was facilitated by automated credential-guessing and phishing techniques. Security teams should enforce multi-factor authentication, rotate secrets, and monitor for anomalous credential usage to mitigate similar attacks.]]></description>
-      <pubDate>Tue, 08 Dec 2026 22:26:09 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)</title>
-      <link>https://secubuzz.com/news/microsoft-patch-tuesday-december-2026-tue-dec-8th-7e482ab6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patch-tuesday-december-2026-tue-dec-8th-7e482ab6</guid>
-      <description><![CDATA[Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.]]></description>
-      <pubDate>Tue, 08 Dec 2026 22:19:54 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33588">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9751-1: GDCM vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9751-1-gdcm-vulnerabilities-d942e99d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9751-1-gdcm-vulnerabilities-d942e99d</guid>
-      <description><![CDATA[Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information.]]></description>
-      <pubDate>Tue, 08 Dec 2026 22:14:32 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9751-1">Ubuntu Security Notices</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Releases December 2026 Patch Tuesday, 1330 Vulnerabilities</title>
-      <link>https://secubuzz.com/news/microsoft-releases-december-2026-patch-tuesday-133-28f5d8f4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-releases-december-2026-patch-tuesday-133-28f5d8f4</guid>
-      <description><![CDATA[Microsoft released its December 2026 Patch Tuesday, addressing 1330 vulnerabilities across multiple products, including 108 rated critical. Two vulnerabilities were confirmed exploited in the wild, indicating active exploitation of at least one critical flaw. Microsoft has issued patches for all affected products; security teams should apply updates immediately to mitigate risk.]]></description>
-      <pubDate>Tue, 08 Dec 2026 21:47:53 GMT</pubDate>
-      <source url="https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/">Cisco Talos</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
