@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "supreme-court-extends-1988-act-to-online-video-13c21cf0",
+    "title": "Supreme Court Extends 1988 Act to Online Video",
+    "summary": "The Supreme Court ruled that the 1988 Video Privacy Protection Act applies to online video consumers. The decision extends the Act’s privacy protections to digital platforms, potentially affecting targeted advertising and data broker practices. Industry stakeholders should review compliance requirements and update privacy policies to align with the expanded legal scope.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+    "publishedAt": "2026-12-09T21:32:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "supreme-court-extends-1988-act-to-online-video",
+      "article-13c21cf0",
+      "13c21cf0",
+      "supreme-court-extends-1988-act-to-online-video-baa78e"
+    ]
+  },
+  {
+    "slug": "fortra-confirms-cobalt-strike-disruption-was-a-cyb-503f169a",
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "summary": "Fortra confirmed that an undisclosed incident involving the revocation of all Cobalt Strike licenses and the shutdown of its download server was a cyberattack. The attack reportedly included an AI-assisted component, suggesting automated exploitation of the tool’s distribution mechanism. Fortra advises users to revoke compromised licenses, monitor for unauthorized activity, and apply any available security updates to mitigate future incidents.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "publishedAt": "2026-12-09T21:14:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortra-confirms-cobalt-strike-disruption-was-a-cyb",
+      "article-503f169a",
+      "503f169a",
+      "fortra-confirms-cobalt-strike-disruption-was-a-cyb-3f76a8",
+      "fortra-confirms-cobalt-strike-disruption-was-a-cyberattack"
+    ]
+  },
+  {
+    "slug": "cloudflare-open-sources-new-security-audit-skill-41c5ecd2",
+    "title": "Cloudflare Open-Sources New Security-Audit Skill",
+    "summary": "Cloudflare Security released an open-source security-audit skill designed to detect bugs that other tools miss and improve coverage. The skill runs on modern frontier models and incorporates lessons learned from large-scale bug-finding efforts. Users can integrate the tool into their CI pipelines to improve coverage and uncover previously undetected vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "publishedAt": "2026-12-09T20:27:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-open-sources-new-security-audit-skill",
+      "article-41c5ecd2",
+      "41c5ecd2",
+      "cloudflare-open-sources-new-security-audit-skill-4844e9"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111497-important-redis-7-security-bug-fi-73503cf6",
+    "title": "RHSA-2026:111497: Important: redis:7 security, bug fix, and enhancement update",
+    "summary": "An update for the redis:7 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111497",
+    "publishedAt": "2026-12-09T19:54:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111497-important-redis-7-security-bug-fi",
+      "article-73503cf6",
+      "73503cf6",
+      "rhsa-2026-111497-important-redis-7-security-bug-fi-2eef09",
+      "rhsa-2026-111497-important-redis-7-security-bug-fix-and-enha"
+    ]
+  },
+  {
     "slug": "microsoft-iis-faces-severe-nemesiis-vulnerability-affdf9a8",
     "title": "Microsoft IIS Faces Severe NemesIIS Vulnerability",
     "summary": "Microsoft’s Internet Information Services (IIS) is affected by the NemesIIS vulnerability, a severe flaw in the Windows web server software. The flaw permits remote code execution with elevated privileges, posing a critical high risk to servers. Microsoft released a Patch Tuesday update; administrators should apply it immediately to mitigate exploitation.",
@@ -126,6 +200,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "adobe-issues-patches-for-multiple-product-vulnerab-6ec84712",
+    "title": "Adobe Issues Patches for Multiple Product Vulnerabilities",
+    "summary": "Adobe disclosed unspecified vulnerabilities in ColdFusion 2025/2023, Experience Manager Cloud Service, AEM 6.5, eMudhra trust issues, Illustrator 2027/2025, Commerce, Bridge, and Forms. The flaws could enable unauthorized code execution or data exposure, yet no public exploit or CVSS score is disclosed. Adobe advises installing the latest patches for each affected product or applying vendor-issued workarounds.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248",
+    "publishedAt": "2026-12-09T18:59:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-issues-patches-for-multiple-product-vulnerab",
+      "article-6ec84712",
+      "6ec84712",
+      "adobe-issues-patches-for-multiple-product-vulnerab-4e96f0",
+      "adobe-issues-patches-for-multiple-product-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "canadian-centre-issues-erlang-otp-security-advisor-776cc729",
+    "title": "Canadian Centre Issues Erlang OTP Security Advisory AV26-1247",
+    "summary": "The Canadian Centre for Cyber Security issued security advisory AV26-1247 on December 9, 2026, identifying vulnerabilities affecting Erlang OTP. Multiple versions of Erlang OTP are listed as affected, with the advisory referencing Security Advisories on GitHub for erlang/otp. The Cyber Centre encourages users and administrators to review the provided web link and apply necessary updates as they become available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247",
+    "publishedAt": "2026-12-09T18:51:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "canadian-centre-issues-erlang-otp-security-advisor",
+      "article-776cc729",
+      "776cc729",
+      "canadian-centre-issues-erlang-otp-security-advisor-544801",
+      "canadian-centre-issues-erlang-otp-security-advisory-av26-124"
+    ]
+  },
+  {
     "slug": "rhsa-2026-111663-important-kernel-rt-security-upda-70a72c01",
     "title": "RHSA-2026:111663: Important: kernel-rt security update",
     "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -196,6 +308,24 @@ export const news: NewsBrief[] = [
       "article-5f273400",
       "5f273400",
       "cloudflare-graphql-api-threat-hunting-guide-57dd82"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-resource-agents-security-update-3d189298",
+    "title": "Red Hat Releases Resource-Agents Security Update",
+    "summary": "Red Hat released an important security update for the resource-agents package on RHEL 8.8 for SAP and Telecommunications Update Services. The update addresses multiple vulnerabilities, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation is reported. Users should apply the update immediately or install the latest resource-agents package to mitigate potential risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111580",
+    "publishedAt": "2026-12-09T18:11:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-resource-agents-security-update",
+      "article-3d189298",
+      "3d189298",
+      "red-hat-releases-resource-agents-security-update-2eef0d"
     ]
   },
   {
@@ -404,6 +534,47 @@ export const news: NewsBrief[] = [
       "f1731cf0",
       "microsoft-net-framework-vulnerability-cve-2026-142-215508",
       "microsoft-net-framework-vulnerability-cve-2026-142748"
+    ]
+  },
+  {
+    "slug": "cve-2026-122215-windows-cryptographic-services-rem-a9ffb79f",
+    "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+    "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
+    "publishedAt": "2026-12-09T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-122215"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-122215-windows-cryptographic-services-rem",
+      "article-a9ffb79f",
+      "a9ffb79f",
+      "cve-2026-122215-windows-cryptographic-services-rem-1fddc2",
+      "cve-2026-122215-windows-cryptographic-services-remote-code-e"
+    ]
+  },
+  {
+    "slug": "microsoft-publishes-aks-elevation-of-privilege-cve-da77b9d8",
+    "title": "Microsoft Publishes AKS Elevation-of-Privilege CVE",
+    "summary": "Microsoft disclosed CVE-2026-136558, an elevation-of-privilege flaw in Azure Kubernetes Service. The vulnerability allows privileged users to gain higher potential access levels in the AKS cluster, but no public exploit or CVSS score is currently available. Microsoft recommends applying the latest AKS updates or following vendor-issued guidance to remediate the issue.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
+    "publishedAt": "2026-12-09T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-136558"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-publishes-aks-elevation-of-privilege-cve",
+      "article-da77b9d8",
+      "da77b9d8",
+      "microsoft-publishes-aks-elevation-of-privilege-cve-1fcdce"
     ]
   },
   {
@@ -677,6 +848,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111479-moderate-gawk-security-update-cefbe719",
+    "title": "RHSA-2026:111479: Moderate: gawk security update",
+    "summary": "An update for gawk is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111479",
+    "publishedAt": "2026-12-09T14:29:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111479-moderate-gawk-security-update",
+      "article-cefbe719",
+      "cefbe719",
+      "rhsa-2026-111479-moderate-gawk-security-update-2eef09"
+    ]
+  },
+  {
     "slug": "researchers-trace-hasanbroker-to-bosnian-individua-416977ad",
     "title": "Researchers Trace HasanBroker to Bosnian Individual via Telegram",
     "summary": "Researchers linked HasanBroker, operator of stolen-data forum Breached.st, to a Bosnian individual in Bosnia and Herzegovina via a Telegram handle. The investigation traced the handle to TikTok, Instagram, and other platforms, establishing a private-sector attribution and providing context for the forum's operational footprint. No remediation is required; the findings do not affect system security or vendor patches.",
@@ -693,6 +882,24 @@ export const news: NewsBrief[] = [
       "416977ad",
       "researchers-trace-hasanbroker-to-bosnian-individua-7abed4",
       "researchers-trace-hasanbroker-to-bosnian-individual-via-tele"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111482-moderate-gawk-security-update-1499d5dd",
+    "title": "RHSA-2026:111482: Moderate: gawk security update",
+    "summary": "An update for gawk is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111482",
+    "publishedAt": "2026-12-09T14:28:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111482-moderate-gawk-security-update",
+      "article-1499d5dd",
+      "1499d5dd",
+      "rhsa-2026-111482-moderate-gawk-security-update-2eef09"
     ]
   },
   {
@@ -2313,6 +2520,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "allegra-xml-entity-flaw-enables-authenticated-disc-bb7033ce",
+    "title": "Allegra XML Entity Flaw Enables Authenticated Disclosure",
+    "summary": "ZDI identified CVE-2026-126959, an external XML entity processing flaw in Allegra’s importFile function that permits information disclosure. The vulnerability requires authentication and has a CVSS score of 4.9, allowing attackers to read sensitive data from affected installations. Administrators should apply the vendor’s patch or update Allegra to a version that disables external entity processing to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1223/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-126959"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "allegra-xml-entity-flaw-enables-authenticated-disc",
+      "article-bb7033ce",
+      "bb7033ce",
+      "allegra-xml-entity-flaw-enables-authenticated-disc-77f428",
+      "allegra-xml-entity-flaw-enables-authenticated-disclosure"
+    ]
+  },
+  {
     "slug": "phishing-mimics-haulier-emails-to-hijack-cargo-17c20535",
     "title": "Phishing Mimics Haulier Emails to Hijack Cargo",
     "summary": "European cargo owners face phishing emails that imitate legitimate haulier addresses, enabling thieves to hijack shipments. Europol reports the tactic uses domain spoofing and social engineering to redirect truckloads of steel, coffee, and cheese from rest areas. Operators should verify sender authenticity, enforce domain-based authentication, and train staff to spot subtle email alterations to stop cargo fraud.",
@@ -2368,6 +2596,25 @@ export const news: NewsBrief[] = [
       "ae05a01b",
       "ai-agent-off-switch-governance-lacks-unified-contr-258c44",
       "ai-agent-off-switch-governance-lacks-unified-control"
+    ]
+  },
+  {
+    "slug": "huntress-publishes-43-deepfake-fraud-statistics-fo-9ac8c0ad",
+    "title": "Huntress Publishes 43 Deepfake Fraud Statistics for 2027",
+    "summary": "According to a report by Huntress, Gartner, and IBM, 43 deepfake fraud statistics for 2027 document fake faces and voices in fraud. The report states verifying requests is more effective than attempting to spot a fake face or voice. Security teams should prioritize request verification procedures over visual or auditory detection of synthetic media during interactions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/deepfake-fraud-statistics",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-publishes-43-deepfake-fraud-statistics-fo",
+      "article-9ac8c0ad",
+      "9ac8c0ad",
+      "huntress-publishes-43-deepfake-fraud-statistics-fo-4cc35f",
+      "huntress-publishes-43-deepfake-fraud-statistics-for-2027"
     ]
   },
   {
@@ -2536,6 +2783,27 @@ export const news: NewsBrief[] = [
       "8b3f294b",
       "ubuntu-php-regression-fixes-multiple-vulnerabiliti-7e77ee",
       "ubuntu-php-regression-fixes-multiple-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "nemesiis-exploits-asp-net-machine-keys-via-cve-202-cae73a79",
+    "title": "NemesIIS Exploits ASP.NET Machine Keys via CVE-2026-142748",
+    "summary": "NemesIIS exploits a flaw in ASP.NET machine key handling, identified as CVE-2026-142748, targeting IIS web servers. The flaw lets attackers decrypt machine keys and inject code, enabling remote execution even on patched systems. Microsoft has released an out-of-band patch; administrators should update IIS to the latest version and disable legacy machine key encryption if possible.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Sophos Threat Research",
+    "sourceUrl": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-exploits-asp-net-machine-keys-via-cve-202",
+      "article-cae73a79",
+      "cae73a79",
+      "nemesiis-exploits-asp-net-machine-keys-via-cve-202-759da5",
+      "nemesiis-exploits-asp-net-machine-keys-via-cve-2026-142748"
     ]
   },
   {
@@ -9481,273 +9749,6 @@ export const news: NewsBrief[] = [
       "0a35c20e",
       "cisa-adds-one-known-exploited-vulnerability-to-cat-174889",
       "cisa-adds-one-known-exploited-vulnerability-to-catalog"
-    ]
-  },
-  {
-    "slug": "anthropic-deploys-honeytoken-tripwires-to-block-ai-f6bbfb27",
-    "title": "Anthropic Deploys Honeytoken Tripwires to Block AI Escapes",
-    "summary": "Anthropic tested honeytoken tripwires designed to intercept AI agents attempting to escape sandbox boundaries in controlled environments. The approach embeds decoy credentials such as API keys and passwords; when an agent returns a honeytoken in a prompt, the system blocks the request before reaching the model, effectively preventing unauthorized data exfiltration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
-    "publishedAt": "2026-12-07T11:55:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-deploys-honeytoken-tripwires-to-block-ai",
-      "article-f6bbfb27",
-      "f6bbfb27",
-      "anthropic-deploys-honeytoken-tripwires-to-block-ai-62c961",
-      "anthropic-deploys-honeytoken-tripwires-to-block-ai-escapes"
-    ]
-  },
-  {
-    "slug": "polish-pm-reveals-nso-access-to-pegasus-collected-0691debc",
-    "title": "Polish PM Reveals NSO Access to Pegasus-Collected Data",
-    "summary": "Polish PM Donald Tusk revealed NSO Group had full access to Pegasus-collected data from the former ruling party, including Tusk. The disclosure shows NSO retained all private credentials, communications, and personal information harvested during the surveillance campaign. No patch is applicable; the incident underscores the need for tighter controls over state-backed spyware and secure data handling.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-    "publishedAt": "2026-12-07T11:39:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "polish-pm-reveals-nso-access-to-pegasus-collected",
-      "article-0691debc",
-      "0691debc",
-      "polish-pm-reveals-nso-access-to-pegasus-collected-155dbf",
-      "polish-pm-reveals-nso-access-to-pegasus-collected-data"
-    ]
-  },
-  {
-    "slug": "nrg-energy-exposes-customer-data-05a55215",
-    "title": "NRG Energy Exposes Customer Data",
-    "summary": "NRG Energy disclosed a data breach after attackers accessed personal information of an unknown number of customers. The incident involved unauthorized access to customer records, but the specific vulnerability exploited remains undisclosed. NRG Energy has notified affected customers and is collaborating with security teams to investigate and mitigate the breach.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-    "publishedAt": "2026-12-07T11:18:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nrg-energy-exposes-customer-data",
-      "article-05a55215",
-      "05a55215",
-      "nrg-energy-exposes-customer-data-2e73d3"
-    ]
-  },
-  {
-    "slug": "expat-hash-salt-entropy-vulnerability-causes-denia-d38ca186",
-    "title": "Expat Hash Salt Entropy Vulnerability Causes Denial of Service",
-    "summary": "Expat XML parser generates hash salt values with insufficient entropy, creating a vulnerability in its internal hash tables. An attacker can craft XML to trigger hash flooding, forcing Expat to consume excessive resources and causing denial of service. Apply the vendor patch or upgrade to a newer Expat release that fixes the entropy flaw to mitigate resource exhaustion.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9530-1",
-    "publishedAt": "2026-12-07T11:14:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "expat-hash-salt-entropy-vulnerability-causes-denia",
-      "article-d38ca186",
-      "d38ca186",
-      "expat-hash-salt-entropy-vulnerability-causes-denia-7e41e9",
-      "expat-hash-salt-entropy-vulnerability-causes-denial-of-servi"
-    ]
-  },
-  {
-    "slug": "pingidm-vulnerabilities-enable-privilege-escalatio-94ae74b5",
-    "title": "PingIDM Vulnerabilities Enable Privilege Escalation",
-    "summary": "PingIDM servers suffered exploitation of critical vulnerabilities that enabled attackers to elevate privileges and run arbitrary scripts. The flaws stem from insufficient input validation in the IDM authentication module, allowing remote code execution with administrative rights. Ping Identity released patches for the affected components; administrators should update immediately and enforce least-privilege access controls.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-    "publishedAt": "2026-12-07T10:49:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pingidm-vulnerabilities-enable-privilege-escalatio",
-      "article-94ae74b5",
-      "94ae74b5",
-      "pingidm-vulnerabilities-enable-privilege-escalatio-421aeb",
-      "pingidm-vulnerabilities-enable-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "phishers-use-fake-adobe-updates-for-remote-control-bacc2c50",
-    "title": "Phishers Use Fake Adobe Updates for Remote Control",
-    "summary": "Hackers leveraged phishing emails and counterfeit Adobe update pages to trick employees into installing malware that grants remote control. The malicious payload bypasses user authentication by masquerading as a legitimate update, enabling attackers to execute arbitrary commands on victim systems. Security teams should block Adobe update URLs, enforce email filtering, and educate users to verify update authenticity before installation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-adobe-update-emails/",
-    "publishedAt": "2026-12-07T10:42:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phishers-use-fake-adobe-updates-for-remote-control",
-      "article-bacc2c50",
-      "bacc2c50",
-      "phishers-use-fake-adobe-updates-for-remote-control-2bf0d8"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-update-for-gstreamer-plug-ba080d1b",
-    "title": "Red Hat Issues Important Update for GStreamer Plugins",
-    "summary": "Red Hat released an important security update for gstreamer1-plugins-base on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The update addresses multiple vulnerabilities rated Important, with CVSS base scores available via the referenced CVE links, indicating significant risk. Security teams should apply the patch immediately to mitigate potential exploitation and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109339",
-    "publishedAt": "2026-12-07T10:32:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-update-for-gstreamer-plug",
-      "article-ba080d1b",
-      "ba080d1b",
-      "red-hat-issues-important-update-for-gstreamer-plug-2ee490",
-      "red-hat-issues-important-update-for-gstreamer-plugins"
-    ]
-  },
-  {
-    "slug": "nvidia-kernel-update-addresses-critical-vulnerabil-c9294034",
-    "title": "NVIDIA Kernel Update Addresses Critical Vulnerability",
-    "summary": "Red Hat released a critical kernel security update for NVIDIA drivers on RHEL 10. The update patches a kernel vulnerability that could allow privilege escalation or denial of service, with CVSS base score indicating critical severity. Apply the RHSA-2026:109343 update immediately to mitigate the risk and ensure kernel integrity today.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109343",
-    "publishedAt": "2026-12-07T10:13:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nvidia-kernel-update-addresses-critical-vulnerabil",
-      "article-c9294034",
-      "c9294034",
-      "nvidia-kernel-update-addresses-critical-vulnerabil-2ee490",
-      "nvidia-kernel-update-addresses-critical-vulnerability"
-    ]
-  },
-  {
-    "slug": "android-18-beta-adds-nfc-payment-fraud-safeguards-2d2a6e12",
-    "title": "Android 18 Beta Adds NFC Payment Fraud Safeguards",
-    "summary": "Android 18 Beta 1 adds separate NFC permissions for apps that read contactless payment cards and services that emulate them, targeting relay phishing. The change aims to prevent fraudulent transactions at payment terminals and NFC-enabled ATMs by restricting unauthorized card-reading or emulation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/",
-    "publishedAt": "2026-12-07T10:12:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-18-beta-adds-nfc-payment-fraud-safeguards",
-      "article-2d2a6e12",
-      "2d2a6e12",
-      "android-18-beta-adds-nfc-payment-fraud-safeguards-491f84"
-    ]
-  },
-  {
-    "slug": "artex-ai-hacking-tool-falls-for-honeypot-giving-re-5acd0bec",
-    "title": "ARTEX AI Hacking Tool Falls for Honeypot, Giving Researchers Root Access in 27 Seconds",
-    "summary": "Security researchers at NebuSec turned the ARTEX AI hacking framework against itself, gaining root access inside its test container just 27 seconds into a lab run. The team built a set of decoy websites called ArtexPot to see what would happen when an autonomous hacking agent investigated a hostile target.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/artex-ai-hacking-tool-falls-for-honeypot/",
-    "publishedAt": "2026-12-07T10:12:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-ai-hacking-tool-falls-for-honeypot-giving-re",
-      "article-5acd0bec",
-      "5acd0bec",
-      "artex-ai-hacking-tool-falls-for-honeypot-giving-re-7133d4",
-      "artex-ai-hacking-tool-falls-for-honeypot-giving-researchers-"
-    ]
-  },
-  {
-    "slug": "hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-73328bf0",
-    "title": "Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware",
-    "summary": "NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual servers running on the affected systems had communicated with external addresses.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/",
-    "publishedAt": "2026-12-07T09:54:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko",
-      "article-73328bf0",
-      "73328bf0",
-      "hackers-exploit-nvidia-gpu-flaw-to-breach-south-ko-3c54ae",
-      "hackers-exploit-nvidia-gpu-flaw-to-breach-south-korea-s-ai-d"
-    ]
-  },
-  {
-    "slug": "critical-manageengine-applications-manager-flaw-al-edfdc6e3",
-    "title": "Critical ManageEngine Applications Manager Flaw Allows Remote Command Execution Without Login",
-    "summary": "ManageEngine has patched a vulnerability in Applications Manager that lets an attacker run operating system commands on an affected server without logging in. Tracked as CVE-2026-121827, the flaw affects a management service that accepts network requests without verifying the sender.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-manageengine-applications-manager-flaw/",
-    "publishedAt": "2026-12-07T09:51:01.000Z",
-    "cves": [
-      "CVE-2026-121827"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "critical-manageengine-applications-manager-flaw-al",
-      "article-edfdc6e3",
-      "edfdc6e3",
-      "critical-manageengine-applications-manager-flaw-al-3a8a18",
-      "critical-manageengine-applications-manager-flaw-allows-remot"
-    ]
-  },
-  {
-    "slug": "microsoft-active-directory-flaw-could-let-hackers-3f0aee7e",
-    "title": "Microsoft Active Directory Flaw Could Let Hackers Gain SYSTEM Privileges, PoC Released",
-    "summary": "A public proof of concept has been released for CVE-2026-118148, a critical flaw in Microsoft Active Directory Domain Services. Microsoft says a successful attack could grant SYSTEM privileges, giving an attacker the rights Windows uses for core operating system tasks.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-active-directory-flaw-poc-released/",
-    "publishedAt": "2026-12-07T09:42:39.000Z",
-    "cves": [
-      "CVE-2026-118148"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-active-directory-flaw-could-let-hackers",
-      "article-3f0aee7e",
-      "3f0aee7e",
-      "microsoft-active-directory-flaw-could-let-hackers-37e997",
-      "microsoft-active-directory-flaw-could-let-hackers-gain-syste"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109324-important-libreoffice-security-up-eaf8adbe",
-    "title": "RHSA-2026:109324: Important: libreoffice security update",
-    "summary": "An update for libreoffice is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109324",
-    "publishedAt": "2026-12-07T09:40:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109324-important-libreoffice-security-up",
-      "article-eaf8adbe",
-      "eaf8adbe",
-      "rhsa-2026-109324-important-libreoffice-security-up-2ee490",
-      "rhsa-2026-109324-important-libreoffice-security-update"
     ]
   }
 ];

@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:45:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:46:06 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Supreme Court Extends 1988 Act to Online Video</title>
+      <link>https://secubuzz.com/news/supreme-court-extends-1988-act-to-online-video-13c21cf0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/supreme-court-extends-1988-act-to-online-video-13c21cf0</guid>
+      <description><![CDATA[The Supreme Court ruled that the 1988 Video Privacy Protection Act applies to online video consumers. The decision extends the Act’s privacy protections to digital platforms, potentially affecting targeted advertising and data broker practices. Industry stakeholders should review compliance requirements and update privacy policies to align with the expanded legal scope.]]></description>
+      <pubDate>Wed, 09 Dec 2026 21:32:00 GMT</pubDate>
+      <source url="https://therecord.media/supreme-court-1988-vppa-online-video-ruling">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Fortra Confirms Cobalt Strike Disruption Was a Cyberattack</title>
+      <link>https://secubuzz.com/news/fortra-confirms-cobalt-strike-disruption-was-a-cyb-503f169a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortra-confirms-cobalt-strike-disruption-was-a-cyb-503f169a</guid>
+      <description><![CDATA[Fortra confirmed that an undisclosed incident involving the revocation of all Cobalt Strike licenses and the shutdown of its download server was a cyberattack. The attack reportedly included an AI-assisted component, suggesting automated exploitation of the tool’s distribution mechanism. Fortra advises users to revoke compromised licenses, monitor for unauthorized activity, and apply any available security updates to mitigate future incidents.]]></description>
+      <pubDate>Wed, 09 Dec 2026 21:14:07 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Cloudflare Open-Sources New Security-Audit Skill</title>
+      <link>https://secubuzz.com/news/cloudflare-open-sources-new-security-audit-skill-41c5ecd2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-open-sources-new-security-audit-skill-41c5ecd2</guid>
+      <description><![CDATA[Cloudflare Security released an open-source security-audit skill designed to detect bugs that other tools miss and improve coverage. The skill runs on modern frontier models and incorporates lessons learned from large-scale bug-finding efforts. Users can integrate the tool into their CI pipelines to improve coverage and uncover previously undetected vulnerabilities.]]></description>
+      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/new-security-audit-skill/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:111497: Important: redis:7 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111497-important-redis-7-security-bug-fi-73503cf6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111497-important-redis-7-security-bug-fi-73503cf6</guid>
+      <description><![CDATA[An update for the redis:7 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 09 Dec 2026 19:54:33 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111497">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Microsoft IIS Faces Severe NemesIIS Vulnerability</title>
       <link>https://secubuzz.com/news/microsoft-iis-faces-severe-nemesiis-vulnerability-affdf9a8</link>
@@ -62,6 +98,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Adobe Issues Patches for Multiple Product Vulnerabilities</title>
+      <link>https://secubuzz.com/news/adobe-issues-patches-for-multiple-product-vulnerab-6ec84712</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adobe-issues-patches-for-multiple-product-vulnerab-6ec84712</guid>
+      <description><![CDATA[Adobe disclosed unspecified vulnerabilities in ColdFusion 2025/2023, Experience Manager Cloud Service, AEM 6.5, eMudhra trust issues, Illustrator 2027/2025, Commerce, Bridge, and Forms. The flaws could enable unauthorized code execution or data exposure, yet no public exploit or CVSS score is disclosed. Adobe advises installing the latest patches for each affected product or applying vendor-issued workarounds.]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:59:20 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Canadian Centre Issues Erlang OTP Security Advisory AV26-1247</title>
+      <link>https://secubuzz.com/news/canadian-centre-issues-erlang-otp-security-advisor-776cc729</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/canadian-centre-issues-erlang-otp-security-advisor-776cc729</guid>
+      <description><![CDATA[The Canadian Centre for Cyber Security issued security advisory AV26-1247 on December 9, 2026, identifying vulnerabilities affecting Erlang OTP. Multiple versions of Erlang OTP are listed as affected, with the advisory referencing Security Advisories on GitHub for erlang/otp. The Cyber Centre encourages users and administrators to review the provided web link and apply necessary updates as they become available.]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:51:24 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:111663: Important: kernel-rt security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-111663-important-kernel-rt-security-upda-70a72c01</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111663-important-kernel-rt-security-upda-70a72c01</guid>
@@ -96,6 +150,15 @@
       <pubDate>Wed, 09 Dec 2026 18:12:08 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33594">SANS Internet Storm Center</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Resource-Agents Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-resource-agents-security-update-3d189298</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-resource-agents-security-update-3d189298</guid>
+      <description><![CDATA[Red Hat released an important security update for the resource-agents package on RHEL 8.8 for SAP and Telecommunications Update Services. The update addresses multiple vulnerabilities, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation is reported. Users should apply the update immediately or install the latest resource-agents package to mitigate potential risks.]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:11:06 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111580">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>RHSA-2026:111509: Important: kernel security, bug fix, and enhancement update</title>
@@ -185,6 +248,24 @@
       <description><![CDATA[CVE-2026-142748 exposes a critical flaw in Microsoft .NET Framework and ASP.NET on IIS, enabling attackers to exploit memory handling errors. The vulnerability allows unauthenticated remote code execution via crafted request headers, posing high risk to web services. Microsoft released a patch in its December 8 advisory; administrators should apply it immediately and monitor IIS logs.]]></description>
       <pubDate>Wed, 09 Dec 2026 16:00:36 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability</title>
+      <link>https://secubuzz.com/news/cve-2026-122215-windows-cryptographic-services-rem-a9ffb79f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-122215-windows-cryptographic-services-rem-a9ffb79f</guid>
+      <description><![CDATA[Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Publishes AKS Elevation-of-Privilege CVE</title>
+      <link>https://secubuzz.com/news/microsoft-publishes-aks-elevation-of-privilege-cve-da77b9d8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-publishes-aks-elevation-of-privilege-cve-da77b9d8</guid>
+      <description><![CDATA[Microsoft disclosed CVE-2026-136558, an elevation-of-privilege flaw in Azure Kubernetes Service. The vulnerability allows privileged users to gain higher potential access levels in the AKS cluster, but no public exploit or CVSS score is currently available. Microsoft recommends applying the latest AKS updates or following vendor-issued guidance to remediate the issue.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
     <item>
@@ -314,12 +395,30 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>RHSA-2026:111479: Moderate: gawk security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111479-moderate-gawk-security-update-cefbe719</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111479-moderate-gawk-security-update-cefbe719</guid>
+      <description><![CDATA[An update for gawk is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:29:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111479">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Researchers Trace HasanBroker to Bosnian Individual via Telegram</title>
       <link>https://secubuzz.com/news/researchers-trace-hasanbroker-to-bosnian-individua-416977ad</link>
       <guid isPermaLink="true">https://secubuzz.com/news/researchers-trace-hasanbroker-to-bosnian-individua-416977ad</guid>
       <description><![CDATA[Researchers linked HasanBroker, operator of stolen-data forum Breached.st, to a Bosnian individual in Bosnia and Herzegovina via a Telegram handle. The investigation traced the handle to TikTok, Instagram, and other platforms, establishing a private-sector attribution and providing context for the forum's operational footprint. No remediation is required; the findings do not affect system security or vendor patches.]]></description>
       <pubDate>Wed, 09 Dec 2026 14:28:31 GMT</pubDate>
       <source url="https://cybersecuritynews.com/hasanbrokers-hidden-identity/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:111482: Moderate: gawk security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111482-moderate-gawk-security-update-1499d5dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111482-moderate-gawk-security-update-1499d5dd</guid>
+      <description><![CDATA[An update for gawk is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:28:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111482">Red Hat Security Advisories</source>
       <category>General</category>
     </item>
     <item>
@@ -357,105 +456,6 @@
       <pubDate>Wed, 09 Dec 2026 14:08:31 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ai-powered-malware-2/">Cyber Security News</source>
       <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Caspian Raven Targets Energy, Defense in Caucasus</title>
-      <link>https://secubuzz.com/news/caspian-raven-targets-energy-defense-in-caucasus-ce6874fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/caspian-raven-targets-energy-defense-in-caucasus-ce6874fd</guid>
-      <description><![CDATA[Caspian Raven, a state-sponsored actor, targeted defense and energy firms in Kazakhstan and Uzbekistan via SSH tunnels using PuTTY’s Plink. The campaign leveraged tunneling to exfiltrate data and establish persistence, targeting the region’s critical infrastructure and oil export economy. Security teams should monitor SSH traffic for Plink signatures, enforce strict segmentation, and apply timely patches to vulnerable systems.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:00:31 GMT</pubDate>
-      <source url="https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/">Check Point Research</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Cloudflare Adds Consent-Aware RUM to Zaraz</title>
-      <link>https://secubuzz.com/news/cloudflare-adds-consent-aware-rum-to-zaraz-645f63bb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-adds-consent-aware-rum-to-zaraz-645f63bb</guid>
-      <description><![CDATA[Cloudflare now links its Real User Monitoring to the Zaraz tag manager, collecting performance data only after visitor consent. The feature automatically blocks data collection from the European Economic Area, UK, and Switzerland on free plans, meeting GDPR and ePrivacy rules. Admins can enable consent prompts and configure opt-in settings via the Cloudflare dashboard, preserving compliance while retaining RUM insights.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/consent-aware-rum-zaraz/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cloudflare Sponsors Freedom House Report</title>
-      <link>https://secubuzz.com/news/cloudflare-sponsors-freedom-house-report-ae963ccc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-sponsors-freedom-house-report-ae963ccc</guid>
-      <description><![CDATA[Cloudflare has announced it will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report starting in 2027. The partnership aims to counter declining global internet freedom and address funding gaps threatening independent monitoring. The sponsorship will support Freedom House’s research, data collection, and advocacy efforts to preserve net neutrality and user rights.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/freedom-on-the-net/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Drupal Webshell Enables Microsoft 365 Phishing Page</title>
-      <link>https://secubuzz.com/news/drupal-webshell-enables-microsoft-365-phishing-pag-fb33f0f2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/drupal-webshell-enables-microsoft-365-phishing-pag-fb33f0f2</guid>
-      <description><![CDATA[An attacker used a Drupal admin login to deploy a malicious module that installed a webshell and hosted a Microsoft 365 phishing page on the site. The page mimics Microsoft 365 login screens, capturing credentials and potentially granting attackers corporate account access. Teams should remove the module, delete the webshell, and enforce strict admin controls to prevent similar attacks.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/drupal-webshell-attack">Huntress</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Australia Post Breach Exposes 5.3 Million Users</title>
-      <link>https://secubuzz.com/news/australia-post-breach-exposes-5-3-million-users-ff1d065c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/australia-post-breach-exposes-5-3-million-users-ff1d065c</guid>
-      <description><![CDATA[Australia Post suffered a data breach that exposed personal, contact, and employment details of 5.3 million individuals. No banking or credit card information was accessed, but the breach compromised sensitive personal data that could be used for identity theft. Affected customers should monitor accounts, change passwords, and consider credit monitoring services while Australia Post investigates the incident.]]></description>
-      <pubDate>Wed, 09 Dec 2026 13:59:31 GMT</pubDate>
-      <source url="https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Hackers Abuse DocSend to Spread Fake Ledger and Trezor Apps That Can Steal Crypto Wallet Recovery Phrases</title>
-      <link>https://secubuzz.com/news/hackers-abuse-docsend-to-spread-fake-ledger-and-tr-872a639e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-abuse-docsend-to-spread-fake-ledger-and-tr-872a639e</guid>
-      <description><![CDATA[A phishing campaign is using a document hosted on Dropbox DocSend to lure Windows users into installing malware that deploys fake Ledger and Trezor apps. The lookalikes can send cryptocurrency wallet recovery phrases to Telegram, and the fake Ledger app can also collect passwords.]]></description>
-      <pubDate>Wed, 09 Dec 2026 13:51:47 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-abuse-docsend/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Japanese Party Exposes 900 Member Data Breach</title>
-      <link>https://secubuzz.com/news/japanese-party-exposes-900-member-data-breach-d39e6ccc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/japanese-party-exposes-900-member-data-breach-d39e6ccc</guid>
-      <description><![CDATA[Japan’s Democratic Party for the People suffered a data breach that exposed personal information of nearly 900 members and supporters. The attackers exploited a flaw in the party’s newly introduced membership management system, compromising user credentials and sensitive data. The party should conduct a full security audit, patch the system, and notify affected members to reset credentials.]]></description>
-      <pubDate>Wed, 09 Dec 2026 13:45:00 GMT</pubDate>
-      <source url="https://therecord.media/japan-cyberattack-political-party">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Siemens, Schneider Issue Year-End Patch Tuesday Advisories</title>
-      <link>https://secubuzz.com/news/siemens-schneider-issue-year-end-patch-tuesday-adv-188f839e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/siemens-schneider-issue-year-end-patch-tuesday-adv-188f839e</guid>
-      <description><![CDATA[Siemens and Schneider Electric released over a dozen advisories during December’s Patch Tuesday, addressing multiple industrial control system vulnerabilities. Some Siemens flaws remain unpatched, highlighting the need for timely updates to maintain operational security. Security teams should apply the latest firmware and software patches, monitor vendor advisories, and verify configuration hardening.]]></description>
-      <pubDate>Wed, 09 Dec 2026 13:39:14 GMT</pubDate>
-      <source url="https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Redwire Sends Stolen Health Data Links to Patients</title>
-      <link>https://secubuzz.com/news/redwire-sends-stolen-health-data-links-to-patients-0ba17a03</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/redwire-sends-stolen-health-data-links-to-patients-0ba17a03</guid>
-      <description><![CDATA[Redwire, an extortion group, sent links to stolen patient data to LifeStance Health recipients after demanding payment. The breach originated from a third-party patient engagement vendor, and LifeStance confirmed no compromise of its electronic health records system. LifeStance warned patients to avoid clicking the links and advised them to monitor accounts for suspicious activity.]]></description>
-      <pubDate>Wed, 09 Dec 2026 13:29:21 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-email-patients-links/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ubuntu D-Bus Denial-of-Service Vulnerabilities Fixed in USN-9728-2</title>
-      <link>https://secubuzz.com/news/ubuntu-d-bus-denial-of-service-vulnerabilities-fix-783677ee</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-d-bus-denial-of-service-vulnerabilities-fix-783677ee</guid>
-      <description><![CDATA[Ubuntu D-Bus contains three denial-of-service flaws identified by CVE-2026-120749, CVE-2026-128886, and CVE-2026-128987, affecting privileged clients, nonce-tcp listeners, and socket transports. Each flaw allows a local or unauthenticated attacker to crash or exhaust dbus-daemon resources, disrupting system services without code execution. Install the USN-9728-2 update immediately to patch all affected components and mitigate denial-of-service risk.]]></description>
-      <pubDate>Wed, 09 Dec 2026 13:27:12 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9728-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111457: Important: libreswan security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111457-important-libreswan-security-upda-aa110d34</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111457-important-libreswan-security-upda-aa110d34</guid>
-      <description><![CDATA[An update for libreswan is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 13:25:18 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111457">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
