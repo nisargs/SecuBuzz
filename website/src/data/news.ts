@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "grafana-privilege-escalation-via-pending-invitatio-bc361995",
+    "title": "Grafana Privilege Escalation via Pending Invitations",
+    "summary": "Grafana Enterprise and OSS versions before 12.4.17, 13.0.15, 13.1.12, 13.2.8, 13.3.3, and 12.3.11 contain a privilege-escalation flaw via pending organization invitations during user signup. The flaw lets unauthenticated actors gain elevated rights, exposing dashboards and data, and no public exploit is known. Apply the vendor’s patch or disable pending invitations to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252",
+    "publishedAt": "2026-12-09T19:29:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "grafana-privilege-escalation-via-pending-invitatio",
+      "article-bc361995",
+      "bc361995",
+      "grafana-privilege-escalation-via-pending-invitatio-1ec5d8",
+      "grafana-privilege-escalation-via-pending-invitations"
+    ]
+  },
+  {
+    "slug": "fortra-dcs-enables-macro-execution-during-attachme-28887575",
+    "title": "Fortra DCS Enables Macro Execution During Attachment Protection",
+    "summary": "Fortra DCS for Windows before 7.1 contains a flaw that allows Office macros to run during attachment password-protection processing. The flaw enables unauthenticated users to execute arbitrary code via crafted attachments, potentially compromising the host, and no public exploit is known. Apply the 7.1 update or disable macro execution in attachment handling to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251",
+    "publishedAt": "2026-12-09T19:24:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortra-dcs-enables-macro-execution-during-attachme",
+      "article-28887575",
+      "28887575",
+      "fortra-dcs-enables-macro-execution-during-attachme-1ee3be",
+      "fortra-dcs-enables-macro-execution-during-attachment-protect"
+    ]
+  },
+  {
+    "slug": "mongodb-security-advisory-av26-1245-8c229224",
+    "title": "MongoDB security advisory (AV26-1245)",
+    "summary": "Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245",
+    "publishedAt": "2026-12-09T18:39:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mongodb-security-advisory-av26-1245",
+      "article-8c229224",
+      "8c229224",
+      "mongodb-security-advisory-av26-1245-399fb6"
+    ]
+  },
+  {
     "slug": "watchguard-security-advisory-av26-1244-497440c2",
     "title": "WatchGuard security advisory (AV26-1244)",
     "summary": "Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
@@ -26,6 +82,24 @@ export const news: NewsBrief[] = [
       "article-497440c2",
       "497440c2",
       "watchguard-security-advisory-av26-1244-3353fc"
+    ]
+  },
+  {
+    "slug": "cloudflare-graphql-api-threat-hunting-guide-5f273400",
+    "title": "Cloudflare GraphQL API Threat Hunting Guide",
+    "summary": "Cloudflare’s GraphQL Analytics API exposes origin-direct traffic, revealing attacks that bypass a Web Application Firewall like NemesIIS. The guide advises closing any direct IP or port access gaps so the WAF forwards all traffic before querying the GraphQL dataset. Security teams should run the sample queries to detect anomalous patterns, validate WAF coverage, and apply firewall rule updates.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33594",
+    "publishedAt": "2026-12-09T18:12:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-graphql-api-threat-hunting-guide",
+      "article-5f273400",
+      "5f273400",
+      "cloudflare-graphql-api-threat-hunting-guide-57dd82"
     ]
   },
   {
@@ -448,6 +522,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "nemesiis-cve-2026-142748-exploited-on-iis-servers-af9208e6",
+    "title": "NemesIIS CVE-2026-142748 Exploited on IIS Servers",
+    "summary": "Huntress reports active exploitation of NemesIIS (CVE-2026-142748) on IIS servers running ASP.NET, enabling remote code execution. The flaw allows unauthenticated attackers to run arbitrary code with a CVSS score of 9.8, and public PoC exploits exist. Microsoft released an out-of-band patch; administrators should apply it immediately or disable the vulnerable IIS modules to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+    "publishedAt": "2026-12-09T14:30:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-cve-2026-142748-exploited-on-iis-servers",
+      "article-af9208e6",
+      "af9208e6",
+      "nemesiis-cve-2026-142748-exploited-on-iis-servers-568147"
+    ]
+  },
+  {
     "slug": "researchers-trace-hasanbroker-to-bosnian-individua-416977ad",
     "title": "Researchers Trace HasanBroker to Bosnian Individual via Telegram",
     "summary": "Researchers linked HasanBroker, operator of stolen-data forum Breached.st, to a Bosnian individual in Bosnia and Herzegovina via a Telegram handle. The investigation traced the handle to TikTok, Instagram, and other platforms, establishing a private-sector attribution and providing context for the forum's operational footprint. No remediation is required; the findings do not affect system security or vendor patches.",
@@ -524,6 +618,79 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "caspian-raven-targets-energy-defense-in-caucasus-ce6874fd",
+    "title": "Caspian Raven Targets Energy, Defense in Caucasus",
+    "summary": "Caspian Raven, a state-sponsored actor, targeted defense and energy firms in Kazakhstan and Uzbekistan via SSH tunnels using PuTTY’s Plink. The campaign leveraged tunneling to exfiltrate data and establish persistence, targeting the region’s critical infrastructure and oil export economy. Security teams should monitor SSH traffic for Plink signatures, enforce strict segmentation, and apply timely patches to vulnerable systems.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Check Point Research",
+    "sourceUrl": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+    "publishedAt": "2026-12-09T14:00:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "caspian-raven-targets-energy-defense-in-caucasus",
+      "article-ce6874fd",
+      "ce6874fd",
+      "caspian-raven-targets-energy-defense-in-caucasus-5b2661"
+    ]
+  },
+  {
+    "slug": "cloudflare-adds-consent-aware-rum-to-zaraz-645f63bb",
+    "title": "Cloudflare Adds Consent-Aware RUM to Zaraz",
+    "summary": "Cloudflare now links its Real User Monitoring to the Zaraz tag manager, collecting performance data only after visitor consent. The feature automatically blocks data collection from the European Economic Area, UK, and Switzerland on free plans, meeting GDPR and ePrivacy rules. Admins can enable consent prompts and configure opt-in settings via the Cloudflare dashboard, preserving compliance while retaining RUM insights.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-adds-consent-aware-rum-to-zaraz",
+      "article-645f63bb",
+      "645f63bb",
+      "cloudflare-adds-consent-aware-rum-to-zaraz-4569a7"
+    ]
+  },
+  {
+    "slug": "cloudflare-sponsors-freedom-house-report-ae963ccc",
+    "title": "Cloudflare Sponsors Freedom House Report",
+    "summary": "Cloudflare has announced it will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report starting in 2027. The partnership aims to counter declining global internet freedom and address funding gaps threatening independent monitoring. The sponsorship will support Freedom House’s research, data collection, and advocacy efforts to preserve net neutrality and user rights.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/freedom-on-the-net/",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-sponsors-freedom-house-report",
+      "article-ae963ccc",
+      "ae963ccc",
+      "cloudflare-sponsors-freedom-house-report-6c6d36"
+    ]
+  },
+  {
+    "slug": "drupal-webshell-enables-microsoft-365-phishing-pag-fb33f0f2",
+    "title": "Drupal Webshell Enables Microsoft 365 Phishing Page",
+    "summary": "An attacker used a Drupal admin login to deploy a malicious module that installed a webshell and hosted a Microsoft 365 phishing page on the site. The page mimics Microsoft 365 login screens, capturing credentials and potentially granting attackers corporate account access. Teams should remove the module, delete the webshell, and enforce strict admin controls to prevent similar attacks.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/drupal-webshell-attack",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "drupal-webshell-enables-microsoft-365-phishing-pag",
+      "article-fb33f0f2",
+      "fb33f0f2",
+      "drupal-webshell-enables-microsoft-365-phishing-pag-76fbf7",
+      "drupal-webshell-enables-microsoft-365-phishing-page"
+    ]
+  },
+  {
     "slug": "australia-post-breach-exposes-5-3-million-users-ff1d065c",
     "title": "Australia Post Breach Exposes 5.3 Million Users",
     "summary": "Australia Post suffered a data breach that exposed personal, contact, and employment details of 5.3 million individuals. No banking or credit card information was accessed, but the breach compromised sensitive personal data that could be used for identity theft. Affected customers should monitor accounts, change passwords, and consider credit monitoring services while Australia Post investigates the incident.",
@@ -576,6 +743,25 @@ export const news: NewsBrief[] = [
       "article-d39e6ccc",
       "d39e6ccc",
       "japanese-party-exposes-900-member-data-breach-3f25b4"
+    ]
+  },
+  {
+    "slug": "siemens-schneider-issue-year-end-patch-tuesday-adv-188f839e",
+    "title": "Siemens, Schneider Issue Year-End Patch Tuesday Advisories",
+    "summary": "Siemens and Schneider Electric released over a dozen advisories during December’s Patch Tuesday, addressing multiple industrial control system vulnerabilities. Some Siemens flaws remain unpatched, highlighting the need for timely updates to maintain operational security. Security teams should apply the latest firmware and software patches, monitor vendor advisories, and verify configuration hardening.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+    "publishedAt": "2026-12-09T13:39:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "siemens-schneider-issue-year-end-patch-tuesday-adv",
+      "article-188f839e",
+      "188f839e",
+      "siemens-schneider-issue-year-end-patch-tuesday-adv-273489",
+      "siemens-schneider-issue-year-end-patch-tuesday-advisories"
     ]
   },
   {
@@ -808,6 +994,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "hisense-tv-continues-sending-viewing-data-despite-45b340ed",
+    "title": "Hisense TV Continues Sending Viewing Data Despite Ad Settings",
+    "summary": "A Hisense smart TV model keeps sending viewing activity to an ad partner even when personalized ads are disabled. The flaw lies in the telemetry module, which lacks an opt-out flag, allowing data transmission regardless of user settings. A firmware patch that disables telemetry or adds a clear opt-out option is required to protect user privacy.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data",
+    "publishedAt": "2026-12-09T12:47:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hisense-tv-continues-sending-viewing-data-despite",
+      "article-45b340ed",
+      "45b340ed",
+      "hisense-tv-continues-sending-viewing-data-despite-880b91",
+      "hisense-tv-continues-sending-viewing-data-despite-ad-setting"
+    ]
+  },
+  {
     "slug": "red-hat-kernel-update-addresses-important-security-ec62869b",
     "title": "Red Hat Kernel Update Addresses Important Security Issues",
     "summary": "Red Hat released a kernel update for RHEL 10.0 Extended Update Support, addressing multiple security bugs classified as Important. The advisory references several CVE identifiers, each with a CVSS base score indicating high severity, but no specific CVE IDs are listed in the description. Apply the kernel update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
@@ -846,6 +1051,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortra-revokes-cobalt-strike-licenses-after-securi-988333dc",
+    "title": "Fortra Revokes Cobalt Strike Licenses After Security Incident",
+    "summary": "Fortra suspended its email security and brand protection services after an AI-driven incident that led to revoking all Cobalt Strike licenses. The outage exposed customers to phishing and spoofing risks while the company investigated the cause. Fortra advises monitoring email traffic, applying recent patches, and evaluating alternate brand protection until services fully recover.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+    "publishedAt": "2026-12-09T12:41:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortra-revokes-cobalt-strike-licenses-after-securi",
+      "article-988333dc",
+      "988333dc",
+      "fortra-revokes-cobalt-strike-licenses-after-securi-299dd3",
+      "fortra-revokes-cobalt-strike-licenses-after-security-inciden"
+    ]
+  },
+  {
     "slug": "gvisor-flaws-chain-to-escalate-host-root-af63e918",
     "title": "gVisor Flaws Chain to Escalate Host Root",
     "summary": "Researchers found four gVisor vulnerabilities that let malicious containers escape and run code as host root. The flaws operated in default gVisor settings; the latest patch was released last week, but the chain remains exploitable. Administrators should apply the newest update, disable default sandboxing, and monitor host logs for suspicious activity.",
@@ -880,6 +1104,25 @@ export const news: NewsBrief[] = [
       "0d3969ab",
       "rhsa-2026-111337-moderate-cups-security-bug-fix-an-2eef05",
       "rhsa-2026-111337-moderate-cups-security-bug-fix-and-enhancem"
+    ]
+  },
+  {
+    "slug": "zscaler-enables-ai-agent-action-tracing-post-incid-3fed14ff",
+    "title": "Zscaler Enables AI Agent Action Tracing Post-Incident",
+    "summary": "Zscaler introduced a feature that lets security teams trace AI agent actions after an incident. The tool aggregates logs, offers a unified activity view, and helps detect data exposure or policy violations during automated workflows. Teams should integrate the feature into monitoring pipelines, enforce strict access controls, and review AI agent permissions regularly.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/",
+    "publishedAt": "2026-12-09T12:35:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zscaler-enables-ai-agent-action-tracing-post-incid",
+      "article-3fed14ff",
+      "3fed14ff",
+      "zscaler-enables-ai-agent-action-tracing-post-incid-18493f",
+      "zscaler-enables-ai-agent-action-tracing-post-incident"
     ]
   },
   {
@@ -3824,6 +4067,26 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-hyper-v-denial-of-service-cve-exploit-b3f29cfb",
+    "title": "Windows Hyper-V Denial of Service CVE Exploit",
+    "summary": "A null pointer dereference in Windows Hyper-V lets an authorized attacker trigger a local denial of service. The flaw, CVE-2026-134161, lacks remote code execution but can crash the Hyper-V host when a privileged user submits malformed input. Microsoft issued a patch on 08 Dec 2026; administrators should apply the latest Hyper-V cumulative update or revert to a stable release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134161"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-hyper-v-denial-of-service-cve-exploit",
+      "article-b3f29cfb",
+      "b3f29cfb",
+      "windows-hyper-v-denial-of-service-cve-exploit-1fcec5"
     ]
   },
   {
@@ -9480,264 +9743,6 @@ export const news: NewsBrief[] = [
       "ef146e31",
       "mitel-confirms-active-exploitation-of-micollab-vul-4e7569",
       "mitel-confirms-active-exploitation-of-micollab-vulnerabiliti"
-    ]
-  },
-  {
-    "slug": "kubio-plugin-vulnerability-enables-hidden-admin-ac-89092c82",
-    "title": "Kubio Plugin Vulnerability Enables Hidden Admin Account Creation",
-    "summary": "A vulnerability in the Kubio AI Page Builder plugin allows attackers to create WordPress administrator accounts, including accounts hidden from the dashboard. The flaw is triggered by tampering with the plugin’s notification feed, bypassing changes and enabling account creation without credentials. Site owners should update Kubio to the latest version or disable the notification feed to prevent unauthorized admin access.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/wordpress-plugin-vulnerability-6/",
-    "publishedAt": "2026-12-07T08:55:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kubio-plugin-vulnerability-enables-hidden-admin-ac",
-      "article-89092c82",
-      "89092c82",
-      "kubio-plugin-vulnerability-enables-hidden-admin-ac-42e37a",
-      "kubio-plugin-vulnerability-enables-hidden-admin-account-crea"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-patch-for-rhel-8-fa5d488f",
-    "title": "Red Hat Releases Critical Kernel Patch for RHEL 8.8",
-    "summary": "Red Hat issued a critical kernel security update for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and the Telecommunications Update Service. The update addresses kernel vulnerabilities, each assigned a CVSS base score, and is rated Critical by Red Hat Product Security. Security teams should apply the patch immediately; the update is available through RHEL 8.8 update channels.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109150",
-    "publishedAt": "2026-12-07T08:54:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-critical-kernel-patch-for-rhel-8",
-      "article-fa5d488f",
-      "fa5d488f",
-      "red-hat-releases-critical-kernel-patch-for-rhel-8-2ee489",
-      "red-hat-releases-critical-kernel-patch-for-rhel-8-8"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-rt-update-for-rhel-2ac86237",
-    "title": "Red Hat Issues Critical Kernel-RT Update for RHEL 7",
-    "summary": "Red Hat released a critical kernel-rt security update for Enterprise Linux 7 Extended Lifecycle Support. The patch addresses multiple high-severity kernel-rt flaws, including race conditions and privilege escalation, with CVSS scores up to 9.2; no public exploits reported. Customers should apply the update immediately and verify kernel-rt version; Red Hat recommends disabling vulnerable modules as a temporary mitigation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109148",
-    "publishedAt": "2026-12-07T08:52:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-rt-update-for-rhel",
-      "article-2ac86237",
-      "2ac86237",
-      "red-hat-issues-critical-kernel-rt-update-for-rhel-2ee489",
-      "red-hat-issues-critical-kernel-rt-update-for-rhel-7"
-    ]
-  },
-  {
-    "slug": "openmage-20-19-1-zero-day-enables-web-shell-instal-532f6bbb",
-    "title": "OpenMage 20.19.1 Zero-Day Enables Web Shell Installation",
-    "summary": "A flaw in OpenMage 20.19.1 was exploited to install a web shell, granting attackers remote server access on e-commerce sites. The remote code execution flaw was used in a single documented attack, but the extent of further compromise is unknown. OpenMage maintainers issued an advisory on December 3; administrators should upgrade to the latest patched release to eliminate the flaw.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/openmage-magento-zero-day-flaw/",
-    "publishedAt": "2026-12-07T08:51:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openmage-20-19-1-zero-day-enables-web-shell-instal",
-      "article-532f6bbb",
-      "532f6bbb",
-      "openmage-20-19-1-zero-day-enables-web-shell-instal-690394",
-      "openmage-20-19-1-zero-day-enables-web-shell-installation"
-    ]
-  },
-  {
-    "slug": "patchwork-targets-123-organizations-with-badnews-b-43f8a92b",
-    "title": "Patchwork Targets 123 Organizations with BADNEWS Backdoor",
-    "summary": "Patchwork, an India-based threat actor, spear-phished 123 organizations in Pakistan, China, and Sri Lanka, installing the BADNEWS backdoor. The backdoor grants persistent remote access, enabling credential theft and data exfiltration from government and telecom targets, though no public exploit is known. Defenders should block BADNEWS indicators, enforce MFA, monitor outbound traffic, and apply vendor security patches to mitigate the threat.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-    "publishedAt": "2026-12-07T08:28:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "patchwork-targets-123-organizations-with-badnews-b",
-      "article-43f8a92b",
-      "43f8a92b",
-      "patchwork-targets-123-organizations-with-badnews-b-60b313",
-      "patchwork-targets-123-organizations-with-badnews-backdoor"
-    ]
-  },
-  {
-    "slug": "weekly-security-topics-overview-79d68ae9",
-    "title": "Weekly Security Topics Overview",
-    "summary": "Malwarebytes Labs released a weekly roundup covering security developments from November 30 to December 6, 2026. The report summarizes emerging threats, vulnerability disclosures, and defensive best practices observed during that period. Readers can use the overview to stay informed about recent cybersecurity trends.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6",
-    "publishedAt": "2026-12-07T08:01:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "weekly-security-topics-overview",
-      "article-79d68ae9",
-      "79d68ae9",
-      "weekly-security-topics-overview-3ee986"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-update-for-rhel-9-8-2d82c3fd",
-    "title": "Red Hat Issues Critical Kernel Update for RHEL 9.8",
-    "summary": "Red Hat released a critical kernel update for RHEL 9.8 EUS, addressing multiple high-severity vulnerabilities in the operating system kernel. The vulnerabilities, which could enable privilege escalation or remote code execution, were rated with a CVSS base score of 9.0 or higher. Administrators should apply the kernel update immediately to mitigate the critical security impact and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109234",
-    "publishedAt": "2026-12-07T07:47:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-update-for-rhel-9-8",
-      "article-2d82c3fd",
-      "2d82c3fd",
-      "red-hat-issues-critical-kernel-update-for-rhel-9-8-2ee48d"
-    ]
-  },
-  {
-    "slug": "top-5g-security-solutions-ranked-for-2026-07a107c7",
-    "title": "Top 5G Security Solutions Ranked for 2026",
-    "summary": "The article ranks the leading 5G security solutions for 2026, emphasizing the expanded attack surface of software-defined, cloud-native networks. It covers protection across the signaling core, radio access network, network slices, and private-5G deployments in factories and ports. Readers should evaluate vendors based on performance, integration ease, and compliance with evolving 5G security standards.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-5g-security-solutions/",
-    "publishedAt": "2026-12-07T07:35:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-5g-security-solutions-ranked-for-2026",
-      "article-07a107c7",
-      "07a107c7",
-      "top-5g-security-solutions-ranked-for-2026-1ad4cd"
-    ]
-  },
-  {
-    "slug": "tabletop-exercise-providers-ranked-for-2026-9133b0a7",
-    "title": "Tabletop Exercise Providers Ranked for 2026",
-    "summary": "The article catalogs tabletop exercise and cyber drill providers, highlighting their role in testing incident-response plans before real breaches. It evaluates providers based on scenario realism, breadth of training, and integration with regulatory communication workflows. Security teams should use these rankings to select platforms that simulate decision points such as regulator notification and ransom discussions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-tabletop-exercise-providers/",
-    "publishedAt": "2026-12-07T07:31:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "tabletop-exercise-providers-ranked-for-2026",
-      "article-9133b0a7",
-      "9133b0a7",
-      "tabletop-exercise-providers-ranked-for-2026-75832a"
-    ]
-  },
-  {
-    "slug": "cyber-range-platforms-ranked-2026-34a4bb83",
-    "title": "Cyber Range Platforms Ranked 2026",
-    "summary": "The article reviews cyber range and hands-on training platforms, stressing realistic attack-defense scenarios for teams. It assesses providers on scenario realism, breadth of individual and team drills, and enterprise simulation capabilities. Security teams should use these rankings to choose platforms that build muscle memory and performance under pressure and align with organizational training objectives.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-cyber-range-platforms/",
-    "publishedAt": "2026-12-07T07:26:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cyber-range-platforms-ranked-2026",
-      "article-34a4bb83",
-      "34a4bb83",
-      "cyber-range-platforms-ranked-2026-6fe46a"
-    ]
-  },
-  {
-    "slug": "antifox-ai-tool-breaches-iis-steals-aws-credential-b599e94a",
-    "title": "AntiFox AI Tool Breaches IIS, Steals AWS Credentials",
-    "summary": "Hackers used the open-source AntiFox AI platform to compromise Microsoft IIS servers and exfiltrate AWS credentials. They installed a web shell, scanned application files for secrets, and leveraged AntiFox scripts to retrieve a production secret from AWS, exposing privileged access. Security teams should isolate affected IIS hosts, revoke compromised credentials, and apply the latest IIS security updates.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-use-antifox-ai-tool/",
-    "publishedAt": "2026-12-07T07:23:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "antifox-ai-tool-breaches-iis-steals-aws-credential",
-      "article-b599e94a",
-      "b599e94a",
-      "antifox-ai-tool-breaches-iis-steals-aws-credential-2df79b",
-      "antifox-ai-tool-breaches-iis-steals-aws-credentials"
-    ]
-  },
-  {
-    "slug": "business-password-managers-ranked-2026-b95df557",
-    "title": "Business Password Managers Ranked 2026",
-    "summary": "The article evaluates business password managers, emphasizing zero-knowledge architecture, admin provisioning controls, and breach history. It compares vendors on vault encryption, multi-factor authentication, and the ability to revoke access at scale. Security teams should select solutions that prevent vendor read access, provide granular admin rights, and maintain a clean security record.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/best-password-managers-business/",
-    "publishedAt": "2026-12-07T07:21:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "business-password-managers-ranked-2026",
-      "article-b95df557",
-      "b95df557",
-      "business-password-managers-ranked-2026-7afca6"
-    ]
-  },
-  {
-    "slug": "ai-agent-deployment-lacks-security-review-80a2ff9f",
-    "title": "AI Agent Deployment Lacks Security Review",
-    "summary": "A support team enabled an AI agent inside a ticketing platform without a separate security review, letting it summarize cases. Later, an admin added a repository and an employee changed roles while automation fed customer emails, widening the agent’s data access. Security teams should enforce AI integration reviews, apply role-based controls, and monitor automated data flows to reduce exposure.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
-    "publishedAt": "2026-12-07T07:00:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-deployment-lacks-security-review",
-      "article-80a2ff9f",
-      "80a2ff9f",
-      "ai-agent-deployment-lacks-security-review-4189ec"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-freerdp-security-update-5ff0b9f5",
-    "title": "Red Hat Issues Freerdp Security Update",
-    "summary": "Red Hat issued a security update for freerdp on RHEL 9.8 EUS, addressing multiple vulnerabilities identified by CVE references. The update carries an Important impact rating and includes fixes for critical flaws that could allow remote code execution or privilege escalation. Security teams should apply the update immediately to mitigate the identified risks and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109222",
-    "publishedAt": "2026-12-07T06:32:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-freerdp-security-update",
-      "article-5ff0b9f5",
-      "5ff0b9f5",
-      "red-hat-issues-freerdp-security-update-2ee48c"
     ]
   }
 ];

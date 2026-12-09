@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:45:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:45:47 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Grafana Privilege Escalation via Pending Invitations</title>
+      <link>https://secubuzz.com/news/grafana-privilege-escalation-via-pending-invitatio-bc361995</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/grafana-privilege-escalation-via-pending-invitatio-bc361995</guid>
+      <description><![CDATA[Grafana Enterprise and OSS versions before 12.4.17, 13.0.15, 13.1.12, 13.2.8, 13.3.3, and 12.3.11 contain a privilege-escalation flaw via pending organization invitations during user signup. The flaw lets unauthenticated actors gain elevated rights, exposing dashboards and data, and no public exploit is known. Apply the vendor’s patch or disable pending invitations to mitigate the risk.]]></description>
+      <pubDate>Wed, 09 Dec 2026 19:29:58 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Fortra DCS Enables Macro Execution During Attachment Protection</title>
+      <link>https://secubuzz.com/news/fortra-dcs-enables-macro-execution-during-attachme-28887575</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortra-dcs-enables-macro-execution-during-attachme-28887575</guid>
+      <description><![CDATA[Fortra DCS for Windows before 7.1 contains a flaw that allows Office macros to run during attachment password-protection processing. The flaw enables unauthenticated users to execute arbitrary code via crafted attachments, potentially compromising the host, and no public exploit is known. Apply the 7.1 update or disable macro execution in attachment handling to mitigate the risk.]]></description>
+      <pubDate>Wed, 09 Dec 2026 19:24:36 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>MongoDB security advisory (AV26-1245)</title>
+      <link>https://secubuzz.com/news/mongodb-security-advisory-av26-1245-8c229224</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mongodb-security-advisory-av26-1245-8c229224</guid>
+      <description><![CDATA[Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:39:48 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245">Canadian Centre for Cyber Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>WatchGuard security advisory (AV26-1244)</title>
       <link>https://secubuzz.com/news/watchguard-security-advisory-av26-1244-497440c2</link>
@@ -14,6 +41,15 @@
       <description><![CDATA[Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
       <pubDate>Wed, 09 Dec 2026 18:32:23 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244">Canadian Centre for Cyber Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Cloudflare GraphQL API Threat Hunting Guide</title>
+      <link>https://secubuzz.com/news/cloudflare-graphql-api-threat-hunting-guide-5f273400</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-graphql-api-threat-hunting-guide-5f273400</guid>
+      <description><![CDATA[Cloudflare’s GraphQL Analytics API exposes origin-direct traffic, revealing attacks that bypass a Web Application Firewall like NemesIIS. The guide advises closing any direct IP or port access gaps so the WAF forwards all traffic before querying the GraphQL dataset. Security teams should run the sample queries to detect anomalous patterns, validate WAF coverage, and apply firewall rule updates.]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:12:08 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33594">SANS Internet Storm Center</source>
       <category>General</category>
     </item>
     <item>
@@ -206,6 +242,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>NemesIIS CVE-2026-142748 Exploited on IIS Servers</title>
+      <link>https://secubuzz.com/news/nemesiis-cve-2026-142748-exploited-on-iis-servers-af9208e6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-cve-2026-142748-exploited-on-iis-servers-af9208e6</guid>
+      <description><![CDATA[Huntress reports active exploitation of NemesIIS (CVE-2026-142748) on IIS servers running ASP.NET, enabling remote code execution. The flaw allows unauthenticated attackers to run arbitrary code with a CVSS score of 9.8, and public PoC exploits exist. Microsoft released an out-of-band patch; administrators should apply it immediately or disable the vulnerable IIS modules to mitigate the risk.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet">Huntress</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Researchers Trace HasanBroker to Bosnian Individual via Telegram</title>
       <link>https://secubuzz.com/news/researchers-trace-hasanbroker-to-bosnian-individua-416977ad</link>
       <guid isPermaLink="true">https://secubuzz.com/news/researchers-trace-hasanbroker-to-bosnian-individua-416977ad</guid>
@@ -242,6 +287,42 @@
       <category>Ransomware</category>
     </item>
     <item>
+      <title>Caspian Raven Targets Energy, Defense in Caucasus</title>
+      <link>https://secubuzz.com/news/caspian-raven-targets-energy-defense-in-caucasus-ce6874fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/caspian-raven-targets-energy-defense-in-caucasus-ce6874fd</guid>
+      <description><![CDATA[Caspian Raven, a state-sponsored actor, targeted defense and energy firms in Kazakhstan and Uzbekistan via SSH tunnels using PuTTY’s Plink. The campaign leveraged tunneling to exfiltrate data and establish persistence, targeting the region’s critical infrastructure and oil export economy. Security teams should monitor SSH traffic for Plink signatures, enforce strict segmentation, and apply timely patches to vulnerable systems.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:00:31 GMT</pubDate>
+      <source url="https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/">Check Point Research</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Cloudflare Adds Consent-Aware RUM to Zaraz</title>
+      <link>https://secubuzz.com/news/cloudflare-adds-consent-aware-rum-to-zaraz-645f63bb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-adds-consent-aware-rum-to-zaraz-645f63bb</guid>
+      <description><![CDATA[Cloudflare now links its Real User Monitoring to the Zaraz tag manager, collecting performance data only after visitor consent. The feature automatically blocks data collection from the European Economic Area, UK, and Switzerland on free plans, meeting GDPR and ePrivacy rules. Admins can enable consent prompts and configure opt-in settings via the Cloudflare dashboard, preserving compliance while retaining RUM insights.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/consent-aware-rum-zaraz/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Cloudflare Sponsors Freedom House Report</title>
+      <link>https://secubuzz.com/news/cloudflare-sponsors-freedom-house-report-ae963ccc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-sponsors-freedom-house-report-ae963ccc</guid>
+      <description><![CDATA[Cloudflare has announced it will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report starting in 2027. The partnership aims to counter declining global internet freedom and address funding gaps threatening independent monitoring. The sponsorship will support Freedom House’s research, data collection, and advocacy efforts to preserve net neutrality and user rights.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/freedom-on-the-net/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Drupal Webshell Enables Microsoft 365 Phishing Page</title>
+      <link>https://secubuzz.com/news/drupal-webshell-enables-microsoft-365-phishing-pag-fb33f0f2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/drupal-webshell-enables-microsoft-365-phishing-pag-fb33f0f2</guid>
+      <description><![CDATA[An attacker used a Drupal admin login to deploy a malicious module that installed a webshell and hosted a Microsoft 365 phishing page on the site. The page mimics Microsoft 365 login screens, capturing credentials and potentially granting attackers corporate account access. Teams should remove the module, delete the webshell, and enforce strict admin controls to prevent similar attacks.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/drupal-webshell-attack">Huntress</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Australia Post Breach Exposes 5.3 Million Users</title>
       <link>https://secubuzz.com/news/australia-post-breach-exposes-5-3-million-users-ff1d065c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/australia-post-breach-exposes-5-3-million-users-ff1d065c</guid>
@@ -267,6 +348,15 @@
       <pubDate>Wed, 09 Dec 2026 13:45:00 GMT</pubDate>
       <source url="https://therecord.media/japan-cyberattack-political-party">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Siemens, Schneider Issue Year-End Patch Tuesday Advisories</title>
+      <link>https://secubuzz.com/news/siemens-schneider-issue-year-end-patch-tuesday-adv-188f839e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/siemens-schneider-issue-year-end-patch-tuesday-adv-188f839e</guid>
+      <description><![CDATA[Siemens and Schneider Electric released over a dozen advisories during December’s Patch Tuesday, addressing multiple industrial control system vulnerabilities. Some Siemens flaws remain unpatched, highlighting the need for timely updates to maintain operational security. Security teams should apply the latest firmware and software patches, monitor vendor advisories, and verify configuration hardening.]]></description>
+      <pubDate>Wed, 09 Dec 2026 13:39:14 GMT</pubDate>
+      <source url="https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/">SecurityWeek</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Redwire Sends Stolen Health Data Links to Patients</title>
@@ -366,96 +456,6 @@
       <pubDate>Wed, 09 Dec 2026 12:50:53 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/">Help Net Security</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Update for webkit2gtk3 Vulnerability</title>
-      <link>https://secubuzz.com/news/red-hat-issues-update-for-webkit2gtk3-vulnerabilit-db3cd5dd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-update-for-webkit2gtk3-vulnerabilit-db3cd5dd</guid>
-      <description><![CDATA[Red Enterprise Linux 8.4 Advanced Mission Critical Update Support users encounter a vulnerability in webkit2gtk3 that could enable remote code execution. The flaw arises from insufficient bounds checking during HTML rendering, potentially allowing attackers to execute arbitrary code; CVSS base score is available via CVE references. Red Hat advises installing the released patch immediately; no work-arounds are documented.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:50:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111450">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Kernel Update Addresses Important Security Issues</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-addresses-important-security-ec62869b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-addresses-important-security-ec62869b</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 10.0 Extended Update Support, addressing multiple security bugs classified as Important. The advisory references several CVE identifiers, each with a CVSS base score indicating high severity, but no specific CVE IDs are listed in the description. Apply the kernel update promptly to mitigate the identified vulnerabilities and maintain system integrity.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:45:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111445">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Pomeroy Launches AI-Driven Incident Response Platform</title>
-      <link>https://secubuzz.com/news/pomeroy-launches-ai-driven-incident-response-platf-05e102c4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pomeroy-launches-ai-driven-incident-response-platf-05e102c4</guid>
-      <description><![CDATA[Pomeroy Technologies introduced SmartCyber, an AI-native managed security service that embeds agentic AI into enterprise security operations. The platform leverages BanzAI’s adaptive model to autonomously execute approved security tasks, reducing manual intervention and alert fatigue. Organizations can adopt SmartCyber to streamline threat response, but must maintain human oversight for policy compliance.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:43:36 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>gVisor Flaws Chain to Escalate Host Root</title>
-      <link>https://secubuzz.com/news/gvisor-flaws-chain-to-escalate-host-root-af63e918</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gvisor-flaws-chain-to-escalate-host-root-af63e918</guid>
-      <description><![CDATA[Researchers found four gVisor vulnerabilities that let malicious containers escape and run code as host root. The flaws operated in default gVisor settings; the latest patch was released last week, but the chain remains exploitable. Administrators should apply the newest update, disable default sandboxing, and monitor host logs for suspicious activity.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:40:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111337: Moderate: cups security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111337-moderate-cups-security-bug-fix-an-0d3969ab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111337-moderate-cups-security-bug-fix-an-0d3969ab</guid>
-      <description><![CDATA[An update for cups is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:35:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111337">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Kernel Update Fixes Important Security Flaws</title>
-      <link>https://secubuzz.com/news/red-hat-kernel-update-fixes-important-security-fla-92bf0857</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-kernel-update-fixes-important-security-fla-92bf0857</guid>
-      <description><![CDATA[Red Hat issued a kernel update for RHEL 9, addressing security issues rated as Important. The advisory cites multiple CVE references with high CVSS scores, though specific identifiers are not enumerated in the description and mitigate potential exploitation. Install the kernel update immediately to close the vulnerabilities and preserve system stability.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:28:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111239">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Sophos Releases OEM Kernel-Level Monitoring for Linux Appliances</title>
-      <link>https://secubuzz.com/news/sophos-releases-oem-kernel-level-monitoring-for-li-b62f8bf1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sophos-releases-oem-kernel-level-monitoring-for-li-b62f8bf1</guid>
-      <description><![CDATA[Sophos announced that its Appliance Integrity Monitoring (AIM) is now available as an OEM solution for Linux-based appliance manufacturers. AIM provides kernel-level on-device compromise detection, enabling product security teams to identify malicious activity that blends into legitimate system operations. Manufacturers should integrate AIM into their firmware to raise security baselines for network and edge appliances.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:26:26 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat AI 3.6 Introduces Agent Sandboxing and Governance</title>
-      <link>https://secubuzz.com/news/red-hat-ai-3-6-introduces-agent-sandboxing-and-gov-28ee653f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-ai-3-6-introduces-agent-sandboxing-and-gov-28ee653f</guid>
-      <description><![CDATA[Red Hat announced the release of Red Hat AI 3.6 to provide operational security controls for autonomous artificial intelligence agents. The update introduces OpenShell for isolated execution environments, alongside expanded gateway features designed to govern interactions with external models and enterprise business tools.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:17:15 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Advances Enable Automated Cryptanalysis of Encryption Algorithms</title>
-      <link>https://secubuzz.com/news/ai-advances-enable-automated-cryptanalysis-of-encr-a685f744</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-advances-enable-automated-cryptanalysis-of-encr-a685f744</guid>
-      <description><![CDATA[AI systems have achieved fundamental breakthroughs in cryptanalysis by breaking mathematical cryptographic algorithms. The rapid advances in machine learning weaken the core mathematical foundations protecting digital communications, email, and online financial transactions. Cryptographers and security teams must evaluate emerging post-quantum and AI-resistant mathematical schemes to safeguard critical security infrastructure.]]></description>
-      <pubDate>Wed, 09 Dec 2026 12:03:32 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Fixes Windows Update Bug Impacting SQL Server</title>
-      <link>https://secubuzz.com/news/microsoft-fixes-windows-update-bug-impacting-sql-s-f0777d50</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-fixes-windows-update-bug-impacting-sql-s-f0777d50</guid>
-      <description><![CDATA[Microsoft addressed a known performance and stability defect impacting SQL Server deployments following recent Windows operating system updates. The technical flaw stemmed from cumulative updates released since the October 2026 Patch Tuesday, causing severe server degradation and instability. Systems administrators should apply the latest out-of-band updates or patch revisions released by Microsoft to restore SQL Server operational stability.]]></description>
-      <pubDate>Wed, 09 Dec 2026 11:56:28 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/">BleepingComputer</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

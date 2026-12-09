@@ -1,5 +1,356 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-103934",
+    "cveID": "CVE-2026-103934",
+    "slug": "cve-2026-103934",
+    "vendor": "npm",
+    "product": "@enclave-vm/core",
+    "name": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 10,
+    "severity": "Critical",
+    "cwe": "CWE-693",
+    "ransomware": false,
+    "description": "Two weaknesses in the code: 1. Object property access is not sanitized properly (see c and F variable declarations) 2. Proxy access is limited by depth of 10, which can be bypassed by accessing Function.prototype.bind many times.",
+    "requiredAction": "Upgrade @enclave-vm/core to version 2.15.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103934"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102287",
+    "cveID": "CVE-2026-102287",
+    "slug": "cve-2026-102287",
+    "vendor": "Rust (Cargo)",
+    "product": "apollo-router",
+    "name": "Apollo Router: Stack overflow (DoS) in query planner via duplicate `@defer` labels",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "This is a denial-of-service vulnerability. It does not permit unauthorized access to data, does not allow modification of data, and does not permit code execution. When an operation contains two nested @defer inline fragments sharing an identical label value, the query planner enters unbounded recursion, resulting in a stack overflow and abnormal termination of the affected process.",
+    "requiredAction": "Upgrade apollo-router to version 2.16.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gr6h-4wpf-xp52"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102287"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102285",
+    "cveID": "CVE-2026-102285",
+    "slug": "cve-2026-102285",
+    "vendor": "Rust (Cargo)",
+    "product": "apollo-router",
+    "name": "Apollo Router Demand Control Vulnerable to Cost-Limit Bypass via Negative and Oversized List Sizes",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-1284",
+    "ransomware": false,
+    "description": "A vulnerability in Apollo Router allowed certain operations to bypass configured demand control cost limits. A client-supplied @listSize slicing argument provided as a negative value — and, separately, a configured list size exceeding the signed 32-bit integer range — could drive an operation's estimated cost negative, letting operations that should exceed a configured maximum cost pass...",
+    "requiredAction": "Upgrade apollo-router to version 2.16.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m5q4-q9rr-m3vr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102285"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102286",
+    "cveID": "CVE-2026-102286",
+    "slug": "cve-2026-102286",
+    "vendor": "Rust (Cargo)",
+    "product": "apollo-router",
+    "name": "Apollo Router leaks composed schema SDL in input-object variable validation errors",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-209",
+    "ransomware": false,
+    "description": "An unauthenticated client able to send GraphQL operations can extract internal supergraph details — subgraph names and composition/@tag metadata for any input-object type it can name — without introspection access.",
+    "requiredAction": "Upgrade apollo-router to version 2.16.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8j6q-96xg-96rr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102286"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102283",
+    "cveID": "CVE-2026-102283",
+    "slug": "cve-2026-102283",
+    "vendor": "Rust (Cargo)",
+    "product": "apollo-router",
+    "name": "Apollo Router information disclosure via improper validation of GraphQL values in supergraph schemas",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "Improper input validation that can result in information disclosure. Apollo Router validates a supergraph schema's structure when loading it, but not that the GraphQL values within it (such as default values) are valid for that schema.",
+    "requiredAction": "Upgrade apollo-router to version 2.16.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6p7q-4gq4-4vf7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102283"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-102284",
+    "cveID": "CVE-2026-102284",
+    "slug": "cve-2026-102284",
+    "vendor": "Rust (Cargo)",
+    "product": "apollo-router",
+    "name": "Apollo Router forwards @inaccessible input-object fields and enum values supplied through GraphQL variables",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "Apollo Router validates GraphQL variable values during coercion against the internal supergraph schema rather than the client-facing API schema. The API schema is the supergraph schema with @inaccessible elements removed, and is the schema operation documents are validated against.",
+    "requiredAction": "Upgrade apollo-router to version 2.16.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-69r6-7hv4-h9f2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102284"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85283",
+    "cveID": "CVE-2026-85283",
+    "slug": "cve-2026-85283",
+    "vendor": "npm",
+    "product": "enclave-vm",
+    "name": "Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map()",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 10,
+    "severity": "Critical",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "sanitizeValue, in its array branch, calls .map() with a host callback on an untrusted return value -> the attacker Proxy's map trap reads the host callback's .constructor (host Function) to generate code, achieving RCE.",
+    "requiredAction": "Upgrade enclave-vm to version 2.15.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6mpw-63xj-mghh"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85282",
+    "cveID": "CVE-2026-85282",
+    "slug": "cve-2026-85282",
+    "vendor": "npm",
+    "product": "enclave-vm",
+    "name": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 10,
+    "severity": "Critical",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "createSecureProxy recursively re-wraps values that leak through get (property-access results), but does nothing for apply (function-call results). The handler has no apply trap at all, so calling a wrapped function falls through to the default [[Call]], and the call's return value leaks out unwrapped.",
+    "requiredAction": "Upgrade enclave-vm to version 2.15.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-grmc-r8vw-226r"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85282"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-77479",
+    "cveID": "CVE-2026-77479",
+    "slug": "cve-2026-77479",
+    "vendor": "Pip",
+    "product": "fittrackee",
+    "name": "FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "FitTrackee lets a workout owner set independent visibility for the route map (map_visibility) and the performance charts (analysis_visibility), and is explicitly designed to allow the map to be stricter than the analysis (e.g. \"share my charts publicly, but keep my route private\" — the standard way to hide a home address).",
+    "requiredAction": "Upgrade fittrackee to version 1.3.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ccv3-xq4j-5gw7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77479"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-77419",
+    "cveID": "CVE-2026-77419",
+    "slug": "cve-2026-77419",
+    "vendor": "Pip",
+    "product": "django-email-learning",
+    "name": "django-email-learning: IDOR in CourseView allows any authenticated org member to view another organization's course",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-639",
+    "ransomware": false,
+    "description": "CourseView (django_email_learning/platform/views/courses.py) exposes course details at courses/<int:course_id>/ with no organization_id segment in the URL.",
+    "requiredAction": "Upgrade django-email-learning to version 1.17.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6w35-hmhh-pv63"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77419"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-73859",
+    "cveID": "CVE-2026-73859",
+    "slug": "cve-2026-73859",
+    "vendor": "Go",
+    "product": "httpsign · yaronf",
+    "name": "httpsign: Remote unauthenticated panic in VerifyRequest/VerifyResponse via crafted Signature-Input component parameters",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "httpsign parses the client-supplied Signature-Input header as an RFC 8941 inner list and later iterates the attacker's component list to build the signature base. Several field accessors (associatedRequest, structuredField, binarySequence, trailer, optional) perform unchecked v.(bool) type assertions on component parameters.",
+    "requiredAction": "Upgrade httpsign · yaronf to version 0.5.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6wwm-chj6-h3p2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73859"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2024-35233",
+    "cveID": "CVE-2024-35233",
+    "slug": "cve-2024-35233",
+    "vendor": "Java (Maven)",
+    "product": "org.geoserver:gs-restconfig",
+    "name": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "An administrator could use the REST API to create an ImageMosaic coverage store whose location is any directory the GeoServer process can write to, and then upload a file with an arbitrary name and content to that store. Uploading a JSP file into a web application directory of the servlet container, for example the Tomcat webapps/ROOT folder, allowed it to run as code.",
+    "requiredAction": "Upgrade org.geoserver:gs-restconfig to version 2.27.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hw87-7mx2-47cw"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-35233"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-80092",
+    "cveID": "CVE-2026-80092",
+    "slug": "cve-2026-80092",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.Identity.Web",
+    "name": "Microsoft.Identity.Web mishandles identity context handling for web applications",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-302",
+    "ransomware": false,
+    "description": "This update improves user-context isolation for ASP.NET Core and OWIN web applications that use Microsoft.Identity.Web for interactive sign-in and delegated calls to downstream APIs. Applications using the affected sign-in and downstream API flow should upgrade.",
+    "requiredAction": "Upgrade Microsoft.Identity.Web to version 3.16.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-699m-v2jh-245p"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80092"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-vwcw-r26r-22cc",
     "cveID": "GHSA-vwcw-r26r-22cc",
     "slug": "ghsa-vwcw-r26r-22cc",
@@ -914,337 +1265,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-qmqf-6vxq-c7f4",
-    "cveID": "GHSA-qmqf-6vxq-c7f4",
-    "slug": "ghsa-qmqf-6vxq-c7f4",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-601",
-    "ransomware": false,
-    "description": "The SAML assertion consumer service (ACS) endpoint uses the attacker-supplied RelayState value as an HTTP redirect target without any validation, on both the success and the error path. The error path is reachable without a valid SAML assertion, so an unauthenticated attacker can turn POST /auth/login/<provider>/acs into an open redirect to an arbitrary external domain.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-108391",
-    "cveID": "CVE-2026-108391",
-    "slug": "cve-2026-108391",
-    "vendor": "npm",
-    "product": "@mobilenext/mobile-mcp",
-    "name": "Mobile Next: HTTP server mode is reachable from the network without authentication",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "When mobile-mcp was started in SSE mode (--port), the Express server bound to all network interfaces (0.0.0.0) with no authentication or access controls. Any machine on the same network could connect and invoke every MCP tool, including installing apps, taking screenshots, typing arbitrary text and opening URLs on any attached mobile device.",
-    "requiredAction": "Upgrade @mobilenext/mobile-mcp to version 0.0.51 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108391"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-xhgj-x4mj-6c93",
-    "cveID": "GHSA-xhgj-x4mj-6c93",
-    "slug": "ghsa-xhgj-x4mj-6c93",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "The URL import feature validates the target IP against a deny list before fetching. The DNS-rebinding vector (CVE-2023-26492) is mitigated because the actual connected socket IP is re-checked. However the default deny list only contains 0.0.0.0 and 169.254.169.254, so RFC1918, CGNAT and IPv6 ranges are reachable out of the box, there is no allowlist, and no redirect limit is configured.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xhgj-x4mj-6c93"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-f42p-ffpq-jh5c",
-    "cveID": "GHSA-f42p-ffpq-jh5c",
-    "slug": "ghsa-f42p-ffpq-jh5c",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-601",
-    "ransomware": false,
-    "description": "The central login redirect validator only rejects targets starting with //. Targets using a backslash (/\\evil.example, \\/evil.example) are neither parseable as a URL nor start with //, so they are accepted as relative. Browsers normalize backslashes to slashes for special schemes, turning such a Location into a protocol-relative authority, i.e. an open redirect.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.11 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f42p-ffpq-jh5c"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-qvr7-q37g-v896",
-    "cveID": "GHSA-qvr7-q37g-v896",
-    "slug": "ghsa-qvr7-q37g-v896",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus Has a Missing Cross-Origin Opener Policy",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 8.7,
-    "severity": "High",
-    "cwe": "CWE-346",
-    "ransomware": false,
-    "description": "Directus's Single Sign-On (SSO) login pages lacked a Cross-Origin-Opener-Policy (COOP) HTTP response header. Without this header, a malicious cross-origin window that opens the Directus login page retains the ability to access and manipulate the window object of that page.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.11 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qvr7-q37g-v896"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145478",
-    "cveID": "CVE-2026-145478",
-    "slug": "cve-2026-145478",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-352",
-    "ransomware": false,
-    "description": "The OpenID login handler forwards every request query parameter (except prompt and redirect) into the authorization URL, and merges them after the security parameters. An attacker-supplied redirect_uri therefore overrides the server-set one. Depending on the identity provider's redirect-URI validation, this can lead to authorization code theft and account takeover.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.10 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qchf-7rv9-8wmm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145478"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-2mh4-2jfx-3h7r",
-    "cveID": "GHSA-2mh4-2jfx-3h7r",
-    "slug": "ghsa-2mh4-2jfx-3h7r",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-524",
-    "ransomware": false,
-    "description": "The response cache key is derived only from version, user, path and query. Share-token requests leave user as null, so anonymous requests, share-session requests and all public-role requests collapse onto the same cache key. With caching enabled, a response generated for one context can be served to another, disclosing data across trust boundaries.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.5.9 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2mh4-2jfx-3h7r"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-97379",
-    "cveID": "CVE-2026-97379",
-    "slug": "cve-2026-97379",
-    "vendor": "RubyGems",
-    "product": "dragonfly",
-    "name": "Dragonfly: Content-Disposition CRLF Header Injection",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 6,
-    "severity": "Medium",
-    "cwe": "CWE-113",
-    "ransomware": false,
-    "description": "Malicious users could potentially upload files with filenames containing \\r\\n characters. If Dragonfly happens to be running in a server that is not checking/sanitizing headers for CRLF characters then it could be used to inject new headers, given that responses from Dragonfly include the header Content-Disposition: filename=\"FILENAME\".",
-    "requiredAction": "Upgrade dragonfly to version 1.4.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-m823-94r5-rmmj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97379"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-84991",
-    "cveID": "CVE-2026-84991",
-    "slug": "cve-2026-84991",
-    "vendor": "npm",
-    "product": "whatsapp-api-js",
-    "name": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "The whatsapp-api-js library's built-in node:http and vercel webhook middlewares buffer the entire HTTP POST body into server memory before verifying the WhatsApp x-hub-signature-256 signature. An unauthenticated remote attacker can POST an arbitrarily large body to the webhook endpoint, exhausting the server process's memory and causing a denial of service.",
-    "requiredAction": "Upgrade whatsapp-api-js to version 6.2.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-647v-fx48-f595"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84991"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85281",
-    "cveID": "CVE-2026-85281",
-    "slug": "cve-2026-85281",
-    "vendor": "npm",
-    "product": "express-restify-mongoose",
-    "name": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-943",
-    "ransomware": false,
-    "description": "express-restify-mongoose accepts arbitrary MongoDB query operators from HTTP query parameters without sanitization. An unauthenticated remote attacker can inject $where (or $function/$accumulator in aggregate contexts) to execute server-side JavaScript on the MongoDB instance, enabling denial of service via sleep(), boolean-based data exfiltration of any field value, and authentication bypass.",
-    "requiredAction": "Upgrade express-restify-mongoose to version 9.0.13 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85281"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-81492",
-    "cveID": "CVE-2026-81492",
-    "slug": "cve-2026-81492",
-    "vendor": "Go",
-    "product": "phonenumbers · nyaruka",
-    "name": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "GetNationalSignificantNumber() allocates a byte slice whose length is taken directly from the number_of_leading_zeros field of the PhoneNumber protobuf message, with no upper bound. This function is called transitively by Format, FormatByPattern, IsValidNumber, GetNumberType, GetRegionCodeForNumber, IsPossibleNumber, GetTimezonesForNumber and others.",
-    "requiredAction": "Upgrade phonenumbers · nyaruka to version 1.8.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81492"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-81193",
-    "cveID": "CVE-2026-81193",
-    "slug": "cve-2026-81193",
-    "vendor": "Go",
-    "product": "phonenumbers · nyaruka",
-    "name": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-248",
-    "ransomware": false,
-    "description": "phonenumbers.Parse() panics with slice bounds out of range when given an RFC3966-style string in which the literal tel: appears after the ;phone-context= parameter.",
-    "requiredAction": "Upgrade phonenumbers · nyaruka to version 1.8.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-374v-j3m9-frpm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81193"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77284",
-    "cveID": "CVE-2026-77284",
-    "slug": "cve-2026-77284",
-    "vendor": "Pip",
-    "product": "morgan",
-    "name": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "Morgan's mirror command trusts the filename and url fields returned by a package index without validation. A malicious or compromised index — or a network attacker able to tamper with index responses — can supply a filename containing path separators or .., or a non-HTTP download URL, causing Morgan to write attacker-controlled content to arbitrary locations outside the index directory.",
-    "requiredAction": "Upgrade morgan to version 0.15.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77284"
       }
     ],
     "source": "GITHUB"
