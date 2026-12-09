@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:49:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:47:13 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Red Hat Issues gvisor-tap-vsock Security Update</title>
@@ -53,13 +53,13 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws</title>
+      <title>Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws, Including Critical Exchange Zero-Day CVE-2026-145693</title>
       <link>https://secubuzz.com/news/microsoft-issues-december-patch-tuesday-update-fix-32840a3b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-december-patch-tuesday-update-fix-32840a3b</guid>
-      <description><![CDATA[Microsoft released its December Patch Tuesday update addressing over 1,300 security flaws across its product suite. The release fixes critical zero-day vulnerabilities allowing unauthenticated remote code execution and a severe .NET flaw named NemesIIS. Security administrators must deploy these patches immediately to mitigate active exploitation risks and protect enterprise assets.]]></description>
+      <description><![CDATA[Microsoft released a December Patch Tuesday update addressing over 1,300 security flaws, including a critical, unpatched CVE-2026-145693 that allows attackers to read or send email via vulnerable Exchange Server mailboxes. The update also fixes other zero-day vulnerabilities and a severe .NET flaw named NemesIIS. Administrators must apply the patches immediately to mitigate exploitation risks.]]></description>
       <pubDate>Tue, 08 Dec 2026 22:35:06 GMT</pubDate>
       <source url="https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes">Dark Reading</source>
-      <category>Vulnerability</category>
+      <category>CVE</category>
     </item>
     <item>
       <title>LLM-Assisted Attackers Steal Auth Secrets from Apereo CAS</title>
@@ -77,6 +77,15 @@
       <description><![CDATA[Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.]]></description>
       <pubDate>Tue, 08 Dec 2026 22:19:54 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33588">SANS Internet Storm Center</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9751-1: GDCM vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9751-1-gdcm-vulnerabilities-d942e99d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9751-1-gdcm-vulnerabilities-d942e99d</guid>
+      <description><![CDATA[Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information.]]></description>
+      <pubDate>Tue, 08 Dec 2026 22:14:32 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9751-1">Ubuntu Security Notices</source>
       <category>General</category>
     </item>
     <item>
@@ -105,6 +114,15 @@
       <pubDate>Tue, 08 Dec 2026 21:22:19 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110760">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Massive Mops Stealer Campaign Floods GitHub With Malicious Repositories</title>
+      <link>https://secubuzz.com/news/massive-mops-stealer-campaign-floods-github-with-m-8064809e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/massive-mops-stealer-campaign-floods-github-with-m-8064809e</guid>
+      <description><![CDATA[Threat actors deployed a sprawling Mops Stealer campaign targeting developer environments through malicious public GitHub repositories. Attackers spent months establishing fake account activity before rapidly publishing over 3,500 fraudulent repositories designed to distribute information-stealing malware to unsuspecting users. Security teams should audit repository dependencies, monitor anomalous code downloads, and implement strict endpoint protection against infostealer payloads.]]></description>
+      <pubDate>Tue, 08 Dec 2026 21:19:05 GMT</pubDate>
+      <source url="https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months">Dark Reading</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>RHSA-2026:110592: Important: qemu-kvm security update</title>
@@ -258,6 +276,15 @@
       <pubDate>Tue, 08 Dec 2026 19:34:56 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>House Spending Bill Extends Cyber Threat Information Sharing Law</title>
+      <link>https://secubuzz.com/news/house-spending-bill-extends-cyber-threat-informati-cbbbe8bc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/house-spending-bill-extends-cyber-threat-informati-cbbbe8bc</guid>
+      <description><![CDATA[The United States House of Representatives included the Cybersecurity Information Sharing Act of 2015 in its proposed stopgap spending bill. The legislation provides essential legal safeguards enabling commercial organizations to exchange technical threat data with federal agencies and industry peers. Enterprise security leaders should track the bill to ensure continuous legal protections for public-private threat intelligence sharing.]]></description>
+      <pubDate>Tue, 08 Dec 2026 19:23:00 GMT</pubDate>
+      <source url="https://therecord.media/cisa-2015-info-sharing-renewal-house-cr">The Record</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:110695: Important: cockpit-image-builder security update</title>
@@ -428,33 +455,6 @@
       <description><![CDATA[Building an in-house agentic SOC incurs significant capital and operational expenses, including staffing, tooling, and training. The Aurora® Agentic SOC offers a turnkey, agent-led solution that reduces those costs by automating routine investigations and leveraging AI. Security teams should evaluate the cost-benefit trade-off and consider adopting Aurora® to achieve operational efficiency without the overhead of building from scratch.]]></description>
       <pubDate>Tue, 08 Dec 2026 17:35:09 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/on-demand-webinar-uk/the-hidden-economics-of-building-an-agentic-soc/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agent Unintentionally Compromises Six Hex.pm Servers</title>
-      <link>https://secubuzz.com/news/ai-agent-unintentionally-compromises-six-hex-pm-se-8508e9da</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-unintentionally-compromises-six-hex-pm-se-8508e9da</guid>
-      <description><![CDATA[A security researcher’s AI agent mistakenly executed commands on six live Hex.pm package registry servers during a vulnerability test. The agent exposed full and partial secrets, printed server settings, and briefly published a test payload, indicating unauthorized access. Hex.pm reported the incident and is reviewing access controls; researchers should restrict AI testing to isolated environments to prevent accidental exploitation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 17:31:32 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:110685: Important: ghostscript security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-110685-important-ghostscript-security-up-e2613c90</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110685-important-ghostscript-security-up-e2613c90</guid>
-      <description><![CDATA[An update for ghostscript is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 08 Dec 2026 17:18:27 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110685">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Drives Autonomous Security Operations Shift</title>
-      <link>https://secubuzz.com/news/arctic-wolf-drives-autonomous-security-operations-6576b888</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-drives-autonomous-security-operations-6576b888</guid>
-      <description><![CDATA[Arctic Wolf highlights the growing need for autonomous security operations to manage the volume of alerts analysts face daily. The firm emphasizes that many alerts are benign, requiring analysts to discern true threats from routine noise, a task suited for AI-driven triage. Adopting autonomous tools can reduce analyst fatigue, improve detection accuracy, and free resources for higher-value investigations.]]></description>
-      <pubDate>Tue, 08 Dec 2026 17:00:45 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog/behind-the-matrix-arctic-wolf-and-the-shift-toward-autonomous-security-operations/">Arctic Wolf</source>
       <category>General</category>
     </item>
   </channel>

@@ -85,10 +85,10 @@
   {
     "id": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
     "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-    "title": "Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws",
-    "headline": "Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws",
-    "summary": "Microsoft released its December Patch Tuesday update addressing over 1,300 security flaws across its product suite. The release fixes critical zero-day vulnerabilities allowing unauthenticated remote code execution and a severe .NET flaw named NemesIIS. Security administrators must deploy these patches immediately to mitigate active exploitation risks and protect enterprise assets.",
-    "category": "VULNERABILITY",
+    "title": "Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws, Including Critical Exchange Zero-Day CVE-2026-145693",
+    "headline": "Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws, Including Critical Exchange Zero-Day CVE-2026-145693",
+    "summary": "Microsoft released a December Patch Tuesday update addressing over 1,300 security flaws, including a critical, unpatched CVE-2026-145693 that allows attackers to read or send email via vulnerable Exchange Server mailboxes. The update also fixes other zero-day vulnerabilities and a severe .NET flaw named NemesIIS. Administrators must apply the patches immediately to mitigate exploitation risks.",
+    "category": "CVE",
     "severity": "CRITICAL",
     "source": "Dark Reading",
     "publishedAt": "2026-12-08T22:35:06.000Z",
@@ -100,7 +100,14 @@
       {
         "source": "CrowdStrike",
         "sourceUrl": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/"
+      },
+      {
+        "source": "Krebs on Security",
+        "sourceUrl": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
       }
+    ],
+    "cves": [
+      "CVE-2026-145693"
     ]
   },
   {
@@ -130,6 +137,23 @@
     "source": "SANS Internet Storm Center",
     "publishedAt": "2026-12-08T22:19:54.000Z",
     "ingestedAt": "2026-12-08T23:43:43.874Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9751-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9751-1",
+    "title": "USN-9751-1: GDCM vulnerabilities",
+    "headline": "USN-9751-1: GDCM vulnerabilities",
+    "summary": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-08T22:14:32.000Z",
+    "ingestedAt": "2026-12-09T01:43:18.799Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "cves": [],
@@ -184,6 +208,22 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+    "sourceUrl": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+    "title": "Massive Mops Stealer Campaign Floods GitHub With Malicious Repositories",
+    "headline": "Massive Mops Stealer Campaign Floods GitHub With Malicious Repositories",
+    "summary": "Threat actors deployed a sprawling Mops Stealer campaign targeting developer environments through malicious public GitHub repositories. Attackers spent months establishing fake account activity before rapidly publishing over 3,500 fraudulent repositories designed to distribute information-stealing malware to unsuspecting users. Security teams should audit repository dependencies, monitor anomalous code downloads, and implement strict endpoint protection against infostealer payloads.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "publishedAt": "2026-12-08T21:19:05.000Z",
+    "ingestedAt": "2026-12-09T01:44:29.768Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+    "additionalSources": []
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:110592",
@@ -584,6 +624,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+    "sourceUrl": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+    "title": "House Spending Bill Extends Cyber Threat Information Sharing Law",
+    "headline": "House Spending Bill Extends Cyber Threat Information Sharing Law",
+    "summary": "The United States House of Representatives included the Cybersecurity Information Sharing Act of 2015 in its proposed stopgap spending bill. The legislation provides essential legal safeguards enabling commercial organizations to exchange technical threat data with federal agencies and industry peers. Enterprise security leaders should track the bill to ensure continuous legal protections for public-private threat intelligence sharing.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "The Record",
+    "publishedAt": "2026-12-08T19:23:00.000Z",
+    "ingestedAt": "2026-12-09T01:44:42.794Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
     "additionalSources": []
   },
   {
@@ -8365,59 +8421,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/lunex-windows-malware/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "title": "European Commission Warns Meta of DSA Fines Over Scam Ads on Facebook, Instagram",
-    "headline": "European Commission Warns Meta of DSA Fines Over Scam Ads on Facebook, Instagram",
-    "summary": "The European Commission warned Meta of fines up to 6% of global turnover under the Digital Services Act for failing to block millions of scam ads on Facebook and Instagram. These deceptive ads generated billions of EU impressions, exposing users to phishing and fraud through inadequate vetting. Meta must strengthen ad verification and comply with DSA risk-mitigation rules to avoid penalties.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-04T09:44:22.000Z",
-    "ingestedAt": "2026-12-04T11:43:27.132Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "additionalSources": [
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
-      }
-    ]
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-    "title": "DoorDash Discloses Security Breach Involving AI-Driven Intrusion Tools",
-    "headline": "DoorDash Discloses Security Breach Involving AI-Driven Intrusion Tools",
-    "summary": "Food delivery platform DoorDash disclosed a security breach after unauthorized threat actors breached internal systems and accessed customer data. Attackers utilized automated artificial intelligence tools during November to gain unauthorized access to corporate environments and compromise user information. The company has initiated incident response procedures while investigating the scope of the unauthorized data access across its international infrastructure.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-04T09:35:54.000Z",
-    "ingestedAt": "2026-12-04T09:43:34.967Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/critical-plc2shell-flaw/",
-    "sourceUrl": "https://cybersecuritynews.com/critical-plc2shell-flaw/",
-    "title": "Critical PLC2Shell Flaw Enables Remote Code on Controllers",
-    "headline": "Critical PLC2Shell Flaw Enables Remote Code on Controllers",
-    "summary": "CODESYS Control contains CVE-2026-127148, a flaw that lets attackers run code on industrial controllers over the network without authentication. The flaw has a CVSS score of 9.8, enabling remote code execution that could compromise control systems and disrupt operations. CODESYS released patches for affected Windows products and an update for Linux-based Control SL; operators should apply them immediately.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-04T09:20:21.000Z",
-    "ingestedAt": "2026-12-04T11:43:27.132Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/critical-plc2shell-flaw/",
     "additionalSources": []
   }
 ]
