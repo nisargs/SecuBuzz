@@ -63,7 +63,7 @@ export function Home() {
                 </span>
                 <span className="font-semibold">What's New in v1.2.0</span>
                 <span className="text-subtle">·</span>
-                <span className="text-ink transition-colors group-hover:text-accent">Weekly Threat Intelligence Digest</span>
+                <span className="text-ink transition-colors group-hover:text-accent">Android Home Screen Widget</span>
                 <ArrowRightIcon className="h-3 w-3 text-subtle transition-transform duration-150 ease-out group-hover:translate-x-0.5 group-hover:text-accent" aria-hidden="true" />
               </button>
             </div>
