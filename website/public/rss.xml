@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:57:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:49:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Red Hat Issues gvisor-tap-vsock Security Update</title>
@@ -42,6 +42,15 @@
       <pubDate>Tue, 08 Dec 2026 23:12:59 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110844">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Google Releases ChromeOS Beta Update 16905.10.0</title>
+      <link>https://secubuzz.com/news/google-releases-chromeos-beta-update-16905-10-0-6e1d5019</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/google-releases-chromeos-beta-update-16905-10-0-6e1d5019</guid>
+      <description><![CDATA[Google has released a ChromeOS beta channel update to version 16905.10.0 with browser version 160.0.8195.17 for most devices. The release includes unspecified improvements and bug fixes without detailing security vulnerabilities. Beta users receive the update automatically; administrators should monitor stability closely and report issues via official channels.]]></description>
+      <pubDate>Tue, 08 Dec 2026 23:11:28 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01000898261.html">Google Chrome Releases</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:110841: Important: gvisor-tap-vsock security update</title>
@@ -95,6 +104,15 @@
       <description><![CDATA[Microsoft released its December 2026 Patch Tuesday, addressing 1330 vulnerabilities across multiple products, including 108 rated critical. Two vulnerabilities were confirmed exploited in the wild, indicating active exploitation of at least one critical flaw. Microsoft has issued patches for all affected products; security teams should apply updates immediately to mitigate risk.]]></description>
       <pubDate>Tue, 08 Dec 2026 21:47:53 GMT</pubDate>
       <source url="https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/">Cisco Talos</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>MCP Servers Harbor 100+ Vulnerabilities Threatening AI Systems</title>
+      <link>https://secubuzz.com/news/mcp-servers-harbor-100-vulnerabilities-threatening-2651cc59</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mcp-servers-harbor-100-vulnerabilities-threatening-2651cc59</guid>
+      <description><![CDATA[Researchers discovered over 100 vulnerabilities in widely deployed MCP servers, exposing AI systems and corporate networks to manipulation. The flaws stem from insecure configuration handling and insufficient input validation, allowing attackers to inject malicious commands or alter model outputs. No vendor patch is currently available; organizations should disable unused MCP services, apply least-privilege controls, and monitor for anomalous AI behavior.]]></description>
+      <pubDate>Tue, 08 Dec 2026 21:38:32 GMT</pubDate>
+      <source url="https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem">Dark Reading</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -170,6 +188,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>EDK II Heap Overflows Expose TPM 2.0 Boot Vulnerabilities</title>
+      <link>https://secubuzz.com/news/edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab-076d583e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab-076d583e</guid>
+      <description><![CDATA[EDK II fails to validate GPT partition tables during measured boot with TPM 2.0, creating heap-based buffer overflows that could allow denial of service or code execution. The same flaw miscalculates measurement event sizes for certain PE images, enabling similar overflows and privilege escalation. Ubuntu 20.04 LTS users should install USN-6638-1, which patches CVE-2022-36763 and CVE-2022-36764, to mitigate the risk.]]></description>
+      <pubDate>Tue, 08 Dec 2026 20:37:23 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9738-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>USN-9737-1: Drupal vulnerabilities</title>
       <link>https://secubuzz.com/news/usn-9737-1-drupal-vulnerabilities-85786c2e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/usn-9737-1-drupal-vulnerabilities-85786c2e</guid>
@@ -188,6 +215,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Docker Vulnerabilities Enable Container Escalation and Spoofing</title>
+      <link>https://secubuzz.com/news/docker-vulnerabilities-enable-container-escalation-5cf064fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/docker-vulnerabilities-enable-container-escalation-5cf064fd</guid>
+      <description><![CDATA[Docker allowed containers to send IPv6 router advertisements, enabling a CAP_NET_RAW container to spoof external hosts or cause denial of service. Improper handling of the --userns-remap option let a remapped root user elevate to real root, and malformed image manifests could crash Docker. Ubuntu 16.04 LTS users should install USN-9736-1, patching CVE-2020-13401, CVE-2021-21284, and manifest flaws, to secure Docker.]]></description>
+      <pubDate>Tue, 08 Dec 2026 20:24:05 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9736-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>USN-9749-1: Suricata vulnerabilities</title>
       <link>https://secubuzz.com/news/usn-9749-1-suricata-vulnerabilities-b2dfc02e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/usn-9749-1-suricata-vulnerabilities-b2dfc02e</guid>
@@ -203,6 +239,15 @@
       <description><![CDATA[After this update, only local users can use the proxy65 component by default, unless the proxy65_open_access or proxy65_acl option is set. (CVE-2021-32917) Travis Burtrum discovered that the default settings of Prosody did not sufficiently limit the resources used by remote connections. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2021-32919) Kim Alvefur discovered that Prosody did not limit TLS renegotiation requests.]]></description>
       <pubDate>Tue, 08 Dec 2026 20:09:00 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9744-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome 159 Adds 273 Security Fixes, Including ANGLE Overflow</title>
+      <link>https://secubuzz.com/news/chrome-159-adds-273-security-fixes-including-angle-60e7c1a9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-159-adds-273-security-fixes-including-angle-60e7c1a9</guid>
+      <description><![CDATA[Google Chrome 159 is promoted to the stable channel, delivering 273 security fixes across Windows, Mac, and Linux platforms. Among the updates, CVE-2026-147933, a buffer overflow in the ANGLE graphics layer, is addressed, preventing potential remote code execution. Users should update to Chrome 159.0.8154.58 or later to apply the patches and maintain system integrity.]]></description>
+      <pubDate>Tue, 08 Dec 2026 20:08:25 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html">Google Chrome Releases</source>
       <category>CVE</category>
     </item>
     <item>
@@ -411,51 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 18:18:37 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110688">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Anthropic Prohibits Claude Assistance Developing Cryptography Attacks</title>
-      <link>https://secubuzz.com/news/anthropic-prohibits-claude-assistance-developing-c-2f00736d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-prohibits-claude-assistance-developing-c-2f00736d</guid>
-      <description><![CDATA[Anthropic expanded Claude AI safeguards on December 8 to stop users developing new or improved attacks on widely used cryptography. The protections cover encryption securing online banking and email, and the Usage Policy now prohibits using Claude to solve underlying mathematical problems. Organizations should enforce this restriction in Claude acceptable-use policies and block requests seeking cryptographic attack development assistance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:08:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/claude-cryptography-safeguards/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Australia Post Breach Exposes Employee Salary Data</title>
-      <link>https://secubuzz.com/news/australia-post-breach-exposes-employee-salary-data-9d05dc37</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/australia-post-breach-exposes-employee-salary-data-9d05dc37</guid>
-      <description><![CDATA[Australia Post experienced a breach exposing salary and retirement fund data for 5 million employees. The leak of compensation details could facilitate identity theft or targeted phishing, underscoring weak employee data safeguards. Organizations should conduct a comprehensive audit of employee data practices, tighten access controls, and notify affected staff in line with legal obligations.]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:08:00 GMT</pubDate>
-      <source url="https://therecord.media/australia-post-hacked-employee-customer-data-breached">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>USN-9728-1: D-Bus vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9728-1-d-bus-vulnerabilities-6422fb8f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9728-1-d-bus-vulnerabilities-6422fb8f</guid>
-      <description><![CDATA[When a privileged monitoring client was attached, a local attacker could possibly use this issue to cause dbus-daemon to crash, resulting in a denial of service. (CVE-2026-120749) It was discovered that D-Bus incorrectly handled authentication for nonce-tcp transport connections. A local attacker could possibly use this issue to forge replies and perform privilege escalation. (CVE-2026-143951) It was discovered that D-Bus incorrectly validated reply messages.]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:03:40 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9728-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Ghostscript Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-ghostscript-security-update-2ec226c0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-ghostscript-security-update-2ec226c0</guid>
-      <description><![CDATA[Red Hat released a Ghostscript update for Enterprise Linux 9.4, addressing a flaw that could allow arbitrary code execution. The advisory labels the issue as Important and provides CVE links where each vulnerability’s CVSS base score is listed. Apply the Ghostscript patch immediately and review the CVE references for detailed remediation guidance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 17:50:23 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110681">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Costs of Building an Agentic SOC Revealed</title>
-      <link>https://secubuzz.com/news/costs-of-building-an-agentic-soc-revealed-48f782a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/costs-of-building-an-agentic-soc-revealed-48f782a9</guid>
-      <description><![CDATA[Building an in-house agentic SOC incurs significant capital and operational expenses, including staffing, tooling, and training. The Aurora® Agentic SOC offers a turnkey, agent-led solution that reduces those costs by automating routine investigations and leveraging AI. Security teams should evaluate the cost-benefit trade-off and consider adopting Aurora® to achieve operational efficiency without the overhead of building from scratch.]]></description>
-      <pubDate>Tue, 08 Dec 2026 17:35:09 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/on-demand-webinar-uk/the-hidden-economics-of-building-an-agentic-soc/">Arctic Wolf</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

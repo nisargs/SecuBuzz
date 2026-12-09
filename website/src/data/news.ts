@@ -86,6 +86,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "google-releases-chromeos-beta-update-16905-10-0-6e1d5019",
+    "title": "Google Releases ChromeOS Beta Update 16905.10.0",
+    "summary": "Google has released a ChromeOS beta channel update to version 16905.10.0 with browser version 160.0.8195.17 for most devices. The release includes unspecified improvements and bug fixes without detailing security vulnerabilities. Beta users receive the update automatically; administrators should monitor stability closely and report issues via official channels.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01000898261.html",
+    "publishedAt": "2026-12-08T23:11:28.621Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-releases-chromeos-beta-update-16905-10-0",
+      "article-6e1d5019",
+      "6e1d5019",
+      "google-releases-chromeos-beta-update-16905-10-0-6c39c0"
+    ]
+  },
+  {
     "slug": "rhsa-2026-110841-important-gvisor-tap-vsock-securi-095b5d36",
     "title": "RHSA-2026:110841: Important: gvisor-tap-vsock security update",
     "summary": "An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -206,6 +224,25 @@ export const news: NewsBrief[] = [
       "28f5d8f4",
       "microsoft-releases-december-2026-patch-tuesday-133-4452ee",
       "microsoft-releases-december-2026-patch-tuesday-1330-vulnerab"
+    ]
+  },
+  {
+    "slug": "mcp-servers-harbor-100-vulnerabilities-threatening-2651cc59",
+    "title": "MCP Servers Harbor 100+ Vulnerabilities Threatening AI Systems",
+    "summary": "Researchers discovered over 100 vulnerabilities in widely deployed MCP servers, exposing AI systems and corporate networks to manipulation. The flaws stem from insecure configuration handling and insufficient input validation, allowing attackers to inject malicious commands or alter model outputs. No vendor patch is currently available; organizations should disable unused MCP services, apply least-privilege controls, and monitor for anomalous AI behavior.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+    "publishedAt": "2026-12-08T21:38:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mcp-servers-harbor-100-vulnerabilities-threatening",
+      "article-2651cc59",
+      "2651cc59",
+      "mcp-servers-harbor-100-vulnerabilities-threatening-74bd10",
+      "mcp-servers-harbor-100-vulnerabilities-threatening-ai-system"
     ]
   },
   {
@@ -381,6 +418,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab-076d583e",
+    "title": "EDK II Heap Overflows Expose TPM 2.0 Boot Vulnerabilities",
+    "summary": "EDK II fails to validate GPT partition tables during measured boot with TPM 2.0, creating heap-based buffer overflows that could allow denial of service or code execution. The same flaw miscalculates measurement event sizes for certain PE images, enabling similar overflows and privilege escalation. Ubuntu 20.04 LTS users should install USN-6638-1, which patches CVE-2022-36763 and CVE-2022-36764, to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9738-1",
+    "publishedAt": "2026-12-08T20:37:23.000Z",
+    "cves": [
+      "CVE-2022-36763",
+      "CVE-2022-36764"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab",
+      "article-076d583e",
+      "076d583e",
+      "edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab-7e259b",
+      "edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerabilities"
+    ]
+  },
+  {
     "slug": "usn-9737-1-drupal-vulnerabilities-85786c2e",
     "title": "USN-9737-1: Drupal vulnerabilities",
     "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2014-2983) It was discovered that the multisite feature in Drupal incorrectly handled certain HTTP Host headers. A remote attacker could possibly use this issue to cause Drupal to consume excessive resources, leading to a denial of service. A remote attacker could possibly use this issue to cause Drupal to consume excessive resources, leading to a denial of service.",
@@ -464,6 +523,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "docker-vulnerabilities-enable-container-escalation-5cf064fd",
+    "title": "Docker Vulnerabilities Enable Container Escalation and Spoofing",
+    "summary": "Docker allowed containers to send IPv6 router advertisements, enabling a CAP_NET_RAW container to spoof external hosts or cause denial of service. Improper handling of the --userns-remap option let a remapped root user elevate to real root, and malformed image manifests could crash Docker. Ubuntu 16.04 LTS users should install USN-9736-1, patching CVE-2020-13401, CVE-2021-21284, and manifest flaws, to secure Docker.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9736-1",
+    "publishedAt": "2026-12-08T20:24:05.000Z",
+    "cves": [
+      "CVE-2020-13401",
+      "CVE-2021-21284"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "docker-vulnerabilities-enable-container-escalation",
+      "article-5cf064fd",
+      "5cf064fd",
+      "docker-vulnerabilities-enable-container-escalation-7e25a3",
+      "docker-vulnerabilities-enable-container-escalation-and-spoof"
+    ]
+  },
+  {
     "slug": "usn-9749-1-suricata-vulnerabilities-b2dfc02e",
     "title": "USN-9749-1: Suricata vulnerabilities",
     "summary": "This issue only affected Ubuntu 16.04 LTS. (CVE-2016-10728) It was discovered that Suricata did not check the IP protocol when matching IPv4 fragments during reassembly. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2017-7177) It was discovered that Suricata performed redundant content inspection on network traffic matching certain signatures.",
@@ -525,6 +606,27 @@ export const news: NewsBrief[] = [
       "article-0dd30258",
       "0dd30258",
       "usn-9744-1-prosody-vulnerabilities-7e2536"
+    ]
+  },
+  {
+    "slug": "chrome-159-adds-273-security-fixes-including-angle-60e7c1a9",
+    "title": "Chrome 159 Adds 273 Security Fixes, Including ANGLE Overflow",
+    "summary": "Google Chrome 159 is promoted to the stable channel, delivering 273 security fixes across Windows, Mac, and Linux platforms. Among the updates, CVE-2026-147933, a buffer overflow in the ANGLE graphics layer, is addressed, preventing potential remote code execution. Users should update to Chrome 159.0.8154.58 or later to apply the patches and maintain system integrity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+    "publishedAt": "2026-12-08T20:08:25.807Z",
+    "cves": [
+      "CVE-2026-147933"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-159-adds-273-security-fixes-including-angle",
+      "article-60e7c1a9",
+      "60e7c1a9",
+      "chrome-159-adds-273-security-fixes-including-angle-6a5559",
+      "chrome-159-adds-273-security-fixes-including-angle-overflow"
     ]
   },
   {
@@ -1279,6 +1381,27 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-maps-use-after-free-enables-local-privileg-8318afa6",
+    "title": "Windows Maps Use-After-Free Enables Local Privilege Escalation",
+    "summary": "A use-after-free vulnerability in Windows Maps (CVE-2026-85937) allows local privilege escalation by an authorized attacker. The flaw resides in the Windows Maps component, enabling elevation of privileges via crafted input, potentially compromising system integrity. Microsoft has released a security update addressing the vulnerability; administrators should apply the patch promptly to mitigate risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-85937"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-maps-use-after-free-enables-local-privileg",
+      "article-8318afa6",
+      "8318afa6",
+      "windows-maps-use-after-free-enables-local-privileg-743ff2",
+      "windows-maps-use-after-free-enables-local-privilege-escalati"
     ]
   },
   {
@@ -9536,135 +9659,6 @@ export const news: NewsBrief[] = [
       "article-4186ec47",
       "4186ec47",
       "veeam-vulnerabilities-exploited-after-august-patch-3b1087"
-    ]
-  },
-  {
-    "slug": "uk-bans-ransom-payments-for-public-sector-5ef9d82d",
-    "title": "UK Bans Ransom Payments for Public Sector",
-    "summary": "The UK government has introduced a targeted ban that prohibits public sector organisations and critical infrastructure operators from paying ransoms to cybercriminals. Under the new directive, larger firms are also required to report ransomware incidents to authorities within a specified timeframe. Security teams should review incident response plans and ensure compliance with the updated reporting obligations to avoid regulatory penalties.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-    "publishedAt": "2026-12-04T10:42:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-bans-ransom-payments-for-public-sector",
-      "article-5ef9d82d",
-      "5ef9d82d",
-      "uk-bans-ransom-payments-for-public-sector-72eb64"
-    ]
-  },
-  {
-    "slug": "let-s-encrypt-accelerates-quantum-resistant-certif-d17f5536",
-    "title": "Let's Encrypt Accelerates Quantum-Resistant Certificate Deployment",
-    "summary": "Certificate authority Let's Encrypt has accelerated development of quantum-resistant HTTPS certificates following official advisories regarding future cryptographic risks. The organization plans to implement Merkle Tree Certificates utilizing the ML-DSA digital signature algorithm to withstand potential decryption from quantum computing systems.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/lets-encrypt-quantum-safe-https-certificates/",
-    "publishedAt": "2026-12-04T10:42:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "let-s-encrypt-accelerates-quantum-resistant-certif",
-      "article-d17f5536",
-      "d17f5536",
-      "let-s-encrypt-accelerates-quantum-resistant-certif-1237ad",
-      "let-s-encrypt-accelerates-quantum-resistant-certificate-depl"
-    ]
-  },
-  {
-    "slug": "method-security-secures-140m-series-b-to-expand-ai-308bc39b",
-    "title": "Method Security Secures $140M Series B to Expand AI Cyber Defense",
-    "summary": "Method Security announced a $140 million Series B funding round, valuing the company at $1.4 billion. The capital will expand engineering and deployment teams to serve U.S. economic and national security organizations with AI-driven cyber defense. Investors include Thrive Capital and Elad Gil, positioning Method to accelerate product development and broaden market penetration in critical infrastructure sectors.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
-    "publishedAt": "2026-12-04T10:24:12.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
-      }
-    ],
-    "aliases": [
-      "method-security-secures-140m-series-b-to-expand-ai",
-      "article-308bc39b",
-      "308bc39b",
-      "method-security-secures-140m-series-b-to-expand-ai-102575",
-      "method-security-secures-140m-series-b-to-expand-ai-cyber-def"
-    ]
-  },
-  {
-    "slug": "react-router-flaw-enables-remote-application-crash-b1f1c941",
-    "title": "React Router Flaw Enables Remote Application Crashes",
-    "summary": "A high-severity flaw in React Router allows remote attackers to crash vulnerable web applications without authentication. The vulnerability, identified as CVE-2026-139995, exploits the server-side route discovery mechanism in the npm package, enabling denial-of-service by exhausting resources; no credential theft is required. Maintainers released patches in React Router 7.18.5 and 8.5.1; users should upgrade immediately to mitigate the denial-of-service risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/react-router-security-flaw/",
-    "publishedAt": "2026-12-04T10:05:02.000Z",
-    "cves": [
-      "CVE-2026-139995"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "react-router-flaw-enables-remote-application-crash",
-      "article-b1f1c941",
-      "b1f1c941",
-      "react-router-flaw-enables-remote-application-crash-6a15e1",
-      "react-router-flaw-enables-remote-application-crashes"
-    ]
-  },
-  {
-    "slug": "chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-20-beecad70",
-    "title": "Chrome to Distrust ECDSA P-256 CA Keys in March 2027",
-    "summary": "Google Chrome will distrust ECDSA P-256 CA keys starting March 15, 2027, affecting TLS certificate chains anchored to those keys. Sites chaining to affected CAs will trigger full-page security warnings, disrupting user access unless operators migrate. Website operators must review certificate chains and replace affected CA certificates before the deadline to maintain trust.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-    "publishedAt": "2026-12-04T09:56:39.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/chrome-stop-trusting-https-certificates-in-2027/"
-      },
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/"
-      }
-    ],
-    "aliases": [
-      "chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-20",
-      "article-beecad70",
-      "beecad70",
-      "chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-20-2c800c",
-      "chrome-to-distrust-ecdsa-p-256-ca-keys-in-march-2027"
-    ]
-  },
-  {
-    "slug": "lunex-malware-steals-credentials-and-enables-remot-4a6d11b0",
-    "title": "Lunex Malware Steals Credentials and Enables Remote Control",
-    "summary": "A new Lunex malware campaign targets Windows PCs, primarily in European hospitality firms. The malware harvests stored passwords, browser session cookies, and cryptocurrency wallet data, then attempts to install a counterfeit Google Translate extension that grants attackers remote desktop access. Security teams should block the malicious extension, update endpoint protection, and monitor for credential exfiltration to mitigate the threat.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/lunex-windows-malware/",
-    "publishedAt": "2026-12-04T09:52:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lunex-malware-steals-credentials-and-enables-remot",
-      "article-4a6d11b0",
-      "4a6d11b0",
-      "lunex-malware-steals-credentials-and-enables-remot-3c92a4",
-      "lunex-malware-steals-credentials-and-enables-remote-control"
     ]
   }
 ];

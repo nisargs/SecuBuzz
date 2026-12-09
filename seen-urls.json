@@ -9023,5 +9023,11 @@
   "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
   "https://ubuntu.com/security/notices/USN-9751-1",
   "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-  "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr"
+  "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+  "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+  "https://ubuntu.com/security/notices/USN-9738-1",
+  "https://ubuntu.com/security/notices/USN-9736-1",
+  "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
+  "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01000898261.html"
 ]
