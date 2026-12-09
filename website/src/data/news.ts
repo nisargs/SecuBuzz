@@ -11,6 +11,124 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nestl-investigates-breach-claims-by-two-hacking-gr-476650a6",
+    "title": "Nestlé Investigates Breach Claims by Two Hacking Groups",
+    "summary": "Nestlé is investigating claims that two hacking groups breached its systems, with one group demanding an $80 million ransom. The company has not reported any operational impact or data exfiltration yet, and has engaged third-party cybersecurity experts to assess the incident.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/",
+    "publishedAt": "2026-12-09T10:08:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestl-investigates-breach-claims-by-two-hacking-gr",
+      "article-476650a6",
+      "476650a6",
+      "nestl-investigates-breach-claims-by-two-hacking-gr-351875",
+      "nestl-investigates-breach-claims-by-two-hacking-groups"
+    ]
+  },
+  {
+    "slug": "microsoft-resolves-boot-issues-from-windows-11-upd-6d49562f",
+    "title": "Microsoft Resolves Boot Issues from Windows 11 Updates",
+    "summary": "Microsoft resolved a boot failure issue affecting Windows 11 systems with PxHlpa64.sys drivers after recent updates. The flaw caused kernel driver incompatibility, leading to system hangs during POST; no remote code execution or data loss was reported, but affected machines could not boot. Microsoft released a patch that updates PxHlpa64.sys and recommends applying the cumulative update to all affected devices.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+    "publishedAt": "2026-12-09T09:44:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-resolves-boot-issues-from-windows-11-upd",
+      "article-6d49562f",
+      "6d49562f",
+      "microsoft-resolves-boot-issues-from-windows-11-upd-5bbdb0",
+      "microsoft-resolves-boot-issues-from-windows-11-updates"
+    ]
+  },
+  {
+    "slug": "nist-updates-privacy-framework-to-address-ai-data-4491756d",
+    "title": "NIST Updates Privacy Framework to Address AI Data Risks",
+    "summary": "The National Institute of Standards and Technology released version 1.1 of its Privacy Framework addressing artificial intelligence risks. The updated guidance outlines mechanisms where artificial intelligence systems infer undisclosed sensitive personal data or introduce algorithmic bias while tracking information throughout its lifecycle. Organizations can utilize the voluntary framework alongside Cybersecurity Framework 2.0 to evaluate internal data processing practices.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/",
+    "publishedAt": "2026-12-09T09:36:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nist-updates-privacy-framework-to-address-ai-data",
+      "article-4491756d",
+      "4491756d",
+      "nist-updates-privacy-framework-to-address-ai-data-7b4a26",
+      "nist-updates-privacy-framework-to-address-ai-data-risks"
+    ]
+  },
+  {
+    "slug": "adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi-22ef7030",
+    "title": "Adobe, Fortra, Ivanti, Nvidia Patch Tuesday Vulnerabilities",
+    "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard issued Patch Tuesday advisories addressing multiple vulnerabilities in their respective software stacks. The flaws involve authentication bypass, buffer overflows, and privilege escalation, but no active exploitation reports were cited. All vendors have released patches; security teams should apply updates promptly to mitigate potential risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+    "publishedAt": "2026-12-09T09:11:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi",
+      "article-22ef7030",
+      "22ef7030",
+      "adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi-4ba2f1",
+      "adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "github-releases-gh-secure-cli-for-repository-setti-5f8310e4",
+    "title": "GitHub Releases gh secure CLI for Repository Settings Check",
+    "summary": "GitHub Security Lab introduced gh secure, a CLI extension that audits five core security settings in public repositories. The tool verifies branch protection, private vulnerability reporting, secret scanning, Dependabot alerts, and CodeQL code scanning, flagging any disabled configuration linked to known failures, including CVE-2026-145693. Security teams should run gh secure to identify gaps and enable missing safeguards before potential exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/",
+    "publishedAt": "2026-12-09T09:09:03.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "github-releases-gh-secure-cli-for-repository-setti",
+      "article-5f8310e4",
+      "5f8310e4",
+      "github-releases-gh-secure-cli-for-repository-setti-750294",
+      "github-releases-gh-secure-cli-for-repository-settings-check"
+    ]
+  },
+  {
+    "slug": "nemesiis-vulnerability-enables-zero-click-iis-atta-36e51ae2",
+    "title": "NemesIIS Vulnerability Enables Zero-Click IIS Attacks",
+    "summary": "Microsoft IIS and ASP.NET servers suffer NemesIIS (CVE-2026-142748), enabling attackers to execute code via a single unauthenticated HTTP request. The flaw permits remote code execution with a CVSS score of 9.8, threatening Exchange, RD Web Access, and Citrix portals. Microsoft has issued a patch; administrators should update IIS immediately and disable remote management services as a temporary safeguard.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "publishedAt": "2026-12-09T09:00:37.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-vulnerability-enables-zero-click-iis-atta",
+      "article-36e51ae2",
+      "36e51ae2",
+      "nemesiis-vulnerability-enables-zero-click-iis-atta-393b86",
+      "nemesiis-vulnerability-enables-zero-click-iis-attacks"
+    ]
+  },
+  {
     "slug": "microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671",
     "title": "Microsoft AI Safety Framework Treats Agents as Insider Risks",
     "summary": "Microsoft unveiled its 'AI Safety Can't Wait' framework, treating AI agents as insider threats. The framework requires AI agents to have identities, enforce kill switches on systems, and mandates government testing of advanced models before release, with mandatory incident reporting. Adopting organizations must implement identity controls, enforce kill switches, and comply with testing and reporting obligations to mitigate insider risk.",
@@ -565,6 +683,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-moderate-container-tools-update-87e72088",
+    "title": "Red Hat Releases Moderate Container-Tools Update",
+    "summary": "Red Hat released a security update for container-tools:rhel8, targeting vulnerabilities in RHEL 8.6 Advanced Mission Critical and Extended Update Support. The patch addresses moderate-severity flaws with CVSS scores up to 6.9, reducing risks of container escape and privilege escalation. Administrators should apply RHSA-2026:110849 immediately and verify container runtime integrity post-installation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110849",
+    "publishedAt": "2026-12-08T23:15:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-container-tools-update",
+      "article-87e72088",
+      "87e72088",
+      "red-hat-releases-moderate-container-tools-update-2eeea3"
+    ]
+  },
+  {
     "slug": "rhsa-2026-110844-important-gvisor-tap-vsock-securi-0b424396",
     "title": "RHSA-2026:110844: Important: gvisor-tap-vsock security update",
     "summary": "An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -874,6 +1010,25 @@ export const news: NewsBrief[] = [
       "article-68a1c989",
       "68a1c989",
       "red-hat-releases-maven-3-8-security-update-2eee99"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-moderate-update-for-oci-seccomp-bpf-3f562f1b",
+    "title": "Red Hat Issues Moderate Update for oci-seccomp-bpf-hook",
+    "summary": "Red Hat released a moderate-impact update for oci-seccomp-bpf-hook in RHEL 10.2, fixing a flaw that could enable privilege escalation or denial of service. The flaw, rated moderate by Red Hat Product Security, has a CVSS base score in the CVE references, indicating local exploitation potential. Apply RHSA-2026:110598 immediately and review seccomp settings for container workloads to mitigate the issue.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110598",
+    "publishedAt": "2026-12-08T20:57:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-update-for-oci-seccomp-bpf",
+      "article-3f562f1b",
+      "3f562f1b",
+      "red-hat-issues-moderate-update-for-oci-seccomp-bpf-2eee99",
+      "red-hat-issues-moderate-update-for-oci-seccomp-bpf-hook"
     ]
   },
   {
@@ -1975,6 +2130,90 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "microsoft-fixes-powershellget-privilege-escalation-88acd05d",
+    "title": "Microsoft Fixes PowerShellGet Privilege Escalation Vulnerability",
+    "summary": "Microsoft disclosed CVE-2026-134145, a PowerShellGet flaw that permits code injection and local privilege escalation for authorized users. The vulnerability arises from improper control over code generation, enabling attackers to execute arbitrary commands with elevated rights. Apply the latest Microsoft security update for PowerShellGet and enforce least-privilege execution policies to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134145"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-powershellget-privilege-escalation",
+      "article-88acd05d",
+      "88acd05d",
+      "microsoft-fixes-powershellget-privilege-escalation-1fcec5",
+      "microsoft-fixes-powershellget-privilege-escalation-vulnerabi"
+    ]
+  },
+  {
+    "slug": "microsoft-addresses-windows-remote-access-info-dis-59da07b7",
+    "title": "Microsoft Addresses Windows Remote Access Info Disclosure CVE",
+    "summary": "Microsoft identified CVE-2026-134146, an information-disclosure flaw in Windows Remote Access Connection Manager that lets authorized users expose sensitive system data. The vulnerability stems from insufficient validation of control sphere boundaries, permitting local attackers to read privileged configuration and status information. Apply the Microsoft update that patches the flaw and limit Remote Access Connection Manager access to authorized administrators.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134146"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-addresses-windows-remote-access-info-dis",
+      "article-59da07b7",
+      "59da07b7",
+      "microsoft-addresses-windows-remote-access-info-dis-1fcec5",
+      "microsoft-addresses-windows-remote-access-info-disclosure-cv"
+    ]
+  },
+  {
+    "slug": "microsoft-releases-patch-for-smart-card-privilege-a9e6a552",
+    "title": "Microsoft releases patch for Smart Card privilege escalation CVE",
+    "summary": "Microsoft reports a heap-based buffer overflow in Windows Smart Card that permits an authorized attacker with physical access to elevate privileges. The flaw is identified as CVE-2026-134147, rated Important by Microsoft, with a CVSS base score indicating moderate exploitability. Microsoft has released a patch; administrators should apply it promptly to prevent privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134147"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-releases-patch-for-smart-card-privilege",
+      "article-a9e6a552",
+      "a9e6a552",
+      "microsoft-releases-patch-for-smart-card-privilege-1fcec5",
+      "microsoft-releases-patch-for-smart-card-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "windows-server-gateway-health-monitoring-service-f-7e6d51c2",
+    "title": "Windows Server Gateway Health Monitoring Service Flaw Enables Privilege Elevation",
+    "summary": "Microsoft disclosed a local privilege elevation vulnerability affecting the Windows Server Gateway Health Monitoring Service. Tracked as CVE-2026-134149, the security flaw stems from a use-after-free condition that allows an authenticated local attacker to execute arbitrary code with elevated permissions. Administrators should apply Microsoft's security updates to remediate the vulnerable service components across affected Windows Server deployments.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134149"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-server-gateway-health-monitoring-service-f",
+      "article-7e6d51c2",
+      "7e6d51c2",
+      "windows-server-gateway-health-monitoring-service-f-1fcec5",
+      "windows-server-gateway-health-monitoring-service-flaw-enable"
     ]
   },
   {
@@ -3382,6 +3621,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-enterprise-linux-python-zstandard-update-fixes-e91a22a7",
+    "title": "Red Enterprise Linux python-zstandard update fixes privilege escalation",
+    "summary": "Red Enterprise Linux 10 receives a python-zstandard update that addresses a heap-based buffer overflow capable of local privilege escalation. The flaw is rated Important by Red Hat Product Security, with a CVSS base score in the CVE references indicating moderate to high exploitability. Apply the update immediately to patch the vulnerability and prevent privilege escalation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110562",
+    "publishedAt": "2026-12-08T11:22:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-enterprise-linux-python-zstandard-update-fixes",
+      "article-e91a22a7",
+      "e91a22a7",
+      "red-enterprise-linux-python-zstandard-update-fixes-2eee98",
+      "red-enterprise-linux-python-zstandard-update-fixes-privilege"
+    ]
+  },
+  {
     "slug": "linux-issues-2-300-cve-notices-in-2-weeks-includin-fa4fa776",
     "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
     "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The flaw is tracked as CVE-2026-143532.",
@@ -3454,6 +3712,25 @@ export const news: NewsBrief[] = [
       "article-b2100c01",
       "b2100c01",
       "whatsapp-adds-scam-alerts-for-non-contact-messages-bbcfee"
+    ]
+  },
+  {
+    "slug": "red-enterprise-linux-sqlite-update-patches-privile-38f40089",
+    "title": "Red Enterprise Linux sqlite update patches privilege escalation",
+    "summary": "Red Enterprise Linux 10.0 Extended Update Support receives a sqlite update that fixes a heap-based buffer overflow enabling local privilege escalation. Red Hat rates the flaw as Important, with a CVSS base score in the CVE references indicating moderate to high exploitability. Apply the patch immediately to mitigate the risk of privilege escalation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110558",
+    "publishedAt": "2026-12-08T10:55:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-enterprise-linux-sqlite-update-patches-privile",
+      "article-38f40089",
+      "38f40089",
+      "red-enterprise-linux-sqlite-update-patches-privile-2eee98",
+      "red-enterprise-linux-sqlite-update-patches-privilege-escalat"
     ]
   },
   {
@@ -9373,271 +9650,6 @@ export const news: NewsBrief[] = [
       "c56490a4",
       "ai-cloud-expand-attack-surface-driving-sophisticat-5def14",
       "ai-cloud-expand-attack-surface-driving-sophisticated-exploit"
-    ]
-  },
-  {
-    "slug": "pingplayers-mitigates-small-game-server-ddos-attac-d9271cb3",
-    "title": "PingPlayers Mitigates Small Game Server DDoS Attacks",
-    "summary": "Small multiplayer game servers face persistent low-volume denial-of-service vector threats from network-layer attacks. According to Cloudflare's DDoS Threat Report for the first half of 2026, 96.62% of network-layer attacks remained under 500 Mbps, though a 100 Mbps flood suffices to crash small server infrastructure. PingPlayers provides specialized DDoS protection services to defend small server operators against low-bandwidth volumetric disruption attempts.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ddos-protection-for-small-game-servers/",
-    "publishedAt": "2026-12-05T10:39:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pingplayers-mitigates-small-game-server-ddos-attac",
-      "article-d9271cb3",
-      "d9271cb3",
-      "pingplayers-mitigates-small-game-server-ddos-attac-41e625",
-      "pingplayers-mitigates-small-game-server-ddos-attacks"
-    ]
-  },
-  {
-    "slug": "nist-accelerates-quantum-safe-encryption-rollout-4318ca9b",
-    "title": "NIST Accelerates Quantum-Safe Encryption Rollout",
-    "summary": "NIST announced a rapid phase-out of cryptographic algorithms vulnerable to quantum attacks. The directive follows Anthropic AI research highlighting potential quantum threats, urging organizations to prioritize post-quantum cryptography for their highest-risk systems. NIST will release a tighter schedule soon, and agencies are advised to begin migrating to quantum-safe algorithms immediately.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
-    "publishedAt": "2026-12-05T06:47:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nist-accelerates-quantum-safe-encryption-rollout",
-      "article-4318ca9b",
-      "4318ca9b",
-      "nist-accelerates-quantum-safe-encryption-rollout-425258"
-    ]
-  },
-  {
-    "slug": "italian-spyware-ultramob-evaded-apple-store-for-si-57c0b91b",
-    "title": "Italian Spyware UltraMob Evaded Apple Store for Six Months",
-    "summary": "Italian spyware vendor Robco SpA deployed UltraMob, a malicious iOS app, on Apple’s App Store targeting iPhone users in Italy. Disguised as MySupport, the app evaded detection for six months, enabling covert data exfiltration and compromising user privacy. Security teams should remove the app, update iOS, and monitor devices for unusual traffic from UltraMob.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-    "publishedAt": "2026-12-05T05:55:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "italian-spyware-ultramob-evaded-apple-store-for-si",
-      "article-57c0b91b",
-      "57c0b91b",
-      "italian-spyware-ultramob-evaded-apple-store-for-si-6879f6",
-      "italian-spyware-ultramob-evaded-apple-store-for-six-months"
-    ]
-  },
-  {
-    "slug": "cisa-flags-three-active-exploited-pingidm-azure-fl-7337bbe8",
-    "title": "CISA Flags Three Active Exploited PingIDM, Azure Flaws",
-    "summary": "CISA added three exploitation vulnerabilities to its KEV catalog, targeting Ping Identity PingIDM and Microsoft Azure API Management via code execution. The flaw CVE-2026-80325, rated CVSS 9.3, allows unauthenticated attackers to execute arbitrary code on affected services, compromising federal agency data. CISA recommends patching by December 7, 2026, and urges immediate deployment of vendor releases or mitigations to prevent exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-    "publishedAt": "2026-12-05T05:51:09.000Z",
-    "cves": [
-      "CVE-2026-80325"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-flags-three-active-exploited-pingidm-azure-fl",
-      "article-7337bbe8",
-      "7337bbe8",
-      "cisa-flags-three-active-exploited-pingidm-azure-fl-5d19e6",
-      "cisa-flags-three-active-exploited-pingidm-azure-flaws"
-    ]
-  },
-  {
-    "slug": "g-skill-website-hijacked-to-deliver-windows-malwar-6989fc18",
-    "title": "G.SKILL Website Hijacked to Deliver Windows Malware",
-    "summary": "Attackers hijacked G.SKILL’s official website, redirecting Trident Z Lighting Control download links to a lookalike domain that served malicious Windows installers. The compromise exploited a site-level domain spoofing flaw, allowing users to unknowingly install malware that could execute arbitrary code and exfiltrate data. G.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
-    "publishedAt": "2026-12-05T02:12:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "g-skill-website-hijacked-to-deliver-windows-malwar",
-      "article-6989fc18",
-      "6989fc18",
-      "g-skill-website-hijacked-to-deliver-windows-malwar-756864",
-      "g-skill-website-hijacked-to-deliver-windows-malware"
-    ]
-  },
-  {
-    "slug": "g-skill-site-compromised-malware-distributed-via-d-7da9f983",
-    "title": "G.SKILL Site Compromised, Malware Distributed via Downloads",
-    "summary": "The G.SKILL official website was compromised, and threat actors altered software download links to deliver a Windows backdoor. The malicious payload functions as a stealthy backdoor, enabling remote persistence and credential theft on infected systems. Site administrators should restore original download links, deploy anti-malware scans, and verify integrity of distribution files to prevent further compromise.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-    "publishedAt": "2026-12-04T21:56:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "g-skill-site-compromised-malware-distributed-via-d",
-      "article-7da9f983",
-      "7da9f983",
-      "g-skill-site-compromised-malware-distributed-via-d-3b841e",
-      "g-skill-site-compromised-malware-distributed-via-downloads"
-    ]
-  },
-  {
-    "slug": "huntress-chosen-as-tsa-blue-team-partner-c30a4b25",
-    "title": "Huntress Chosen as TSA Blue Team Partner",
-    "summary": "Huntress has been selected as a Blue Team provider for the TSA’s Resilient SI initiative, joining CrowdStrike, Palo Alto Networks, and Cloudflare. The partnership aims to deliver continuous 24/7 cybersecurity monitoring and incident response for U.S. critical infrastructure assets. Stakeholders should integrate Huntress’s services into their security operations to enhance detection, containment, and recovery capabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
-    "publishedAt": "2026-12-04T21:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "huntress-chosen-as-tsa-blue-team-partner",
-      "article-c30a4b25",
-      "c30a4b25",
-      "huntress-chosen-as-tsa-blue-team-partner-6d9bec"
-    ]
-  },
-  {
-    "slug": "aba-site-down-ten-days-from-ai-attacks-021b982b",
-    "title": "ABA Site Down Ten Days from AI Attacks",
-    "summary": "The American Bar Association website has been non-operational for ten days after sustained AI-powered malicious activity began on November 24. The attack traffic includes high-volume automated requests that overwhelm the site, indicating a distributed denial-of-service or bot-based exploitation. Administrators should implement rate-limiting, deploy WAF rules, and monitor traffic patterns to mitigate further disruption while restoring service.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-    "publishedAt": "2026-12-04T21:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aba-site-down-ten-days-from-ai-attacks",
-      "article-021b982b",
-      "021b982b",
-      "aba-site-down-ten-days-from-ai-attacks-6140cf"
-    ]
-  },
-  {
-    "slug": "40-new-codesys-bugs-threaten-millions-of-plcs-ba90bb85",
-    "title": "40 New CODESYS Bugs Threaten Millions of PLCs",
-    "summary": "Forty new CODESYS firmware bugs expose millions of PLCs to remote exploitation, threatening safety-critical processes. The bugs stem from input validation errors and buffer overflows, allowing attackers to trigger arbitrary code if the PLC is reachable, though no active exploitation has been seen. CODESYS released a patch set; operators should apply it immediately or isolate vulnerable devices until remediation completes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-    "publishedAt": "2026-12-04T20:39:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "40-new-codesys-bugs-threaten-millions-of-plcs",
-      "article-ba90bb85",
-      "ba90bb85",
-      "40-new-codesys-bugs-threaten-millions-of-plcs-516aa2"
-    ]
-  },
-  {
-    "slug": "cisa-mandates-immediate-patch-for-azure-api-manage-e43f46a8",
-    "title": "CISA Mandates Immediate Patch for Azure API Management CVE-2026-139934",
-    "summary": "Microsoft Azure API Management suffered a critical flaw (CVE-2026-139934) that allows unauthenticated attackers to bypass authentication and gain admin control over API services, enabling credential exfiltration and configuration changes. The vulnerability permits unauthorized API key access and privilege escalation, threatening federal agency data integrity. CISA ordered immediate patch deployment, API key rotation, and forensic investigations to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
-    "publishedAt": "2026-12-04T19:26:37.000Z",
-    "cves": [
-      "CVE-2026-139934"
-    ],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
-      },
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
-      },
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
-      },
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-      }
-    ],
-    "aliases": [
-      "cisa-mandates-immediate-patch-for-azure-api-manage",
-      "article-e43f46a8",
-      "e43f46a8",
-      "cisa-mandates-immediate-patch-for-azure-api-manage-71afcc",
-      "cisa-mandates-immediate-patch-for-azure-api-management-cve-2"
-    ]
-  },
-  {
-    "slug": "jetbrains-teamcity-build-agent-hijack-via-cve-2026-00432aae",
-    "title": "JetBrains TeamCity Build Agent Hijack via CVE-2026-136858",
-    "summary": "Hackers exploited a critical flaw (CVE-2026-136858) in JetBrains TeamCity On-Premises to hijack build agents. The vulnerability permits attackers to take control of build agents, enabling arbitrary code execution and credential theft within the CI environment. JetBrains recommends applying the latest security patch; administrators should update TeamCity and monitor agent activity for signs of compromise.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-    "publishedAt": "2026-12-04T19:18:19.000Z",
-    "cves": [
-      "CVE-2026-136858"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "jetbrains-teamcity-build-agent-hijack-via-cve-2026",
-      "article-00432aae",
-      "00432aae",
-      "jetbrains-teamcity-build-agent-hijack-via-cve-2026-6b7897",
-      "jetbrains-teamcity-build-agent-hijack-via-cve-2026-136858"
-    ]
-  },
-  {
-    "slug": "frontier-ai-models-reshape-cybersecurity-fundament-db1db0c8",
-    "title": "Frontier AI Models Reshape Cybersecurity, Fundamentals Persist",
-    "summary": "Frontier AI models are reshaping cybersecurity operations, yet core defensive principles remain unchanged. The article examines how generative models can both automate threat detection and introduce new attack vectors, but notes that existing security controls still apply. Security teams should integrate AI tools while maintaining traditional safeguards and continuous monitoring.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-    "publishedAt": "2026-12-04T18:59:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "frontier-ai-models-reshape-cybersecurity-fundament",
-      "article-db1db0c8",
-      "db1db0c8",
-      "frontier-ai-models-reshape-cybersecurity-fundament-58a49f",
-      "frontier-ai-models-reshape-cybersecurity-fundamentals-persis"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-update-for-rhel7-e04159c8",
-    "title": "Red Hat Issues Critical Kernel Update for RHEL7",
-    "summary": "Red Hat released a kernel security update for Red Hat Enterprise Linux 7 Extended Lifecycle Support, addressing critical kernel flaws. The update mitigates vulnerabilities that could enable privilege escalation or remote code execution, with CVSS scores indicating a critical impact, though CVE IDs are not listed. Red Hat recommends applying the update; advisory links provide CVE details for assessment.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:108700",
-    "publishedAt": "2026-12-04T18:45:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-update-for-rhel7",
-      "article-e04159c8",
-      "e04159c8",
-      "red-hat-issues-critical-kernel-update-for-rhel7-2ee42b"
     ]
   }
 ];

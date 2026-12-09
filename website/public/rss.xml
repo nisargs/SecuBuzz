@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:48:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:46:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nestlé Investigates Breach Claims by Two Hacking Groups</title>
+      <link>https://secubuzz.com/news/nestl-investigates-breach-claims-by-two-hacking-gr-476650a6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestl-investigates-breach-claims-by-two-hacking-gr-476650a6</guid>
+      <description><![CDATA[Nestlé is investigating claims that two hacking groups breached its systems, with one group demanding an $80 million ransom. The company has not reported any operational impact or data exfiltration yet, and has engaged third-party cybersecurity experts to assess the incident.]]></description>
+      <pubDate>Wed, 09 Dec 2026 10:08:39 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Microsoft Resolves Boot Issues from Windows 11 Updates</title>
+      <link>https://secubuzz.com/news/microsoft-resolves-boot-issues-from-windows-11-upd-6d49562f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-resolves-boot-issues-from-windows-11-upd-6d49562f</guid>
+      <description><![CDATA[Microsoft resolved a boot failure issue affecting Windows 11 systems with PxHlpa64.sys drivers after recent updates. The flaw caused kernel driver incompatibility, leading to system hangs during POST; no remote code execution or data loss was reported, but affected machines could not boot. Microsoft released a patch that updates PxHlpa64.sys and recommends applying the cumulative update to all affected devices.]]></description>
+      <pubDate>Wed, 09 Dec 2026 09:44:22 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>NIST Updates Privacy Framework to Address AI Data Risks</title>
+      <link>https://secubuzz.com/news/nist-updates-privacy-framework-to-address-ai-data-4491756d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nist-updates-privacy-framework-to-address-ai-data-4491756d</guid>
+      <description><![CDATA[The National Institute of Standards and Technology released version 1.1 of its Privacy Framework addressing artificial intelligence risks. The updated guidance outlines mechanisms where artificial intelligence systems infer undisclosed sensitive personal data or introduce algorithmic bias while tracking information throughout its lifecycle. Organizations can utilize the voluntary framework alongside Cybersecurity Framework 2.0 to evaluate internal data processing practices.]]></description>
+      <pubDate>Wed, 09 Dec 2026 09:36:58 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Adobe, Fortra, Ivanti, Nvidia Patch Tuesday Vulnerabilities</title>
+      <link>https://secubuzz.com/news/adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi-22ef7030</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi-22ef7030</guid>
+      <description><![CDATA[Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard issued Patch Tuesday advisories addressing multiple vulnerabilities in their respective software stacks. The flaws involve authentication bypass, buffer overflows, and privilege escalation, but no active exploitation reports were cited. All vendors have released patches; security teams should apply updates promptly to mitigate potential risks.]]></description>
+      <pubDate>Wed, 09 Dec 2026 09:11:10 GMT</pubDate>
+      <source url="https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitHub Releases gh secure CLI for Repository Settings Check</title>
+      <link>https://secubuzz.com/news/github-releases-gh-secure-cli-for-repository-setti-5f8310e4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-releases-gh-secure-cli-for-repository-setti-5f8310e4</guid>
+      <description><![CDATA[GitHub Security Lab introduced gh secure, a CLI extension that audits five core security settings in public repositories. The tool verifies branch protection, private vulnerability reporting, secret scanning, Dependabot alerts, and CodeQL code scanning, flagging any disabled configuration linked to known failures, including CVE-2026-145693. Security teams should run gh secure to identify gaps and enable missing safeguards before potential exploitation.]]></description>
+      <pubDate>Wed, 09 Dec 2026 09:09:03 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>NemesIIS Vulnerability Enables Zero-Click IIS Attacks</title>
+      <link>https://secubuzz.com/news/nemesiis-vulnerability-enables-zero-click-iis-atta-36e51ae2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-vulnerability-enables-zero-click-iis-atta-36e51ae2</guid>
+      <description><![CDATA[Microsoft IIS and ASP.NET servers suffer NemesIIS (CVE-2026-142748), enabling attackers to execute code via a single unauthenticated HTTP request. The flaw permits remote code execution with a CVSS score of 9.8, threatening Exchange, RD Web Access, and Citrix portals. Microsoft has issued a patch; administrators should update IIS immediately and disable remote management services as a temporary safeguard.]]></description>
+      <pubDate>Wed, 09 Dec 2026 09:00:37 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Microsoft AI Safety Framework Treats Agents as Insider Risks</title>
       <link>https://secubuzz.com/news/microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671</link>
@@ -260,6 +314,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Releases Moderate Container-Tools Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-moderate-container-tools-update-87e72088</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-container-tools-update-87e72088</guid>
+      <description><![CDATA[Red Hat released a security update for container-tools:rhel8, targeting vulnerabilities in RHEL 8.6 Advanced Mission Critical and Extended Update Support. The patch addresses moderate-severity flaws with CVSS scores up to 6.9, reducing risks of container escape and privilege escalation. Administrators should apply RHSA-2026:110849 immediately and verify container runtime integrity post-installation.]]></description>
+      <pubDate>Tue, 08 Dec 2026 23:15:53 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:110849">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:110844: Important: gvisor-tap-vsock security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-110844-important-gvisor-tap-vsock-securi-0b424396</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110844-important-gvisor-tap-vsock-securi-0b424396</guid>
@@ -393,69 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 21:03:17 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110592">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Maven 3.8 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-maven-3-8-security-update-68a1c989</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-maven-3-8-security-update-68a1c989</guid>
-      <description><![CDATA[Red Hat released a security update for the maven:3.8 module on RHEL 8, addressing several vulnerabilities that could compromise system integrity. Each vulnerability is linked to a CVE entry with a CVSS base score, but no active exploitation has been reported. Red Hat recommends applying the update via standard RHEL update channels to mitigate potential risks.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:59:46 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110596">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9748-1: strongSwan vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9748-1-strongswan-vulnerabilities-03b9e37a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9748-1-strongswan-vulnerabilities-03b9e37a</guid>
-      <description><![CDATA[If a user or automated system were tricked into connecting to a malicious server, a remote attacker could possibly use this issue to cause strongSwan to crash, resulting in a denial of service, or possibly execute arbitrary code. (CVE-2025-62291) Kazuma Matsumoto discovered that strongSwan incorrectly handled EAP-TTLS AVPs when using the eap-ttls plugin.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:56:07 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9748-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>ExtendThemes Supply Chain Attack Generates Rogue WordPress Admins</title>
-      <link>https://secubuzz.com/news/extendthemes-supply-chain-attack-generates-rogue-w-dada5382</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/extendthemes-supply-chain-attack-generates-rogue-w-dada5382</guid>
-      <description><![CDATA[A supply-chain compromise poisoned the notification feeds of eight ExtendThemes WordPress plugins, injecting malicious JavaScript that creates rogue administrator accounts. The attack bypasses normal authentication, granting attackers full control over affected sites and enabling persistent backdoor access. Site owners should update plugins to the latest versions, remove compromised feeds, and audit administrator accounts for unauthorized additions.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:55:48 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>RHSA-2026:110597: Important: maven:3.9 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-110597-important-maven-3-9-security-upda-5aa0881e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110597-important-maven-3-9-security-upda-5aa0881e</guid>
-      <description><![CDATA[An update for the maven:3.9 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:55:08 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110597">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>EDK II Heap Overflows Expose TPM 2.0 Boot Vulnerabilities</title>
-      <link>https://secubuzz.com/news/edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab-076d583e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab-076d583e</guid>
-      <description><![CDATA[EDK II fails to validate GPT partition tables during measured boot with TPM 2.0, creating heap-based buffer overflows that could allow denial of service or code execution. The same flaw miscalculates measurement event sizes for certain PE images, enabling similar overflows and privilege escalation. Ubuntu 20.04 LTS users should install USN-6638-1, which patches CVE-2022-36763 and CVE-2022-36764, to mitigate the risk.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:37:23 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9738-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9737-1: Drupal vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9737-1-drupal-vulnerabilities-85786c2e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9737-1-drupal-vulnerabilities-85786c2e</guid>
-      <description><![CDATA[This issue only affected Ubuntu 14.04 LTS. (CVE-2014-2983) It was discovered that the multisite feature in Drupal incorrectly handled certain HTTP Host headers. A remote attacker could possibly use this issue to cause Drupal to consume excessive resources, leading to a denial of service. A remote attacker could possibly use this issue to cause Drupal to consume excessive resources, leading to a denial of service.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:36:05 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9737-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AWS CDK Bootstrap Bucket Ownership Vulnerability CVE-2026-146623</title>
-      <link>https://secubuzz.com/news/aws-cdk-bootstrap-bucket-ownership-vulnerability-c-fada3c1d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aws-cdk-bootstrap-bucket-ownership-vulnerability-c-fada3c1d</guid>
-      <description><![CDATA[AWS disclosed CVE-2026-146623, a flaw in Aspire.Hosting.AWS .NET that lets unauthenticated actors access the CDK bootstrap S3 bucket during provisioning. The flaw allows reading of Lambda deployment packages and nested CloudFormation templates, and replacing Lambda code, which could enable arbitrary code execution. AWS recommends upgrading to Aspire.Hosting.AWS 13.7.4+ and tightening S3 bucket permissions.]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:27:26 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>

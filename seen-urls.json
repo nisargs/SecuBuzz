@@ -9075,5 +9075,19 @@
   "https://access.redhat.com/errata/RHSA-2026:110846",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648",
   "https://access.redhat.com/errata/RHSA-2026:110559",
-  "https://access.redhat.com/errata/RHSA-2026:110547"
+  "https://access.redhat.com/errata/RHSA-2026:110547",
+  "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+  "https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/",
+  "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+  "https://access.redhat.com/errata/RHSA-2026:110849",
+  "https://access.redhat.com/errata/RHSA-2026:110598",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146",
+  "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+  "https://access.redhat.com/errata/RHSA-2026:110558",
+  "https://access.redhat.com/errata/RHSA-2026:110562",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
+  "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/"
 ]
