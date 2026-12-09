@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "japanese-party-exposes-900-member-data-breach-d39e6ccc",
+    "title": "Japanese Party Exposes 900 Member Data Breach",
+    "summary": "Japan’s Democratic Party for the People suffered a data breach that exposed personal information of nearly 900 members and supporters. The attackers exploited a flaw in the party’s newly introduced membership management system, compromising user credentials and sensitive data. The party should conduct a full security audit, patch the system, and notify affected members to reset credentials.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/japan-cyberattack-political-party",
+    "publishedAt": "2026-12-09T13:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "japanese-party-exposes-900-member-data-breach",
+      "article-d39e6ccc",
+      "d39e6ccc",
+      "japanese-party-exposes-900-member-data-breach-3f25b4"
+    ]
+  },
+  {
+    "slug": "chinese-open-weight-ai-model-matches-anthropic-s-m-eb31c758",
+    "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+    "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/china-anthropic-mythos-kimi",
+    "publishedAt": "2026-12-09T13:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-open-weight-ai-model-matches-anthropic-s-m",
+      "article-eb31c758",
+      "eb31c758",
+      "chinese-open-weight-ai-model-matches-anthropic-s-m-171428",
+      "chinese-open-weight-ai-model-matches-anthropic-s-mythos-at-h"
+    ]
+  },
+  {
+    "slug": "github-accounts-stockpiled-to-distribute-mops-stea-5aa06546",
+    "title": "GitHub Accounts Stockpiled to Distribute Mops Stealer",
+    "summary": "Hackers stockpiled dormant GitHub accounts to distribute the Mops Stealer infostealer via fake game cheats and cracked software. Socket analysis identified over 3,500 malicious repositories across 350 accounts, grouped into 220 families, indicating a large-scale supply-chain attack. Security teams should audit GitHub repositories, enforce strict code-review policies, and monitor for suspicious activity to mitigate future supply-chain threats.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
+    "publishedAt": "2026-12-09T12:50:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-accounts-stockpiled-to-distribute-mops-stea",
+      "article-5aa06546",
+      "5aa06546",
+      "github-accounts-stockpiled-to-distribute-mops-stea-62a10d",
+      "github-accounts-stockpiled-to-distribute-mops-stealer"
+    ]
+  },
+  {
+    "slug": "gvisor-flaws-chain-to-escalate-host-root-af63e918",
+    "title": "gVisor Flaws Chain to Escalate Host Root",
+    "summary": "Researchers found four gVisor vulnerabilities that let malicious containers escape and run code as host root. The flaws operated in default gVisor settings; the latest patch was released last week, but the chain remains exploitable. Administrators should apply the newest update, disable default sandboxing, and monitor host logs for suspicious activity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "publishedAt": "2026-12-09T12:40:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gvisor-flaws-chain-to-escalate-host-root",
+      "article-af63e918",
+      "af63e918",
+      "gvisor-flaws-chain-to-escalate-host-root-16b98f"
+    ]
+  },
+  {
     "slug": "sophos-releases-oem-kernel-level-monitoring-for-li-b62f8bf1",
     "title": "Sophos Releases OEM Kernel-Level Monitoring for Linux Appliances",
     "summary": "Sophos announced that its Appliance Integrity Monitoring (AIM) is now available as an OEM solution for Linux-based appliance manufacturers. AIM provides kernel-level on-device compromise detection, enabling product security teams to identify malicious activity that blends into legitimate system operations. Manufacturers should integrate AIM into their firmware to raise security baselines for network and edge appliances.",
@@ -123,6 +197,26 @@ export const news: NewsBrief[] = [
       "0ebd0ae5",
       "transmit-security-releases-ai-agent-authorization-40a349",
       "transmit-security-releases-ai-agent-authorization-for-ciam-s"
+    ]
+  },
+  {
+    "slug": "nemesiis-rce-vulnerability-cve-2026-142748-exposed-b51de55b",
+    "title": "NemesIIS RCE Vulnerability (CVE-2026-142748) Exposed",
+    "summary": "A critical remote code execution flaw (CVE-2026-142748) was discovered in the Microsoft .NET Framework runtime compilation engine, affecting ASP.NET applications. The vulnerability allows unauthenticated attackers to execute arbitrary code with application-level privileges, potentially compromising the entire web server. Microsoft has released a patch; administrators should apply the update immediately and verify ASP.NET runtime configurations to prevent exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
+    "publishedAt": "2026-12-09T11:55:05.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-rce-vulnerability-cve-2026-142748-exposed",
+      "article-b51de55b",
+      "b51de55b",
+      "nemesiis-rce-vulnerability-cve-2026-142748-exposed-6244e9"
     ]
   },
   {
@@ -241,6 +335,44 @@ export const news: NewsBrief[] = [
       "3b88ca4a",
       "windows-lock-screen-bypass-flaw-fixed-in-latest-up-1bee4d",
       "windows-lock-screen-bypass-flaw-fixed-in-latest-update"
+    ]
+  },
+  {
+    "slug": "top-xdr-platforms-highlighted-for-indian-regulator-02927621",
+    "title": "Top XDR Platforms Highlighted for Indian Regulatory Compliance",
+    "summary": "Indian enterprises are rapidly deploying Extended Detection and Response solutions to mitigate rising cyber threats across digital operations. Compliance requirements under the DPDP Act and CERT-In mandates directing six-hour incident reporting drive the adoption of automated detection capabilities. Security teams are evaluating top XDR platforms to accelerate incident response workflows and fulfill local statutory data security obligations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-indian-businesses-in-2027/",
+    "publishedAt": "2026-12-09T11:15:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-xdr-platforms-highlighted-for-indian-regulator",
+      "article-02927621",
+      "02927621",
+      "top-xdr-platforms-highlighted-for-indian-regulator-2ea0b5",
+      "top-xdr-platforms-highlighted-for-indian-regulatory-complian"
+    ]
+  },
+  {
+    "slug": "analysis-compares-pricing-models-of-10-xdr-platfor-a8d98bb4",
+    "title": "Analysis Compares Pricing Models of 10 XDR Platforms",
+    "summary": "Security research evaluates the complex pricing structures and value propositions of 10 Extended Detection and Response (XDR) platforms. Vendor pricing models often obscure total costs through unlisted quotes, feature bundling, tiered modules, and data-retention surcharges that drive up data economics at enterprise scale.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-xdr-platforms-compared-on-pricing-value-2027/",
+    "publishedAt": "2026-12-09T11:13:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "analysis-compares-pricing-models-of-10-xdr-platfor",
+      "article-a8d98bb4",
+      "a8d98bb4",
+      "analysis-compares-pricing-models-of-10-xdr-platfor-766115",
+      "analysis-compares-pricing-models-of-10-xdr-platforms"
     ]
   },
   {
@@ -2575,6 +2707,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-fixes-privilege-escalation-flaw-in-windo-15086f30",
+    "title": "Microsoft Fixes Privilege Escalation Flaw in Windows RRAS",
+    "summary": "Microsoft disclosed a local privilege escalation security flaw affecting the Windows Routing and Remote Access Service. Tracked as CVE-2026-134158, the vulnerability stems from a use-after-free condition that enables authenticated local attackers to gain elevated system rights. Administrators should apply the vendor security updates immediately to mitigate local privilege escalation risks across enterprise endpoints.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134158"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-privilege-escalation-flaw-in-windo",
+      "article-15086f30",
+      "15086f30",
+      "microsoft-fixes-privilege-escalation-flaw-in-windo-1fcec5",
+      "microsoft-fixes-privilege-escalation-flaw-in-windows-rras"
+    ]
+  },
+  {
+    "slug": "microsoft-patch-fixes-windows-storage-spaces-contr-4b413918",
+    "title": "Microsoft Patch Fixes Windows Storage Spaces Controller Flaw",
+    "summary": "Microsoft reported a remote privilege escalation vulnerability in the Windows Storage Spaces Controller software component. Tracked as CVE-2026-134160, the underlying use-after-free flaw allows unauthorized network-adjacent or remote attackers to elevate privileges without local access. Security teams must deploy the available Microsoft patches to resolve the memory corruption vulnerability and secure affected systems.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134160"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patch-fixes-windows-storage-spaces-contr",
+      "article-4b413918",
+      "4b413918",
+      "microsoft-patch-fixes-windows-storage-spaces-contr-1fcec5",
+      "microsoft-patch-fixes-windows-storage-spaces-controller-flaw"
+    ]
+  },
+  {
     "slug": "ad-lds-privilege-escalation-flaw-cve-2026-134152-6ab0460c",
     "title": "AD LDS Privilege Escalation Flaw (CVE-2026-134152)",
     "summary": "A Windows AD LDS elevation of privilege flaw (CVE-2026-134152) lets an authorized user gain higher local privileges by exploiting an improperly restricted communication channel. The flaw requires local access and no public exploit is known, but it could allow privilege escalation on affected systems. Microsoft has issued a patch; administrators should apply it immediately to mitigate the risk.",
@@ -3679,6 +3853,44 @@ export const news: NewsBrief[] = [
       "article-a4b89665",
       "a4b89665",
       "red-hat-gstreamer1-update-for-rhel-9-2-2eee99"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110586-important-gstreamer1-security-upd-42259d5d",
+    "title": "RHSA-2026:110586: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110586",
+    "publishedAt": "2026-12-08T13:50:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110586-important-gstreamer1-security-upd",
+      "article-42259d5d",
+      "42259d5d",
+      "rhsa-2026-110586-important-gstreamer1-security-upd-2eee99",
+      "rhsa-2026-110586-important-gstreamer1-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110582-important-mariadb10-11-security-u-f54287a8",
+    "title": "RHSA-2026:110582: Important: mariadb10.11 security update",
+    "summary": "An update for mariadb10.11 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110582",
+    "publishedAt": "2026-12-08T13:42:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110582-important-mariadb10-11-security-u",
+      "article-f54287a8",
+      "f54287a8",
+      "rhsa-2026-110582-important-mariadb10-11-security-u-2eee99",
+      "rhsa-2026-110582-important-mariadb10-11-security-update"
     ]
   },
   {
@@ -9465,155 +9677,6 @@ export const news: NewsBrief[] = [
       "article-7264c4a7",
       "7264c4a7",
       "zstd-update-for-rhel-10-2ee48c"
-    ]
-  },
-  {
-    "slug": "gstreamer1-plugins-base-update-for-rhel-8-6-e5b19095",
-    "title": "gstreamer1-plugins-base update for RHEL 8.6",
-    "summary": "An update for gstreamer1-plugins-base on RHEL 8.6 addresses security issues identified by Red Hat Product Security, covering multiple CVE references. The vulnerabilities carry an Important impact rating, with CVSS base scores available through the linked CVE entries. Red Hat recommends applying the patch immediately to mitigate potential exploitation of the affected media processing components.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109217",
-    "publishedAt": "2026-12-07T02:21:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gstreamer1-plugins-base-update-for-rhel-8-6",
-      "article-e5b19095",
-      "e5b19095",
-      "gstreamer1-plugins-base-update-for-rhel-8-6-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gstreamer-plugin-update-673f85a5",
-    "title": "Red Hat Issues GStreamer Plugin Update",
-    "summary": "A security update addresses vulnerabilities in the gstreamer1-plugins-base package on Red Hat Enterprise Linux 8.4. The flaws, rated Important by Red Hat Product Security, could enable local or remote code execution via media processing, though no active exploitation has been observed. Red Hat has issued the patch; administrators should apply it promptly to prevent potential compromise.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109218",
-    "publishedAt": "2026-12-07T02:17:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gstreamer-plugin-update",
-      "article-673f85a5",
-      "673f85a5",
-      "red-hat-issues-gstreamer-plugin-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-podcast-december-7-2026-b4357851",
-    "title": "ISC Stormcast Podcast - December 7, 2026",
-    "summary": "The ISC Stormcast podcast released on December 7, 2026 covers current threat landscape and security trends. The episode discusses emerging attack vectors, threat actor tactics, and defensive strategies relevant to security professionals weekly. Listeners can access the full recording via the provided SANS link, enabling continuous threat intelligence updates daily.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33580",
-    "publishedAt": "2026-12-07T02:15:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-podcast-december-7-2026",
-      "article-b4357851",
-      "b4357851",
-      "isc-stormcast-podcast-december-7-2026-57dd82"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-freerdp-security-update-86fa22c7",
-    "title": "Red Hat releases freerdp security update",
-    "summary": "Red Hat released a freerdp update on RHEL 9.2 for SAP Solutions, fixing a flaw that could allow remote code execution via malformed RDP packets. The flaw is due to insufficient input validation in the RDP parser, enabling unauthenticated code execution; no public exploit is known. Red Hat issued the patch; administrators should apply it promptly.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109204",
-    "publishedAt": "2026-12-07T02:15:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-freerdp-security-update",
-      "article-86fa22c7",
-      "86fa22c7",
-      "red-hat-releases-freerdp-security-update-2ee48c"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-dnsmasq-for-enterprise-linux-10-2-4c6b66b1",
-    "title": "Red Hat Updates Dnsmasq for Enterprise Linux 10.2",
-    "summary": "Red Hat issued an important security update addressing a vulnerability in dnsmasq for Red Hat Enterprise Linux 10.2 Extended Update Support systems. The identified vulnerability carries an Important severity impact rating from Red Hat Product Security with corresponding Common Vulnerability Scoring System metrics. Security teams managing Red Hat Enterprise Linux 10.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109202",
-    "publishedAt": "2026-12-07T02:11:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-dnsmasq-for-enterprise-linux-10-2",
-      "article-4c6b66b1",
-      "4c6b66b1",
-      "red-hat-updates-dnsmasq-for-enterprise-linux-10-2-2ee48c"
-    ]
-  },
-  {
-    "slug": "openssh-switches-default-key-to-ecdsa-p-384-dc1dbf4e",
-    "title": "OpenSSH Switches Default Key to ECDSA P-384",
-    "summary": "OpenSSH developers switched the development branch default key generation from Ed25519 to ECDSA P-384 on December 3, 2026. The commit raises default ECDSA key size from 256 to 384 bits, changing ssh-keygen behavior without explicit options. Administrators must verify compatibility with existing key-based authentication workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/",
-    "publishedAt": "2026-12-07T01:40:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openssh-switches-default-key-to-ecdsa-p-384",
-      "article-dc1dbf4e",
-      "dc1dbf4e",
-      "openssh-switches-default-key-to-ecdsa-p-384-9a47a4"
-    ]
-  },
-  {
-    "slug": "red-hat-patches-important-dnsmasq-security-vulnera-82a122ba",
-    "title": "Red Hat Patches Important Dnsmasq Security Vulnerability",
-    "summary": "Red Hat released a security update for the dnsmasq network service component affecting Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security classified the underlying security flaw with an Important impact rating, providing associated Common Vulnerability Scoring System base scores.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109201",
-    "publishedAt": "2026-12-07T01:17:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-patches-important-dnsmasq-security-vulnera",
-      "article-82a122ba",
-      "82a122ba",
-      "red-hat-patches-important-dnsmasq-security-vulnera-2ee48c",
-      "red-hat-patches-important-dnsmasq-security-vulnerability"
-    ]
-  },
-  {
-    "slug": "ubuntu-patches-redis-vulnerabilities-6cf3f8f2",
-    "title": "Ubuntu Patches Redis Vulnerabilities",
-    "summary": "Ubuntu patched Redis flaws (CVE-2025-21605, CVE-2025-27151, CVE-2025-32023) that could cause denial of service or code execution on Ubuntu 22.04 LTS and 24.04 LTS. The bugs stem from improper input validation in buffer limits, path parsing, hyperloglog handling, and Lua script execution, enabling crashes or hijacks. Apply the patches immediately and restrict Lua scripting or client access to mitigate the risks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9528-1",
-    "publishedAt": "2026-12-07T01:15:45.000Z",
-    "cves": [
-      "CVE-2025-21605",
-      "CVE-2025-27151",
-      "CVE-2025-32023"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-patches-redis-vulnerabilities",
-      "article-6cf3f8f2",
-      "6cf3f8f2",
-      "ubuntu-patches-redis-vulnerabilities-7e423f"
     ]
   }
 ];
