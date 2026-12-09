@@ -19,7 +19,7 @@ import { spacing } from '../theme/theme';
 import { haptics } from '../utils/haptics';
 
 export const WHATS_NEW_STORAGE_KEY = '@secubuzz_whats_new_version';
-export const CURRENT_RELEASE_VERSION = '1.1.0';
+export const CURRENT_RELEASE_VERSION = '1.2.0';
 
 interface WhatsNewModalProps {
   visible: boolean;
@@ -142,7 +142,70 @@ export function WhatsNewModal({ visible, onClose }: WhatsNewModalProps) {
               style={styles.scrollArea}
               contentContainerStyle={styles.scrollContent}
             >
-              {/* Latest Live Update Positioned Above v1.0.4 */}
+              {/* Release Timeline Card v1.2.0 */}
+              <View style={styles.timelineRow}>
+                <View style={styles.timelineNodeColumn}>
+                  <View
+                    style={[
+                      styles.timelineOuterDot,
+                      { borderColor: accentColor },
+                    ]}
+                  >
+                    <View
+                      style={[
+                        styles.timelineInnerDot,
+                        { backgroundColor: accentColor },
+                      ]}
+                    />
+                  </View>
+                  <View
+                    style={[
+                      styles.timelineLine,
+                      { backgroundColor: colors.border },
+                    ]}
+                  />
+                </View>
+
+                <View style={styles.timelineContent}>
+                  <View style={styles.versionRow}>
+                    <Text style={[styles.versionText, { color: colors.textPrimary }]}>
+                      v1.2.0
+                    </Text>
+                    <View
+                      style={[
+                        styles.latestBadge,
+                        {
+                          backgroundColor: `${accentColor}15`,
+                          borderColor: `${accentColor}30`,
+                        },
+                      ]}
+                    >
+                      <Text style={[styles.latestBadgeText, { color: accentColor }]}>
+                        LATEST
+                      </Text>
+                    </View>
+                  </View>
+
+                  <View
+                    style={[
+                      styles.card,
+                      {
+                        backgroundColor: isDark ? '#111824' : '#F8FAFC',
+                        borderColor: colors.border,
+                      },
+                    ]}
+                  >
+                    <Text style={[styles.cardTitle, { color: colors.textPrimary }]}>
+                      Android Home Screen Widget
+                    </Text>
+                    <Text style={[styles.cardBody, { color: colors.textSecondary }]}>
+                      Pin SecuBuzz Threat Radar to your home screen for instant visibility into the latest CRITICAL and HIGH briefs. Long-press your home screen → Widgets → SecuBuzz to add it.
+                    </Text>
+                  </View>
+                </View>
+              </View>
+
+              {/* Live Vendor Outages & Health Radar */}
               <View style={styles.timelineRow}>
                 <View style={styles.timelineNodeColumn}>
                   <View style={[styles.timelineOuterDot, { borderColor: accentColor }]}>

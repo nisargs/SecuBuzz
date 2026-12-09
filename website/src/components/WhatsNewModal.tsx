@@ -35,7 +35,7 @@ const RELEASES: ReleaseItem[] = [
     ],
   },
   {
-    version: 'v1.2.0',
+    version: 'Weekly Digest',
     date: 'November 2026',
     tagline: 'Weekly Threat Intelligence Digest, Sticky Navigation & 1-Click Markdown Export',
     highlights: [
