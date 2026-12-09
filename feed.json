@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://ubuntu.com/security/notices/USN-9755-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9755-1",
+    "title": "USN-9755-1: tar vulnerabilities",
+    "headline": "USN-9755-1: tar vulnerabilities",
+    "summary": "A local attacker with write access to a directory being backed up could possibly use this issue to influence the restore process and create, rename or overwrite files outside the intended extraction directory, resulting in unauthorized file modification or privilege escalation. (CVE-2026-18477) It was discovered that tar incorrectly handled hardlink targets when extracting an archive with the --one-top-level option.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-09T22:15:28.000Z",
+    "ingestedAt": "2026-12-09T22:43:41.464Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-18477",
+      "CVE-2026-18508"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
     "sourceUrl": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
     "title": "Supreme Court Extends 1988 Act to Online Video",
@@ -46,6 +66,34 @@
     "isFutureSkew": false,
     "url": "https://blog.cloudflare.com/new-security-audit-skill/",
     "additionalSources": []
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9754-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9754-1",
+    "title": "USN-9754-1: Icinga 2 vulnerabilities",
+    "headline": "USN-9754-1: Icinga 2 vulnerabilities",
+    "summary": "This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2021-37698) It was discovered that Icinga 2 incorrectly validated TLS certificates. This issue was only addressed in Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2025-61909) It was discovered that Icinga 2 did not verify that certificate update messages were sent by a trusted endpoint.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-09T20:04:08.000Z",
+    "ingestedAt": "2026-12-09T22:43:41.467Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2021-37698",
+      "CVE-2025-61909",
+      "CVE-2021-32739",
+      "CVE-2021-32743",
+      "CVE-2024-49369",
+      "CVE-2025-61907",
+      "CVE-2025-61908",
+      "CVE-2026-61550",
+      "CVE-2026-61551",
+      "CVE-2026-61552"
+    ],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:111497",
@@ -297,6 +345,40 @@
     "isFallback": true
   },
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:111466",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111466",
+    "title": "RHSA-2026:111466: Important: openssl security, bug fix, and enhancement update",
+    "headline": "RHSA-2026:111466: Important: openssl security, bug fix, and enhancement update",
+    "summary": "An update for openssl is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-09T18:07:54.000Z",
+    "ingestedAt": "2026-12-09T22:44:33.418Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:111579",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111579",
+    "title": "RHSA-2026:111579: Important: resource-agents security update",
+    "headline": "RHSA-2026:111579: Important: resource-agents security update",
+    "summary": "An update for resource-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-09T18:01:39.000Z",
+    "ingestedAt": "2026-12-09T22:44:33.419Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://ubuntu.com/security/notices/USN-9753-1",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9753-1",
     "title": "USN-9753-1: CUPS vulnerabilities",
@@ -445,6 +527,23 @@
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
     "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:111321",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111321",
+    "title": "RHSA-2026:111321: Important: libimobiledevice security update",
+    "headline": "RHSA-2026:111321: Important: libimobiledevice security update",
+    "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-09T16:10:00.000Z",
+    "ingestedAt": "2026-12-09T22:45:43.749Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
@@ -689,6 +788,23 @@
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/emperador-ransomware-uses-systemkiller/",
     "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:111478",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111478",
+    "title": "RHSA-2026:111478: Important: dovecot security update",
+    "headline": "RHSA-2026:111478: Important: dovecot security update",
+    "summary": "An update for dovecot is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-09T14:38:53.000Z",
+    "ingestedAt": "2026-12-09T22:45:43.748Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/",
@@ -1338,6 +1454,30 @@
     "isFutureSkew": false,
     "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
     "additionalSources": []
+  },
+  {
+    "id": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+    "headline": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "CISA",
+    "publishedAt": "2026-12-09T12:00:00.000Z",
+    "ingestedAt": "2026-12-09T22:43:41.469Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-23871",
+      "CVE-2026-52910",
+      "CVE-2026-131530",
+      "CVE-2026-142748",
+      "CVE-2026-144435",
+      "CVE-2026-145717"
+    ],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
@@ -2040,6 +2180,40 @@
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
     "additionalSources": []
+  },
+  {
+    "id": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+    "title": "Concurrent execution using shared resource with improper synchronization in httpd",
+    "headline": "Concurrent execution using shared resource with improper synchronization in httpd",
+    "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Fortinet FortiGuard PSIRT",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "ingestedAt": "2026-12-09T22:44:33.419Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+    "title": "Denial of service in the SSLVPN",
+    "headline": "Denial of service in the SSLVPN",
+    "summary": "CVSSv3 Score: 5.9 An excessive iteration vulnerability [CWE-834] in the FortiOS SSL VPN FTP proxy response parsing may allow a remote unauthenticated attacker to cause a Denial of Service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Fortinet FortiGuard PSIRT",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "ingestedAt": "2026-12-09T22:45:32.754Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
@@ -8254,168 +8428,5 @@
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:109355",
     "additionalSources": []
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-    "title": "TeamViewer Issues Patch for Critical CVE-2026-125690 Remote Code Execution Vulnerability",
-    "headline": "TeamViewer Issues Patch for Critical CVE-2026-125690 Remote Code Execution Vulnerability",
-    "summary": "TeamViewer released a patch for the critical CVE-2026-125690 vulnerability affecting all supported client applications. The flaw is a chain of weaknesses that allows remote code execution without authentication, enabling attackers to run arbitrary code on affected devices. TeamViewer urges users to install the update immediately and apply a temporary server-side restriction limiting connections to vulnerable devices.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-07T12:21:42.000Z",
-    "ingestedAt": "2026-12-07T13:43:09.416Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-      },
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/teamviewer-remote-code-execution/"
-      },
-      {
-        "source": "Help Net Security",
-        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/"
-      }
-    ],
-    "cves": [
-      "CVE-2026-125690"
-    ]
-  },
-  {
-    "id": "https://cybersecuritynews.com/interac-data-breach/",
-    "sourceUrl": "https://cybersecuritynews.com/interac-data-breach/",
-    "title": "AI-Assisted Breach Exposes Interac Customer Data",
-    "headline": "AI-Assisted Breach Exposes Interac Customer Data",
-    "summary": "Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers. The incident affected fewer than 3,600 customers, was contained within 24 hours, and did not compromise Interac Debit, e-Transfer, or Verified services. Interac recommends customers monitor account activity and advises no immediate action is required beyond standard vigilance.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-07T12:18:05.000Z",
-    "ingestedAt": "2026-12-07T13:43:26.060Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/interac-data-breach/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/",
-    "sourceUrl": "https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/",
-    "title": "NSA Considers Limits on AI Cryptography Research",
-    "headline": "NSA Considers Limits on AI Cryptography Research",
-    "summary": "The U.S. National Security Agency is evaluating broad restrictions on AI-powered cryptography research that would require government security clearances for sensitive work. The agency also considers limiting commercial AI users from searching for cryptographic algorithm flaws, according to two sources familiar with the discussions. The proposals remain in deliberation, and no regulatory action has yet been announced.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-07T12:13:44.000Z",
-    "ingestedAt": "2026-12-07T13:43:26.060Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:109363",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109363",
-    "title": "Red Hat Releases Krb5 Security Update",
-    "headline": "Red Hat Releases Krb5 Security Update",
-    "summary": "Red Hat released a security update for the krb5 package on RHEL 8.4, addressing several critical issues. The update is rated Important by Red Hat Product Security, with CVSS base scores provided for each vulnerability via the referenced CVE links. Apply the update immediately to remediate the identified flaws and preserve Kerberos authentication integrity.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-07T12:11:57.000Z",
-    "ingestedAt": "2026-12-07T17:43:12.061Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:109363",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
-    "sourceUrl": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
-    "title": "Google Fixes Formbox Remote Code Execution Bug",
-    "headline": "Google Fixes Formbox Remote Code Execution Bug",
-    "summary": "Google patched a Formbox vulnerability that let unauthenticated users run arbitrary Python code on a Google server. The flaw was reachable via services.google.com and www.google.com and could expose cloud credentials; no exploitation was reported. Google released the patch on November 26, 2026; administrators should verify Formbox is updated and monitor for anomalies.",
-    "category": "VULNERABILITY",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-07T12:06:54.000Z",
-    "ingestedAt": "2026-12-07T13:43:09.416Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-    "title": "LLM Providers Leak Secrets from User Prompts",
-    "headline": "LLM Providers Leak Secrets from User Prompts",
-    "summary": "Researchers sent almost two million prompts with unique secrets to LLM providers and tracked those secrets appearing in outputs. The study revealed security breaches, prompt theft, and widespread failures to protect customer data, exposing systemic privacy violations. Providers must enforce stricter input sanitization, limit data retention, and perform regular audits to stop future leakage.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Schneier on Security",
-    "publishedAt": "2026-12-07T12:03:20.000Z",
-    "ingestedAt": "2026-12-07T12:44:24.331Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-    "sourceUrl": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-    "title": "Mixpanel Resets Credentials After Open Source Exploit",
-    "headline": "Mixpanel Resets Credentials After Open Source Exploit",
-    "summary": "Mixpanel reset credentials after attackers exploited a vulnerability in third-party open-source software to access its systems. The flaw allowed unauthenticated remote code execution via a path traversal in the open-source component, but no CVE ID is cited. Mixpanel recommends applying the latest patch for the affected library and reviewing access controls to mitigate similar attacks.",
-    "category": "VULNERABILITY",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-07T12:00:38.000Z",
-    "ingestedAt": "2026-12-07T13:43:18.374Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:109352",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109352",
-    "title": "Red Hat Issues Important Update for Curl",
-    "headline": "Red Hat Issues Important Update for Curl",
-    "summary": "Red Hat released an important security update for curl on Red Hat Enterprise Linux 7 Extended Lifecycle Support. The patch fixes multiple vulnerabilities rated Important, with CVSS base scores provided via the CVE references, underscoring significant and critical risk. Apply the update promptly to prevent exploitation and preserve system security.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-07T12:00:10.000Z",
-    "ingestedAt": "2026-12-07T16:44:10.800Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:109352",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "publishedAt": "2026-12-07T12:00:00.000Z",
-    "ingestedAt": "2026-12-07T20:43:11.388Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

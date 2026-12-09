@@ -8419,5 +8419,14 @@
   "https://www.huntress.com/blog/deepfake-fraud-statistics",
   "https://access.redhat.com/errata/RHSA-2026:111482",
   "https://access.redhat.com/errata/RHSA-2026:111479",
-  "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247"
+  "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247",
+  "https://ubuntu.com/security/notices/USN-9755-1",
+  "https://ubuntu.com/security/notices/USN-9754-1",
+  "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+  "https://access.redhat.com/errata/RHSA-2026:111466",
+  "https://access.redhat.com/errata/RHSA-2026:111579",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+  "https://access.redhat.com/errata/RHSA-2026:111478",
+  "https://access.redhat.com/errata/RHSA-2026:111321"
 ]

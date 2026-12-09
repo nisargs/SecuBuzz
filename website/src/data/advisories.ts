@@ -152,6 +152,487 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "GHSA-3hmc-phch-vq53",
+    "cveID": "GHSA-3hmc-phch-vq53",
+    "slug": "ghsa-3hmc-phch-vq53",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "The GraphQL specification permits a single query to repeat the same field multiple times using aliases, with each alias resolved independently by default. Directus did not deduplicate resolver invocations within a single request, meaning each alias triggered a full, independent execution of the underlying resolver.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3hmc-phch-vq53"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-7w35-v7pm-5hfg",
+    "cveID": "GHSA-7w35-v7pm-5hfg",
+    "slug": "ghsa-7w35-v7pm-5hfg",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Directus' GraphQL endpoints (/graphql and /graphql/system) did not deduplicate resolver invocations within a single request.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-7w35-v7pm-5hfg"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-95856",
+    "cveID": "CVE-2026-95856",
+    "slug": "cve-2026-95856",
+    "vendor": "npm",
+    "product": "@circleci/mcp-server-circleci",
+    "name": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 9.5,
+    "severity": "Critical",
+    "cwe": "CWE-78",
+    "ransomware": false,
+    "description": "The run_evaluation_tests tool builds a CircleCI pipeline configuration from caller-supplied input and submits it to the CircleCI API for execution. The promptFiles[].fileName parameter is declared as an unconstrained string and is interpolated, unquoted, into shell commands inside that configuration.",
+    "requiredAction": "Upgrade @circleci/mcp-server-circleci to version 0.16.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95856"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-95855",
+    "cveID": "CVE-2026-95855",
+    "slug": "cve-2026-95855",
+    "vendor": "npm",
+    "product": "@circleci/mcp-server-circleci",
+    "name": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 9,
+    "severity": "Critical",
+    "cwe": "CWE-346",
+    "ransomware": false,
+    "description": "The local MCP server did not validate the Host/Origin headers on incoming requests. A malicious webpage could use a DNS rebinding attack to bypass the browser-to-localhost boundary and reach a user's local MCP server endpoint, invoking MCP tools using the server-held Personal Access Token (PAT) without the user's knowledge or consent.",
+    "requiredAction": "Upgrade @circleci/mcp-server-circleci to version 0.17.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95855"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-95854",
+    "cveID": "CVE-2026-95854",
+    "slug": "cve-2026-95854",
+    "vendor": "npm",
+    "product": "@circleci/mcp-server-circleci",
+    "name": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 4.4,
+    "severity": "Medium",
+    "cwe": "CWE-269",
+    "ransomware": false,
+    "description": "The MCP tools run_pipeline, rerun_workflow, and run_rollback_pipeline were not annotated with destructiveHint, meaning MCP clients and hosts had no machine-readable signal that invoking these tools could trigger irreversible or high-impact actions (e.g., re-running or rolling back a CI pipeline).",
+    "requiredAction": "Upgrade @circleci/mcp-server-circleci to version 0.18.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8xjg-jpfh-5257"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95854"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-71484",
+    "cveID": "CVE-2026-71484",
+    "slug": "cve-2026-71484",
+    "vendor": "npm",
+    "product": "@contract-case/case-connector",
+    "name": "ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.3,
+    "severity": "High",
+    "cwe": "CWE-94",
+    "ransomware": false,
+    "description": "@contract-case/case-connector@0.29.1 starts an unauthenticated gRPC server on loopback when executed. The LOAD_PLUGIN request handler passes the caller-supplied moduleNames field directly into a Node.js dynamic import() call without any validation of the module specifier.",
+    "requiredAction": "Upgrade @contract-case/case-connector to version 0.30.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q786-2x7v-hqmc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71484"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-q27g-6v5j-m8v3",
+    "cveID": "GHSA-q27g-6v5j-m8v3",
+    "slug": "ghsa-q27g-6v5j-m8v3",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus's S3 assets become unavailable after a burst of malformed transformations",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "When making many malformed transformation requests at once, at some point, all assets are being served as 403.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-q27g-6v5j-m8v3"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-hf4r-j8mx-g7pj",
+    "cveID": "GHSA-hf4r-j8mx-g7pj",
+    "slug": "ghsa-hf4r-j8mx-g7pj",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus's S3 assets become unavailable after a burst of HEAD requests",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "There's some tools that use Directus to sync content and assets. Some of those tools use HEAD method, like Shopify, to check the existence of files. Although, when making many HEAD requests at once, at some point, all assets are being served as 403.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-xmvp-c3mm-c5m6",
+    "cveID": "GHSA-xmvp-c3mm-c5m6",
+    "slug": "ghsa-xmvp-c3mm-c5m6",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 4.5,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "When using Directus Flows with the WebHook trigger, all incoming request details are logged including security sensitive data like access and refresh tokens in cookies.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xmvp-c3mm-c5m6"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-mpqv-hhgh-5rvm",
+    "cveID": "GHSA-mpqv-hhgh-5rvm",
+    "slug": "ghsa-mpqv-hhgh-5rvm",
+    "vendor": "npm",
+    "product": "@wbce-d9/app",
+    "name": "d9: Directus allows privilege escalation using Share feature",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5,
+    "severity": "Medium",
+    "cwe": "CWE-269",
+    "ransomware": false,
+    "description": "When sharing an item, user can specify an arbitrary role. It allows user to use a higher-privileged role to see fields that otherwise the user should not be able to see.",
+    "requiredAction": "Upgrade @wbce-d9/app to version 11.3.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mpqv-hhgh-5rvm"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-113777",
+    "cveID": "CVE-2026-113777",
+    "slug": "cve-2026-113777",
+    "vendor": "npm",
+    "product": "@saulx/utils",
+    "name": "Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.3,
+    "severity": "High",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "@saulx/utils versions <= 6.7.2 are vulnerable to server-side prototype pollution (CWE-1321) in the deepMergeArrays() and deepMerge() functions within node.js environments. When either function processes an object derived from untrusted input via JSON.pares(), a proto key is recursively assigned onto Object.prototype, polluting the prototype of all objects in the running process.",
+    "requiredAction": "Upgrade @saulx/utils to version 6.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-h939-v5pf-p5xq"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113777"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-r4h7-v3cc-86rw",
+    "cveID": "GHSA-r4h7-v3cc-86rw",
+    "slug": "ghsa-r4h7-v3cc-86rw",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus is vulnerable to sensitive data exposure as user data is not being redacted when logged",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 4.2,
+    "severity": "Medium",
+    "cwe": "CWE-532",
+    "ransomware": false,
+    "description": "When using Directus Flows to handle CRUD events for users it is possible to log the incoming data to console using the \"Log to Console\" operation and a template string.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-r4h7-v3cc-86rw"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-145479",
+    "cveID": "CVE-2026-145479",
+    "slug": "cve-2026-145479",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Client-controlled `id` on file create becomes the storage-key prefix; prefix-based delete/replace can affect other objects",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 6.8,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "On file create, the id field is only auto-generated when empty, so a client-supplied id flows directly into the storage key. Delete and replace operate on the key prefix, not the exact key. By choosing a short or prefixing id, a caller with create permission can create a record whose deletion also removes unrelated objects sharing that prefix.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9v9p-pxh4-qxj9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145479"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-115583",
+    "cveID": "CVE-2026-115583",
+    "slug": "cve-2026-115583",
+    "vendor": "Go",
+    "product": "imgproxy (v4) · imgproxy",
+    "name": "imgproxy: SVG sanitizer bypass: javascript: href on anchor elements survives sanitization",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "There is a cross-site scripting (XSS) vulnerability in imgproxy's SVG sanitization logic. When IMGPROXY_SANITIZE_SVG is enabled, the sanitizer correctly strips dangerous tags and event handler attributes, but it fails to filter javascript: scheme URIs in href attributes on elements.",
+    "requiredAction": "Upgrade imgproxy (v4) · imgproxy to version 4.0.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-96f3-j94p-x9jv"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115583"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-115581",
+    "cveID": "CVE-2026-115581",
+    "slug": "cve-2026-115581",
+    "vendor": "Go",
+    "product": "imgproxy (v4) · imgproxy",
+    "name": "imgproxy: custom BMP loader heap buffer overflow causes remote process crash",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-122",
+    "ransomware": false,
+    "description": "The decoder accepts arbitrary BMP bit depths for uncompressed BI_RGB input, routes every value greater than or equal to 24 through its 24/32-bit row generator, allocates a row buffer sized for at most four bytes per pixel, and then reads a row sized from the attacker-controlled bit depth.",
+    "requiredAction": "Upgrade imgproxy (v4) · imgproxy to version 4.0.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-55vq-g34m-xp8f"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115581"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-123350",
+    "cveID": "CVE-2026-123350",
+    "slug": "cve-2026-123350",
+    "vendor": "Java (Maven)",
+    "product": "io.kestra:kestra",
+    "name": "Kestra permits execution of soft-deleted flows",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-284",
+    "ransomware": false,
+    "description": "Deleting a flow in Kestra (DELETE /api/v1/{tenant}/flows/{namespace}/{id}) is a soft delete: it writes a new flow revision with deleted = true. After deletion the flow disappears from the UI, from flow listings/search, and from GET .../flows/{namespace}/{id} (which returns 404).",
+    "requiredAction": "Upgrade io.kestra:kestra to version 1.3.39 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-52wv-cgfg-4j6x"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123350"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-123349",
+    "cveID": "CVE-2026-123349",
+    "slug": "cve-2026-123349",
+    "vendor": "Java (Maven)",
+    "product": "io.kestra:kestra",
+    "name": "Kestra: Unauthenticated flow/namespace enumeration oracle in Kestra webhook endpoint via distinguishable \"Flow not found\" vs \"Webhook not found\" responses",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "Kestra's webhook-trigger execution endpoint, GET|POST|PUT /api/v1/{tenant}/executions/webhook/{namespace}/{id}/{key}, is intentionally unauthenticated (its path prefix is listed in kestra.server.basic-auth.open-urls so external systems can fire webhooks).",
+    "requiredAction": "Upgrade io.kestra:kestra to version 1.3.39 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-6wcq-4vx6-rx53"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123349"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-122262",
+    "cveID": "CVE-2026-122262",
+    "slug": "cve-2026-122262",
+    "vendor": "Java (Maven)",
+    "product": "io.kestra:kestra",
+    "name": "Kestra: Verbose error messages leak the internal SQL query and database schema",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-20",
+    "ransomware": false,
+    "description": "Multiple JDBC-backed list/search endpoints in Kestra's REST API accept a client-supplied sort=<field>:<direction> query parameter and pass <field> straight into a jOOQ ORDER BY clause without validating it against a whitelist of sortable columns.",
+    "requiredAction": "Upgrade io.kestra:kestra to version 2.0.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wq8c-j948-fxjx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122262"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-mgv8-5r6j-2gjq",
+    "cveID": "GHSA-mgv8-5r6j-2gjq",
+    "slug": "ghsa-mgv8-5r6j-2gjq",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 5.4,
+    "severity": "Medium",
+    "cwe": "CWE-79",
+    "ransomware": false,
+    "description": "A user with permission to change pages can store HTML in a page's URL path via the Overwrite URL field. The page delete confirmation screen renders that value without escaping, so the markup executes in the browser of any user who opens the confirmation screen for that page — typically an administrator. This allows an ordinary content editor to escalate to administrator.",
+    "requiredAction": "Upgrade django-cms to version 5.0.13 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mgv8-5r6j-2gjq"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-110800",
     "cveID": "CVE-2026-110800",
     "slug": "cve-2026-110800",
@@ -932,499 +1413,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-97388",
-    "cveID": "CVE-2026-97388",
-    "slug": "cve-2026-97388",
-    "vendor": "Composer",
-    "product": "sylius/paypal-plugin",
-    "name": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-345",
-    "ransomware": false,
-    "description": "An unauthenticated attacker could leak a store's PayPal OAuth 2.0 access token and use the server as an SSRF proxy. The refund webhook endpoint (POST /paypal-webhook/api/, route sylius_paypal_webhook_refund_order) did not verify that requests actually originated from PayPal.",
-    "requiredAction": "Upgrade sylius/paypal-plugin to version 1.7.9 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97388"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-102355",
-    "cveID": "CVE-2026-102355",
-    "slug": "cve-2026-102355",
-    "vendor": "npm",
-    "product": "@phala/dcap-qvl",
-    "name": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 8.3,
-    "severity": "High",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "The pure-JavaScript @phala/dcap-qvl verifier does not authenticate the CRLs supplied in DCAP collateral. It decodes each CRL and scans revokedCertificates, but it never verifies the CRL signature, never validates the CRL issuer or uses the pck_crl_issuer_chain the fetcher already returns, and never enforces thisUpdate/nextUpdate. It also fails open on malformed CRLs.",
-    "requiredAction": "Upgrade @phala/dcap-qvl to version 0.5.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102355"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-64673",
-    "cveID": "CVE-2026-64673",
-    "slug": "cve-2026-64673",
-    "vendor": "Go",
-    "product": "terragrunt · gruntwork-io",
-    "name": "Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 6,
-    "severity": "Medium",
-    "cwe": "CWE-409",
-    "ransomware": false,
-    "description": "Terragrunt's experimental IaC engine feature downloads an engine archive from the location given by the engine.source value in your Terragrunt configuration and extracts it locally. When that source is a direct URL, Terragrunt unpacks the returned ZIP archive without limiting the size of the extracted files or how many files are written to disk.",
-    "requiredAction": "Upgrade terragrunt · gruntwork-io to version 1.1.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qchr-fph4-5x9f"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64673"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-67534",
-    "cveID": "CVE-2026-67534",
-    "slug": "cve-2026-67534",
-    "vendor": "npm",
-    "product": "frontmcp",
-    "name": "frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 8.4,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "frontmcp install <source> reads the name and bundle fields from the fetched package's *.manifest.json and uses them to build filesystem paths with no validation. A manifest with \"name\": \"../..\" moves the install directory from ~/.frontmcp/apps/<name> to the user's home directory, and bundle then selects which file inside it gets overwritten with attacker content.",
-    "requiredAction": "Upgrade frontmcp to version 1.5.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67534"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104205",
-    "cveID": "CVE-2026-104205",
-    "slug": "cve-2026-104205",
-    "vendor": "npm",
-    "product": "html-minifier-next",
-    "name": "HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 6.1,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "JSON script content is minified by round-tripping it through JSON.parse()/JSON.stringify(). JSON.stringify() writes < and / literally, so any \\u003C escaping in the source is lost. Frameworks seem to add that escaping (Nuxt, Next.js, and JSON-LD generators) precisely so that a nested </script> inside the data cannot terminate the container, and such payloads routinely carry user-supplied content.",
-    "requiredAction": "Upgrade html-minifier-next to version 7.5.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-34rq-ghfm-r98r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104205"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-110781",
-    "cveID": "CVE-2026-110781",
-    "slug": "cve-2026-110781",
-    "vendor": "Pip",
-    "product": "esphome",
-    "name": "ESPHome: XSS via malformed SSID in the captive portal",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "The captive portal lists nearby WiFi networks. The name of each network came straight from over the air beacon frames and was written into the page as HTML with no encoding, so anyone within WiFi range can broadcast a network whose name is a fragment of HTML and have it run as JavaScript in the browser of whoever opens the portal.",
-    "requiredAction": "Upgrade esphome to version 2026.7.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110781"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-137007",
-    "cveID": "CVE-2026-137007",
-    "slug": "cve-2026-137007",
-    "vendor": "Pip",
-    "product": "django-cms",
-    "name": "django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "The move_plugin admin endpoint copies an arbitrary plugin's content into a placeholder the requester controls, without checking the requester's permission on the placeholder the plugin is copied from. Any staff user can read the content of any plugin in the installation, including pages, sites and clipboards they have no access to.",
-    "requiredAction": "Upgrade django-cms to version 5.0.10 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137007"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-82401",
-    "cveID": "CVE-2026-82401",
-    "slug": "cve-2026-82401",
-    "vendor": "Go",
-    "product": "gogs.io/gogs",
-    "name": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 9.6,
-    "severity": "Critical",
-    "cwe": "CWE-88",
-    "ransomware": false,
-    "description": "The DiffBinary() function in gogs/git-module passes user-controlled branch names to git diff --full-index --binary <base> <head> without --end-of-options. An attacker who pushes a branch named --output=/path/to/target can trigger arbitrary file writes on the server by creating a pull request.",
-    "requiredAction": "Upgrade gogs.io/gogs to version 0.14.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82401"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-84362",
-    "cveID": "CVE-2026-84362",
-    "slug": "cve-2026-84362",
-    "vendor": "Go",
-    "product": "gogs.io/gogs",
-    "name": "Gogs repository API revision argument injection exposes internal details to logs",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-88",
-    "ransomware": false,
-    "description": "Multiple Gogs API endpoints pass user-controlled input to git rev-parse without the --end-of-options separator. An authenticated user can inject git CLI options like --absolute-git-dir through parameters meant for commit SHAs or branch references, leaking the server's full filesystem path to the repository and other internal configuration details to the server-side error logs.",
-    "requiredAction": "Upgrade gogs.io/gogs to version 0.14.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mxrh-2rxr-6mqc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84362"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-86006",
-    "cveID": "CVE-2026-86006",
-    "slug": "cve-2026-86006",
-    "vendor": "Java (Maven)",
-    "product": "com.ctrip.framework.apollo:apollo",
-    "name": "Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 6.9,
-    "severity": "Medium",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "Apollo ConfigService's deprecated v1 notification endpoint is mapped at bare /notifications, but the ClientAuthenticationFilter (which enforces AccessKey signatures) is registered for only /configs/, /configfiles/, /notifications/v2, and /notifications/v2/*.",
-    "requiredAction": "Upgrade com.ctrip.framework.apollo:apollo to version 3.0.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hc48-gfrw-vp96"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86006"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-102644",
-    "cveID": "CVE-2026-102644",
-    "slug": "cve-2026-102644",
-    "vendor": "Go",
-    "product": "portainer · portainer",
-    "name": "Portainer: Authorization Bypass in Docker Dashboard Endpoint",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "Portainer's Docker dashboard endpoint returns aggregate statistics for a Docker environment. The route that serves it, /api/docker/{id}/dashboard, was registered without the environment-level access check that Portainer's access control model relies on, so any authenticated user — including one with no assigned access to the target environment — can retrieve its dashboard metadata.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xgxf-49p8-rqqp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102644"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-104193",
-    "cveID": "CVE-2026-104193",
-    "slug": "cve-2026-104193",
-    "vendor": "Go",
-    "product": "terragrunt · gruntwork-io",
-    "name": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-88",
-    "ransomware": false,
-    "description": "Terragrunt's Content Addressable Storage (CAS) path for Git sources took the ?ref= value from a module source URL and passed it to git fetch as a positional argument without first ending Git's option parsing.",
-    "requiredAction": "Upgrade terragrunt · gruntwork-io to version 1.1.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mgh6-c957-m897"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104193"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77576",
-    "cveID": "CVE-2026-77576",
-    "slug": "cve-2026-77576",
-    "vendor": "Pip",
-    "product": "pygeoapi",
-    "name": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-89",
-    "ransomware": false,
-    "description": "pygeoapi.provider.ogr.OGRProvider constructs OGRLayer.SetAttributeFilter() expressions by directly interpolating unescaped user input from OGC API - Features query parameters and item identifiers. For SQLite/GeoPackage and relational database data sources, this allows SQL injection into the underlying database engine.",
-    "requiredAction": "Upgrade pygeoapi to version 0.23.5 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77576"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-115582",
-    "cveID": "CVE-2026-115582",
-    "slug": "cve-2026-115582",
-    "vendor": "Go",
-    "product": "imgproxy · imgproxy",
-    "name": "imgproxy source-address guard permits CGNAT addresses",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-918",
-    "ransomware": false,
-    "description": "The source-address guard permits addresses in 100.64.0.0/10 because VerifySourceNetwork relies on Go's net.IP.IsPrivate(), which does not classify the RFC 6598 shared address space as private. A request for a reachable CGNAT address therefore proceeds to the TCP dial even when the private-source-address option is disabled.",
-    "requiredAction": "Upgrade imgproxy · imgproxy to version 4.0.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8w7m-q6hg-mfqm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115582"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-776f-wxg7-434f",
-    "cveID": "GHSA-776f-wxg7-434f",
-    "slug": "ghsa-776f-wxg7-434f",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-203",
-    "ransomware": false,
-    "description": "A timing-based user enumeration vulnerability exists in the password reset functionality. When an invalid reset_url parameter is provided, the response time differs by approximately 500ms between existing and non-existing users, enabling reliable user enumeration.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-776f-wxg7-434f"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-636h-q6wh-5978",
-    "cveID": "GHSA-636h-q6wh-5978",
-    "slug": "ghsa-636h-q6wh-5978",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-285",
-    "ransomware": false,
-    "description": "Directus Flows with a manual trigger are not validating whether the user triggering the Flow has permissions to the items provided as payload to the Flow. Depending on what the Flow is set up to do this can lead to the Flow executing potential tasks on the attacker's behalf without authenticating.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-636h-q6wh-5978"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-3xcw-6mj4-4c25",
-    "cveID": "GHSA-3xcw-6mj4-4c25",
-    "slug": "ghsa-3xcw-6mj4-4c25",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "Aggregate functions (min, max) applied to fields with the conceal special type incorrectly return raw database values instead of the masked placeholder. When combined with groupBy, any authenticated user with read access to the affected collection can extract concealed field values, including static API tokens and two-factor authentication secrets from directus_users.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-wc4h-jrwv-c2rx",
-    "cveID": "GHSA-wc4h-jrwv-c2rx",
-    "slug": "ghsa-wc4h-jrwv-c2rx",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus' conceal fields are searchable if read permissions enabled",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-201",
-    "ransomware": false,
-    "description": "A vulnerability allows authenticated users to search concealed/sensitive fields when they have read permissions. While actual values remain masked (****), successful matches can be detected through returned records, enabling enumeration attacks on sensitive data.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-xvm9-4w4p-2x45",
-    "cveID": "GHSA-xvm9-4w4p-2x45",
-    "slug": "ghsa-xvm9-4w4p-2x45",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus' exact version number is exposed by the OpenAPI Spec",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "The exact Directus version number is incorrectly being used as OpenAPI Spec version this means that it is being exposed by the /server/specs/oas endpoint without authentication.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45"
       }
     ],
     "source": "GITHUB"
