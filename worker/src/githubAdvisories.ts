@@ -1,5 +1,86 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-110800",
+    "cveID": "CVE-2026-110800",
+    "slug": "cve-2026-110800",
+    "vendor": "Go",
+    "product": "zitadel · zitadel",
+    "name": "ZITADEL: Server-Side Request Forgery (SSRF) in Organization Domain HTTP Verification",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 2.3,
+    "severity": "Low",
+    "cwe": "CWE-918",
+    "ransomware": false,
+    "description": "A Server-Side Request Forgery (SSRF) vulnerability was discovered in Zitadel affecting: - Organization Domain HTTP Verification: Verifies organization domain ownership by fetching a challenge token from an organization-controlled domain over HTTPS. Organization domain HTTP verification was not routed through the protected HTTP client introduced in GHSA-29jh-8cfq-rr8x.",
+    "requiredAction": "Upgrade zitadel · zitadel to version 1.80.0-v2.20.0.20260729034627-fe935d91b87d or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-93hm-8q29-c8cr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110800"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-110796",
+    "cveID": "CVE-2026-110796",
+    "slug": "cve-2026-110796",
+    "vendor": "Go",
+    "product": "zitadel · zitadel",
+    "name": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 9.3,
+    "severity": "Critical",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "ZITADEL’s hosted login UIs allowed an unauthenticated attacker who knows only a victim’s login name to register an attacker-controlled passkey (or other authenticator) on the victim’s account, then complete login as that user. Enrollment was accepted on an identify-only login session/request—after the username was submitted, but before any password or other primary factor was verified.",
+    "requiredAction": "Upgrade zitadel · zitadel to version 1.80.0-v2.20.0.20260729034556-6fa5c0e66275 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110796"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-110801",
+    "cveID": "CVE-2026-110801",
+    "slug": "cve-2026-110801",
+    "vendor": "Go",
+    "product": "zitadel · zitadel",
+    "name": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 9.1,
+    "severity": "Critical",
+    "cwe": "CWE-290",
+    "ransomware": false,
+    "description": "ZITADEL’s hosted Login V1 UI allowed an unauthenticated attacker to create a user account bound to an arbitrary external identity provider (IdP) identity without completing authentication at that IdP.",
+    "requiredAction": "Upgrade zitadel · zitadel to version 1.80.0-v2.20.0.20260729035040-a17af0fe934f or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-738m-7888-jfv8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110801"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-103934",
     "cveID": "CVE-2026-103934",
     "slug": "cve-2026-103934",
@@ -1192,79 +1273,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-8f7q-f7xm-6c38",
-    "cveID": "GHSA-8f7q-f7xm-6c38",
-    "slug": "ghsa-8f7q-f7xm-6c38",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus Has Improper Permission Handling on Deleted Fields",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 4.6,
-    "severity": "Medium",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "Directus does not properly clean up field-level permissions when a field is deleted. If a new field with the same name is created later, the system automatically re-applies the old permissions, which can lead to unauthorized access.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.6.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-115761",
-    "cveID": "CVE-2026-115761",
-    "slug": "cve-2026-115761",
-    "vendor": "Go",
-    "product": "terragrunt · gruntwork-io",
-    "name": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 2.8,
-    "severity": "Low",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "Terragrunt's provider cache server runs a local HTTP server so that OpenTofu/Terraform can fetch providers through a shared on-disk cache. Its provider registry API routes are gated by a per-run bearer token, but in affected versions the provider download route, GET /downloads/<remote_host>/<remote_path>, was registered as a guessable unauthenticated URI.",
-    "requiredAction": "Upgrade terragrunt · gruntwork-io to version 1.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hcvx-6gpv-2x44"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115761"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-pmhq-qp9h-4gr9",
-    "cveID": "GHSA-pmhq-qp9h-4gr9",
-    "slug": "ghsa-pmhq-qp9h-4gr9",
-    "vendor": "npm",
-    "product": "@wbce-d9/utils",
-    "name": "d9: Directus incorrectly handles `_in` filter",
-    "dateAdded": "2026-12-08",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "Directus >=9.23.0, <=v10.5.3 improperly handles _in, _nin operators. It evaluates empty arrays as valid so expressions like {\"role\": {\"_in\": $CURRENT_USER.some_field}} would evaluate to true allowing the request to pass.",
-    "requiredAction": "Upgrade @wbce-d9/utils to version 10.0.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9"
       }
     ],
     "source": "GITHUB"

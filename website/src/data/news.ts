@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-iis-faces-severe-nemesiis-vulnerability-affdf9a8",
+    "title": "Microsoft IIS Faces Severe NemesIIS Vulnerability",
+    "summary": "Microsoft’s Internet Information Services (IIS) is affected by the NemesIIS vulnerability, a severe flaw in the Windows web server software. The flaw permits remote code execution with elevated privileges, posing a critical high risk to servers. Microsoft released a Patch Tuesday update; administrators should apply it immediately to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+    "publishedAt": "2026-12-09T19:51:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-iis-faces-severe-nemesiis-vulnerability",
+      "article-affdf9a8",
+      "affdf9a8",
+      "microsoft-iis-faces-severe-nemesiis-vulnerability-129e9a"
+    ]
+  },
+  {
+    "slug": "cve-2026-146624-local-privilege-escalation-in-res-3cc292dd",
+    "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
+    "summary": "Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
+    "publishedAt": "2026-12-09T19:50:02.000Z",
+    "cves": [
+      "CVE-2026-146624"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-146624-local-privilege-escalation-in-res",
+      "article-3cc292dd",
+      "3cc292dd",
+      "cve-2026-146624-local-privilege-escalation-in-res-1f934d",
+      "cve-2026-146624-local-privilege-escalation-in-res-ssh-keygen"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111662-important-kernel-security-update-3cc79db9",
+    "title": "RHSA-2026:111662: Important: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111662",
+    "publishedAt": "2026-12-09T19:45:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111662-important-kernel-security-update",
+      "article-3cc79db9",
+      "3cc79db9",
+      "rhsa-2026-111662-important-kernel-security-update-2eef10"
+    ]
+  },
+  {
     "slug": "grafana-privilege-escalation-via-pending-invitatio-bc361995",
     "title": "Grafana Privilege Escalation via Pending Invitations",
     "summary": "Grafana Enterprise and OSS versions before 12.4.17, 13.0.15, 13.1.12, 13.2.8, 13.3.3, and 12.3.11 contain a privilege-escalation flaw via pending organization invitations during user signup. The flaw lets unauthenticated actors gain elevated rights, exposing dashboards and data, and no public exploit is known. Apply the vendor’s patch or disable pending invitations to mitigate the risk.",
@@ -46,6 +103,45 @@ export const news: NewsBrief[] = [
       "28887575",
       "fortra-dcs-enables-macro-execution-during-attachme-1ee3be",
       "fortra-dcs-enables-macro-execution-during-attachment-protect"
+    ]
+  },
+  {
+    "slug": "cisco-secure-email-cve-2026-131530-exploited-b62b133c",
+    "title": "Cisco Secure Email CVE-2026-131530 Exploited",
+    "summary": "Cisco Secure Email Gateway is affected by CVE-2026-131530, a code injection vulnerability that has been exploited. The flaw permits critical remote code execution by injecting malicious code into the email processing pipeline, threatening infrastructure integrity. Cisco released a patch; administrators should apply it immediately and monitor for anomalous daily activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250",
+    "publishedAt": "2026-12-09T19:15:58.000Z",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-secure-email-cve-2026-131530-exploited",
+      "article-b62b133c",
+      "b62b133c",
+      "cisco-secure-email-cve-2026-131530-exploited-1b599e"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111663-important-kernel-rt-security-upda-70a72c01",
+    "title": "RHSA-2026:111663: Important: kernel-rt security update",
+    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111663",
+    "publishedAt": "2026-12-09T18:49:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111663-important-kernel-rt-security-upda",
+      "article-70a72c01",
+      "70a72c01",
+      "rhsa-2026-111663-important-kernel-rt-security-upda-2eef11",
+      "rhsa-2026-111663-important-kernel-rt-security-update"
     ]
   },
   {
@@ -100,6 +196,25 @@ export const news: NewsBrief[] = [
       "article-5f273400",
       "5f273400",
       "cloudflare-graphql-api-threat-hunting-guide-57dd82"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111509-important-kernel-security-bug-fix-795fd55a",
+    "title": "RHSA-2026:111509: Important: kernel security, bug fix, and enhancement update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111509",
+    "publishedAt": "2026-12-09T18:09:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111509-important-kernel-security-bug-fix",
+      "article-795fd55a",
+      "795fd55a",
+      "rhsa-2026-111509-important-kernel-security-bug-fix-2eef0c",
+      "rhsa-2026-111509-important-kernel-security-bug-fix-and-enhan"
     ]
   },
   {
@@ -289,6 +404,26 @@ export const news: NewsBrief[] = [
       "f1731cf0",
       "microsoft-net-framework-vulnerability-cve-2026-142-215508",
       "microsoft-net-framework-vulnerability-cve-2026-142748"
+    ]
+  },
+  {
+    "slug": "microsoft-removes-cve-2026-142748-from-updates-5361d886",
+    "title": "Microsoft Removes CVE-2026-142748 from Updates",
+    "summary": "Microsoft removed incorrectly added rows referencing CVE-2026-142748, a .NET Framework remote code execution vulnerability, from its Security Updates table. The CVE was mistakenly listed; no active exploitation or patch was required, and the vulnerability was not present in the product. Users should verify that their systems are not affected and no further action is needed beyond standard update practices.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+    "publishedAt": "2026-12-09T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-removes-cve-2026-142748-from-updates",
+      "article-5361d886",
+      "5361d886",
+      "microsoft-removes-cve-2026-142748-from-updates-1fc180"
     ]
   },
   {
@@ -577,6 +712,24 @@ export const news: NewsBrief[] = [
       "f240056e",
       "turntag-malware-alters-safety-settings-on-internet-f751f4",
       "turntag-malware-alters-safety-settings-on-internet-exposed-p"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111481-moderate-gawk-security-update-ae170c19",
+    "title": "RHSA-2026:111481: Moderate: gawk security update",
+    "summary": "An update for gawk is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111481",
+    "publishedAt": "2026-12-09T14:24:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111481-moderate-gawk-security-update",
+      "article-ae170c19",
+      "ae170c19",
+      "rhsa-2026-111481-moderate-gawk-security-update-2eef09"
     ]
   },
   {
@@ -9595,154 +9748,6 @@ export const news: NewsBrief[] = [
       "eaf8adbe",
       "rhsa-2026-109324-important-libreoffice-security-up-2ee490",
       "rhsa-2026-109324-important-libreoffice-security-update"
-    ]
-  },
-  {
-    "slug": "german-police-shut-down-seva-crypto-laundering-ser-13f6ca78",
-    "title": "German Police Shut Down SEVA Crypto Laundering Service",
-    "summary": "German authorities dismantled the SEVA cryptocurrency laundering service, which served Conti, Rhysida, and other cybercrime groups. The platform, operating since at least 2015, offered money-laundering as a service primarily to Russian-speaking customers and facilitated the movement of over €270 million. Four individuals were arrested, and the seized assets were frozen; law enforcement continues to investigate the broader network.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/",
-    "publishedAt": "2026-12-07T09:38:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "german-police-shut-down-seva-crypto-laundering-ser",
-      "article-13f6ca78",
-      "13f6ca78",
-      "german-police-shut-down-seva-crypto-laundering-ser-5c08de",
-      "german-police-shut-down-seva-crypto-laundering-service"
-    ]
-  },
-  {
-    "slug": "synology-exposes-nas-files-via-cms-flaws-177e61e0",
-    "title": "Synology Exposes NAS Files via CMS Flaws",
-    "summary": "Synology disclosed eight vulnerabilities in its Central Management System package for NAS devices. The flaws enable remote attackers to read or alter files, with several capable of disrupting service; one bug requires no authentication. Synology marked the issues as resolved in its December 3, 2026 advisory and recommends installing the latest firmware updates.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-synology-nas-flaws/",
-    "publishedAt": "2026-12-07T09:37:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "synology-exposes-nas-files-via-cms-flaws",
-      "article-177e61e0",
-      "177e61e0",
-      "synology-exposes-nas-files-via-cms-flaws-fab8a1"
-    ]
-  },
-  {
-    "slug": "openai-anthropic-find-flaws-in-p-256-cryptography-c9640f65",
-    "title": "OpenAI, Anthropic Find Flaws in P-256 Cryptography",
-    "summary": "OpenAI and Anthropic models detected mathematical flaws in the P-256 elliptic-curve algorithm as browsers plan to phase it out. The vulnerabilities stem from weaknesses in the curve’s underlying math, potentially weakening key exchange and digital signature security. No public exploits are known; developers should monitor browser updates and consider alternative curves for cryptographic operations.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-    "publishedAt": "2026-12-07T09:35:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openai-anthropic-find-flaws-in-p-256-cryptography",
-      "article-c9640f65",
-      "c9640f65",
-      "openai-anthropic-find-flaws-in-p-256-cryptography-17e717"
-    ]
-  },
-  {
-    "slug": "parrot-os-7-5-launches-with-updated-metasploit-and-7628441d",
-    "title": "Parrot OS 7.5 Launches with Updated Metasploit and Kernel",
-    "summary": "Parrot Security released Parrot OS 7.5 on December 5, featuring Metasploit 6.5.8, new security utilities, and Linux kernel 7.2.11. The update resolves a package conflict that previously blocked OpenVAS installation on the Echo series, improving tool compatibility. A Hyprland live edition is also included, offering an alternative desktop environment while KDE Plasma remains the default.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/parrot-os-7-5-released/",
-    "publishedAt": "2026-12-07T09:23:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "parrot-os-7-5-launches-with-updated-metasploit-and",
-      "article-7628441d",
-      "7628441d",
-      "parrot-os-7-5-launches-with-updated-metasploit-and-4ca8b5",
-      "parrot-os-7-5-launches-with-updated-metasploit-and-kernel"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-109323-moderate-qt5-qtbase-security-upda-ed1b1d7b",
-    "title": "RHSA-2026:109323: Moderate: qt5-qtbase security update",
-    "summary": "An update for qt5-qtbase is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109323",
-    "publishedAt": "2026-12-07T09:13:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-109323-moderate-qt5-qtbase-security-upda",
-      "article-ed1b1d7b",
-      "ed1b1d7b",
-      "rhsa-2026-109323-moderate-qt5-qtbase-security-upda-2ee490",
-      "rhsa-2026-109323-moderate-qt5-qtbase-security-update"
-    ]
-  },
-  {
-    "slug": "lg-energy-halts-production-after-cyberattack-fd09facd",
-    "title": "LG Energy Halts Production After Cyberattack",
-    "summary": "LG Energy Solution suspended battery production at all 15 plants worldwide after detecting a cyberattack on December 6, 2026. The attack forced the company to shut down network systems to prevent further damage, halting domestic and overseas operations. Seven plants resumed production by 3 p.m.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/",
-    "publishedAt": "2026-12-07T09:01:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lg-energy-halts-production-after-cyberattack",
-      "article-fd09facd",
-      "fd09facd",
-      "lg-energy-halts-production-after-cyberattack-4a4785"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-kernel-update-for-rhel-9-4-3ad09fdc",
-    "title": "Red Hat Issues Critical Kernel Update for RHEL 9.4",
-    "summary": "Red Hat released a critical kernel security update for Enterprise Linux 9.4 Update Services for SAP Solutions. The update fixes several high-severity kernel flaws, including privilege escalation and memory corruption, with CVSS scores up to 9.5; no public exploits yet. Customers should apply the patch immediately and verify kernel version; Red Hat recommends disabling vulnerable modules as a temporary mitigation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109149",
-    "publishedAt": "2026-12-07T09:01:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-kernel-update-for-rhel-9-4",
-      "article-3ad09fdc",
-      "3ad09fdc",
-      "red-hat-issues-critical-kernel-update-for-rhel-9-4-2ee489"
-    ]
-  },
-  {
-    "slug": "mitel-confirms-active-exploitation-of-micollab-vul-ef146e31",
-    "title": "Mitel Confirms Active Exploitation of MiCollab Vulnerabilities",
-    "summary": "Mitel confirmed that attackers are actively exploiting critical vulnerabilities in its MiCollab and MiVoice Business Solution Virtual Instance products. The flaws enable unauthenticated remote code execution via malformed SIP messages, allowing attackers to take full control; a public PoC confirms the exploit. Mitel released patches; customers must apply them immediately and limit external network exposure.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/mitel-vulnerabilities-actively-exploited/",
-    "publishedAt": "2026-12-07T08:55:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mitel-confirms-active-exploitation-of-micollab-vul",
-      "article-ef146e31",
-      "ef146e31",
-      "mitel-confirms-active-exploitation-of-micollab-vul-4e7569",
-      "mitel-confirms-active-exploitation-of-micollab-vulnerabiliti"
     ]
   }
 ];
