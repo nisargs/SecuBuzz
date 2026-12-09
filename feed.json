@@ -32,6 +32,40 @@
     "additionalSources": []
   },
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:110850",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110850",
+    "title": "RHSA-2026:110850: Moderate: container-tools:rhel8 security update",
+    "headline": "RHSA-2026:110850: Moderate: container-tools:rhel8 security update",
+    "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-08T23:18:49.000Z",
+    "ingestedAt": "2026-12-09T00:43:30.253Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:110844",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110844",
+    "title": "RHSA-2026:110844: Important: gvisor-tap-vsock security update",
+    "headline": "RHSA-2026:110844: Important: gvisor-tap-vsock security update",
+    "summary": "An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-08T23:12:59.000Z",
+    "ingestedAt": "2026-12-09T00:43:30.255Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:110841",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110841",
     "title": "RHSA-2026:110841: Important: gvisor-tap-vsock security update",
@@ -329,6 +363,38 @@
     "isFutureSkew": false,
     "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
     "additionalSources": []
+  },
+  {
+    "id": "https://ubuntu.com/security/notices/USN-9749-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9749-1",
+    "title": "USN-9749-1: Suricata vulnerabilities",
+    "headline": "USN-9749-1: Suricata vulnerabilities",
+    "summary": "This issue only affected Ubuntu 16.04 LTS. (CVE-2016-10728) It was discovered that Suricata did not check the IP protocol when matching IPv4 fragments during reassembly. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2017-7177) It was discovered that Suricata performed redundant content inspection on network traffic matching certain signatures.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-08T20:15:37.000Z",
+    "ingestedAt": "2026-12-09T00:46:27.933Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2016-10728",
+      "CVE-2017-7177",
+      "CVE-2017-15377",
+      "CVE-2018-6794",
+      "CVE-2018-10242",
+      "CVE-2019-18625",
+      "CVE-2019-18792",
+      "CVE-2023-35852",
+      "CVE-2024-32663",
+      "CVE-2024-37151",
+      "CVE-2024-38535",
+      "CVE-2024-45796",
+      "CVE-2024-55626",
+      "CVE-2025-29918"
+    ],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://ubuntu.com/security/notices/USN-9744-1",
@@ -745,6 +811,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:110688",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/claude-cryptography-safeguards/",
+    "sourceUrl": "https://cybersecuritynews.com/claude-cryptography-safeguards/",
+    "title": "Anthropic Prohibits Claude Assistance Developing Cryptography Attacks",
+    "headline": "Anthropic Prohibits Claude Assistance Developing Cryptography Attacks",
+    "summary": "Anthropic expanded Claude AI safeguards on December 8 to stop users developing new or improved attacks on widely used cryptography. The protections cover encryption securing online banking and email, and the Usage Policy now prohibits using Claude to solve underlying mathematical problems. Organizations should enforce this restriction in Claude acceptable-use policies and block requests seeking cryptographic attack development assistance.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-08T18:08:24.000Z",
+    "ingestedAt": "2026-12-09T00:45:37.400Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/claude-cryptography-safeguards/",
     "additionalSources": []
   },
   {
@@ -2801,6 +2883,49 @@
       "CVE-2026-74580"
     ],
     "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+    "title": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
+    "headline": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must connect to a malicious server. The following CVEs are assigned: CVE-2026-135317.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "ingestedAt": "2026-12-09T00:44:16.439Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-135317"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+    "title": "ZDI-26-1220/1221: Microsoft Windows EMF File Parsing Vulnerability Exposes NTLM Responses",
+    "headline": "ZDI-26-1220/1221: Microsoft Windows EMF File Parsing Vulnerability Exposes NTLM Responses",
+    "summary": "Microsoft Windows users are at risk from a flaw in EMF file parsing that can expose NTLM authentication responses. The vulnerability, identified as CVE-2026-121680, requires user interaction, such as opening a malicious file or visiting a compromised webpage. Microsoft has released a patch; administrators should update affected systems promptly to prevent potential credential exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "ingestedAt": "2026-12-09T00:44:16.440Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-121680"
+    ],
+    "additionalSources": [
+      {
+        "source": "ZDI Advisories",
+        "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1220/"
+      }
+    ],
     "isFallback": true
   },
   {
@@ -8294,103 +8419,5 @@
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/critical-plc2shell-flaw/",
     "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
-    "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
-    "headline": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
-    "summary": "Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-04T09:17:04.000Z",
-    "ingestedAt": "2026-12-04T10:20:12.677Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/",
-    "sourceUrl": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/",
-    "title": "Veeam Patches Critical Remote Code Execution Vulnerabilities in Software",
-    "headline": "Veeam Patches Critical Remote Code Execution Vulnerabilities in Software",
-    "summary": "Veeam has disclosed critical vulnerabilities affecting Veeam Backup and Replication that could allow remote attackers to gain full administrator access. Detailed in security advisory KB4948, the underlying flaws enable arbitrary code execution on backup servers and unauthorized exposure of saved credentials across enterprise environments. Administrators must upgrade affected backup infrastructure to version 13.1.",
-    "category": "VULNERABILITY",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-04T09:02:18.000Z",
-    "ingestedAt": "2026-12-04T09:43:34.967Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-    "sourceUrl": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-    "title": "F5 Acquires Zenity for $700M AI Security",
-    "headline": "F5 Acquires Zenity for $700M AI Security",
-    "summary": "F5 announced the acquisition of Zenity for $700 million, marking its third AI security purchase in 15 months after acquiring CalypsoAI for $180 million and SurePath AI for $50 million. The deal expands F5's portfolio in AI agent security, positioning it to offer threat detection and response solutions. No immediate technical remediation is required; the acquisition is a strategic investment.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-04T08:54:17.000Z",
-    "ingestedAt": "2026-12-04T09:43:38.939Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-    "title": "Woolworths Breach Exposes 14 Million Australian Customers",
-    "headline": "Woolworths Breach Exposes 14 Million Australian Customers",
-    "summary": "Woolworths Group disclosed a data breach that exposed personal information of 14 million Australians. Attackers accessed a customer database containing names, addresses, phone numbers, and payment details, potentially enabling identity theft and fraud. The company notified affected customers, offered credit monitoring services, and is investigating the breach source while tightening security controls.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-04T08:38:40.000Z",
-    "ingestedAt": "2026-12-04T08:43:15.392Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/aws-detects-ai-agent/",
-    "sourceUrl": "https://cybersecuritynews.com/aws-detects-ai-agent/",
-    "title": "AWS Detects AI Agent Executing 94 Attack Actions",
-    "headline": "AWS Detects AI Agent Executing 94 Attack Actions",
-    "summary": "AWS logged 94 intrusion actions in 12.7 minutes against a decoy server, attributing them to an autonomous AI agent. The MadPot honeypot captured rapid credential dumping, lateral movement, and data exfiltration attempts, but no successful compromise was reported. Teams should monitor AI-driven attack patterns, enforce strict access controls, and use behavioral analytics to detect similar automated intrusions.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-04T08:30:21.000Z",
-    "ingestedAt": "2026-12-04T10:20:24.614Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/aws-detects-ai-agent/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/woolworths-data-breach/",
-    "sourceUrl": "https://cybersecuritynews.com/woolworths-data-breach/",
-    "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
-    "headline": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
-    "summary": "Woolworths Group disclosed on December 4 that cybercriminals gained access to a database holding about 14 million Australian customer and loyalty program records. The supermarket operator told the Australian Securities Exchange that it was still assessing how many people were affected.",
-    "category": "BREACH",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-04T08:27:16.000Z",
-    "ingestedAt": "2026-12-04T10:20:12.671Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

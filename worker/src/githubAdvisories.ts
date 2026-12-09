@@ -1,5 +1,143 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-vwcw-r26r-22cc",
+    "cveID": "GHSA-vwcw-r26r-22cc",
+    "slug": "ghsa-vwcw-r26r-22cc",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "Delegated django CMS administrators can take over superuser accounts",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.2,
+    "severity": "High",
+    "cwe": "CWE-269",
+    "ransomware": false,
+    "description": "When the CMS permission system is enabled (CMS_PERMISSION = True), a staff user who has been delegated user management rights can change the password of a superuser account through the \"Users (page)\" admin, and then log in as that superuser. This converts a scoped, delegated administrator into a full site administrator.",
+    "requiredAction": "Upgrade django-cms to version 5.0.10 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-8rrx-5c4m-whxc",
+    "cveID": "GHSA-8rrx-5c4m-whxc",
+    "slug": "ghsa-8rrx-5c4m-whxc",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "django-cms missing authorization exposes non-PageContent plugin content",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "The frontend-editing object endpoints render_object_preview and render_object_edit performed no object-level authorization for objects that are not PageContent.",
+    "requiredAction": "Upgrade django-cms to version 5.0.11 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-cx9c-3cc5-gg94",
+    "cveID": "GHSA-cx9c-3cc5-gg94",
+    "slug": "ghsa-cx9c-3cc5-gg94",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "django-cms privilege escalation via global page permissions",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 6,
+    "severity": "Medium",
+    "cwe": "CWE-266",
+    "ransomware": false,
+    "description": "On installations running with CMS_PERMISSION = True, a non-superuser delegate whose only elevated right is can_change_permissions can use the Page global permissions admin to grant themselves — or any other account — page rights they do not hold, including can_publish, can_delete, can_change_advanced_settings and can_move_page, site-wide.",
+    "requiredAction": "Upgrade django-cms to version 5.0.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-g52p-phr3-hvx9",
+    "cveID": "GHSA-g52p-phr3-hvx9",
+    "slug": "ghsa-g52p-phr3-hvx9",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "Django-cms page-add authorization bypass",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-639",
+    "ransomware": false,
+    "description": "In installations running with CMS_PERMISSION = True (delegated page-permission mode), a staff user whose page permissions are confined to one part of the page tree can create pages anywhere in the tree, including at the root level.",
+    "requiredAction": "Upgrade django-cms to version 5.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-79vf-xh44-8cpm",
+    "cveID": "GHSA-79vf-xh44-8cpm",
+    "slug": "ghsa-79vf-xh44-8cpm",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+    "dateAdded": "2026-12-09",
+    "dueDate": "",
+    "cvss": 7.1,
+    "severity": "High",
+    "cwe": "CWE-200",
+    "ransomware": false,
+    "description": "A staff user with permission to edit a single placeholder can read the rendered content of any plugin in the installation, including plugins on pages and in clipboards they have no permission for. The same request also creates a plugin whose parent lies outside its own placeholder, corrupting the plugin tree.",
+    "requiredAction": "Upgrade django-cms to version 5.0.12 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-ppqv-h89f-6q9p",
+    "cveID": "GHSA-ppqv-h89f-6q9p",
+    "slug": "ghsa-ppqv-h89f-6q9p",
+    "vendor": "Pip",
+    "product": "django-cms",
+    "name": "Django CMS wizard permits cross-site page creation through an unvalidated parent",
+    "dateAdded": "2026-12-08",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "The django CMS page-creation wizard accepts an origin page from another Django Site and can authorize creation against the current site's permissions while attaching the new page to a parent on the other site.",
+    "requiredAction": "Upgrade django-cms to version 5.1.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-976q-w6ch-6w82",
     "cveID": "GHSA-976q-w6ch-6w82",
     "slug": "ghsa-976q-w6ch-6w82",
@@ -1107,168 +1245,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77284"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63008",
-    "cveID": "CVE-2026-63008",
-    "slug": "cve-2026-63008",
-    "vendor": "Composer",
-    "product": "kimai/kimai",
-    "name": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-89",
-    "ransomware": false,
-    "description": "The SearchHelper class in Kimai interpolates user-controlled meta-field names from search terms directly into DQL (Doctrine Query Language) queries without sanitization. When a search term is formatted as FIELDNAME:VALUE, the FIELDNAME portion is parsed by SearchTermPart and used as-is to construct DQL subquery aliases via string concatenation in sprintf().",
-    "requiredAction": "Upgrade kimai/kimai to version 2.60.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9cxw-hp3c-637x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63008"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62970",
-    "cveID": "CVE-2026-62970",
-    "slug": "cve-2026-62970",
-    "vendor": "Pip",
-    "product": "nextcloud-mcp-server",
-    "name": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 8.6,
-    "severity": "High",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "The management endpoints PATCH /api/v1/users/{user_id}/scopes and GET /api/v1/users/{user_id}/access authenticate via _extract_basic_auth, which validates only that the Basic-auth username equals the {user_id} path segment — the password is never checked.",
-    "requiredAction": "Upgrade nextcloud-mcp-server to version 0.126.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-64854",
-    "cveID": "CVE-2026-64854",
-    "slug": "cve-2026-64854",
-    "vendor": "Go",
-    "product": "versitygw · versity",
-    "name": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 9.8,
-    "severity": "Critical",
-    "cwe": "CWE-90",
-    "ransomware": false,
-    "description": "A pre-authentication LDAP filter injection in the LDAP IAM backend allows any unauthenticated network attacker to extract the S3 secret key of any LDAP-backed user (including admin-role users) via a blind boolean oracle, and subsequently authenticate to the gateway as that user with full privileges.",
-    "requiredAction": "Upgrade versitygw · versity to version 1.7.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-64853",
-    "cveID": "CVE-2026-64853",
-    "slug": "cve-2026-64853",
-    "vendor": "Go",
-    "product": "versitygw · versity",
-    "name": "Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "versitygw validates the X-Amz-Copy-Source header with one parser (utils.ValidateCopySource) but the POSIX/ScoutFS storage backend re-parses the very same header with a different parser (backend.ParseCopySource) before joining it onto the on-disk path.",
-    "requiredAction": "Upgrade versitygw · versity to version 1.7.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4j3m-92w4-89g3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64853"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62375",
-    "cveID": "CVE-2026-62375",
-    "slug": "cve-2026-62375",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.opendj:opendj-server-legacy",
-    "name": "OpenDJ Unbounded VLV offset array allocation → memory-exhaustion DoS",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-190",
-    "ransomware": false,
-    "description": "A VLV by-offset request carries attacker-controlled beforeCount, afterCount and offset integers. VLVRequestControl.decode reads them with no range validation, and the by-offset evaluation computes count = 1 + beforeCount + afterCount and allocates new long[count] without clamping it to the actual list size.",
-    "requiredAction": "Upgrade org.openidentityplatform.opendj:opendj-server-legacy to version 5.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q4wx-wj4j-4657"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62375"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62373",
-    "cveID": "CVE-2026-62373",
-    "slug": "cve-2026-62373",
-    "vendor": "Java (Maven)",
-    "product": "org.openidentityplatform.opendj:opendj-server-legacy",
-    "name": "OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter",
-    "dateAdded": "2026-12-07",
-    "dueDate": "",
-    "cvss": 6.6,
-    "severity": "Medium",
-    "cwe": "CWE-502",
-    "ransomware": false,
-    "description": "The CVE-2026-46495 fix scoped its JEP 290 deserialization filter to the JMX authentication credentials only (jmx.remote.rmi.server.credentials.filter.pattern). No connector-wide jmx.remote.rmi.server.serial.filter.pattern and no JVM-wide jdk.serialFilter are configured.",
-    "requiredAction": "Upgrade org.openidentityplatform.opendj:opendj-server-legacy to version 5.1.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qj63-3vrg-vcfx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62373"
       }
     ],
     "source": "GITHUB"

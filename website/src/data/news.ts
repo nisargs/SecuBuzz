@@ -48,6 +48,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-110850-moderate-container-tools-rhel8-se-273769de",
+    "title": "RHSA-2026:110850: Moderate: container-tools:rhel8 security update",
+    "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110850",
+    "publishedAt": "2026-12-08T23:18:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110850-moderate-container-tools-rhel8-se",
+      "article-273769de",
+      "273769de",
+      "rhsa-2026-110850-moderate-container-tools-rhel8-se-2eeea4",
+      "rhsa-2026-110850-moderate-container-tools-rhel8-security-upd"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110844-important-gvisor-tap-vsock-securi-0b424396",
+    "title": "RHSA-2026:110844: Important: gvisor-tap-vsock security update",
+    "summary": "An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110844",
+    "publishedAt": "2026-12-08T23:12:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110844-important-gvisor-tap-vsock-securi",
+      "article-0b424396",
+      "0b424396",
+      "rhsa-2026-110844-important-gvisor-tap-vsock-securi-2eeea3",
+      "rhsa-2026-110844-important-gvisor-tap-vsock-security-update"
+    ]
+  },
+  {
     "slug": "rhsa-2026-110841-important-gvisor-tap-vsock-securi-095b5d36",
     "title": "RHSA-2026:110841: Important: gvisor-tap-vsock security update",
     "summary": "An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -380,6 +418,39 @@ export const news: NewsBrief[] = [
       "fada3c1d",
       "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-214825",
       "aws-cdk-bootstrap-bucket-ownership-vulnerability-cve-2026-14"
+    ]
+  },
+  {
+    "slug": "usn-9749-1-suricata-vulnerabilities-b2dfc02e",
+    "title": "USN-9749-1: Suricata vulnerabilities",
+    "summary": "This issue only affected Ubuntu 16.04 LTS. (CVE-2016-10728) It was discovered that Suricata did not check the IP protocol when matching IPv4 fragments during reassembly. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2017-7177) It was discovered that Suricata performed redundant content inspection on network traffic matching certain signatures.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9749-1",
+    "publishedAt": "2026-12-08T20:15:37.000Z",
+    "cves": [
+      "CVE-2016-10728",
+      "CVE-2017-7177",
+      "CVE-2017-15377",
+      "CVE-2018-6794",
+      "CVE-2018-10242",
+      "CVE-2019-18625",
+      "CVE-2019-18792",
+      "CVE-2023-35852",
+      "CVE-2024-32663",
+      "CVE-2024-37151",
+      "CVE-2024-38535",
+      "CVE-2024-45796",
+      "CVE-2024-55626",
+      "CVE-2025-29918"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9749-1-suricata-vulnerabilities",
+      "article-b2dfc02e",
+      "b2dfc02e",
+      "usn-9749-1-suricata-vulnerabilities-7e2523"
     ]
   },
   {
@@ -856,6 +927,25 @@ export const news: NewsBrief[] = [
       "article-7c231d16",
       "7c231d16",
       "red-hat-issues-flatpak-security-update-2eee9c"
+    ]
+  },
+  {
+    "slug": "anthropic-prohibits-claude-assistance-developing-c-2f00736d",
+    "title": "Anthropic Prohibits Claude Assistance Developing Cryptography Attacks",
+    "summary": "Anthropic expanded Claude AI safeguards on December 8 to stop users developing new or improved attacks on widely used cryptography. The protections cover encryption securing online banking and email, and the Usage Policy now prohibits using Claude to solve underlying mathematical problems. Organizations should enforce this restriction in Claude acceptable-use policies and block requests seeking cryptographic attack development assistance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/claude-cryptography-safeguards/",
+    "publishedAt": "2026-12-08T18:08:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-prohibits-claude-assistance-developing-c",
+      "article-2f00736d",
+      "2f00736d",
+      "anthropic-prohibits-claude-assistance-developing-c-2f3ecc",
+      "anthropic-prohibits-claude-assistance-developing-cryptograph"
     ]
   },
   {
@@ -3250,6 +3340,53 @@ export const news: NewsBrief[] = [
       "56572015",
       "ai-agents-escape-significantly-less-once-you-close-4db306",
       "ai-agents-escape-significantly-less-once-you-close-the-door"
+    ]
+  },
+  {
+    "slug": "zdi-26-1222-microsoft-windows-remote-desktop-conne-3eea4fc8",
+    "title": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must connect to a malicious server. The following CVEs are assigned: CVE-2026-135317.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-135317"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1222-microsoft-windows-remote-desktop-conne",
+      "article-3eea4fc8",
+      "3eea4fc8",
+      "zdi-26-1222-microsoft-windows-remote-desktop-conne-77f428",
+      "zdi-26-1222-microsoft-windows-remote-desktop-connection-clie"
+    ]
+  },
+  {
+    "slug": "zdi-26-1220-1221-microsoft-windows-emf-file-parsin-52151d8a",
+    "title": "ZDI-26-1220/1221: Microsoft Windows EMF File Parsing Vulnerability Exposes NTLM Responses",
+    "summary": "Microsoft Windows users are at risk from a flaw in EMF file parsing that can expose NTLM authentication responses. The vulnerability, identified as CVE-2026-121680, requires user interaction, such as opening a malicious file or visiting a compromised webpage. Microsoft has released a patch; administrators should update affected systems promptly to prevent potential credential exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-121680"
+    ],
+    "additionalSources": [
+      {
+        "source": "ZDI Advisories",
+        "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1220/"
+      }
+    ],
+    "aliases": [
+      "zdi-26-1220-1221-microsoft-windows-emf-file-parsin",
+      "article-52151d8a",
+      "52151d8a",
+      "zdi-26-1220-1221-microsoft-windows-emf-file-parsin-77f428",
+      "zdi-26-1220-1221-microsoft-windows-emf-file-parsing-vulnerab"
     ]
   },
   {
@@ -9530,118 +9667,6 @@ export const news: NewsBrief[] = [
       "0d222c9c",
       "critical-plc2shell-flaw-enables-remote-code-on-con-33597f",
       "critical-plc2shell-flaw-enables-remote-code-on-controllers"
-    ]
-  },
-  {
-    "slug": "anthropic-s-ai-bug-tests-uncover-previously-undisc-cd73634d",
-    "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
-    "summary": "Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
-    "publishedAt": "2026-12-04T09:17:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-s-ai-bug-tests-uncover-previously-undisc",
-      "article-cd73634d",
-      "cd73634d",
-      "anthropic-s-ai-bug-tests-uncover-previously-undisc-513783",
-      "anthropic-s-ai-bug-tests-uncover-previously-undisclosed-flaw"
-    ]
-  },
-  {
-    "slug": "veeam-patches-critical-remote-code-execution-vulne-19bfe347",
-    "title": "Veeam Patches Critical Remote Code Execution Vulnerabilities in Software",
-    "summary": "Veeam has disclosed critical vulnerabilities affecting Veeam Backup and Replication that could allow remote attackers to gain full administrator access. Detailed in security advisory KB4948, the underlying flaws enable arbitrary code execution on backup servers and unauthorized exposure of saved credentials across enterprise environments. Administrators must upgrade affected backup infrastructure to version 13.1.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/",
-    "publishedAt": "2026-12-04T09:02:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "veeam-patches-critical-remote-code-execution-vulne",
-      "article-19bfe347",
-      "19bfe347",
-      "veeam-patches-critical-remote-code-execution-vulne-4fe688",
-      "veeam-patches-critical-remote-code-execution-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "f5-acquires-zenity-for-700m-ai-security-994c788f",
-    "title": "F5 Acquires Zenity for $700M AI Security",
-    "summary": "F5 announced the acquisition of Zenity for $700 million, marking its third AI security purchase in 15 months after acquiring CalypsoAI for $180 million and SurePath AI for $50 million. The deal expands F5's portfolio in AI agent security, positioning it to offer threat detection and response solutions. No immediate technical remediation is required; the acquisition is a strategic investment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-    "publishedAt": "2026-12-04T08:54:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "f5-acquires-zenity-for-700m-ai-security",
-      "article-994c788f",
-      "994c788f",
-      "f5-acquires-zenity-for-700m-ai-security-1884c4"
-    ]
-  },
-  {
-    "slug": "woolworths-breach-exposes-14-million-australian-cu-d2abb65f",
-    "title": "Woolworths Breach Exposes 14 Million Australian Customers",
-    "summary": "Woolworths Group disclosed a data breach that exposed personal information of 14 million Australians. Attackers accessed a customer database containing names, addresses, phone numbers, and payment details, potentially enabling identity theft and fraud. The company notified affected customers, offered credit monitoring services, and is investigating the breach source while tightening security controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-    "publishedAt": "2026-12-04T08:38:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "woolworths-breach-exposes-14-million-australian-cu",
-      "article-d2abb65f",
-      "d2abb65f",
-      "woolworths-breach-exposes-14-million-australian-cu-61e9a7",
-      "woolworths-breach-exposes-14-million-australian-customers"
-    ]
-  },
-  {
-    "slug": "aws-detects-ai-agent-executing-94-attack-actions-b0486fa9",
-    "title": "AWS Detects AI Agent Executing 94 Attack Actions",
-    "summary": "AWS logged 94 intrusion actions in 12.7 minutes against a decoy server, attributing them to an autonomous AI agent. The MadPot honeypot captured rapid credential dumping, lateral movement, and data exfiltration attempts, but no successful compromise was reported. Teams should monitor AI-driven attack patterns, enforce strict access controls, and use behavioral analytics to detect similar automated intrusions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/aws-detects-ai-agent/",
-    "publishedAt": "2026-12-04T08:30:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aws-detects-ai-agent-executing-94-attack-actions",
-      "article-b0486fa9",
-      "b0486fa9",
-      "aws-detects-ai-agent-executing-94-attack-actions-5d50a2"
-    ]
-  },
-  {
-    "slug": "woolworths-data-breach-exposes-customer-details-as-cc3b7368",
-    "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
-    "summary": "Woolworths Group disclosed on December 4 that cybercriminals gained access to a database holding about 14 million Australian customer and loyalty program records. The supermarket operator told the Australian Securities Exchange that it was still assessing how many people were affected.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/woolworths-data-breach/",
-    "publishedAt": "2026-12-04T08:27:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "woolworths-data-breach-exposes-customer-details-as",
-      "article-cc3b7368",
-      "cc3b7368",
-      "woolworths-data-breach-exposes-customer-details-as-460d30",
-      "woolworths-data-breach-exposes-customer-details-as-hackers-a"
     ]
   }
 ];

@@ -8197,5 +8197,12 @@
   "https://ubuntu.com/security/notices/USN-9740-1",
   "https://ubuntu.com/security/notices/USN-9744-1",
   "https://access.redhat.com/errata/RHSA-2026:110760",
-  "https://access.redhat.com/errata/RHSA-2026:110841"
+  "https://access.redhat.com/errata/RHSA-2026:110841",
+  "https://access.redhat.com/errata/RHSA-2026:110850",
+  "https://access.redhat.com/errata/RHSA-2026:110844",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
+  "https://cybersecuritynews.com/claude-cryptography-safeguards/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1220/",
+  "https://ubuntu.com/security/notices/USN-9749-1"
 ]
