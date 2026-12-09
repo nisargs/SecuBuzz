@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "chrome-firefox-patch-387-vulnerabilities-ccfa7da9",
+    "title": "Chrome, Firefox Patch 387 Vulnerabilities",
+    "summary": "Chrome and Firefox update 387 patches nearly 170 critical and high-severity vulnerabilities that could enable remote code execution. The flaws arise from improper input validation and memory handling in rendering engines, yet no public exploits have surfaced. Users should install the update immediately and monitor browsers for anomalous activity to mitigate potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+    "publishedAt": "2026-12-09T11:30:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-firefox-patch-387-vulnerabilities",
+      "article-ccfa7da9",
+      "ccfa7da9",
+      "chrome-firefox-patch-387-vulnerabilities-7a3411"
+    ]
+  },
+  {
+    "slug": "anthropic-enables-claude-agents-to-use-individual-e1c40b5d",
+    "title": "Anthropic Enables Claude Agents to Use Individual Credentials",
+    "summary": "Anthropic introduced Workload Authorization Grant (WAG), an OAuth-based mechanism that lets Claude agents request service access under their own identities, replacing shared API keys. The change resolves ambiguity where shared credentials obscure which agent performed a request, potentially granting excessive permissions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+    "publishedAt": "2026-12-09T11:05:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-enables-claude-agents-to-use-individual",
+      "article-e1c40b5d",
+      "e1c40b5d",
+      "anthropic-enables-claude-agents-to-use-individual-4b61ae",
+      "anthropic-enables-claude-agents-to-use-individual-credential"
+    ]
+  },
+  {
+    "slug": "emperador-ransomware-disables-security-with-system-9ba8777e",
+    "title": "Emperador Ransomware Disables Security with SystemKiller",
+    "summary": "The Emperador ransomware group employs a Microsoft-signed custom tool called SystemKiller to disable security products from 30 vendors before encrypting victim files. SystemKiller leverages legitimate signed binaries to evade detection, terminating antivirus, endpoint protection, and security-information-event-management services. Security teams should block SystemKiller binaries, enforce application whitelisting, and monitor for process termination events to defend against this threat.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "publishedAt": "2026-12-09T11:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "emperador-ransomware-disables-security-with-system",
+      "article-9ba8777e",
+      "9ba8777e",
+      "emperador-ransomware-disables-security-with-system-528863",
+      "emperador-ransomware-disables-security-with-systemkiller"
+    ]
+  },
+  {
+    "slug": "munich-re-offline-after-cyberattacks-on-multiple-c-eff0beeb",
+    "title": "Munich Re Offline After Cyberattacks on Multiple Companies",
+    "summary": "Cyberattacks forced Munich Re Group to take its internet-facing systems offline worldwide, impacting several subsidiary companies. The attacks remain under investigation, with the insurer probing whether customer data was accessed or exfiltrated during the incidents. Munich Re has not confirmed a data breach yet but has advised affected clients to monitor accounts and report suspicious activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+    "publishedAt": "2026-12-09T10:54:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "munich-re-offline-after-cyberattacks-on-multiple-c",
+      "article-eff0beeb",
+      "eff0beeb",
+      "munich-re-offline-after-cyberattacks-on-multiple-c-295334",
+      "munich-re-offline-after-cyberattacks-on-multiple-companies"
+    ]
+  },
+  {
+    "slug": "ivanti-itsm-remote-code-execution-flaw-patched-2aa4335d",
+    "title": "Ivanti ITSM Remote Code Execution Flaw Patched",
+    "summary": "Ivanti issued a patch for a maximum-severity remote code execution flaw in its IT Service Management platforms that could let attackers run arbitrary code on unpatched systems. The flaw stems from inadequate input validation in the web interface, permitting unauthenticated payload injection. Apply the patch immediately and restrict web interface exposure to mitigate exploitation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "publishedAt": "2026-12-09T10:50:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ivanti-itsm-remote-code-execution-flaw-patched",
+      "article-2aa4335d",
+      "2aa4335d",
+      "ivanti-itsm-remote-code-execution-flaw-patched-3c87ad"
+    ]
+  },
+  {
     "slug": "nestl-investigates-breach-claims-by-two-hacking-gr-476650a6",
     "title": "Nestlé Investigates Breach Claims by Two Hacking Groups",
     "summary": "Nestlé is investigating claims that two hacking groups breached its systems, with one group demanding an $80 million ransom. The company has not reported any operational impact or data exfiltration yet, and has engaged third-party cybersecurity experts to assess the incident.",
@@ -277,6 +370,29 @@ export const news: NewsBrief[] = [
       "article-7bc4d816",
       "7bc4d816",
       "red-hat-updates-gcc-toolset-16-for-security-2eeefa"
+    ]
+  },
+  {
+    "slug": "ubuntu-popt-vulnerabilities-cve-2026-18739-18743-1-d4dc42dc",
+    "title": "Ubuntu Popt Vulnerabilities CVE-2026-18739, 18743, 18839",
+    "summary": "Ubuntu Security Notice USN-9724-1 reports three popt library flaws (CVE-2026-18739, CVE-2026-18743, CVE-2026-18839) that let local attackers corrupt memory and possibly execute arbitrary code. The vulnerabilities stem from improper handling of nested arguments, configuration files, and help-text option tables. Apply the latest Ubuntu patch or upgrade to mitigate exploitation and verify installation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9724-1",
+    "publishedAt": "2026-12-09T06:05:45.000Z",
+    "cves": [
+      "CVE-2026-18739",
+      "CVE-2026-18743",
+      "CVE-2026-18839"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-popt-vulnerabilities-cve-2026-18739-18743-1",
+      "article-d4dc42dc",
+      "d4dc42dc",
+      "ubuntu-popt-vulnerabilities-cve-2026-18739-18743-1-7e261f",
+      "ubuntu-popt-vulnerabilities-cve-2026-18739-18743-18839"
     ]
   },
   {
@@ -1597,6 +1713,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-updates-glib-networking-for-rhel-10-0-b941425f",
+    "title": "Red Hat Updates glib-networking for RHEL 10.0",
+    "summary": "Red Hat released a security update for glib-networking on RHEL 10.0 Extended Update Support, fixing several network-related vulnerabilities that could enable remote code execution. The flaws arise from improper input validation in socket handling, with CVSS scores between 7.5 and 8.3, and are exploitable by authenticated users over the network. Apply the update immediately and reboot to enforce the fix.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110719",
+    "publishedAt": "2026-12-08T19:17:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-glib-networking-for-rhel-10-0",
+      "article-b941425f",
+      "b941425f",
+      "red-hat-updates-glib-networking-for-rhel-10-0-2eee9f"
+    ]
+  },
+  {
     "slug": "rhsa-2026-110695-important-cockpit-image-builder-s-1b526992",
     "title": "RHSA-2026:110695: Important: cockpit-image-builder security update",
     "summary": "An update for cockpit-image-builder is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1959,6 +2093,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-updates-ghostscript-for-rhel-9-2-fa260f85",
+    "title": "Red Hat Updates ghostscript for RHEL 9.2",
+    "summary": "Red Hat released a security update for ghostscript on RHEL 9.2 Update Services for SAP Solutions, fixing vulnerabilities that could enable remote code execution via PDF processing. The flaws arise from improper handling of malformed PDF objects, with CVSS scores between 7.8 and 8.2, and are exploitable by authenticated users over the network.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110684",
+    "publishedAt": "2026-12-08T17:20:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-ghostscript-for-rhel-9-2",
+      "article-fa260f85",
+      "fa260f85",
+      "red-hat-updates-ghostscript-for-rhel-9-2-2eee9c"
+    ]
+  },
+  {
     "slug": "rhsa-2026-110685-important-ghostscript-security-up-e2613c90",
     "title": "RHSA-2026:110685: Important: ghostscript security update",
     "summary": "An update for ghostscript is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -2130,6 +2282,46 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "microsoft-cve-2026-134150-lsa-privilege-escalation-3f6e7001",
+    "title": "Microsoft CVE-2026-134150 LSA Privilege Escalation",
+    "summary": "Microsoft disclosed CVE-2026-134150, a Local Security Authority Server (lsasrv) flaw that permits an authorized attacker to elevate privileges over a network. The vulnerability arises from improper access control checks during credential validation, allowing attackers with domain user rights to gain SYSTEM privileges on the target machine.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134150"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-cve-2026-134150-lsa-privilege-escalation",
+      "article-3f6e7001",
+      "3f6e7001",
+      "microsoft-cve-2026-134150-lsa-privilege-escalation-1fcec5"
+    ]
+  },
+  {
+    "slug": "microsoft-cve-2026-134151-sstp-denial-of-service-2d9b74c9",
+    "title": "Microsoft CVE-2026-134151 SSTP Denial of Service",
+    "summary": "Microsoft reported CVE-2026-134151, a Socket Tunneling Protocol (SSTP) flaw that causes a denial of service when an attacker fails to release a resource after its effective lifetime. The defect stems from missing cleanup logic in the SSTP driver, allowing an attacker to exhaust server resources and disrupt VPN connections.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134151"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-cve-2026-134151-sstp-denial-of-service",
+      "article-2d9b74c9",
+      "2d9b74c9",
+      "microsoft-cve-2026-134151-sstp-denial-of-service-1fcec5"
     ]
   },
   {
@@ -3199,6 +3391,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-110566-important-fence-agents-security-u-febca834",
+    "title": "RHSA-2026:110566: Important: fence-agents security update",
+    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110566",
+    "publishedAt": "2026-12-08T12:39:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110566-important-fence-agents-security-u",
+      "article-febca834",
+      "febca834",
+      "rhsa-2026-110566-important-fence-agents-security-u-2eee98",
+      "rhsa-2026-110566-important-fence-agents-security-update"
+    ]
+  },
+  {
     "slug": "uk-sets-date-for-under-16-social-media-ban-f1f6e535",
     "title": "UK Sets Date for Under-16 Social Media Ban",
     "summary": "The United Kingdom has announced a specific date for implementing an under-16 social media ban, targeting platforms accessible to minors. The advisory raises concerns about whether the ban will effectively protect children and what implications it will have for broader internet users. Stakeholders are evaluating the policy’s potential impact on user safety, platform compliance, and the overall digital ecosystem.",
@@ -3543,6 +3754,24 @@ export const news: NewsBrief[] = [
       "article-b2fca5a5",
       "b2fca5a5",
       "ai-agents-execute-real-web-app-attacks-in-2026-aa2fa2"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110560-important-raptor2-security-update-84bcb706",
+    "title": "RHSA-2026:110560: Important: raptor2 security update",
+    "summary": "An update for raptor2 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110560",
+    "publishedAt": "2026-12-08T11:38:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110560-important-raptor2-security-update",
+      "article-84bcb706",
+      "84bcb706",
+      "rhsa-2026-110560-important-raptor2-security-update-2eee98"
     ]
   },
   {
@@ -9385,271 +9614,6 @@ export const news: NewsBrief[] = [
       "a8c0d9cc",
       "red-hat-issues-critical-kernel-rt-update-for-rhel-2ee489",
       "red-hat-issues-critical-kernel-rt-update-for-rhel-9-2"
-    ]
-  },
-  {
-    "slug": "woolworths-breach-exposes-14-million-customer-reco-7e8fd265",
-    "title": "Woolworths Breach Exposes 14 Million Customer Records",
-    "summary": "Woolworths Group confirmed that attackers accessed a database containing about 14 million Australian customer and Everyday Rewards member records. The breach exposed personal data, including contact details and loyalty information, potentially enabling credential theft or phishing campaigns. Woolworths notified customers via email and is investigating the incident while advising affected users to monitor accounts for suspicious activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/woolworths-data-breach-2/",
-    "publishedAt": "2026-12-06T02:34:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "woolworths-breach-exposes-14-million-customer-reco",
-      "article-7e8fd265",
-      "7e8fd265",
-      "woolworths-breach-exposes-14-million-customer-reco-87e20d",
-      "woolworths-breach-exposes-14-million-customer-records"
-    ]
-  },
-  {
-    "slug": "google-fixes-215-android-flaws-in-november-2026-bu-5b974df7",
-    "title": "Google Fixes 215 Android Flaws in November 2026 Bulletin",
-    "summary": "Google released the November 2026 Android Security Bulletin, addressing 215 vulnerabilities across core Android Framework, System, and vendor components. The bulletin details 23 Critical flaws, including CVE-2026-58868, CVE-2026-58876, CVE-2026-58936, CVE-2026-55275, and CVE-2026-55283, which enable remote code execution or elevation of privilege. Devices must install the 2026-11-05 security patch level or vendor firmware updates to fully remediate the disclosed flaws.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Android Security Bulletin",
-    "sourceUrl": "https://source.android.com/docs/security/bulletin/2026/2026-11-01",
-    "publishedAt": "2026-12-05T23:48:01.075Z",
-    "cves": [
-      "CVE-2026-58868",
-      "CVE-2026-58876",
-      "CVE-2026-58936",
-      "CVE-2026-55275",
-      "CVE-2026-55283",
-      "CVE-2026-58984",
-      "CVE-2026-58814",
-      "CVE-2026-58882",
-      "CVE-2026-53256",
-      "CVE-2026-59044",
-      "CVE-2026-59045",
-      "CVE-2026-80604",
-      "CVE-2026-89774",
-      "CVE-2026-59048",
-      "CVE-2026-20499",
-      "CVE-2026-20519",
-      "CVE-2026-20520",
-      "CVE-2026-20545",
-      "CVE-2026-20546",
-      "CVE-2026-20547",
-      "CVE-2026-20548",
-      "CVE-2026-20549",
-      "CVE-2026-25285"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "google-fixes-215-android-flaws-in-november-2026-bu",
-      "article-5b974df7",
-      "5b974df7",
-      "google-fixes-215-android-flaws-in-november-2026-bu-1d65bf",
-      "google-fixes-215-android-flaws-in-november-2026-bulletin"
-    ]
-  },
-  {
-    "slug": "mixpanel-reports-unauthorized-access-breach-67e65e9d",
-    "title": "Mixpanel Reports Unauthorized Access Breach",
-    "summary": "Mixpanel disclosed a breach after threat actors exploited a third-party software vulnerability to gain unauthorized access to its systems. The vulnerability allowed attackers to bypass authentication controls, potentially exposing customer data and analytics configurations, though no exfiltration was confirmed. Mixpanel recommends customers review access logs, apply vendor patches for the affected third-party component, and enforce stricter authentication policies.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-    "publishedAt": "2026-12-05T20:33:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mixpanel-reports-unauthorized-access-breach",
-      "article-67e65e9d",
-      "67e65e9d",
-      "mixpanel-reports-unauthorized-access-breach-5bc46a"
-    ]
-  },
-  {
-    "slug": "openai-and-anthropic-identify-critical-cryptograph-2a0bb9f4",
-    "title": "OpenAI and Anthropic Identify Critical Cryptographic Weaknesses Threatening TLS Security",
-    "summary": "OpenAI and Anthropic researchers discovered critical mathematical weaknesses in core internet cryptographic algorithms during AI model testing, potentially undermining TLS security. These inherent flaws could allow adversaries to compromise secure communications if weaponized, though no active exploitation has been observed. Affected vendors are evaluating the findings and preparing mitigation guidance, with potential patches forthcoming to address the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-    "publishedAt": "2026-12-05T19:29:11.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Cyber Security News",
-        "sourceUrl": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/"
-      },
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-      }
-    ],
-    "aliases": [
-      "openai-and-anthropic-identify-critical-cryptograph",
-      "article-2a0bb9f4",
-      "2a0bb9f4",
-      "openai-and-anthropic-identify-critical-cryptograph-4a7d7e",
-      "openai-and-anthropic-identify-critical-cryptographic-weaknes"
-    ]
-  },
-  {
-    "slug": "uk-spy-chief-warns-of-ai-catastrophic-risks-af6aad66",
-    "title": "UK Spy Chief Warns of AI Catastrophic Risks",
-    "summary": "The UK’s chief of intelligence warned that artificial intelligence poses catastrophic risks and could disrupt cyber operations worldwide. She urged developers to keep human oversight in AI labs and to open technologies for rigorous testing before deployment. The statement serves as a call for policy makers to enforce safeguards and for security teams to prepare for potential AI-driven threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-    "publishedAt": "2026-12-05T18:48:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-spy-chief-warns-of-ai-catastrophic-risks",
-      "article-af6aad66",
-      "af6aad66",
-      "uk-spy-chief-warns-of-ai-catastrophic-risks-362964"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-kernel-security-update-for-rhel-10-be801080",
-    "title": "Red Hat Issues Kernel Security Update for RHEL 10.2",
-    "summary": "Red Hat released a kernel security update for RHEL 10.2 Extended Update Support, fixing critical vulnerabilities that could enable privilege escalation or remote code execution. The advisory cites CVE links with CVSS scores above 8.0, indicating high-severity memory corruption in the kernel. Apply the patch from the official repository immediately and verify package integrity before installation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109165",
-    "publishedAt": "2026-12-05T17:29:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-kernel-security-update-for-rhel-10",
-      "article-be801080",
-      "be801080",
-      "red-hat-issues-kernel-security-update-for-rhel-10-2ee489",
-      "red-hat-issues-kernel-security-update-for-rhel-10-2"
-    ]
-  },
-  {
-    "slug": "fbi-alerts-on-ai-driven-attacks-targeting-governme-32fe7c51",
-    "title": "FBI Alerts on AI-Driven Attacks Targeting Government",
-    "summary": "Hackers employ autonomous AI frameworks to infiltrate government, law enforcement, and critical infrastructure systems worldwide. The AI tools automate reconnaissance, exploitation, and data exfiltration steps, yet remain under human control, enabling persistent, scalable attacks. Security teams should enhance AI-behavior monitoring, enforce strict access controls, and adopt threat-intel sharing to detect and mitigate these autonomous campaigns.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "publishedAt": "2026-12-05T17:28:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-alerts-on-ai-driven-attacks-targeting-governme",
-      "article-32fe7c51",
-      "32fe7c51",
-      "fbi-alerts-on-ai-driven-attacks-targeting-governme-77af12",
-      "fbi-alerts-on-ai-driven-attacks-targeting-government"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-critical-kernel-update-for-rhel-1-26fdb422",
-    "title": "Red Hat Releases Critical Kernel Update for RHEL 10.0",
-    "summary": "Red Hat issued a critical kernel update for RHEL 10.0, addressing multiple high-severity vulnerabilities that could enable privilege escalation or remote code execution. The patch fixes several CVEs with CVSS scores above 8.0, eliminating memory corruption flaws that could compromise system integrity. Administrators should apply the update immediately from the official repository and verify package integrity to maintain security.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109164",
-    "publishedAt": "2026-12-05T17:18:00.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109167"
-      }
-    ],
-    "aliases": [
-      "red-hat-releases-critical-kernel-update-for-rhel-1",
-      "article-26fdb422",
-      "26fdb422",
-      "red-hat-releases-critical-kernel-update-for-rhel-1-2ee489",
-      "red-hat-releases-critical-kernel-update-for-rhel-10-0"
-    ]
-  },
-  {
-    "slug": "gl-inet-used-reverse-shells-during-breach-response-297dc874",
-    "title": "GL.iNet Used Reverse Shells During Breach Response",
-    "summary": "GL.iNet confirmed reverse-shell connections to customer routers during its November breach response, using an IP address previously flagged by researchers as suspicious. The reverse shells enabled remote command execution on affected devices, exposing them to potential unauthorized control until containment. GL.iNet acknowledged the activity and will review response procedures, but no public patch or firmware update has been released.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-    "publishedAt": "2026-12-05T15:05:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gl-inet-used-reverse-shells-during-breach-response",
-      "article-297dc874",
-      "297dc874",
-      "gl-inet-used-reverse-shells-during-breach-response-155f08"
-    ]
-  },
-  {
-    "slug": "ctm360-distributes-casino-scam-apps-via-fake-play-a02a1214",
-    "title": "CTM360 Distributes Casino Scam Apps via Fake Play Pages",
-    "summary": "CTM360 has deployed counterfeit Google Play and App Store pages that lure users into downloading casino-style scam applications. The malicious apps embed phishing mechanisms that harvest login credentials and payment details, exploiting users’ trust in official app marketplaces. Security teams should block the counterfeit URLs, enforce app-store verification, and educate users to verify publisher authenticity before installation.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-    "publishedAt": "2026-12-05T14:10:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ctm360-distributes-casino-scam-apps-via-fake-play",
-      "article-a02a1214",
-      "a02a1214",
-      "ctm360-distributes-casino-scam-apps-via-fake-play-12e61a",
-      "ctm360-distributes-casino-scam-apps-via-fake-play-pages"
-    ]
-  },
-  {
-    "slug": "jetbrains-teamcity-flaw-exploited-to-hijack-build-07e22d76",
-    "title": "JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
-    "summary": "Attackers exploit CVE-2026-136858 in JetBrains TeamCity On-Premises, enabling impersonation of build agents without a TeamCity account. The flaw permits unauthorized build-agent control, letting attackers run arbitrary scripts and exfiltrate code, with exploitation observed on December 3 2026 by watchTowr’s Attacker Eye network.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
-    "publishedAt": "2026-12-05T11:52:13.000Z",
-    "cves": [
-      "CVE-2026-136858"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "jetbrains-teamcity-flaw-exploited-to-hijack-build",
-      "article-07e22d76",
-      "07e22d76",
-      "jetbrains-teamcity-flaw-exploited-to-hijack-build-226f7c",
-      "jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
-    ]
-  },
-  {
-    "slug": "ai-cloud-expand-attack-surface-driving-sophisticat-c56490a4",
-    "title": "AI, Cloud Expand Attack Surface, Driving Sophisticated Exploitation",
-    "summary": "The article explains how AI and cloud expansion enlarge the attack surface in the digital era, driving more sophisticated exploitation. Attackers now use advanced identity theft, vulnerability exploitation, and visibility gaps to compromise interconnected systems across digital assets. Organizations must improve visibility, adopt AI-driven defenses, and prioritize identity protection to counter emerging threats in the evolving threat landscape.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "publishedAt": "2026-12-05T11:16:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-cloud-expand-attack-surface-driving-sophisticat",
-      "article-c56490a4",
-      "c56490a4",
-      "ai-cloud-expand-attack-surface-driving-sophisticat-5def14",
-      "ai-cloud-expand-attack-surface-driving-sophisticated-exploit"
     ]
   }
 ];

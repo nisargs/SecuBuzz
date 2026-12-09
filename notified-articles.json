@@ -8274,5 +8274,17 @@
   "https://access.redhat.com/errata/RHSA-2026:110562",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
-  "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/"
+  "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/",
+  "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+  "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+  "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+  "https://ubuntu.com/security/notices/USN-9724-1",
+  "https://access.redhat.com/errata/RHSA-2026:110719",
+  "https://access.redhat.com/errata/RHSA-2026:110684",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151",
+  "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+  "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+  "https://access.redhat.com/errata/RHSA-2026:110560",
+  "https://access.redhat.com/errata/RHSA-2026:110566"
 ]
