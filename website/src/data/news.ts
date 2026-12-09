@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "boards-question-ai-agent-reach-in-2027-add267cb",
+    "title": "Boards Question AI Agent Reach in 2027",
+    "summary": "Employees built AI agents in 2026, prompting boards in 2027 to demand visibility into their reach and security posture. The advisory outlines questions around data access, control, and compliance that security teams must answer to satisfy auditors and mitigate potential misuse. Security teams should document agent capabilities, implement monitoring, and prepare governance frameworks to address board inquiries.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/",
+    "publishedAt": "2026-12-09T06:00:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "boards-question-ai-agent-reach-in-2027",
+      "article-add267cb",
+      "add267cb",
+      "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "phishing-mimics-haulier-emails-to-hijack-cargo-17c20535",
+    "title": "Phishing Mimics Haulier Emails to Hijack Cargo",
+    "summary": "European cargo owners face phishing emails that imitate legitimate haulier addresses, enabling thieves to hijack shipments. Europol reports the tactic uses domain spoofing and social engineering to redirect truckloads of steel, coffee, and cheese from rest areas. Operators should verify sender authenticity, enforce domain-based authentication, and train staff to spot subtle email alterations to stop cargo fraud.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/",
+    "publishedAt": "2026-12-09T05:30:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishing-mimics-haulier-emails-to-hijack-cargo",
+      "article-17c20535",
+      "17c20535",
+      "phishing-mimics-haulier-emails-to-hijack-cargo-1d3375"
+    ]
+  },
+  {
     "slug": "microsoft-releases-exchange-server-security-update-aeaba352",
     "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
     "summary": "Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deliver a permanent fix in a future Exchange SE update.",
@@ -29,6 +65,44 @@ export const news: NewsBrief[] = [
       "aeaba352",
       "microsoft-releases-exchange-server-security-update-2da14c",
       "microsoft-releases-exchange-server-security-updates-but-acti"
+    ]
+  },
+  {
+    "slug": "ai-agent-off-switch-governance-lacks-unified-contr-ae05a01b",
+    "title": "AI Agent Off-Switch Governance Lacks Unified Control",
+    "summary": "A survey of 214 security leaders shows disabling a misbehaving AI agent requires multiple steps across different systems. Two-thirds of respondents cannot cut an agent off in a single move, revealing fragmented control logic and absent unified off-switch mechanisms. Security teams should centralize agent management, enforce consistent shutdown protocols, and conduct regular drills to enable rapid deactivation of rogue AI.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/",
+    "publishedAt": "2026-12-09T05:00:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-off-switch-governance-lacks-unified-contr",
+      "article-ae05a01b",
+      "ae05a01b",
+      "ai-agent-off-switch-governance-lacks-unified-contr-258c44",
+      "ai-agent-off-switch-governance-lacks-unified-control"
+    ]
+  },
+  {
+    "slug": "anthropic-blocks-claude-ai-for-cryptography-attack-a128aa98",
+    "title": "Anthropic Blocks Claude AI for Cryptography Attacks",
+    "summary": "Anthropic announced safeguards that prohibit its Claude AI models from aiding in creating new methods to compromise widely used cryptographic systems. The policy update, effective immediately, targets potential misuse of AI in developing cryptanalysis techniques that could undermine encryption protocols. Developers must comply with the revised terms, and organizations should review AI integration practices to align with Anthropic's restrictions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "publishedAt": "2026-12-09T04:52:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-blocks-claude-ai-for-cryptography-attack",
+      "article-a128aa98",
+      "a128aa98",
+      "anthropic-blocks-claude-ai-for-cryptography-attack-11b66e",
+      "anthropic-blocks-claude-ai-for-cryptography-attacks"
     ]
   },
   {
@@ -1660,6 +1734,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "windows-maps-use-after-free-enables-local-privileg-fc9ed0e1",
+    "title": "Windows Maps Use-After-Free Enables Local Privilege Escalation",
+    "summary": "A use-after-free flaw in Windows Maps lets an authorized attacker locally elevate privileges without user interaction. CVE-2026-87703 exploits a memory corruption bug triggered by a malicious Maps package, potentially granting SYSTEM rights in the Windows 11 environment. Microsoft released a patch in the latest cumulative update; apply it immediately to block privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-87703"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-maps-use-after-free-enables-local-privileg",
+      "article-fc9ed0e1",
+      "fc9ed0e1",
+      "windows-maps-use-after-free-enables-local-privileg-743f11",
+      "windows-maps-use-after-free-enables-local-privilege-escalati"
+    ]
+  },
+  {
+    "slug": "microsoft-defender-for-identity-recursion-causes-n-b939f760",
+    "title": "Microsoft Defender for Identity Recursion Causes Network DoS",
+    "summary": "Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network. The flaw, CVE-2026-125568, causes stack exhaustion during authentication processing, potentially disrupting domain controllers. Microsoft has issued a patch in the latest Defender for Identity update; administrators should apply it to restore service availability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-125568"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-defender-for-identity-recursion-causes-n",
+      "article-b939f760",
+      "b939f760",
+      "microsoft-defender-for-identity-recursion-causes-n-1fdc59",
+      "microsoft-defender-for-identity-recursion-causes-network-dos"
+    ]
+  },
+  {
     "slug": "windows-parental-controls-cve-2026-109458-privileg-989eaa1d",
     "title": "Windows Parental Controls CVE-2026-109458 Privilege Escalation",
     "summary": "Microsoft disclosed CVE-2026-109458, an out-of-bounds read in Windows Parental Controls that allows an authorized attacker to elevate privileges locally. The flaw arises from improper bounds checking during parental control configuration, enabling local privilege escalation without authentication and potentially granting full system access. Microsoft has released a patch; administrators should apply the update immediately to prevent exploitation.",
@@ -1698,27 +1814,6 @@ export const news: NewsBrief[] = [
       "article-afb20809",
       "afb20809",
       "windows-workstation-service-local-info-disclosure-1fcc62"
-    ]
-  },
-  {
-    "slug": "windows-maps-use-after-free-enables-local-privileg-8318afa6",
-    "title": "Windows Maps Use-After-Free Enables Local Privilege Escalation",
-    "summary": "A use-after-free vulnerability in Windows Maps (CVE-2026-85937) allows local privilege escalation by an authorized attacker. The flaw resides in the Windows Maps component, enabling elevation of privileges via crafted input, potentially compromising system integrity. Microsoft has released a security update addressing the vulnerability; administrators should apply the patch promptly to mitigate risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-85937"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-maps-use-after-free-enables-local-privileg",
-      "article-8318afa6",
-      "8318afa6",
-      "windows-maps-use-after-free-enables-local-privileg-743ff2",
-      "windows-maps-use-after-free-enables-local-privilege-escalati"
     ]
   },
   {
@@ -9561,119 +9656,6 @@ export const news: NewsBrief[] = [
       "caf03196",
       "ai-reveals-potential-weaknesses-in-common-encrypti-104d58",
       "ai-reveals-potential-weaknesses-in-common-encryption-standar"
-    ]
-  },
-  {
-    "slug": "polish-public-health-institute-restricts-it-access-05d6732b",
-    "title": "Polish Public Health Institute Restricts IT Access After Incident",
-    "summary": "On November 30, the National Public Health Institute of Poland disabled connections to certain external services following a cyber incident. The action limited IT access to mitigate potential compromise and prevent further exploitation. No data breach or vulnerability was reported, and the institute has not released further details as of now.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-    "publishedAt": "2026-12-04T14:13:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "polish-public-health-institute-restricts-it-access",
-      "article-05d6732b",
-      "05d6732b",
-      "polish-public-health-institute-restricts-it-access-3105e1",
-      "polish-public-health-institute-restricts-it-access-after-inc"
-    ]
-  },
-  {
-    "slug": "hackers-exploit-n-able-n-central-4everable2shell-f-c935843e",
-    "title": "Hackers Exploit N-able N-central 4EverAble2Shell for Root",
-    "summary": "Hackers have leveraged the 4EverAble2Shell flaw in N-able N-central to gain root access on vulnerable IT management servers. The vulnerability allows unauthenticated remote code execution, enabling attackers to install Monero miners and attempt remote-control implants, with active exploitation observed since November 12. N-able has released a patch; administrators should apply the update immediately and monitor for unauthorized processes.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/4everable2shell-flaw/",
-    "publishedAt": "2026-12-04T14:10:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-exploit-n-able-n-central-4everable2shell-f",
-      "article-c935843e",
-      "c935843e",
-      "hackers-exploit-n-able-n-central-4everable2shell-f-fdc5dd",
-      "hackers-exploit-n-able-n-central-4everable2shell-for-root"
-    ]
-  },
-  {
-    "slug": "deepseek-may-withhold-ai-models-over-cyberattack-r-90816859",
-    "title": "DeepSeek May Withhold AI Models Over Cyberattack Risks",
-    "summary": "DeepSeek may withhold downloads of its advanced AI models if internal testing fails to show a sufficient safety margin against large-scale cyberattacks. The December policy sets conditions for model release but does not halt open-source distribution, allowing developers to access models that meet safety criteria. Security teams should monitor DeepSeek’s policy updates and evaluate model usage for potential attack vectors.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/",
-    "publishedAt": "2026-12-04T14:04:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "deepseek-may-withhold-ai-models-over-cyberattack-r",
-      "article-90816859",
-      "90816859",
-      "deepseek-may-withhold-ai-models-over-cyberattack-r-71440a",
-      "deepseek-may-withhold-ai-models-over-cyberattack-risks"
-    ]
-  },
-  {
-    "slug": "chrome-to-ditch-widely-used-cryptography-as-rumors-b7e27a2e",
-    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-    "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cryptography-google-chrome-security",
-    "publishedAt": "2026-12-04T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-to-ditch-widely-used-cryptography-as-rumors",
-      "article-b7e27a2e",
-      "b7e27a2e",
-      "chrome-to-ditch-widely-used-cryptography-as-rumors-349732",
-      "chrome-to-ditch-widely-used-cryptography-as-rumors-of-break-"
-    ]
-  },
-  {
-    "slug": "clickfix-one-click-incident-response-playbook-bd9121b2",
-    "title": "ClickFix One-Click Incident Response Playbook",
-    "summary": "ClickFix incident response begins with a single click, targeting users who interact with a fake Docker lure. The playbook documents repeated click patterns and the lure's deceptive payload, highlighting how attackers use social engineering to gain initial access. Security teams should follow the provided playbook steps, isolate affected systems, and apply the recommended mitigations.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/clickfix-incident-response",
-    "publishedAt": "2026-12-04T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "clickfix-one-click-incident-response-playbook",
-      "article-bd9121b2",
-      "bd9121b2",
-      "clickfix-one-click-incident-response-playbook-5d41a0"
-    ]
-  },
-  {
-    "slug": "phantomscan-malware-abuses-signed-canon-utility-to-4ccc44cb",
-    "title": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs",
-    "summary": "PhantomScan uses a legitimate, digitally signed Canon scanning utility to run malicious code on 64-bit Windows PCs. The intrusion began with a password-protected RAR attachment sent within an existing business email conversation. Inside was a Windows shortcut disguised as a PDF.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/phantomscan-malware/",
-    "publishedAt": "2026-12-04T13:56:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phantomscan-malware-abuses-signed-canon-utility-to",
-      "article-4ccc44cb",
-      "4ccc44cb",
-      "phantomscan-malware-abuses-signed-canon-utility-to-58f9a0",
-      "phantomscan-malware-abuses-signed-canon-utility-to-execute-m"
     ]
   }
 ];
