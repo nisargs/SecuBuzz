@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:01:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:46:04 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sophos Releases OEM Kernel-Level Monitoring for Linux Appliances</title>
+      <link>https://secubuzz.com/news/sophos-releases-oem-kernel-level-monitoring-for-li-b62f8bf1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sophos-releases-oem-kernel-level-monitoring-for-li-b62f8bf1</guid>
+      <description><![CDATA[Sophos announced that its Appliance Integrity Monitoring (AIM) is now available as an OEM solution for Linux-based appliance manufacturers. AIM provides kernel-level on-device compromise detection, enabling product security teams to identify malicious activity that blends into legitimate system operations. Manufacturers should integrate AIM into their firmware to raise security baselines for network and edge appliances.]]></description>
+      <pubDate>Wed, 09 Dec 2026 12:26:26 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat AI 3.6 Introduces Agent Sandboxing and Governance</title>
+      <link>https://secubuzz.com/news/red-hat-ai-3-6-introduces-agent-sandboxing-and-gov-28ee653f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-ai-3-6-introduces-agent-sandboxing-and-gov-28ee653f</guid>
+      <description><![CDATA[Red Hat announced the release of Red Hat AI 3.6 to provide operational security controls for autonomous artificial intelligence agents. The update introduces OpenShell for isolated execution environments, alongside expanded gateway features designed to govern interactions with external models and enterprise business tools.]]></description>
+      <pubDate>Wed, 09 Dec 2026 12:17:15 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>AI Advances Enable Automated Cryptanalysis of Encryption Algorithms</title>
+      <link>https://secubuzz.com/news/ai-advances-enable-automated-cryptanalysis-of-encr-a685f744</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-advances-enable-automated-cryptanalysis-of-encr-a685f744</guid>
+      <description><![CDATA[AI systems have achieved fundamental breakthroughs in cryptanalysis by breaking mathematical cryptographic algorithms. The rapid advances in machine learning weaken the core mathematical foundations protecting digital communications, email, and online financial transactions. Cryptographers and security teams must evaluate emerging post-quantum and AI-resistant mathematical schemes to safeguard critical security infrastructure.]]></description>
+      <pubDate>Wed, 09 Dec 2026 12:03:32 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Fixes Windows Update Bug Impacting SQL Server</title>
+      <link>https://secubuzz.com/news/microsoft-fixes-windows-update-bug-impacting-sql-s-f0777d50</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-fixes-windows-update-bug-impacting-sql-s-f0777d50</guid>
+      <description><![CDATA[Microsoft addressed a known performance and stability defect impacting SQL Server deployments following recent Windows operating system updates. The technical flaw stemmed from cumulative updates released since the October 2026 Patch Tuesday, causing severe server degradation and instability. Systems administrators should apply the latest out-of-band updates or patch revisions released by Microsoft to restore SQL Server operational stability.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:56:28 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Patches NemesIIS IIS RCE Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-patches-nemesiis-iis-rce-vulnerability-f3f2f5f2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patches-nemesiis-iis-rce-vulnerability-f3f2f5f2</guid>
+      <description><![CDATA[Microsoft released a patch for the NemesIIS pre-authentication RCE flaw affecting IIS and classic ASP.NET servers. CVE-2026-142748 permits attackers to execute arbitrary code on internet-facing hosts without credentials, with a CVSS score of 9.8, and has been exploited in the wild.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:55:49 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Transmit Security Releases AI Agent Authorization for CIAM Stacks</title>
+      <link>https://secubuzz.com/news/transmit-security-releases-ai-agent-authorization-0ebd0ae5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/transmit-security-releases-ai-agent-authorization-0ebd0ae5</guid>
+      <description><![CDATA[Transmit Security announced Agent Identity Firewall, a module providing continuous runtime authorization for Customer Identity and Access Management stacks. Deployed inline via content delivery networks including Cloudflare, Akamai, and Fastly, the tool detects undeclared autonomous agents without requiring application code changes. The firewall enforces per-interaction policies to grant scoped access, mandate step-up authentication, and block malicious bot automation.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:55:32 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>NemesIIS RCE Exploitation Observed in Wild</title>
+      <link>https://secubuzz.com/news/nemesiis-rce-exploitation-observed-in-wild-9ad78f25</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-rce-exploitation-observed-in-wild-9ad78f25</guid>
+      <description><![CDATA[Hackers have exploited the NemesIIS pre-authentication RCE flaw affecting IIS servers running classic ASP.NET. CVE-2026-142748 allows attackers to execute arbitrary code on internet-facing hosts without credentials, with a CVSS score of 9.8, and has been observed in the wild. Microsoft released a patch on December 8, 2026; administrators should apply the cumulative update or install the specific security bulletin.]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:47:07 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>NemesIIS Vulnerability Exploited Hours After Disclosure</title>
       <link>https://secubuzz.com/news/nemesiis-vulnerability-exploited-hours-after-discl-a4a27360</link>
@@ -98,6 +161,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Node.js Releases 17 Vulnerabilities Fixes</title>
+      <link>https://secubuzz.com/news/node-js-releases-17-vulnerabilities-fixes-10626fa9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/node-js-releases-17-vulnerabilities-fixes-10626fa9</guid>
+      <description><![CDATA[Node.js released security updates on December 9, 2026, addressing 17 vulnerabilities across its 26.x, 24.x, and 22.x release lines. The advisory lists four high-severity flaws, 12 medium-severity, and one low-severity issue that could allow remote attackers to crash HTTP/2 servers or bypass authentication. Administrators should apply Node.js security patches or upgrade to supported release lines to mitigate the vulnerabilities.]]></description>
+      <pubDate>Wed, 09 Dec 2026 10:32:38 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/node-js-discloses-17-security-vulnerabilities/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Nestlé Investigates Breach Claims by Two Hacking Groups</title>
       <link>https://secubuzz.com/news/nestl-investigates-breach-claims-by-two-hacking-gr-476650a6</link>
       <guid isPermaLink="true">https://secubuzz.com/news/nestl-investigates-breach-claims-by-two-hacking-gr-476650a6</guid>
@@ -114,6 +186,15 @@
       <pubDate>Wed, 09 Dec 2026 09:44:22 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/">BleepingComputer</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Hackers Hijack OpenCode AI Agent to Steal Browser Data in ClickFix Attacks on Crypto Users</title>
+      <link>https://secubuzz.com/news/hackers-hijack-opencode-ai-agent-to-steal-browser-d713c892</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-hijack-opencode-ai-agent-to-steal-browser-d713c892</guid>
+      <description><![CDATA[Hackers are targeting people looking up cryptocurrency prices with fake CAPTCHA checks that install a malicious browser extension and put OpenCode, a legitimate AI coding agent, to work on infected Windows PCs. The extension masquerades as a PDF viewer, but it can collect browser cookies, capture screenshots and read information users enter into web forms.]]></description>
+      <pubDate>Wed, 09 Dec 2026 09:44:14 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent/">Cyber Security News</source>
+      <category>General</category>
     </item>
     <item>
       <title>NIST Updates Privacy Framework to Address AI Data Risks</title>
@@ -375,87 +456,6 @@
       <pubDate>Tue, 08 Dec 2026 23:48:32 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:110820">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gvisor-tap-vsock Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gvisor-tap-vsock-security-update-03340d12</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gvisor-tap-vsock-security-update-03340d12</guid>
-      <description><![CDATA[Red Hat released an important security update for the gvisor-tap-vsock component in RHEL 9.4 Update Services for SAP Solutions. The update addresses vulnerabilities with a CVSS base score that can enable remote code execution or privilege escalation, as detailed in the linked CVE references. Security teams should apply the update immediately and review the CVE references for detailed remediation guidance.]]></description>
-      <pubDate>Tue, 08 Dec 2026 23:21:39 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110848">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gvisor-tap-vsock Update for RHEL 9.8</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gvisor-tap-vsock-update-for-rhel-9-8a124623</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gvisor-tap-vsock-update-for-rhel-9-8a124623</guid>
-      <description><![CDATA[Red Hat released an important security update for the gvisor-tap-vsock component in RHEL 9.8 Extended Update Support. The update mitigates vulnerabilities with a CVSS base score that could allow remote code execution or privilege escalation, as outlined in the CVE references. Apply the update promptly and consult the CVE links for detailed remediation steps.]]></description>
-      <pubDate>Tue, 08 Dec 2026 23:20:35 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110842">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:110850: Moderate: container-tools:rhel8 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-110850-moderate-container-tools-rhel8-se-273769de</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110850-moderate-container-tools-rhel8-se-273769de</guid>
-      <description><![CDATA[An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
-      <pubDate>Tue, 08 Dec 2026 23:18:49 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110850">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues gvisor-tap-vsock Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-gvisor-tap-vsock-update-27270021</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-gvisor-tap-vsock-update-27270021</guid>
-      <description><![CDATA[Red Enterprise Linux 9.6 EUS now includes a gvisor-tap-vsock security patch. The Important update addresses multiple vulnerabilities that could enable unauthorized code execution or privilege escalation, though specific CVE identifiers are not disclosed. Administrators should install the updated gvisor-tap-vsock package via the RHEL package manager to mitigate the risks system.]]></description>
-      <pubDate>Tue, 08 Dec 2026 23:16:39 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110846">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Moderate Container-Tools Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-moderate-container-tools-update-87e72088</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-container-tools-update-87e72088</guid>
-      <description><![CDATA[Red Hat released a security update for container-tools:rhel8, targeting vulnerabilities in RHEL 8.6 Advanced Mission Critical and Extended Update Support. The patch addresses moderate-severity flaws with CVSS scores up to 6.9, reducing risks of container escape and privilege escalation. Administrators should apply RHSA-2026:110849 immediately and verify container runtime integrity post-installation.]]></description>
-      <pubDate>Tue, 08 Dec 2026 23:15:53 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110849">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:110844: Important: gvisor-tap-vsock security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-110844-important-gvisor-tap-vsock-securi-0b424396</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110844-important-gvisor-tap-vsock-securi-0b424396</guid>
-      <description><![CDATA[An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 08 Dec 2026 23:12:59 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110844">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Google Releases ChromeOS Beta Update 16905.10.0</title>
-      <link>https://secubuzz.com/news/google-releases-chromeos-beta-update-16905-10-0-6e1d5019</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/google-releases-chromeos-beta-update-16905-10-0-6e1d5019</guid>
-      <description><![CDATA[Google has released a ChromeOS beta channel update to version 16905.10.0 with browser version 160.0.8195.17 for most devices. The release includes unspecified improvements and bug fixes without detailing security vulnerabilities. Beta users receive the update automatically; administrators should monitor stability closely and report issues via official channels.]]></description>
-      <pubDate>Tue, 08 Dec 2026 23:11:28 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01000898261.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:110841: Important: gvisor-tap-vsock security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-110841-important-gvisor-tap-vsock-securi-095b5d36</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-110841-important-gvisor-tap-vsock-securi-095b5d36</guid>
-      <description><![CDATA[An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 08 Dec 2026 23:10:47 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:110841">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Anthropic Blocks AI Cryptanalysis of ECC</title>
-      <link>https://secubuzz.com/news/anthropic-blocks-ai-cryptanalysis-of-ecc-5c8ed7b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/anthropic-blocks-ai-cryptanalysis-of-ecc-5c8ed7b5</guid>
-      <description><![CDATA[Anthropic updated its usage policy to block Claude AI models from developing new methods to break widely used cryptography amid concerns over a reported ECC weakness. The change targets potential AI-assisted cryptanalysis but does not reference a specific vulnerability or CVE. Security teams should review Anthropic’s policy updates and monitor for future ECC disclosures.]]></description>
-      <pubDate>Tue, 08 Dec 2026 22:56:57 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

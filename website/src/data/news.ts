@@ -11,6 +11,141 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "sophos-releases-oem-kernel-level-monitoring-for-li-b62f8bf1",
+    "title": "Sophos Releases OEM Kernel-Level Monitoring for Linux Appliances",
+    "summary": "Sophos announced that its Appliance Integrity Monitoring (AIM) is now available as an OEM solution for Linux-based appliance manufacturers. AIM provides kernel-level on-device compromise detection, enabling product security teams to identify malicious activity that blends into legitimate system operations. Manufacturers should integrate AIM into their firmware to raise security baselines for network and edge appliances.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/",
+    "publishedAt": "2026-12-09T12:26:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sophos-releases-oem-kernel-level-monitoring-for-li",
+      "article-b62f8bf1",
+      "b62f8bf1",
+      "sophos-releases-oem-kernel-level-monitoring-for-li-3556be",
+      "sophos-releases-oem-kernel-level-monitoring-for-linux-applia"
+    ]
+  },
+  {
+    "slug": "red-hat-ai-3-6-introduces-agent-sandboxing-and-gov-28ee653f",
+    "title": "Red Hat AI 3.6 Introduces Agent Sandboxing and Governance",
+    "summary": "Red Hat announced the release of Red Hat AI 3.6 to provide operational security controls for autonomous artificial intelligence agents. The update introduces OpenShell for isolated execution environments, alongside expanded gateway features designed to govern interactions with external models and enterprise business tools.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
+    "publishedAt": "2026-12-09T12:17:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-ai-3-6-introduces-agent-sandboxing-and-gov",
+      "article-28ee653f",
+      "28ee653f",
+      "red-hat-ai-3-6-introduces-agent-sandboxing-and-gov-7c5c83",
+      "red-hat-ai-3-6-introduces-agent-sandboxing-and-governance"
+    ]
+  },
+  {
+    "slug": "ai-advances-enable-automated-cryptanalysis-of-encr-a685f744",
+    "title": "AI Advances Enable Automated Cryptanalysis of Encryption Algorithms",
+    "summary": "AI systems have achieved fundamental breakthroughs in cryptanalysis by breaking mathematical cryptographic algorithms. The rapid advances in machine learning weaken the core mathematical foundations protecting digital communications, email, and online financial transactions. Cryptographers and security teams must evaluate emerging post-quantum and AI-resistant mathematical schemes to safeguard critical security infrastructure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+    "publishedAt": "2026-12-09T12:03:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-advances-enable-automated-cryptanalysis-of-encr",
+      "article-a685f744",
+      "a685f744",
+      "ai-advances-enable-automated-cryptanalysis-of-encr-305a25",
+      "ai-advances-enable-automated-cryptanalysis-of-encryption-alg"
+    ]
+  },
+  {
+    "slug": "microsoft-fixes-windows-update-bug-impacting-sql-s-f0777d50",
+    "title": "Microsoft Fixes Windows Update Bug Impacting SQL Server",
+    "summary": "Microsoft addressed a known performance and stability defect impacting SQL Server deployments following recent Windows operating system updates. The technical flaw stemmed from cumulative updates released since the October 2026 Patch Tuesday, causing severe server degradation and instability. Systems administrators should apply the latest out-of-band updates or patch revisions released by Microsoft to restore SQL Server operational stability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+    "publishedAt": "2026-12-09T11:56:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-windows-update-bug-impacting-sql-s",
+      "article-f0777d50",
+      "f0777d50",
+      "microsoft-fixes-windows-update-bug-impacting-sql-s-4b33a4",
+      "microsoft-fixes-windows-update-bug-impacting-sql-server"
+    ]
+  },
+  {
+    "slug": "microsoft-patches-nemesiis-iis-rce-vulnerability-f3f2f5f2",
+    "title": "Microsoft Patches NemesIIS IIS RCE Vulnerability",
+    "summary": "Microsoft released a patch for the NemesIIS pre-authentication RCE flaw affecting IIS and classic ASP.NET servers. CVE-2026-142748 permits attackers to execute arbitrary code on internet-facing hosts without credentials, with a CVSS score of 9.8, and has been exploited in the wild.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
+    "publishedAt": "2026-12-09T11:55:49.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-nemesiis-iis-rce-vulnerability",
+      "article-f3f2f5f2",
+      "f3f2f5f2",
+      "microsoft-patches-nemesiis-iis-rce-vulnerability-78d469"
+    ]
+  },
+  {
+    "slug": "transmit-security-releases-ai-agent-authorization-0ebd0ae5",
+    "title": "Transmit Security Releases AI Agent Authorization for CIAM Stacks",
+    "summary": "Transmit Security announced Agent Identity Firewall, a module providing continuous runtime authorization for Customer Identity and Access Management stacks. Deployed inline via content delivery networks including Cloudflare, Akamai, and Fastly, the tool detects undeclared autonomous agents without requiring application code changes. The firewall enforces per-interaction policies to grant scoped access, mandate step-up authentication, and block malicious bot automation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
+    "publishedAt": "2026-12-09T11:55:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "transmit-security-releases-ai-agent-authorization",
+      "article-0ebd0ae5",
+      "0ebd0ae5",
+      "transmit-security-releases-ai-agent-authorization-40a349",
+      "transmit-security-releases-ai-agent-authorization-for-ciam-s"
+    ]
+  },
+  {
+    "slug": "nemesiis-rce-exploitation-observed-in-wild-9ad78f25",
+    "title": "NemesIIS RCE Exploitation Observed in Wild",
+    "summary": "Hackers have exploited the NemesIIS pre-authentication RCE flaw affecting IIS servers running classic ASP.NET. CVE-2026-142748 allows attackers to execute arbitrary code on internet-facing hosts without credentials, with a CVSS score of 9.8, and has been observed in the wild. Microsoft released a patch on December 8, 2026; administrators should apply the cumulative update or install the specific security bulletin.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/",
+    "publishedAt": "2026-12-09T11:47:07.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-rce-exploitation-observed-in-wild",
+      "article-9ad78f25",
+      "9ad78f25",
+      "nemesiis-rce-exploitation-observed-in-wild-232719"
+    ]
+  },
+  {
     "slug": "nemesiis-vulnerability-exploited-hours-after-discl-a4a27360",
     "title": "NemesIIS Vulnerability Exploited Hours After Disclosure",
     "summary": "CVE-2026-142748, a critical unauthenticated remote code execution flaw in Microsoft IIS with classic ASP.NET, was exploited within hours of its public disclosure. The flaw, scoring CVSS 9.8, allows attackers to run arbitrary code via malformed HTTP requests without authentication, potentially compromising exposed IIS instances. Microsoft released a patch; administrators should apply it immediately and disable ASP.NET on non-ASP.NET sites.",
@@ -203,6 +338,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "node-js-releases-17-vulnerabilities-fixes-10626fa9",
+    "title": "Node.js Releases 17 Vulnerabilities Fixes",
+    "summary": "Node.js released security updates on December 9, 2026, addressing 17 vulnerabilities across its 26.x, 24.x, and 22.x release lines. The advisory lists four high-severity flaws, 12 medium-severity, and one low-severity issue that could allow remote attackers to crash HTTP/2 servers or bypass authentication. Administrators should apply Node.js security patches or upgrade to supported release lines to mitigate the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/node-js-discloses-17-security-vulnerabilities/",
+    "publishedAt": "2026-12-09T10:32:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "node-js-releases-17-vulnerabilities-fixes",
+      "article-10626fa9",
+      "10626fa9",
+      "node-js-releases-17-vulnerabilities-fixes-51bc80"
+    ]
+  },
+  {
     "slug": "nestl-investigates-breach-claims-by-two-hacking-gr-476650a6",
     "title": "Nestlé Investigates Breach Claims by Two Hacking Groups",
     "summary": "Nestlé is investigating claims that two hacking groups breached its systems, with one group demanding an $80 million ransom. The company has not reported any operational impact or data exfiltration yet, and has engaged third-party cybersecurity experts to assess the incident.",
@@ -238,6 +391,25 @@ export const news: NewsBrief[] = [
       "6d49562f",
       "microsoft-resolves-boot-issues-from-windows-11-upd-5bbdb0",
       "microsoft-resolves-boot-issues-from-windows-11-updates"
+    ]
+  },
+  {
+    "slug": "hackers-hijack-opencode-ai-agent-to-steal-browser-d713c892",
+    "title": "Hackers Hijack OpenCode AI Agent to Steal Browser Data in ClickFix Attacks on Crypto Users",
+    "summary": "Hackers are targeting people looking up cryptocurrency prices with fake CAPTCHA checks that install a malicious browser extension and put OpenCode, a legitimate AI coding agent, to work on infected Windows PCs. The extension masquerades as a PDF viewer, but it can collect browser cookies, capture screenshots and read information users enter into web forms.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent/",
+    "publishedAt": "2026-12-09T09:44:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-hijack-opencode-ai-agent-to-steal-browser",
+      "article-d713c892",
+      "d713c892",
+      "hackers-hijack-opencode-ai-agent-to-steal-browser-cfe891",
+      "hackers-hijack-opencode-ai-agent-to-steal-browser-data-in-cl"
     ]
   },
   {
@@ -2403,6 +2575,47 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ad-lds-privilege-escalation-flaw-cve-2026-134152-6ab0460c",
+    "title": "AD LDS Privilege Escalation Flaw (CVE-2026-134152)",
+    "summary": "A Windows AD LDS elevation of privilege flaw (CVE-2026-134152) lets an authorized user gain higher local privileges by exploiting an improperly restricted communication channel. The flaw requires local access and no public exploit is known, but it could allow privilege escalation on affected systems. Microsoft has issued a patch; administrators should apply it immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134152"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ad-lds-privilege-escalation-flaw-cve-2026-134152",
+      "article-6ab0460c",
+      "6ab0460c",
+      "ad-lds-privilege-escalation-flaw-cve-2026-134152-1fcec5"
+    ]
+  },
+  {
+    "slug": "sstp-denial-of-service-vulnerability-cve-2026-1341-aed26ecd",
+    "title": "SSTP Denial of Service Vulnerability (CVE-2026-134153)",
+    "summary": "A divide-by-zero flaw in Windows SSTP (CVE-2026-134153) lets an unauthorized attacker trigger a denial of service over a network. The issue causes service disruption without code execution and can affect VPN users relying on SSTP connections. Microsoft has issued a patch; administrators should apply it promptly to prevent service outages.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134153"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sstp-denial-of-service-vulnerability-cve-2026-1341",
+      "article-aed26ecd",
+      "aed26ecd",
+      "sstp-denial-of-service-vulnerability-cve-2026-1341-1fcec5",
+      "sstp-denial-of-service-vulnerability-cve-2026-134153"
+    ]
+  },
+  {
     "slug": "windows-app-client-vulnerable-to-remote-denial-of-2db57cea",
     "title": "Windows App Client Vulnerable to Remote Denial of Service",
     "summary": "Microsoft disclosed a denial of service vulnerability in the Windows App Client for Windows Desktop. Identified as CVE-2026-134156, the weakness stems from a race condition due to improper synchronization during concurrent resource execution over a network. An authorized remote attacker can exploit this flaw to cause operational disruption, requiring administrators to apply official vendor mitigations.",
@@ -3017,6 +3230,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-gstreamer1-update-for-rhel-8-6-e46fdb41",
+    "title": "Red Hat gstreamer1 Update for RHEL 8.6",
+    "summary": "Red Hat released an important security update for gstreamer1 on Enterprise Linux 8.6, addressing multiple vulnerabilities that could allow remote code execution. Red Hat rates the update Important and includes patches for all referenced CVEs, though identifiers are not listed. Administrators should apply the update immediately to mitigate potential exploitation of the gstreamer1 component.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110661",
+    "publishedAt": "2026-12-08T15:40:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-gstreamer1-update-for-rhel-8-6",
+      "article-e46fdb41",
+      "e46fdb41",
+      "red-hat-gstreamer1-update-for-rhel-8-6-2eee9c"
+    ]
+  },
+  {
     "slug": "teamviewer-critical-flaw-enables-remote-code-execu-bbfea12d",
     "title": "TeamViewer Critical Flaw Enables Remote Code Execution",
     "summary": "TeamViewer disclosed a critical flaw that permits attackers to execute arbitrary code on devices running the remote support application. The vulnerability arises from insufficient input validation in the remote control protocol, enabling code execution without authentication and potentially compromising system integrity. TeamViewer urges users to install the latest patch immediately and disable remote access features until the update is applied.",
@@ -3433,6 +3664,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-gstreamer1-update-for-rhel-9-2-a4b89665",
+    "title": "Red Hat gstreamer1 Update for RHEL 9.2",
+    "summary": "Red Hat issued an important security update for gstreamer1 on Enterprise Linux 9.2, fixing vulnerabilities that could enable remote code execution. The advisory rates the update Important and contains patches for all referenced CVEs, though specific identifiers are omitted. Administrators should install the update promptly to protect gstreamer1 from exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110585",
+    "publishedAt": "2026-12-08T13:51:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-gstreamer1-update-for-rhel-9-2",
+      "article-a4b89665",
+      "a4b89665",
+      "red-hat-gstreamer1-update-for-rhel-9-2-2eee99"
+    ]
+  },
+  {
     "slug": "legion-security-launches-ai-driven-security-workfo-b8bd5605",
     "title": "Legion Security Launches AI-Driven Security Workforce",
     "summary": "Legion Security announced the Legion Agentic Security Workforce, an AI-driven system automating security processes across an organization. The agents integrate with tools and signals, using shared knowledge to conduct investigation, response, extending coverage from alert triage to exposure management. Deploying the workforce connects agents to the enterprise security stack, after which continuous learning improves accuracy and reduces manual effort.",
@@ -3449,6 +3698,25 @@ export const news: NewsBrief[] = [
       "b8bd5605",
       "legion-security-launches-ai-driven-security-workfo-73c783",
       "legion-security-launches-ai-driven-security-workforce"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110572-important-postgresql-16-security-31978a30",
+    "title": "RHSA-2026:110572: Important: postgresql:16 security update",
+    "summary": "An update for the postgresql:16 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110572",
+    "publishedAt": "2026-12-08T13:37:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110572-important-postgresql-16-security",
+      "article-31978a30",
+      "31978a30",
+      "rhsa-2026-110572-important-postgresql-16-security-2eee98",
+      "rhsa-2026-110572-important-postgresql-16-security-update"
     ]
   },
   {
@@ -3527,6 +3795,25 @@ export const news: NewsBrief[] = [
       "article-83ccd644",
       "83ccd644",
       "hashicorp-limits-releases-after-bot-account-breach-1cab6a"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-110564-important-valkey-security-bug-fix-acb5c773",
+    "title": "RHSA-2026:110564: Important: valkey security, bug fix, and enhancement update",
+    "summary": "An update for valkey is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110564",
+    "publishedAt": "2026-12-08T12:59:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-110564-important-valkey-security-bug-fix",
+      "article-acb5c773",
+      "acb5c773",
+      "rhsa-2026-110564-important-valkey-security-bug-fix-2eee98",
+      "rhsa-2026-110564-important-valkey-security-bug-fix-and-enhan"
     ]
   },
   {
@@ -9327,294 +9614,6 @@ export const news: NewsBrief[] = [
       "article-6cf3f8f2",
       "6cf3f8f2",
       "ubuntu-patches-redis-vulnerabilities-7e423f"
-    ]
-  },
-  {
-    "slug": "parrotos-7-5-releases-updated-security-tool-stack-793006df",
-    "title": "ParrotOS 7.5 Releases Updated Security Tool Stack",
-    "summary": "ParrotOS 7.5 moves APT repository settings into a dedicated deb822 file and adds a tiling Hyprland desktop. It also fixes OpenVAS/GVM installation failures on Echo, updates Metasploit and Burp Suite, and allows in-place upgrades from 7.4 via sudo parrot-upgrade. Users with custom mirrors should verify repository settings after upgrading, as the new file resides at /etc/apt/sources.list.d/parrot.sources to maintain package integrity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
-    "publishedAt": "2026-12-06T23:15:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "parrotos-7-5-releases-updated-security-tool-stack",
-      "article-793006df",
-      "793006df",
-      "parrotos-7-5-releases-updated-security-tool-stack-798f70"
-    ]
-  },
-  {
-    "slug": "artexpot-exploits-artex-ai-flaw-to-hack-back-7c5949c5",
-    "title": "ArtexPot Exploits ARTEX AI Flaw to Hack Back",
-    "summary": "ArtexPot, an open-source honeypot, exploited a flaw in the ARTEX AI pentesting framework to compromise the attacker’s environment. The vulnerability allowed unauthorized code execution within ARTEX AI’s sandbox, enabling the honeypot to reverse-engineer and issue malicious commands to the attacker’s host. No vendor patch is available; operators should isolate ARTEX AI instances and monitor for anomalous outbound traffic.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-    "publishedAt": "2026-12-06T21:27:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artexpot-exploits-artex-ai-flaw-to-hack-back",
-      "article-7c5949c5",
-      "7c5949c5",
-      "artexpot-exploits-artex-ai-flaw-to-hack-back-4661c7"
-    ]
-  },
-  {
-    "slug": "wireshark-releases-major-version-5-0-0-e965d0c6",
-    "title": "Wireshark Releases Major Version 5.0.0",
-    "summary": "Wireshark has released version 5.0.0, a major update to its network protocol analyzer. The new release includes updated dissectors, performance improvements, and several bug fixes that enhance packet capture accuracy. Users should download and install Wireshark 5.0.0 from the official site to benefit from the latest features and security patches.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33578",
-    "publishedAt": "2026-12-06T21:21:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wireshark-releases-major-version-5-0-0",
-      "article-e965d0c6",
-      "e965d0c6",
-      "wireshark-releases-major-version-5-0-0-57dd82"
-    ]
-  },
-  {
-    "slug": "liberty-mutual-investigates-third-party-breach-by-55bb071c",
-    "title": "Liberty Mutual Investigates Third-Party Breach by Redwire",
-    "summary": "Liberty Mutual investigates a breach linked to a third-party vendor after Redwire emailed customers, claiming stolen data. The breach likely involved credential theft or data exfiltration, exposing customer information that could fuel phishing. Liberty Mutual has requested a detailed incident report from the vendor and is working with law enforcement.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-    "publishedAt": "2026-12-06T21:01:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "liberty-mutual-investigates-third-party-breach-by",
-      "article-55bb071c",
-      "55bb071c",
-      "liberty-mutual-investigates-third-party-breach-by-332c38",
-      "liberty-mutual-investigates-third-party-breach-by-redwire"
-    ]
-  },
-  {
-    "slug": "principal-financial-group-systems-taken-offline-by-fbdcf53d",
-    "title": "Principal Financial Group Systems Taken Offline by Cyberattack",
-    "summary": "Principal Financial Group suffered a security breach that forced the company to shut down all internal systems, disrupting customer services for several days. Attackers exploited an undisclosed network vulnerability to gain unauthorized access and interrupt critical operations. The firm isolated affected segments, applied emergency containment, and is deploying a patch to restore services.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-    "publishedAt": "2026-12-06T18:36:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "principal-financial-group-systems-taken-offline-by",
-      "article-fbdcf53d",
-      "fbdcf53d",
-      "principal-financial-group-systems-taken-offline-by-7ac233",
-      "principal-financial-group-systems-taken-offline-by-cyberatta"
-    ]
-  },
-  {
-    "slug": "fbi-calls-for-automated-defenses-vs-ai-cyberattack-cd94780b",
-    "title": "FBI Calls for Automated Defenses vs AI Cyberattacks",
-    "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide. These AI-powered attacks accelerate cycles, enabling rapid exploitation of vulnerabilities and bypassing manual defenses, raising breach scale. The FBI recommends automated incident response platforms, AI-driven detection, and security orchestration to match attack velocity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-    "publishedAt": "2026-12-06T17:23:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-calls-for-automated-defenses-vs-ai-cyberattack",
-      "article-cd94780b",
-      "cd94780b",
-      "fbi-calls-for-automated-defenses-vs-ai-cyberattack-211f42",
-      "fbi-calls-for-automated-defenses-vs-ai-cyberattacks"
-    ]
-  },
-  {
-    "slug": "monash-ivf-breach-exposes-patient-fertility-data-f617e781",
-    "title": "Monash IVF Breach Exposes Patient Fertility Data",
-    "summary": "Monash IVF Group suffered a network breach that exposed patient fertility and health treatment data. Attackers accessed confidential records through an unauthorized intrusion, compromising sensitive medical information but no financial data was reported. The company has notified affected patients, engaged forensic investigators, and is applying security hardening measures to prevent recurrence.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-    "publishedAt": "2026-12-06T15:13:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "monash-ivf-breach-exposes-patient-fertility-data",
-      "article-f617e781",
-      "f617e781",
-      "monash-ivf-breach-exposes-patient-fertility-data-3dc421"
-    ]
-  },
-  {
-    "slug": "doordash-breach-ai-tools-steal-addresses-phone-num-7cade5dc",
-    "title": "DoorDash Breach: AI Tools Steal Addresses, Phone Numbers",
-    "summary": "DoorDash disclosed a breach on 3, 2026, where attackers used AI tools to access phone numbers and addresses. The incident exploited an undisclosed flaw in DoorDash’s data-access controls, enabling unauthorized extraction of personal data. DoorDash shut down affected systems, applied patches, launched an investigation, but has not disclosed impacted user count.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
-    "publishedAt": "2026-12-06T12:56:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "doordash-breach-ai-tools-steal-addresses-phone-num",
-      "article-7cade5dc",
-      "7cade5dc",
-      "doordash-breach-ai-tools-steal-addresses-phone-num-25c73d",
-      "doordash-breach-ai-tools-steal-addresses-phone-numbers"
-    ]
-  },
-  {
-    "slug": "chromium-integer-overflow-cve-2026-91728-b954a998",
-    "title": "Chromium Integer Overflow CVE-2026-91728",
-    "summary": "Chromium disclosed an integer overflow flaw, CVE-2026-91728, that can corrupt memory during URL parsing. The vulnerability arises from unchecked arithmetic in the URL parser, potentially enabling local privilege escalation if exploited by a malicious web page. Chromium recommends updating to the latest stable release and disabling unsafe features to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
-    "publishedAt": "2026-12-06T09:31:54.000Z",
-    "cves": [
-      "CVE-2026-91728"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-integer-overflow-cve-2026-91728",
-      "article-b954a998",
-      "b954a998",
-      "chromium-integer-overflow-cve-2026-91728-7433b4"
-    ]
-  },
-  {
-    "slug": "chromium-v8-use-after-free-cve-2026-87625-eacf5d85",
-    "title": "Chromium V8 Use-After-Free CVE-2026-87625",
-    "summary": "A use-after-free flaw in Chromium’s V8 JavaScript engine allows memory corruption when executing malformed scripts. The vulnerability, identified as CVE-2026-87625, could enable remote code execution if an attacker supplies crafted input, but no public exploit has been reported. Microsoft recommends applying the latest Chromium update, which includes a bounds-check patch that eliminates the use-after-free path.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625",
-    "publishedAt": "2026-12-06T09:28:06.000Z",
-    "cves": [
-      "CVE-2026-87625"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-v8-use-after-free-cve-2026-87625",
-      "article-eacf5d85",
-      "eacf5d85",
-      "chromium-v8-use-after-free-cve-2026-87625-743f15"
-    ]
-  },
-  {
-    "slug": "chromium-v8-type-confusion-cve-2026-87612-49bd1f11",
-    "title": "Chromium V8 Type Confusion CVE-2026-87612",
-    "summary": "Chromium’s V8 engine contains a type-confusion bug that misinterprets object types during script evaluation. CVE-2026-87612 could allow attackers to trigger memory corruption and potentially execute arbitrary code, though no active exploitation has been observed. The patch adds type-validation checks that prevent the confusion, and users should update to the latest Chromium release.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
-    "publishedAt": "2026-12-06T09:28:00.000Z",
-    "cves": [
-      "CVE-2026-87612"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-v8-type-confusion-cve-2026-87612",
-      "article-49bd1f11",
-      "49bd1f11",
-      "chromium-v8-type-confusion-cve-2026-87612-743f15"
-    ]
-  },
-  {
-    "slug": "chromium-race-condition-in-v8-engine-eb65d995",
-    "title": "Chromium Race Condition in V8 Engine",
-    "summary": "A race condition in Chromium’s V8 engine, CVE-2026-87601, permits concurrent threads to corrupt internal state. The flaw stems from unsynchronized access to shared data during script parsing, enabling memory corruption and potential arbitrary code execution. Microsoft and Chromium have issued patches in Chrome 120; users should update immediately to mitigate the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601",
-    "publishedAt": "2026-12-06T09:27:55.000Z",
-    "cves": [
-      "CVE-2026-87601"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-race-condition-in-v8-engine",
-      "article-eb65d995",
-      "eb65d995",
-      "chromium-race-condition-in-v8-engine-743f15"
-    ]
-  },
-  {
-    "slug": "chromium-use-after-free-in-v8-engine-ba1e527e",
-    "title": "Chromium Use-After-Free in V8 Engine",
-    "summary": "A use-after-free vulnerability in Chromium’s V8 engine, CVE-2026-87587, allows attackers to free an object and subsequently access it. The flaw occurs when the garbage collector releases a script object while a pending callback still references it, potentially enabling arbitrary code execution. Chromium has released a patch in Chrome 120; users should upgrade to the latest version to eliminate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587",
-    "publishedAt": "2026-12-06T09:27:49.000Z",
-    "cves": [
-      "CVE-2026-87587"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-use-after-free-in-v8-engine",
-      "article-ba1e527e",
-      "ba1e527e",
-      "chromium-use-after-free-in-v8-engine-743f18"
-    ]
-  },
-  {
-    "slug": "chromium-v8-use-after-free-vulnerability-554b6a20",
-    "title": "Chromium V8 Use-After-Free Vulnerability",
-    "summary": "Chromium’s V8 engine contains a use-after-free flaw, CVE-2026-87536, that can be exploited after an object is freed. The defect occurs when a callback retains a reference to a deallocated object, enabling attackers to trigger arbitrary code execution. Chromium released a patch in Chrome 120; users should install the latest update to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536",
-    "publishedAt": "2026-12-06T09:27:43.000Z",
-    "cves": [
-      "CVE-2026-87536"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-v8-use-after-free-vulnerability",
-      "article-554b6a20",
-      "554b6a20",
-      "chromium-v8-use-after-free-vulnerability-743f18"
-    ]
-  },
-  {
-    "slug": "chromium-memory-corruption-in-v8-f7682d8a",
-    "title": "Chromium Memory Corruption in V8",
-    "summary": "Chromium’s V8 engine suffers a memory corruption flaw, CVE-2026-87489, that can be triggered by malformed JavaScript input. The vulnerability arises from improper bounds checking during tokenization, allowing attackers to overwrite adjacent memory and potentially execute arbitrary code. Microsoft and Chromium have issued patches in Chrome 120; updating to the latest release will resolve the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489",
-    "publishedAt": "2026-12-06T09:27:37.000Z",
-    "cves": [
-      "CVE-2026-87489"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromium-memory-corruption-in-v8",
-      "article-f7682d8a",
-      "f7682d8a",
-      "chromium-memory-corruption-in-v8-743f1b"
     ]
   }
 ];
