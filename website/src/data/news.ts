@@ -44,9 +44,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "arctic-wolf-reports-rapid-exploitation-of-nemesiis-b284afb9",
-    "title": "Arctic Wolf Reports Rapid Exploitation of NemesIIS RCE",
-    "summary": "Arctic Wolf observed exploitation of 'CVE-2026-142748' ('NemesIIS') within hours, enabling unauthenticated RCE on 'ASP.NET'. Attackers executed arbitrary commands, enumerated systems, harvested 'ASP.NET' machine keys, and searched for credentials, API keys, and other sensitive data. Microsoft released an 'out-of-band' patch; administrators must apply it immediately and disable remote 'ASP.NET' endpoints as a temporary mitigation.",
+    "slug": "microsoft-iis-nemesiis-vulnerability-cve-2026-1427-a02205c4",
+    "title": "Microsoft IIS NemesIIS Vulnerability (CVE-2026-142748) Enables Unauthenticated Remote Code Execution",
+    "summary": "Microsoft IIS servers worldwide were compromised by the NemesIIS vulnerability (CVE-2026-142748), allowing attackers to execute arbitrary code without authentication. The flaw permits crafted HTTP requests to inject malicious code into ASP.NET applications, enabling remote code execution, credential harvesting, and system enumeration. Microsoft released an out-of-band patch and urged administrators to apply it immediately, disable ASP.NET endpoints, and enable SentinelOne protection.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Arctic Wolf",
@@ -55,13 +55,81 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-142748"
     ],
+    "additionalSources": [
+      {
+        "source": "SentinelOne",
+        "sourceUrl": "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/"
+      }
+    ],
+    "aliases": [
+      "microsoft-iis-nemesiis-vulnerability-cve-2026-1427",
+      "article-a02205c4",
+      "a02205c4",
+      "microsoft-iis-nemesiis-vulnerability-cve-2026-1427-4be322",
+      "microsoft-iis-nemesiis-vulnerability-cve-2026-142748-enables"
+    ]
+  },
+  {
+    "slug": "unit-42-details-active-exploitation-of-nemesiis-vu-a8dce6be",
+    "title": "Unit 42 Details Active Exploitation of NemesIIS Vulnerability",
+    "summary": "Unit 42 reports that NemesIIS (CVE-2026-142748) is a critical unauthenticated RCE flaw in Microsoft IIS ASP.NET exploited in the wild. The vulnerability permits arbitrary code execution via crafted requests, with public PoC and confirmed active exploitation. Administrators should apply vendor patches immediately, monitor traffic for suspicious requests, and enable additional logging.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "publishedAt": "2026-12-09T22:30:29.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
     "additionalSources": [],
     "aliases": [
-      "arctic-wolf-reports-rapid-exploitation-of-nemesiis",
-      "article-b284afb9",
-      "b284afb9",
-      "arctic-wolf-reports-rapid-exploitation-of-nemesiis-4be322",
-      "arctic-wolf-reports-rapid-exploitation-of-nemesiis-rce"
+      "unit-42-details-active-exploitation-of-nemesiis-vu",
+      "article-a8dce6be",
+      "a8dce6be",
+      "unit-42-details-active-exploitation-of-nemesiis-vu-7b914b",
+      "unit-42-details-active-exploitation-of-nemesiis-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "cve-2026-0340-idira-pam-self-hosted-enables-authen-d1b450a6",
+    "title": "CVE-2026-0340 Idira PAM Self-Hosted Enables Authenticated RCE",
+    "summary": "CVE-2026-0340 is an authenticated remote code execution flaw in Idira PAM Self-Hosted that attackers exploit by authenticating as privileged users. The vulnerability allows attackers to run arbitrary code on the PAM server, with a CVSS score of 7.5 and a PoC. Palo Alto recommends applying the vendor-issued patch or upgrading to the latest Idira PAM version to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0340",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0340"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-0340-idira-pam-self-hosted-enables-authen",
+      "article-d1b450a6",
+      "d1b450a6",
+      "cve-2026-0340-idira-pam-self-hosted-enables-authen-7ae305",
+      "cve-2026-0340-idira-pam-self-hosted-enables-authenticated-rc"
+    ]
+  },
+  {
+    "slug": "pan-os-vulnerability-cve-2026-0343-enables-authent-ee5e703c",
+    "title": "PAN-OS Vulnerability CVE-2026-0343 Enables Authenticated RCE",
+    "summary": "CVE-2026-0343 is an authenticated remote code execution flaw in Palo Alto Networks PAN-OS that attackers exploit by logging in with privileged credentials. The flaw permits arbitrary code execution on the firewall, with a CVSS score of 7.8 and a publicly available PoC. Palo Alto recommends applying the vendor patch or upgrading to the latest PAN-OS release to close the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0343",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0343"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "pan-os-vulnerability-cve-2026-0343-enables-authent",
+      "article-ee5e703c",
+      "ee5e703c",
+      "pan-os-vulnerability-cve-2026-0343-enables-authent-7ae305",
+      "pan-os-vulnerability-cve-2026-0343-enables-authenticated-rce"
     ]
   },
   {
@@ -120,6 +188,24 @@ export const news: NewsBrief[] = [
       "503f169a",
       "fortra-confirms-cobalt-strike-disruption-was-a-cyb-3f76a8",
       "fortra-confirms-cobalt-strike-disruption-was-a-cyberattack"
+    ]
+  },
+  {
+    "slug": "latitude-sh-breach-enables-customer-server-hacks-8beab6d8",
+    "title": "Latitude.sh Breach Enables Customer Server Hacks",
+    "summary": "An attack on Latitude.sh’s bare-metal host disrupted its management platform and virtual machines, allowing attackers to compromise customer servers. The breach exploited an unspecified vulnerability in the host’s management interface, enabling unauthorized access and lateral movement. Latitude.sh has issued a patch and recommends customers update firmware and monitor logs promptly.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "publishedAt": "2026-12-09T20:57:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "latitude-sh-breach-enables-customer-server-hacks",
+      "article-8beab6d8",
+      "8beab6d8",
+      "latitude-sh-breach-enables-customer-server-hacks-5fafe9"
     ]
   },
   {
@@ -304,6 +390,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "f5-advises-exploited-cve-2026-144435-cve-2026-1457-7bff9759",
+    "title": "F5 Advises Exploited CVE-2026-144435, CVE-2026-145717",
+    "summary": "F5 disclosed that CVE-2026-144435 and CVE-2026-145717, affecting BIG-IP APM and AI Guardrails, were actively exploited in the wild. The vulnerabilities allow unauthenticated remote code execution via malformed configuration data, granting attackers full control over affected devices. F5 recommends applying the latest firmware updates for BIG-IP, BIG-IP APM, NGINX Gateway Fabric, and AI Guardrails immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
+    "publishedAt": "2026-12-09T19:06:39.000Z",
+    "cves": [
+      "CVE-2026-144435",
+      "CVE-2026-145717"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "f5-advises-exploited-cve-2026-144435-cve-2026-1457",
+      "article-7bff9759",
+      "7bff9759",
+      "f5-advises-exploited-cve-2026-144435-cve-2026-1457-3f3ddd",
+      "f5-advises-exploited-cve-2026-144435-cve-2026-145717"
+    ]
+  },
+  {
     "slug": "adobe-issues-patches-for-multiple-product-vulnerab-6ec84712",
     "title": "Adobe Issues Patches for Multiple Product Vulnerabilities",
     "summary": "Adobe disclosed unspecified vulnerabilities in ColdFusion 2025/2023, Experience Manager Cloud Service, AEM 6.5, eMudhra trust issues, Illustrator 2027/2025, Commerce, Bridge, and Forms. The flaws could enable unauthorized code execution or data exposure, yet no public exploit or CVSS score is disclosed. Adobe advises installing the latest patches for each affected product or applying vendor-issued workarounds.",
@@ -358,6 +466,25 @@ export const news: NewsBrief[] = [
       "70a72c01",
       "rhsa-2026-111663-important-kernel-rt-security-upda-2eef11",
       "rhsa-2026-111663-important-kernel-rt-security-update"
+    ]
+  },
+  {
+    "slug": "google-advises-chrome-vulnerability-in-stable-chan-526bb6d2",
+    "title": "Google Advises Chrome Vulnerability in Stable Channel",
+    "summary": "Google warned that Chrome stable channel versions before 159.0.8154.58/59 on Windows/Mac and 159.0.8154.58 on Linux contain a flaw. The undisclosed vulnerability can trigger memory corruption, potentially enabling arbitrary code execution when rendering malicious content. Users should upgrade to the latest Chrome release or apply the vendor’s patch promptly and immediately.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246",
+    "publishedAt": "2026-12-09T18:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "google-advises-chrome-vulnerability-in-stable-chan",
+      "article-526bb6d2",
+      "526bb6d2",
+      "google-advises-chrome-vulnerability-in-stable-chan-170ca7",
+      "google-advises-chrome-vulnerability-in-stable-channel"
     ]
   },
   {
@@ -656,6 +783,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhel-9-4-updates-iperf3-security-vulnerability-58ad54a3",
+    "title": "RHEL 9.4 Updates iperf3 Security Vulnerability",
+    "summary": "Red Hat released an iperf3 security update for RHEL 9.4 Update Services for SAP Solutions, addressing a critical flaw. The vulnerability, detailed in the advisory, permits unauthenticated remote code execution via malformed network traffic, with a CVSS base score indicating high risk. Administrators should apply the latest iperf3 package immediately and verify the update through Red Hat’s package manager.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111503",
+    "publishedAt": "2026-12-09T17:17:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhel-9-4-updates-iperf3-security-vulnerability",
+      "article-58ad54a3",
+      "58ad54a3",
+      "rhel-9-4-updates-iperf3-security-vulnerability-2eef0c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111508-important-gegl04-security-update-008497b5",
+    "title": "RHSA-2026:111508: Important: gegl04 security update",
+    "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111508",
+    "publishedAt": "2026-12-09T17:16:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111508-important-gegl04-security-update",
+      "article-008497b5",
+      "008497b5",
+      "rhsa-2026-111508-important-gegl04-security-update-2eef0c"
+    ]
+  },
+  {
     "slug": "12-years-of-the-github-security-bug-bounty-program-55f5922c",
     "title": "12 years of the GitHub Security Bug Bounty program",
     "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.",
@@ -689,6 +852,42 @@ export const news: NewsBrief[] = [
       "article-843c9d82",
       "843c9d82",
       "dolos-ai-attack-conceals-malicious-code-in-images-35337a"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111504-important-iperf3-security-update-eabdbe4f",
+    "title": "RHSA-2026:111504: Important: iperf3 security update",
+    "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111504",
+    "publishedAt": "2026-12-09T16:52:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111504-important-iperf3-security-update",
+      "article-eabdbe4f",
+      "eabdbe4f",
+      "rhsa-2026-111504-important-iperf3-security-update-2eef0c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111474-moderate-luksmeta-security-update-a2008c43",
+    "title": "RHSA-2026:111474: Moderate: luksmeta security update",
+    "summary": "An update for luksmeta is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111474",
+    "publishedAt": "2026-12-09T16:51:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111474-moderate-luksmeta-security-update",
+      "article-a2008c43",
+      "a2008c43",
+      "rhsa-2026-111474-moderate-luksmeta-security-update-2eef09"
     ]
   },
   {
@@ -2740,6 +2939,24 @@ export const news: NewsBrief[] = [
       "article-71362a75",
       "71362a75",
       "rawtrail-monitors-claude-code-activity-on-macos-42cc9f"
+    ]
+  },
+  {
+    "slug": "fortimanager-admin-interface-bypass-exploited-9e85ba76",
+    "title": "FortiManager Admin Interface Bypass Exploited",
+    "summary": "An authentication bypass flaw in FortiManager and FortiAnalyzer administrative interfaces allows unauthenticated attackers to send crafted HTTP/HTTPS requests and execute arbitrary code. The flaw, rated CVSS 9.6, was exploited, with attackers uploading a file to /tmp/a_auth_keys.bak and using IPs 166.88.100.226, 13.193.195.208, 96.126.191.254, 107.149.105.246. Fortinet has issued a patch; administrators should update firmware immediately and monitor logs for unauthorized file creation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortimanager-admin-interface-bypass-exploited",
+      "article-9e85ba76",
+      "9e85ba76",
+      "fortimanager-admin-interface-bypass-exploited-3bcda5"
     ]
   },
   {
@@ -9571,210 +9788,6 @@ export const news: NewsBrief[] = [
       "88cd85dd",
       "reddit-accepts-19m-fine-for-child-safety-violation-6c4f72",
       "reddit-accepts-19m-fine-for-child-safety-violations"
-    ]
-  },
-  {
-    "slug": "saviynt-launches-ai-agent-identity-authority-af8f532c",
-    "title": "Saviynt Launches AI Agent Identity Authority",
-    "summary": "Saviynt announced the general availability of Agent Identity Authority, an IDP designed for AI agents and non-human identities, within its Zuma platform. The solution establishes verifiable identities for AI agents, links their actions to authorizing humans or systems, and preserves delegated authority across agents. Organizations should integrate Agent Identity Authority to enforce authentication, authorization, and audit trails for AI-driven processes.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
-    "publishedAt": "2026-12-07T14:27:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "saviynt-launches-ai-agent-identity-authority",
-      "article-af8f532c",
-      "af8f532c",
-      "saviynt-launches-ai-agent-identity-authority-503501"
-    ]
-  },
-  {
-    "slug": "banks-leak-hashed-ssns-to-reddit-and-x-0de004e4",
-    "title": "Banks Leak Hashed SSNs to Reddit and X",
-    "summary": "Eight banks and credit unions inadvertently transmitted hashed Social Security numbers from unfinished forms to Reddit and X platforms. The incident exposes potential privacy risks, as hashed SSNs can be vulnerable to de-hashing attacks or used for identity fraud. Financial institutions should audit data handling practices, enforce strict access controls, and notify affected customers to mitigate potential misuse.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x",
-    "publishedAt": "2026-12-07T14:22:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "banks-leak-hashed-ssns-to-reddit-and-x",
-      "article-0de004e4",
-      "0de004e4",
-      "banks-leak-hashed-ssns-to-reddit-and-x-4c81eb"
-    ]
-  },
-  {
-    "slug": "stolen-payment-certificate-used-for-265k-fraudulen-9b36d911",
-    "title": "Stolen Payment Certificate Used for $265k Fraudulent Payouts",
-    "summary": "Hackers used a stolen Chilean logistics company’s payment certificate and private key to submit 49 fraudulent payouts totaling 249 million Chilean pesos, about $265,000, within an hour. The payment provider accepted the instructions and processed the funds, demonstrating a credential-based fraud exploit. Teams should revoke the certificate, enforce key-rotation, and monitor payout activity to mitigate similar credential-exploitation attacks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/payment-certificate/",
-    "publishedAt": "2026-12-07T14:20:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "stolen-payment-certificate-used-for-265k-fraudulen",
-      "article-9b36d911",
-      "9b36d911",
-      "stolen-payment-certificate-used-for-265k-fraudulen-1f60ef",
-      "stolen-payment-certificate-used-for-265k-fraudulent-payouts"
-    ]
-  },
-  {
-    "slug": "netwrix-1secure-expands-to-track-ai-agent-identiti-c4797e78",
-    "title": "Netwrix 1Secure Expands to Track AI Agent Identities",
-    "summary": "Netwrix announced a beta extension to 1Secure that discovers and maps AI agents operating within corporate environments. The new feature identifies ownership gaps and the sensitive data each agent can access, addressing blind spots in traditional IAM visibility. Security teams should enable the beta, review discovered agent credentials, and enforce least-privilege policies to mitigate data exposure risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
-    "publishedAt": "2026-12-07T14:15:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "netwrix-1secure-expands-to-track-ai-agent-identiti",
-      "article-c4797e78",
-      "c4797e78",
-      "netwrix-1secure-expands-to-track-ai-agent-identiti-32875a",
-      "netwrix-1secure-expands-to-track-ai-agent-identities"
-    ]
-  },
-  {
-    "slug": "appviewx-expands-leadership-with-former-cyberark-e-2f5711c4",
-    "title": "AppViewX Expands Leadership with Former CyberArk Exec",
-    "summary": "AppViewX announced new board appointments, adding former CyberArk executive Vasu Jakkal, to bolster its machine and agent identity security strategy. The leadership expansion follows a year of growth and product expansion, positioning the company for AI and quantum enterprise markets. Stakeholders should monitor upcoming releases and strategic initiatives as the company scales its identity security solutions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
-    "publishedAt": "2026-12-07T14:14:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "appviewx-expands-leadership-with-former-cyberark-e",
-      "article-2f5711c4",
-      "2f5711c4",
-      "appviewx-expands-leadership-with-former-cyberark-e-197c35",
-      "appviewx-expands-leadership-with-former-cyberark-exec"
-    ]
-  },
-  {
-    "slug": "panorays-research-94-of-enterprises-still-have-ven-ec850dd4",
-    "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
-    "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote code execution vulnerabilities affecting the widely used PHP programming language.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
-    "publishedAt": "2026-12-07T14:12:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "panorays-research-94-of-enterprises-still-have-ven",
-      "article-ec850dd4",
-      "ec850dd4",
-      "panorays-research-94-of-enterprises-still-have-ven-c4c455",
-      "panorays-research-94-of-enterprises-still-have-vendors-expos"
-    ]
-  },
-  {
-    "slug": "artex-intrusions-reveal-270-commands-in-one-hour-44321ae1",
-    "title": "ARTEX Intrusions Reveal 270+ Commands in One Hour",
-    "summary": "Huntress documents ARTEX intrusions that ran 270+ commands in an hour, using zz strings and leaked intent IDs to target mobile devices. The attacks exploit Android intent hijacking and obfuscated payloads, enabling data exfiltration and persistence without user interaction. Defenders should monitor intent traffic, block unknown zz strings, and enforce app integrity checks to detect and stop ARTEX activity.",
-    "category": "Nation State",
-    "severity": "HIGH",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/detecting-artex-intrusions",
-    "publishedAt": "2026-12-07T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-intrusions-reveal-270-commands-in-one-hour",
-      "article-44321ae1",
-      "44321ae1",
-      "artex-intrusions-reveal-270-commands-in-one-hour-1edaa0"
-    ]
-  },
-  {
-    "slug": "fido-alliance-launches-phishing-resistant-phone-ve-4dc42968",
-    "title": "FIDO Alliance Launches Phishing-Resistant Phone Verification",
-    "summary": "The FIDO Alliance introduced a Phone Number Possession Verification (PNPV) standard to counter SMS OTP phishing. PNPV builds on cryptographic phone-number verification concepts and a phone-number possession API, aiming to provide a globally interoperable, privacy-preserving authentication layer. Security teams should adopt the standard once published, integrate it with existing FIDO2 credentials, and monitor for implementation gaps.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
-    "publishedAt": "2026-12-07T13:57:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fido-alliance-launches-phishing-resistant-phone-ve",
-      "article-4dc42968",
-      "4dc42968",
-      "fido-alliance-launches-phishing-resistant-phone-ve-2412cf",
-      "fido-alliance-launches-phishing-resistant-phone-verification"
-    ]
-  },
-  {
-    "slug": "ai-attackers-exploit-detection-gaps-5de56ab6",
-    "title": "AI Attackers Exploit Detection Gaps",
-    "summary": "Attackers using AI can bypass detection by altering tactics, exposing a gap in AI SOCs that rely on isolated indicators. The flaw lets attackers move low and slow or spread activity across alerts analysts cannot review in time, creating a threat surface. Teams should redesign detection logic to correlate behaviors across alerts and adopt holistic analytics to close the gap.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-    "publishedAt": "2026-12-07T13:44:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-attackers-exploit-detection-gaps",
-      "article-5de56ab6",
-      "5de56ab6",
-      "ai-attackers-exploit-detection-gaps-17ab07"
-    ]
-  },
-  {
-    "slug": "doj-defines-ai-safeguard-assessment-criteria-ea9be33a",
-    "title": "DOJ Defines AI Safeguard Assessment Criteria",
-    "summary": "The Department of Justice will evaluate corporate AI programs by assessing access controls, third-party risk, record retention, and security testing as part of compliance reviews. These criteria aim to ensure that AI systems meet federal security standards before prosecutors can impose penalties for non-compliance. Companies should review their AI governance frameworks to align with the DOJ’s forthcoming assessment guidelines.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-    "publishedAt": "2026-12-07T13:25:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "doj-defines-ai-safeguard-assessment-criteria",
-      "article-ea9be33a",
-      "ea9be33a",
-      "doj-defines-ai-safeguard-assessment-criteria-4c2b0b"
-    ]
-  },
-  {
-    "slug": "telegram-voice-message-flaw-lets-attackers-hack-de-492c3e29",
-    "title": "Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap",
-    "summary": "Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build released before the fix, on iOS, Android, and desktop.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/telegram-voice-message-flaw/",
-    "publishedAt": "2026-12-07T13:22:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "telegram-voice-message-flaw-lets-attackers-hack-de",
-      "article-492c3e29",
-      "492c3e29",
-      "telegram-voice-message-flaw-lets-attackers-hack-de-69a826",
-      "telegram-voice-message-flaw-lets-attackers-hack-devices-with"
     ]
   }
 ];

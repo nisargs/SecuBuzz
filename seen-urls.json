@@ -9256,5 +9256,17 @@
   "https://access.redhat.com/errata/RHSA-2026:111506",
   "https://access.redhat.com/errata/RHSA-2026:111514",
   "https://access.redhat.com/errata/RHSA-2026:111468",
-  "https://access.redhat.com/errata/RHSA-2026:111473"
+  "https://access.redhat.com/errata/RHSA-2026:111473",
+  "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/",
+  "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+  "https://security.paloaltonetworks.com/CVE-2026-0340",
+  "https://security.paloaltonetworks.com/CVE-2026-0343",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+  "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+  "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
+  "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246",
+  "https://access.redhat.com/errata/RHSA-2026:111503",
+  "https://access.redhat.com/errata/RHSA-2026:111508",
+  "https://access.redhat.com/errata/RHSA-2026:111474",
+  "https://access.redhat.com/errata/RHSA-2026:111504"
 ]

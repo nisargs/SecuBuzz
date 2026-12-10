@@ -2,6 +2,249 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-133298",
+    "cveID": "CVE-2026-133298",
+    "slug": "cve-2026-133298",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. MVC model binding of collection indexes that differ only by case can consume excessive resources and cause a denial of service.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c35g-x539-955v"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133298"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-133292",
+    "cveID": "CVE-2026-133292",
+    "slug": "cve-2026-133292",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.Mvc.Formatters.Json",
+    "name": "Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. Newtonsoft.Json-based MVC input deserialization continues after the maximum number of model state errors is reached, allowing crafted requests to consume excessive CPU.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.Mvc.Formatters.Json to version 2.3.15 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133292"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-133285",
+    "cveID": "CVE-2026-133285",
+    "slug": "cve-2026-133285",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-130",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. Crafted size metadata for a stored ZIP archive entry can bypass length checks and cause a denial of service.",
+    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133285"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-128145",
+    "cveID": "CVE-2026-128145",
+    "slug": "cve-2026-128145",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. Validating crafted JSON or CBOR input can consume excessive CPU, allowing an unauthenticated attacker to cause a denial of service.",
+    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128145"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-133299",
+    "cveID": "CVE-2026-133299",
+    "slug": "cve-2026-133299",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-833",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. SignalR WebSocket transport may not complete connection input after a non-graceful close, leaving resources held and allowing a denial of service.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-47mj-p88x-hjwc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133299"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-133302",
+    "cveID": "CVE-2026-133302",
+    "slug": "cve-2026-133302",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-133302 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. Blazor component output caching can under-account cached content size, allowing memory exhaustion and a denial of service.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 11.0.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vq9m-jrff-ch65"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133302"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-136568",
+    "cveID": "CVE-2026-136568",
+    "slug": "cve-2026-136568",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. Quadratic error accumulation during ASP.NET Core validation can be triggered with crafted input to consume excessive CPU and cause a denial of service.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rqwp-67g9-2w53"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136568"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-133297",
+    "cveID": "CVE-2026-133297",
+    "slug": "cve-2026-133297",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-133297 - ASP.NET Core Information Disclosure Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-362",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. A race condition in Blazor Server render-buffer handling can disclose data from another user's circuit.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-33rp-vg57-m8mm"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133297"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-136581",
+    "cveID": "CVE-2026-136581",
+    "slug": "cve-2026-136581",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-136581 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-770",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. Insufficient bounds checking in ASP.NET Core Identity passkey attestation and assertion processing can allow an authenticated attacker to consume excessive resources.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-47j5-f64q-w7xc"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136581"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-133293",
     "cveID": "CVE-2026-133293",
     "slug": "cve-2026-133293",
@@ -1238,237 +1481,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-xmvp-c3mm-c5m6",
-    "cveID": "GHSA-xmvp-c3mm-c5m6",
-    "slug": "ghsa-xmvp-c3mm-c5m6",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus tokens are not redacted in Flow logs, exposing session credentials to all admin",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 4.5,
-    "severity": "Medium",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "When using Directus Flows with the WebHook trigger, all incoming request details are logged including security sensitive data like access and refresh tokens in cookies.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xmvp-c3mm-c5m6"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-mpqv-hhgh-5rvm",
-    "cveID": "GHSA-mpqv-hhgh-5rvm",
-    "slug": "ghsa-mpqv-hhgh-5rvm",
-    "vendor": "npm",
-    "product": "@wbce-d9/app",
-    "name": "d9: Directus allows privilege escalation using Share feature",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 5,
-    "severity": "Medium",
-    "cwe": "CWE-269",
-    "ransomware": false,
-    "description": "When sharing an item, user can specify an arbitrary role. It allows user to use a higher-privileged role to see fields that otherwise the user should not be able to see.",
-    "requiredAction": "Upgrade @wbce-d9/app to version 11.3.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mpqv-hhgh-5rvm"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-113777",
-    "cveID": "CVE-2026-113777",
-    "slug": "cve-2026-113777",
-    "vendor": "npm",
-    "product": "@saulx/utils",
-    "name": "Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 7.3,
-    "severity": "High",
-    "cwe": "CWE-1321",
-    "ransomware": false,
-    "description": "@saulx/utils versions <= 6.7.2 are vulnerable to server-side prototype pollution (CWE-1321) in the deepMergeArrays() and deepMerge() functions within node.js environments. When either function processes an object derived from untrusted input via JSON.pares(), a proto key is recursively assigned onto Object.prototype, polluting the prototype of all objects in the running process.",
-    "requiredAction": "Upgrade @saulx/utils to version 6.7.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h939-v5pf-p5xq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113777"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-r4h7-v3cc-86rw",
-    "cveID": "GHSA-r4h7-v3cc-86rw",
-    "slug": "ghsa-r4h7-v3cc-86rw",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus is vulnerable to sensitive data exposure as user data is not being redacted when logged",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 4.2,
-    "severity": "Medium",
-    "cwe": "CWE-532",
-    "ransomware": false,
-    "description": "When using Directus Flows to handle CRUD events for users it is possible to log the incoming data to console using the \"Log to Console\" operation and a template string.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r4h7-v3cc-86rw"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-145479",
-    "cveID": "CVE-2026-145479",
-    "slug": "cve-2026-145479",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Client-controlled `id` on file create becomes the storage-key prefix; prefix-based delete/replace can affect other objects",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 6.8,
-    "severity": "Medium",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "On file create, the id field is only auto-generated when empty, so a client-supplied id flows directly into the storage key. Delete and replace operate on the key prefix, not the exact key. By choosing a short or prefixing id, a caller with create permission can create a record whose deletion also removes unrelated objects sharing that prefix.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9v9p-pxh4-qxj9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145479"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-115583",
-    "cveID": "CVE-2026-115583",
-    "slug": "cve-2026-115583",
-    "vendor": "Go",
-    "product": "imgproxy (v4) · imgproxy",
-    "name": "imgproxy: SVG sanitizer bypass: javascript: href on anchor elements survives sanitization",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 4.7,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "There is a cross-site scripting (XSS) vulnerability in imgproxy's SVG sanitization logic. When IMGPROXY_SANITIZE_SVG is enabled, the sanitizer correctly strips dangerous tags and event handler attributes, but it fails to filter javascript: scheme URIs in href attributes on elements.",
-    "requiredAction": "Upgrade imgproxy (v4) · imgproxy to version 4.0.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-96f3-j94p-x9jv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115583"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-115581",
-    "cveID": "CVE-2026-115581",
-    "slug": "cve-2026-115581",
-    "vendor": "Go",
-    "product": "imgproxy (v4) · imgproxy",
-    "name": "imgproxy: custom BMP loader heap buffer overflow causes remote process crash",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-122",
-    "ransomware": false,
-    "description": "The decoder accepts arbitrary BMP bit depths for uncompressed BI_RGB input, routes every value greater than or equal to 24 through its 24/32-bit row generator, allocates a row buffer sized for at most four bytes per pixel, and then reads a row sized from the attacker-controlled bit depth.",
-    "requiredAction": "Upgrade imgproxy (v4) · imgproxy to version 4.0.12 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-55vq-g34m-xp8f"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115581"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-123350",
-    "cveID": "CVE-2026-123350",
-    "slug": "cve-2026-123350",
-    "vendor": "Java (Maven)",
-    "product": "io.kestra:kestra",
-    "name": "Kestra permits execution of soft-deleted flows",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-284",
-    "ransomware": false,
-    "description": "Deleting a flow in Kestra (DELETE /api/v1/{tenant}/flows/{namespace}/{id}) is a soft delete: it writes a new flow revision with deleted = true. After deletion the flow disappears from the UI, from flow listings/search, and from GET .../flows/{namespace}/{id} (which returns 404).",
-    "requiredAction": "Upgrade io.kestra:kestra to version 1.3.39 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-52wv-cgfg-4j6x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123350"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-123349",
-    "cveID": "CVE-2026-123349",
-    "slug": "cve-2026-123349",
-    "vendor": "Java (Maven)",
-    "product": "io.kestra:kestra",
-    "name": "Kestra: Unauthenticated flow/namespace enumeration oracle in Kestra webhook endpoint via distinguishable \"Flow not found\" vs \"Webhook not found\" responses",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-200",
-    "ransomware": false,
-    "description": "Kestra's webhook-trigger execution endpoint, GET|POST|PUT /api/v1/{tenant}/executions/webhook/{namespace}/{id}/{key}, is intentionally unauthenticated (its path prefix is listed in kestra.server.basic-auth.open-urls so external systems can fire webhooks).",
-    "requiredAction": "Upgrade io.kestra:kestra to version 1.3.39 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6wcq-4vx6-rx53"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123349"
       }
     ],
     "source": "GITHUB"
