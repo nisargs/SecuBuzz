@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:47:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:46:41 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Image-Builder Update Addresses Security Flaws</title>
+      <link>https://secubuzz.com/news/red-hat-image-builder-update-addresses-security-fl-f647af98</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-image-builder-update-addresses-security-fl-f647af98</guid>
+      <description><![CDATA[Red Hat Enterprise Linux 9 image-builder contains security flaws that could allow attackers to compromise build environments. The vulnerabilities, detailed in the advisory, affect the image-builder component and could enable unauthorized code execution or privilege escalation, though no active exploitation has been reported. Red Hat released an Important update; administrators should apply the patch promptly to secure image creation processes.]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:55:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112760">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Attackers Exploit NemesIIS .NET Flaw, CVE-2026-142748</title>
+      <link>https://secubuzz.com/news/attackers-exploit-nemesiis-net-flaw-cve-2026-14274-f2540db0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/attackers-exploit-nemesiis-net-flaw-cve-2026-14274-f2540db0</guid>
+      <description><![CDATA[Attackers have leveraged the NemesIIS .NET Framework flaw, CVE-2026-142748, compromising more than 2,200 servers across 2,000 organizations. The vulnerability permits remote code execution via malformed HTTP requests, enabling payload diversification and potential data exfiltration, with no authentication required. Microsoft has released an out-of-band patch; organizations should apply the update immediately and monitor for anomalous traffic.]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:31:31 GMT</pubDate>
+      <source url="https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Lattice Deploys Deno-Based RAT to Windows PCs</title>
       <link>https://secubuzz.com/news/lattice-deploys-deno-based-rat-to-windows-pcs-c78e2788</link>
@@ -17,12 +35,75 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>MopMonk AI Releases Offensive Security LLM</title>
+      <link>https://secubuzz.com/news/mopmonk-ai-releases-offensive-security-llm-55f74eae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mopmonk-ai-releases-offensive-security-llm-55f74eae</guid>
+      <description><![CDATA[MopMonk AI released MopMonk-DS-1.0-Preview, a large language model built on DeepSeek-V4.1-Flash for offensive security. The model targets binary and web vulnerabilities, achieving a 24.3% pass rate on ExploitGym by solving 211 of 869 exploits, boosting capabilities by nearly 60%. Teams can use the preview to benchmark automated exploitation and integrate it into red-team operations, though no vulnerability patch is involved.]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:16:09 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Fortinet Issues Patches for Multiple Product Vulnerabilities</title>
+      <link>https://secubuzz.com/news/fortinet-issues-patches-for-multiple-product-vulne-238041b6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-issues-patches-for-multiple-product-vulne-238041b6</guid>
+      <description><![CDATA[Fortinet disclosed vulnerabilities in FortiAnalyzer, FortiAuthenticator, FortiManager, FortiOS, FortiSIEM, and FortiWeb up to version 8.0.3, potentially enabling unauthorized access or service disruption. Root-cause details are not disclosed, but the flaws could be triggered through remote configuration interfaces or internal management traffic. Fortinet has released patches for all affected releases; administrators should apply updates immediately and verify configuration integrity.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:57:05 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Nestlé Reports Employee and Partner Data Breach</title>
+      <link>https://secubuzz.com/news/nestl-reports-employee-and-partner-data-breach-fb6e8758</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestl-reports-employee-and-partner-data-breach-fb6e8758</guid>
+      <description><![CDATA[Nestlé confirmed that unauthorized third parties accessed employee, consumer, and partner records. The breach exposed personal data, including employee identities and business partner details, with no financial data reported, raising concerns over privacy compliance. The company contained the incident, engaged external cybersecurity specialists, and is investigating the scope and potential impact.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:51:16 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nestle-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Fortinet, F5 and Palo Alto Networks confirm attacks on their products</title>
       <link>https://secubuzz.com/news/fortinet-f5-and-palo-alto-networks-confirm-attacks-486ade4c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fortinet-f5-and-palo-alto-networks-confirm-attacks-486ade4c</guid>
       <description><![CDATA[NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo Alto are trying to exploit an improper signature validation in PAN-OS.]]></description>
       <pubDate>Thu, 10 Dec 2026 14:50:46 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Apache Releases Patch for Critical mod_http2 RCE</title>
+      <link>https://secubuzz.com/news/apache-releases-patch-for-critical-mod-http2-rce-d82384ec</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-releases-patch-for-critical-mod-http2-rce-d82384ec</guid>
+      <description><![CDATA[Apache disclosed CVE-2026-137827, a critical mod_http2 flaw that permits remote code execution via host name lookups on HTTP Server versions up to 2.4.72. The flaw stems from improper host header validation, letting attackers inject code via crafted requests without authentication. Apache has issued a patch for all affected releases; administrators should apply the update immediately to eliminate the RCE risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:45:39 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Linux Kernel File System Vulnerability Fixed</title>
+      <link>https://secubuzz.com/news/linux-kernel-file-system-vulnerability-fixed-5bb5d669</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-file-system-vulnerability-fixed-5bb5d669</guid>
+      <description><![CDATA[A Linux kernel vulnerability affecting the file systems infrastructure subsystem was identified, potentially allowing attackers to compromise affected systems. The advisory does not disclose a specific root-cause mechanism or CVE identifier, but the flaw could be triggered via malformed file system operations. Kernel maintainers have released a patch; administrators should apply the update promptly to mitigate the potential compromise.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:43:50 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9781-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Linux Kernel Vulnerabilities Fixed Across Multiple Subsystems</title>
+      <link>https://secubuzz.com/news/linux-kernel-vulnerabilities-fixed-across-multiple-772bb86e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-vulnerabilities-fixed-across-multiple-772bb86e</guid>
+      <description><![CDATA[Linux kernel vulnerabilities, including CVE-2022-49385, CVE-2023-53285, CVE-2023-53331, CVE-2026-80844, and CVE-2026-99288, were found in drivers core, Ext4, Pstore, IPv4, and IPv6 subsystems, potentially allowing system compromise. Root-cause details are not disclosed, but the flaws could be triggered via malformed network packets or file system operations. Kernel maintainers released patches for all affected releases; administrators should apply updates promptly to mitigate risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:43:43 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9780-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Ubuntu Kernel Vulnerabilities Fixed in USN-9779-1</title>
+      <link>https://secubuzz.com/news/ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-fe3406a6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-fe3406a6</guid>
+      <description><![CDATA[Ubuntu Linux kernel vulnerabilities were discovered, affecting Bluetooth, network, VHOST, Xen, filesystem, IPv4/IPv6, SCTP subsystems. The flaws, including CVE-2026-64564, allow attackers to potentially compromise the system via privilege escalation or denial of service, though no active exploitation has been reported. Ubuntu released USN-9779-1 patching all affected subsystems; administrators should apply the update promptly to mitigate potential exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:43:37 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9779-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
     <item>
@@ -51,6 +132,15 @@
       <pubDate>Thu, 10 Dec 2026 14:21:45 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Nestlé Confirms Data Breach After Two Groups Claim</title>
+      <link>https://secubuzz.com/news/nestl-confirms-data-breach-after-two-groups-claim-6774c9f7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestl-confirms-data-breach-after-two-groups-claim-6774c9f7</guid>
+      <description><![CDATA[Nestlé confirmed a data breach after two cybercrime groups publicly claimed responsibility. The groups alleged they accessed employee, consumer, and partner data, though Nestlé provided no further details, and the breach remains unquantified. The company has not disclosed the breach scope or remedial actions, leaving the extent of exposure uncertain.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:21:00 GMT</pubDate>
+      <source url="https://therecord.media/nestle-data-breach-two-groups-claim-hack">The Record</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Red Hat Issues Important Redis Security Update</title>
@@ -161,6 +251,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Ubuntu Addresses Multiple Linux Kernel Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-addresses-multiple-linux-kernel-vulnerabili-7c2a2dc0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-addresses-multiple-linux-kernel-vulnerabili-7c2a2dc0</guid>
+      <description><![CDATA[Canonical issued Ubuntu Security Notice USN-9765-1 addressing security vulnerabilities in the Linux kernel across multiple subsystems and hardware architectures. Flaws in memory management, overlay file systems, cryptographic APIs, and device drivers could allow attackers to compromise affected systems. Administrators running affected Ubuntu installations must apply the updated kernel packages to resolve these security issues.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:33:40 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9765-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Cisco Email Gateway Flaw Enables Root Access Without Login</title>
       <link>https://secubuzz.com/news/cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9</guid>
@@ -251,6 +350,33 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:112649: Important: python-botocore update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112649-important-python-botocore-update-e8512527</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112649-important-python-botocore-update-e8512527</guid>
+      <description><![CDATA[An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 12:02:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112649">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Sunhillo Sureline Vulnerabilities Enable Unauthenticated RCE</title>
+      <link>https://secubuzz.com/news/sunhillo-sureline-vulnerabilities-enable-unauthent-c7256cdf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sunhillo-sureline-vulnerabilities-enable-unauthent-c7256cdf</guid>
+      <description><![CDATA[Sunhillo Sureline devices are affected by CVE-2026-105819, enabling unauthenticated access and arbitrary command execution. The flaw uses hard-coded credentials, path traversal, OS command injection, cookie bypass, and command injection, with a CVSS 9.8 score, allowing data exfiltration and compromise of critical transportation systems. CISA urges immediate patching of affected firmware and disabling default credentials to mitigate exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>ASP.NET Code Injection Vulnerability Enables Unauthenticated RCE</title>
+      <link>https://secubuzz.com/news/asp-net-code-injection-vulnerability-enables-unaut-3de5abc9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/asp-net-code-injection-vulnerability-enables-unaut-3de5abc9</guid>
+      <description><![CDATA[Microsoft ASP.NET on IIS is vulnerable to CVE-2026-142748, a code-injection flaw enabling unauthenticated remote code execution via crafted HTTP requests. The flaw, dubbed ‘NemesIIS’, allows attackers to steal data, disrupt services, and compromise .NET Framework 3.5-4.8.1 without credentials. Microsoft has issued patches; organizations should update .NET Framework immediately and verify affected installations per CISA guidance.]]></description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching">CISA</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Red Hat releases kernel security update for RHEL 8.4</title>
       <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-e83c48b3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-e83c48b3</guid>
@@ -330,132 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
       <source url="https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/">SecurityWeek</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Fixes Windows Update Printing Issue</title>
-      <link>https://secubuzz.com/news/microsoft-fixes-windows-update-printing-issue-73547032</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-fixes-windows-update-printing-issue-73547032</guid>
-      <description><![CDATA[Microsoft resolved an operational printing issue affecting Windows systems following the installation of the November 2026 security updates. The software flaw specifically corrupted output for documents containing complex formatting, impacting standard enterprise printing workflows. System administrators should apply the newly released Microsoft fix to restore normal document rendering and print processing capabilities.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:52:26 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>F5 BIG-IP APM Vulnerability Enables RCE and SSRF</title>
-      <link>https://secubuzz.com/news/f5-big-ip-apm-vulnerability-enables-rce-and-ssrf-ef562ddf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/f5-big-ip-apm-vulnerability-enables-rce-and-ssrf-ef562ddf</guid>
-      <description><![CDATA[F5 BIG-IP APM and AI Security components contain a flaw (CVE-2026-144435) that permits remote code execution or server-side request forgery on affected appliances. The vulnerability arises from improper input validation in the APM configuration interface, enabling attackers to execute arbitrary code or trigger internal requests.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:47:11 GMT</pubDate>
-      <source url="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112634: Moderate: gstreamer1-plugins-bad-free security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f-c90ec1cf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f-c90ec1cf</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:46:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112634">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs</title>
-      <link>https://secubuzz.com/news/hackers-turn-opencode-ai-coding-agent-into-an-atta-3fddbb72</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-turn-opencode-ai-coding-agent-into-an-atta-3fddbb72</guid>
-      <description><![CDATA[Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. "The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box," the tech giant said.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:45:54 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apache HTTP Server 2.4.72 Fixes 14 RCE Flaws</title>
-      <link>https://secubuzz.com/news/apache-http-server-2-4-72-fixes-14-rce-flaws-5582f6c8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-http-server-2-4-72-fixes-14-rce-flaws-5582f6c8</guid>
-      <description><![CDATA[Apache HTTP Server 2.4.72 addresses 14 vulnerabilities, including one critical flaw that permits remote code execution and authentication bypass on affected installations. The defects stem from improper input handling in core modules, allowing attackers to execute arbitrary code, reveal client IPs via reverse DNS, or crash the server. Users should upgrade to 2.4.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:34:12 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cisco Secure Email Gateway Root Access Exploit</title>
-      <link>https://secubuzz.com/news/cisco-secure-email-gateway-root-access-exploit-91ae60c4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-secure-email-gateway-root-access-exploit-91ae60c4</guid>
-      <description><![CDATA[Attackers exploit CVE-2026-131530 in Cisco Secure Email Gateway, sending crafted emails that trigger root-level command execution via the Anti-Spam engine. The flaw stems from insufficient safeguards in the email header parsing logic, enabling attackers to bypass authentication and gain full control of the appliance. Cisco advises applying the firmware update or patch and enforcing authentication to mitigate the root-access vulnerability.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:33:53 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112624: Important: fence-agents security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112624-important-fence-agents-security-u-674b0080</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112624-important-fence-agents-security-u-674b0080</guid>
-      <description><![CDATA[An update for fence-agents is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:31:57 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112624">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112650: Important: python-botocore update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112650-important-python-botocore-update-303d7453</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112650-important-python-botocore-update-303d7453</guid>
-      <description><![CDATA[An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:30:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112650">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112636: Moderate: gstreamer1-plugins-bad-free security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112636-moderate-gstreamer1-plugins-bad-f-98aa71d7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112636-moderate-gstreamer1-plugins-bad-f-98aa71d7</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:29:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112636">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112632: Moderate: gstreamer1-plugins-bad-free security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112632-moderate-gstreamer1-plugins-bad-f-6ed5a1f7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112632-moderate-gstreamer1-plugins-bad-f-6ed5a1f7</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:29:22 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112632">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112648: Important: python-botocore update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112648-important-python-botocore-update-d2a92939</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112648-important-python-botocore-update-d2a92939</guid>
-      <description><![CDATA[An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:28:38 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112648">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112619: Important: .NET 10.0 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112619-important-net-10-0-security-bug-f-0b0a1c12</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112619-important-net-10-0-security-bug-f-0b0a1c12</guid>
-      <description><![CDATA[An update for .NET 10.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:15:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112619">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112633: Moderate: gstreamer1-plugins-bad-free security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-234366cb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-234366cb</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:13:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112633">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112635: Moderate: gstreamer1-plugins-bad-free security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-e9252ae3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-e9252ae3</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:09:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112635">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,46 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-image-builder-update-addresses-security-fl-f647af98",
+    "title": "Red Hat Image-Builder Update Addresses Security Flaws",
+    "summary": "Red Hat Enterprise Linux 9 image-builder contains security flaws that could allow attackers to compromise build environments. The vulnerabilities, detailed in the advisory, affect the image-builder component and could enable unauthorized code execution or privilege escalation, though no active exploitation has been reported. Red Hat released an Important update; administrators should apply the patch promptly to secure image creation processes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112760",
+    "publishedAt": "2026-12-10T15:55:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-image-builder-update-addresses-security-fl",
+      "article-f647af98",
+      "f647af98",
+      "red-hat-image-builder-update-addresses-security-fl-2eef89",
+      "red-hat-image-builder-update-addresses-security-flaws"
+    ]
+  },
+  {
+    "slug": "attackers-exploit-nemesiis-net-flaw-cve-2026-14274-f2540db0",
+    "title": "Attackers Exploit NemesIIS .NET Flaw, CVE-2026-142748",
+    "summary": "Attackers have leveraged the NemesIIS .NET Framework flaw, CVE-2026-142748, compromising more than 2,200 servers across 2,000 organizations. The vulnerability permits remote code execution via malformed HTTP requests, enabling payload diversification and potential data exfiltration, with no authentication required. Microsoft has released an out-of-band patch; organizations should apply the update immediately and monitor for anomalous traffic.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+    "publishedAt": "2026-12-10T15:31:31.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "attackers-exploit-nemesiis-net-flaw-cve-2026-14274",
+      "article-f2540db0",
+      "f2540db0",
+      "attackers-exploit-nemesiis-net-flaw-cve-2026-14274-6ddd4c",
+      "attackers-exploit-nemesiis-net-flaw-cve-2026-142748"
+    ]
+  },
+  {
     "slug": "lattice-deploys-deno-based-rat-to-windows-pcs-c78e2788",
     "title": "Lattice Deploys Deno-Based RAT to Windows PCs",
     "summary": "Lattice uses a Deno-compiled executable to deliver a remote access trojan to Windows PCs, granting attackers full control. The trojan embeds persistence routines and a backdoor listening on a non-standard port, exploiting the lightweight runtime’s cross-platform nature. Defenders should block traffic to the trojan’s command-and-control domain, apply Windows updates, and monitor for anomalous persistence processes.",
@@ -26,6 +66,61 @@ export const news: NewsBrief[] = [
       "article-c78e2788",
       "c78e2788",
       "lattice-deploys-deno-based-rat-to-windows-pcs-284019"
+    ]
+  },
+  {
+    "slug": "mopmonk-ai-releases-offensive-security-llm-55f74eae",
+    "title": "MopMonk AI Releases Offensive Security LLM",
+    "summary": "MopMonk AI released MopMonk-DS-1.0-Preview, a large language model built on DeepSeek-V4.1-Flash for offensive security. The model targets binary and web vulnerabilities, achieving a 24.3% pass rate on ExploitGym by solving 211 of 869 exploits, boosting capabilities by nearly 60%. Teams can use the preview to benchmark automated exploitation and integrate it into red-team operations, though no vulnerability patch is involved.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/",
+    "publishedAt": "2026-12-10T15:16:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mopmonk-ai-releases-offensive-security-llm",
+      "article-55f74eae",
+      "55f74eae",
+      "mopmonk-ai-releases-offensive-security-llm-7b80a4"
+    ]
+  },
+  {
+    "slug": "fortinet-issues-patches-for-multiple-product-vulne-238041b6",
+    "title": "Fortinet Issues Patches for Multiple Product Vulnerabilities",
+    "summary": "Fortinet disclosed vulnerabilities in FortiAnalyzer, FortiAuthenticator, FortiManager, FortiOS, FortiSIEM, and FortiWeb up to version 8.0.3, potentially enabling unauthorized access or service disruption. Root-cause details are not disclosed, but the flaws could be triggered through remote configuration interfaces or internal management traffic. Fortinet has released patches for all affected releases; administrators should apply updates immediately and verify configuration integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+    "publishedAt": "2026-12-10T14:57:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-issues-patches-for-multiple-product-vulne",
+      "article-238041b6",
+      "238041b6",
+      "fortinet-issues-patches-for-multiple-product-vulne-737605",
+      "fortinet-issues-patches-for-multiple-product-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "nestl-reports-employee-and-partner-data-breach-fb6e8758",
+    "title": "Nestlé Reports Employee and Partner Data Breach",
+    "summary": "Nestlé confirmed that unauthorized third parties accessed employee, consumer, and partner records. The breach exposed personal data, including employee identities and business partner details, with no financial data reported, raising concerns over privacy compliance. The company contained the incident, engaged external cybersecurity specialists, and is investigating the scope and potential impact.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nestle-data-breach/",
+    "publishedAt": "2026-12-10T14:51:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestl-reports-employee-and-partner-data-breach",
+      "article-fb6e8758",
+      "fb6e8758",
+      "nestl-reports-employee-and-partner-data-breach-7862f7"
     ]
   },
   {
@@ -47,6 +142,89 @@ export const news: NewsBrief[] = [
       "486ade4c",
       "fortinet-f5-and-palo-alto-networks-confirm-attacks-192eea",
       "fortinet-f5-and-palo-alto-networks-confirm-attacks-on-their-"
+    ]
+  },
+  {
+    "slug": "apache-releases-patch-for-critical-mod-http2-rce-d82384ec",
+    "title": "Apache Releases Patch for Critical mod_http2 RCE",
+    "summary": "Apache disclosed CVE-2026-137827, a critical mod_http2 flaw that permits remote code execution via host name lookups on HTTP Server versions up to 2.4.72. The flaw stems from improper host header validation, letting attackers inject code via crafted requests without authentication. Apache has issued a patch for all affected releases; administrators should apply the update immediately to eliminate the RCE risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255",
+    "publishedAt": "2026-12-10T14:45:39.000Z",
+    "cves": [
+      "CVE-2026-137827"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apache-releases-patch-for-critical-mod-http2-rce",
+      "article-d82384ec",
+      "d82384ec",
+      "apache-releases-patch-for-critical-mod-http2-rce-5d2c7c"
+    ]
+  },
+  {
+    "slug": "linux-kernel-file-system-vulnerability-fixed-5bb5d669",
+    "title": "Linux Kernel File System Vulnerability Fixed",
+    "summary": "A Linux kernel vulnerability affecting the file systems infrastructure subsystem was identified, potentially allowing attackers to compromise affected systems. The advisory does not disclose a specific root-cause mechanism or CVE identifier, but the flaw could be triggered via malformed file system operations. Kernel maintainers have released a patch; administrators should apply the update promptly to mitigate the potential compromise.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9781-1",
+    "publishedAt": "2026-12-10T14:43:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-file-system-vulnerability-fixed",
+      "article-5bb5d669",
+      "5bb5d669",
+      "linux-kernel-file-system-vulnerability-fixed-7e2370"
+    ]
+  },
+  {
+    "slug": "linux-kernel-vulnerabilities-fixed-across-multiple-772bb86e",
+    "title": "Linux Kernel Vulnerabilities Fixed Across Multiple Subsystems",
+    "summary": "Linux kernel vulnerabilities, including CVE-2022-49385, CVE-2023-53285, CVE-2023-53331, CVE-2026-80844, and CVE-2026-99288, were found in drivers core, Ext4, Pstore, IPv4, and IPv6 subsystems, potentially allowing system compromise. Root-cause details are not disclosed, but the flaws could be triggered via malformed network packets or file system operations. Kernel maintainers released patches for all affected releases; administrators should apply updates promptly to mitigate risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9780-1",
+    "publishedAt": "2026-12-10T14:43:43.000Z",
+    "cves": [
+      "CVE-2022-49385",
+      "CVE-2023-53285",
+      "CVE-2023-53331",
+      "CVE-2026-80844",
+      "CVE-2026-99288"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-vulnerabilities-fixed-across-multiple",
+      "article-772bb86e",
+      "772bb86e",
+      "linux-kernel-vulnerabilities-fixed-across-multiple-7e2374",
+      "linux-kernel-vulnerabilities-fixed-across-multiple-subsystem"
+    ]
+  },
+  {
+    "slug": "ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-fe3406a6",
+    "title": "Ubuntu Kernel Vulnerabilities Fixed in USN-9779-1",
+    "summary": "Ubuntu Linux kernel vulnerabilities were discovered, affecting Bluetooth, network, VHOST, Xen, filesystem, IPv4/IPv6, SCTP subsystems. The flaws, including CVE-2026-64564, allow attackers to potentially compromise the system via privilege escalation or denial of service, though no active exploitation has been reported. Ubuntu released USN-9779-1 patching all affected subsystems; administrators should apply the update promptly to mitigate potential exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9779-1",
+    "publishedAt": "2026-12-10T14:43:37.000Z",
+    "cves": [
+      "CVE-2026-64564"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1",
+      "article-fe3406a6",
+      "fe3406a6",
+      "ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-7e23c6"
     ]
   },
   {
@@ -108,6 +286,24 @@ export const news: NewsBrief[] = [
       "article-6c4ce499",
       "6c4ce499",
       "palo-alto-pan-os-vulnerabilities-exploited-in-wild-6d3852"
+    ]
+  },
+  {
+    "slug": "nestl-confirms-data-breach-after-two-groups-claim-6774c9f7",
+    "title": "Nestlé Confirms Data Breach After Two Groups Claim",
+    "summary": "Nestlé confirmed a data breach after two cybercrime groups publicly claimed responsibility. The groups alleged they accessed employee, consumer, and partner data, though Nestlé provided no further details, and the breach remains unquantified. The company has not disclosed the breach scope or remedial actions, leaving the extent of exposure uncertain.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+    "publishedAt": "2026-12-10T14:21:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestl-confirms-data-breach-after-two-groups-claim",
+      "article-6774c9f7",
+      "6774c9f7",
+      "nestl-confirms-data-breach-after-two-groups-claim-46e8e2"
     ]
   },
   {
@@ -346,6 +542,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-addresses-multiple-linux-kernel-vulnerabili-7c2a2dc0",
+    "title": "Ubuntu Addresses Multiple Linux Kernel Vulnerabilities",
+    "summary": "Canonical issued Ubuntu Security Notice USN-9765-1 addressing security vulnerabilities in the Linux kernel across multiple subsystems and hardware architectures. Flaws in memory management, overlay file systems, cryptographic APIs, and device drivers could allow attackers to compromise affected systems. Administrators running affected Ubuntu installations must apply the updated kernel packages to resolve these security issues.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9765-1",
+    "publishedAt": "2026-12-10T13:33:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-addresses-multiple-linux-kernel-vulnerabili",
+      "article-7c2a2dc0",
+      "7c2a2dc0",
+      "ubuntu-addresses-multiple-linux-kernel-vulnerabili-7e244a",
+      "ubuntu-addresses-multiple-linux-kernel-vulnerabilities"
+    ]
+  },
+  {
     "slug": "cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9",
     "title": "Cisco Email Gateway Flaw Enables Root Access Without Login",
     "summary": "Cisco confirmed attackers are exploiting CVE-2026-131530 in Cisco Secure Email Gateway, enabling unauthenticated root-level command execution without requiring a login. The flaw allows arbitrary code execution on the gateway’s underlying operating system, potentially compromising all inbound and outbound email traffic. Cisco recommends applying the Anti-Spam engine update immediately, verifying the patch, and monitoring for suspicious activity to mitigate exploitation.",
@@ -532,6 +747,66 @@ export const news: NewsBrief[] = [
       "eadc64cb",
       "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-2eef85",
       "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-free-securi"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112649-important-python-botocore-update-e8512527",
+    "title": "RHSA-2026:112649: Important: python-botocore update",
+    "summary": "An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112649",
+    "publishedAt": "2026-12-10T12:02:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112649-important-python-botocore-update",
+      "article-e8512527",
+      "e8512527",
+      "rhsa-2026-112649-important-python-botocore-update-2eef85"
+    ]
+  },
+  {
+    "slug": "sunhillo-sureline-vulnerabilities-enable-unauthent-c7256cdf",
+    "title": "Sunhillo Sureline Vulnerabilities Enable Unauthenticated RCE",
+    "summary": "Sunhillo Sureline devices are affected by CVE-2026-105819, enabling unauthenticated access and arbitrary command execution. The flaw uses hard-coded credentials, path traversal, OS command injection, cookie bypass, and command injection, with a CVSS 9.8 score, allowing data exfiltration and compromise of critical transportation systems. CISA urges immediate patching of affected firmware and disabling default credentials to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-105819"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sunhillo-sureline-vulnerabilities-enable-unauthent",
+      "article-c7256cdf",
+      "c7256cdf",
+      "sunhillo-sureline-vulnerabilities-enable-unauthent-41915b",
+      "sunhillo-sureline-vulnerabilities-enable-unauthenticated-rce"
+    ]
+  },
+  {
+    "slug": "asp-net-code-injection-vulnerability-enables-unaut-3de5abc9",
+    "title": "ASP.NET Code Injection Vulnerability Enables Unauthenticated RCE",
+    "summary": "Microsoft ASP.NET on IIS is vulnerable to CVE-2026-142748, a code-injection flaw enabling unauthenticated remote code execution via crafted HTTP requests. The flaw, dubbed ‘NemesIIS’, allows attackers to steal data, disrupt services, and compromise .NET Framework 3.5-4.8.1 without credentials. Microsoft has issued patches; organizations should update .NET Framework immediately and verify affected installations per CISA guidance.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "asp-net-code-injection-vulnerability-enables-unaut",
+      "article-3de5abc9",
+      "3de5abc9",
+      "asp-net-code-injection-vulnerability-enables-unaut-322ad0",
+      "asp-net-code-injection-vulnerability-enables-unauthenticated"
     ]
   },
   {
@@ -781,6 +1056,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-fixes-important-json-glib-flaw-in-rhel-8-8-2246c814",
+    "title": "Red Hat Fixes Important json-glib Flaw in RHEL 8.8",
+    "summary": "Red Hat issued a security update addressing a flaw in the json-glib library for Red Hat Enterprise Linux 8.8 systems. The vulnerability carries an Important rating from Red Hat Product Security and affects specialized SAP Solutions and Telecommunications Update Service deployments. System administrators should deploy the RHSA-2026:112640 security patch to secure vulnerable enterprise Linux environments against potential exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112640",
+    "publishedAt": "2026-12-10T10:38:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-fixes-important-json-glib-flaw-in-rhel-8-8",
+      "article-2246c814",
+      "2246c814",
+      "red-hat-fixes-important-json-glib-flaw-in-rhel-8-8-2eef85"
+    ]
+  },
+  {
     "slug": "apache-http-server-2-4-72-fixes-14-rce-flaws-5582f6c8",
     "title": "Apache HTTP Server 2.4.72 Fixes 14 RCE Flaws",
     "summary": "Apache HTTP Server 2.4.72 addresses 14 vulnerabilities, including one critical flaw that permits remote code execution and authentication bypass on affected installations. The defects stem from improper input handling in core modules, allowing attackers to execute arbitrary code, reveal client IPs via reverse DNS, or crash the server. Users should upgrade to 2.4.",
@@ -912,6 +1205,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-patches-important-json-glib-flaw-in-rhel-1-fe8579c2",
+    "title": "Red Hat Patches Important json-glib Flaw in RHEL 10",
+    "summary": "Red Hat has released a security update for the json-glib package impacting Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security rated the flaw severity as Important, though specific exploitability details and CVSS scores depend on referenced advisories. Administrators running affected enterprise Linux systems should apply the provided vendor patches to mitigate potential security risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112641",
+    "publishedAt": "2026-12-10T10:27:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-patches-important-json-glib-flaw-in-rhel-1",
+      "article-fe8579c2",
+      "fe8579c2",
+      "red-hat-patches-important-json-glib-flaw-in-rhel-1-2eef85",
+      "red-hat-patches-important-json-glib-flaw-in-rhel-10"
+    ]
+  },
+  {
     "slug": "rhsa-2026-112619-important-net-10-0-security-bug-f-0b0a1c12",
     "title": "RHSA-2026:112619: Important: .NET 10.0 security, bug fix, and enhancement update",
     "summary": "An update for .NET 10.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1023,6 +1335,25 @@ export const news: NewsBrief[] = [
       "ed8deef0",
       "rhsa-2026-112626-important-fence-agents-security-u-2eef84",
       "rhsa-2026-112626-important-fence-agents-security-update"
+    ]
+  },
+  {
+    "slug": "xage-security-secures-65-million-to-expand-zero-tr-569c6e59",
+    "title": "Xage Security Secures $65 Million to Expand Zero Trust",
+    "summary": "Critical infrastructure provider Xage Security raised 65 million dollars in funding to expand its identity access control offerings. The capital investment aims to extend the company's zero trust security platform to cover enterprise artificial intelligence agents. The expansion addresses emerging security management requirements across both critical infrastructure systems and modern corporate enterprise networks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+    "publishedAt": "2026-12-10T10:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "xage-security-secures-65-million-to-expand-zero-tr",
+      "article-569c6e59",
+      "569c6e59",
+      "xage-security-secures-65-million-to-expand-zero-tr-1bc9fa",
+      "xage-security-secures-65-million-to-expand-zero-trust"
     ]
   },
   {
@@ -9467,335 +9798,6 @@ export const news: NewsBrief[] = [
       "article-55225c5d",
       "55225c5d",
       "nycers-data-exposed-by-vendor-incident-3a335b"
-    ]
-  },
-  {
-    "slug": "munich-re-shuts-systems-worldwide-after-cyberattac-f14a6fe7",
-    "title": "Munich Re Shuts Systems Worldwide After Cyberattacks",
-    "summary": "Munich Re detected cyberattacks targeting several group entities and shut down its global systems as a precaution. The attacks likely exploited unknown vulnerabilities or credential misuse, but no public exploit details or data breach were confirmed. Munich Re has initiated a controlled restart and urges customers to monitor for suspicious activity and apply any pending security updates.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/munich-re-cyber-insurance-offline",
-    "publishedAt": "2026-12-08T14:40:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "munich-re-shuts-systems-worldwide-after-cyberattac",
-      "article-f14a6fe7",
-      "f14a6fe7",
-      "munich-re-shuts-systems-worldwide-after-cyberattac-68073f",
-      "munich-re-shuts-systems-worldwide-after-cyberattacks"
-    ]
-  },
-  {
-    "slug": "ai-shifts-cloud-risk-to-business-logic-flaws-221fa708",
-    "title": "AI Shifts Cloud Risk to Business Logic Flaws",
-    "summary": "Wiz Research’s telemetry shows AI-driven testing has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks in cloud services. Many cloud applications lack proper authorization, exposing sensitive data and enabling privilege escalation without exploiting traditional CVEs. Defenders should enforce least-privilege access, review business logic, and automate policy checks to reduce exploitation surface.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
-    "publishedAt": "2026-12-08T14:30:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-shifts-cloud-risk-to-business-logic-flaws",
-      "article-221fa708",
-      "221fa708",
-      "ai-shifts-cloud-risk-to-business-logic-flaws-188c49"
-    ]
-  },
-  {
-    "slug": "huntress-warns-artex-ai-linked-attacks-can-steal-p-7621c96f",
-    "title": "Huntress Warns ARTEX AI-Linked Attacks Can Steal Payment Information and Compromise Business Servers",
-    "summary": "An intrusion that Huntress assesses was linked to the ARTEX AI framework reached a business’s online checkout pages, where attackers planted a script designed to capture payment information. The script kept coming back after removal.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/huntress-warns-artex-ai/",
-    "publishedAt": "2026-12-08T14:25:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "huntress-warns-artex-ai-linked-attacks-can-steal-p",
-      "article-7621c96f",
-      "7621c96f",
-      "huntress-warns-artex-ai-linked-attacks-can-steal-p-39ce20",
-      "huntress-warns-artex-ai-linked-attacks-can-steal-payment-inf"
-    ]
-  },
-  {
-    "slug": "teamviewer-vulnerability-affects-multiple-platform-43b760c2",
-    "title": "TeamViewer Vulnerability Affects Multiple Platforms Before 15.84.7",
-    "summary": "TeamViewer disclosed a vulnerability in client and host products before 15.84.7 on Windows, Linux, macOS, Android, iOS, and ARM. The flaw allows remote code execution through malformed input in remote sessions, scoring CVSS 8.2, and is documented but not yet exploited. TeamViewer recommends upgrading to 15.84.7 or later, applying the patch, and disabling remote control temporarily.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237",
-    "publishedAt": "2026-12-08T14:21:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "teamviewer-vulnerability-affects-multiple-platform",
-      "article-43b760c2",
-      "43b760c2",
-      "teamviewer-vulnerability-affects-multiple-platform-64a44b",
-      "teamviewer-vulnerability-affects-multiple-platforms-before-1"
-    ]
-  },
-  {
-    "slug": "sap-releases-critical-patches-for-commerce-cloud-a-8a67d3fd",
-    "title": "SAP Releases Critical Patches for Commerce Cloud and Kyma Runtime Vulnerabilities",
-    "summary": "SAP has issued critical patches for two vulnerabilities affecting its Commerce Cloud and Kyma Runtime services. The flaws, rated CVSS 10.0, allow unauthenticated attackers to execute arbitrary code via crafted requests, exposing sensitive business data. Administrators must immediately apply the updates and verify the new API Gateway and Commerce Cloud versions to mitigate the high-risk exposure.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/sap-released-security-updates/",
-    "publishedAt": "2026-12-08T14:19:01.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
-      }
-    ],
-    "aliases": [
-      "sap-releases-critical-patches-for-commerce-cloud-a",
-      "article-8a67d3fd",
-      "8a67d3fd",
-      "sap-releases-critical-patches-for-commerce-cloud-a-1ef15f",
-      "sap-releases-critical-patches-for-commerce-cloud-and-kyma-ru"
-    ]
-  },
-  {
-    "slug": "paris-clinic-canceled-150-surgeries-after-suspecte-0ad9c847",
-    "title": "Paris Clinic Canceled 150 Surgeries After Suspected Ransomware",
-    "summary": "A suspected ransomware attack targeted Clinique Bizet in Paris, forcing the cancellation of nearly 150 scheduled surgeries. The cryptolocker payload encrypted patient records and operational files, with no confirmed data exfiltration. Clinic administrators are advised to isolate affected systems, apply the vendor’s ransomware mitigation guidelines, and coordinate with law enforcement for incident response.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
-    "publishedAt": "2026-12-08T14:15:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "paris-clinic-canceled-150-surgeries-after-suspecte",
-      "article-0ad9c847",
-      "0ad9c847",
-      "paris-clinic-canceled-150-surgeries-after-suspecte-74bd68",
-      "paris-clinic-canceled-150-surgeries-after-suspected-ransomwa"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-launches-mobile-app-for-aurora-platfor-6fbea61f",
-    "title": "Arctic Wolf Launches Mobile App for Aurora Platform",
-    "summary": "Arctic Wolf released a mobile app that extends its Aurora Platform to smartphones, letting customers monitor security events on the go. The app offers secure, always-on access, providing real-time ticket visibility and incident response without a desktop. Users install it from official app stores and sync with their Aurora account; no firmware updates are needed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-the-arctic-wolf-mobile-app-enables-customers-to-stay-informed-and-respond-faster/",
-    "publishedAt": "2026-12-08T14:00:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-launches-mobile-app-for-aurora-platfor",
-      "article-6fbea61f",
-      "6fbea61f",
-      "arctic-wolf-launches-mobile-app-for-aurora-platfor-66f75a",
-      "arctic-wolf-launches-mobile-app-for-aurora-platform"
-    ]
-  },
-  {
-    "slug": "woolworths-takes-online-shopping-offline-as-hacker-1859a549",
-    "title": "Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach",
-    "summary": "Woolworths Group temporarily shut down online shopping and Everyday Rewards services on December 8 after detecting possible unauthorized activity across additional systems. The shutdown affects Woolworths supermarkets in Australia and New Zealand, as well as BIG W and rapid delivery service Milkrun.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/woolworths-takes-online-shopping-offline/",
-    "publishedAt": "2026-12-08T13:58:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "woolworths-takes-online-shopping-offline-as-hacker",
-      "article-1859a549",
-      "1859a549",
-      "woolworths-takes-online-shopping-offline-as-hacker-744edc",
-      "woolworths-takes-online-shopping-offline-as-hackers-target-a"
-    ]
-  },
-  {
-    "slug": "fortra-revokes-cobalt-strike-licenses-after-incide-4c3d2e24",
-    "title": "Fortra Revokes Cobalt Strike Licenses After Incident",
-    "summary": "Fortra revoked all Cobalt Strike licenses after an AI-driven security incident, impacting current license holders. The incident stemmed from unauthorized use of Fortra’s download server, prompting a new Cobalt Strike build that rejects old keys. Fortra has taken the server offline, issued new license keys, and released the updated build; users must install the new keys and upgrade.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
-    "publishedAt": "2026-12-08T13:58:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortra-revokes-cobalt-strike-licenses-after-incide",
-      "article-4c3d2e24",
-      "4c3d2e24",
-      "fortra-revokes-cobalt-strike-licenses-after-incide-944acd",
-      "fortra-revokes-cobalt-strike-licenses-after-incident"
-    ]
-  },
-  {
-    "slug": "manila-misapplies-policy-controls-on-public-shares-3a653f30",
-    "title": "Manila Misapplies Policy Controls on Public Shares",
-    "summary": "The Manila file-sharing service was found to incorrectly enforce policy controls on public share operations, affecting multi-tenant deployments. A user could exploit the flaw to grant or revoke access, exfiltrate data via backups, or leak credentials like IP addresses, usernames, and CephFS keys. Administrators should apply the latest Manila patch and review tenant permissions to prevent unauthorized share manipulation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9726-1",
-    "publishedAt": "2026-12-08T13:55:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "manila-misapplies-policy-controls-on-public-shares",
-      "article-3a653f30",
-      "3a653f30",
-      "manila-misapplies-policy-controls-on-public-shares-7e2617"
-    ]
-  },
-  {
-    "slug": "red-hat-gstreamer1-update-for-rhel-9-2-a4b89665",
-    "title": "Red Hat gstreamer1 Update for RHEL 9.2",
-    "summary": "Red Hat issued an important security update for gstreamer1 on Enterprise Linux 9.2, fixing vulnerabilities that could enable remote code execution. The advisory rates the update Important and contains patches for all referenced CVEs, though specific identifiers are omitted. Administrators should install the update promptly to protect gstreamer1 from exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110585",
-    "publishedAt": "2026-12-08T13:51:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-gstreamer1-update-for-rhel-9-2",
-      "article-a4b89665",
-      "a4b89665",
-      "red-hat-gstreamer1-update-for-rhel-9-2-2eee99"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110586-important-gstreamer1-security-upd-42259d5d",
-    "title": "RHSA-2026:110586: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110586",
-    "publishedAt": "2026-12-08T13:50:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110586-important-gstreamer1-security-upd",
-      "article-42259d5d",
-      "42259d5d",
-      "rhsa-2026-110586-important-gstreamer1-security-upd-2eee99",
-      "rhsa-2026-110586-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110582-important-mariadb10-11-security-u-f54287a8",
-    "title": "RHSA-2026:110582: Important: mariadb10.11 security update",
-    "summary": "An update for mariadb10.11 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110582",
-    "publishedAt": "2026-12-08T13:42:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110582-important-mariadb10-11-security-u",
-      "article-f54287a8",
-      "f54287a8",
-      "rhsa-2026-110582-important-mariadb10-11-security-u-2eee99",
-      "rhsa-2026-110582-important-mariadb10-11-security-update"
-    ]
-  },
-  {
-    "slug": "legion-security-launches-ai-driven-security-workfo-b8bd5605",
-    "title": "Legion Security Launches AI-Driven Security Workforce",
-    "summary": "Legion Security announced the Legion Agentic Security Workforce, an AI-driven system automating security processes across an organization. The agents integrate with tools and signals, using shared knowledge to conduct investigation, response, extending coverage from alert triage to exposure management. Deploying the workforce connects agents to the enterprise security stack, after which continuous learning improves accuracy and reduces manual effort.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/",
-    "publishedAt": "2026-12-08T13:38:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "legion-security-launches-ai-driven-security-workfo",
-      "article-b8bd5605",
-      "b8bd5605",
-      "legion-security-launches-ai-driven-security-workfo-73c783",
-      "legion-security-launches-ai-driven-security-workforce"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110572-important-postgresql-16-security-31978a30",
-    "title": "RHSA-2026:110572: Important: postgresql:16 security update",
-    "summary": "An update for the postgresql:16 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110572",
-    "publishedAt": "2026-12-08T13:37:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110572-important-postgresql-16-security",
-      "article-31978a30",
-      "31978a30",
-      "rhsa-2026-110572-important-postgresql-16-security-2eee98",
-      "rhsa-2026-110572-important-postgresql-16-security-update"
-    ]
-  },
-  {
-    "slug": "sssd-vulnerabilities-permit-root-privilege-escalat-2a83883d",
-    "title": "SSSD Vulnerabilities Permit Root Privilege Escalation",
-    "summary": "SSSD was found to contain multiple flaws, including CVE-2026-14474, CVE-2026-14476, and CVE-2026-104048, affecting Ubuntu 18.04 through 26.04 LTS. The vulnerabilities allow attackers to inject sudo rules granting root, write files outside GPO cache via '..' sequences, or bypass host-based access controls, potentially enabling full system compromise. Users should install SSSD updates and verify LDAP configurations to prevent privilege escalation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9725-1",
-    "publishedAt": "2026-12-08T13:37:29.000Z",
-    "cves": [
-      "CVE-2026-14474",
-      "CVE-2026-14476",
-      "CVE-2026-104048"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sssd-vulnerabilities-permit-root-privilege-escalat",
-      "article-2a83883d",
-      "2a83883d",
-      "sssd-vulnerabilities-permit-root-privilege-escalat-7e261b",
-      "sssd-vulnerabilities-permit-root-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "fortra-revokes-all-current-cobalt-strike-license-k-df99f4e1",
-    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-    "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-    "publishedAt": "2026-12-08T13:31:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortra-revokes-all-current-cobalt-strike-license-k",
-      "article-df99f4e1",
-      "df99f4e1",
-      "fortra-revokes-all-current-cobalt-strike-license-k-69cb5b",
-      "fortra-revokes-all-current-cobalt-strike-license-keys-after-"
     ]
   }
 ];
