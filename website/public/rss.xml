@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:46:48 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat OpenStack Python-Webob Vulnerability Update</title>
+      <link>https://secubuzz.com/news/red-hat-openstack-python-webob-vulnerability-updat-72ae2924</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-openstack-python-webob-vulnerability-updat-72ae2924</guid>
+      <description><![CDATA[Red Hat released a security update for the python-webob component in OpenStack Platform 16.2, addressing a critical vulnerability. The update carries an Important security impact rating, and the CVSS base score for the underlying flaw is listed in the referenced CVE links. Administrators should apply the python-webob update immediately to eliminate the risk of exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 20:25:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113212">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113211: Important: Red Hat OpenStack Platform 16.2 (python-pyasn1) security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113211-important-red-hat-openstack-platf-12442693</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113211-important-red-hat-openstack-platf-12442693</guid>
+      <description><![CDATA[An update for python-pyasn1 is now available for Red Hat OpenStack Platform 16.2 (Train). Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 20:24:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113211">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Patches Exploited IIS Zero-Day Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-patches-exploited-iis-zero-day-vulnerabi-f78ac7e5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patches-exploited-iis-zero-day-vulnerabi-f78ac7e5</guid>
+      <description><![CDATA[Microsoft issued an emergency out-of-band patch for a newly discovered critical IIS vulnerability that attackers exploited via a zero-day attack. The flaw permits unauthenticated remote code execution through the IIS web server by manipulating HTTP requests. Administrators should apply the update immediately or upgrade to the latest IIS release to eliminate the risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 20:18:19 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>ShinyHunters FBI breach exposed sensitive data of at least 100,000 people</title>
       <link>https://secubuzz.com/news/shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25</link>
@@ -15,6 +42,42 @@
       <pubDate>Thu, 10 Dec 2026 19:39:59 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/">BleepingComputer</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Supply Chain Risks Amplify Industry Cyberattack Impact</title>
+      <link>https://secubuzz.com/news/supply-chain-risks-amplify-industry-cyberattack-im-88394fd7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/supply-chain-risks-amplify-industry-cyberattack-im-88394fd7</guid>
+      <description><![CDATA[Industries increasingly depend on shared operational technology and software supply chains, raising the economic impact of cyberattacks. Experts warn that a single compromised system can cascade through interconnected networks, causing widespread operational disruptions. Organizations should diversify supply chains, implement rigorous vendor risk assessments, and enforce zero-trust principles to mitigate cascading failures.]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:38:50 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk">Dark Reading</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9753-2: CUPS regression</title>
+      <link>https://secubuzz.com/news/usn-9753-2-cups-regression-c35983a2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9753-2-cups-regression-c35983a2</guid>
+      <description><![CDATA[USN-9753-1 fixed vulnerabilities in CUPS. This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. This update disables support for job ticket comments by default. (CVE-2026-107655) It was discovered that CUPS did not properly handle job submission timeouts while a Send-Document request was in progress.]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:37:44 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9753-2">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>SolarWinds Web Help Desk Exposes RCE and Access Control Flaws</title>
+      <link>https://secubuzz.com/news/solarwinds-web-help-desk-exposes-rce-and-access-co-4c4fc7df</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/solarwinds-web-help-desk-exposes-rce-and-access-co-4c4fc7df</guid>
+      <description><![CDATA[SolarWinds issued a security advisory for Web Help Desk, citing two critical flaws: RCE (CVE-2026-28333) and broken access control (CVE-2026-127238). The RCE flaw lets unauthenticated attackers run arbitrary code via crafted HTTP requests; the access control bug enables privilege escalation. Apply vendor patches or upgrade to the latest Web Help Desk release to mitigate the vulnerabilities.]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:35:10 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Fortinet FortiManager/Analyzer Vulnerability Enables Unauthenticated RCE</title>
+      <link>https://secubuzz.com/news/fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8</guid>
+      <description><![CDATA[Fortinet disclosed that FortiManager and FortiAnalyzer are vulnerable to CVE-2026-147577, an authentication bypass flaw. The flaw, rated CVSS 9.6, lets unauthenticated attackers run arbitrary code via the admin interface and is actively exploited in the wild. Apply the latest firmware update or vendor patch immediately to eliminate the authentication bypass.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:44:25 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Issues Critical Update for httpd and mod_http2</title>
@@ -149,6 +212,24 @@
       <description><![CDATA[Apache HTTP Server versions 2.4.17 through 2.4.71 contain a flaw that permits unauthenticated code execution via HTTP/2. CVE-2026-137827 exploits a missing authentication check during HTTP/2 hostname resolution, enabling remote attackers to run arbitrary code without credentials. Apache released version 2.4.72 on December 9, 2026; administrators should upgrade immediately to eliminate the vulnerability.]]></description>
       <pubDate>Thu, 10 Dec 2026 16:09:47 GMT</pubDate>
       <source url="https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Exchange Server Remote Code Execution CVE-2026-132572</title>
+      <link>https://secubuzz.com/news/exchange-server-remote-code-execution-cve-2026-132-7716e8cb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/exchange-server-remote-code-execution-cve-2026-132-7716e8cb</guid>
+      <description><![CDATA[Microsoft Exchange Server has a remote code execution flaw, CVE-2026-132572, allowing attackers to run arbitrary code via crafted requests. The flaw stems from improper input validation in Exchange Subscription Edition, enabling unauthenticated exploitation with CVSS 9.8. Microsoft issued Cumulative Update 1 for Exchange Subscription Edition; administrators should apply it immediately.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Exchange Server Remote Code Execution CVE-2026-132575</title>
+      <link>https://secubuzz.com/news/exchange-server-remote-code-execution-cve-2026-132-7c16f0aa</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/exchange-server-remote-code-execution-cve-2026-132-7c16f0aa</guid>
+      <description><![CDATA[Microsoft Exchange Server has a remote code execution flaw, CVE-2026-132575, allowing attackers to run arbitrary code via crafted requests. The flaw stems from improper input validation in Exchange Subscription Edition, enabling unauthenticated exploitation with CVSS 9.8. Microsoft issued Cumulative Update 1 for Exchange Subscription Edition; administrators should apply it immediately.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
     <item>
@@ -375,87 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 14:04:41 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/">BleepingComputer</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Cloudflare Artifacts GA Supports 40 Million Repos</title>
-      <link>https://secubuzz.com/news/cloudflare-artifacts-ga-supports-40-million-repos-194fc24c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-artifacts-ga-supports-40-million-repos-194fc24c</guid>
-      <description><![CDATA[Cloudflare released Artifacts as generally available, now supporting over 40 million repositories after a rapid three-month scaling effort. The service uses a distributed storage layer and a new indexing engine to keep latency low while handling the expanded dataset. Users can access the free tier; Cloudflare advises monitoring usage and applying rate limits to avoid degradation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts</title>
-      <link>https://secubuzz.com/news/critical-asp-net-nemesiis-flaw-under-mass-exploita-c711547f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-asp-net-nemesiis-flaw-under-mass-exploita-c711547f</guid>
-      <description><![CDATA[A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:00:57 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Cloudflare Blocks Risky Cloud API Calls Pre-Deployment</title>
-      <link>https://secubuzz.com/news/cloudflare-blocks-risky-cloud-api-calls-pre-deploy-a6707d0b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-blocks-risky-cloud-api-calls-pre-deploy-a6707d0b</guid>
-      <description><![CDATA[Cloudflare introduced Cloud Workload Security to block risky AWS, Google Cloud, and Cloudflare API calls before cloud changes take effect. Most existing tools detect misconfigurations only after deployment, leaving live configurations exposed to policy violations and operational security risks during provisioning. Teams should integrate the pre-deployment policy check into cloud workflows to prevent misconfigurations before activation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/introducing-cloud-workload-security/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Huntress Launches Deepfake Awareness Training Generator</title>
-      <link>https://secubuzz.com/news/huntress-launches-deepfake-awareness-training-gene-7632d9b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/huntress-launches-deepfake-awareness-training-gene-7632d9b3</guid>
-      <description><![CDATA[Huntress introduced deepfake awareness training through its Managed SAT Deepfake Episode Generator for employee impersonation recognition practice. The capability lets employees safely practice spotting deepfake impersonation attempts in a controlled training environment without exposure to live attacker campaigns. Organizations should deploy the generator within Managed SAT programs to build employee detection skills against synthetic impersonation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/deepfake-awareness-training-episode-generator">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>GTA VI Launch Fuels Surge of Fake PC Malware</title>
-      <link>https://secubuzz.com/news/gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845</guid>
-      <description><![CDATA[GTA VI’s console-only release has spurred threat actors to push counterfeit PC installers and emulators on GitHub that embed malware. These binaries masquerade as legitimate game files, enabling credential theft, ransomware, or persistence once run. Users should avoid unverified downloads, verify file hashes, and enforce application whitelisting to mitigate execution.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.huntress.com/blog/gta-vi-malware">Huntress</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>BitGo Launches Managed Security for Digital Asset Code Reviews</title>
-      <link>https://secubuzz.com/news/bitgo-launches-managed-security-for-digital-asset-135dd4ab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bitgo-launches-managed-security-for-digital-asset-135dd4ab</guid>
-      <description><![CDATA[BitGo launched Managed Security, providing code reviews and penetration testing for digital asset platforms to uncover and prioritize vulnerabilities. The service addresses AI-driven vulnerability discovery and quantum computing concerns, positioning BitGo as a proactive security partner. Clients can use Managed Security to assess codebases, infrastructure, and receive remediation guidance tailored to their digital asset operations.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:56:40 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112727: Moderate: rpm security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112727-moderate-rpm-security-update-fc8dfa32</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112727-moderate-rpm-security-update-fc8dfa32</guid>
-      <description><![CDATA[An update for rpm is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:43:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112727">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender</title>
-      <link>https://secubuzz.com/news/how-soc-teams-can-go-from-phishing-alert-to-verdic-51062cda</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/how-soc-teams-can-go-from-phishing-alert-to-verdic-51062cda</guid>
-      <description><![CDATA[A link that looks like a routine document share triggers an alert in Microsoft Defender. Tier 1 needs to find out where it leads and who might have reached the page. That can mean submitting the link in a separate sandbox, then copying the findings back into Defender.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:39:57 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ITRS Adds Conversational Investigation to Agentic SRE</title>
-      <link>https://secubuzz.com/news/itrs-adds-conversational-investigation-to-agentic-d9e496ab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/itrs-adds-conversational-investigation-to-agentic-d9e496ab</guid>
-      <description><![CDATA[ITRS expanded Agentic SRE with Insights, enabling teams to question live telemetry in plain language through conversational incident investigation. ITRS also released an MCP server integrating Agentic SRE into AI tools, building on Root Cause Analysis and Product Support introduced in March 2026. Both Insights and the MCP server are available in beta for evaluation by operations teams.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:39:08 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/">Help Net Security</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

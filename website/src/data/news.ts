@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-openstack-python-webob-vulnerability-updat-72ae2924",
+    "title": "Red Hat OpenStack Python-Webob Vulnerability Update",
+    "summary": "Red Hat released a security update for the python-webob component in OpenStack Platform 16.2, addressing a critical vulnerability. The update carries an Important security impact rating, and the CVSS base score for the underlying flaw is listed in the referenced CVE links. Administrators should apply the python-webob update immediately to eliminate the risk of exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113212",
+    "publishedAt": "2026-12-10T20:25:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-openstack-python-webob-vulnerability-updat",
+      "article-72ae2924",
+      "72ae2924",
+      "red-hat-openstack-python-webob-vulnerability-updat-2eefea",
+      "red-hat-openstack-python-webob-vulnerability-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113211-important-red-hat-openstack-platf-12442693",
+    "title": "RHSA-2026:113211: Important: Red Hat OpenStack Platform 16.2 (python-pyasn1) security update",
+    "summary": "An update for python-pyasn1 is now available for Red Hat OpenStack Platform 16.2 (Train). Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113211",
+    "publishedAt": "2026-12-10T20:24:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113211-important-red-hat-openstack-platf",
+      "article-12442693",
+      "12442693",
+      "rhsa-2026-113211-important-red-hat-openstack-platf-2eefea",
+      "rhsa-2026-113211-important-red-hat-openstack-platform-16-2-p"
+    ]
+  },
+  {
+    "slug": "microsoft-patches-exploited-iis-zero-day-vulnerabi-f78ac7e5",
+    "title": "Microsoft Patches Exploited IIS Zero-Day Vulnerability",
+    "summary": "Microsoft issued an emergency out-of-band patch for a newly discovered critical IIS vulnerability that attackers exploited via a zero-day attack. The flaw permits unauthenticated remote code execution through the IIS web server by manipulating HTTP requests. Administrators should apply the update immediately or upgrade to the latest IIS release to eliminate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "publishedAt": "2026-12-10T20:18:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-exploited-iis-zero-day-vulnerabi",
+      "article-f78ac7e5",
+      "f78ac7e5",
+      "microsoft-patches-exploited-iis-zero-day-vulnerabi-163319",
+      "microsoft-patches-exploited-iis-zero-day-vulnerability"
+    ]
+  },
+  {
     "slug": "shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25",
     "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
     "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.",
@@ -27,6 +84,105 @@ export const news: NewsBrief[] = [
       "ca4aba25",
       "shinyhunters-fbi-breach-exposed-sensitive-data-of-6f4ca3",
       "shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-1"
+    ]
+  },
+  {
+    "slug": "supply-chain-risks-amplify-industry-cyberattack-im-88394fd7",
+    "title": "Supply Chain Risks Amplify Industry Cyberattack Impact",
+    "summary": "Industries increasingly depend on shared operational technology and software supply chains, raising the economic impact of cyberattacks. Experts warn that a single compromised system can cascade through interconnected networks, causing widespread operational disruptions. Organizations should diversify supply chains, implement rigorous vendor risk assessments, and enforce zero-trust principles to mitigate cascading failures.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+    "publishedAt": "2026-12-10T19:38:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "supply-chain-risks-amplify-industry-cyberattack-im",
+      "article-88394fd7",
+      "88394fd7",
+      "supply-chain-risks-amplify-industry-cyberattack-im-1fe0e4",
+      "supply-chain-risks-amplify-industry-cyberattack-impact"
+    ]
+  },
+  {
+    "slug": "usn-9753-2-cups-regression-c35983a2",
+    "title": "USN-9753-2: CUPS regression",
+    "summary": "USN-9753-1 fixed vulnerabilities in CUPS. This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. This update disables support for job ticket comments by default. (CVE-2026-107655) It was discovered that CUPS did not properly handle job submission timeouts while a Send-Document request was in progress.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9753-2",
+    "publishedAt": "2026-12-10T19:37:44.000Z",
+    "cves": [
+      "CVE-2026-34980",
+      "CVE-2026-107655",
+      "CVE-2026-27447",
+      "CVE-2026-34978",
+      "CVE-2026-34979",
+      "CVE-2026-39314",
+      "CVE-2026-39316",
+      "CVE-2026-41079",
+      "CVE-2026-55453",
+      "CVE-2026-55480",
+      "CVE-2026-61702",
+      "CVE-2026-87875",
+      "CVE-2026-105326",
+      "CVE-2026-107885",
+      "CVE-2026-107886",
+      "CVE-2026-107888",
+      "CVE-2026-107890",
+      "CVE-2026-118978"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9753-2-cups-regression",
+      "article-c35983a2",
+      "c35983a2",
+      "usn-9753-2-cups-regression-7e24c6"
+    ]
+  },
+  {
+    "slug": "solarwinds-web-help-desk-exposes-rce-and-access-co-4c4fc7df",
+    "title": "SolarWinds Web Help Desk Exposes RCE and Access Control Flaws",
+    "summary": "SolarWinds issued a security advisory for Web Help Desk, citing two critical flaws: RCE (CVE-2026-28333) and broken access control (CVE-2026-127238). The RCE flaw lets unauthenticated attackers run arbitrary code via crafted HTTP requests; the access control bug enables privilege escalation. Apply vendor patches or upgrade to the latest Web Help Desk release to mitigate the vulnerabilities.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259",
+    "publishedAt": "2026-12-10T19:35:10.000Z",
+    "cves": [
+      "CVE-2026-28333",
+      "CVE-2026-127238"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "solarwinds-web-help-desk-exposes-rce-and-access-co",
+      "article-4c4fc7df",
+      "4c4fc7df",
+      "solarwinds-web-help-desk-exposes-rce-and-access-co-6ef0c7",
+      "solarwinds-web-help-desk-exposes-rce-and-access-control-flaw"
+    ]
+  },
+  {
+    "slug": "fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8",
+    "title": "Fortinet FortiManager/Analyzer Vulnerability Enables Unauthenticated RCE",
+    "summary": "Fortinet disclosed that FortiManager and FortiAnalyzer are vulnerable to CVE-2026-147577, an authentication bypass flaw. The flaw, rated CVSS 9.6, lets unauthenticated attackers run arbitrary code via the admin interface and is actively exploited in the wild. Apply the latest firmware update or vendor patch immediately to eliminate the authentication bypass.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "publishedAt": "2026-12-10T18:44:25.000Z",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-fortimanager-analyzer-vulnerability-enabl",
+      "article-4700f6f8",
+      "4700f6f8",
+      "fortinet-fortimanager-analyzer-vulnerability-enabl-1f05d6",
+      "fortinet-fortimanager-analyzer-vulnerability-enables-unauthe"
     ]
   },
   {
@@ -321,6 +477,48 @@ export const news: NewsBrief[] = [
       "17f31e3b",
       "apache-http-2-flaw-enables-unauthenticated-code-ex-6c320e",
       "apache-http-2-flaw-enables-unauthenticated-code-execution"
+    ]
+  },
+  {
+    "slug": "exchange-server-remote-code-execution-cve-2026-132-7716e8cb",
+    "title": "Exchange Server Remote Code Execution CVE-2026-132572",
+    "summary": "Microsoft Exchange Server has a remote code execution flaw, CVE-2026-132572, allowing attackers to run arbitrary code via crafted requests. The flaw stems from improper input validation in Exchange Subscription Edition, enabling unauthenticated exploitation with CVSS 9.8. Microsoft issued Cumulative Update 1 for Exchange Subscription Edition; administrators should apply it immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132572"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "exchange-server-remote-code-execution-cve-2026-132",
+      "article-7716e8cb",
+      "7716e8cb",
+      "exchange-server-remote-code-execution-cve-2026-132-1fcf9f",
+      "exchange-server-remote-code-execution-cve-2026-132572"
+    ]
+  },
+  {
+    "slug": "exchange-server-remote-code-execution-cve-2026-132-7c16f0aa",
+    "title": "Exchange Server Remote Code Execution CVE-2026-132575",
+    "summary": "Microsoft Exchange Server has a remote code execution flaw, CVE-2026-132575, allowing attackers to run arbitrary code via crafted requests. The flaw stems from improper input validation in Exchange Subscription Edition, enabling unauthenticated exploitation with CVSS 9.8. Microsoft issued Cumulative Update 1 for Exchange Subscription Edition; administrators should apply it immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132575"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "exchange-server-remote-code-execution-cve-2026-132",
+      "article-7c16f0aa",
+      "7c16f0aa",
+      "exchange-server-remote-code-execution-cve-2026-132-1fcf9f",
+      "exchange-server-remote-code-execution-cve-2026-132575"
     ]
   },
   {
@@ -9667,192 +9865,6 @@ export const news: NewsBrief[] = [
       "4b413918",
       "microsoft-patch-fixes-windows-storage-spaces-contr-1fcec5",
       "microsoft-patch-fixes-windows-storage-spaces-controller-flaw"
-    ]
-  },
-  {
-    "slug": "ad-lds-privilege-escalation-flaw-cve-2026-134152-6ab0460c",
-    "title": "AD LDS Privilege Escalation Flaw (CVE-2026-134152)",
-    "summary": "A Windows AD LDS elevation of privilege flaw (CVE-2026-134152) lets an authorized user gain higher local privileges by exploiting an improperly restricted communication channel. The flaw requires local access and no public exploit is known, but it could allow privilege escalation on affected systems. Microsoft has issued a patch; administrators should apply it immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134152"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ad-lds-privilege-escalation-flaw-cve-2026-134152",
-      "article-6ab0460c",
-      "6ab0460c",
-      "ad-lds-privilege-escalation-flaw-cve-2026-134152-1fcec5"
-    ]
-  },
-  {
-    "slug": "sstp-denial-of-service-vulnerability-cve-2026-1341-aed26ecd",
-    "title": "SSTP Denial of Service Vulnerability (CVE-2026-134153)",
-    "summary": "A divide-by-zero flaw in Windows SSTP (CVE-2026-134153) lets an unauthorized attacker trigger a denial of service over a network. The issue causes service disruption without code execution and can affect VPN users relying on SSTP connections. Microsoft has issued a patch; administrators should apply it promptly to prevent service outages.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134153"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sstp-denial-of-service-vulnerability-cve-2026-1341",
-      "article-aed26ecd",
-      "aed26ecd",
-      "sstp-denial-of-service-vulnerability-cve-2026-1341-1fcec5",
-      "sstp-denial-of-service-vulnerability-cve-2026-134153"
-    ]
-  },
-  {
-    "slug": "windows-app-client-vulnerable-to-remote-denial-of-2db57cea",
-    "title": "Windows App Client Vulnerable to Remote Denial of Service",
-    "summary": "Microsoft disclosed a denial of service vulnerability in the Windows App Client for Windows Desktop. Identified as CVE-2026-134156, the weakness stems from a race condition due to improper synchronization during concurrent resource execution over a network. An authorized remote attacker can exploit this flaw to cause operational disruption, requiring administrators to apply official vendor mitigations.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134156"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-app-client-vulnerable-to-remote-denial-of",
-      "article-2db57cea",
-      "2db57cea",
-      "windows-app-client-vulnerable-to-remote-denial-of-1fcec5",
-      "windows-app-client-vulnerable-to-remote-denial-of-service"
-    ]
-  },
-  {
-    "slug": "microsoft-cve-2026-134150-lsa-privilege-escalation-3f6e7001",
-    "title": "Microsoft CVE-2026-134150 LSA Privilege Escalation",
-    "summary": "Microsoft disclosed CVE-2026-134150, a Local Security Authority Server (lsasrv) flaw that permits an authorized attacker to elevate privileges over a network. The vulnerability arises from improper access control checks during credential validation, allowing attackers with domain user rights to gain SYSTEM privileges on the target machine.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134150"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-cve-2026-134150-lsa-privilege-escalation",
-      "article-3f6e7001",
-      "3f6e7001",
-      "microsoft-cve-2026-134150-lsa-privilege-escalation-1fcec5"
-    ]
-  },
-  {
-    "slug": "microsoft-cve-2026-134151-sstp-denial-of-service-2d9b74c9",
-    "title": "Microsoft CVE-2026-134151 SSTP Denial of Service",
-    "summary": "Microsoft reported CVE-2026-134151, a Socket Tunneling Protocol (SSTP) flaw that causes a denial of service when an attacker fails to release a resource after its effective lifetime. The defect stems from missing cleanup logic in the SSTP driver, allowing an attacker to exhaust server resources and disrupt VPN connections.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134151"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-cve-2026-134151-sstp-denial-of-service",
-      "article-2d9b74c9",
-      "2d9b74c9",
-      "microsoft-cve-2026-134151-sstp-denial-of-service-1fcec5"
-    ]
-  },
-  {
-    "slug": "microsoft-fixes-powershellget-privilege-escalation-88acd05d",
-    "title": "Microsoft Fixes PowerShellGet Privilege Escalation Vulnerability",
-    "summary": "Microsoft disclosed CVE-2026-134145, a PowerShellGet flaw that permits code injection and local privilege escalation for authorized users. The vulnerability arises from improper control over code generation, enabling attackers to execute arbitrary commands with elevated rights. Apply the latest Microsoft security update for PowerShellGet and enforce least-privilege execution policies to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134145"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-fixes-powershellget-privilege-escalation",
-      "article-88acd05d",
-      "88acd05d",
-      "microsoft-fixes-powershellget-privilege-escalation-1fcec5",
-      "microsoft-fixes-powershellget-privilege-escalation-vulnerabi"
-    ]
-  },
-  {
-    "slug": "microsoft-addresses-windows-remote-access-info-dis-59da07b7",
-    "title": "Microsoft Addresses Windows Remote Access Info Disclosure CVE",
-    "summary": "Microsoft identified CVE-2026-134146, an information-disclosure flaw in Windows Remote Access Connection Manager that lets authorized users expose sensitive system data. The vulnerability stems from insufficient validation of control sphere boundaries, permitting local attackers to read privileged configuration and status information. Apply the Microsoft update that patches the flaw and limit Remote Access Connection Manager access to authorized administrators.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134146"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-addresses-windows-remote-access-info-dis",
-      "article-59da07b7",
-      "59da07b7",
-      "microsoft-addresses-windows-remote-access-info-dis-1fcec5",
-      "microsoft-addresses-windows-remote-access-info-disclosure-cv"
-    ]
-  },
-  {
-    "slug": "microsoft-releases-patch-for-smart-card-privilege-a9e6a552",
-    "title": "Microsoft releases patch for Smart Card privilege escalation CVE",
-    "summary": "Microsoft reports a heap-based buffer overflow in Windows Smart Card that permits an authorized attacker with physical access to elevate privileges. The flaw is identified as CVE-2026-134147, rated Important by Microsoft, with a CVSS base score indicating moderate exploitability. Microsoft has released a patch; administrators should apply it promptly to prevent privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134147"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-releases-patch-for-smart-card-privilege",
-      "article-a9e6a552",
-      "a9e6a552",
-      "microsoft-releases-patch-for-smart-card-privilege-1fcec5",
-      "microsoft-releases-patch-for-smart-card-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "windows-server-gateway-health-monitoring-service-f-7e6d51c2",
-    "title": "Windows Server Gateway Health Monitoring Service Flaw Enables Privilege Elevation",
-    "summary": "Microsoft disclosed a local privilege elevation vulnerability affecting the Windows Server Gateway Health Monitoring Service. Tracked as CVE-2026-134149, the security flaw stems from a use-after-free condition that allows an authenticated local attacker to execute arbitrary code with elevated permissions. Administrators should apply Microsoft's security updates to remediate the vulnerable service components across affected Windows Server deployments.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134149"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-server-gateway-health-monitoring-service-f",
-      "article-7e6d51c2",
-      "7e6d51c2",
-      "windows-server-gateway-health-monitoring-service-f-1fcec5",
-      "windows-server-gateway-health-monitoring-service-flaw-enable"
     ]
   }
 ];
