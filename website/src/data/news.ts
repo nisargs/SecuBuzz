@@ -11,6 +11,247 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-2471a5a8",
+    "title": "GitLab releases patch for multiple CE/EE vulnerabilities",
+    "summary": "The Canadian Centre for Cyber Security issued a security advisory for GitLab Community Edition and Enterprise Edition versions prior to 19.6.3, 19.5.10, and 19.4.12. The advisory notes that these versions contain undisclosed vulnerabilities that could allow attackers to compromise the application or gain unauthorized access. GitLab recommends upgrading to patch releases 19.6.3, 19.5.10, or 19.4.12 to remediate the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254",
+    "publishedAt": "2026-12-10T14:36:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-releases-patch-for-multiple-ce-ee-vulnerabi",
+      "article-2471a5a8",
+      "2471a5a8",
+      "gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-4ddfa5",
+      "gitlab-releases-patch-for-multiple-ce-ee-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "linux-kernel-race-condition-enables-root-code-exec-f150c898",
+    "title": "Linux Kernel Race Condition Enables Root Code Execution",
+    "summary": "A race condition flaw in the Linux kernel, identified as CVE-2026-52910, permits arbitrary code execution with root privileges. The vulnerability exploits a timing error in kernel memory handling, enabling attackers to elevate privileges without authentication. CISA has added the flaw to its KEV list; vendors should apply the latest kernel patch or update to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+    "publishedAt": "2026-12-10T14:28:05.000Z",
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-race-condition-enables-root-code-exec",
+      "article-f150c898",
+      "f150c898",
+      "linux-kernel-race-condition-enables-root-code-exec-16cfd7",
+      "linux-kernel-race-condition-enables-root-code-execution"
+    ]
+  },
+  {
+    "slug": "palo-alto-pan-os-vulnerabilities-exploited-in-wild-6c4ce499",
+    "title": "Palo Alto PAN-OS Vulnerabilities Exploited in Wild",
+    "summary": "Palo Alto Networks disclosed that PAN-OS and Prisma Access versions contain multiple vulnerabilities, including CVE-2026-0342, which is actively exploited in the wild. CVE-2026-0342 allows improper signature validation, while CVE-2026-0343 enables authenticated remote code execution through malformed packet handling. Administrators should apply the latest PAN-OS and Prisma Access patches or upgrade to supported releases to mitigate the vulnerabilities.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
+    "publishedAt": "2026-12-10T14:21:45.000Z",
+    "cves": [
+      "CVE-2026-0342",
+      "CVE-2026-0343"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-pan-os-vulnerabilities-exploited-in-wild",
+      "article-6c4ce499",
+      "6c4ce499",
+      "palo-alto-pan-os-vulnerabilities-exploited-in-wild-6d3852"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-important-redis-security-update-c5644ba6",
+    "title": "Red Hat Issues Important Redis Security Update",
+    "summary": "Red Hat released an Important update for Redis on RHEL 9, fixing flaws that could allow unauthorized access or denial of service. The advisory cites CVSS base scores but no CVE IDs, indicating multiple undisclosed vulnerabilities. Red Hat recommends applying the update immediately and verifying deployment to ensure all affected components are patched.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112713",
+    "publishedAt": "2026-12-10T14:11:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-important-redis-security-update",
+      "article-c5644ba6",
+      "c5644ba6",
+      "red-hat-issues-important-redis-security-update-2eef88"
+    ]
+  },
+  {
+    "slug": "gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845",
+    "title": "GTA VI Launch Fuels Surge of Fake PC Malware",
+    "summary": "GTA VI’s console-only release has spurred threat actors to push counterfeit PC installers and emulators on GitHub that embed malware. These binaries masquerade as legitimate game files, enabling credential theft, ransomware, or persistence once run. Users should avoid unverified downloads, verify file hashes, and enforce application whitelisting to mitigate execution.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/gta-vi-malware",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gta-vi-launch-fuels-surge-of-fake-pc-malware",
+      "article-90d6a845",
+      "90d6a845",
+      "gta-vi-launch-fuels-surge-of-fake-pc-malware-174459"
+    ]
+  },
+  {
+    "slug": "bitgo-launches-managed-security-for-digital-asset-135dd4ab",
+    "title": "BitGo Launches Managed Security for Digital Asset Code Reviews",
+    "summary": "BitGo launched Managed Security, providing code reviews and penetration testing for digital asset platforms to uncover and prioritize vulnerabilities. The service addresses AI-driven vulnerability discovery and quantum computing concerns, positioning BitGo as a proactive security partner. Clients can use Managed Security to assess codebases, infrastructure, and receive remediation guidance tailored to their digital asset operations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
+    "publishedAt": "2026-12-10T13:56:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bitgo-launches-managed-security-for-digital-asset",
+      "article-135dd4ab",
+      "135dd4ab",
+      "bitgo-launches-managed-security-for-digital-asset-711f7f",
+      "bitgo-launches-managed-security-for-digital-asset-code-revie"
+    ]
+  },
+  {
+    "slug": "how-soc-teams-can-go-from-phishing-alert-to-verdic-51062cda",
+    "title": "How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender",
+    "summary": "A link that looks like a routine document share triggers an alert in Microsoft Defender. Tier 1 needs to find out where it leads and who might have reached the page. That can mean submitting the link in a separate sandbox, then copying the findings back into Defender.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/",
+    "publishedAt": "2026-12-10T13:39:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "how-soc-teams-can-go-from-phishing-alert-to-verdic",
+      "article-51062cda",
+      "51062cda",
+      "how-soc-teams-can-go-from-phishing-alert-to-verdic-15ebc7",
+      "how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-i"
+    ]
+  },
+  {
+    "slug": "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc",
+    "title": "NVIDIA Tegra Kernel Vulnerabilities Fixed in USN-9776-1",
+    "summary": "The Linux kernel for NVIDIA Tegra devices contains multiple flaws, including CVE-2025-38734 and CVE-2026-99312, that could allow attackers to compromise the system. The vulnerabilities affect the x86 architecture and SMC socket subsystems, exploiting memory corruption and privilege escalation paths. Ubuntu Security Notices recommends applying the latest kernel update to patch the affected subsystems and mitigate potential exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9776-1",
+    "publishedAt": "2026-12-10T13:34:25.000Z",
+    "cves": [
+      "CVE-2025-38734",
+      "CVE-2026-99312"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9",
+      "article-d268ddfc",
+      "d268ddfc",
+      "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-7e23d2",
+      "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9776-1"
+    ]
+  },
+  {
+    "slug": "nvidia-tegra-igx-kernel-vulnerability-addressed-c013eec2",
+    "title": "NVIDIA Tegra IGX Kernel Vulnerability Addressed",
+    "summary": "A security flaw in the Linux kernel for NVIDIA Tegra IGX devices could enable attackers to compromise the system. The vulnerability affects the x86 architecture subsystem, potentially allowing privilege escalation through improper memory handling. Ubuntu Security Notices advises installing the latest kernel patch to correct the flaw and prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9775-1",
+    "publishedAt": "2026-12-10T13:33:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nvidia-tegra-igx-kernel-vulnerability-addressed",
+      "article-c013eec2",
+      "c013eec2",
+      "nvidia-tegra-igx-kernel-vulnerability-addressed-7e23d5"
+    ]
+  },
+  {
+    "slug": "linux-kernel-vulnerabilities-in-azure-cvm-patched-7cabfdc9",
+    "title": "Linux kernel vulnerabilities in Azure CVM patched",
+    "summary": "Ubuntu Security Notices released a patch for Linux kernel vulnerabilities affecting Azure Cloud Virtual Machines. The flaws involve x86, InfiniBand, network, NVME, PTP, IPv4/IPv6, and SMC socket subsystems, with CVE-2024-53224, CVE-2025-38734, CVE-2025-39859, CVE-2026-53009, CVE-2026-64320, CVE-2026-99288, and CVE-2026-99312, potentially enabling remote compromise. Ubuntu recommends applying the kernel update immediately; users should install the latest kernel package to mitigate the vulnerabilities.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9773-1",
+    "publishedAt": "2026-12-10T13:33:59.000Z",
+    "cves": [
+      "CVE-2024-53224",
+      "CVE-2025-38734",
+      "CVE-2025-39859",
+      "CVE-2026-53009",
+      "CVE-2026-64320",
+      "CVE-2026-99288",
+      "CVE-2026-99312"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-vulnerabilities-in-azure-cvm-patched",
+      "article-7cabfdc9",
+      "7cabfdc9",
+      "linux-kernel-vulnerabilities-in-azure-cvm-patched-7e23dd"
+    ]
+  },
+  {
+    "slug": "cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9",
+    "title": "Cisco Email Gateway Flaw Enables Root Access Without Login",
+    "summary": "Cisco confirmed attackers are exploiting CVE-2026-131530 in Cisco Secure Email Gateway, enabling unauthenticated root-level command execution without requiring a login. The flaw allows arbitrary code execution on the gateway’s underlying operating system, potentially compromising all inbound and outbound email traffic. Cisco recommends applying the Anti-Spam engine update immediately, verifying the patch, and monitoring for suspicious activity to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/",
+    "publishedAt": "2026-12-10T13:30:25.000Z",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-email-gateway-flaw-enables-root-access-witho",
+      "article-461d8ff9",
+      "461d8ff9",
+      "cisco-email-gateway-flaw-enables-root-access-witho-1b770d",
+      "cisco-email-gateway-flaw-enables-root-access-without-login"
+    ]
+  },
+  {
+    "slug": "international-operation-dismantles-chaos-ransomwar-e70fb095",
+    "title": "International Operation Dismantles Chaos Ransomware Infrastructure and Arrests Four",
+    "summary": "An international law enforcement operation targeted the Chaos ransomware network in a joint action. German police dismantled the group's operational infrastructure while Ukrainian cyber police arrested four suspected network members. The coordinated disruption successfully halted the gang's extortion activities, though security teams should continue monitoring for related indicators of compromise.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+    "publishedAt": "2026-12-10T13:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "international-operation-dismantles-chaos-ransomwar",
+      "article-e70fb095",
+      "e70fb095",
+      "international-operation-dismantles-chaos-ransomwar-35fa00",
+      "international-operation-dismantles-chaos-ransomware-infrastr"
+    ]
+  },
+  {
     "slug": "gchq-recruitment-target-dropped-third-year-94b71790",
     "title": "GCHQ Recruitment Target Dropped Third Year",
     "summary": "British intelligence agency GCHQ has reduced its recruitment target for the third consecutive year, citing staffing challenges, according to Intelligence and Security Committee reports. The findings highlight ongoing recruitment difficulties that could impact operational readiness and the agency’s ability to meet national security objectives. No technical fix is required; the agency continues to pursue recruitment strategies to address the shortfall.",
@@ -138,6 +379,25 @@ export const news: NewsBrief[] = [
       "eadc64cb",
       "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-2eef85",
       "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-free-securi"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-security-update-for-rhel-8-e83c48b3",
+    "title": "Red Hat releases kernel security update for RHEL 8.4",
+    "summary": "Red Hat issued a kernel security update for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Customers should apply the kernel update promptly to mitigate the identified security risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112703",
+    "publishedAt": "2026-12-10T11:59:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-security-update-for-rhel-8",
+      "article-e83c48b3",
+      "e83c48b3",
+      "red-hat-releases-kernel-security-update-for-rhel-8-2eef88",
+      "red-hat-releases-kernel-security-update-for-rhel-8-4"
     ]
   },
   {
@@ -515,6 +775,44 @@ export const news: NewsBrief[] = [
       "e9252ae3",
       "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-2eef85",
       "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-free-securi"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112621-important-net-10-0-security-bug-f-d4bde34e",
+    "title": "RHSA-2026:112621: Important: .NET 10.0 security, bug fix, and enhancement update",
+    "summary": "An update for .NET 10.0 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112621",
+    "publishedAt": "2026-12-10T10:04:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112621-important-net-10-0-security-bug-f",
+      "article-d4bde34e",
+      "d4bde34e",
+      "rhsa-2026-112621-important-net-10-0-security-bug-f-2eef84",
+      "rhsa-2026-112621-important-net-10-0-security-bug-fix-and-enh"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112622-important-net-11-0-security-bug-f-3a1a7fcf",
+    "title": "RHSA-2026:112622: Important: .NET 11.0 security, bug fix, and enhancement update",
+    "summary": "An update for .NET 11.0 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112622",
+    "publishedAt": "2026-12-10T10:03:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112622-important-net-11-0-security-bug-f",
+      "article-3a1a7fcf",
+      "3a1a7fcf",
+      "rhsa-2026-112622-important-net-11-0-security-bug-f-2eef84",
+      "rhsa-2026-112622-important-net-11-0-security-bug-fix-and-enh"
     ]
   },
   {
@@ -9474,317 +9772,6 @@ export const news: NewsBrief[] = [
       "article-8528e9b6",
       "8528e9b6",
       "apple-daemons-build-user-graph-for-llm-retrieval-3160a0"
-    ]
-  },
-  {
-    "slug": "siemens-mendix-runtime-session-continuation-vulner-3ab1cf90",
-    "title": "Siemens Mendix Runtime Session Continuation Vulnerability",
-    "summary": "A session management flaw in Siemens Mendix Runtime lets deactivated users reuse active sessions to access or modify data within their former permissions. Identified as CVE-2026-135278, the flaw permits unauthorized persistence of session tokens, potentially exposing sensitive business data; no remote code execution is reported. Siemens released patches; administrators should upgrade immediately and apply interim mitigations.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-135278"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-mendix-runtime-session-continuation-vulner",
-      "article-3ab1cf90",
-      "3ab1cf90",
-      "siemens-mendix-runtime-session-continuation-vulner-419243",
-      "siemens-mendix-runtime-session-continuation-vulnerability"
-    ]
-  },
-  {
-    "slug": "siemens-edge-affected-by-multiple-nginx-cves-ce171981",
-    "title": "Siemens Edge Affected by Multiple NGINX CVEs",
-    "summary": "Siemens Industrial Edge devices are affected by multiple NGINX2Root flaws, including CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, and CVE-2026-113425. These remote code execution vulnerabilities threaten Industrial Edge Cloud Device, Device Kit, and Hub versions, potentially allowing attackers to seize control. Siemens is issuing fixes and recommends applying patches or mitigations where available; administrators should monitor advisories and update promptly.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-123007",
-      "CVE-2026-123633",
-      "CVE-2026-123634",
-      "CVE-2026-121810",
-      "CVE-2026-113425"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-edge-affected-by-multiple-nginx-cves",
-      "article-ce171981",
-      "ce171981",
-      "siemens-edge-affected-by-multiple-nginx-cves-419243"
-    ]
-  },
-  {
-    "slug": "cve-2026-3414-enables-control-of-cefaly-connected-3016407d",
-    "title": "CVE-2026-3414 Enables Control of CEFALY Connected Devices",
-    "summary": "A flaw in CEFALY Connected’s Bluetooth pairing lets attackers hijack active connections or impersonate devices in healthcare settings. The CVE-2026-3414 vulnerability uses a static six-digit PIN that never changes, scoring CVSS 8.1 and enabling remote takeover. Vendors should apply the latest firmware patch and enforce dynamic PINs or additional authentication to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-3414"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-3414-enables-control-of-cefaly-connected",
-      "article-3016407d",
-      "3016407d",
-      "cve-2026-3414-enables-control-of-cefaly-connected-419243",
-      "cve-2026-3414-enables-control-of-cefaly-connected-devices"
-    ]
-  },
-  {
-    "slug": "siemens-assesses-java4shell-impact-on-industrial-e-b70e8728",
-    "title": "Siemens Assesses Java4Shell Impact on Industrial Edge",
-    "summary": "Siemens is assessing CVE-2026-114938, tracked as Java4Shell, across Industrial Edge Management Pro and Virtual deployments. Exposure requires an affected JVM, x86-64 AVX-512 VBMI hardware, untrusted Base64 input reaching decoder methods, and a JIT-compiled decoder path. Siemens released updated product versions and recommends that administrators upgrade affected Industrial Edge installations to the latest available releases.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-114938"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-assesses-java4shell-impact-on-industrial-e",
-      "article-b70e8728",
-      "b70e8728",
-      "siemens-assesses-java4shell-impact-on-industrial-e-419243",
-      "siemens-assesses-java4shell-impact-on-industrial-edge"
-    ]
-  },
-  {
-    "slug": "schneider-electric-investigates-java4shell-in-java-13e2506a",
-    "title": "Schneider Electric Investigates Java4Shell in Java Products",
-    "summary": "Schneider Electric is investigating CVE-2026-114938, known as Java4Shell, affecting Oracle Java SE and OpenJDK distributions used in its products. The flaw could let an unauthenticated network attacker take over affected Java components if remediations or mitigations are not applied. Schneider Electric is updating its advisory as impact assessments progress and urges customers to apply the prescribed remediations or mitigations.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-114938"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "schneider-electric-investigates-java4shell-in-java",
-      "article-13e2506a",
-      "13e2506a",
-      "schneider-electric-investigates-java4shell-in-java-419243",
-      "schneider-electric-investigates-java4shell-in-java-products"
-    ]
-  },
-  {
-    "slug": "openjdk-hotspot-base64-decoder-vulnerability-cve-2-04b46074",
-    "title": "OpenJDK HotSpot Base64 Decoder Vulnerability CVE-2026-114938",
-    "summary": "OpenJDK HotSpot JVM’s hardware-accelerated Base64 decoder contains a heap-based out-of-bounds write (CVE-2026-114938) that can enable remote, unauthenticated code execution. The flaw requires an affected JVM on Intel or AMD x86-64 CPUs with AVX-512 VBMI, Base64 input, and a JIT-compiled decoder to trigger. Apply the OpenJDK security update immediately and configure mitigations for products lacking the patch, following Siemens’ recommended guidance.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-114938"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "openjdk-hotspot-base64-decoder-vulnerability-cve-2",
-      "article-04b46074",
-      "04b46074",
-      "openjdk-hotspot-base64-decoder-vulnerability-cve-2-419243",
-      "openjdk-hotspot-base64-decoder-vulnerability-cve-2026-114938"
-    ]
-  },
-  {
-    "slug": "cisa-malcolm-7c8268a2",
-    "title": "CISA Malcolm",
-    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 . Expand All + CVE-2026-117672 Malcolm contains an information exposure vulnerability in the dashboard export API.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-117672",
-      "CVE-2026-129519",
-      "CVE-2026-130431",
-      "CVE-2026-131908",
-      "CVE-2026-133559",
-      "CVE-2026-133567",
-      "CVE-2026-134586",
-      "CVE-2026-134901",
-      "CVE-2026-140180",
-      "CVE-2026-140264"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-malcolm",
-      "article-7c8268a2",
-      "7c8268a2",
-      "cisa-malcolm-419243"
-    ]
-  },
-  {
-    "slug": "siemens-fixes-oidc-token-verification-flaw-7ca3d2e3",
-    "title": "Siemens Fixes OIDC Token Verification Flaw",
-    "summary": "Siemens disclosed a token verification flaw in its Mendix OIDC Provider that lets attackers hijack accounts via invalid JWTs. The flaw, CVE-2026-124981, scores CVSS 8.7 and allows remote exploitation by forging signatures, endangering critical manufacturing and energy sectors worldwide. Siemens released patched versions for Mendix 9, 10, and 11 OIDC Providers; operators should upgrade immediately to mitigate risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-124981"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-fixes-oidc-token-verification-flaw",
-      "article-7ca3d2e3",
-      "7ca3d2e3",
-      "siemens-fixes-oidc-token-verification-flaw-419243"
-    ]
-  },
-  {
-    "slug": "hitachi-energy-addresses-rtu500-firmware-vulnerabi-b7e5592b",
-    "title": "Hitachi Energy Addresses RTU500 Firmware Vulnerabilities",
-    "summary": "Hitachi Energy disclosed critical RTU500 CMU firmware flaws, including use-after-free and buffer overflows, threatening confidentiality, integrity, and availability. Scoring CVSS 8.2, these flaws allow remote exploitation via malformed firmware updates or crafted data streams, threatening critical manufacturing and energy sectors. Operators should install the latest firmware releases for affected RTU500 models and follow Hitachi’s guidance to mitigate the risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hitachi-energy-addresses-rtu500-firmware-vulnerabi",
-      "article-b7e5592b",
-      "b7e5592b",
-      "hitachi-energy-addresses-rtu500-firmware-vulnerabi-419243",
-      "hitachi-energy-addresses-rtu500-firmware-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "south-african-port-operator-restores-terminals-fol-f6866c2d",
-    "title": "South African Port Operator Restores Terminals Following Cyberattack",
-    "summary": "South African port operator Transnet Port Terminals experienced a cyberattack that disrupted container terminal operations across its facility network. The intrusion forced technical teams to take a key operating system offline to mitigate further operational impact. Security and operations teams are actively working to restore the offline operating system and recover container terminal services.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-    "publishedAt": "2026-12-08T12:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "south-african-port-operator-restores-terminals-fol",
-      "article-f6866c2d",
-      "f6866c2d",
-      "south-african-port-operator-restores-terminals-fol-79455a",
-      "south-african-port-operator-restores-terminals-following-cyb"
-    ]
-  },
-  {
-    "slug": "31-cybersecurity-deals-announced-in-november-2026-54c4f15b",
-    "title": "31 Cybersecurity Deals Announced in November 2026",
-    "summary": "The cybersecurity sector saw 31 mergers and acquisitions announced in November 2026, involving CrowdStrike, Palo Alto Networks, IBM, Cogent, and Cohere. These deals reflect consolidation aimed at expanding threat intelligence, cloud security, and AI capabilities across the industry. Regulatory approvals and integration timelines remain pending, with firms expected to finalize post-merger synergies within the next 12 months.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-    "publishedAt": "2026-12-08T11:53:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "31-cybersecurity-deals-announced-in-november-2026",
-      "article-54c4f15b",
-      "54c4f15b",
-      "31-cybersecurity-deals-announced-in-november-2026-594a29"
-    ]
-  },
-  {
-    "slug": "fake-pdf-reader-steals-chrome-history-infects-wind-83208734",
-    "title": "Fake PDF Reader Steals Chrome History, Infects Windows PCs",
-    "summary": "QuartzLine malware masqueraded as a PDF reader to infect Windows PCs and steal Chrome browsing history. It launched a background process posing as an update checker, delaying activation for nine days before deploying a secondary component that enabled data theft. Users should verify PDF reader sources, block unknown installers, and apply Windows updates; teams should monitor for anomalous update-checker processes.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-pdf-reader/",
-    "publishedAt": "2026-12-08T11:47:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-pdf-reader-steals-chrome-history-infects-wind",
-      "article-83208734",
-      "83208734",
-      "fake-pdf-reader-steals-chrome-history-infects-wind-6503d2",
-      "fake-pdf-reader-steals-chrome-history-infects-windows-pcs"
-    ]
-  },
-  {
-    "slug": "p0-security-adds-self-learning-ai-access-controls-71f1b27c",
-    "title": "P0 Security Adds Self-Learning AI Access Controls",
-    "summary": "P0 Security introduced self-learning capabilities to its Runtime Access platform, enabling refinement of AI agent access policies. The update addresses gaps where agents retained excessive privileges, causing production data deletions and infrastructure damage, and highlights the need for privilege management. Security teams should deploy the new policy testing feature, enforce least-privilege defaults, and monitor agent activity for anomalous access patterns.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/",
-    "publishedAt": "2026-12-08T11:46:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "p0-security-adds-self-learning-ai-access-controls",
-      "article-71f1b27c",
-      "71f1b27c",
-      "p0-security-adds-self-learning-ai-access-controls-30d43d"
-    ]
-  },
-  {
-    "slug": "ubuntu-libsndfile-vulnerabilities-cause-dos-c95c877a",
-    "title": "Ubuntu libsndfile Vulnerabilities Cause DoS",
-    "summary": "Ubuntu 24.04, 26.04, and 26.10 LTS users face libsndfile vulnerabilities that can trigger denial of service. The flaws, CVE-2024-50613, CVE-2025-56226, and CVE-2025-52194, arise from improper sanitization, memory release, and sample-rate handling, enabling crashes or resource exhaustion. Ubuntu has issued patches; administrators should apply them promptly to avoid potential service disruption.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9220-1",
-    "publishedAt": "2026-12-08T11:40:33.000Z",
-    "cves": [
-      "CVE-2024-50613",
-      "CVE-2025-56226",
-      "CVE-2025-52194"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-libsndfile-vulnerabilities-cause-dos",
-      "article-c95c877a",
-      "c95c877a",
-      "ubuntu-libsndfile-vulnerabilities-cause-dos-7e6ca3"
-    ]
-  },
-  {
-    "slug": "ai-agents-execute-real-web-app-attacks-in-2026-b2fca5a5",
-    "title": "AI Agents Execute Real Web App Attacks in 2026",
-    "summary": "AI agents performed operational attacks on web applications in 2026, scanning for and exploiting weaknesses. The attacks leveraged open-source pentesting tools repurposed for malicious use, enabling automated exploitation and data exfiltration without human intervention in some cases. Security teams should assess exposed web app surfaces, apply patching, and employ AI-driven monitoring to detect anomalous scanning activity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-    "publishedAt": "2026-12-08T11:39:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agents-execute-real-web-app-attacks-in-2026",
-      "article-b2fca5a5",
-      "b2fca5a5",
-      "ai-agents-execute-real-web-app-attacks-in-2026-aa2fa2"
     ]
   }
 ];

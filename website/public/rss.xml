@@ -5,8 +5,116 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:46:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:46:51 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitLab releases patch for multiple CE/EE vulnerabilities</title>
+      <link>https://secubuzz.com/news/gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-2471a5a8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-2471a5a8</guid>
+      <description><![CDATA[The Canadian Centre for Cyber Security issued a security advisory for GitLab Community Edition and Enterprise Edition versions prior to 19.6.3, 19.5.10, and 19.4.12. The advisory notes that these versions contain undisclosed vulnerabilities that could allow attackers to compromise the application or gain unauthorized access. GitLab recommends upgrading to patch releases 19.6.3, 19.5.10, or 19.4.12 to remediate the vulnerabilities.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:36:21 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Linux Kernel Race Condition Enables Root Code Execution</title>
+      <link>https://secubuzz.com/news/linux-kernel-race-condition-enables-root-code-exec-f150c898</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-race-condition-enables-root-code-exec-f150c898</guid>
+      <description><![CDATA[A race condition flaw in the Linux kernel, identified as CVE-2026-52910, permits arbitrary code execution with root privileges. The vulnerability exploits a timing error in kernel memory handling, enabling attackers to elevate privileges without authentication. CISA has added the flaw to its KEV list; vendors should apply the latest kernel patch or update to mitigate the risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:28:05 GMT</pubDate>
+      <source url="https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Palo Alto PAN-OS Vulnerabilities Exploited in Wild</title>
+      <link>https://secubuzz.com/news/palo-alto-pan-os-vulnerabilities-exploited-in-wild-6c4ce499</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-pan-os-vulnerabilities-exploited-in-wild-6c4ce499</guid>
+      <description><![CDATA[Palo Alto Networks disclosed that PAN-OS and Prisma Access versions contain multiple vulnerabilities, including CVE-2026-0342, which is actively exploited in the wild. CVE-2026-0342 allows improper signature validation, while CVE-2026-0343 enables authenticated remote code execution through malformed packet handling. Administrators should apply the latest PAN-OS and Prisma Access patches or upgrade to supported releases to mitigate the vulnerabilities.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:21:45 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Important Redis Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-important-redis-security-update-c5644ba6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-redis-security-update-c5644ba6</guid>
+      <description><![CDATA[Red Hat released an Important update for Redis on RHEL 9, fixing flaws that could allow unauthorized access or denial of service. The advisory cites CVSS base scores but no CVE IDs, indicating multiple undisclosed vulnerabilities. Red Hat recommends applying the update immediately and verifying deployment to ensure all affected components are patched.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:11:56 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112713">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GTA VI Launch Fuels Surge of Fake PC Malware</title>
+      <link>https://secubuzz.com/news/gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845</guid>
+      <description><![CDATA[GTA VI’s console-only release has spurred threat actors to push counterfeit PC installers and emulators on GitHub that embed malware. These binaries masquerade as legitimate game files, enabling credential theft, ransomware, or persistence once run. Users should avoid unverified downloads, verify file hashes, and enforce application whitelisting to mitigate execution.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/gta-vi-malware">Huntress</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>BitGo Launches Managed Security for Digital Asset Code Reviews</title>
+      <link>https://secubuzz.com/news/bitgo-launches-managed-security-for-digital-asset-135dd4ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bitgo-launches-managed-security-for-digital-asset-135dd4ab</guid>
+      <description><![CDATA[BitGo launched Managed Security, providing code reviews and penetration testing for digital asset platforms to uncover and prioritize vulnerabilities. The service addresses AI-driven vulnerability discovery and quantum computing concerns, positioning BitGo as a proactive security partner. Clients can use Managed Security to assess codebases, infrastructure, and receive remediation guidance tailored to their digital asset operations.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:56:40 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender</title>
+      <link>https://secubuzz.com/news/how-soc-teams-can-go-from-phishing-alert-to-verdic-51062cda</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/how-soc-teams-can-go-from-phishing-alert-to-verdic-51062cda</guid>
+      <description><![CDATA[A link that looks like a routine document share triggers an alert in Microsoft Defender. Tier 1 needs to find out where it leads and who might have reached the page. That can mean submitting the link in a separate sandbox, then copying the findings back into Defender.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:39:57 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>NVIDIA Tegra Kernel Vulnerabilities Fixed in USN-9776-1</title>
+      <link>https://secubuzz.com/news/nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc</guid>
+      <description><![CDATA[The Linux kernel for NVIDIA Tegra devices contains multiple flaws, including CVE-2025-38734 and CVE-2026-99312, that could allow attackers to compromise the system. The vulnerabilities affect the x86 architecture and SMC socket subsystems, exploiting memory corruption and privilege escalation paths. Ubuntu Security Notices recommends applying the latest kernel update to patch the affected subsystems and mitigate potential exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:34:25 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9776-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>NVIDIA Tegra IGX Kernel Vulnerability Addressed</title>
+      <link>https://secubuzz.com/news/nvidia-tegra-igx-kernel-vulnerability-addressed-c013eec2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-tegra-igx-kernel-vulnerability-addressed-c013eec2</guid>
+      <description><![CDATA[A security flaw in the Linux kernel for NVIDIA Tegra IGX devices could enable attackers to compromise the system. The vulnerability affects the x86 architecture subsystem, potentially allowing privilege escalation through improper memory handling. Ubuntu Security Notices advises installing the latest kernel patch to correct the flaw and prevent exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:33:59 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9775-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Linux kernel vulnerabilities in Azure CVM patched</title>
+      <link>https://secubuzz.com/news/linux-kernel-vulnerabilities-in-azure-cvm-patched-7cabfdc9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-vulnerabilities-in-azure-cvm-patched-7cabfdc9</guid>
+      <description><![CDATA[Ubuntu Security Notices released a patch for Linux kernel vulnerabilities affecting Azure Cloud Virtual Machines. The flaws involve x86, InfiniBand, network, NVME, PTP, IPv4/IPv6, and SMC socket subsystems, with CVE-2024-53224, CVE-2025-38734, CVE-2025-39859, CVE-2026-53009, CVE-2026-64320, CVE-2026-99288, and CVE-2026-99312, potentially enabling remote compromise. Ubuntu recommends applying the kernel update immediately; users should install the latest kernel package to mitigate the vulnerabilities.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:33:59 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9773-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Cisco Email Gateway Flaw Enables Root Access Without Login</title>
+      <link>https://secubuzz.com/news/cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9</guid>
+      <description><![CDATA[Cisco confirmed attackers are exploiting CVE-2026-131530 in Cisco Secure Email Gateway, enabling unauthenticated root-level command execution without requiring a login. The flaw allows arbitrary code execution on the gateway’s underlying operating system, potentially compromising all inbound and outbound email traffic. Cisco recommends applying the Anti-Spam engine update immediately, verifying the patch, and monitoring for suspicious activity to mitigate exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:30:25 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>International Operation Dismantles Chaos Ransomware Infrastructure and Arrests Four</title>
+      <link>https://secubuzz.com/news/international-operation-dismantles-chaos-ransomwar-e70fb095</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/international-operation-dismantles-chaos-ransomwar-e70fb095</guid>
+      <description><![CDATA[An international law enforcement operation targeted the Chaos ransomware network in a joint action. German police dismantled the group's operational infrastructure while Ukrainian cyber police arrested four suspected network members. The coordinated disruption successfully halted the gang's extortion activities, though security teams should continue monitoring for related indicators of compromise.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:30:00 GMT</pubDate>
+      <source url="https://therecord.media/germany-ransomware-blacksuit-chaos">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>GCHQ Recruitment Target Dropped Third Year</title>
       <link>https://secubuzz.com/news/gchq-recruitment-target-dropped-third-year-94b71790</link>
@@ -69,6 +177,15 @@
       <pubDate>Thu, 10 Dec 2026 12:02:39 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:112631">Red Hat Security Advisories</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat releases kernel security update for RHEL 8.4</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-e83c48b3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-e83c48b3</guid>
+      <description><![CDATA[Red Hat issued a kernel security update for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Customers should apply the kernel update promptly to mitigate the identified security risks.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:59:43 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112703">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues OpenShift 4.15.72 Security Update</title>
@@ -251,6 +368,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:112621: Important: .NET 10.0 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112621-important-net-10-0-security-bug-f-d4bde34e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112621-important-net-10-0-security-bug-f-d4bde34e</guid>
+      <description><![CDATA[An update for .NET 10.0 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:04:10 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112621">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112622: Important: .NET 11.0 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112622-important-net-11-0-security-bug-f-3a1a7fcf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112622-important-net-11-0-security-bug-f-3a1a7fcf</guid>
+      <description><![CDATA[An update for .NET 11.0 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:03:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112622">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:112626: Important: fence-agents security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-112626-important-fence-agents-security-u-ed8deef0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112626-important-fence-agents-security-u-ed8deef0</guid>
@@ -321,141 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 08:01:11 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/">BleepingComputer</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>Cisco Exploited Secure Email Gateway Vulnerability</title>
-      <link>https://secubuzz.com/news/cisco-exploited-secure-email-gateway-vulnerability-e69d3abe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-exploited-secure-email-gateway-vulnerability-e69d3abe</guid>
-      <description><![CDATA[Cisco has identified an exploited vulnerability in its Email Gateway that allows unauthenticated remote attackers to execute code with root privileges. The flaw, tracked as CVE-2026-131530, permits full system compromise without authentication, representing a critical remote code execution risk for devices. Cisco has released a patch in its security update; administrators should apply the fix immediately and verify configuration integrity.]]></description>
-      <pubDate>Thu, 10 Dec 2026 07:40:54 GMT</pubDate>
-      <source url="https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft ASP.NET NemesIIS Vulnerability Widely Exploited</title>
-      <link>https://secubuzz.com/news/microsoft-asp-net-nemesiis-vulnerability-widely-ex-ab5bf63b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-asp-net-nemesiis-vulnerability-widely-ex-ab5bf63b</guid>
-      <description><![CDATA[Microsoft’s ASP.NET vulnerability, dubbed NemesIIS and identified as CVE-2026-142748, is now actively exploited in widespread attacks. The flaw permits unauthenticated remote code execution on unpatched web servers, enabling attackers to gain full system control without user interaction. Microsoft released security patches on Tuesday; administrators must apply the updates immediately and verify that ASP.NET services are hardened.]]></description>
-      <pubDate>Thu, 10 Dec 2026 07:35:31 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Apache HTTP/2 Flaw Fixed in 2.4.72</title>
-      <link>https://secubuzz.com/news/apache-http-2-flaw-fixed-in-2-4-72-c7200915</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apache-http-2-flaw-fixed-in-2-4-72-c7200915</guid>
-      <description><![CDATA[Apache HTTP Server's HTTP/2 module has a critical flaw that corrupts memory on servers with reverse DNS lookups. The flaw can crash child processes and, if exploited, may lead to remote code execution. Apache released 2.4.72 to patch the issue; upgrade immediately and disable reverse DNS lookups as a workaround.]]></description>
-      <pubDate>Thu, 10 Dec 2026 07:27:01 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>F5 Confirms Exploitation of BIG-IP APM RCE Vulnerability</title>
-      <link>https://secubuzz.com/news/f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-9bc3b1a9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-9bc3b1a9</guid>
-      <description><![CDATA[F5 confirmed attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager when APM and VDI profiles are enabled. The vulnerability, CVE-2026-145717, permits unauthenticated code execution without login, threatening the integrity of virtual desktop infrastructures. F5 released a patch on December 9; administrators should apply the update immediately and disable VDI profiles until the fix is deployed.]]></description>
-      <pubDate>Thu, 10 Dec 2026 07:15:37 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Top 10 IBM QRadar Alternatives for 2027</title>
-      <link>https://secubuzz.com/news/top-10-ibm-qradar-alternatives-for-2027-28c71e7b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-10-ibm-qradar-alternatives-for-2027-28c71e7b</guid>
-      <description><![CDATA[The article lists ten SIEMs as top alternatives to IBM QRadar for 2027, emphasizing cloud-native delivery and integration. It explains that large SOCs seek cloud-native architecture, better data economics, tighter ecosystem integration, stronger UEBA, or other operational benefits over QRadar. The post directs readers to the full list for feature, pricing, and deployment comparisons to aid SIEM selection.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:56:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ibm-qradar-alternatives/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Leading Open Source SIEM Tools Enhance Operational Security Control</title>
-      <link>https://secubuzz.com/news/leading-open-source-siem-tools-enhance-operational-20642eab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/leading-open-source-siem-tools-enhance-operational-20642eab</guid>
-      <description><![CDATA[Security engineering teams adopt open-source SIEM platforms to ensure full software transparency and infrastructure control over their monitoring operations. Genuinely open platforms eliminate per-seat licensing while allowing organizations to inspect source code, modify detection logic, and self-host deployments. Managed service providers, academic institutions, and public-sector organizations actively deploy these flexible tools across scalable security programs.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:53:24 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-open-source-siem-tools-for-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Overview of Top Free SIEM Tools for Organizations</title>
-      <link>https://secubuzz.com/news/overview-of-top-free-siem-tools-for-organizations-45397af9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/overview-of-top-free-siem-tools-for-organizations-45397af9</guid>
-      <description><![CDATA[Managed service providers and educational institutions are increasingly adopting open-source Security Information and Event Management software for security operations. Free SIEM platforms enable centralized log collection, event correlation, customized alerting, and regulatory compliance reporting without recurring per-gigabyte licensing fees. Security teams must allocate dedicated engineering expertise to effectively deploy, maintain, and operate these open-source log management frameworks.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:50:47 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-free-siem-tools-to-use-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top Ten Financial Services SIEM Tools 2027</title>
-      <link>https://secubuzz.com/news/top-ten-financial-services-siem-tools-2027-f2128102</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-ten-financial-services-siem-tools-2027-f2128102</guid>
-      <description><![CDATA[Cyber Security News published a list of 10 leading security information and event management tools for financial services in 2027. Financial institutions generate security-relevant data from core banking systems, trading platforms, identity providers, and fraud engines that regulators expect them to collect, correlate, retain, and act on. The article positions SIEM centrally for banks, insurers, and fintechs in 2027.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:47:39 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-siem-tools-for-financial-services-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top Ten Healthcare SIEM Tools for 2027</title>
-      <link>https://secubuzz.com/news/top-ten-healthcare-siem-tools-for-2027-50f10242</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-ten-healthcare-siem-tools-for-2027-50f10242</guid>
-      <description><![CDATA[Cyber Security News published a list of 10 leading security information and event management tools for healthcare organizations in 2027. Healthcare environments include electronic health records, clinical systems, connected medical devices, and administrative networks governed by HIPAA and under constant attack. The article positions SIEM platforms as central for collecting logs and making sense of complex healthcare security data.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:41:30 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-siem-tools-for-healthcare-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</title>
-      <link>https://secubuzz.com/news/attackers-target-ivanti-itsm-just-one-day-after-pa-d7f6632c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/attackers-target-ivanti-itsm-just-one-day-after-pa-d7f6632c</guid>
-      <description><![CDATA[Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The vulnerability is tracked as CVE-2026-145693.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:41:22 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Fortinet Exploits CVE-2026-147577 in FortiManager/Analyzer</title>
-      <link>https://secubuzz.com/news/fortinet-exploits-cve-2026-147577-in-fortimanager-b8a48f6e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-exploits-cve-2026-147577-in-fortimanager-b8a48f6e</guid>
-      <description><![CDATA[Fortinet confirmed attackers exploit CVE-2026-147577, an authentication bypass in FortiManager and FortiAnalyzer that permits remote code execution via the web administration interface. The flaw allows unauthenticated attackers to run arbitrary commands without login; Fortinet reports active exploitation against FortiManager, while FortiAnalyzer remains unconfirmed. Fortinet has issued patches for both products; administrators should apply them immediately to eliminate the RCE risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:38:49 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/fortimanager-vulnerability-exploited/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AI-Generated CUDA Kernels Still Unsafe After Tests</title>
-      <link>https://secubuzz.com/news/ai-generated-cuda-kernels-still-unsafe-after-tests-63dd5550</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-generated-cuda-kernels-still-unsafe-after-tests-63dd5550</guid>
-      <description><![CDATA[Eight AI models produced CUDA kernels for NVIDIA GPUs, and 5.9% of 2,876 accepted kernels violated memory safety by reading beyond buffer bounds, accessing unwritten memory, or allowing thread data races. These unsafe kernels could cause memory corruption or unpredictable execution in GPU workloads.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:30:25 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
-      <link>https://secubuzz.com/news/f5-warns-of-two-actively-exploited-flaws-including-f0860398</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/f5-warns-of-two-actively-exploited-flaws-including-f0860398</guid>
-      <description><![CDATA[Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:25:53 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Adaptive Vendor Reviews Address Evolving Third-Party Security Risks</title>
-      <link>https://secubuzz.com/news/adaptive-vendor-reviews-address-evolving-third-par-8a05f94b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adaptive-vendor-reviews-address-evolving-third-par-8a05f94b</guid>
-      <description><![CDATA[Static point-in-time third-party risk management programs fail to protect organizations as vendor deployment scopes and security posture change over time. Initial procurement approvals quickly drift out of date, creating unmonitored operational exposures whenever vendor permissions or integration architectures expand. Security teams must adopt a four-step continuous risk assessment strategy to update vendor profiles dynamically as usage environments evolve.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:00:05 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability</title>
-      <link>https://secubuzz.com/news/zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-4068ea3a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-4068ea3a</guid>
-      <description><![CDATA[This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140192.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
-      <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1246/">ZDI Advisories</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
