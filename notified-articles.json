@@ -8452,5 +8452,19 @@
   "https://access.redhat.com/errata/RHSA-2026:111503",
   "https://access.redhat.com/errata/RHSA-2026:111508",
   "https://access.redhat.com/errata/RHSA-2026:111474",
-  "https://access.redhat.com/errata/RHSA-2026:111504"
+  "https://access.redhat.com/errata/RHSA-2026:111504",
+  "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+  "https://access.redhat.com/errata/RHSA-2026:111465",
+  "https://security.paloaltonetworks.com/CVE-2026-0335",
+  "https://security.paloaltonetworks.com/CVE-2026-0336",
+  "https://ubuntu.com/security/notices/USN-9756-1",
+  "https://access.redhat.com/errata/RHSA-2026:111605",
+  "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_01698210247.html",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303",
+  "https://access.redhat.com/errata/RHSA-2026:111507",
+  "https://access.redhat.com/errata/RHSA-2026:111501"
 ]

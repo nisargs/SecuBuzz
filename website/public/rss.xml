@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:49:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:51:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>USN-9757-1: DCMTK vulnerabilities</title>
@@ -26,12 +26,48 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>HashiCorp Suspends Terraform Services After Breach</title>
+      <link>https://secubuzz.com/news/hashicorp-suspends-terraform-services-after-breach-1bc2e8bf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-suspends-terraform-services-after-breach-1bc2e8bf</guid>
+      <description><![CDATA[HashiCorp discovered attackers gained unauthorized access to its HCP Terraform cloud environment, prompting service suspension. The breach exposed internal Terraform configurations and potentially sensitive IaC artifacts, though no exfiltration evidence has surfaced. HashiCorp is conducting a forensic investigation, halted Terraform operations, and will issue remediation guidance once root causes are identified.]]></description>
+      <pubDate>Wed, 09 Dec 2026 23:05:10 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Luksmeta Update for Moderate Vulnerability</title>
+      <link>https://secubuzz.com/news/red-hat-releases-luksmeta-update-for-moderate-vuln-4f91023c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-luksmeta-update-for-moderate-vuln-4f91023c</guid>
+      <description><![CDATA[Red Hat issued a security update for the luksmeta component in RHEL 9.8 Extended Update Support, addressing a moderate-impact vulnerability. The flaw allows local users to gain elevated privileges through improper handling of metadata files, potentially enabling unauthorized system modifications. Red Hat recommends applying the patch immediately and reviewing system logs for anomalous activity; no workarounds are currently available.]]></description>
+      <pubDate>Wed, 09 Dec 2026 22:35:23 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111465">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Unit 42 Details Active Exploitation of NemesIIS Vulnerability</title>
       <link>https://secubuzz.com/news/unit-42-details-active-exploitation-of-nemesiis-vu-a8dce6be</link>
       <guid isPermaLink="true">https://secubuzz.com/news/unit-42-details-active-exploitation-of-nemesiis-vu-a8dce6be</guid>
       <description><![CDATA[Unit 42 reports that NemesIIS (CVE-2026-142748) is a critical unauthenticated RCE flaw in Microsoft IIS ASP.NET exploited in the wild. The vulnerability permits arbitrary code execution via crafted requests, with public PoC and confirmed active exploitation. Administrators should apply vendor patches immediately, monitor traffic for suspicious requests, and enable additional logging.]]></description>
       <pubDate>Wed, 09 Dec 2026 22:30:29 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/">Unit 42</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Idira PAM Vulnerability Exposes Improper Authorization</title>
+      <link>https://secubuzz.com/news/idira-pam-vulnerability-exposes-improper-authoriza-9fdf91fe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/idira-pam-vulnerability-exposes-improper-authoriza-9fdf91fe</guid>
+      <description><![CDATA[Idira PAM Self-Hosted Digital Vault suffers an improper authorization flaw (CVE-2026-0335) that allows authenticated users to access privileged functions beyond their intended scope. The vulnerability arises from insufficient role-based access checks during configuration changes, enabling privilege escalation within the vault management interface. Idira recommends applying the latest patch, enforcing least-privilege roles, and reviewing audit logs for unauthorized changes.]]></description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
+      <source url="https://security.paloaltonetworks.com/CVE-2026-0335">Palo Alto Networks PSIRT</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Idira PAM Exposes Sensitive Data in Logs</title>
+      <link>https://secubuzz.com/news/idira-pam-exposes-sensitive-data-in-logs-f3d037f7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/idira-pam-exposes-sensitive-data-in-logs-f3d037f7</guid>
+      <description><![CDATA[Idira PAM Self-Hosted Digital Vault contains a medium-severity flaw (CVE-2026-0336) that leaks sensitive information through deployment logs. The issue stems from unfiltered logging of authentication tokens and configuration parameters during deployment, exposing credentials to anyone with log access. Idira advises updating to the latest release, disabling verbose logging, and rotating credentials to mitigate exposure.]]></description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
+      <source url="https://security.paloaltonetworks.com/CVE-2026-0336">Palo Alto Networks PSIRT</source>
       <category>CVE</category>
     </item>
     <item>
@@ -62,6 +98,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Ubuntu libXi Denial-of-Service Vulnerability</title>
+      <link>https://secubuzz.com/news/ubuntu-libxi-denial-of-service-vulnerability-5e35cde9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-libxi-denial-of-service-vulnerability-5e35cde9</guid>
+      <description><![CDATA[A remote denial-of-service flaw in libXi lets attackers crash applications by sending malformed X server replies. The bug, CVE-2026-93541, mismanages reply data, causing a crash without authentication or code execution. Ubuntu patched the issue in 18.04, 20.04, 22.04, 24.04, 26.04, and 26.10; users should update to mitigate the vulnerability across all affected releases.]]></description>
+      <pubDate>Wed, 09 Dec 2026 21:41:00 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9756-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Supreme Court Extends 1988 Act to Online Video</title>
       <link>https://secubuzz.com/news/supreme-court-extends-1988-act-to-online-video-13c21cf0</link>
       <guid isPermaLink="true">https://secubuzz.com/news/supreme-court-extends-1988-act-to-online-video-13c21cf0</guid>
@@ -71,6 +116,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Releases Libreswan Update for RHEL 9</title>
+      <link>https://secubuzz.com/news/red-hat-releases-libreswan-update-for-rhel-9-3750f09b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-libreswan-update-for-rhel-9-3750f09b</guid>
+      <description><![CDATA[Red Hat released a moderate-impact update for libreswan on RHEL 9, fixing several security bugs and adding enhancements. The advisory notes that each vulnerability has a CVSS base score, with links to the corresponding CVE entries for detailed severity. Red Hat recommends applying the update promptly to preserve secure IPsec operations and prevent exploitation of the identified flaws.]]></description>
+      <pubDate>Wed, 09 Dec 2026 21:20:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111605">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Fortra Confirms Cobalt Strike Disruption Was a Cyberattack</title>
       <link>https://secubuzz.com/news/fortra-confirms-cobalt-strike-disruption-was-a-cyb-503f169a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fortra-confirms-cobalt-strike-disruption-was-a-cyb-503f169a</guid>
@@ -78,6 +132,15 @@
       <pubDate>Wed, 09 Dec 2026 21:14:07 GMT</pubDate>
       <source url="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack">Dark Reading</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>ChromeOS Update Addresses CacheStorage Vulnerability</title>
+      <link>https://secubuzz.com/news/chromeos-update-addresses-cachestorage-vulnerabili-9b062d9f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-update-addresses-cachestorage-vulnerabili-9b062d9f</guid>
+      <description><![CDATA[Google released ChromeOS OS 16868.39.0 and browser 158.0.8127.135, fixing a high-severity CacheStorage flaw identified as CVE-2026-148024. The vulnerability allows attackers to read or modify cached data without proper isolation, potentially exposing sensitive information or enabling code execution. Users should upgrade to the latest stable channel to apply the patch and mitigate the risk of data leakage or exploitation.]]></description>
+      <pubDate>Wed, 09 Dec 2026 21:05:20 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_01698210247.html">Google Chrome Releases</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Latitude.sh Breach Enables Customer Server Hacks</title>
@@ -377,84 +440,21 @@
       <category>General</category>
     </item>
     <item>
-      <title>Dolos AI Attack Conceals Malicious Code in Images</title>
-      <link>https://secubuzz.com/news/dolos-ai-attack-conceals-malicious-code-in-images-843c9d82</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dolos-ai-attack-conceals-malicious-code-in-images-843c9d82</guid>
-      <description><![CDATA[The Dolos threat uses steganography to embed malicious instructions within image files, targeting AI agents. This obfuscated prompt-injection vector can bypass conventional input validation, enabling attackers to alter AI behavior without detection. Defenders should implement image sanitization, monitor for anomalous model outputs, and enforce strict input-validation policies to mitigate the risk.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:58:35 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images">Dark Reading</source>
+      <title>RHSA-2026:111501: Important: gegl security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111501-important-gegl-security-update-b138ddcf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111501-important-gegl-security-update-b138ddcf</guid>
+      <description><![CDATA[An update for gegl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Wed, 09 Dec 2026 17:01:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111501">Red Hat Security Advisories</source>
       <category>General</category>
     </item>
     <item>
-      <title>RHSA-2026:111504: Important: iperf3 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111504-important-iperf3-security-update-eabdbe4f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111504-important-iperf3-security-update-eabdbe4f</guid>
-      <description><![CDATA[An update for iperf3 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:52:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111504">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111474: Moderate: luksmeta security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111474-moderate-luksmeta-security-update-a2008c43</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111474-moderate-luksmeta-security-update-a2008c43</guid>
-      <description><![CDATA[An update for luksmeta is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:51:16 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111474">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111473: Moderate: luksmeta security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111473-moderate-luksmeta-security-update-8291929f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111473-moderate-luksmeta-security-update-8291929f</guid>
-      <description><![CDATA[An update for luksmeta is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:49:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111473">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chrome Update Addresses Six Critical Vulnerabilities</title>
-      <link>https://secubuzz.com/news/chrome-update-addresses-six-critical-vulnerabiliti-a117c0bc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-update-addresses-six-critical-vulnerabiliti-a117c0bc</guid>
-      <description><![CDATA[Google released a December 8 Chrome update that incorporates 273 security fixes, including six flaws rated as critical. The critical issues, though not publicly exploited at the time, could have enabled remote code execution or privilege escalation if left unpatched. Users are advised to install the latest Chrome version immediately to mitigate potential risks.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:33:04 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111468: Important: openssl security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111468-important-openssl-security-bug-fi-f37fd5fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111468-important-openssl-security-bug-fi-f37fd5fb</guid>
-      <description><![CDATA[An update for openssl is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:25:15 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111468">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Old glibc Flaws Enable Privilege Escalation, Code Execution</title>
-      <link>https://secubuzz.com/news/old-glibc-flaws-enable-privilege-escalation-code-e-328acc80</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/old-glibc-flaws-enable-privilege-escalation-code-e-328acc80</guid>
-      <description><![CDATA[Four long-standing glibc vulnerabilities, including CVE-2026-136270, allow local attackers to gain elevated privileges or execute code with application permissions on Linux systems. The flaws stem from improper handling of legacy glibc functions, enabling attackers to bypass security checks in affected applications. Linux distributions have released patches; administrators should update glibc to the latest version and audit systems for legacy usage.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:19:47 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111387: Important: gstreamer1-plugins-base security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111387-important-gstreamer1-plugins-base-bcc90143</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111387-important-gstreamer1-plugins-base-bcc90143</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:16:50 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111387">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111322: Important: libimobiledevice security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111322-important-libimobiledevice-securi-81f93901</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111322-important-libimobiledevice-securi-81f93901</guid>
-      <description><![CDATA[An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:13:48 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111322">Red Hat Security Advisories</source>
+      <title>RHSA-2026:111507: Important: gegl04 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111507-important-gegl04-security-update-bfef2403</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111507-important-gegl04-security-update-bfef2403</guid>
+      <description><![CDATA[An update for gegl04 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:59:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111507">Red Hat Security Advisories</source>
       <category>General</category>
     </item>
   </channel>

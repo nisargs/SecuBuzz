@@ -70,6 +70,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "hashicorp-suspends-terraform-services-after-breach-1bc2e8bf",
+    "title": "HashiCorp Suspends Terraform Services After Breach",
+    "summary": "HashiCorp discovered attackers gained unauthorized access to its HCP Terraform cloud environment, prompting service suspension. The breach exposed internal Terraform configurations and potentially sensitive IaC artifacts, though no exfiltration evidence has surfaced. HashiCorp is conducting a forensic investigation, halted Terraform operations, and will issue remediation guidance once root causes are identified.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "publishedAt": "2026-12-09T23:05:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hashicorp-suspends-terraform-services-after-breach",
+      "article-1bc2e8bf",
+      "1bc2e8bf",
+      "hashicorp-suspends-terraform-services-after-breach-6432c8"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-luksmeta-update-for-moderate-vuln-4f91023c",
+    "title": "Red Hat Releases Luksmeta Update for Moderate Vulnerability",
+    "summary": "Red Hat issued a security update for the luksmeta component in RHEL 9.8 Extended Update Support, addressing a moderate-impact vulnerability. The flaw allows local users to gain elevated privileges through improper handling of metadata files, potentially enabling unauthorized system modifications. Red Hat recommends applying the patch immediately and reviewing system logs for anomalous activity; no workarounds are currently available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111465",
+    "publishedAt": "2026-12-09T22:35:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-luksmeta-update-for-moderate-vuln",
+      "article-4f91023c",
+      "4f91023c",
+      "red-hat-releases-luksmeta-update-for-moderate-vuln-2eef09",
+      "red-hat-releases-luksmeta-update-for-moderate-vulnerability"
+    ]
+  },
+  {
     "slug": "unit-42-details-active-exploitation-of-nemesiis-vu-a8dce6be",
     "title": "Unit 42 Details Active Exploitation of NemesIIS Vulnerability",
     "summary": "Unit 42 reports that NemesIIS (CVE-2026-142748) is a critical unauthenticated RCE flaw in Microsoft IIS ASP.NET exploited in the wild. The vulnerability permits arbitrary code execution via crafted requests, with public PoC and confirmed active exploitation. Administrators should apply vendor patches immediately, monitor traffic for suspicious requests, and enable additional logging.",
@@ -88,6 +125,47 @@ export const news: NewsBrief[] = [
       "a8dce6be",
       "unit-42-details-active-exploitation-of-nemesiis-vu-7b914b",
       "unit-42-details-active-exploitation-of-nemesiis-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "idira-pam-vulnerability-exposes-improper-authoriza-9fdf91fe",
+    "title": "Idira PAM Vulnerability Exposes Improper Authorization",
+    "summary": "Idira PAM Self-Hosted Digital Vault suffers an improper authorization flaw (CVE-2026-0335) that allows authenticated users to access privileged functions beyond their intended scope. The vulnerability arises from insufficient role-based access checks during configuration changes, enabling privilege escalation within the vault management interface. Idira recommends applying the latest patch, enforcing least-privilege roles, and reviewing audit logs for unauthorized changes.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0335",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0335"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "idira-pam-vulnerability-exposes-improper-authoriza",
+      "article-9fdf91fe",
+      "9fdf91fe",
+      "idira-pam-vulnerability-exposes-improper-authoriza-7ae305",
+      "idira-pam-vulnerability-exposes-improper-authorization"
+    ]
+  },
+  {
+    "slug": "idira-pam-exposes-sensitive-data-in-logs-f3d037f7",
+    "title": "Idira PAM Exposes Sensitive Data in Logs",
+    "summary": "Idira PAM Self-Hosted Digital Vault contains a medium-severity flaw (CVE-2026-0336) that leaks sensitive information through deployment logs. The issue stems from unfiltered logging of authentication tokens and configuration parameters during deployment, exposing credentials to anyone with log access. Idira advises updating to the latest release, disabling verbose logging, and rotating credentials to mitigate exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0336",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0336"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "idira-pam-exposes-sensitive-data-in-logs",
+      "article-f3d037f7",
+      "f3d037f7",
+      "idira-pam-exposes-sensitive-data-in-logs-7ae305"
     ]
   },
   {
@@ -154,6 +232,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-libxi-denial-of-service-vulnerability-5e35cde9",
+    "title": "Ubuntu libXi Denial-of-Service Vulnerability",
+    "summary": "A remote denial-of-service flaw in libXi lets attackers crash applications by sending malformed X server replies. The bug, CVE-2026-93541, mismanages reply data, causing a crash without authentication or code execution. Ubuntu patched the issue in 18.04, 20.04, 22.04, 24.04, 26.04, and 26.10; users should update to mitigate the vulnerability across all affected releases.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9756-1",
+    "publishedAt": "2026-12-09T21:41:00.000Z",
+    "cves": [
+      "CVE-2026-93541"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-libxi-denial-of-service-vulnerability",
+      "article-5e35cde9",
+      "5e35cde9",
+      "ubuntu-libxi-denial-of-service-vulnerability-7e24ba"
+    ]
+  },
+  {
     "slug": "supreme-court-extends-1988-act-to-online-video-13c21cf0",
     "title": "Supreme Court Extends 1988 Act to Online Video",
     "summary": "The Supreme Court ruled that the 1988 Video Privacy Protection Act applies to online video consumers. The decision extends the Act’s privacy protections to digital platforms, potentially affecting targeted advertising and data broker practices. Industry stakeholders should review compliance requirements and update privacy policies to align with the expanded legal scope.",
@@ -169,6 +267,24 @@ export const news: NewsBrief[] = [
       "article-13c21cf0",
       "13c21cf0",
       "supreme-court-extends-1988-act-to-online-video-baa78e"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-libreswan-update-for-rhel-9-3750f09b",
+    "title": "Red Hat Releases Libreswan Update for RHEL 9",
+    "summary": "Red Hat released a moderate-impact update for libreswan on RHEL 9, fixing several security bugs and adding enhancements. The advisory notes that each vulnerability has a CVSS base score, with links to the corresponding CVE entries for detailed severity. Red Hat recommends applying the update promptly to preserve secure IPsec operations and prevent exploitation of the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111605",
+    "publishedAt": "2026-12-09T21:20:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-libreswan-update-for-rhel-9",
+      "article-3750f09b",
+      "3750f09b",
+      "red-hat-releases-libreswan-update-for-rhel-9-2eef10"
     ]
   },
   {
@@ -188,6 +304,27 @@ export const news: NewsBrief[] = [
       "503f169a",
       "fortra-confirms-cobalt-strike-disruption-was-a-cyb-3f76a8",
       "fortra-confirms-cobalt-strike-disruption-was-a-cyberattack"
+    ]
+  },
+  {
+    "slug": "chromeos-update-addresses-cachestorage-vulnerabili-9b062d9f",
+    "title": "ChromeOS Update Addresses CacheStorage Vulnerability",
+    "summary": "Google released ChromeOS OS 16868.39.0 and browser 158.0.8127.135, fixing a high-severity CacheStorage flaw identified as CVE-2026-148024. The vulnerability allows attackers to read or modify cached data without proper isolation, potentially exposing sensitive information or enabling code execution. Users should upgrade to the latest stable channel to apply the patch and mitigate the risk of data leakage or exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_01698210247.html",
+    "publishedAt": "2026-12-09T21:05:20.207Z",
+    "cves": [
+      "CVE-2026-148024"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "chromeos-update-addresses-cachestorage-vulnerabili",
+      "article-9b062d9f",
+      "9b062d9f",
+      "chromeos-update-addresses-cachestorage-vulnerabili-484469",
+      "chromeos-update-addresses-cachestorage-vulnerability"
     ]
   },
   {
@@ -834,6 +971,42 @@ export const news: NewsBrief[] = [
       "article-55f5922c",
       "55f5922c",
       "12-years-of-the-github-security-bug-bounty-program-77d24f"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111501-important-gegl-security-update-b138ddcf",
+    "title": "RHSA-2026:111501: Important: gegl security update",
+    "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111501",
+    "publishedAt": "2026-12-09T17:01:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111501-important-gegl-security-update",
+      "article-b138ddcf",
+      "b138ddcf",
+      "rhsa-2026-111501-important-gegl-security-update-2eef0c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111507-important-gegl04-security-update-bfef2403",
+    "title": "RHSA-2026:111507: Important: gegl04 security update",
+    "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111507",
+    "publishedAt": "2026-12-09T16:59:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111507-important-gegl04-security-update",
+      "article-bfef2403",
+      "bfef2403",
+      "rhsa-2026-111507-important-gegl04-security-update-2eef0c"
     ]
   },
   {
@@ -2942,6 +3115,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortimanager-oftp-authentication-flaw-1e491384",
+    "title": "FortiManager OFTP Authentication Flaw",
+    "summary": "FortiManager and FortiAnalyzer have a CWE-287 authentication flaw that lets unauthenticated attackers access the OFTP port with crafted requests. With a CVSS v3 score of 8.3, the flaw allows attackers to authenticate without credentials, potentially gaining full device control. Fortinet advises applying the latest firmware or disabling OFTP to mitigate the risk until a patch is released.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortimanager-oftp-authentication-flaw",
+      "article-1e491384",
+      "1e491384",
+      "fortimanager-oftp-authentication-flaw-3bcda5"
+    ]
+  },
+  {
+    "slug": "fortisiem-agent-templates-allow-authenticated-para-79fa09ed",
+    "title": "FortiSIEM Agent Templates Allow Authenticated Parameter Injection",
+    "summary": "Improper input validation in FortiSIEM Windows Agent templates allows authenticated attackers to submit invalid parameters through proxied requests. The flaw, identified as CWE-20, has a CVSSv3 score of 2.2, indicating low exploitation risk and limited impact. Fortinet has issued a patch; security teams should apply the latest FortiSIEM update and enforce strict input validation controls.",
+    "category": "Vulnerability",
+    "severity": "LOW",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortisiem-agent-templates-allow-authenticated-para",
+      "article-79fa09ed",
+      "79fa09ed",
+      "fortisiem-agent-templates-allow-authenticated-para-3bcda5",
+      "fortisiem-agent-templates-allow-authenticated-parameter-inje"
+    ]
+  },
+  {
     "slug": "fortimanager-admin-interface-bypass-exploited-9e85ba76",
     "title": "FortiManager Admin Interface Bypass Exploited",
     "summary": "An authentication bypass flaw in FortiManager and FortiAnalyzer administrative interfaces allows unauthenticated attackers to send crafted HTTP/HTTPS requests and execute arbitrary code. The flaw, rated CVSS 9.6, was exploited, with attackers uploading a file to /tmp/a_auth_keys.bak and using IPs 166.88.100.226, 13.193.195.208, 96.126.191.254, 107.149.105.246. Fortinet has issued a patch; administrators should update firmware immediately and monitor logs for unauthorized file creation.",
@@ -3130,6 +3340,27 @@ export const news: NewsBrief[] = [
       "article-add267cb",
       "add267cb",
       "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "crowdstrike-alerts-to-global-exploitation-of-cve-2-5225914c",
+    "title": "CrowdStrike Alerts to Global Exploitation of CVE-2026-142748",
+    "summary": "CrowdStrike reports widespread opportunistic exploitation of CVE-2026-142748, a vulnerability in NemesIIS, affecting numerous servers worldwide. The flaw permits authenticated attackers to execute arbitrary code via malformed requests, and public proof-of-concept exploits have been observed in the wild, indicating active exploitation. CrowdStrike urges affected organizations to apply the vendor’s patch, enable defensive controls, and monitor logs for suspicious activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "crowdstrike-alerts-to-global-exploitation-of-cve-2",
+      "article-5225914c",
+      "5225914c",
+      "crowdstrike-alerts-to-global-exploitation-of-cve-2-3e90b1",
+      "crowdstrike-alerts-to-global-exploitation-of-cve-2026-142748"
     ]
   },
   {
@@ -5101,6 +5332,48 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-snapin-cve-2026-134162-enables-local-info-bbbb5a99",
+    "title": "Windows Snapin CVE-2026-134162 Enables Local Info Disclosure",
+    "summary": "CVE-2026-134162 in the Windows IP Routing Management Snapin allows an authorized attacker to disclose sensitive information locally. The flaw arises from improper access control checks, enabling local users to read privileged configuration data without authentication. Microsoft has released a patch; administrators should update the Snapin and enforce least-privilege access controls.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-134162"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-snapin-cve-2026-134162-enables-local-info",
+      "article-bbbb5a99",
+      "bbbb5a99",
+      "windows-snapin-cve-2026-134162-enables-local-info-1fcec5",
+      "windows-snapin-cve-2026-134162-enables-local-info-disclosure"
+    ]
+  },
+  {
+    "slug": "windows-upnp-cve-2026-135303-enables-local-privile-958d89aa",
+    "title": "Windows UPnP CVE-2026-135303 Enables Local Privilege Escalation",
+    "summary": "CVE-2026-135303 in Windows Universal Plug and Play (UPnP) Device Host permits a local attacker to elevate privileges via a use-after-free condition. The flaw occurs when the device host frees memory prematurely, allowing attackers to execute arbitrary code with SYSTEM privileges after authentication. Microsoft has issued a patch; users should install the update and disable UPnP if not required.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135303"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-upnp-cve-2026-135303-enables-local-privile",
+      "article-958d89aa",
+      "958d89aa",
+      "windows-upnp-cve-2026-135303-enables-local-privile-1fce4a",
+      "windows-upnp-cve-2026-135303-enables-local-privilege-escalat"
     ]
   },
   {
@@ -9489,305 +9762,6 @@ export const news: NewsBrief[] = [
       "d139a76d",
       "dell-secure-connect-gateway-vulnerabilities-adviso-699b87",
       "dell-secure-connect-gateway-vulnerabilities-advisory"
-    ]
-  },
-  {
-    "slug": "usn-9663-1-mongodb-php-driver-vulnerabilities-a8f234c8",
-    "title": "USN-9663-1: MongoDB PHP driver vulnerabilities",
-    "summary": "It was discovered that the MongoDB PHP driver did not limit the nesting depth when encoding and decoding BSON documents. An attacker could possibly use this issue to cause the MongoDB PHP driver to crash, resulting in a denial of service, or cause encoded documents to omit fields. (CVE-2026-106436) In addition, this update fixes the MongoDB extension failing to load on Ubuntu 22.04 LTS.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9663-1",
-    "publishedAt": "2026-12-07T16:35:07.000Z",
-    "cves": [
-      "CVE-2026-106436",
-      "CVE-2026-6811",
-      "CVE-2026-112368",
-      "CVE-2026-84968",
-      "CVE-2026-106432"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9663-1-mongodb-php-driver-vulnerabilities",
-      "article-a8f234c8",
-      "a8f234c8",
-      "usn-9663-1-mongodb-php-driver-vulnerabilities-7e3269"
-    ]
-  },
-  {
-    "slug": "ubuntu-reports-upx-heap-overflow-vulnerability-c653d44e",
-    "title": "Ubuntu Reports UPX Heap Overflow Vulnerability",
-    "summary": "Ubuntu Security Notice USN-9707-1 reports a heap-based buffer overflow in UPX due to incorrect handling of TMT executables. An attacker could craft a file to trigger the overflow, potentially crashing UPX and causing denial of service, though no exploitation has been observed. Users should update to the patched UPX release and avoid untrusted packed files until fixed.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9707-1",
-    "publishedAt": "2026-12-07T16:25:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-reports-upx-heap-overflow-vulnerability",
-      "article-c653d44e",
-      "c653d44e",
-      "ubuntu-reports-upx-heap-overflow-vulnerability-7e26fc"
-    ]
-  },
-  {
-    "slug": "ubuntu-discloses-undertow-cves-enabling-request-sm-deece341",
-    "title": "Ubuntu Discloses Undertow CVEs Enabling Request Smuggling",
-    "summary": "Ubuntu Security Notice USN-9706-1 discloses three Undertow CVEs that enable HTTP request smuggling when used behind certain proxy servers. CVE-2026-28367, CVE-2026-28368, and CVE-2026-28369 arise from improper header parsing, leading to potential request manipulation and denial of service, though no active exploitation has been reported. Ubuntu recommends upgrading to the patched Undertow version and reviewing proxy configurations to mitigate smuggling risks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9706-1",
-    "publishedAt": "2026-12-07T16:24:56.000Z",
-    "cves": [
-      "CVE-2026-28367",
-      "CVE-2026-28368",
-      "CVE-2026-28369"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-discloses-undertow-cves-enabling-request-sm",
-      "article-deece341",
-      "deece341",
-      "ubuntu-discloses-undertow-cves-enabling-request-sm-7e2700",
-      "ubuntu-discloses-undertow-cves-enabling-request-smuggling"
-    ]
-  },
-  {
-    "slug": "unhcr-data-breach-exposes-660-000-personal-records-b3554132",
-    "title": "UNHCR Data Breach Exposes 660,000 Personal Records",
-    "summary": "UNHCR disclosed a data breach affecting 660,000 refugees, exposing names, emails, employment, and health information. The breach, details not specified, compromised personal data that could enable identity theft or targeted phishing, impacting vulnerable populations. UNHCR has notified affected individuals and is implementing enhanced security controls; organizations should monitor for related credential misuse.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-    "publishedAt": "2026-12-07T16:22:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "unhcr-data-breach-exposes-660-000-personal-records",
-      "article-b3554132",
-      "b3554132",
-      "unhcr-data-breach-exposes-660-000-personal-records-92a32d"
-    ]
-  },
-  {
-    "slug": "nuget-introduces-staged-publishing-for-package-rel-911fb3bc",
-    "title": "NuGet Introduces Staged Publishing for Package Releases",
-    "summary": "NuGet has added staged publishing to its package distribution system, targeting .NET developers and CI/CD pipelines. The new controls enforce incremental release approvals and automated security scans, reducing malicious or vulnerable packages reaching production. Developers should adopt the staged publishing workflow and configure pipelines to enforce the new checks; NuGet will update the CLI and registry soon.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/nuget-staged-publishing",
-    "publishedAt": "2026-12-07T16:17:48.144Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nuget-introduces-staged-publishing-for-package-rel",
-      "article-911fb3bc",
-      "911fb3bc",
-      "nuget-introduces-staged-publishing-for-package-rel-3a2be8",
-      "nuget-introduces-staged-publishing-for-package-releases"
-    ]
-  },
-  {
-    "slug": "rhel-7-els-releases-important-krb5-security-update-816930ed",
-    "title": "RHEL 7 ELS Releases Important krb5 Security Update",
-    "summary": "Red Hat issued an important krb5 security update for RHEL 7 Extended Lifecycle Support. The update addresses a krb5 vulnerability that could allow authentication bypass or privilege escalation, with CVSS indicating high severity. Apply the RHSA-2026:109501 update promptly, verify Kerberos authentication integrity, and monitor for anomalous authentication attempts to maintain secure access.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109501",
-    "publishedAt": "2026-12-07T15:39:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel-7-els-releases-important-krb5-security-update",
-      "article-816930ed",
-      "816930ed",
-      "rhel-7-els-releases-important-krb5-security-update-2ee497"
-    ]
-  },
-  {
-    "slug": "nexcol-export-system-breach-exposes-125-000-files-996a361a",
-    "title": "Nexcol Export System Breach Exposes 125,000 Files",
-    "summary": "A cyberattack on Canada’s Nexcol export system exposed 125,000 files and affected about 4,600 entities. The breach likely involved credential compromise or unauthorized access, though the exploitation vector was not disclosed, raising concerns over sensitive military export data. Security teams should audit access controls, enforce MFA, and monitor for anomalous activity on Nexcol and related systems.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Check Point Research",
-    "sourceUrl": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/",
-    "publishedAt": "2026-12-07T15:08:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nexcol-export-system-breach-exposes-125-000-files",
-      "article-996a361a",
-      "996a361a",
-      "nexcol-export-system-breach-exposes-125-000-files-3c1779"
-    ]
-  },
-  {
-    "slug": "gta-vi-drives-infostealer-and-remote-access-malwar-679bbe07",
-    "title": "GTA VI Drives Infostealer and Remote Access Malware Distribution",
-    "summary": "Cybercriminals use the hype around GTA VI to lure victims into installing infostealers and remote access malware. The malware harvests payment information, steals corporate credentials, and establishes persistent remote control over compromised gaming PCs. Security teams should enforce strict download policies, monitor for credential theft, and isolate affected systems to prevent lateral movement.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-    "publishedAt": "2026-12-07T15:00:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gta-vi-drives-infostealer-and-remote-access-malwar",
-      "article-679bbe07",
-      "679bbe07",
-      "gta-vi-drives-infostealer-and-remote-access-malwar-28e8a5",
-      "gta-vi-drives-infostealer-and-remote-access-malware-distribu"
-    ]
-  },
-  {
-    "slug": "doordash-breach-exposes-274-million-email-addresse-fcf12c88",
-    "title": "DoorDash Breach Exposes 274 Million Email Addresses",
-    "summary": "DoorDash suffered a data breach that exposed about 274 million email addresses, confirmed by Have I Been Pwned and reported by multiple outlets. The breach likely involved credential harvesting or phishing, potentially enabling credential stuffing attacks, though no active exploitation has been confirmed. Security teams should verify account integrity, enforce multi-factor authentication, and monitor for suspicious activity to mitigate compromise.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-    "publishedAt": "2026-12-07T14:51:42.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "SecurityWeek",
-        "sourceUrl": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
-      }
-    ],
-    "aliases": [
-      "doordash-breach-exposes-274-million-email-addresse",
-      "article-fcf12c88",
-      "fcf12c88",
-      "doordash-breach-exposes-274-million-email-addresse-6ed491",
-      "doordash-breach-exposes-274-million-email-addresses"
-    ]
-  },
-  {
-    "slug": "hashicorp-release-keys-stolen-via-compromised-bot-92e53827",
-    "title": "HashiCorp Release Keys Stolen via Compromised Bot Accounts",
-    "summary": "HashiCorp suffered a GitHub breach where attackers compromised two automation bot accounts, harvesting credentials from 12 repositories, including Vault and Terraform providers. The stolen credentials likely included release-signing keys, enabling attackers to sign and distribute malicious updates that could bypass signature verification. HashiCorp must revoke bot tokens, rotate signing keys, and audit repository access controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
-    "publishedAt": "2026-12-07T14:41:58.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
-      }
-    ],
-    "aliases": [
-      "hashicorp-release-keys-stolen-via-compromised-bot",
-      "article-92e53827",
-      "92e53827",
-      "hashicorp-release-keys-stolen-via-compromised-bot-33b350",
-      "hashicorp-release-keys-stolen-via-compromised-bot-accounts"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-cve-2026-145693-enables-remote-4fb64931",
-    "title": "Microsoft Exchange CVE-2026-145693 Enables Remote Code Execution",
-    "summary": "Microsoft Exchange Server was compromised by the CVE-2026-145693 vulnerability, allowing attackers to execute arbitrary code on affected systems. The flaw permits unauthenticated remote code execution via crafted HTTP requests, granting full system control and potential session hijacking. CISA has mandated federal agencies to apply Microsoft’s patch immediately, with a Thursday deadline to close the vulnerability.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
-    "publishedAt": "2026-12-07T14:40:49.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [
-      {
-        "source": "CERT-EU Security Advisories",
-        "sourceUrl": "https://cert.europa.eu/publications/security-advisories/2026-023/"
-      },
-      {
-        "source": "Dark Reading",
-        "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
-      },
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
-      },
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
-      }
-    ],
-    "aliases": [
-      "microsoft-exchange-cve-2026-145693-enables-remote",
-      "article-4fb64931",
-      "4fb64931",
-      "microsoft-exchange-cve-2026-145693-enables-remote-47e9ec",
-      "microsoft-exchange-cve-2026-145693-enables-remote-code-execu"
-    ]
-  },
-  {
-    "slug": "opal-zero-introduces-ai-agent-kill-switch-48bbac2c",
-    "title": "Opal Zero Introduces AI Agent Kill Switch",
-    "summary": "Opal Security launched Runtime Agent Steering in Opal Zero, adding a kill switch that evaluates AI agent calls before execution. The feature links agents to owners and governs access on a just-in-time basis, allowing organizations to block, redirect, or approve tool calls. Security teams should integrate the new steering module to enforce real-time AI governance and reduce unintended agent activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
-    "publishedAt": "2026-12-07T14:37:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "opal-zero-introduces-ai-agent-kill-switch",
-      "article-48bbac2c",
-      "48bbac2c",
-      "opal-zero-introduces-ai-agent-kill-switch-dd1335"
-    ]
-  },
-  {
-    "slug": "greece-s-tax-portal-offline-during-cyberattack-pro-b4a763c3",
-    "title": "Greece’s Tax Portal Offline During Cyberattack Probe",
-    "summary": "Greece’s online tax portal myAADE was taken offline for nearly three hours amid a cyberattack investigation. Investigators found no evidence of personal data leakage, indicating the attack likely targeted system availability rather than data exfiltration. Authorities recommend monitoring for further disruptions and implementing robust incident response protocols to mitigate future outages.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/greece-tax-portal-myaade-disruption",
-    "publishedAt": "2026-12-07T14:32:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "greece-s-tax-portal-offline-during-cyberattack-pro",
-      "article-b4a763c3",
-      "b4a763c3",
-      "greece-s-tax-portal-offline-during-cyberattack-pro-7a5ab0",
-      "greece-s-tax-portal-offline-during-cyberattack-probe"
-    ]
-  },
-  {
-    "slug": "reddit-accepts-19m-fine-for-child-safety-violation-88cd85dd",
-    "title": "Reddit Accepts £19M Fine for Child Safety Violations",
-    "summary": "Reddit agreed to abandon its appeal and accept a nearly $19 million fine imposed by the U.K. data protection regulator for alleged child safety violations. The penalty follows findings that Reddit failed to implement adequate safeguards against child exploitation content and user harm. The settlement underscores the importance of robust child protection policies and compliance with international data protection standards.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/reddit-online-safety-uk-fine",
-    "publishedAt": "2026-12-07T14:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "reddit-accepts-19m-fine-for-child-safety-violation",
-      "article-88cd85dd",
-      "88cd85dd",
-      "reddit-accepts-19m-fine-for-child-safety-violation-6c4f72",
-      "reddit-accepts-19m-fine-for-child-safety-violations"
     ]
   }
 ];
