@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:46:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:47:01 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat gdm Update Addresses Security Bugs</title>
+      <link>https://secubuzz.com/news/red-hat-gdm-update-addresses-security-bugs-770b03ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-gdm-update-addresses-security-bugs-770b03ad</guid>
+      <description><![CDATA[Red Hat released an Important gdm update for RHEL 9, addressing security bugs and adding enhancements. The advisory lists multiple CVEs with CVSS scores in the 7-8 range, indicating high-severity vulnerabilities that could allow local privilege escalation or denial of service. Administrators should apply the update immediately to patch the gdm component and mitigate the identified risks.]]></description>
+      <pubDate>Thu, 10 Dec 2026 17:29:12 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112866">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Threat hunting with Wazuh: Finding threats that evade detection</title>
+      <link>https://secubuzz.com/news/threat-hunting-with-wazuh-finding-threats-that-eva-16d53341</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/threat-hunting-with-wazuh-finding-threats-that-eva-16d53341</guid>
+      <description><![CDATA[Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques.]]></description>
+      <pubDate>Thu, 10 Dec 2026 17:28:06 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Satellite 6.19 Receives Important Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-satellite-6-19-receives-important-security-4f3a787e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-satellite-6-19-receives-important-security-4f3a787e</guid>
+      <description><![CDATA[Red Hat issued an Important security update for Satellite 6.19, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores in the 7-8 range, potentially enabling local privilege escalation or denial of service within the Satellite management platform. System administrators should install the update promptly to secure the Satellite environment.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:48:32 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112937">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Emperador Ransomware Spreads to Sister Company</title>
+      <link>https://secubuzz.com/news/emperador-ransomware-spreads-to-sister-company-34d807b5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/emperador-ransomware-spreads-to-sister-company-34d807b5</guid>
+      <description><![CDATA[The Imperialis threat group leveraged credentials stolen from an initial intrusion to launch an Emperador ransomware attack against a sister company. The coordinated operation demonstrates credential reuse across corporate entities, potentially enabling lateral movement and data exfiltration before encryption. Security teams should enforce strict credential hygiene, monitor for lateral activity, and apply the Emperador ransomware mitigations released by vendors.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:33:02 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another">Dark Reading</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Linux TCP/IP Bugs Enable Local Privilege Escalation</title>
+      <link>https://secubuzz.com/news/linux-tcp-ip-bugs-enable-local-privilege-escalatio-98b277ee</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-tcp-ip-bugs-enable-local-privilege-escalatio-98b277ee</guid>
+      <description><![CDATA[Two Linux kernel TCP/IP flaws allow local users to gain root on unpatched systems without requiring a user namespace. The bugs arise from improper handling of network packet processing, enabling privilege escalation without a user namespace; exploits are publicly available. Kernel maintainers have merged fixes into mainline; administrators should update to the latest kernel to mitigate.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:23:21 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat Image-Builder Update Addresses Security Flaws</title>
       <link>https://secubuzz.com/news/red-hat-image-builder-update-addresses-security-fl-f647af98</link>
@@ -14,6 +59,24 @@
       <description><![CDATA[Red Hat Enterprise Linux 9 image-builder contains security flaws that could allow attackers to compromise build environments. The vulnerabilities, detailed in the advisory, affect the image-builder component and could enable unauthorized code execution or privilege escalation, though no active exploitation has been reported. Red Hat released an Important update; administrators should apply the patch promptly to secure image creation processes.]]></description>
       <pubDate>Thu, 10 Dec 2026 15:55:55 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:112760">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>SentinelLABS Forecasts 2027 Agentic Intrusion Threats</title>
+      <link>https://secubuzz.com/news/sentinellabs-forecasts-2027-agentic-intrusion-thre-bf55d509</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sentinellabs-forecasts-2027-agentic-intrusion-thre-bf55d509</guid>
+      <description><![CDATA[SentinelLABS published predictions for cybersecurity in 2027 covering agentic intrusions, hijacked AI agents, contested attribution, and stalled recoveries. The forecast addresses trust and resilience challenges as autonomous agents expand attack surfaces and complicate incident response attribution processes. Security teams should review the SentinelLABS analysis to assess exposure from agentic threats and recovery planning gaps.]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:37:56 GMT</pubDate>
+      <source url="https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/">SentinelOne</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Atlassian Vulnerabilities Impact Multiple Products</title>
+      <link>https://secubuzz.com/news/atlassian-vulnerabilities-impact-multiple-products-bb9ef07a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/atlassian-vulnerabilities-impact-multiple-products-bb9ef07a</guid>
+      <description><![CDATA[Atlassian disclosed multiple vulnerabilities affecting Bamboo, Bitbucket, Confluence, Crowd, Fisheye/Crucible, Jira, and Jira Service Management across various versions. The flaws allow unauthenticated attackers to execute arbitrary code or elevate privileges, though no public exploit is confirmed; affected releases precede specified version thresholds. Administrators should upgrade to the latest patched releases or apply vendor-supplied workarounds as soon as available.]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:35:23 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -33,6 +96,15 @@
       <pubDate>Thu, 10 Dec 2026 15:27:55 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs">Malwarebytes Labs</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Citrix Exposes NetScaler Console via CVE-2026-141122/123</title>
+      <link>https://secubuzz.com/news/citrix-exposes-netscaler-console-via-cve-2026-1411-ba62abd4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citrix-exposes-netscaler-console-via-cve-2026-1411-ba62abd4</guid>
+      <description><![CDATA[Citrix issued a security advisory for NetScaler Console, ADC, and Gateway, citing CVE-2026-141122 and CVE-2026-141123 affecting versions before 14.1-73.64 and 13.1-64.43. The flaws allow unauthenticated remote code execution through crafted configuration files, giving attackers full system control. Citrix advises applying the latest patches or upgrading to supported releases and reviewing the bulletins for mitigations.]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:16:55 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>MopMonk AI Releases Offensive Security LLM</title>
@@ -62,10 +134,10 @@
       <category>Breach</category>
     </item>
     <item>
-      <title>Fortinet, F5 and Palo Alto Networks confirm attacks on their products</title>
-      <link>https://secubuzz.com/news/fortinet-f5-and-palo-alto-networks-confirm-attacks-486ade4c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-f5-and-palo-alto-networks-confirm-attacks-486ade4c</guid>
-      <description><![CDATA[NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo Alto are trying to exploit an improper signature validation in PAN-OS.]]></description>
+      <title>Fortinet FortiManager Authentication Bypass Exploited (CVE-2026-147577)</title>
+      <link>https://secubuzz.com/news/fortinet-fortimanager-authentication-bypass-exploi-bac9607f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-fortimanager-authentication-bypass-exploi-bac9607f</guid>
+      <description><![CDATA[Fortinet’s FortiManager and FortiAnalyzer devices were targeted by attackers exploiting a critical authentication bypass flaw (CVE-2026-147577). The vulnerability allows unauthenticated remote users to bypass login controls, granting full administrative access and enabling arbitrary code execution across the network. Fortinet released an urgent patch and urged administrators to update firmware immediately, enforce network segmentation, and monitor for suspicious activity.]]></description>
       <pubDate>Thu, 10 Dec 2026 14:50:46 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</source>
       <category>CVE</category>
@@ -104,6 +176,15 @@
       <description><![CDATA[Ubuntu Linux kernel vulnerabilities were discovered, affecting Bluetooth, network, VHOST, Xen, filesystem, IPv4/IPv6, SCTP subsystems. The flaws, including CVE-2026-64564, allow attackers to potentially compromise the system via privilege escalation or denial of service, though no active exploitation has been reported. Ubuntu released USN-9779-1 patching all affected subsystems; administrators should apply the update promptly to mitigate potential exploitation.]]></description>
       <pubDate>Thu, 10 Dec 2026 14:43:37 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9779-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Linux Kernel Patch Addresses Multiple Vulnerabilities</title>
+      <link>https://secubuzz.com/news/linux-kernel-patch-addresses-multiple-vulnerabilit-4c249787</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-patch-addresses-multiple-vulnerabilit-4c249787</guid>
+      <description><![CDATA[Ubuntu Security Notices lists five kernel CVEs-CVE-2026-74469, CVE-2026-74580, CVE-2026-80844, CVE-2026-81000, CVE-2026-99288-affecting network drivers, Virtio Host, IPv4/IPv6, and SCTP subsystems. The vulnerabilities allow attackers to potentially gain elevated privileges or disrupt network services, though no active exploitation has been reported. Ubuntu recommends applying the kernel update immediately and verifying system integrity to prevent potential privilege escalation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:43:29 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9778-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
     <item>
@@ -188,6 +269,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Cloudflare Blocks Risky Cloud API Calls Pre-Deployment</title>
+      <link>https://secubuzz.com/news/cloudflare-blocks-risky-cloud-api-calls-pre-deploy-a6707d0b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-blocks-risky-cloud-api-calls-pre-deploy-a6707d0b</guid>
+      <description><![CDATA[Cloudflare introduced Cloud Workload Security to block risky AWS, Google Cloud, and Cloudflare API calls before cloud changes take effect. Most existing tools detect misconfigurations only after deployment, leaving live configurations exposed to policy violations and operational security risks during provisioning. Teams should integrate the pre-deployment policy check into cloud workflows to prevent misconfigurations before activation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/introducing-cloud-workload-security/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Huntress Launches Deepfake Awareness Training Generator</title>
+      <link>https://secubuzz.com/news/huntress-launches-deepfake-awareness-training-gene-7632d9b3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/huntress-launches-deepfake-awareness-training-gene-7632d9b3</guid>
+      <description><![CDATA[Huntress introduced deepfake awareness training through its Managed SAT Deepfake Episode Generator for employee impersonation recognition practice. The capability lets employees safely practice spotting deepfake impersonation attempts in a controlled training environment without exposure to live attacker campaigns. Organizations should deploy the generator within Managed SAT programs to build employee detection skills against synthetic impersonation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/deepfake-awareness-training-episode-generator">Huntress</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>GTA VI Launch Fuels Surge of Fake PC Malware</title>
       <link>https://secubuzz.com/news/gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845</link>
       <guid isPermaLink="true">https://secubuzz.com/news/gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845</guid>
@@ -224,12 +323,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>ITRS Adds Conversational Investigation to Agentic SRE</title>
+      <link>https://secubuzz.com/news/itrs-adds-conversational-investigation-to-agentic-d9e496ab</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/itrs-adds-conversational-investigation-to-agentic-d9e496ab</guid>
+      <description><![CDATA[ITRS expanded Agentic SRE with Insights, enabling teams to question live telemetry in plain language through conversational incident investigation. ITRS also released an MCP server integrating Agentic SRE into AI tools, building on Root Cause Analysis and Product Support introduced in March 2026. Both Insights and the MCP server are available in beta for evaluation by operations teams.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:39:08 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>NVIDIA Tegra Kernel Vulnerabilities Fixed in USN-9776-1</title>
       <link>https://secubuzz.com/news/nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc</link>
       <guid isPermaLink="true">https://secubuzz.com/news/nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc</guid>
       <description><![CDATA[The Linux kernel for NVIDIA Tegra devices contains multiple flaws, including CVE-2025-38734 and CVE-2026-99312, that could allow attackers to compromise the system. The vulnerabilities affect the x86 architecture and SMC socket subsystems, exploiting memory corruption and privilege escalation paths. Ubuntu Security Notices recommends applying the latest kernel update to patch the affected subsystems and mitigate potential exploitation.]]></description>
       <pubDate>Thu, 10 Dec 2026 13:34:25 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9776-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Kernel Update Fixes NVIDIA-Related Vulnerabilities</title>
+      <link>https://secubuzz.com/news/kernel-update-fixes-nvidia-related-vulnerabilities-9c59a532</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-fixes-nvidia-related-vulnerabilities-9c59a532</guid>
+      <description><![CDATA[Ubuntu Security Notices reports four kernel CVEs-CVE-2024-53224, CVE-2025-38734, CVE-2025-39859, CVE-2026-99312-impacting x86 architecture, InfiniBand drivers, PTP clock, and SMC sockets. These flaws could allow attackers to gain elevated privileges or disrupt kernel operations, yet no confirmed exploitation has been observed. Users should install the updated kernel promptly and monitor for any anomalous kernel behavior to mitigate risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:33:59 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9774-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
     <item>
@@ -287,6 +404,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Nestle Breach Exposes Employee and Consumer Data</title>
+      <link>https://secubuzz.com/news/nestle-breach-exposes-employee-and-consumer-data-c669ad76</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestle-breach-exposes-employee-and-consumer-data-c669ad76</guid>
+      <description><![CDATA[Nestle announced that attackers accessed employee and consumer data, prompting notifications to affected individuals and authorities. The breach involved unauthorized exploitation of internal systems, though the specific vulnerability or vector remains undisclosed, potentially compromising personal information and corporate records. Nestle is conducting a full investigation, enhancing security controls, and advising affected parties to monitor for identity misuse.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:25:16 GMT</pubDate>
+      <source url="https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>LawfulRAT Mac Malware Hijacks Accounts, Redirects Crypto</title>
+      <link>https://secubuzz.com/news/lawfulrat-mac-malware-hijacks-accounts-redirects-c-02b7723c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lawfulrat-mac-malware-hijacks-accounts-redirects-c-02b7723c</guid>
+      <description><![CDATA[A new Mac malware, LawfulRAT, masquerades as a TradingView installer and targets macOS users by hijacking signed-in accounts. The RAT exploits legitimate application trust to gain persistent access, enabling attackers to redirect cryptocurrency payments without user awareness. Users should verify installer authenticity, update macOS to the latest security patches, and monitor for unauthorized wallet activity.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:00:54 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it">Malwarebytes Labs</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>NemesIIS Exploits Target IIS, Steal Persistent Keys</title>
       <link>https://secubuzz.com/news/nemesiis-exploits-target-iis-steal-persistent-keys-9a257875</link>
       <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploits-target-iis-steal-persistent-keys-9a257875</guid>
@@ -320,141 +455,6 @@
       <description><![CDATA[The Turntag malware, the tenth known industrial control system threat, infected over 2,000 PLCs across multiple sectors in a recent campaign. The strain exploits firmware update mechanisms and remote command interfaces to gain persistence and exfiltrate configuration data, potentially disrupting critical processes. Operators should isolate affected devices, apply vendor firmware patches, and monitor for anomalous command traffic.]]></description>
       <pubDate>Thu, 10 Dec 2026 12:14:25 GMT</pubDate>
       <source url="https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Character.ai Plans to Sell Chat Transcripts</title>
-      <link>https://secubuzz.com/news/character-ai-plans-to-sell-chat-transcripts-b4b13166</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/character-ai-plans-to-sell-chat-transcripts-b4b13166</guid>
-      <description><![CDATA[Character.ai, now in bankruptcy proceedings, intends to sell millions of chat transcripts, prompting a coalition of state attorneys general to file a lawsuit to block the sale. The proposed transaction raises privacy concerns over personal data, though no breach or vulnerability has been reported. Legal action is underway, and the sale remains contested pending court rulings.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:03:43 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112638: Important: json-glib security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112638-important-json-glib-security-upda-a9b26d66</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112638-important-json-glib-security-upda-a9b26d66</guid>
-      <description><![CDATA[An update for json-glib is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:03:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112638">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112631: Moderate: gstreamer1-plugins-bad-free security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-eadc64cb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-eadc64cb</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:02:39 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112631">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112649: Important: python-botocore update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112649-important-python-botocore-update-e8512527</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112649-important-python-botocore-update-e8512527</guid>
-      <description><![CDATA[An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:02:24 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112649">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Sunhillo Sureline Vulnerabilities Enable Unauthenticated RCE</title>
-      <link>https://secubuzz.com/news/sunhillo-sureline-vulnerabilities-enable-unauthent-c7256cdf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sunhillo-sureline-vulnerabilities-enable-unauthent-c7256cdf</guid>
-      <description><![CDATA[Sunhillo Sureline devices are affected by CVE-2026-105819, enabling unauthenticated access and arbitrary command execution. The flaw uses hard-coded credentials, path traversal, OS command injection, cookie bypass, and command injection, with a CVSS 9.8 score, allowing data exfiltration and compromise of critical transportation systems. CISA urges immediate patching of affected firmware and disabling default credentials to mitigate exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>ASP.NET Code Injection Vulnerability Enables Unauthenticated RCE</title>
-      <link>https://secubuzz.com/news/asp-net-code-injection-vulnerability-enables-unaut-3de5abc9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/asp-net-code-injection-vulnerability-enables-unaut-3de5abc9</guid>
-      <description><![CDATA[Microsoft ASP.NET on IIS is vulnerable to CVE-2026-142748, a code-injection flaw enabling unauthenticated remote code execution via crafted HTTP requests. The flaw, dubbed ‘NemesIIS’, allows attackers to steal data, disrupt services, and compromise .NET Framework 3.5-4.8.1 without credentials. Microsoft has issued patches; organizations should update .NET Framework immediately and verify affected installations per CISA guidance.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching">CISA</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat releases kernel security update for RHEL 8.4</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-e83c48b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-security-update-for-rhel-8-e83c48b3</guid>
-      <description><![CDATA[Red Hat issued a kernel security update for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Customers should apply the kernel update promptly to mitigate the identified security risks.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:59:43 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112703">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues OpenShift 4.15.72 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-openshift-4-15-72-security-update-d338428b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-openshift-4-15-72-security-update-d338428b</guid>
-      <description><![CDATA[Red Hat released OpenShift Container Platform 4.15.72, fixing bugs and adding enhancements, including a security update for version 4.15. The update addresses multiple vulnerabilities, each with a CVSS base score listed via CVE links, and is rated Important by Red Hat Product Security. Apply the 4.15.72 packages and images to secure the platform against the identified flaws.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:44:55 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106665">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues OpenShift 4.13.74 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-openshift-4-13-74-security-update-ff38ae1f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-openshift-4-13-74-security-update-ff38ae1f</guid>
-      <description><![CDATA[Red Hat released OpenShift Container Platform 4.13.74, correcting bugs and adding enhancements, including a security update for version 4.13. The update mitigates multiple vulnerabilities, each with a CVSS base score available via CVE links, and is rated Important by Red Hat Product Security. Deploy the 4.13.74 packages and images to protect the platform from the identified flaws.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:44:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106683">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106666: Critical: OpenShift Container Platform 4.15.72 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106666-critical-openshift-container-plat-6464826e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106666-critical-openshift-container-plat-6464826e</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.15.72 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.15. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:35:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106666">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:106684: Important: OpenShift Container Platform 4.13.74 bug fix and security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-106684-important-openshift-container-pla-eebf65b1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106684-important-openshift-container-pla-eebf65b1</guid>
-      <description><![CDATA[Red Hat OpenShift Container Platform release 4.13.74 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.13. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:35:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:106684">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fortinet Issues FortiManager Exploit Warning</title>
-      <link>https://secubuzz.com/news/fortinet-issues-fortimanager-exploit-warning-8730c8d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-issues-fortimanager-exploit-warning-8730c8d2</guid>
-      <description><![CDATA[Fortinet warns that FortiManager suffers a critical improper authentication flaw, tracked as CVE-2026-147577, exploitable via crafted HTTP or HTTPS requests. The vulnerability allows attackers to bypass authentication controls, potentially granting unauthorized access to the management interface and sensitive configuration data. Fortinet recommends applying the latest FortiManager firmware update or patch to eliminate the flaw and enforce strict authentication measures.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:32:54 GMT</pubDate>
-      <source url="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112651: Important: gstreamer1 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112651-important-gstreamer1-security-upd-9337f3d1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112651-important-gstreamer1-security-upd-9337f3d1</guid>
-      <description><![CDATA[An update for gstreamer1 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:32:19 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112651">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chinese Diabetes Monitors Vulnerable to Fatal Overdoses</title>
-      <link>https://secubuzz.com/news/chinese-diabetes-monitors-vulnerable-to-fatal-over-56844245</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chinese-diabetes-monitors-vulnerable-to-fatal-over-56844245</guid>
-      <description><![CDATA[Certain Chinese IoT diabetes monitors lack timely patches, exposing patients to hacking that could trigger fatal insulin overdoses. The flaw permits remote manipulation of insulin delivery settings, potentially causing lethal overdoses, though no CVE has been assigned. Users should apply firmware updates when released, and vendors must expedite patches while security teams monitor for exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:20:00 GMT</pubDate>
-      <source url="https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses">Dark Reading</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Agentic AI Risk Concerns Drive Shift Toward Human Control</title>
-      <link>https://secubuzz.com/news/agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f</guid>
-      <description><![CDATA[Security experts predict that organizations deploying agentic artificial intelligence will shift focus back toward human governance by 2027. Unrestricted AI autonomy lacking adequate operational safeguards introduces severe risk vectors that outweigh projected enterprise productivity gains. Security teams must implement human oversight mechanisms and risk management frameworks to safeguard autonomous agentic AI systems.]]></description>
-      <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/">SecurityWeek</source>
       <category>General</category>
     </item>
   </channel>

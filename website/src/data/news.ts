@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-gdm-update-addresses-security-bugs-770b03ad",
+    "title": "Red Hat gdm Update Addresses Security Bugs",
+    "summary": "Red Hat released an Important gdm update for RHEL 9, addressing security bugs and adding enhancements. The advisory lists multiple CVEs with CVSS scores in the 7-8 range, indicating high-severity vulnerabilities that could allow local privilege escalation or denial of service. Administrators should apply the update immediately to patch the gdm component and mitigate the identified risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112866",
+    "publishedAt": "2026-12-10T17:29:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-gdm-update-addresses-security-bugs",
+      "article-770b03ad",
+      "770b03ad",
+      "red-hat-gdm-update-addresses-security-bugs-2eef8c"
+    ]
+  },
+  {
+    "slug": "threat-hunting-with-wazuh-finding-threats-that-eva-16d53341",
+    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+    "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+    "publishedAt": "2026-12-10T17:28:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "threat-hunting-with-wazuh-finding-threats-that-eva",
+      "article-16d53341",
+      "16d53341",
+      "threat-hunting-with-wazuh-finding-threats-that-eva-539d42",
+      "threat-hunting-with-wazuh-finding-threats-that-evade-detecti"
+    ]
+  },
+  {
+    "slug": "red-hat-satellite-6-19-receives-important-security-4f3a787e",
+    "title": "Red Hat Satellite 6.19 Receives Important Security Update",
+    "summary": "Red Hat issued an Important security update for Satellite 6.19, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores in the 7-8 range, potentially enabling local privilege escalation or denial of service within the Satellite management platform. System administrators should install the update promptly to secure the Satellite environment.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112937",
+    "publishedAt": "2026-12-10T16:48:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-satellite-6-19-receives-important-security",
+      "article-4f3a787e",
+      "4f3a787e",
+      "red-hat-satellite-6-19-receives-important-security-2eef90",
+      "red-hat-satellite-6-19-receives-important-security-update"
+    ]
+  },
+  {
+    "slug": "emperador-ransomware-spreads-to-sister-company-34d807b5",
+    "title": "Emperador Ransomware Spreads to Sister Company",
+    "summary": "The Imperialis threat group leveraged credentials stolen from an initial intrusion to launch an Emperador ransomware attack against a sister company. The coordinated operation demonstrates credential reuse across corporate entities, potentially enabling lateral movement and data exfiltration before encryption. Security teams should enforce strict credential hygiene, monitor for lateral activity, and apply the Emperador ransomware mitigations released by vendors.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+    "publishedAt": "2026-12-10T16:33:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "emperador-ransomware-spreads-to-sister-company",
+      "article-34d807b5",
+      "34d807b5",
+      "emperador-ransomware-spreads-to-sister-company-1f9753"
+    ]
+  },
+  {
+    "slug": "linux-tcp-ip-bugs-enable-local-privilege-escalatio-98b277ee",
+    "title": "Linux TCP/IP Bugs Enable Local Privilege Escalation",
+    "summary": "Two Linux kernel TCP/IP flaws allow local users to gain root on unpatched systems without requiring a user namespace. The bugs arise from improper handling of network packet processing, enabling privilege escalation without a user namespace; exploits are publicly available. Kernel maintainers have merged fixes into mainline; administrators should update to the latest kernel to mitigate.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+    "publishedAt": "2026-12-10T16:23:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "linux-tcp-ip-bugs-enable-local-privilege-escalatio",
+      "article-98b277ee",
+      "98b277ee",
+      "linux-tcp-ip-bugs-enable-local-privilege-escalatio-14c169",
+      "linux-tcp-ip-bugs-enable-local-privilege-escalation"
+    ]
+  },
+  {
     "slug": "red-hat-image-builder-update-addresses-security-fl-f647af98",
     "title": "Red Hat Image-Builder Update Addresses Security Flaws",
     "summary": "Red Hat Enterprise Linux 9 image-builder contains security flaws that could allow attackers to compromise build environments. The vulnerabilities, detailed in the advisory, affect the image-builder component and could enable unauthorized code execution or privilege escalation, though no active exploitation has been reported. Red Hat released an Important update; administrators should apply the patch promptly to secure image creation processes.",
@@ -27,6 +120,43 @@ export const news: NewsBrief[] = [
       "f647af98",
       "red-hat-image-builder-update-addresses-security-fl-2eef89",
       "red-hat-image-builder-update-addresses-security-flaws"
+    ]
+  },
+  {
+    "slug": "sentinellabs-forecasts-2027-agentic-intrusion-thre-bf55d509",
+    "title": "SentinelLABS Forecasts 2027 Agentic Intrusion Threats",
+    "summary": "SentinelLABS published predictions for cybersecurity in 2027 covering agentic intrusions, hijacked AI agents, contested attribution, and stalled recoveries. The forecast addresses trust and resilience challenges as autonomous agents expand attack surfaces and complicate incident response attribution processes. Security teams should review the SentinelLABS analysis to assess exposure from agentic threats and recovery planning gaps.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/",
+    "publishedAt": "2026-12-10T15:37:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sentinellabs-forecasts-2027-agentic-intrusion-thre",
+      "article-bf55d509",
+      "bf55d509",
+      "sentinellabs-forecasts-2027-agentic-intrusion-thre-2d2f2d",
+      "sentinellabs-forecasts-2027-agentic-intrusion-threats"
+    ]
+  },
+  {
+    "slug": "atlassian-vulnerabilities-impact-multiple-products-bb9ef07a",
+    "title": "Atlassian Vulnerabilities Impact Multiple Products",
+    "summary": "Atlassian disclosed multiple vulnerabilities affecting Bamboo, Bitbucket, Confluence, Crowd, Fisheye/Crucible, Jira, and Jira Service Management across various versions. The flaws allow unauthenticated attackers to execute arbitrary code or elevate privileges, though no public exploit is confirmed; affected releases precede specified version thresholds. Administrators should upgrade to the latest patched releases or apply vendor-supplied workarounds as soon as available.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
+    "publishedAt": "2026-12-10T15:35:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "atlassian-vulnerabilities-impact-multiple-products",
+      "article-bb9ef07a",
+      "bb9ef07a",
+      "atlassian-vulnerabilities-impact-multiple-products-6e486f"
     ]
   },
   {
@@ -66,6 +196,28 @@ export const news: NewsBrief[] = [
       "article-c78e2788",
       "c78e2788",
       "lattice-deploys-deno-based-rat-to-windows-pcs-284019"
+    ]
+  },
+  {
+    "slug": "citrix-exposes-netscaler-console-via-cve-2026-1411-ba62abd4",
+    "title": "Citrix Exposes NetScaler Console via CVE-2026-141122/123",
+    "summary": "Citrix issued a security advisory for NetScaler Console, ADC, and Gateway, citing CVE-2026-141122 and CVE-2026-141123 affecting versions before 14.1-73.64 and 13.1-64.43. The flaws allow unauthenticated remote code execution through crafted configuration files, giving attackers full system control. Citrix advises applying the latest patches or upgrading to supported releases and reviewing the bulletins for mitigations.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
+    "publishedAt": "2026-12-10T15:16:55.000Z",
+    "cves": [
+      "CVE-2026-141122",
+      "CVE-2026-141123"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-exposes-netscaler-console-via-cve-2026-1411",
+      "article-ba62abd4",
+      "ba62abd4",
+      "citrix-exposes-netscaler-console-via-cve-2026-1411-32a704",
+      "citrix-exposes-netscaler-console-via-cve-2026-141122-123"
     ]
   },
   {
@@ -124,24 +276,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "fortinet-f5-and-palo-alto-networks-confirm-attacks-486ade4c",
-    "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
-    "summary": "NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo Alto are trying to exploit an improper signature validation in PAN-OS.",
+    "slug": "fortinet-fortimanager-authentication-bypass-exploi-bac9607f",
+    "title": "Fortinet FortiManager Authentication Bypass Exploited (CVE-2026-147577)",
+    "summary": "Fortinet’s FortiManager and FortiAnalyzer devices were targeted by attackers exploiting a critical authentication bypass flaw (CVE-2026-147577). The vulnerability allows unauthenticated remote users to bypass login controls, granting full administrative access and enabling arbitrary code execution across the network. Fortinet released an urgent patch and urged administrators to update firmware immediately, enforce network segmentation, and monitor for suspicious activity.",
     "category": "CVE",
-    "severity": "MEDIUM",
+    "severity": "CRITICAL",
     "source": "Help Net Security",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
     "publishedAt": "2026-12-10T14:50:46.000Z",
     "cves": [
       "CVE-2026-147577"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+      }
+    ],
     "aliases": [
-      "fortinet-f5-and-palo-alto-networks-confirm-attacks",
-      "article-486ade4c",
-      "486ade4c",
-      "fortinet-f5-and-palo-alto-networks-confirm-attacks-192eea",
-      "fortinet-f5-and-palo-alto-networks-confirm-attacks-on-their-"
+      "fortinet-fortimanager-authentication-bypass-exploi",
+      "article-bac9607f",
+      "bac9607f",
+      "fortinet-fortimanager-authentication-bypass-exploi-192eea",
+      "fortinet-fortimanager-authentication-bypass-exploited-cve-20"
     ]
   },
   {
@@ -225,6 +382,31 @@ export const news: NewsBrief[] = [
       "article-fe3406a6",
       "fe3406a6",
       "ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-7e23c6"
+    ]
+  },
+  {
+    "slug": "linux-kernel-patch-addresses-multiple-vulnerabilit-4c249787",
+    "title": "Linux Kernel Patch Addresses Multiple Vulnerabilities",
+    "summary": "Ubuntu Security Notices lists five kernel CVEs-CVE-2026-74469, CVE-2026-74580, CVE-2026-80844, CVE-2026-81000, CVE-2026-99288-affecting network drivers, Virtio Host, IPv4/IPv6, and SCTP subsystems. The vulnerabilities allow attackers to potentially gain elevated privileges or disrupt network services, though no active exploitation has been reported. Ubuntu recommends applying the kernel update immediately and verifying system integrity to prevent potential privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9778-1",
+    "publishedAt": "2026-12-10T14:43:29.000Z",
+    "cves": [
+      "CVE-2026-74469",
+      "CVE-2026-74580",
+      "CVE-2026-80844",
+      "CVE-2026-81000",
+      "CVE-2026-99288"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "linux-kernel-patch-addresses-multiple-vulnerabilit",
+      "article-4c249787",
+      "4c249787",
+      "linux-kernel-patch-addresses-multiple-vulnerabilit-7e23ca",
+      "linux-kernel-patch-addresses-multiple-vulnerabilities"
     ]
   },
   {
@@ -402,6 +584,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cloudflare-blocks-risky-cloud-api-calls-pre-deploy-a6707d0b",
+    "title": "Cloudflare Blocks Risky Cloud API Calls Pre-Deployment",
+    "summary": "Cloudflare introduced Cloud Workload Security to block risky AWS, Google Cloud, and Cloudflare API calls before cloud changes take effect. Most existing tools detect misconfigurations only after deployment, leaving live configurations exposed to policy violations and operational security risks during provisioning. Teams should integrate the pre-deployment policy check into cloud workflows to prevent misconfigurations before activation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-blocks-risky-cloud-api-calls-pre-deploy",
+      "article-a6707d0b",
+      "a6707d0b",
+      "cloudflare-blocks-risky-cloud-api-calls-pre-deploy-37ec84",
+      "cloudflare-blocks-risky-cloud-api-calls-pre-deployment"
+    ]
+  },
+  {
+    "slug": "huntress-launches-deepfake-awareness-training-gene-7632d9b3",
+    "title": "Huntress Launches Deepfake Awareness Training Generator",
+    "summary": "Huntress introduced deepfake awareness training through its Managed SAT Deepfake Episode Generator for employee impersonation recognition practice. The capability lets employees safely practice spotting deepfake impersonation attempts in a controlled training environment without exposure to live attacker campaigns. Organizations should deploy the generator within Managed SAT programs to build employee detection skills against synthetic impersonation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/deepfake-awareness-training-episode-generator",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "huntress-launches-deepfake-awareness-training-gene",
+      "article-7632d9b3",
+      "7632d9b3",
+      "huntress-launches-deepfake-awareness-training-gene-a324d9",
+      "huntress-launches-deepfake-awareness-training-generator"
+    ]
+  },
+  {
     "slug": "gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845",
     "title": "GTA VI Launch Fuels Surge of Fake PC Malware",
     "summary": "GTA VI’s console-only release has spurred threat actors to push counterfeit PC installers and emulators on GitHub that embed malware. These binaries masquerade as legitimate game files, enabling credential theft, ransomware, or persistence once run. Users should avoid unverified downloads, verify file hashes, and enforce application whitelisting to mitigate execution.",
@@ -476,6 +696,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "itrs-adds-conversational-investigation-to-agentic-d9e496ab",
+    "title": "ITRS Adds Conversational Investigation to Agentic SRE",
+    "summary": "ITRS expanded Agentic SRE with Insights, enabling teams to question live telemetry in plain language through conversational incident investigation. ITRS also released an MCP server integrating Agentic SRE into AI tools, building on Root Cause Analysis and Product Support introduced in March 2026. Both Insights and the MCP server are available in beta for evaluation by operations teams.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
+    "publishedAt": "2026-12-10T13:39:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "itrs-adds-conversational-investigation-to-agentic",
+      "article-d9e496ab",
+      "d9e496ab",
+      "itrs-adds-conversational-investigation-to-agentic-4029df",
+      "itrs-adds-conversational-investigation-to-agentic-sre"
+    ]
+  },
+  {
     "slug": "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc",
     "title": "NVIDIA Tegra Kernel Vulnerabilities Fixed in USN-9776-1",
     "summary": "The Linux kernel for NVIDIA Tegra devices contains multiple flaws, including CVE-2025-38734 and CVE-2026-99312, that could allow attackers to compromise the system. The vulnerabilities affect the x86 architecture and SMC socket subsystems, exploiting memory corruption and privilege escalation paths. Ubuntu Security Notices recommends applying the latest kernel update to patch the affected subsystems and mitigate potential exploitation.",
@@ -495,6 +734,29 @@ export const news: NewsBrief[] = [
       "d268ddfc",
       "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-7e23d2",
       "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9776-1"
+    ]
+  },
+  {
+    "slug": "kernel-update-fixes-nvidia-related-vulnerabilities-9c59a532",
+    "title": "Kernel Update Fixes NVIDIA-Related Vulnerabilities",
+    "summary": "Ubuntu Security Notices reports four kernel CVEs-CVE-2024-53224, CVE-2025-38734, CVE-2025-39859, CVE-2026-99312-impacting x86 architecture, InfiniBand drivers, PTP clock, and SMC sockets. These flaws could allow attackers to gain elevated privileges or disrupt kernel operations, yet no confirmed exploitation has been observed. Users should install the updated kernel promptly and monitor for any anomalous kernel behavior to mitigate risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9774-1",
+    "publishedAt": "2026-12-10T13:33:59.000Z",
+    "cves": [
+      "CVE-2024-53224",
+      "CVE-2025-38734",
+      "CVE-2025-39859",
+      "CVE-2026-99312"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "kernel-update-fixes-nvidia-related-vulnerabilities",
+      "article-9c59a532",
+      "9c59a532",
+      "kernel-update-fixes-nvidia-related-vulnerabilities-7e23d9"
     ]
   },
   {
@@ -616,6 +878,43 @@ export const news: NewsBrief[] = [
       "article-94b71790",
       "94b71790",
       "gchq-recruitment-target-dropped-third-year-20b4a8"
+    ]
+  },
+  {
+    "slug": "nestle-breach-exposes-employee-and-consumer-data-c669ad76",
+    "title": "Nestle Breach Exposes Employee and Consumer Data",
+    "summary": "Nestle announced that attackers accessed employee and consumer data, prompting notifications to affected individuals and authorities. The breach involved unauthorized exploitation of internal systems, though the specific vulnerability or vector remains undisclosed, potentially compromising personal information and corporate records. Nestle is conducting a full investigation, enhancing security controls, and advising affected parties to monitor for identity misuse.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+    "publishedAt": "2026-12-10T13:25:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestle-breach-exposes-employee-and-consumer-data",
+      "article-c669ad76",
+      "c669ad76",
+      "nestle-breach-exposes-employee-and-consumer-data-c19391"
+    ]
+  },
+  {
+    "slug": "lawfulrat-mac-malware-hijacks-accounts-redirects-c-02b7723c",
+    "title": "LawfulRAT Mac Malware Hijacks Accounts, Redirects Crypto",
+    "summary": "A new Mac malware, LawfulRAT, masquerades as a TradingView installer and targets macOS users by hijacking signed-in accounts. The RAT exploits legitimate application trust to gain persistent access, enabling attackers to redirect cryptocurrency payments without user awareness. Users should verify installer authenticity, update macOS to the latest security patches, and monitor for unauthorized wallet activity.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it",
+    "publishedAt": "2026-12-10T13:00:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lawfulrat-mac-malware-hijacks-accounts-redirects-c",
+      "article-02b7723c",
+      "02b7723c",
+      "lawfulrat-mac-malware-hijacks-accounts-redirects-c-182921",
+      "lawfulrat-mac-malware-hijacks-accounts-redirects-crypto"
     ]
   },
   {
@@ -765,6 +1064,29 @@ export const news: NewsBrief[] = [
       "article-e8512527",
       "e8512527",
       "rhsa-2026-112649-important-python-botocore-update-2eef85"
+    ]
+  },
+  {
+    "slug": "sungrow-logger1000a-4d0478f6",
+    "title": "Sungrow Logger1000A",
+    "summary": "The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 . Expand All + CVE-2026-125935 In Sungrow Logger1000A, an attacker with access to affected management interfaces may be able to authenticate using publicly known credentials and gain unauthorized access to the device.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-125935",
+      "CVE-2026-125936",
+      "CVE-2026-125937",
+      "CVE-2026-125938"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sungrow-logger1000a",
+      "article-4d0478f6",
+      "4d0478f6",
+      "sungrow-logger1000a-41915b"
     ]
   },
   {
@@ -939,6 +1261,25 @@ export const news: NewsBrief[] = [
       "9337f3d1",
       "rhsa-2026-112651-important-gstreamer1-security-upd-2eef85",
       "rhsa-2026-112651-important-gstreamer1-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112618-important-net-11-0-security-bug-f-dbf2c8d3",
+    "title": "RHSA-2026:112618: Important: .NET 11.0 security, bug fix, and enhancement update",
+    "summary": "An update for .NET 11.0 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112618",
+    "publishedAt": "2026-12-10T11:30:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112618-important-net-11-0-security-bug-f",
+      "article-dbf2c8d3",
+      "dbf2c8d3",
+      "rhsa-2026-112618-important-net-11-0-security-bug-f-2eef84",
+      "rhsa-2026-112618-important-net-11-0-security-bug-fix-and-enh"
     ]
   },
   {
@@ -1761,6 +2102,27 @@ export const news: NewsBrief[] = [
       "8a05f94b",
       "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
       "adaptive-vendor-reviews-address-evolving-third-party-securit"
+    ]
+  },
+  {
+    "slug": "e2fsprogs-heap-overflow-enables-remote-code-execut-49817a05",
+    "title": "e2fsprogs Heap Overflow Enables Remote Code Execution",
+    "summary": "ZDI reports a heap-based buffer overflow in e2fsprogs tune2fs, identified as CVE-2026-149743, that permits remote code execution when a malicious file is opened. The vulnerability requires user interaction, with a CVSS score of 7.8, and could allow attackers to gain root privileges on affected systems. A patch is available; administrators should update e2fsprogs and enforce least privilege to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1251/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149743"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "e2fsprogs-heap-overflow-enables-remote-code-execut",
+      "article-49817a05",
+      "49817a05",
+      "e2fsprogs-heap-overflow-enables-remote-code-execut-77f433",
+      "e2fsprogs-heap-overflow-enables-remote-code-execution"
     ]
   },
   {
@@ -9458,346 +9820,6 @@ export const news: NewsBrief[] = [
       "20f00b00",
       "windows-fax-service-heap-overflow-enables-remote-c-1fc023",
       "windows-fax-service-heap-overflow-enables-remote-code-execut"
-    ]
-  },
-  {
-    "slug": "food-supply-faces-refrigeration-hacks-and-ai-cyber-1cfca3df",
-    "title": "Food Supply Faces Refrigeration Hacks and AI Cyber Threats",
-    "summary": "The article discusses how growing connectivity in agriculture exposes refrigeration systems and other food supply components to cyberattacks. It emphasizes that cybersecurity is now a critical element of food safety, operational resilience, and national security. The piece highlights the need for integrated security measures across the agricultural supply chain to protect against refrigeration hacks and AI-driven threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "food-supply-faces-refrigeration-hacks-and-ai-cyber",
-      "article-1cfca3df",
-      "1cfca3df",
-      "food-supply-faces-refrigeration-hacks-and-ai-cyber-431e32",
-      "food-supply-faces-refrigeration-hacks-and-ai-cyber-threats"
-    ]
-  },
-  {
-    "slug": "sap-issues-monthly-vulnerability-rollup-for-multip-74fd2288",
-    "title": "SAP Issues Monthly Vulnerability Rollup for Multiple Products",
-    "summary": "SAP released a monthly advisory affecting multiple products, including SAP Commerce Cloud, SAP BTP Kyma Runtime, S4CRM, and others. The advisory lists unspecified vulnerabilities that could allow unauthorized access or code execution, with potential impact on data confidentiality and system integrity. SAP recommends applying the latest patches for each affected component and reviewing configuration settings to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-december-2026-monthly-rollup-av26-1239",
-    "publishedAt": "2026-12-08T15:58:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sap-issues-monthly-vulnerability-rollup-for-multip",
-      "article-74fd2288",
-      "74fd2288",
-      "sap-issues-monthly-vulnerability-rollup-for-multip-4408f4",
-      "sap-issues-monthly-vulnerability-rollup-for-multiple-product"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-tops-mdr-growth-rankings-2025-ab4c8979",
-    "title": "Arctic Wolf Tops MDR Growth Rankings 2025",
-    "summary": "Arctic Wolf achieved the fastest growth among top 10 MDR vendors in 2025, with a 50.9% increase in market share. The growth reflects expanding demand for managed detection and response services and Arctic Wolf’s AI-driven threat intelligence capabilities. The report highlights the vendor’s market position but does not indicate any security incident or vulnerability.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/press-releases/leading-analyst-firm-ranks-arctic-wolf-as-the-fastest-growing-vendor-in-managed-detection-and-response-worldwide-in-2025/",
-    "publishedAt": "2026-12-08T15:55:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-tops-mdr-growth-rankings-2025",
-      "article-ab4c8979",
-      "ab4c8979",
-      "arctic-wolf-tops-mdr-growth-rankings-2025-23cde9"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110584-important-gstreamer1-security-upd-020acc89",
-    "title": "RHSA-2026:110584: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110584",
-    "publishedAt": "2026-12-08T15:50:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110584-important-gstreamer1-security-upd",
-      "article-020acc89",
-      "020acc89",
-      "rhsa-2026-110584-important-gstreamer1-security-upd-2eee99",
-      "rhsa-2026-110584-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "agco-cyberattack-disrupts-ptx-manufacturing-operat-e9586b42",
-    "title": "AGCO Cyberattack Disrupts PTx Manufacturing Operations",
-    "summary": "AGCO Corporation suffered a cyberattack on its PTx precision agriculture platform, disabling production lines and delaying customer orders. The breach, likely exploiting unknown vulnerabilities in the manufacturing control system, halted automated processes but did not involve data theft. AGCO notified regulators, applied vendor patches, and implemented contingency measures to restore operations while investigating the intrusion.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-    "publishedAt": "2026-12-08T15:45:00.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
-      }
-    ],
-    "aliases": [
-      "agco-cyberattack-disrupts-ptx-manufacturing-operat",
-      "article-e9586b42",
-      "e9586b42",
-      "agco-cyberattack-disrupts-ptx-manufacturing-operat-19ecc7",
-      "agco-cyberattack-disrupts-ptx-manufacturing-operations"
-    ]
-  },
-  {
-    "slug": "red-hat-gstreamer1-update-for-rhel-8-6-e46fdb41",
-    "title": "Red Hat gstreamer1 Update for RHEL 8.6",
-    "summary": "Red Hat released an important security update for gstreamer1 on Enterprise Linux 8.6, addressing multiple vulnerabilities that could allow remote code execution. Red Hat rates the update Important and includes patches for all referenced CVEs, though identifiers are not listed. Administrators should apply the update immediately to mitigate potential exploitation of the gstreamer1 component.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110661",
-    "publishedAt": "2026-12-08T15:40:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-gstreamer1-update-for-rhel-8-6",
-      "article-e46fdb41",
-      "e46fdb41",
-      "red-hat-gstreamer1-update-for-rhel-8-6-2eee9c"
-    ]
-  },
-  {
-    "slug": "teamviewer-critical-flaw-enables-remote-code-execu-bbfea12d",
-    "title": "TeamViewer Critical Flaw Enables Remote Code Execution",
-    "summary": "TeamViewer disclosed a critical flaw that permits attackers to execute arbitrary code on devices running the remote support application. The vulnerability arises from insufficient input validation in the remote control protocol, enabling code execution without authentication and potentially compromising system integrity. TeamViewer urges users to install the latest patch immediately and disable remote access features until the update is applied.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
-    "publishedAt": "2026-12-08T15:37:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "teamviewer-critical-flaw-enables-remote-code-execu",
-      "article-bbfea12d",
-      "bbfea12d",
-      "teamviewer-critical-flaw-enables-remote-code-execu-3c3841",
-      "teamviewer-critical-flaw-enables-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "mirai-botnet-dominates-iot-ot-threat-landscape-1579e7bb",
-    "title": "Mirai Botnet Dominates IoT/OT Threat Landscape",
-    "summary": "Mirai, a decade-old botnet, accounted for 92.9% of unique payloads targeting edge devices in the past year, underscoring persistent security gaps. The data reveal fundamental weaknesses in IoT/OT ecosystems, including inadequate authentication, insecure firmware, and limited visibility into device traffic. Security teams should enforce strong device authentication, apply timely firmware updates, and deploy network segmentation to mitigate Mirai-style attacks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-    "publishedAt": "2026-12-08T15:35:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mirai-botnet-dominates-iot-ot-threat-landscape",
-      "article-1579e7bb",
-      "1579e7bb",
-      "mirai-botnet-dominates-iot-ot-threat-landscape-5aca2c"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-data-explorer-tutorial-10bb91e3",
-    "title": "Arctic Wolf Data Explorer Tutorial",
-    "summary": "Arctic Wolf’s Data Explorer offers self-service access to enriched security data, raw logs, and visualization tools. Users can query logs, filter events, and create dashboards without relying on security analysts, streamlining incident response workflows. Arctic Wolf recommends following best practices for data retention and access controls, and provides step-by-step guidance in the video tutorial.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-to-leverage-arctic-wolfs-data-explorer/",
-    "publishedAt": "2026-12-08T15:27:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-data-explorer-tutorial",
-      "article-10bb91e3",
-      "10bb91e3",
-      "arctic-wolf-data-explorer-tutorial-640b67"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-update-for-osbuild-comp-f18504f7",
-    "title": "Red Hat Releases Important Update for osbuild-composer",
-    "summary": "Red Hat issued an important security update for osbuild-composer on RHEL 10 to address multiple vulnerabilities. The advisory references CVE identifiers and a CVSS base score, indicating the severity of the flaws, though specific CVE IDs are not listed in the brief. Administrators should apply the update immediately to mitigate the identified risks and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110631",
-    "publishedAt": "2026-12-08T15:24:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-update-for-osbuild-comp",
-      "article-f18504f7",
-      "f18504f7",
-      "red-hat-releases-important-update-for-osbuild-comp-2eee9c",
-      "red-hat-releases-important-update-for-osbuild-composer"
-    ]
-  },
-  {
-    "slug": "ivanti-announces-monthly-security-patch-cycle-e8371e6f",
-    "title": "Ivanti Announces Monthly Security Patch Cycle",
-    "summary": "Ivanti announces its security patch cycle, releasing updates on the second Tuesday of every month to address discovered vulnerabilities. The company emphasizes proactive vulnerability management, integrating advanced LLMs into engineering to identify issues missed by traditional tools, and commits to communication of findings. Security teams should monitor Ivanti’s release schedule and apply patches promptly to maintain protection against emerging threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Ivanti Security Advisories",
-    "sourceUrl": "https://www.ivanti.com/blog/december-2026-security-update",
-    "publishedAt": "2026-12-08T15:11:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-announces-monthly-security-patch-cycle",
-      "article-e8371e6f",
-      "e8371e6f",
-      "ivanti-announces-monthly-security-patch-cycle-31192e"
-    ]
-  },
-  {
-    "slug": "california-introduces-aggressive-ai-safety-bill-e86ba314",
-    "title": "California Introduces Aggressive AI Safety Bill",
-    "summary": "California lawmakers unveiled a new AI safety bill during the state’s legislative session. The bill mandates AI developers to publish periodic safety reports, track safety effort time, and engage independent third-party assessments to ensure compliance. The legislation aims to increase transparency and accountability in AI development, potentially influencing industry standards nationwide.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-    "publishedAt": "2026-12-08T15:08:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "california-introduces-aggressive-ai-safety-bill",
-      "article-e86ba314",
-      "e86ba314",
-      "california-introduces-aggressive-ai-safety-bill-1d31d3"
-    ]
-  },
-  {
-    "slug": "sap-releases-38-security-notes-for-58-vulnerabilit-4a6414be",
-    "title": "SAP Releases 38 Security Notes for 58 Vulnerabilities",
-    "summary": "SAP issued 38 security notes on its December 2026 Patch Day, covering 58 identified vulnerabilities across its product portfolio. The advisory does not list individual CVE identifiers in the brief, but the vulnerabilities span multiple components, indicating a broad security impact. Customers should review the SAP Security Notes and apply the recommended patches to close the exposed weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-    "publishedAt": "2026-12-08T15:02:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sap-releases-38-security-notes-for-58-vulnerabilit",
-      "article-4a6414be",
-      "4a6414be",
-      "sap-releases-38-security-notes-for-58-vulnerabilit-4e5e25",
-      "sap-releases-38-security-notes-for-58-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "msps-adopt-five-layer-defense-against-zero-day-att-288078ee",
-    "title": "MSPs Adopt Five-Layer Defense Against Zero-Day Attacks",
-    "summary": "Zero-day attacks expose managed service providers to client environment compromise when vendor patches are unavailable. Acronis outlines a five-layer defense strategy-detection, containment, impact limitation, and recovery-to mitigate exploitation risk, though no specific CVE is cited. MSPs should deploy these layers, including behavioral monitoring, network segmentation, and rapid incident response, to safeguard assets until vendor fixes appear.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-    "publishedAt": "2026-12-08T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "msps-adopt-five-layer-defense-against-zero-day-att",
-      "article-288078ee",
-      "288078ee",
-      "msps-adopt-five-layer-defense-against-zero-day-att-78ad72",
-      "msps-adopt-five-layer-defense-against-zero-day-attacks"
-    ]
-  },
-  {
-    "slug": "transnet-port-terminals-takes-navis-offline-after-e5103619",
-    "title": "Transnet Port Terminals Takes NAVIS Offline After Attack",
-    "summary": "Transnet Port Terminals discovered malicious software on its NAVIS terminal operating system and took the platform offline. The malware likely leveraged a known vulnerability in the NAVIS codebase, but no evidence of data exfiltration has been reported. Transnet has implemented a temporary shutdown, plans a system audit, and recommends applying vendor security patches and monitoring for anomalous activity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-    "publishedAt": "2026-12-08T14:47:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "transnet-port-terminals-takes-navis-offline-after",
-      "article-e5103619",
-      "e5103619",
-      "transnet-port-terminals-takes-navis-offline-after-41dbee",
-      "transnet-port-terminals-takes-navis-offline-after-attack"
-    ]
-  },
-  {
-    "slug": "kimsuky-hackers-use-fake-pdf-files-to-take-remote-35dc4bd0",
-    "title": "Kimsuky Hackers Use Fake PDF Files to Take Remote Control of Windows PCs in Japan",
-    "summary": "Kimsuky hackers targeted organizations in Japan in October 2026 with phishing emails that led recipients to Windows shortcuts disguised as PDF files. Opening one of the shortcuts started a malware infection that ultimately let the attackers control compromised PCs through AnyDesk, a legitimate remote desktop tool.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/kimsuky-hackers-use-fake-pdf-files/",
-    "publishedAt": "2026-12-08T14:44:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kimsuky-hackers-use-fake-pdf-files-to-take-remote",
-      "article-35dc4bd0",
-      "35dc4bd0",
-      "kimsuky-hackers-use-fake-pdf-files-to-take-remote-5d23be",
-      "kimsuky-hackers-use-fake-pdf-files-to-take-remote-control-of"
-    ]
-  },
-  {
-    "slug": "hitachi-issues-advisory-for-multiple-hirdb-product-43281055",
-    "title": "Hitachi Issues Advisory for Multiple HiRDB Product Vulnerabilities",
-    "summary": "Hitachi released advisory AV26-1238 on December 8, 2026, detailing vulnerabilities affecting several HiRDB and HiRDB/Developer's Kit product versions. The advisory lists affected releases, such as HiRDB Developer's Suite 10 prior to 10-12-01 and HiRDB Server 9 prior to 09-66-22, but does not provide CVE identifiers.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238",
-    "publishedAt": "2026-12-08T14:41:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hitachi-issues-advisory-for-multiple-hirdb-product",
-      "article-43281055",
-      "43281055",
-      "hitachi-issues-advisory-for-multiple-hirdb-product-5c7d5d",
-      "hitachi-issues-advisory-for-multiple-hirdb-product-vulnerabi"
-    ]
-  },
-  {
-    "slug": "nycers-data-exposed-by-vendor-incident-55225c5d",
-    "title": "NYCERS Data Exposed by Vendor Incident",
-    "summary": "A vendor incident at NYCERS, the largest municipal public employee retirement system, exposed member data. The breach, confirmed after a ransomware gang claimed responsibility, shows the vendor’s controls failed to protect sensitive personal information, risking identities and financial details of thousands. NYCERS has acknowledged the exposure, is investigating with the vendor, and will notify affected members while tightening data protection.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
-    "publishedAt": "2026-12-08T14:41:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nycers-data-exposed-by-vendor-incident",
-      "article-55225c5d",
-      "55225c5d",
-      "nycers-data-exposed-by-vendor-incident-3a335b"
     ]
   }
 ];
