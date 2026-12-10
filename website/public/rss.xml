@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:39:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:45:39 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>cloud-init Config Drive Data Leak Vulnerability</title>
+      <link>https://secubuzz.com/news/cloud-init-config-drive-data-leak-vulnerability-ae4dc4c9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloud-init-config-drive-data-leak-vulnerability-ae4dc4c9</guid>
+      <description><![CDATA[A flaw in cloud-init’s OpenStack config drive data source allows local attackers to read instance administrator passwords. The vulnerability stems from missing access controls, enabling privilege escalation; no public exploit yet, but potential for local code execution. Ubuntu has released patch USN-9759-1; administrators should update cloud-init to the latest version or apply the provided workaround.]]></description>
+      <pubDate>Thu, 10 Dec 2026 03:46:37 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9759-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>HashiCorp HCP Terraform Breach, Services Suspended</title>
+      <link>https://secubuzz.com/news/hashicorp-hcp-terraform-breach-services-suspended-19dc2b44</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-hcp-terraform-breach-services-suspended-19dc2b44</guid>
+      <description><![CDATA[HashiCorp confirmed attackers accessed its HCP Terraform platform, the hosted infrastructure management service formerly known as Terraform Cloud. The breach involved unauthorized intrusion; HashiCorp suspended services to contain the incident, but no restoration date or evidence of data exfiltration was disclosed. Security teams should monitor for credential compromise, review access logs, and apply any vendor guidance from HCSEC-2026-64.]]></description>
+      <pubDate>Thu, 10 Dec 2026 03:43:04 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>NemesIIS Vulnerability Exploited Across 1,500 IIS Servers</title>
+      <link>https://secubuzz.com/news/nemesiis-vulnerability-exploited-across-1-500-iis-f7e3e3b8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-vulnerability-exploited-across-1-500-iis-f7e3e3b8</guid>
+      <description><![CDATA[Microsoft’s NemesIIS .NET Framework flaw, CVE-2026-142748, was exploited after the vendor released a patch. The flaw permits remote code execution via crafted requests, enabling full system compromise; Huntress recorded attacks on 1,579 IIS servers across 1,437 organizations. Administrators must apply the Microsoft security update immediately, verify patch deployment, and monitor for anomalous activity to mitigate exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 02:30:45 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nemesiis-flaw-under-attack/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>GitHub Reports Five Incidents Degrading Service Performance</title>
       <link>https://secubuzz.com/news/github-reports-five-incidents-degrading-service-pe-5b3a2cfc</link>
@@ -215,6 +242,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:111696: Important: gstreamer1-plugins-base security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111696-important-gstreamer1-plugins-base-f9c58b23</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111696-important-gstreamer1-plugins-base-f9c58b23</guid>
+      <description><![CDATA[An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 09 Dec 2026 20:31:01 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111696">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Cloudflare Open-Sources New Security-Audit Skill</title>
       <link>https://secubuzz.com/news/cloudflare-open-sources-new-security-audit-skill-41c5ecd2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-open-sources-new-security-audit-skill-41c5ecd2</guid>
@@ -222,6 +258,15 @@
       <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
       <source url="https://blog.cloudflare.com/new-security-audit-skill/">Cloudflare Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:111858: Important: dovecot security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111858-important-dovecot-security-update-af2e761a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111858-important-dovecot-security-update-af2e761a</guid>
+      <description><![CDATA[An update for dovecot is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 09 Dec 2026 20:24:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111858">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>ClickFix Deploys OpenCode AI Agent to Steal Data</title>
@@ -285,6 +330,33 @@
       <pubDate>Wed, 09 Dec 2026 19:45:44 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:111662">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chrome Beta Updated to 160.0.8195.19</title>
+      <link>https://secubuzz.com/news/chrome-beta-updated-to-160-0-8195-19-c3203036</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-beta-updated-to-160-0-8195-19-c3203036</guid>
+      <description><![CDATA[Google Chrome’s Beta channel received an update to version 160.0.8195.19, affecting Windows, macOS, and Linux platforms. The release includes multiple bug fixes and performance improvements, with detailed changes listed in the Git log. Users are encouraged to report new issues via the bug-tracking system or community forum to aid further refinement.]]></description>
+      <pubDate>Wed, 09 Dec 2026 19:43:35 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_040269071.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chrome Beta 160 Released for iOS</title>
+      <link>https://secubuzz.com/news/chrome-beta-160-released-for-ios-0ce096f5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-beta-160-released-for-ios-0ce096f5</guid>
+      <description><![CDATA[Google released Chrome Beta 160 (160.0.8195.35) for iOS, adding new features and bug fixes. The update contains no disclosed security vulnerabilities and follows standard beta release procedures. Users can install the beta through the App Store once available, and should report any issues via the Chrome Release Team bug channel.]]></description>
+      <pubDate>Wed, 09 Dec 2026 19:43:33 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01846784104.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Pre-Approved CMMC Changes Block Attacks Faster</title>
+      <link>https://secubuzz.com/news/pre-approved-cmmc-changes-block-attacks-faster-8f1ad697</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pre-approved-cmmc-changes-block-attacks-faster-8f1ad697</guid>
+      <description><![CDATA[Huntress details how the CMMC change control process requires formal approval for any system modifications, ensuring compliance. By pre-approving security-enhancing changes, organizations can reduce attack surface, limit exposure, and prevent exploitation before deployment. Implementing a formal change approval workflow, continuous monitoring, and compliance checks ensures timely mitigation of potential vulnerabilities.]]></description>
+      <pubDate>Wed, 09 Dec 2026 19:30:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/cmmc-change-control">Huntress</source>
+      <category>General</category>
     </item>
     <item>
       <title>Grafana Privilege Escalation via Pending Invitations</title>
@@ -377,84 +449,12 @@
       <category>General</category>
     </item>
     <item>
-      <title>Cloudflare GraphQL API Threat Hunting Guide</title>
-      <link>https://secubuzz.com/news/cloudflare-graphql-api-threat-hunting-guide-5f273400</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-graphql-api-threat-hunting-guide-5f273400</guid>
-      <description><![CDATA[Cloudflare’s GraphQL Analytics API exposes origin-direct traffic, revealing attacks that bypass a Web Application Firewall like NemesIIS. The guide advises closing any direct IP or port access gaps so the WAF forwards all traffic before querying the GraphQL dataset. Security teams should run the sample queries to detect anomalous patterns, validate WAF coverage, and apply firewall rule updates.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:12:08 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33594">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Resource-Agents Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-resource-agents-security-update-3d189298</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-resource-agents-security-update-3d189298</guid>
-      <description><![CDATA[Red Hat released an important security update for the resource-agents package on RHEL 8.8 for SAP and Telecommunications Update Services. The update addresses multiple vulnerabilities, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation is reported. Users should apply the update immediately or install the latest resource-agents package to mitigate potential risks.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:11:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111580">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111509: Important: kernel security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111509-important-kernel-security-bug-fix-795fd55a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111509-important-kernel-security-bug-fix-795fd55a</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:09:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111509">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111466: Important: openssl security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111466-important-openssl-security-bug-fi-e5ce2293</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111466-important-openssl-security-bug-fi-e5ce2293</guid>
-      <description><![CDATA[An update for openssl is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:07:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111466">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111579: Important: resource-agents security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111579-important-resource-agents-securit-0ab83cc6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111579-important-resource-agents-securit-0ab83cc6</guid>
-      <description><![CDATA[An update for resource-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:01:39 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111579">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111464: Moderate: luksmeta security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111464-moderate-luksmeta-security-update-215f2817</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111464-moderate-luksmeta-security-update-215f2817</guid>
-      <description><![CDATA[An update for luksmeta is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:01:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111464">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111487: Important: gstreamer1-plugins-base security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111487-important-gstreamer1-plugins-base-666e20ef</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111487-important-gstreamer1-plugins-base-666e20ef</guid>
-      <description><![CDATA[An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:52:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111487">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>USN-9753-1: CUPS vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9753-1-cups-vulnerabilities-a9bc05d7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9753-1-cups-vulnerabilities-a9bc05d7</guid>
-      <description><![CDATA[This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. This update disables support for job ticket comments by default. (CVE-2026-107655) It was discovered that CUPS did not properly handle job submission timeouts while a Send-Document request was in progress.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:45:59 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9753-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Agentic AI Accelerates Healthcare Threats</title>
-      <link>https://secubuzz.com/news/agentic-ai-accelerates-healthcare-threats-5550fd31</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/agentic-ai-accelerates-healthcare-threats-5550fd31</guid>
-      <description><![CDATA[Adversaries now employ agentic AI to target healthcare systems at machine speed, enabling rapid exploitation of clinical AI workflows. The technique leverages automated prompt injection, increasing the likelihood of unauthorized access to patient records and disrupting care delivery. Security teams should harden AI models, enforce strict data-access controls, and monitor for anomalous inference patterns to close the defensive window.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:40:58 GMT</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/">Unit 42</source>
+      <title>Artist Explores Coding from Algoraves to Quantum</title>
+      <link>https://secubuzz.com/news/artist-explores-coding-from-algoraves-to-quantum-e7853ce7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/artist-explores-coding-from-algoraves-to-quantum-e7853ce7</guid>
+      <description><![CDATA[GitHub Blog interviewed computational artist Char Stiles about continuous learning in creative coding. Stiles discussed projects spanning algoraves, generative art, and quantum computing, emphasizing interdisciplinary experimentation. The interview highlights how curiosity drives innovation across emerging technology domains, encouraging developers to explore beyond conventional boundaries in the rapidly evolving tech landscape.]]></description>
+      <pubDate>Wed, 09 Dec 2026 18:29:37 GMT</pubDate>
+      <source url="https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/">GitHub Security Blog</source>
       <category>General</category>
     </item>
   </channel>

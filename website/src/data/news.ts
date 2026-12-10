@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cloud-init-config-drive-data-leak-vulnerability-ae4dc4c9",
+    "title": "cloud-init Config Drive Data Leak Vulnerability",
+    "summary": "A flaw in cloud-init’s OpenStack config drive data source allows local attackers to read instance administrator passwords. The vulnerability stems from missing access controls, enabling privilege escalation; no public exploit yet, but potential for local code execution. Ubuntu has released patch USN-9759-1; administrators should update cloud-init to the latest version or apply the provided workaround.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9759-1",
+    "publishedAt": "2026-12-10T03:46:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloud-init-config-drive-data-leak-vulnerability",
+      "article-ae4dc4c9",
+      "ae4dc4c9",
+      "cloud-init-config-drive-data-leak-vulnerability-7e24af"
+    ]
+  },
+  {
+    "slug": "hashicorp-hcp-terraform-breach-services-suspended-19dc2b44",
+    "title": "HashiCorp HCP Terraform Breach, Services Suspended",
+    "summary": "HashiCorp confirmed attackers accessed its HCP Terraform platform, the hosted infrastructure management service formerly known as Terraform Cloud. The breach involved unauthorized intrusion; HashiCorp suspended services to contain the incident, but no restoration date or evidence of data exfiltration was disclosed. Security teams should monitor for credential compromise, review access logs, and apply any vendor guidance from HCSEC-2026-64.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/",
+    "publishedAt": "2026-12-10T03:43:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hashicorp-hcp-terraform-breach-services-suspended",
+      "article-19dc2b44",
+      "19dc2b44",
+      "hashicorp-hcp-terraform-breach-services-suspended-750ac7"
+    ]
+  },
+  {
+    "slug": "nemesiis-vulnerability-exploited-across-1-500-iis-f7e3e3b8",
+    "title": "NemesIIS Vulnerability Exploited Across 1,500 IIS Servers",
+    "summary": "Microsoft’s NemesIIS .NET Framework flaw, CVE-2026-142748, was exploited after the vendor released a patch. The flaw permits remote code execution via crafted requests, enabling full system compromise; Huntress recorded attacks on 1,579 IIS servers across 1,437 organizations. Administrators must apply the Microsoft security update immediately, verify patch deployment, and monitor for anomalous activity to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nemesiis-flaw-under-attack/",
+    "publishedAt": "2026-12-10T02:30:45.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-vulnerability-exploited-across-1-500-iis",
+      "article-f7e3e3b8",
+      "f7e3e3b8",
+      "nemesiis-vulnerability-exploited-across-1-500-iis-30948c",
+      "nemesiis-vulnerability-exploited-across-1-500-iis-servers"
+    ]
+  },
+  {
     "slug": "github-reports-five-incidents-degrading-service-pe-5b3a2cfc",
     "title": "GitHub Reports Five Incidents Degrading Service Performance",
     "summary": "GitHub experienced five incidents in November that degraded performance across its services. The incidents caused intermittent slowdowns and timeouts for users accessing repositories, issues, and the API, but no data loss or breach was reported. GitHub has applied internal diagnostics and is monitoring service health, with no public patch required.",
@@ -479,6 +536,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-111696-important-gstreamer1-plugins-base-f9c58b23",
+    "title": "RHSA-2026:111696: Important: gstreamer1-plugins-base security update",
+    "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111696",
+    "publishedAt": "2026-12-09T20:31:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111696-important-gstreamer1-plugins-base",
+      "article-f9c58b23",
+      "f9c58b23",
+      "rhsa-2026-111696-important-gstreamer1-plugins-base-2eef11",
+      "rhsa-2026-111696-important-gstreamer1-plugins-base-security-"
+    ]
+  },
+  {
     "slug": "cloudflare-open-sources-new-security-audit-skill-41c5ecd2",
     "title": "Cloudflare Open-Sources New Security-Audit Skill",
     "summary": "Cloudflare Security released an open-source security-audit skill designed to detect bugs that other tools miss and improve coverage. The skill runs on modern frontier models and incorporates lessons learned from large-scale bug-finding efforts. Users can integrate the tool into their CI pipelines to improve coverage and uncover previously undetected vulnerabilities.",
@@ -494,6 +570,24 @@ export const news: NewsBrief[] = [
       "article-41c5ecd2",
       "41c5ecd2",
       "cloudflare-open-sources-new-security-audit-skill-4844e9"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111858-important-dovecot-security-update-af2e761a",
+    "title": "RHSA-2026:111858: Important: dovecot security update",
+    "summary": "An update for dovecot is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111858",
+    "publishedAt": "2026-12-09T20:24:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111858-important-dovecot-security-update",
+      "article-af2e761a",
+      "af2e761a",
+      "rhsa-2026-111858-important-dovecot-security-update-2eef18"
     ]
   },
   {
@@ -635,6 +729,60 @@ export const news: NewsBrief[] = [
       "article-3cc79db9",
       "3cc79db9",
       "rhsa-2026-111662-important-kernel-security-update-2eef10"
+    ]
+  },
+  {
+    "slug": "chrome-beta-updated-to-160-0-8195-19-c3203036",
+    "title": "Chrome Beta Updated to 160.0.8195.19",
+    "summary": "Google Chrome’s Beta channel received an update to version 160.0.8195.19, affecting Windows, macOS, and Linux platforms. The release includes multiple bug fixes and performance improvements, with detailed changes listed in the Git log. Users are encouraged to report new issues via the bug-tracking system or community forum to aid further refinement.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_040269071.html",
+    "publishedAt": "2026-12-09T19:43:35.146Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-beta-updated-to-160-0-8195-19",
+      "article-c3203036",
+      "c3203036",
+      "chrome-beta-updated-to-160-0-8195-19-5a2cd3"
+    ]
+  },
+  {
+    "slug": "chrome-beta-160-released-for-ios-0ce096f5",
+    "title": "Chrome Beta 160 Released for iOS",
+    "summary": "Google released Chrome Beta 160 (160.0.8195.35) for iOS, adding new features and bug fixes. The update contains no disclosed security vulnerabilities and follows standard beta release procedures. Users can install the beta through the App Store once available, and should report any issues via the Chrome Release Team bug channel.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01846784104.html",
+    "publishedAt": "2026-12-09T19:43:33.698Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-beta-160-released-for-ios",
+      "article-0ce096f5",
+      "0ce096f5",
+      "chrome-beta-160-released-for-ios-73b6c3"
+    ]
+  },
+  {
+    "slug": "pre-approved-cmmc-changes-block-attacks-faster-8f1ad697",
+    "title": "Pre-Approved CMMC Changes Block Attacks Faster",
+    "summary": "Huntress details how the CMMC change control process requires formal approval for any system modifications, ensuring compliance. By pre-approving security-enhancing changes, organizations can reduce attack surface, limit exposure, and prevent exploitation before deployment. Implementing a formal change approval workflow, continuous monitoring, and compliance checks ensures timely mitigation of potential vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/cmmc-change-control",
+    "publishedAt": "2026-12-09T19:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pre-approved-cmmc-changes-block-attacks-faster",
+      "article-8f1ad697",
+      "8f1ad697",
+      "pre-approved-cmmc-changes-block-attacks-faster-2483a4"
     ]
   },
   {
@@ -830,6 +978,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "artist-explores-coding-from-algoraves-to-quantum-e7853ce7",
+    "title": "Artist Explores Coding from Algoraves to Quantum",
+    "summary": "GitHub Blog interviewed computational artist Char Stiles about continuous learning in creative coding. Stiles discussed projects spanning algoraves, generative art, and quantum computing, emphasizing interdisciplinary experimentation. The interview highlights how curiosity drives innovation across emerging technology domains, encouraging developers to explore beyond conventional boundaries in the rapidly evolving tech landscape.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "publishedAt": "2026-12-09T18:29:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artist-explores-coding-from-algoraves-to-quantum",
+      "article-e7853ce7",
+      "e7853ce7",
+      "artist-explores-coding-from-algoraves-to-quantum-4a71e7"
+    ]
+  },
+  {
     "slug": "cloudflare-graphql-api-threat-hunting-guide-5f273400",
     "title": "Cloudflare GraphQL API Threat Hunting Guide",
     "summary": "Cloudflare’s GraphQL Analytics API exposes origin-direct traffic, revealing attacks that bypass a Web Application Firewall like NemesIIS. The guide advises closing any direct IP or port access gaps so the WAF forwards all traffic before querying the GraphQL dataset. Security teams should run the sample queries to detect anomalous patterns, validate WAF coverage, and apply firewall rule updates.",
@@ -1015,6 +1181,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "npm-batch-approval-limits-threaten-large-monorepos-f8d6c6d8",
+    "title": "npm Batch Approval Limits Threaten Large Monorepos",
+    "summary": "npm introduced a batch approval workflow for staged packages, aiming to streamline publishing. Babel and thi.ng maintainers reported release problems, citing package limits and non-atomic publishing that could disrupt large monorepo workflows. Users should globally monitor npm's documentation in limits, consider incremental publishing, and verify package integrity before final release.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/npm-batch-approval",
+    "publishedAt": "2026-12-09T17:40:49.993Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "npm-batch-approval-limits-threaten-large-monorepos",
+      "article-f8d6c6d8",
+      "f8d6c6d8",
+      "npm-batch-approval-limits-threaten-large-monorepos-2f9eed"
+    ]
+  },
+  {
     "slug": "rhsa-2026-111506-important-gegl04-security-update-70e72869",
     "title": "RHSA-2026:111506: Important: gegl04 security update",
     "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -1122,6 +1306,24 @@ export const news: NewsBrief[] = [
       "article-008497b5",
       "008497b5",
       "rhsa-2026-111508-important-gegl04-security-update-2eef0c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111499-important-gegl-security-update-71039f9f",
+    "title": "RHSA-2026:111499: Important: gegl security update",
+    "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111499",
+    "publishedAt": "2026-12-09T17:08:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111499-important-gegl-security-update",
+      "article-71039f9f",
+      "71039f9f",
+      "rhsa-2026-111499-important-gegl-security-update-2eef09"
     ]
   },
   {
@@ -3317,6 +3519,24 @@ export const news: NewsBrief[] = [
       "article-71362a75",
       "71362a75",
       "rawtrail-monitors-claude-code-activity-on-macos-42cc9f"
+    ]
+  },
+  {
+    "slug": "fortisiem-os-command-injection-via-snmp-trap-5480dd4f",
+    "title": "FortiSIEM OS Command Injection via SNMP Trap",
+    "summary": "FortiSIEM contains an OS command injection flaw in SNMP trap handling, letting authenticated attackers run arbitrary code via crafted HTTP requests. Rated CVSS 8.2 and identified as CWE-78, the flaw permits code execution without privilege escalation, compromising the OS and enabling data exfiltration. Fortinet released a patch; apply it immediately or block unauthorized SNMP traffic to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortisiem-os-command-injection-via-snmp-trap",
+      "article-5480dd4f",
+      "5480dd4f",
+      "fortisiem-os-command-injection-via-snmp-trap-3bcda5"
     ]
   },
   {
@@ -5574,6 +5794,48 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-iscsi-local-privilege-escalation-via-type-ac0f5aba",
+    "title": "Windows iSCSI Local Privilege Escalation via Type Confusion",
+    "summary": "A type-confusion flaw in Windows iSCSI permits an authorized attacker to elevate privileges locally. The vulnerability, identified as CVE-2026-135306, exploits improper type handling during resource access, enabling privilege escalation without additional credentials. Microsoft has issued a patch; security teams should apply the update immediately in order to prevent local privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135306"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-iscsi-local-privilege-escalation-via-type",
+      "article-ac0f5aba",
+      "ac0f5aba",
+      "windows-iscsi-local-privilege-escalation-via-type-1fce4a",
+      "windows-iscsi-local-privilege-escalation-via-type-confusion"
+    ]
+  },
+  {
+    "slug": "windows-work-folders-local-info-disclosure-via-oob-b43c0afc",
+    "title": "Windows Work Folders Local Info Disclosure via OOB Read",
+    "summary": "An out-of-bounds read flaw in Windows Work Folders enables an authorized attacker to disclose local information. Identified as CVE-2026-135307, the vulnerability allows reading memory beyond bounds during folder access, exposing sensitive data without privilege escalation. Microsoft released a patch; apply it immediately in order to eliminate the local information disclosure risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135307",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135307"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-work-folders-local-info-disclosure-via-oob",
+      "article-b43c0afc",
+      "b43c0afc",
+      "windows-work-folders-local-info-disclosure-via-oob-1fce4a",
+      "windows-work-folders-local-info-disclosure-via-oob-read"
     ]
   },
   {
@@ -9480,280 +9742,6 @@ export const news: NewsBrief[] = [
       "article-3c791537",
       "3c791537",
       "usn-9584-1-icu-vulnerability-7e3f94"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-unveils-quantum-computing-preparedness-00a667f7",
-    "title": "Arctic Wolf Unveils Quantum Computing Preparedness Review",
-    "summary": "Arctic Wolf announced a Quantum Computing Preparedness Review to help organizations map a transition to post-quantum cryptography. The review offers posture assessment, risk prioritization, and a step-by-step roadmap aligned with NSA guidance on accelerating quantum-resistant encryption. Clients are advised to implement the recommended controls, update cryptographic libraries, and monitor emerging quantum threats to maintain secure operations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/press-releases/arctic-wolf-launches-quantum-computing-preparedness-to-help-organizations-build-a-practical-path-to-post-quantum-cryptography/",
-    "publishedAt": "2026-12-07T19:37:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-unveils-quantum-computing-preparedness",
-      "article-00a667f7",
-      "00a667f7",
-      "arctic-wolf-unveils-quantum-computing-preparedness-22719c",
-      "arctic-wolf-unveils-quantum-computing-preparedness-review"
-    ]
-  },
-  {
-    "slug": "australia-updates-cyber-resilience-playbook-for-ev-67517802",
-    "title": "Australia Updates Cyber Resilience Playbook for Evolving Threats",
-    "summary": "Australia has revised its cyber resilience playbook to reflect the evolving threat landscape across enterprise IT, cloud, and operational technology. The update emphasizes a context-informed strategy that tailors defenses to specific industry sectors and threat actors. Wiz claims its solutions accelerate the transformation by providing real-time analytics and automated remediation across the expanded playbook.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience",
-    "publishedAt": "2026-12-07T19:27:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australia-updates-cyber-resilience-playbook-for-ev",
-      "article-67517802",
-      "67517802",
-      "australia-updates-cyber-resilience-playbook-for-ev-2d028e",
-      "australia-updates-cyber-resilience-playbook-for-evolving-thr"
-    ]
-  },
-  {
-    "slug": "usn-9719-1-harfbuzz-vulnerability-67d5cdfa",
-    "title": "USN-9719-1: HarfBuzz vulnerability",
-    "summary": "JungWoo Park, WooJin Won, HyunYeong Yoo, and Junseo Bae discovered that HarfBuzz did not properly handle a memory allocation failure when subsetting fonts. This could cause applications using HarfBuzz to crash, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9719-1",
-    "publishedAt": "2026-12-07T19:16:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9719-1-harfbuzz-vulnerability",
-      "article-67d5cdfa",
-      "67d5cdfa",
-      "usn-9719-1-harfbuzz-vulnerability-7e2680"
-    ]
-  },
-  {
-    "slug": "microsoft-exchange-spoofing-vulnerability-cve-2026-848384d7",
-    "title": "Microsoft Exchange Spoofing Vulnerability CVE-2026-145693",
-    "summary": "Microsoft Exchange Server Subscription Edition RTM contains a spoofing flaw (CVE-2026-145693) that lets attackers forge user identities during mail processing. The flaw can enable credential theft or unauthorized mailbox access; CISA lists it as a known exploited vulnerability, indicating active exploitation. Microsoft has released a patch; administrators should apply the update immediately and verify configuration changes to mitigate spoofing.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236",
-    "publishedAt": "2026-12-07T19:12:19.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-exchange-spoofing-vulnerability-cve-2026",
-      "article-848384d7",
-      "848384d7",
-      "microsoft-exchange-spoofing-vulnerability-cve-2026-71afcc",
-      "microsoft-exchange-spoofing-vulnerability-cve-2026-145693"
-    ]
-  },
-  {
-    "slug": "expat-xml-parsing-flaws-cause-denial-of-service-002e80c0",
-    "title": "Expat XML Parsing Flaws Cause Denial of Service",
-    "summary": "Expat’s insufficient entropy in hash salt generation and inefficient handling of many-attribute elements let a crafted XML document trigger hash flooding or excessive resource consumption, causing denial of service. The flaws, CVE-2026-139881, CVE-2026-141595, and CVE-2026-141596, also risk crashes when parsing CDATA sections from internal entities. Ubuntu’s USN-9720-1 update patches hash generation, attribute handling, and CDATA parsing to prevent denial-of-service attacks.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9720-1",
-    "publishedAt": "2026-12-07T19:07:08.000Z",
-    "cves": [
-      "CVE-2026-139881",
-      "CVE-2026-141595",
-      "CVE-2026-141596"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "expat-xml-parsing-flaws-cause-denial-of-service",
-      "article-002e80c0",
-      "002e80c0",
-      "expat-xml-parsing-flaws-cause-denial-of-service-7e262e"
-    ]
-  },
-  {
-    "slug": "usn-9718-1-ncurses-vulnerability-e9bdc58b",
-    "title": "USN-9718-1: ncurses vulnerability",
-    "summary": "USN-6684-1 fixed a vulnerability in ncurses for Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. This update provides the corresponding update for Ubuntu 22.04 LTS. A local attacker could possibly use this issue to cause ncurses to crash, resulting in a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9718-1",
-    "publishedAt": "2026-12-07T19:04:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9718-1-ncurses-vulnerability",
-      "article-e9bdc58b",
-      "e9bdc58b",
-      "usn-9718-1-ncurses-vulnerability-7e2684"
-    ]
-  },
-  {
-    "slug": "quantum-security-debate-intensifies-amid-rsa-2048-2719190f",
-    "title": "Quantum Security Debate Intensifies Amid RSA-2048 Rumors",
-    "summary": "Rumors on X claimed AI could break RSA-2048, a widely used public-key encryption standard. The claim was unfounded, but the discussion highlighted the urgency of post-quantum cryptography research, as Anthropic released four papers and the NSA urged industry to prepare. Security teams should monitor emerging post-quantum algorithms and assess transition plans, but no immediate patch or vulnerability exists.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/",
-    "publishedAt": "2026-12-07T18:59:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "quantum-security-debate-intensifies-amid-rsa-2048",
-      "article-2719190f",
-      "2719190f",
-      "quantum-security-debate-intensifies-amid-rsa-2048-61b153",
-      "quantum-security-debate-intensifies-amid-rsa-2048-rumors"
-    ]
-  },
-  {
-    "slug": "usn-9649-1-openssh-vulnerabilities-37462524",
-    "title": "USN-9649-1: OpenSSH vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2023-48795) It was discovered that OpenSSH incorrectly handled the DisableForwarding directive. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2026-35388) It was discovered that the security fix in USN-8804-1 introduced a pointer truncation on 64-bit systems in the OpenSSH server when handling GSSAPI authentication errors.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9649-1",
-    "publishedAt": "2026-12-07T18:48:21.000Z",
-    "cves": [
-      "CVE-2023-48795",
-      "CVE-2026-35388",
-      "CVE-2021-41617",
-      "CVE-2025-32728",
-      "CVE-2025-61984",
-      "CVE-2026-60000"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9649-1-openssh-vulnerabilities",
-      "article-37462524",
-      "37462524",
-      "usn-9649-1-openssh-vulnerabilities-7e333b"
-    ]
-  },
-  {
-    "slug": "polkit-agent-helper-crash-vulnerability-discovered-0bde8745",
-    "title": "Polkit Agent Helper Crash Vulnerability Discovered",
-    "summary": "A local attacker could exploit a flaw in Ubuntu's polkit-agent-helper-1 to crash the polkit service. The flaw stems from improper handling of excessively long input, causing a denial-of-service; no remote code execution is possible, and the CVSS score is moderate. Ubuntu released an update that validates input length; administrators should apply the patch or restart polkit to mitigate the issue.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9669-1",
-    "publishedAt": "2026-12-07T18:36:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "polkit-agent-helper-crash-vulnerability-discovered",
-      "article-0bde8745",
-      "0bde8745",
-      "polkit-agent-helper-crash-vulnerability-discovered-7e3252"
-    ]
-  },
-  {
-    "slug": "access-reviews-focused-on-compliance-not-risk-9ced0190",
-    "title": "Access Reviews Focused on Compliance, Not Risk",
-    "summary": "Many organizations conduct access reviews primarily to satisfy compliance requirements rather than to mitigate real security risk. The article argues that effective reviews should prioritize risk-based controls, continuous monitoring, and role-based access adjustments. Security teams should adopt dynamic review frameworks and integrate automated tooling to ensure access aligns with current threat posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-    "publishedAt": "2026-12-07T18:20:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "access-reviews-focused-on-compliance-not-risk",
-      "article-9ced0190",
-      "9ced0190",
-      "access-reviews-focused-on-compliance-not-risk-4ac6d4"
-    ]
-  },
-  {
-    "slug": "postgresql-rce-vulnerabilities-discovered-in-multi-ed3a7c86",
-    "title": "PostgreSQL RCE Vulnerabilities Discovered in Multiple CVEs",
-    "summary": "PostgreSQL servers face multiple vulnerabilities enabling arbitrary code execution or crashes. CVE-2026-6460, CVE-2026-116306, and CVE-2026-16237 stem from improper handling of composite types, concurrent row changes, and view visibility, allowing unauthenticated or authenticated RCE and potential denial of service. Apply the latest PostgreSQL patch set immediately to eliminate the exploitation risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9533-1",
-    "publishedAt": "2026-12-07T18:11:59.000Z",
-    "cves": [
-      "CVE-2026-6460",
-      "CVE-2026-116306",
-      "CVE-2026-16237"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "postgresql-rce-vulnerabilities-discovered-in-multi",
-      "article-ed3a7c86",
-      "ed3a7c86",
-      "postgresql-rce-vulnerabilities-discovered-in-multi-7e41dd",
-      "postgresql-rce-vulnerabilities-discovered-in-multiple-cves"
-    ]
-  },
-  {
-    "slug": "apple-releases-watchos-27-3-rc-candidate-47c95ad7",
-    "title": "Apple Releases watchOS 27.3 RC Candidate",
-    "summary": "Apple released watchOS 27.3 RC, a release candidate for the upcoming watchOS version, available for download via the Apple Developer portal. The update includes minor bug fixes, performance improvements, and updated release notes. No security advisories or patches are included in this release, and users are advised to test the candidate before deploying to production.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207b/",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-watchos-27-3-rc-candidate",
-      "article-47c95ad7",
-      "47c95ad7",
-      "apple-releases-watchos-27-3-rc-candidate-288a9d"
-    ]
-  },
-  {
-    "slug": "apple-releases-ipados-26-7-4-update-113848cb",
-    "title": "Apple Releases iPadOS 26.7.4 Update",
-    "summary": "Apple released iPadOS 26.7.4, a maintenance update for iPad devices, available for download through the Apple Developer portal. The update contains minor bug fixes, performance enhancements, and updated release notes. No security advisories or patches are included in this release, and users should test the update before deploying to production.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207a/",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-ipados-26-7-4-update",
-      "article-113848cb",
-      "113848cb",
-      "apple-releases-ipados-26-7-4-update-288a9d"
-    ]
-  },
-  {
-    "slug": "apple-releases-macos-27-3-release-candidate-a35b0fd0",
-    "title": "Apple Releases macOS 27.3 Release Candidate",
-    "summary": "Apple released the macOS 27.3 release candidate, targeting macOS users seeking early access. The candidate incorporates minor bug fixes and performance tweaks, with no disclosed security vulnerabilities or CVEs. Security teams should download the RC from Apple’s official site, validate in a staging environment, and monitor for any unexpected behavior before production rollout.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207e/",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-macos-27-3-release-candidate",
-      "article-a35b0fd0",
-      "a35b0fd0",
-      "apple-releases-macos-27-3-release-candidate-288a9d"
     ]
   }
 ];

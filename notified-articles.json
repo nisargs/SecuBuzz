@@ -8481,5 +8481,19 @@
   "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
   "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_0928879914.html",
   "https://access.redhat.com/errata/RHSA-2026:111502",
-  "https://access.redhat.com/errata/RHSA-2026:111500"
+  "https://access.redhat.com/errata/RHSA-2026:111500",
+  "https://ubuntu.com/security/notices/USN-9759-1",
+  "https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/",
+  "https://cybersecuritynews.com/nemesiis-flaw-under-attack/",
+  "https://access.redhat.com/errata/RHSA-2026:111696",
+  "https://access.redhat.com/errata/RHSA-2026:111858",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135307",
+  "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_040269071.html",
+  "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01846784104.html",
+  "https://www.huntress.com/blog/cmmc-change-control",
+  "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+  "https://socket.dev/blog/npm-batch-approval",
+  "https://access.redhat.com/errata/RHSA-2026:111499"
 ]
