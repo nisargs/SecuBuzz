@@ -64,6 +64,25 @@
     "additionalSources": []
   },
   {
+    "id": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "headline": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The vulnerability is tracked as CVE-2026-145693.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-10T06:41:22.000Z",
+    "ingestedAt": "2026-12-10T08:43:12.472Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://cybersecuritynews.com/fortimanager-vulnerability-exploited/",
     "sourceUrl": "https://cybersecuritynews.com/fortimanager-vulnerability-exploited/",
     "title": "Fortinet Exploits CVE-2026-147577 in FortiManager/Analyzer",
@@ -94,6 +113,25 @@
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/",
     "additionalSources": []
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "headline": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-10T06:25:53.000Z",
+    "ingestedAt": "2026-12-10T08:43:12.474Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
@@ -3395,6 +3433,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+    "title": "Fortinet Fixes Critical RCE Vulnerability in Clusterd Service",
+    "headline": "Fortinet Fixes Critical RCE Vulnerability in Clusterd Service",
+    "summary": "Fortinet reported a critical security flaw within the clusterd component of FortiManager, FortiAnalyzer, and their respective cloud services. Traced to path traversal weakness CWE-22 with a CVSSv3 score of 9.8, the flaw enables unauthenticated attackers to execute arbitrary commands using crafted packets. Administrators should review the updated security advisory and apply vendor patches to prevent remote systems compromise.",
+    "category": "VULNERABILITY",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "ingestedAt": "2026-12-10T08:44:13.764Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+    "additionalSources": []
+  },
+  {
     "id": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
     "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
     "title": "FortiSIEM Stored XSS Vulnerability in Admin Interface",
@@ -3747,6 +3801,70 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/",
+    "additionalSources": []
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
+    "title": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
+    "headline": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
+    "summary": "Adobe Acrobat Reader DC is vulnerable to an out-of-bounds write in the JP2KLib JPEG2000 parser that can lead to remote code execution when a user opens a crafted file or visits a malicious page. The flaw, CVE-2026-140158, scores 7.8 on CVSS and requires user interaction; no public exploit is confirmed. Adobe released a patch; apply it or disable JPEG2000 support.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T08:43:23.760Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
+    "additionalSources": []
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
+    "title": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
+    "headline": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
+    "summary": "Adobe Acrobat Reader DC is vulnerable to an out-of-bounds write in the JP2KLib JPEG2000 parser that can lead to remote code execution when a user opens a crafted file or visits a malicious page. The flaw, CVE-2026-140143, scores 7.8 on CVSS and requires user interaction; no public exploit is confirmed. Adobe released a patch; apply it or disable JPEG2000 support.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T08:43:23.760Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
+    "additionalSources": []
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1229/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1229/",
+    "title": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
+    "headline": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
+    "summary": "Adobe Acrobat Reader DC is vulnerable to an out-of-bounds write in the JP2KLib JPEG2000 parser that can lead to remote code execution when a user opens a crafted file or visits a malicious page. The flaw, CVE-2026-140140, scores 7.8 on CVSS and requires user interaction; no public exploit is confirmed. Adobe released a patch; apply it or disable JPEG2000 support.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T08:43:23.760Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1229/",
+    "additionalSources": []
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
+    "title": "Adobe Acrobat Reader Vulnerability Enables Remote Code Execution",
+    "headline": "Adobe Acrobat Reader Vulnerability Enables Remote Code Execution",
+    "summary": "Adobe Acrobat Reader DC contains a remote code execution vulnerability originating from an out-of-bounds read during font parsing. The flaw carries a 7.8 CVSS score under CVE-2026-140061 and requires target user interaction with malicious web content or files. Successful exploitation enables arbitrary code execution, requiring defense teams to restrict untrusted file openings to prevent unauthorized system access.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T08:44:48.963Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
     "additionalSources": []
   },
   {
@@ -5570,6 +5688,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9727-1",
+    "additionalSources": []
+  },
+  {
+    "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135318",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135318",
+    "title": "Windows SMB Client Information Disclosure Vulnerability",
+    "headline": "Windows SMB Client Information Disclosure Vulnerability",
+    "summary": "Windows SMB Client is vulnerable to a deserialization flaw that allows an unauthorized attacker to disclose information over a network. The flaw, CVE-2026-135318, does not provide remote code execution but can leak sensitive data; no public exploit is documented. Microsoft has issued a patch in the latest cumulative update; apply it to prevent data exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "ingestedAt": "2026-12-10T08:43:23.760Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135318",
     "additionalSources": []
   },
   {
@@ -8282,144 +8416,5 @@
     ],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
-    "title": "ZDI-26-1220/1221: Microsoft Windows EMF File Parsing Vulnerability Exposes NTLM Responses",
-    "headline": "ZDI-26-1220/1221: Microsoft Windows EMF File Parsing Vulnerability Exposes NTLM Responses",
-    "summary": "Microsoft Windows users are at risk from a flaw in EMF file parsing that can expose NTLM authentication responses. The vulnerability, identified as CVE-2026-121680, requires user interaction, such as opening a malicious file or visiting a compromised webpage. Microsoft has released a patch; administrators should update affected systems promptly to prevent potential credential exposure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-09T00:44:16.440Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-121680"
-    ],
-    "additionalSources": [
-      {
-        "source": "ZDI Advisories",
-        "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1220/"
-      }
-    ],
-    "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
-    "title": "DLR-RM Baselines3 VecNormalize Deserialization RCE Vulnerability",
-    "headline": "DLR-RM Baselines3 VecNormalize Deserialization RCE Vulnerability",
-    "summary": "A zero-day deserialization flaw in DLR-RM Stable Baselines3’s VecNormalize component allows remote attackers to execute arbitrary code. The vulnerability requires user interaction, such as visiting a malicious page or opening a malicious file, and carries a CVSS score of 7.8. Security teams should update to the latest DLR-RM release or apply vendor-issued mitigations to prevent exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-08T23:43:07.656Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
-    "title": "DLR-RM Baselines3 json_to_data Deserialization RCE Vulnerability",
-    "headline": "DLR-RM Baselines3 json_to_data Deserialization RCE Vulnerability",
-    "summary": "A zero-day deserialization flaw in DLR-RM Stable Baselines3’s json_to_data component permits remote code execution. Exploitation requires user interaction, such as visiting a malicious page or opening a malicious file, and the flaw has a CVSS score of 7.8. Apply the latest DLR-RM patch or vendor-issued mitigations to eliminate the risk of remote exploitation.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-08T23:43:07.656Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
-    "title": "Microsoft WinDbg Zero-Day Enables Remote Code Execution",
-    "headline": "Microsoft WinDbg Zero-Day Enables Remote Code Execution",
-    "summary": "A zero-day pointer dereference flaw in Microsoft WinDbg lets network-adjacent attackers execute arbitrary code on affected installations. The flaw requires attackers to first gain high-privileged code execution on a kernel-debugging target machine and carries a CVSS score of 7.1, indicating remote code execution. Microsoft has not yet released a patch; teams should isolate debugging targets and apply updates when available.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-08T23:43:17.081Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1209/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1209/",
-    "title": "ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
-    "headline": "ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
-    "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware ESXi. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The following CVEs are assigned: CVE-2026-123913.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-08T23:45:25.608Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-123913"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
-    "title": "MaterialX CgltfLoader OOB Write Enables Remote Code Execution",
-    "headline": "MaterialX CgltfLoader OOB Write Enables Remote Code Execution",
-    "summary": "Academy Software Foundation MaterialX is vulnerable to an out-of-bounds write in CgltfLoader that permits remote code execution. The flaw, rated CVSS 7.8, requires user interaction to exploit and is identified as CVE-2026-57479 and CVE-2026-57478. Patches are available from the vendor; security teams should update MaterialX installations promptly to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-08T22:43:07.404Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
-    "title": "Stable Baselines3 Deserialization Flaw Enables Remote Code Execution",
-    "headline": "Stable Baselines3 Deserialization Flaw Enables Remote Code Execution",
-    "summary": "DLR-RM Stable Baselines3 contains a deserialization flaw that permits remote code execution when processing untrusted BaseModel data. The vulnerability, rated CVSS 7.8, requires user interaction to trigger and has no publicly disclosed exploit yet. Vendor has released a patch; security teams should update Stable Baselines3 installations immediately to mitigate risk.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-08T22:43:07.404Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
-    "title": "Stable Baselines3 Deserialization RCE Vulnerability",
-    "headline": "Stable Baselines3 Deserialization RCE Vulnerability",
-    "summary": "A deserialization flaw in DLR-RM Stable Baselines3’s load_from_pkl lets attackers run code when a user opens a crafted file. Rated CVSS 7.8, it requires user interaction and could compromise any system using the library, though no public exploit exists. Apply the vendor patch or upgrade to the latest release, and disable load_from_pkl for untrusted data.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-08T22:43:17.492Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
-    "additionalSources": []
   }
 ]

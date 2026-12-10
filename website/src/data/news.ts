@@ -88,6 +88,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "attackers-target-ivanti-itsm-just-one-day-after-pa-d7f6632c",
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The vulnerability is tracked as CVE-2026-145693.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "publishedAt": "2026-12-10T06:41:22.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "attackers-target-ivanti-itsm-just-one-day-after-pa",
+      "article-d7f6632c",
+      "d7f6632c",
+      "attackers-target-ivanti-itsm-just-one-day-after-pa-6fc0c0",
+      "attackers-target-ivanti-itsm-just-one-day-after-patch-releas"
+    ]
+  },
+  {
     "slug": "fortinet-exploits-cve-2026-147577-in-fortimanager-b8a48f6e",
     "title": "Fortinet Exploits CVE-2026-147577 in FortiManager/Analyzer",
     "summary": "Fortinet confirmed attackers exploit CVE-2026-147577, an authentication bypass in FortiManager and FortiAnalyzer that permits remote code execution via the web administration interface. The flaw allows unauthenticated attackers to run arbitrary commands without login; Fortinet reports active exploitation against FortiManager, while FortiAnalyzer remains unconfirmed. Fortinet has issued patches for both products; administrators should apply them immediately to eliminate the RCE risk.",
@@ -124,6 +145,27 @@ export const news: NewsBrief[] = [
       "article-63dd5550",
       "63dd5550",
       "ai-generated-cuda-kernels-still-unsafe-after-tests-2479a3"
+    ]
+  },
+  {
+    "slug": "f5-warns-of-two-actively-exploited-flaws-including-f0860398",
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "publishedAt": "2026-12-10T06:25:53.000Z",
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "f5-warns-of-two-actively-exploited-flaws-including",
+      "article-f0860398",
+      "f0860398",
+      "f5-warns-of-two-actively-exploited-flaws-including-3b9f23",
+      "f5-warns-of-two-actively-exploited-flaws-including-critical-"
     ]
   },
   {
@@ -3945,6 +3987,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortinet-fixes-critical-rce-vulnerability-in-clust-0ce23571",
+    "title": "Fortinet Fixes Critical RCE Vulnerability in Clusterd Service",
+    "summary": "Fortinet reported a critical security flaw within the clusterd component of FortiManager, FortiAnalyzer, and their respective cloud services. Traced to path traversal weakness CWE-22 with a CVSSv3 score of 9.8, the flaw enables unauthenticated attackers to execute arbitrary commands using crafted packets. Administrators should review the updated security advisory and apply vendor patches to prevent remote systems compromise.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-fixes-critical-rce-vulnerability-in-clust",
+      "article-0ce23571",
+      "0ce23571",
+      "fortinet-fixes-critical-rce-vulnerability-in-clust-3bcda5",
+      "fortinet-fixes-critical-rce-vulnerability-in-clusterd-servic"
+    ]
+  },
+  {
     "slug": "fortisiem-stored-xss-vulnerability-in-admin-interf-879c3404",
     "title": "FortiSIEM Stored XSS Vulnerability in Admin Interface",
     "summary": "FortiSIEM’s admin interface has a stored XSS flaw that fails to neutralize script tags, letting privileged attackers inject code via crafted HTTP or HTTPS requests. Rated CVSSv3 4.2, the flaw can enable cookie theft or interface defacement, potentially compromising administrative control. Fortinet released a patch; administrators should update FortiSIEM to the latest firmware to remove the XSS vector.",
@@ -4356,6 +4417,48 @@ export const news: NewsBrief[] = [
       "article-add267cb",
       "add267cb",
       "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "adobe-acrobat-reader-dc-jpeg2000-oob-write-rce-vul-352fc876",
+    "title": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
+    "summary": "Adobe Acrobat Reader DC is vulnerable to an out-of-bounds write in the JP2KLib JPEG2000 parser that can lead to remote code execution when a user opens a crafted file or visits a malicious page. The flaw, CVE-2026-140158, scores 7.8 on CVSS and requires user interaction; no public exploit is confirmed. Adobe released a patch; apply it or disable JPEG2000 support.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140158"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-acrobat-reader-dc-jpeg2000-oob-write-rce-vul",
+      "article-352fc876",
+      "352fc876",
+      "adobe-acrobat-reader-dc-jpeg2000-oob-write-rce-vul-77f42d",
+      "adobe-acrobat-reader-dc-jpeg2000-oob-write-rce-vulnerability"
+    ]
+  },
+  {
+    "slug": "adobe-acrobat-reader-vulnerability-enables-remote-cc247c0f",
+    "title": "Adobe Acrobat Reader Vulnerability Enables Remote Code Execution",
+    "summary": "Adobe Acrobat Reader DC contains a remote code execution vulnerability originating from an out-of-bounds read during font parsing. The flaw carries a 7.8 CVSS score under CVE-2026-140061 and requires target user interaction with malicious web content or files. Successful exploitation enables arbitrary code execution, requiring defense teams to restrict untrusted file openings to prevent unauthorized system access.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140061"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-acrobat-reader-vulnerability-enables-remote",
+      "article-cc247c0f",
+      "cc247c0f",
+      "adobe-acrobat-reader-vulnerability-enables-remote-77f429",
+      "adobe-acrobat-reader-vulnerability-enables-remote-code-execu"
     ]
   },
   {
@@ -6430,6 +6533,27 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-smb-client-information-disclosure-vulnerab-e5261b77",
+    "title": "Windows SMB Client Information Disclosure Vulnerability",
+    "summary": "Windows SMB Client is vulnerable to a deserialization flaw that allows an unauthorized attacker to disclose information over a network. The flaw, CVE-2026-135318, does not provide remote code execution but can leak sensitive data; no public exploit is documented. Microsoft has issued a patch in the latest cumulative update; apply it to prevent data exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135318",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135318"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-smb-client-information-disclosure-vulnerab",
+      "article-e5261b77",
+      "e5261b77",
+      "windows-smb-client-information-disclosure-vulnerab-1fce4a",
+      "windows-smb-client-information-disclosure-vulnerability"
     ]
   },
   {
@@ -9612,170 +9736,6 @@ export const news: NewsBrief[] = [
       "3eea4fc8",
       "zdi-26-1222-microsoft-windows-remote-desktop-conne-77f428",
       "zdi-26-1222-microsoft-windows-remote-desktop-connection-clie"
-    ]
-  },
-  {
-    "slug": "zdi-26-1220-1221-microsoft-windows-emf-file-parsin-52151d8a",
-    "title": "ZDI-26-1220/1221: Microsoft Windows EMF File Parsing Vulnerability Exposes NTLM Responses",
-    "summary": "Microsoft Windows users are at risk from a flaw in EMF file parsing that can expose NTLM authentication responses. The vulnerability, identified as CVE-2026-121680, requires user interaction, such as opening a malicious file or visiting a compromised webpage. Microsoft has released a patch; administrators should update affected systems promptly to prevent potential credential exposure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-121680"
-    ],
-    "additionalSources": [
-      {
-        "source": "ZDI Advisories",
-        "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1220/"
-      }
-    ],
-    "aliases": [
-      "zdi-26-1220-1221-microsoft-windows-emf-file-parsin",
-      "article-52151d8a",
-      "52151d8a",
-      "zdi-26-1220-1221-microsoft-windows-emf-file-parsin-77f428",
-      "zdi-26-1220-1221-microsoft-windows-emf-file-parsing-vulnerab"
-    ]
-  },
-  {
-    "slug": "dlr-rm-baselines3-vecnormalize-deserialization-rce-c449a059",
-    "title": "DLR-RM Baselines3 VecNormalize Deserialization RCE Vulnerability",
-    "summary": "A zero-day deserialization flaw in DLR-RM Stable Baselines3’s VecNormalize component allows remote attackers to execute arbitrary code. The vulnerability requires user interaction, such as visiting a malicious page or opening a malicious file, and carries a CVSS score of 7.8. Security teams should update to the latest DLR-RM release or apply vendor-issued mitigations to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1216/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dlr-rm-baselines3-vecnormalize-deserialization-rce",
-      "article-c449a059",
-      "c449a059",
-      "dlr-rm-baselines3-vecnormalize-deserialization-rce-77f425",
-      "dlr-rm-baselines3-vecnormalize-deserialization-rce-vulnerabi"
-    ]
-  },
-  {
-    "slug": "dlr-rm-baselines3-json-to-data-deserialization-rce-b5a0e58c",
-    "title": "DLR-RM Baselines3 json_to_data Deserialization RCE Vulnerability",
-    "summary": "A zero-day deserialization flaw in DLR-RM Stable Baselines3’s json_to_data component permits remote code execution. Exploitation requires user interaction, such as visiting a malicious page or opening a malicious file, and the flaw has a CVSS score of 7.8. Apply the latest DLR-RM patch or vendor-issued mitigations to eliminate the risk of remote exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1215/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dlr-rm-baselines3-json-to-data-deserialization-rce",
-      "article-b5a0e58c",
-      "b5a0e58c",
-      "dlr-rm-baselines3-json-to-data-deserialization-rce-77f425",
-      "dlr-rm-baselines3-json-to-data-deserialization-rce-vulnerabi"
-    ]
-  },
-  {
-    "slug": "microsoft-windbg-zero-day-enables-remote-code-exec-c250a65c",
-    "title": "Microsoft WinDbg Zero-Day Enables Remote Code Execution",
-    "summary": "A zero-day pointer dereference flaw in Microsoft WinDbg lets network-adjacent attackers execute arbitrary code on affected installations. The flaw requires attackers to first gain high-privileged code execution on a kernel-debugging target machine and carries a CVSS score of 7.1, indicating remote code execution. Microsoft has not yet released a patch; teams should isolate debugging targets and apply updates when available.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-windbg-zero-day-enables-remote-code-exec",
-      "article-c250a65c",
-      "c250a65c",
-      "microsoft-windbg-zero-day-enables-remote-code-exec-77f424",
-      "microsoft-windbg-zero-day-enables-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "zdi-26-1209-vmware-esxi-binding-record-stack-based-df726ffd",
-    "title": "ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability",
-    "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware ESXi. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The following CVEs are assigned: CVE-2026-123913.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1209/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-123913"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1209-vmware-esxi-binding-record-stack-based",
-      "article-df726ffd",
-      "df726ffd",
-      "zdi-26-1209-vmware-esxi-binding-record-stack-based-77f421",
-      "zdi-26-1209-vmware-esxi-binding-record-stack-based-buffer-ov"
-    ]
-  },
-  {
-    "slug": "materialx-cgltfloader-oob-write-enables-remote-cod-591953ba",
-    "title": "MaterialX CgltfLoader OOB Write Enables Remote Code Execution",
-    "summary": "Academy Software Foundation MaterialX is vulnerable to an out-of-bounds write in CgltfLoader that permits remote code execution. The flaw, rated CVSS 7.8, requires user interaction to exploit and is identified as CVE-2026-57479 and CVE-2026-57478. Patches are available from the vendor; security teams should update MaterialX installations promptly to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1219/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-57479",
-      "CVE-2026-57478"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "materialx-cgltfloader-oob-write-enables-remote-cod",
-      "article-591953ba",
-      "591953ba",
-      "materialx-cgltfloader-oob-write-enables-remote-cod-77f425",
-      "materialx-cgltfloader-oob-write-enables-remote-code-executio"
-    ]
-  },
-  {
-    "slug": "stable-baselines3-deserialization-flaw-enables-rem-971472c6",
-    "title": "Stable Baselines3 Deserialization Flaw Enables Remote Code Execution",
-    "summary": "DLR-RM Stable Baselines3 contains a deserialization flaw that permits remote code execution when processing untrusted BaseModel data. The vulnerability, rated CVSS 7.8, requires user interaction to trigger and has no publicly disclosed exploit yet. Vendor has released a patch; security teams should update Stable Baselines3 installations immediately to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1218/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "stable-baselines3-deserialization-flaw-enables-rem",
-      "article-971472c6",
-      "971472c6",
-      "stable-baselines3-deserialization-flaw-enables-rem-77f425",
-      "stable-baselines3-deserialization-flaw-enables-remote-code-e"
-    ]
-  },
-  {
-    "slug": "stable-baselines3-deserialization-rce-vulnerabilit-39618afd",
-    "title": "Stable Baselines3 Deserialization RCE Vulnerability",
-    "summary": "A deserialization flaw in DLR-RM Stable Baselines3’s load_from_pkl lets attackers run code when a user opens a crafted file. Rated CVSS 7.8, it requires user interaction and could compromise any system using the library, though no public exploit exists. Apply the vendor patch or upgrade to the latest release, and disable load_from_pkl for untrusted data.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1217/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "stable-baselines3-deserialization-rce-vulnerabilit",
-      "article-39618afd",
-      "39618afd",
-      "stable-baselines3-deserialization-rce-vulnerabilit-77f425",
-      "stable-baselines3-deserialization-rce-vulnerability"
     ]
   }
 ];
