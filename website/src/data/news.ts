@@ -68,6 +68,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-patch-for-openstack-python-pyasn1-f-65dd5bc1",
+    "title": "Red Hat Issues Patch for OpenStack python-pyasn1 Flaw",
+    "summary": "Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-pyasn1 that could let attackers compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113208",
+    "publishedAt": "2026-12-10T20:17:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-patch-for-openstack-python-pyasn1-f",
+      "article-65dd5bc1",
+      "65dd5bc1",
+      "red-hat-issues-patch-for-openstack-python-pyasn1-f-2eefea",
+      "red-hat-issues-patch-for-openstack-python-pyasn1-flaw"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-patch-for-openstack-python-webob-fl-e6ed1c13",
+    "title": "Red Hat Issues Patch for OpenStack python-webob Flaw",
+    "summary": "Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-webob that could allow attackers to compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113209",
+    "publishedAt": "2026-12-10T20:15:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-patch-for-openstack-python-webob-fl",
+      "article-e6ed1c13",
+      "e6ed1c13",
+      "red-hat-issues-patch-for-openstack-python-webob-fl-2eefea",
+      "red-hat-issues-patch-for-openstack-python-webob-flaw"
+    ]
+  },
+  {
     "slug": "shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25",
     "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
     "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.",
@@ -165,6 +203,45 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "mbed-tls-vulnerabilities-allow-client-cert-bypass-3f44f9fd",
+    "title": "Mbed TLS Vulnerabilities Allow Client Cert Bypass",
+    "summary": "Ubuntu’s Mbed TLS library has two flaws that can compromise secure connections. CVE-2026-93776 lets a remote attacker resume a TLS session with a different virtual host, bypassing client-certificate authentication, and another flaw leaks key material via speculative-execution side-channels. Ubuntu released an update that separates session caches and adds host-policy enforcement; users should patch to stop authentication bypass and key leakage.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9785-1",
+    "publishedAt": "2026-12-10T19:23:09.000Z",
+    "cves": [
+      "CVE-2026-93776"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mbed-tls-vulnerabilities-allow-client-cert-bypass",
+      "article-3f44f9fd",
+      "3f44f9fd",
+      "mbed-tls-vulnerabilities-allow-client-cert-bypass-7e2361"
+    ]
+  },
+  {
+    "slug": "cisco-announces-upcoming-firewall-security-advisor-434fe41a",
+    "title": "Cisco Announces Upcoming Firewall Security Advisories",
+    "summary": "Cisco PSIRT will publish security advisories on December 16, 2026, detailing vulnerabilities in Secure Firewall ASA and FTD software. The advisories will include fixed software releases, and Cisco recommends customers upgrade to the indicated versions to remediate the disclosed issues. The security impact rating for the upcoming advisories is informational, indicating no immediate exploitation risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cisco PSIRT",
+    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+December+16%2C+2026%2C+Security+Advisories%26vs_k%3D1",
+    "publishedAt": "2026-12-10T19:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-announces-upcoming-firewall-security-advisor",
+      "article-434fe41a",
+      "434fe41a",
+      "cisco-announces-upcoming-firewall-security-advisor-64bd8b",
+      "cisco-announces-upcoming-firewall-security-advisories"
+    ]
+  },
+  {
     "slug": "fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8",
     "title": "Fortinet FortiManager/Analyzer Vulnerability Enables Unauthenticated RCE",
     "summary": "Fortinet disclosed that FortiManager and FortiAnalyzer are vulnerable to CVE-2026-147577, an authentication bypass flaw. The flaw, rated CVSS 9.6, lets unauthenticated attackers run arbitrary code via the admin interface and is actively exploited in the wild. Apply the latest firmware update or vendor patch immediately to eliminate the authentication bypass.",
@@ -183,6 +260,39 @@ export const news: NewsBrief[] = [
       "4700f6f8",
       "fortinet-fortimanager-analyzer-vulnerability-enabl-1f05d6",
       "fortinet-fortimanager-analyzer-vulnerability-enables-unauthe"
+    ]
+  },
+  {
+    "slug": "usn-9784-1-apache-http-server-vulnerabilities-9132fc65",
+    "title": "USN-9784-1: Apache HTTP Server vulnerabilities",
+    "summary": "A remote attacker could possibly use this issue to bypass authentication requirements. (CVE-2026-106165) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability when handling per-directory SSLVerifyClient configuration. A remote attacker could possibly use this issue to cause a denial of service. (CVE-2026-128881) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability during connection shutdown with HTTP/2.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9784-1",
+    "publishedAt": "2026-12-10T18:36:14.000Z",
+    "cves": [
+      "CVE-2026-106165",
+      "CVE-2026-128881",
+      "CVE-2026-121991",
+      "CVE-2026-130807",
+      "CVE-2026-130902",
+      "CVE-2026-135118",
+      "CVE-2026-136280",
+      "CVE-2026-137827",
+      "CVE-2026-137884",
+      "CVE-2026-138782",
+      "CVE-2026-138785",
+      "CVE-2026-140065",
+      "CVE-2026-141404",
+      "CVE-2026-58577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9784-1-apache-http-server-vulnerabilities",
+      "article-9132fc65",
+      "9132fc65",
+      "usn-9784-1-apache-http-server-vulnerabilities-7e2365"
     ]
   },
   {
@@ -242,6 +352,24 @@ export const news: NewsBrief[] = [
       "c2ac1f32",
       "nvidia-zero-click-rce-linux-backdoor-antivirus-dri-77aa3d",
       "nvidia-zero-click-rce-linux-backdoor-antivirus-driver-exploi"
+    ]
+  },
+  {
+    "slug": "vulnerability-management-74b55910",
+    "title": "Vulnerability Management",
+    "summary": "What Is Vulnerability Management? Vulnerability management is the continuous process of finding, assessing, prioritizing, and fixing security weaknesses in an organization’s software, systems, and configurations. Security and IT teams use it to shrink the window attackers have to exploit known flaws.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/glossary/vulnerability-management/",
+    "publishedAt": "2026-12-10T18:04:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vulnerability-management",
+      "article-74b55910",
+      "74b55910",
+      "vulnerability-management-7fc92a"
     ]
   },
   {
@@ -1547,6 +1675,30 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-adds-four-known-exploited-vulnerabilities-to-dec51ff9",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-0342, CVE-2026-105519, CVE-2026-136858.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-0342",
+      "CVE-2026-105519",
+      "CVE-2026-136858",
+      "CVE-2026-147577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-four-known-exploited-vulnerabilities-to",
+      "article-dec51ff9",
+      "dec51ff9",
+      "cisa-adds-four-known-exploited-vulnerabilities-to-4d0efe",
+      "cisa-adds-four-known-exploited-vulnerabilities-to-catalog"
+    ]
+  },
+  {
     "slug": "s2opc-discovery-server-vulnerability-allows-unauth-36748770",
     "title": "S2OPC Discovery Server Vulnerability Allows Unauthenticated Entry Forgery",
     "summary": "Systerel S2OPC versions 1.0.0 and above expose a flaw that lets unauthenticated clients forge discovery entries when the server runs as a Discovery Server. CVE-2026-142466 permits RegisterServer2 calls on SecurityPolicy None channels, bypassing ServerUri validation and enabling attackers to inject unauthorized entries. Systerel recommends updating to S2OPC 1.7.4; administrators should apply the vendor patch to prevent unauthorized discovery manipulation.",
@@ -2413,6 +2565,25 @@ export const news: NewsBrief[] = [
       "c856fdc3",
       "microsoft-discovers-bluetooth-bug-in-december-wind-2ac4a8",
       "microsoft-discovers-bluetooth-bug-in-december-windows-11-pat"
+    ]
+  },
+  {
+    "slug": "hirundo-releases-activationguard-to-secure-open-ai-60ca1578",
+    "title": "Hirundo Releases ActivationGuard to Secure Open AI Models",
+    "summary": "Open AI models deployed in banking applications, AI agents, and coding tools face prompt injection attacks and cyber misuse risks. These threats rely on hidden instructions that alter internal model activity to hijack AI execution or enable automated hacking activities. To defend these systems, Hirundo launched ActivationGuard and released nine open guards designed to monitor internal model behavior.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/",
+    "publishedAt": "2026-12-10T08:33:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hirundo-releases-activationguard-to-secure-open-ai",
+      "article-60ca1578",
+      "60ca1578",
+      "hirundo-releases-activationguard-to-secure-open-ai-792fd7",
+      "hirundo-releases-activationguard-to-secure-open-ai-models"
     ]
   },
   {
@@ -9698,173 +9869,6 @@ export const news: NewsBrief[] = [
       "cb650efa",
       "windows-fax-service-local-privilege-escalation-cve-1fce4a",
       "windows-fax-service-local-privilege-escalation-cve-2026-1353"
-    ]
-  },
-  {
-    "slug": "windows-snapin-cve-2026-134162-enables-local-info-bbbb5a99",
-    "title": "Windows Snapin CVE-2026-134162 Enables Local Info Disclosure",
-    "summary": "CVE-2026-134162 in the Windows IP Routing Management Snapin allows an authorized attacker to disclose sensitive information locally. The flaw arises from improper access control checks, enabling local users to read privileged configuration data without authentication. Microsoft has released a patch; administrators should update the Snapin and enforce least-privilege access controls.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134162"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-snapin-cve-2026-134162-enables-local-info",
-      "article-bbbb5a99",
-      "bbbb5a99",
-      "windows-snapin-cve-2026-134162-enables-local-info-1fcec5",
-      "windows-snapin-cve-2026-134162-enables-local-info-disclosure"
-    ]
-  },
-  {
-    "slug": "windows-upnp-cve-2026-135303-enables-local-privile-958d89aa",
-    "title": "Windows UPnP CVE-2026-135303 Enables Local Privilege Escalation",
-    "summary": "CVE-2026-135303 in Windows Universal Plug and Play (UPnP) Device Host permits a local attacker to elevate privileges via a use-after-free condition. The flaw occurs when the device host frees memory prematurely, allowing attackers to execute arbitrary code with SYSTEM privileges after authentication. Microsoft has issued a patch; users should install the update and disable UPnP if not required.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135303"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-upnp-cve-2026-135303-enables-local-privile",
-      "article-958d89aa",
-      "958d89aa",
-      "windows-upnp-cve-2026-135303-enables-local-privile-1fce4a",
-      "windows-upnp-cve-2026-135303-enables-local-privilege-escalat"
-    ]
-  },
-  {
-    "slug": "windows-hyper-v-denial-of-service-cve-exploit-b3f29cfb",
-    "title": "Windows Hyper-V Denial of Service CVE Exploit",
-    "summary": "A null pointer dereference in Windows Hyper-V lets an authorized attacker trigger a local denial of service. The flaw, CVE-2026-134161, lacks remote code execution but can crash the Hyper-V host when a privileged user submits malformed input. Microsoft issued a patch on 08 Dec 2026; administrators should apply the latest Hyper-V cumulative update or revert to a stable release.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134161"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-hyper-v-denial-of-service-cve-exploit",
-      "article-b3f29cfb",
-      "b3f29cfb",
-      "windows-hyper-v-denial-of-service-cve-exploit-1fcec5"
-    ]
-  },
-  {
-    "slug": "microsoft-windows-search-vulnerability-cve-2026-13-3af0af86",
-    "title": "Microsoft Windows Search Vulnerability CVE-2026-135302 Discloses Information",
-    "summary": "Microsoft disclosed CVE-2026-135302, an information disclosure vulnerability in the Microsoft Windows Search Component affecting Windows systems. The flaw stems from access of resource using incompatible type, classified as type confusion, allowing an authorized attacker to disclose information locally. Security teams should review Microsoft guidance for CVE-2026-135302 and restrict local access to trusted authorized users on affected systems.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135302",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135302"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-windows-search-vulnerability-cve-2026-13",
-      "article-3af0af86",
-      "3af0af86",
-      "microsoft-windows-search-vulnerability-cve-2026-13-1fce4a",
-      "microsoft-windows-search-vulnerability-cve-2026-135302-discl"
-    ]
-  },
-  {
-    "slug": "microsoft-fixes-windows-remote-access-info-disclos-bc129f0f",
-    "title": "Microsoft Fixes Windows Remote Access Info Disclosure CVE",
-    "summary": "Microsoft disclosed CVE-2026-134155, an out-of-bounds read in the Remote Access Connection Manager. The flaw permits an authorized local attacker to read memory beyond intended bounds, exposing sensitive configuration data. Microsoft released a patch for Windows 10 and 11; administrators should update immediately to prevent data leakage and verify the update through the Windows Update service.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134155"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-fixes-windows-remote-access-info-disclos",
-      "article-bc129f0f",
-      "bc129f0f",
-      "microsoft-fixes-windows-remote-access-info-disclos-1fcec5",
-      "microsoft-fixes-windows-remote-access-info-disclosure-cve"
-    ]
-  },
-  {
-    "slug": "microsoft-addresses-windows-image-acquisition-priv-159472b5",
-    "title": "Microsoft Addresses Windows Image Acquisition Privilege Escalation CVE",
-    "summary": "Microsoft identified CVE-2026-134157, a race condition in Windows Image Acquisition that can lead to privilege escalation. The flaw arises from concurrent access to a shared resource without proper synchronization, enabling an authorized local attacker to gain higher privileges during a physical attack.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134157"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-addresses-windows-image-acquisition-priv",
-      "article-159472b5",
-      "159472b5",
-      "microsoft-addresses-windows-image-acquisition-priv-1fcec5",
-      "microsoft-addresses-windows-image-acquisition-privilege-esca"
-    ]
-  },
-  {
-    "slug": "microsoft-fixes-privilege-escalation-flaw-in-windo-15086f30",
-    "title": "Microsoft Fixes Privilege Escalation Flaw in Windows RRAS",
-    "summary": "Microsoft disclosed a local privilege escalation security flaw affecting the Windows Routing and Remote Access Service. Tracked as CVE-2026-134158, the vulnerability stems from a use-after-free condition that enables authenticated local attackers to gain elevated system rights. Administrators should apply the vendor security updates immediately to mitigate local privilege escalation risks across enterprise endpoints.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134158"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-fixes-privilege-escalation-flaw-in-windo",
-      "article-15086f30",
-      "15086f30",
-      "microsoft-fixes-privilege-escalation-flaw-in-windo-1fcec5",
-      "microsoft-fixes-privilege-escalation-flaw-in-windows-rras"
-    ]
-  },
-  {
-    "slug": "microsoft-patch-fixes-windows-storage-spaces-contr-4b413918",
-    "title": "Microsoft Patch Fixes Windows Storage Spaces Controller Flaw",
-    "summary": "Microsoft reported a remote privilege escalation vulnerability in the Windows Storage Spaces Controller software component. Tracked as CVE-2026-134160, the underlying use-after-free flaw allows unauthorized network-adjacent or remote attackers to elevate privileges without local access. Security teams must deploy the available Microsoft patches to resolve the memory corruption vulnerability and secure affected systems.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-134160"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patch-fixes-windows-storage-spaces-contr",
-      "article-4b413918",
-      "4b413918",
-      "microsoft-patch-fixes-windows-storage-spaces-contr-1fcec5",
-      "microsoft-patch-fixes-windows-storage-spaces-controller-flaw"
     ]
   }
 ];

@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:46:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:46:17 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Red Hat OpenStack Python-Webob Vulnerability Update</title>
@@ -32,6 +32,24 @@
       <description><![CDATA[Microsoft issued an emergency out-of-band patch for a newly discovered critical IIS vulnerability that attackers exploited via a zero-day attack. The flaw permits unauthenticated remote code execution through the IIS web server by manipulating HTTP requests. Administrators should apply the update immediately or upgrade to the latest IIS release to eliminate the risk.]]></description>
       <pubDate>Thu, 10 Dec 2026 20:18:19 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Patch for OpenStack python-pyasn1 Flaw</title>
+      <link>https://secubuzz.com/news/red-hat-issues-patch-for-openstack-python-pyasn1-f-65dd5bc1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-patch-for-openstack-python-pyasn1-f-65dd5bc1</guid>
+      <description><![CDATA[Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-pyasn1 that could let attackers compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.]]></description>
+      <pubDate>Thu, 10 Dec 2026 20:17:00 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113208">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Patch for OpenStack python-webob Flaw</title>
+      <link>https://secubuzz.com/news/red-hat-issues-patch-for-openstack-python-webob-fl-e6ed1c13</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-patch-for-openstack-python-webob-fl-e6ed1c13</guid>
+      <description><![CDATA[Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-webob that could allow attackers to compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.]]></description>
+      <pubDate>Thu, 10 Dec 2026 20:15:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113209">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -71,12 +89,39 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Mbed TLS Vulnerabilities Allow Client Cert Bypass</title>
+      <link>https://secubuzz.com/news/mbed-tls-vulnerabilities-allow-client-cert-bypass-3f44f9fd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mbed-tls-vulnerabilities-allow-client-cert-bypass-3f44f9fd</guid>
+      <description><![CDATA[Ubuntu’s Mbed TLS library has two flaws that can compromise secure connections. CVE-2026-93776 lets a remote attacker resume a TLS session with a different virtual host, bypassing client-certificate authentication, and another flaw leaks key material via speculative-execution side-channels. Ubuntu released an update that separates session caches and adds host-policy enforcement; users should patch to stop authentication bypass and key leakage.]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:23:09 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9785-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Cisco Announces Upcoming Firewall Security Advisories</title>
+      <link>https://secubuzz.com/news/cisco-announces-upcoming-firewall-security-advisor-434fe41a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-announces-upcoming-firewall-security-advisor-434fe41a</guid>
+      <description><![CDATA[Cisco PSIRT will publish security advisories on December 16, 2026, detailing vulnerabilities in Secure Firewall ASA and FTD software. The advisories will include fixed software releases, and Cisco recommends customers upgrade to the indicated versions to remediate the disclosed issues. The security impact rating for the upcoming advisories is informational, indicating no immediate exploitation risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:15:00 GMT</pubDate>
+      <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+December+16%2C+2026%2C+Security+Advisories%26vs_k%3D1">Cisco PSIRT</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Fortinet FortiManager/Analyzer Vulnerability Enables Unauthenticated RCE</title>
       <link>https://secubuzz.com/news/fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8</link>
       <guid isPermaLink="true">https://secubuzz.com/news/fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8</guid>
       <description><![CDATA[Fortinet disclosed that FortiManager and FortiAnalyzer are vulnerable to CVE-2026-147577, an authentication bypass flaw. The flaw, rated CVSS 9.6, lets unauthenticated attackers run arbitrary code via the admin interface and is actively exploited in the wild. Apply the latest firmware update or vendor patch immediately to eliminate the authentication bypass.]]></description>
       <pubDate>Thu, 10 Dec 2026 18:44:25 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9784-1: Apache HTTP Server vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9784-1-apache-http-server-vulnerabilities-9132fc65</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9784-1-apache-http-server-vulnerabilities-9132fc65</guid>
+      <description><![CDATA[A remote attacker could possibly use this issue to bypass authentication requirements. (CVE-2026-106165) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability when handling per-directory SSLVerifyClient configuration. A remote attacker could possibly use this issue to cause a denial of service. (CVE-2026-128881) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability during connection shutdown with HTTP/2.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:36:14 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9784-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
     <item>
@@ -104,6 +149,15 @@
       <description><![CDATA[ThreatsDay highlighted a zero-click RCE in NVIDIA software, a resurfacing Linux backdoor, and an antivirus driver weaponized to deliver malware. These flaws enable privilege escalation and driver injection without user interaction, allowing attackers to run arbitrary code on vulnerable systems. Administrators should apply vendor patches, update drivers, and enforce signed-driver policies to mitigate the risks.]]></description>
       <pubDate>Thu, 10 Dec 2026 18:07:02 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Vulnerability Management</title>
+      <link>https://secubuzz.com/news/vulnerability-management-74b55910</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vulnerability-management-74b55910</guid>
+      <description><![CDATA[What Is Vulnerability Management? Vulnerability management is the continuous process of finding, assessing, prioritizing, and fixing security weaknesses in an organization’s software, systems, and configurations. Security and IT teams use it to shrink the window attackers have to exploit known flaws.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:04:16 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/glossary/vulnerability-management/">Arctic Wolf</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -402,60 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 14:36:21 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Linux Kernel Race Condition Enables Root Code Execution</title>
-      <link>https://secubuzz.com/news/linux-kernel-race-condition-enables-root-code-exec-f150c898</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-race-condition-enables-root-code-exec-f150c898</guid>
-      <description><![CDATA[A race condition flaw in the Linux kernel, identified as CVE-2026-52910, permits arbitrary code execution with root privileges. The vulnerability exploits a timing error in kernel memory handling, enabling attackers to elevate privileges without authentication. CISA has added the flaw to its KEV list; vendors should apply the latest kernel patch or update to mitigate the risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:28:05 GMT</pubDate>
-      <source url="https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Palo Alto PAN-OS Vulnerabilities Exploited in Wild</title>
-      <link>https://secubuzz.com/news/palo-alto-pan-os-vulnerabilities-exploited-in-wild-6c4ce499</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-pan-os-vulnerabilities-exploited-in-wild-6c4ce499</guid>
-      <description><![CDATA[Palo Alto Networks disclosed that PAN-OS and Prisma Access versions contain multiple vulnerabilities, including CVE-2026-0342, which is actively exploited in the wild. CVE-2026-0342 allows improper signature validation, while CVE-2026-0343 enables authenticated remote code execution through malformed packet handling. Administrators should apply the latest PAN-OS and Prisma Access patches or upgrade to supported releases to mitigate the vulnerabilities.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:21:45 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Nestlé Confirms Data Breach After Two Groups Claim</title>
-      <link>https://secubuzz.com/news/nestl-confirms-data-breach-after-two-groups-claim-6774c9f7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nestl-confirms-data-breach-after-two-groups-claim-6774c9f7</guid>
-      <description><![CDATA[Nestlé confirmed a data breach after two cybercrime groups publicly claimed responsibility. The groups alleged they accessed employee, consumer, and partner data, though Nestlé provided no further details, and the breach remains unquantified. The company has not disclosed the breach scope or remedial actions, leaving the extent of exposure uncertain.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:21:00 GMT</pubDate>
-      <source url="https://therecord.media/nestle-data-breach-two-groups-claim-hack">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Important Redis Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-important-redis-security-update-c5644ba6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-important-redis-security-update-c5644ba6</guid>
-      <description><![CDATA[Red Hat released an Important update for Redis on RHEL 9, fixing flaws that could allow unauthorized access or denial of service. The advisory cites CVSS base scores but no CVE IDs, indicating multiple undisclosed vulnerabilities. Red Hat recommends applying the update immediately and verifying deployment to ensure all affected components are patched.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:11:56 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112713">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Australian Grocery Chain Shuts Down Online Platforms</title>
-      <link>https://secubuzz.com/news/australian-grocery-chain-shuts-down-online-platfor-9051e20e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/australian-grocery-chain-shuts-down-online-platfor-9051e20e</guid>
-      <description><![CDATA[A major Australian grocery chain disabled its online platforms after a cyber incident that disrupted service availability. The incident’s scope remains unclear, but the CEO announced no timeframe for restoring systems, indicating a significant operational impact. Security teams should conduct a rapid forensic assessment, isolate affected services, and verify the integrity of critical infrastructure before re-launching.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:10:00 GMT</pubDate>
-      <source url="https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Nestlé Breach Exposes Employee, Consumer, Partner Data</title>
-      <link>https://secubuzz.com/news/nestl-breach-exposes-employee-consumer-partner-dat-b591e1d5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nestl-breach-exposes-employee-consumer-partner-dat-b591e1d5</guid>
-      <description><![CDATA[Nestlé confirmed that attackers breached its systems and accessed employee, consumer, and partner data, exposing sensitive personal information. The breach involved unauthorized access to internal databases, but the company has not disclosed the exact data categories or breach duration. Nestlé urged affected parties to monitor accounts, change credentials, and implemented additional security controls while investigating the incident.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:04:41 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
