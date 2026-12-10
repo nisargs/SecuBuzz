@@ -9320,5 +9320,12 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135313",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315",
   "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
-  "https://security.paloaltonetworks.com/CVE-2026-0339"
+  "https://security.paloaltonetworks.com/CVE-2026-0339",
+  "https://security.paloaltonetworks.com/CVE-2026-0337",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135319",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135321",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-282",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+  "https://security.paloaltonetworks.com/CVE-2026-0338",
+  "https://security.paloaltonetworks.com/CVE-2026-0333"
 ]

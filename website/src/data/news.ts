@@ -261,6 +261,48 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "palo-alto-networks-patches-idira-pam-log-disclosur-fe6bbe6d",
+    "title": "Palo Alto Networks Patches Idira PAM Log Disclosure Flaw",
+    "summary": "Palo Alto Networks issued a security advisory for CVE-2026-0337 affecting Idira PAM Self-Hosted Privileged Session Manager instances. The medium-severity flaw stems from sensitive information disclosure mechanisms that expose confidential system details within local deployment logs. Administrators must apply the latest software updates and restrict access to deployment logging files to mitigate exposure risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0337",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0337"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-networks-patches-idira-pam-log-disclosur",
+      "article-fe6bbe6d",
+      "fe6bbe6d",
+      "palo-alto-networks-patches-idira-pam-log-disclosur-7ae305",
+      "palo-alto-networks-patches-idira-pam-log-disclosure-flaw"
+    ]
+  },
+  {
+    "slug": "idira-secrets-manager-vulnerable-to-man-in-the-mid-7642ade8",
+    "title": "Idira Secrets Manager Vulnerable to Man-in-the-Middle Code Execution",
+    "summary": "Palo Alto Networks disclosed a security vulnerability in Idira Secrets Manager affecting Windows operating system deployments. Designated as CVE-2026-0333 with a medium severity rating, the flaw permits man-in-the-middle attackers to execute arbitrary code during communications. Security teams should implement official patches from the vendor and enforce encrypted communication channels to mitigate execution risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0333",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0333"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "idira-secrets-manager-vulnerable-to-man-in-the-mid",
+      "article-7642ade8",
+      "7642ade8",
+      "idira-secrets-manager-vulnerable-to-man-in-the-mid-7ae305",
+      "idira-secrets-manager-vulnerable-to-man-in-the-middle-code-e"
+    ]
+  },
+  {
     "slug": "palo-alto-discloses-idira-pam-authorization-flaw-c-dc3b557f",
     "title": "Palo Alto Discloses Idira PAM Authorization Flaw CVE-2026-0339",
     "summary": "Palo Alto Networks PSIRT disclosed CVE-2026-0339 affecting Idira PAM Self-Hosted Digital Vault. The vulnerability is an improper authorization flaw rated MEDIUM severity, indicating inadequate access control enforcement within the Digital Vault component. Administrators operating Idira PAM Self-Hosted should review the Palo Alto Networks PSIRT advisory for CVE-2026-0339 and apply vendor-provided remediation guidance to affected deployments.",
@@ -3260,6 +3302,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "idira-pam-flaw-exposes-sensitive-data-in-deploymen-d0f0b0a0",
+    "title": "Idira PAM Flaw Exposes Sensitive Data in Deployment Logs",
+    "summary": "Palo Alto Networks identified an information disclosure flaw in Idira PAM Self-Hosted Password Vault Web Access deployment logs. Tracked as CVE-2026-0338 with a medium severity rating, the vulnerability allows unauthorized exposure of sensitive operational data within log files. System administrators must apply vendor-supplied patches and restrict permissions on deployment logs to prevent unauthorized data exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0338",
+    "publishedAt": "2026-12-09T10:20:00.000Z",
+    "cves": [
+      "CVE-2026-0338"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "idira-pam-flaw-exposes-sensitive-data-in-deploymen",
+      "article-d0f0b0a0",
+      "d0f0b0a0",
+      "idira-pam-flaw-exposes-sensitive-data-in-deploymen-7ae305",
+      "idira-pam-flaw-exposes-sensitive-data-in-deployment-logs"
+    ]
+  },
+  {
     "slug": "nestl-investigates-breach-claims-by-two-hacking-gr-476650a6",
     "title": "Nestlé Investigates Breach Claims by Two Hacking Groups",
     "summary": "Nestlé is investigating claims that two hacking groups breached its systems, with one group demanding an $80 million ransom. The company has not reported any operational impact or data exfiltration yet, and has engaged third-party cybersecurity experts to assess the incident.",
@@ -3578,6 +3641,44 @@ export const news: NewsBrief[] = [
       "article-71362a75",
       "71362a75",
       "rawtrail-monitors-claude-code-activity-on-macos-42cc9f"
+    ]
+  },
+  {
+    "slug": "fortinet-fixes-unauthenticated-dos-flaw-across-mul-efd1d0e9",
+    "title": "Fortinet Fixes Unauthenticated DoS Flaw Across Multiple Products",
+    "summary": "Fortinet disclosed a resource exhaustion vulnerability affecting the web management interfaces of FortiMail, FortiVoice, FortiRecorder, and FortiNDR devices. Classified as CWE-1050 with a CVSSv3 score of 7.3, the flaw allows unauthenticated remote attackers to trigger denial-of-service conditions using crafted HTTP requests. Network administrators should update affected appliance software to the latest versions to mitigate potential resource depletion attacks.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-282",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-fixes-unauthenticated-dos-flaw-across-mul",
+      "article-efd1d0e9",
+      "efd1d0e9",
+      "fortinet-fixes-unauthenticated-dos-flaw-across-mul-3bcda5",
+      "fortinet-fixes-unauthenticated-dos-flaw-across-multiple-prod"
+    ]
+  },
+  {
+    "slug": "fortinet-discloses-critical-password-recovery-vuln-00e2ec8c",
+    "title": "Fortinet Discloses Critical Password Recovery Vulnerability",
+    "summary": "Fortinet reported a critical security flaw involving a weak password recovery mechanism affecting user account authentication systems. Classified under CWE-640 with a CVSSv3 score of 9.1, the vulnerability enables unauthenticated remote attackers to gain unauthorized access to user accounts. Security administrators should consult Fortinet FortiGuard PSIRT advisories to apply recommended firmware updates and enforce updated access controls.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-discloses-critical-password-recovery-vuln",
+      "article-00e2ec8c",
+      "00e2ec8c",
+      "fortinet-discloses-critical-password-recovery-vuln-3bcda5",
+      "fortinet-discloses-critical-password-recovery-vulnerability"
     ]
   },
   {
@@ -5908,6 +6009,48 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "microsoft-smb-client-flaw-exposes-network-informat-c82d45c7",
+    "title": "Microsoft SMB Client Flaw Exposes Network Information",
+    "summary": "Microsoft reported an information disclosure vulnerability affecting the Windows SMB Client component accessible over local or remote networks. Tracked as CVE-2026-135319, the security flaw stems from the use of an uninitialized resource, enabling unauthorized threat actors to access sensitive network data. Security administrators should apply Microsoft security updates to mitigate network exposure risks across affected Windows systems.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135319",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135319"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-smb-client-flaw-exposes-network-informat",
+      "article-c82d45c7",
+      "c82d45c7",
+      "microsoft-smb-client-flaw-exposes-network-informat-1fce4a",
+      "microsoft-smb-client-flaw-exposes-network-information"
+    ]
+  },
+  {
+    "slug": "microsoft-windows-file-server-resource-management-c3983f2c",
+    "title": "Microsoft Windows File Server Resource Management Privilege Escalation Flaw",
+    "summary": "Microsoft identified a local elevation of privilege vulnerability in the Windows File Server Resource Management Service. Designated as CVE-2026-135321, the flaw is caused by improper neutralization of special elements in a command, permitting authorized attackers to execute arbitrary commands locally. Enterprise administrators must deploy official Microsoft patches to prevent local users from gaining unauthorized elevated system privileges.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135321",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135321"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-windows-file-server-resource-management",
+      "article-c3983f2c",
+      "c3983f2c",
+      "microsoft-windows-file-server-resource-management-1fce4a",
+      "microsoft-windows-file-server-resource-management-privilege-"
     ]
   },
   {
@@ -9614,140 +9757,6 @@ export const news: NewsBrief[] = [
       "4c5ffbfd",
       "red-hat-releases-moderate-iscsi-initiator-utils-up-2ee4a7",
       "red-hat-releases-moderate-iscsi-initiator-utils-update-for-r"
-    ]
-  },
-  {
-    "slug": "palo-alto-ai-papers-accepted-to-neurips-2026-517eec55",
-    "title": "Palo Alto AI Papers Accepted to NeurIPS 2026",
-    "summary": "Palo Alto Networks presented two original AI security papers at the NeurIPS 2026 main conference. The research introduces novel methods for testing model alignment and safeguarding AI evaluators against misalignment risks. The acceptance highlights Palo Alto’s commitment to advancing AI security research within the academic community, reinforcing industry-academic collaboration globally.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
-    "publishedAt": "2026-12-07T23:00:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-ai-papers-accepted-to-neurips-2026",
-      "article-517eec55",
-      "517eec55",
-      "palo-alto-ai-papers-accepted-to-neurips-2026-28dacd"
-    ]
-  },
-  {
-    "slug": "cisa-catalogs-critical-azure-api-vulnerability-6380c80f",
-    "title": "CISA Catalogs Critical Azure API Vulnerability",
-    "summary": "CISA added a critical Azure API flaw to its KEV catalog, flagging a high-risk vulnerability in Microsoft Azure services. Microsoft issued a platform-side fix in November, yet detailed information about the flaw remains unavailable, limiting public insight. Administrators should apply the latest Microsoft patches, review Azure API configurations, and monitor for anomalous activity to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-    "publishedAt": "2026-12-07T22:53:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-catalogs-critical-azure-api-vulnerability",
-      "article-6380c80f",
-      "6380c80f",
-      "cisa-catalogs-critical-azure-api-vulnerability-1f58ae"
-    ]
-  },
-  {
-    "slug": "git-lfs-vulnerabilities-enable-command-execution-ee835736",
-    "title": "Git LFS Vulnerabilities Enable Command Execution",
-    "summary": "Git LFS incorrectly parsed .lfsconfig values, enabling a malicious repository to execute commands during fetch or add operations. The flaw, listed as CVE-2026-105802, CVE-2026-105803, CVE-2026-69260, and CVE-2026-69261, also allows shell metacharacter exploitation via SSH URLs and sensitive data leakage through forwarded Cookie headers. Ubuntu’s USN-9723-1 update patches the parsing logic, SSH command construction, and header forwarding to prevent code execution.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9723-1",
-    "publishedAt": "2026-12-07T22:45:46.000Z",
-    "cves": [
-      "CVE-2026-105802",
-      "CVE-2026-105803",
-      "CVE-2026-69260",
-      "CVE-2026-69261"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "git-lfs-vulnerabilities-enable-command-execution",
-      "article-ee835736",
-      "ee835736",
-      "git-lfs-vulnerabilities-enable-command-execution-7e2623"
-    ]
-  },
-  {
-    "slug": "mops-stealer-distributed-via-3-500-github-repos-4d22fcdb",
-    "title": "Mops Stealer Distributed via 3,500+ GitHub Repos",
-    "summary": "A Mops Stealer campaign has been mapped across more than 3,500 GitHub repositories, using counterfeit software downloads to lure developers. The malware harvests credentials and developer data, exploiting trust in open-source distribution channels; no active exploitation of a specific vulnerability is reported. Security teams should remove the malicious packages, update repository signatures, and monitor for credential exfiltration.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/github-mops-stealer",
-    "publishedAt": "2026-12-07T22:38:58.312Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mops-stealer-distributed-via-3-500-github-repos",
-      "article-4d22fcdb",
-      "4d22fcdb",
-      "mops-stealer-distributed-via-3-500-github-repos-7682f4"
-    ]
-  },
-  {
-    "slug": "red-enterprise-linux-9-zstd-update-addresses-vulne-343c4c4c",
-    "title": "Red Enterprise Linux 9 zstd Update Addresses Vulnerabilities",
-    "summary": "Red Enterprise Linux 9 users must update the zstd compression library to patch multiple vulnerabilities that could enable arbitrary code execution. The flaws carry an Important impact rating; CVSS base scores are listed in the CVE references, indicating moderate to high exploitability. Red Hat advises installing the latest RHEL 9 zstd packages immediately and verifying package integrity before deployment.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109348",
-    "publishedAt": "2026-12-07T22:38:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-enterprise-linux-9-zstd-update-addresses-vulne",
-      "article-343c4c4c",
-      "343c4c4c",
-      "red-enterprise-linux-9-zstd-update-addresses-vulne-2ee490",
-      "red-enterprise-linux-9-zstd-update-addresses-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "red-enterprise-linux-10-2-update-for-iscsi-initiat-e5d3652e",
-    "title": "Red Enterprise Linux 10.2 Update for iscsi-initiator-utils",
-    "summary": "Red Enterprise Linux 10.2 Extended Update Support users need to patch iscsi-initiator-utils to fix vulnerabilities that could allow attackers to gain unauthorized access. The issues are rated Moderate, with CVSS base scores provided via CVE links, suggesting low to moderate exploitability. Red Hat recommends applying the iscsi-initiator-utils update promptly; users should download the latest RHEL 10.2 packages and verify integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109885",
-    "publishedAt": "2026-12-07T22:36:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-enterprise-linux-10-2-update-for-iscsi-initiat",
-      "article-e5d3652e",
-      "e5d3652e",
-      "red-enterprise-linux-10-2-update-for-iscsi-initiat-2ee4a4",
-      "red-enterprise-linux-10-2-update-for-iscsi-initiator-utils"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-iscsi-initiator-utils-up-36081de8",
-    "title": "Red Hat releases moderate iscsi-initiator-utils update",
-    "summary": "Red Hat released a moderate update for iscsi-initiator-utils on RHEL 8, fixing vulnerabilities that could allow remote code execution via iSCSI sessions. The advisory lists CVE references but no public exploit; CVSS scores indicate moderate severity, potentially enabling unauthenticated attackers to compromise systems. Apply the patch via yum/dnf immediately and monitor iSCSI traffic for anomalies to mitigate exploitation risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109883",
-    "publishedAt": "2026-12-07T22:33:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-iscsi-initiator-utils-up",
-      "article-36081de8",
-      "36081de8",
-      "red-hat-releases-moderate-iscsi-initiator-utils-up-2ee4a4",
-      "red-hat-releases-moderate-iscsi-initiator-utils-update"
     ]
   }
 ];
