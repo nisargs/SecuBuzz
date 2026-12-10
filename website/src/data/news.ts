@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ransomware-server-exposes-238-fortigate-compromise-67f92502",
+    "title": "Ransomware Server Exposes 238 FortiGate Compromises",
+    "summary": "An exposed ransomware staging server disclosed that 238 Fortinet FortiGate firewalls were compromised across 27 countries. The attackers used the compromised devices to steal credentials and infiltrate corporate networks, facilitating ransomware attacks. Fortinet has issued a security advisory and recommends updating firmware and tightening access controls to mitigate further exploitation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "publishedAt": "2026-12-10T23:15:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ransomware-server-exposes-238-fortigate-compromise",
+      "article-67f92502",
+      "67f92502",
+      "ransomware-server-exposes-238-fortigate-compromise-5a36df",
+      "ransomware-server-exposes-238-fortigate-compromises"
+    ]
+  },
+  {
     "slug": "cisco-ios-and-ios-xe-software-snmpv3-configuration-cda84c60",
     "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
     "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. The flaw is tracked as CVE-2025-20151.",
@@ -3007,6 +3026,90 @@ export const news: NewsBrief[] = [
       "8a05f94b",
       "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
       "adaptive-vendor-reviews-address-evolving-third-party-securit"
+    ]
+  },
+  {
+    "slug": "philips-hue-bridge-pro-firmware-upload-rce-vulnera-2093237a",
+    "title": "Philips Hue Bridge Pro Firmware Upload RCE Vulnerability",
+    "summary": "A firmware upload flaw in Signify Philips Hue Bridge Pro permits network-adjacent attackers to execute arbitrary code. The flaw arises from incorrect order of operations during firmware validation, allowing bypass of authentication despite requiring credentials; CVE-2026-149728 carries a CVSS score of 3.9, indicating low-severity impact. Signify has released a patch; users should update firmware immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "LOW",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1260/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149728"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "philips-hue-bridge-pro-firmware-upload-rce-vulnera",
+      "article-2093237a",
+      "2093237a",
+      "philips-hue-bridge-pro-firmware-upload-rce-vulnera-77f437",
+      "philips-hue-bridge-pro-firmware-upload-rce-vulnerability"
+    ]
+  },
+  {
+    "slug": "philips-hue-bridge-pro-firmware-upload-race-condit-944413b9",
+    "title": "Philips Hue Bridge Pro Firmware Upload Race Condition Bypass",
+    "summary": "A race condition in the firmware upload process of Signify Philips Hue Bridge Pro allows attackers to bypass authentication. The flaw, identified as CVE-2026-149727, has a CVSS score of 7.5 and enables unauthenticated remote code execution without credential use. Signify has issued a patch; administrators should apply the firmware update promptly to close the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1259/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149727"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "philips-hue-bridge-pro-firmware-upload-race-condit",
+      "article-944413b9",
+      "944413b9",
+      "philips-hue-bridge-pro-firmware-upload-race-condit-77f434",
+      "philips-hue-bridge-pro-firmware-upload-race-condition-bypass"
+    ]
+  },
+  {
+    "slug": "philips-hue-bridge-pro-updated-race-condition-bypa-1065854b",
+    "title": "Philips Hue Bridge Pro Updated Race Condition Bypass",
+    "summary": "An updated firmware upload race condition in Signify Philips Hue Bridge Pro permits attackers to bypass authentication. CVE-2026-149726, with a CVSS score of 7.5, exploits a race condition that allows unauthenticated remote code execution on the device. Signify has issued a firmware patch; administrators should apply the update immediately and verify device integrity to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1258/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149726"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "philips-hue-bridge-pro-updated-race-condition-bypa",
+      "article-1065854b",
+      "1065854b",
+      "philips-hue-bridge-pro-updated-race-condition-bypa-77f434",
+      "philips-hue-bridge-pro-updated-race-condition-bypass"
+    ]
+  },
+  {
+    "slug": "zdi-26-1257-pwn2own-philips-hue-bridge-pro-firmwar-dbdf4c25",
+    "title": "ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
+    "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149725.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1257/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149725"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1257-pwn2own-philips-hue-bridge-pro-firmwar",
+      "article-dbdf4c25",
+      "dbdf4c25",
+      "zdi-26-1257-pwn2own-philips-hue-bridge-pro-firmwar-77f434",
+      "zdi-26-1257-pwn2own-philips-hue-bridge-pro-firmware-upload-r"
     ]
   },
   {
@@ -9756,104 +9859,6 @@ export const news: NewsBrief[] = [
       "6029e414",
       "campaign-uses-prompt-injection-to-steal-git-reposi-448741",
       "campaign-uses-prompt-injection-to-steal-git-repositories"
-    ]
-  },
-  {
-    "slug": "cloudflare-and-nebius-partner-to-secure-ai-applica-d29d8209",
-    "title": "Cloudflare and Nebius Partner to Secure AI Applications Against DDoS and API Threats",
-    "summary": "Cloudflare and Nebius announced a partnership on December 8, 2026, to help enterprises keep AI applications online and protect the interfaces that users and software agents rely on. The joint announcement published by Nebius outlines plans to bring Cloudflare’s DDoS protection, web application firewall, API security, and global load balancing directly into Nebius Cloud.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/cloudflare-nebius-partnership/",
-    "publishedAt": "2026-12-08T16:38:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-and-nebius-partner-to-secure-ai-applica",
-      "article-d29d8209",
-      "d29d8209",
-      "cloudflare-and-nebius-partner-to-secure-ai-applica-5310bc",
-      "cloudflare-and-nebius-partner-to-secure-ai-applications-agai"
-    ]
-  },
-  {
-    "slug": "we-compared-two-phishing-triage-workflows-here-s-h-cf25b8ac",
-    "title": "We Compared Two Phishing Triage Workflows. Here’s How Proactive Threat Intel Changed SOC’s Workload.",
-    "summary": "By the time a phishing link reaches your SOC, another team may already have traced where it leads, captured the fake sign-in page, and identified related domains. If that evidence is hard to find, your analysts may have to piece it together again while the alert queue keeps growing.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/we-compared-two-phishing-triage-workflows-heres-how-proactive-threat-intel-changed-socs-workload/",
-    "publishedAt": "2026-12-08T16:29:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "we-compared-two-phishing-triage-workflows-here-s-h",
-      "article-cf25b8ac",
-      "cf25b8ac",
-      "we-compared-two-phishing-triage-workflows-here-s-h-3641eb",
-      "we-compared-two-phishing-triage-workflows-here-s-how-proacti"
-    ]
-  },
-  {
-    "slug": "kora-security-secures-20m-funding-after-stealth-ex-69ab3995",
-    "title": "Kora Security Secures $20M Funding After Stealth Exit",
-    "summary": "Kora Security has emerged from stealth mode after securing $20 million in funding. The startup offers a platform that deploys forward-deployed engineers alongside a specialized AI agent builder and evaluation infrastructure. The funding positions Kora to expand its AI-driven security services, accelerate market adoption, and enhance its engineering capabilities globally.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-    "publishedAt": "2026-12-08T16:29:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "kora-security-secures-20m-funding-after-stealth-ex",
-      "article-69ab3995",
-      "69ab3995",
-      "kora-security-secures-20m-funding-after-stealth-ex-4cf103",
-      "kora-security-secures-20m-funding-after-stealth-exit"
-    ]
-  },
-  {
-    "slug": "ivanti-addresses-critical-flaws-in-itsm-and-virtua-4b55ef91",
-    "title": "Ivanti Addresses Critical Flaws in ITSM and Virtual Traffic Manager",
-    "summary": "Ivanti disclosed six security vulnerabilities affecting its IT Service Management and Virtual Traffic Manager enterprise products. The two critical flaws allow unauthenticated remote attackers to execute arbitrary code on ITSM servers and gain complete administrative access to Virtual Traffic Manager devices. Security administrators must deploy the vendor updates immediately to mitigate potential exploitation of affected appliances.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ivanti-itsm-security-flaws/",
-    "publishedAt": "2026-12-08T16:17:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-addresses-critical-flaws-in-itsm-and-virtua",
-      "article-4b55ef91",
-      "4b55ef91",
-      "ivanti-addresses-critical-flaws-in-itsm-and-virtua-278bf1",
-      "ivanti-addresses-critical-flaws-in-itsm-and-virtual-traffic-"
-    ]
-  },
-  {
-    "slug": "tinyxml2-vulnerabilities-enable-dos-via-assertion-28ff36e9",
-    "title": "TinyXML2 Vulnerabilities Enable DoS via Assertion Failure",
-    "summary": "TinyXML2 library contains CVE-2024-50614 and CVE-2024-50615 flaws that let attackers craft XML files triggering assertion failures. The bugs mishandle character references, causing application crashes and denial of service; no remote code execution is possible. Ubuntu Security Advisories recommend updating to patched TinyXML2 releases or applying vendor patches to eliminate the denial-of-service risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9727-1",
-    "publishedAt": "2026-12-08T16:03:02.000Z",
-    "cves": [
-      "CVE-2024-50614",
-      "CVE-2024-50615"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "tinyxml2-vulnerabilities-enable-dos-via-assertion",
-      "article-28ff36e9",
-      "28ff36e9",
-      "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
-      "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
     ]
   }
 ];

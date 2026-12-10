@@ -102,6 +102,87 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-133289",
+    "cveID": "CVE-2026-133289",
+    "slug": "cve-2026-133289",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. Costly Unicode normalization in ASP.NET Core Identity can be triggered with crafted input to consume excessive CPU and cause a denial of service.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133289"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-133291",
+    "cveID": "CVE-2026-133291",
+    "slug": "cve-2026-133291",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. MVC XML formatter registration can mishandle validation of System.Xml.Linq.XObject and System.Xml.XmlNode graphs, allowing crafted requests to consume excessive resources.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cxwx-m655-xx65"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133291"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-126835",
+    "cveID": "CVE-2026-126835",
+    "slug": "cve-2026-126835",
+    "vendor": "npm",
+    "product": "mongodb",
+    "name": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-923",
+    "ransomware": false,
+    "description": "Node.js applications that accept connection strings from less trusted sources (e.g., the user) may share bearer tokens with the domain specified in the connection string, even if that domain is not allowed to receive these tokens. When constructing a MongoClient, a Node.js application may provide both an OIDC_CALLBACK (or OIDC_HUMAN_CALLBACK) and an ENVIRONMENT.",
+    "requiredAction": "Upgrade mongodb to version 7.9.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126835"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-133296",
     "cveID": "CVE-2026-133296",
     "slug": "cve-2026-133296",
@@ -1508,83 +1589,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95855"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-95854",
-    "cveID": "CVE-2026-95854",
-    "slug": "cve-2026-95854",
-    "vendor": "npm",
-    "product": "@circleci/mcp-server-circleci",
-    "name": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 4.4,
-    "severity": "Medium",
-    "cwe": "CWE-269",
-    "ransomware": false,
-    "description": "The MCP tools run_pipeline, rerun_workflow, and run_rollback_pipeline were not annotated with destructiveHint, meaning MCP clients and hosts had no machine-readable signal that invoking these tools could trigger irreversible or high-impact actions (e.g., re-running or rolling back a CI pipeline).",
-    "requiredAction": "Upgrade @circleci/mcp-server-circleci to version 0.18.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8xjg-jpfh-5257"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95854"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-71484",
-    "cveID": "CVE-2026-71484",
-    "slug": "cve-2026-71484",
-    "vendor": "npm",
-    "product": "@contract-case/case-connector",
-    "name": "ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 7.3,
-    "severity": "High",
-    "cwe": "CWE-94",
-    "ransomware": false,
-    "description": "@contract-case/case-connector@0.29.1 starts an unauthenticated gRPC server on loopback when executed. The LOAD_PLUGIN request handler passes the caller-supplied moduleNames field directly into a Node.js dynamic import() call without any validation of the module specifier.",
-    "requiredAction": "Upgrade @contract-case/case-connector to version 0.30.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q786-2x7v-hqmc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71484"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-q27g-6v5j-m8v3",
-    "cveID": "GHSA-q27g-6v5j-m8v3",
-    "slug": "ghsa-q27g-6v5j-m8v3",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus's S3 assets become unavailable after a burst of malformed transformations",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "When making many malformed transformation requests at once, at some point, all assets are being served as 403.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q27g-6v5j-m8v3"
       }
     ],
     "source": "GITHUB"
