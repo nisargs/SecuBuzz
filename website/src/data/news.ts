@@ -11,6 +11,85 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-generated-cuda-kernels-still-unsafe-after-tests-63dd5550",
+    "title": "AI-Generated CUDA Kernels Still Unsafe After Tests",
+    "summary": "Eight AI models produced CUDA kernels for NVIDIA GPUs, and 5.9% of 2,876 accepted kernels violated memory safety by reading beyond buffer bounds, accessing unwritten memory, or allowing thread data races. These unsafe kernels could cause memory corruption or unpredictable execution in GPU workloads.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/",
+    "publishedAt": "2026-12-10T06:30:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-generated-cuda-kernels-still-unsafe-after-tests",
+      "article-63dd5550",
+      "63dd5550",
+      "ai-generated-cuda-kernels-still-unsafe-after-tests-2479a3"
+    ]
+  },
+  {
+    "slug": "arista-ng-firewall-command-injection-rce-vulnerabi-32ffa2d3",
+    "title": "Arista NG Firewall Command Injection RCE Vulnerability",
+    "summary": "Arista NG Firewall’s upload command injection flaw, CVE-2026-136817, permits authenticated remote attackers to execute arbitrary code. With a CVSS score of 7.2, the vulnerability requires valid credentials and can compromise firewall configuration and network traffic. Arista released a patch; administrators should update firmware and enforce least-privilege access controls to mitigate the RCE.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-136817"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "arista-ng-firewall-command-injection-rce-vulnerabi",
+      "article-32ffa2d3",
+      "32ffa2d3",
+      "arista-ng-firewall-command-injection-rce-vulnerabi-77f433",
+      "arista-ng-firewall-command-injection-rce-vulnerability"
+    ]
+  },
+  {
+    "slug": "adobe-acrobat-reader-jbig2-oob-write-rce-4eebcf35",
+    "title": "Adobe Acrobat Reader JBIG2 OOB Write RCE",
+    "summary": "Adobe Acrobat Reader DC’s JBIG2 parser contains an out-of-bounds write flaw, CVE-2026-140208, enabling remote code execution. The CVSS rating is 7.8; exploitation requires user interaction, such as opening a malicious file, and can compromise the host system. Adobe has issued a patch; users should install the update and avoid opening untrusted documents to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140208"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-acrobat-reader-jbig2-oob-write-rce",
+      "article-4eebcf35",
+      "4eebcf35",
+      "adobe-acrobat-reader-jbig2-oob-write-rce-77f431"
+    ]
+  },
+  {
+    "slug": "adobe-acrobat-reader-jpeg2000-oob-write-rce-e3362886",
+    "title": "Adobe Acrobat Reader JPEG2000 OOB Write RCE",
+    "summary": "Adobe Acrobat Reader DC’s JPEG2000 parser has an out-of-bounds write flaw, CVE-2026-140198, that allows remote code execution. With a CVSS score of 7.8, the vulnerability needs user interaction, such as opening a malicious file, and can compromise the system. Adobe released a patch; users should apply it promptly and avoid opening untrusted documents to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140198"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-acrobat-reader-jpeg2000-oob-write-rce",
+      "article-e3362886",
+      "e3362886",
+      "adobe-acrobat-reader-jpeg2000-oob-write-rce-77f430"
+    ]
+  },
+  {
     "slug": "nginx-discloses-six-security-flaws-that-could-let-d9a104fb",
     "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
     "summary": "NGINX released version 1.30.9 on December 9, 2026, to fix six security vulnerabilities that can disrupt web traffic or expose server memory under certain configurations. The official release notes detail issues in request handling, TLS 1.3, HTTP/3, and MP4 processing. All six fixes are also available in NGINX Open Source 1.31.11, the mainline release.",
@@ -258,6 +337,26 @@ export const news: NewsBrief[] = [
       "a8dce6be",
       "unit-42-details-active-exploitation-of-nemesiis-vu-7b914b",
       "unit-42-details-active-exploitation-of-nemesiis-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "idira-pam-self-hosted-session-fixation-via-saml-8d9bca8f",
+    "title": "Idira PAM Self-Hosted Session Fixation via SAML",
+    "summary": "Idira PAM Self-Hosted is vulnerable to session fixation through its SAML login flow, as identified by CVE-2026-0332. The flaw allows an attacker to set a valid session identifier before authentication, enabling hijacked sessions after user login. Administrators should apply the vendor-issued patch, enforce strict session token regeneration post-login, and monitor for anomalous session usage.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0332",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0332"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "idira-pam-self-hosted-session-fixation-via-saml",
+      "article-8d9bca8f",
+      "8d9bca8f",
+      "idira-pam-self-hosted-session-fixation-via-saml-7ae305"
     ]
   },
   {
@@ -925,23 +1024,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisco-secure-email-cve-2026-131530-exploited-b62b133c",
-    "title": "Cisco Secure Email CVE-2026-131530 Exploited",
-    "summary": "Cisco Secure Email Gateway is affected by CVE-2026-131530, a code injection vulnerability that has been exploited. The flaw permits critical remote code execution by injecting malicious code into the email processing pipeline, threatening infrastructure integrity. Cisco released a patch; administrators should apply it immediately and monitor for anomalous daily activity.",
+    "slug": "cisco-secure-email-gateway-vulnerability-cve-2026-8e623495",
+    "title": "Cisco Secure Email Gateway Vulnerability CVE-2026-131530 Exploited, Root Access Granted",
+    "summary": "Cisco Secure Email Gateway was compromised by CVE-2026-131530, a code injection flaw in its anti-spam engine. The vulnerability allows unauthenticated remote attackers to inject malicious code, achieving root-level execution and disrupting email filtering, policy enforcement, and internal traffic visibility. Cisco released patches; administrators must apply them immediately, verify anti-spam engine integrity, and monitor for anomalous activity to mitigate the breach.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "MEDIUM",
     "source": "Canadian Centre for Cyber Security",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250",
     "publishedAt": "2026-12-09T19:15:58.000Z",
     "cves": [
       "CVE-2026-131530"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+      }
+    ],
     "aliases": [
-      "cisco-secure-email-cve-2026-131530-exploited",
-      "article-b62b133c",
-      "b62b133c",
-      "cisco-secure-email-cve-2026-131530-exploited-1b599e"
+      "cisco-secure-email-gateway-vulnerability-cve-2026",
+      "article-8e623495",
+      "8e623495",
+      "cisco-secure-email-gateway-vulnerability-cve-2026-1b599e",
+      "cisco-secure-email-gateway-vulnerability-cve-2026-131530-exp"
     ]
   },
   {
@@ -3644,6 +3749,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "gui-path-traversal-lets-unauthenticated-attacker-b-926b7613",
+    "title": "GUI Path Traversal Lets Unauthenticated Attacker Bypass Auth",
+    "summary": "A path confusion flaw in the Fortinet FortiGuard GUI, scored CVSS 9.8, permits a remote unauthenticated attacker to bypass authentication and execute requests with administrative privileges. The vulnerability arises from improper pathname limitation to a restricted directory, enabling path traversal that escalates privileges without credential verification. Fortinet issued a patch; admins must update firmware immediately and enforce strict path validation.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gui-path-traversal-lets-unauthenticated-attacker-b",
+      "article-926b7613",
+      "926b7613",
+      "gui-path-traversal-lets-unauthenticated-attacker-b-3bcda5",
+      "gui-path-traversal-lets-unauthenticated-attacker-bypass-auth"
+    ]
+  },
+  {
     "slug": "fortinet-fixes-unauthenticated-dos-flaw-across-mul-efd1d0e9",
     "title": "Fortinet Fixes Unauthenticated DoS Flaw Across Multiple Products",
     "summary": "Fortinet disclosed a resource exhaustion vulnerability affecting the web management interfaces of FortiMail, FortiVoice, FortiRecorder, and FortiNDR devices. Classified as CWE-1050 with a CVSSv3 score of 7.3, the flaw allows unauthenticated remote attackers to trigger denial-of-service conditions using crafted HTTP requests. Network administrators should update affected appliance software to the latest versions to mitigate potential resource depletion attacks.",
@@ -4017,6 +4141,27 @@ export const news: NewsBrief[] = [
       "article-add267cb",
       "add267cb",
       "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "zdi-26-1244-adobe-acrobat-reader-dc-annotation-use-0ed21dfe",
+    "title": "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140185.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1244/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140185"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1244-adobe-acrobat-reader-dc-annotation-use",
+      "article-0ed21dfe",
+      "0ed21dfe",
+      "zdi-26-1244-adobe-acrobat-reader-dc-annotation-use-77f430",
+      "zdi-26-1244-adobe-acrobat-reader-dc-annotation-use-after-fre"
     ]
   },
   {
@@ -9628,135 +9773,6 @@ export const news: NewsBrief[] = [
       "d040b624",
       "red-hat-issues-moderate-update-for-iscsi-initiator-2ee4a4",
       "red-hat-issues-moderate-update-for-iscsi-initiator-utils-on-"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-update-for-qt5-qtbase-e200d18d",
-    "title": "Red Hat Releases Moderate Update for qt5-qtbase",
-    "summary": "Red Hat issued a moderate security update for the qt5-qtbase component on Red Hat Enterprise Linux 9. The update addresses multiple vulnerabilities rated Moderate on the CVSS scale, with each CVE listed in the references. Security teams should apply the update immediately to mitigate potential exploitation of the affected Qt libraries.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109336",
-    "publishedAt": "2026-12-08T02:45:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-update-for-qt5-qtbase",
-      "article-e200d18d",
-      "e200d18d",
-      "red-hat-releases-moderate-update-for-qt5-qtbase-2ee490"
-    ]
-  },
-  {
-    "slug": "nestl-faces-ransom-demand-from-emperador-group-7f5254d9",
-    "title": "Nestlé Faces Ransom Demand from Emperador Group",
-    "summary": "Emperador ransomware group claimed to have stolen Nestlé data and demanded $80 million in Bitcoin or Monero. The claim, posted December 6, 2026, includes a 20-day countdown to publish files by December 26, but Nestlé has not confirmed exfiltration. Nestlé is investigating the incident and monitoring for data exposure; security teams should verify data integrity and apply incident response procedures.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
-    "publishedAt": "2026-12-08T02:37:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestl-faces-ransom-demand-from-emperador-group",
-      "article-7f5254d9",
-      "7f5254d9",
-      "nestl-faces-ransom-demand-from-emperador-group-415faa"
-    ]
-  },
-  {
-    "slug": "isc-stormcast-podcast-released-dec-8-2026-80024733",
-    "title": "ISC Stormcast Podcast Released Dec 8, 2026",
-    "summary": "The SANS Internet Storm Center released its weekly Stormcast podcast for Tuesday, December 8th, 2026, providing analysis of recent cyber threats and trends. The episode includes expert commentary and a summary of notable incidents from the past week. Listeners can access the podcast via the ISC website or RSS feed.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33586",
-    "publishedAt": "2026-12-08T02:00:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "isc-stormcast-podcast-released-dec-8-2026",
-      "article-80024733",
-      "80024733",
-      "isc-stormcast-podcast-released-dec-8-2026-57dd82"
-    ]
-  },
-  {
-    "slug": "aarp-shuts-systems-offline-amid-ai-security-concer-55d89fe1",
-    "title": "AARP Shuts Systems Offline Amid AI Security Concerns",
-    "summary": "AARP has taken several online systems offline to reinforce security in response to rapid artificial intelligence developments. The action temporarily disrupts member account access and service availability, but no breach or data loss has been reported. Security teams should monitor for potential AI-driven threats and plan for a phased re-introduction of affected services.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-    "publishedAt": "2026-12-08T01:25:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aarp-shuts-systems-offline-amid-ai-security-concer",
-      "article-55d89fe1",
-      "55d89fe1",
-      "aarp-shuts-systems-offline-amid-ai-security-concer-2ff86f",
-      "aarp-shuts-systems-offline-amid-ai-security-concerns"
-    ]
-  },
-  {
-    "slug": "agentic-ai-enables-web-application-rce-6fa09ded",
-    "title": "Agentic AI Enables Web Application RCE",
-    "summary": "An attacker exploited a vulnerable internet-facing web application to execute commands via legitimate SQL Server functionality. The exploit enabled remote code execution, lateral movement, and persistence across multiple systems, demonstrating an authenticated RCE. Patch the web application, limit SQL Server remote execution privileges, and monitor database activity to mitigate the threat.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Sophos Threat Research",
-    "sourceUrl": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "agentic-ai-enables-web-application-rce",
-      "article-6fa09ded",
-      "6fa09ded",
-      "agentic-ai-enables-web-application-rce-734f99"
-    ]
-  },
-  {
-    "slug": "state-department-confirms-attack-on-diplomat-payme-0afabf8c",
-    "title": "State Department Confirms Attack on Diplomat Payment System",
-    "summary": "A cyberattack targeted the State Department’s SHIFTS system, which distributes housing, transportation, and pay funds to U.S. embassies. The intrusion exploited an undisclosed vulnerability that allowed attackers to alter payment allocations, though no evidence of data exfiltration was reported. The Department has isolated affected servers, applied vendor patches, and is conducting a forensic investigation to assess scope and mitigate risk.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "state-department-confirms-attack-on-diplomat-payme",
-      "article-0afabf8c",
-      "0afabf8c",
-      "state-department-confirms-attack-on-diplomat-payme-7dc11c",
-      "state-department-confirms-attack-on-diplomat-payment-system"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-iscsi-initiator-utils-up-4c5ffbfd",
-    "title": "Red Hat releases moderate iscsi-initiator-utils update for RHEL10",
-    "summary": "Red Hat released a moderate update for iscsi-initiator-utils on RHEL 10, fixing vulnerabilities that could allow remote code execution via iSCSI sessions. The advisory lists CVE references but no public exploit; CVSS scores indicate moderate severity, potentially enabling unauthenticated attackers to compromise systems. Apply the patch via yum/dnf immediately and monitor iSCSI traffic for anomalies to mitigate exploitation risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109967",
-    "publishedAt": "2026-12-07T23:17:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-iscsi-initiator-utils-up",
-      "article-4c5ffbfd",
-      "4c5ffbfd",
-      "red-hat-releases-moderate-iscsi-initiator-utils-up-2ee4a7",
-      "red-hat-releases-moderate-iscsi-initiator-utils-update-for-r"
     ]
   }
 ];

@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:50:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:45:22 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI-Generated CUDA Kernels Still Unsafe After Tests</title>
+      <link>https://secubuzz.com/news/ai-generated-cuda-kernels-still-unsafe-after-tests-63dd5550</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-generated-cuda-kernels-still-unsafe-after-tests-63dd5550</guid>
+      <description><![CDATA[Eight AI models produced CUDA kernels for NVIDIA GPUs, and 5.9% of 2,876 accepted kernels violated memory safety by reading beyond buffer bounds, accessing unwritten memory, or allowing thread data races. These unsafe kernels could cause memory corruption or unpredictable execution in GPU workloads.]]></description>
+      <pubDate>Thu, 10 Dec 2026 06:30:25 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Arista NG Firewall Command Injection RCE Vulnerability</title>
+      <link>https://secubuzz.com/news/arista-ng-firewall-command-injection-rce-vulnerabi-32ffa2d3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arista-ng-firewall-command-injection-rce-vulnerabi-32ffa2d3</guid>
+      <description><![CDATA[Arista NG Firewall’s upload command injection flaw, CVE-2026-136817, permits authenticated remote attackers to execute arbitrary code. With a CVSS score of 7.2, the vulnerability requires valid credentials and can compromise firewall configuration and network traffic. Arista released a patch; administrators should update firmware and enforce least-privilege access controls to mitigate the RCE.]]></description>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
+      <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1250/">ZDI Advisories</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Adobe Acrobat Reader JBIG2 OOB Write RCE</title>
+      <link>https://secubuzz.com/news/adobe-acrobat-reader-jbig2-oob-write-rce-4eebcf35</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adobe-acrobat-reader-jbig2-oob-write-rce-4eebcf35</guid>
+      <description><![CDATA[Adobe Acrobat Reader DC’s JBIG2 parser contains an out-of-bounds write flaw, CVE-2026-140208, enabling remote code execution. The CVSS rating is 7.8; exploitation requires user interaction, such as opening a malicious file, and can compromise the host system. Adobe has issued a patch; users should install the update and avoid opening untrusted documents to prevent exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
+      <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1249/">ZDI Advisories</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Adobe Acrobat Reader JPEG2000 OOB Write RCE</title>
+      <link>https://secubuzz.com/news/adobe-acrobat-reader-jpeg2000-oob-write-rce-e3362886</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adobe-acrobat-reader-jpeg2000-oob-write-rce-e3362886</guid>
+      <description><![CDATA[Adobe Acrobat Reader DC’s JPEG2000 parser has an out-of-bounds write flaw, CVE-2026-140198, that allows remote code execution. With a CVSS score of 7.8, the vulnerability needs user interaction, such as opening a malicious file, and can compromise the system. Adobe released a patch; users should apply it promptly and avoid opening untrusted documents to mitigate the risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
+      <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1248/">ZDI Advisories</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory</title>
       <link>https://secubuzz.com/news/nginx-discloses-six-security-flaws-that-could-let-d9a104fb</link>
@@ -113,6 +149,15 @@
       <description><![CDATA[Unit 42 reports that NemesIIS (CVE-2026-142748) is a critical unauthenticated RCE flaw in Microsoft IIS ASP.NET exploited in the wild. The vulnerability permits arbitrary code execution via crafted requests, with public PoC and confirmed active exploitation. Administrators should apply vendor patches immediately, monitor traffic for suspicious requests, and enable additional logging.]]></description>
       <pubDate>Wed, 09 Dec 2026 22:30:29 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/">Unit 42</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Idira PAM Self-Hosted Session Fixation via SAML</title>
+      <link>https://secubuzz.com/news/idira-pam-self-hosted-session-fixation-via-saml-8d9bca8f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/idira-pam-self-hosted-session-fixation-via-saml-8d9bca8f</guid>
+      <description><![CDATA[Idira PAM Self-Hosted is vulnerable to session fixation through its SAML login flow, as identified by CVE-2026-0332. The flaw allows an attacker to set a valid session identifier before authentication, enabling hijacked sessions after user login. Administrators should apply the vendor-issued patch, enforce strict session token regeneration post-login, and monitor for anomalous session usage.]]></description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
+      <source url="https://security.paloaltonetworks.com/CVE-2026-0332">Palo Alto Networks PSIRT</source>
       <category>CVE</category>
     </item>
     <item>
@@ -410,51 +455,6 @@
       <description><![CDATA[Grafana Enterprise and OSS versions before 12.4.17, 13.0.15, 13.1.12, 13.2.8, 13.3.3, and 12.3.11 contain a privilege-escalation flaw via pending organization invitations during user signup. The flaw lets unauthenticated actors gain elevated rights, exposing dashboards and data, and no public exploit is known. Apply the vendor’s patch or disable pending invitations to mitigate the risk.]]></description>
       <pubDate>Wed, 09 Dec 2026 19:29:58 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Fortra DCS Enables Macro Execution During Attachment Protection</title>
-      <link>https://secubuzz.com/news/fortra-dcs-enables-macro-execution-during-attachme-28887575</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortra-dcs-enables-macro-execution-during-attachme-28887575</guid>
-      <description><![CDATA[Fortra DCS for Windows before 7.1 contains a flaw that allows Office macros to run during attachment password-protection processing. The flaw enables unauthenticated users to execute arbitrary code via crafted attachments, potentially compromising the host, and no public exploit is known. Apply the 7.1 update or disable macro execution in attachment handling to mitigate the risk.]]></description>
-      <pubDate>Wed, 09 Dec 2026 19:24:36 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cisco Secure Email CVE-2026-131530 Exploited</title>
-      <link>https://secubuzz.com/news/cisco-secure-email-cve-2026-131530-exploited-b62b133c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-secure-email-cve-2026-131530-exploited-b62b133c</guid>
-      <description><![CDATA[Cisco Secure Email Gateway is affected by CVE-2026-131530, a code injection vulnerability that has been exploited. The flaw permits critical remote code execution by injecting malicious code into the email processing pipeline, threatening infrastructure integrity. Cisco released a patch; administrators should apply it immediately and monitor for anomalous daily activity.]]></description>
-      <pubDate>Wed, 09 Dec 2026 19:15:58 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>F5 Advises Exploited CVE-2026-144435, CVE-2026-145717</title>
-      <link>https://secubuzz.com/news/f5-advises-exploited-cve-2026-144435-cve-2026-1457-7bff9759</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/f5-advises-exploited-cve-2026-144435-cve-2026-1457-7bff9759</guid>
-      <description><![CDATA[F5 disclosed that CVE-2026-144435 and CVE-2026-145717, affecting BIG-IP APM and AI Guardrails, were actively exploited in the wild. The vulnerabilities allow unauthenticated remote code execution via malformed configuration data, granting attackers full control over affected devices. F5 recommends applying the latest firmware updates for BIG-IP, BIG-IP APM, NGINX Gateway Fabric, and AI Guardrails immediately to mitigate the risk.]]></description>
-      <pubDate>Wed, 09 Dec 2026 19:06:39 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Adobe Issues Patches for Multiple Product Vulnerabilities</title>
-      <link>https://secubuzz.com/news/adobe-issues-patches-for-multiple-product-vulnerab-6ec84712</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adobe-issues-patches-for-multiple-product-vulnerab-6ec84712</guid>
-      <description><![CDATA[Adobe disclosed unspecified vulnerabilities in ColdFusion 2025/2023, Experience Manager Cloud Service, AEM 6.5, eMudhra trust issues, Illustrator 2027/2025, Commerce, Bridge, and Forms. The flaws could enable unauthorized code execution or data exposure, yet no public exploit or CVSS score is disclosed. Adobe advises installing the latest patches for each affected product or applying vendor-issued workarounds.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:59:20 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Canadian Centre Issues Erlang OTP Security Advisory AV26-1247</title>
-      <link>https://secubuzz.com/news/canadian-centre-issues-erlang-otp-security-advisor-776cc729</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/canadian-centre-issues-erlang-otp-security-advisor-776cc729</guid>
-      <description><![CDATA[The Canadian Centre for Cyber Security issued security advisory AV26-1247 on December 9, 2026, identifying vulnerabilities affecting Erlang OTP. Multiple versions of Erlang OTP are listed as affected, with the advisory referencing Security Advisories on GitHub for erlang/otp. The Cyber Centre encourages users and administrators to review the provided web link and apply necessary updates as they become available.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:51:24 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
     </item>
   </channel>
