@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:47:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:47:18 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Critical Update for httpd and mod_http2</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-dee7eb40</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-dee7eb40</guid>
+      <description><![CDATA[A critical update fixes vulnerabilities in Red Hat Enterprise Linux 10’s httpd and mod_http2 modules that could allow remote attackers to exploit the web server. Red Hat Product Security rates the flaws as high severity; exploitation could lead to remote code execution or privilege escalation. Administrators should apply the released patch immediately to mitigate the risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:35:28 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112930">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>NemesIIS Vulnerability Exploited, Honeypots Detect Steady Scanning</title>
+      <link>https://secubuzz.com/news/nemesiis-vulnerability-exploited-honeypots-detect-fb50574b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-vulnerability-exploited-honeypots-detect-fb50574b</guid>
+      <description><![CDATA[The NemesIIS vulnerability (CVE-2026-142748) is actively exploited, prompting SANS to raise its Infocon to yellow as honeypots record widespread scanning. About 400 scanning sources per hour trigger thousands of compromise reports, showing attackers use fresh infrastructure and long-compromised routers. Security teams should monitor for CVE-2026-142748 activity, apply vendor patches, and harden IIS configurations to block exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:27:32 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33600">SANS Internet Storm Center</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Red Hat gdm Update Addresses Security Bugs</title>
       <link>https://secubuzz.com/news/red-hat-gdm-update-addresses-security-bugs-770b03ad</link>
@@ -35,6 +53,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Red Hat Satellite 6.17 Receives Important Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-satellite-6-17-receives-important-security-2c33574c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-satellite-6-17-receives-important-security-2c33574c</guid>
+      <description><![CDATA[Red Hat Satellite 6.17 has a new security update addressing multiple vulnerabilities that could affect management and provisioning functions. The update is rated Important by Red Hat Product Security; CVSS base scores for each flaw are listed in the CVE references. Administrators should apply the patch promptly to maintain secure satellite operations.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:47:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112933">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Emperador Ransomware Spreads to Sister Company</title>
       <link>https://secubuzz.com/news/emperador-ransomware-spreads-to-sister-company-34d807b5</link>
       <guid isPermaLink="true">https://secubuzz.com/news/emperador-ransomware-spreads-to-sister-company-34d807b5</guid>
@@ -44,6 +71,24 @@
       <category>Ransomware</category>
     </item>
     <item>
+      <title>DjVuLibre Vulnerabilities Enable Denial of Service Attacks</title>
+      <link>https://secubuzz.com/news/djvulibre-vulnerabilities-enable-denial-of-service-a796f20e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/djvulibre-vulnerabilities-enable-denial-of-service-a796f20e</guid>
+      <description><![CDATA[DjVuLibre’s handling of thumbnail, include, and navigation directory chunks can trigger uncontrolled recursion or infinite loops, causing denial of service. The flaws, CVE-2026-145798 and CVE-2026-145799, lack remote code execution but can exhaust resources when a crafted file is opened. Users should update to the latest DjVuLibre release or apply vendor patches to prevent service disruption.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:32:19 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9763-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>ImageMagick Vulnerabilities Allow File Deletion, DoS, Auth Bypass</title>
+      <link>https://secubuzz.com/news/imagemagick-vulnerabilities-allow-file-deletion-do-4cbbf263</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/imagemagick-vulnerabilities-allow-file-deletion-do-4cbbf263</guid>
+      <description><![CDATA[ImageMagick on Ubuntu 14.04 and 16.04 has three flaws that bypass security policy, recursion limits, and authentication. CVE-2016-3715 permits arbitrary file deletion, CVE-2026-25971 and CVE-2026-109267 trigger denial-of-service via uncontrolled recursion, and an unauthenticated pixel-cache flaw allows remote image modification. Ubuntu released USN-9762-1; users should update ImageMagick to the latest version to address all three CVEs.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:28:28 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9762-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Linux TCP/IP Bugs Enable Local Privilege Escalation</title>
       <link>https://secubuzz.com/news/linux-tcp-ip-bugs-enable-local-privilege-escalatio-98b277ee</link>
       <guid isPermaLink="true">https://secubuzz.com/news/linux-tcp-ip-bugs-enable-local-privilege-escalatio-98b277ee</guid>
@@ -51,6 +96,15 @@
       <pubDate>Thu, 10 Dec 2026 16:23:21 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html">The Hacker News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apache HTTP/2 Flaw Enables Unauthenticated Code Execution</title>
+      <link>https://secubuzz.com/news/apache-http-2-flaw-enables-unauthenticated-code-ex-17f31e3b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-http-2-flaw-enables-unauthenticated-code-ex-17f31e3b</guid>
+      <description><![CDATA[Apache HTTP Server versions 2.4.17 through 2.4.71 contain a flaw that permits unauthenticated code execution via HTTP/2. CVE-2026-137827 exploits a missing authentication check during HTTP/2 hostname resolution, enabling remote attackers to run arbitrary code without credentials. Apache released version 2.4.72 on December 9, 2026; administrators should upgrade immediately to eliminate the vulnerability.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:09:47 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/">Cyber Security News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Image-Builder Update Addresses Security Flaws</title>
@@ -401,60 +455,6 @@
       <description><![CDATA[British intelligence agency GCHQ has reduced its recruitment target for the third consecutive year, citing staffing challenges, according to Intelligence and Security Committee reports. The findings highlight ongoing recruitment difficulties that could impact operational readiness and the agency’s ability to meet national security objectives. No technical fix is required; the agency continues to pursue recruitment strategies to address the shortfall.]]></description>
       <pubDate>Thu, 10 Dec 2026 13:30:00 GMT</pubDate>
       <source url="https://therecord.media/gchq-recruitment-problem-getting-worse">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Nestle Breach Exposes Employee and Consumer Data</title>
-      <link>https://secubuzz.com/news/nestle-breach-exposes-employee-and-consumer-data-c669ad76</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nestle-breach-exposes-employee-and-consumer-data-c669ad76</guid>
-      <description><![CDATA[Nestle announced that attackers accessed employee and consumer data, prompting notifications to affected individuals and authorities. The breach involved unauthorized exploitation of internal systems, though the specific vulnerability or vector remains undisclosed, potentially compromising personal information and corporate records. Nestle is conducting a full investigation, enhancing security controls, and advising affected parties to monitor for identity misuse.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:25:16 GMT</pubDate>
-      <source url="https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>LawfulRAT Mac Malware Hijacks Accounts, Redirects Crypto</title>
-      <link>https://secubuzz.com/news/lawfulrat-mac-malware-hijacks-accounts-redirects-c-02b7723c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lawfulrat-mac-malware-hijacks-accounts-redirects-c-02b7723c</guid>
-      <description><![CDATA[A new Mac malware, LawfulRAT, masquerades as a TradingView installer and targets macOS users by hijacking signed-in accounts. The RAT exploits legitimate application trust to gain persistent access, enabling attackers to redirect cryptocurrency payments without user awareness. Users should verify installer authenticity, update macOS to the latest security patches, and monitor for unauthorized wallet activity.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:00:54 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it">Malwarebytes Labs</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>NemesIIS Exploits Target IIS, Steal Persistent Keys</title>
-      <link>https://secubuzz.com/news/nemesiis-exploits-target-iis-steal-persistent-keys-9a257875</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploits-target-iis-steal-persistent-keys-9a257875</guid>
-      <description><![CDATA[Attackers leveraged NemesIIS (CVE-2026-142748) to target internet-facing IIS servers, chaining three logic flaws for remote code execution. The exploit enables extraction of machine keys and other secrets that remain usable after patching, posing a long-term credential compromise risk. Microsoft has released ASP.NET fixes; administrators should apply the latest IIS updates and monitor for unauthorized key access.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:24:19 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112623: Important: .NET 11.0 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112623-important-net-11-0-security-bug-f-d071b17b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112623-important-net-11-0-security-bug-f-d071b17b</guid>
-      <description><![CDATA[An update for .NET 11.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:20:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112623">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ChatGPT and Codex Web Outages Persist</title>
-      <link>https://secubuzz.com/news/chatgpt-and-codex-web-outages-persist-8b825c61</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chatgpt-and-codex-web-outages-persist-8b825c61</guid>
-      <description><![CDATA[OpenAI’s ChatGPT web interface and Codex Web are experiencing elevated errors, preventing users from loading conversations and accessing Projects, GPTs, and other features. The outages appear to result from unspecified backend issues rather than a disclosed vulnerability, causing service disruption for developers and general users. OpenAI is deploying a fix and monitoring the situation, advising users to wait for resolution.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:15:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Turntag Malware Hits Hundreds of PLCs Worldwide</title>
-      <link>https://secubuzz.com/news/turntag-malware-hits-hundreds-of-plcs-worldwide-8bd11d7d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/turntag-malware-hits-hundreds-of-plcs-worldwide-8bd11d7d</guid>
-      <description><![CDATA[The Turntag malware, the tenth known industrial control system threat, infected over 2,000 PLCs across multiple sectors in a recent campaign. The strain exploits firmware update mechanisms and remote command interfaces to gain persistence and exfiltrate configuration data, potentially disrupting critical processes. Operators should isolate affected devices, apply vendor firmware patches, and monitor for anomalous command traffic.]]></description>
-      <pubDate>Thu, 10 Dec 2026 12:14:25 GMT</pubDate>
-      <source url="https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/">SecurityWeek</source>
       <category>General</category>
     </item>
   </channel>

@@ -11,6 +11,46 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-critical-update-for-httpd-and-mod-h-dee7eb40",
+    "title": "Red Hat Issues Critical Update for httpd and mod_http2",
+    "summary": "A critical update fixes vulnerabilities in Red Hat Enterprise Linux 10’s httpd and mod_http2 modules that could allow remote attackers to exploit the web server. Red Hat Product Security rates the flaws as high severity; exploitation could lead to remote code execution or privilege escalation. Administrators should apply the released patch immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112930",
+    "publishedAt": "2026-12-10T18:35:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-update-for-httpd-and-mod-h",
+      "article-dee7eb40",
+      "dee7eb40",
+      "red-hat-issues-critical-update-for-httpd-and-mod-h-2eef90",
+      "red-hat-issues-critical-update-for-httpd-and-mod-http2"
+    ]
+  },
+  {
+    "slug": "nemesiis-vulnerability-exploited-honeypots-detect-fb50574b",
+    "title": "NemesIIS Vulnerability Exploited, Honeypots Detect Steady Scanning",
+    "summary": "The NemesIIS vulnerability (CVE-2026-142748) is actively exploited, prompting SANS to raise its Infocon to yellow as honeypots record widespread scanning. About 400 scanning sources per hour trigger thousands of compromise reports, showing attackers use fresh infrastructure and long-compromised routers. Security teams should monitor for CVE-2026-142748 activity, apply vendor patches, and harden IIS configurations to block exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33600",
+    "publishedAt": "2026-12-10T18:27:32.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-vulnerability-exploited-honeypots-detect",
+      "article-fb50574b",
+      "fb50574b",
+      "nemesiis-vulnerability-exploited-honeypots-detect-57dd84",
+      "nemesiis-vulnerability-exploited-honeypots-detect-steady-sca"
+    ]
+  },
+  {
     "slug": "red-hat-gdm-update-addresses-security-bugs-770b03ad",
     "title": "Red Hat gdm Update Addresses Security Bugs",
     "summary": "Red Hat released an Important gdm update for RHEL 9, addressing security bugs and adding enhancements. The advisory lists multiple CVEs with CVSS scores in the 7-8 range, indicating high-severity vulnerabilities that could allow local privilege escalation or denial of service. Administrators should apply the update immediately to patch the gdm component and mitigate the identified risks.",
@@ -67,6 +107,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-satellite-6-17-receives-important-security-2c33574c",
+    "title": "Red Hat Satellite 6.17 Receives Important Security Update",
+    "summary": "Red Hat Satellite 6.17 has a new security update addressing multiple vulnerabilities that could affect management and provisioning functions. The update is rated Important by Red Hat Product Security; CVSS base scores for each flaw are listed in the CVE references. Administrators should apply the patch promptly to maintain secure satellite operations.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112933",
+    "publishedAt": "2026-12-10T16:47:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-satellite-6-17-receives-important-security",
+      "article-2c33574c",
+      "2c33574c",
+      "red-hat-satellite-6-17-receives-important-security-2eef90",
+      "red-hat-satellite-6-17-receives-important-security-update"
+    ]
+  },
+  {
     "slug": "emperador-ransomware-spreads-to-sister-company-34d807b5",
     "title": "Emperador Ransomware Spreads to Sister Company",
     "summary": "The Imperialis threat group leveraged credentials stolen from an initial intrusion to launch an Emperador ransomware attack against a sister company. The coordinated operation demonstrates credential reuse across corporate entities, potentially enabling lateral movement and data exfiltration before encryption. Security teams should enforce strict credential hygiene, monitor for lateral activity, and apply the Emperador ransomware mitigations released by vendors.",
@@ -82,6 +141,51 @@ export const news: NewsBrief[] = [
       "article-34d807b5",
       "34d807b5",
       "emperador-ransomware-spreads-to-sister-company-1f9753"
+    ]
+  },
+  {
+    "slug": "djvulibre-vulnerabilities-enable-denial-of-service-a796f20e",
+    "title": "DjVuLibre Vulnerabilities Enable Denial of Service Attacks",
+    "summary": "DjVuLibre’s handling of thumbnail, include, and navigation directory chunks can trigger uncontrolled recursion or infinite loops, causing denial of service. The flaws, CVE-2026-145798 and CVE-2026-145799, lack remote code execution but can exhaust resources when a crafted file is opened. Users should update to the latest DjVuLibre release or apply vendor patches to prevent service disruption.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9763-1",
+    "publishedAt": "2026-12-10T16:32:19.000Z",
+    "cves": [
+      "CVE-2026-145798",
+      "CVE-2026-145799"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "djvulibre-vulnerabilities-enable-denial-of-service",
+      "article-a796f20e",
+      "a796f20e",
+      "djvulibre-vulnerabilities-enable-denial-of-service-7e2451",
+      "djvulibre-vulnerabilities-enable-denial-of-service-attacks"
+    ]
+  },
+  {
+    "slug": "imagemagick-vulnerabilities-allow-file-deletion-do-4cbbf263",
+    "title": "ImageMagick Vulnerabilities Allow File Deletion, DoS, Auth Bypass",
+    "summary": "ImageMagick on Ubuntu 14.04 and 16.04 has three flaws that bypass security policy, recursion limits, and authentication. CVE-2016-3715 permits arbitrary file deletion, CVE-2026-25971 and CVE-2026-109267 trigger denial-of-service via uncontrolled recursion, and an unauthenticated pixel-cache flaw allows remote image modification. Ubuntu released USN-9762-1; users should update ImageMagick to the latest version to address all three CVEs.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9762-1",
+    "publishedAt": "2026-12-10T16:28:28.000Z",
+    "cves": [
+      "CVE-2016-3715",
+      "CVE-2026-25971",
+      "CVE-2026-109267"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "imagemagick-vulnerabilities-allow-file-deletion-do",
+      "article-4cbbf263",
+      "4cbbf263",
+      "imagemagick-vulnerabilities-allow-file-deletion-do-7e2455",
+      "imagemagick-vulnerabilities-allow-file-deletion-dos-auth-byp"
     ]
   },
   {
@@ -101,6 +205,27 @@ export const news: NewsBrief[] = [
       "98b277ee",
       "linux-tcp-ip-bugs-enable-local-privilege-escalatio-14c169",
       "linux-tcp-ip-bugs-enable-local-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "apache-http-2-flaw-enables-unauthenticated-code-ex-17f31e3b",
+    "title": "Apache HTTP/2 Flaw Enables Unauthenticated Code Execution",
+    "summary": "Apache HTTP Server versions 2.4.17 through 2.4.71 contain a flaw that permits unauthenticated code execution via HTTP/2. CVE-2026-137827 exploits a missing authentication check during HTTP/2 hostname resolution, enabling remote attackers to run arbitrary code without credentials. Apache released version 2.4.72 on December 9, 2026; administrators should upgrade immediately to eliminate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/",
+    "publishedAt": "2026-12-10T16:09:47.000Z",
+    "cves": [
+      "CVE-2026-137827"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "apache-http-2-flaw-enables-unauthenticated-code-ex",
+      "article-17f31e3b",
+      "17f31e3b",
+      "apache-http-2-flaw-enables-unauthenticated-code-ex-6c320e",
+      "apache-http-2-flaw-enables-unauthenticated-code-execution"
     ]
   },
   {
@@ -1067,6 +1192,70 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "s2opc-discovery-server-vulnerability-allows-unauth-36748770",
+    "title": "S2OPC Discovery Server Vulnerability Allows Unauthenticated Entry Forgery",
+    "summary": "Systerel S2OPC versions 1.0.0 and above expose a flaw that lets unauthenticated clients forge discovery entries when the server runs as a Discovery Server. CVE-2026-142466 permits RegisterServer2 calls on SecurityPolicy None channels, bypassing ServerUri validation and enabling attackers to inject unauthorized entries. Systerel recommends updating to S2OPC 1.7.4; administrators should apply the vendor patch to prevent unauthorized discovery manipulation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-142466"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "s2opc-discovery-server-vulnerability-allows-unauth",
+      "article-36748770",
+      "36748770",
+      "s2opc-discovery-server-vulnerability-allows-unauth-41915b",
+      "s2opc-discovery-server-vulnerability-allows-unauthenticated-"
+    ]
+  },
+  {
+    "slug": "skyview-hdx-efis-vulnerability-enables-unauthentic-7b21d7cb",
+    "title": "SkyView HDX EFIS Vulnerability Enables Unauthenticated Root Commands",
+    "summary": "Dynon SkyView HDX EFIS SV-HDX1100 and SV-HDX800 have a flaw that lets unauthenticated local callers run arbitrary root commands. CVE-2026-126927 exposes a privileged command service without authentication, enabling local attackers to compromise confidentiality, integrity, and availability. Dynon recommends updating to the latest firmware; operators should apply the vendor patch to eliminate the unauthenticated command execution risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-126927"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "skyview-hdx-efis-vulnerability-enables-unauthentic",
+      "article-7b21d7cb",
+      "7b21d7cb",
+      "skyview-hdx-efis-vulnerability-enables-unauthentic-41915b",
+      "skyview-hdx-efis-vulnerability-enables-unauthenticated-root-"
+    ]
+  },
+  {
+    "slug": "mindray-te5-te7-te7-max-ultrasound-machines-51858a9f",
+    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. Expand All + CVE-2026-130825 The Mindray TE5, TE7, and TE7 Max includes a legacy insecure update mechanism.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-130825",
+      "CVE-2026-130826",
+      "CVE-2026-130827"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mindray-te5-te7-te7-max-ultrasound-machines",
+      "article-51858a9f",
+      "51858a9f",
+      "mindray-te5-te7-te7-max-ultrasound-machines-4b3b02"
+    ]
+  },
+  {
     "slug": "sungrow-logger1000a-4d0478f6",
     "title": "Sungrow Logger1000A",
     "summary": "The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 . Expand All + CVE-2026-125935 In Sungrow Logger1000A, an attacker with access to affected management interfaces may be able to authenticate using publicly known credentials and gain unauthorized access to the device.",
@@ -1184,6 +1373,44 @@ export const news: NewsBrief[] = [
       "article-ff38ae1f",
       "ff38ae1f",
       "red-hat-issues-openshift-4-13-74-security-update-2ee33f"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112639-important-json-glib-security-upda-3b89e852",
+    "title": "RHSA-2026:112639: Important: json-glib security update",
+    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112639",
+    "publishedAt": "2026-12-10T11:38:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112639-important-json-glib-security-upda",
+      "article-3b89e852",
+      "3b89e852",
+      "rhsa-2026-112639-important-json-glib-security-upda-2eef85",
+      "rhsa-2026-112639-important-json-glib-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112620-important-net-10-0-security-bug-f-44349f96",
+    "title": "RHSA-2026:112620: Important: .NET 10.0 security, bug fix, and enhancement update",
+    "summary": "An update for .NET 10.0 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112620",
+    "publishedAt": "2026-12-10T11:36:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112620-important-net-10-0-security-bug-f",
+      "article-44349f96",
+      "44349f96",
+      "rhsa-2026-112620-important-net-10-0-security-bug-f-2eef84",
+      "rhsa-2026-112620-important-net-10-0-security-bug-fix-and-enh"
     ]
   },
   {
@@ -1793,6 +2020,25 @@ export const news: NewsBrief[] = [
       "article-b40fdc6e",
       "b40fdc6e",
       "microsoft-exchange-zero-day-exposed-35-000-servers-264804"
+    ]
+  },
+  {
+    "slug": "hp-expands-wolf-security-portfolio-with-ai-protect-69f76b02",
+    "title": "HP Expands Wolf Security Portfolio with AI Protection Features",
+    "summary": "HP announced HP Wolf for AI to isolate rogue AI agents and detect shadow AI risks on endpoint devices. The updated security suite introduces endpoint visibility into PC AI behavior alongside printer threat detection via Wolf Fleet Threat Assessment. Organizations can deploy these capabilities to contain unmanaged AI risks and secure peripheral hardware devices.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/",
+    "publishedAt": "2026-12-10T08:43:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hp-expands-wolf-security-portfolio-with-ai-protect",
+      "article-69f76b02",
+      "69f76b02",
+      "hp-expands-wolf-security-portfolio-with-ai-protect-244fd1",
+      "hp-expands-wolf-security-portfolio-with-ai-protection-featur"
     ]
   },
   {
@@ -9574,252 +9820,6 @@ export const news: NewsBrief[] = [
       "article-afb20809",
       "afb20809",
       "windows-workstation-service-local-info-disclosure-1fcc62"
-    ]
-  },
-  {
-    "slug": "windows-storage-exposes-local-data-via-out-of-boun-07025e6c",
-    "title": "Windows Storage Exposes Local Data via Out-of-Bounds Read",
-    "summary": "Microsoft disclosed CVE-2026-145697, an out-of-bounds read flaw in Windows Storage. The vulnerability permits an authorized local attacker to read arbitrary memory, potentially exposing sensitive data, but does not enable code execution or privilege escalation. Microsoft has issued a patch; users should apply the update promptly to mitigate the disclosure risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-145697"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-storage-exposes-local-data-via-out-of-boun",
-      "article-07025e6c",
-      "07025e6c",
-      "windows-storage-exposes-local-data-via-out-of-boun-1fc026",
-      "windows-storage-exposes-local-data-via-out-of-bounds-read"
-    ]
-  },
-  {
-    "slug": "windows-update-stack-use-after-free-enables-local-713fdf8d",
-    "title": "Windows Update Stack Use-After-Free Enables Local Privilege Escalation",
-    "summary": "Microsoft identified CVE-2026-145698, a use-after-free flaw in the Windows Update Stack. The bug allows an authorized local user to gain elevated privileges, potentially enabling further exploitation, but does not provide remote code execution. A patch has been released; administrators should apply the update promptly to prevent the privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-145698"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-update-stack-use-after-free-enables-local",
-      "article-713fdf8d",
-      "713fdf8d",
-      "windows-update-stack-use-after-free-enables-local-1fc026",
-      "windows-update-stack-use-after-free-enables-local-privilege-"
-    ]
-  },
-  {
-    "slug": "windows-storage-spaces-rce-vulnerability-cve-2026-93244e11",
-    "title": "Windows Storage Spaces RCE Vulnerability CVE-2026-135314",
-    "summary": "CVE-2026-135314 exposes a pointer dereference flaw in Windows Storage Spaces Controller, enabling remote code execution. The vulnerability permits unauthenticated attackers to trigger arbitrary code over the network without credentials, potentially compromising system integrity. Microsoft has issued a patch; administrators should apply the update immediately to close the RCE vector and prevent exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135314",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135314"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-storage-spaces-rce-vulnerability-cve-2026",
-      "article-93244e11",
-      "93244e11",
-      "windows-storage-spaces-rce-vulnerability-cve-2026-1fce4a",
-      "windows-storage-spaces-rce-vulnerability-cve-2026-135314"
-    ]
-  },
-  {
-    "slug": "microsoft-patches-local-tampering-vulnerability-cv-d5a7fc7a",
-    "title": "Microsoft Patches Local Tampering Vulnerability CVE-2026-145696",
-    "summary": "Microsoft disclosed a local tampering security flaw affecting the Windows Host Guardian Service component. Tracked as CVE-2026-145696, the vulnerability stems from execution with unnecessary privileges, allowing an authorized local attacker to perform unauthorized system tampering. Administrators should apply Microsoft's recommended security updates to restrict elevated privilege execution and prevent local manipulation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-145696"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patches-local-tampering-vulnerability-cv",
-      "article-d5a7fc7a",
-      "d5a7fc7a",
-      "microsoft-patches-local-tampering-vulnerability-cv-1fc026",
-      "microsoft-patches-local-tampering-vulnerability-cve-2026-145"
-    ]
-  },
-  {
-    "slug": "huntress-introduces-risk-mapping-framework-for-man-2be08068",
-    "title": "Huntress Introduces Risk Mapping Framework for Managed Service Providers",
-    "summary": "Huntress released an operational guidance framework introducing the Tragic Quadrant risk mapping tool for managed service providers. The analytical model maps technical threat telemetry directly to enterprise business impacts, enabling risk-informed mitigation planning across client environments. Security teams and managed service providers can utilize the framework to formulate structured recommendations and prioritized defense strategies.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "huntress-introduces-risk-mapping-framework-for-man",
-      "article-2be08068",
-      "2be08068",
-      "huntress-introduces-risk-mapping-framework-for-man-6c1ad3",
-      "huntress-introduces-risk-mapping-framework-for-managed-servi"
-    ]
-  },
-  {
-    "slug": "visual-studio-rce-vulnerability-cve-2026-144362-5632fddf",
-    "title": "Visual Studio RCE Vulnerability CVE-2026-144362",
-    "summary": "Microsoft disclosed CVE-2026-144362, a heap-based buffer overflow in Visual Studio that permits remote code execution over a network. The flaw allows an unauthorized attacker to execute arbitrary code without authentication, potentially compromising development environments and build pipelines. Microsoft recommends applying the latest Visual Studio update or applying the vendor-supplied patch to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-144362"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "visual-studio-rce-vulnerability-cve-2026-144362",
-      "article-5632fddf",
-      "5632fddf",
-      "visual-studio-rce-vulnerability-cve-2026-144362-1fc0a6"
-    ]
-  },
-  {
-    "slug": "vbscript-engine-rce-via-heap-overflow-07115c1c",
-    "title": "VBScript Engine RCE via Heap Overflow",
-    "summary": "A heap-based buffer overflow in Windows VBScript Engine permits local code execution by an unauthorized attacker. The flaw, identified as CVE-2026-144363, enables arbitrary code execution without authentication, potentially compromising system integrity if exploited. Microsoft has released a patch; administrators should apply the update immediately and consider disabling VBScript if not required.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-144363"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "vbscript-engine-rce-via-heap-overflow",
-      "article-07115c1c",
-      "07115c1c",
-      "vbscript-engine-rce-via-heap-overflow-1fc0a6"
-    ]
-  },
-  {
-    "slug": "windows-kernel-elevation-via-heap-overflow-58b27c55",
-    "title": "Windows Kernel Elevation via Heap Overflow",
-    "summary": "A heap-based buffer overflow in the Windows Kernel permits local privilege escalation by an authorized attacker. The vulnerability, CVE-2026-135308, allows an attacker with existing access to gain higher privileges, potentially enabling broader system compromise. Microsoft has issued a patch; users should update promptly and restrict privileged access where possible.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135308",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135308"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-kernel-elevation-via-heap-overflow",
-      "article-58b27c55",
-      "58b27c55",
-      "windows-kernel-elevation-via-heap-overflow-1fce4a"
-    ]
-  },
-  {
-    "slug": "windows-narrator-flaw-enables-privilege-elevation-9f81762b",
-    "title": "Windows Narrator Flaw Enables Privilege Elevation",
-    "summary": "Microsoft disclosed CVE-2026-135312, an elevation-of-privilege flaw in Windows Narrator involving an authentication bypass through an alternate path or channel. The vulnerability requires a physical attack vector, allowing an unauthorized actor with local access to elevate privileges on affected Windows systems. Security teams should monitor Microsoft's advisory for remediation and restrict physical access to sensitive endpoints.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135312"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-narrator-flaw-enables-privilege-elevation",
-      "article-9f81762b",
-      "9f81762b",
-      "windows-narrator-flaw-enables-privilege-elevation-1fce4a"
-    ]
-  },
-  {
-    "slug": "exchange-online-heap-overflow-enables-remote-code-997cdc0c",
-    "title": "Exchange Online Heap Overflow Enables Remote Code Execution",
-    "summary": "A heap-based buffer overflow in Microsoft Exchange Online permits unauthorized attackers to execute code over a network. The flaw, identified as CVE-2026-128173, enables remote code execution without authentication, potentially allowing attackers to compromise Exchange servers and exfiltrate data. Microsoft has released a patch in the latest Exchange Online update; administrators should apply the update immediately to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-128173"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "exchange-online-heap-overflow-enables-remote-code",
-      "article-997cdc0c",
-      "997cdc0c",
-      "exchange-online-heap-overflow-enables-remote-code-1fdb0b",
-      "exchange-online-heap-overflow-enables-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "windows-iscsi-pointer-dereference-enables-remote-c-aa4deb89",
-    "title": "Windows iSCSI Pointer Dereference Enables Remote Code Execution",
-    "summary": "An untrusted pointer dereference in Windows iSCSI allows unauthorized attackers to execute code over a network. The vulnerability, labeled CVE-2026-70061, provides unauthenticated remote code execution, potentially compromising iSCSI target servers and exposing sensitive data. Microsoft has issued a patch in the latest Windows update; administrators should apply it promptly to close the flaw.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-70061"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-iscsi-pointer-dereference-enables-remote-c",
-      "article-aa4deb89",
-      "aa4deb89",
-      "windows-iscsi-pointer-dereference-enables-remote-c-745071",
-      "windows-iscsi-pointer-dereference-enables-remote-code-execut"
-    ]
-  },
-  {
-    "slug": "windows-fax-service-heap-overflow-enables-remote-c-20f00b00",
-    "title": "Windows Fax Service Heap Overflow Enables Remote Code Execution",
-    "summary": "A heap-based buffer overflow in Windows Fax and Scan Service permits unauthorized attackers to execute code over an adjacent network. Identified as CVE-2026-145709, the flaw allows unauthenticated remote code execution, potentially compromising local machines that use the Fax and Scan Service. Microsoft has released a patch in the latest Windows update; users should install it immediately to mitigate the vulnerability.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-145709"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-fax-service-heap-overflow-enables-remote-c",
-      "article-20f00b00",
-      "20f00b00",
-      "windows-fax-service-heap-overflow-enables-remote-c-1fc023",
-      "windows-fax-service-heap-overflow-enables-remote-code-execut"
     ]
   }
 ];
