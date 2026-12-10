@@ -8433,5 +8433,12 @@
   "https://access.redhat.com/errata/RHSA-2026:111464",
   "https://access.redhat.com/errata/RHSA-2026:111487",
   "https://access.redhat.com/errata/RHSA-2026:111322",
-  "https://access.redhat.com/errata/RHSA-2026:111387"
+  "https://access.redhat.com/errata/RHSA-2026:111387",
+  "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+  "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+  "https://ubuntu.com/security/notices/USN-9757-1",
+  "https://access.redhat.com/errata/RHSA-2026:111506",
+  "https://access.redhat.com/errata/RHSA-2026:111514",
+  "https://access.redhat.com/errata/RHSA-2026:111468",
+  "https://access.redhat.com/errata/RHSA-2026:111473"
 ]

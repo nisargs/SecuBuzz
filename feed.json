@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://ubuntu.com/security/notices/USN-9757-1",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9757-1",
+    "title": "USN-9757-1: DCMTK vulnerabilities",
+    "headline": "USN-9757-1: DCMTK vulnerabilities",
+    "summary": "The fix for this issue was originally released for Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, and Ubuntu 22.04 LTS in USN-5882-1, but it was incomplete. (CVE-2022-2120) Zahra Mirzamomen and Marcel Böhme discovered that the dcmqrscp tool in DCMTK incorrectly handled malformed configuration files. A local attacker could possibly use this issue to cause DCMTK to crash, resulting in a denial of service.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "publishedAt": "2026-12-10T00:16:33.000Z",
+    "ingestedAt": "2026-12-10T00:43:43.880Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2022-2120",
+      "CVE-2022-4981",
+      "CVE-2022-43272",
+      "CVE-2024-28130",
+      "CVE-2024-34508",
+      "CVE-2024-34509",
+      "CVE-2024-47796",
+      "CVE-2024-52333",
+      "CVE-2025-2357",
+      "CVE-2025-9732",
+      "CVE-2025-14607",
+      "CVE-2025-14841",
+      "CVE-2025-25474",
+      "CVE-2025-25475"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
     "sourceUrl": "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
     "title": "Arctic Wolf Reports Rapid Exploitation of NemesIIS RCE",
@@ -481,6 +513,40 @@
     "additionalSources": []
   },
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:111506",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111506",
+    "title": "RHSA-2026:111506: Important: gegl04 security update",
+    "headline": "RHSA-2026:111506: Important: gegl04 security update",
+    "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-09T17:36:26.000Z",
+    "ingestedAt": "2026-12-10T00:44:38.901Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:111514",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111514",
+    "title": "RHSA-2026:111514: Important: postgresql16 security update",
+    "headline": "RHSA-2026:111514: Important: postgresql16 security update",
+    "summary": "An update for postgresql16 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-09T17:32:31.000Z",
+    "ingestedAt": "2026-12-10T00:44:38.901Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://therecord.media/texas-bank-cyberattack-ransomware",
     "sourceUrl": "https://therecord.media/texas-bank-cyberattack-ransomware",
     "title": "Bank Data Stolen Before Extortion Threat",
@@ -547,6 +613,23 @@
     "additionalSources": []
   },
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:111473",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111473",
+    "title": "RHSA-2026:111473: Moderate: luksmeta security update",
+    "headline": "RHSA-2026:111473: Moderate: luksmeta security update",
+    "summary": "An update for luksmeta is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-09T16:49:51.000Z",
+    "ingestedAt": "2026-12-10T00:47:55.191Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
     "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
     "title": "Chrome Update Addresses Six Critical Vulnerabilities",
@@ -561,6 +644,23 @@
     "isFutureSkew": false,
     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
     "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:111468",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111468",
+    "title": "RHSA-2026:111468: Important: openssl security, bug fix, and enhancement update",
+    "headline": "RHSA-2026:111468: Important: openssl security, bug fix, and enhancement update",
+    "summary": "An update for openssl is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-09T16:25:15.000Z",
+    "ingestedAt": "2026-12-10T00:47:27.710Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
@@ -632,9 +732,9 @@
   {
     "id": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
-    "title": "Microsoft .NET Framework Vulnerability CVE-2026-142748",
-    "headline": "Microsoft .NET Framework Vulnerability CVE-2026-142748",
-    "summary": "CVE-2026-142748 exposes a critical flaw in Microsoft .NET Framework and ASP.NET on IIS, enabling attackers to exploit memory handling errors. The vulnerability allows unauthenticated remote code execution via crafted request headers, posing high risk to web services. Microsoft released a patch in its December 8 advisory; administrators should apply it immediately and monitor IIS logs.",
+    "title": "Microsoft IIS Remote Code Execution Vulnerability (CVE-2026-142748) Exploited",
+    "headline": "Microsoft IIS Remote Code Execution Vulnerability (CVE-2026-142748) Exploited",
+    "summary": "Microsoft IIS and .NET Framework servers face a critical remote code execution flaw identified as CVE-2026-142748. Unauthenticated attackers can exploit memory handling errors via crafted request headers to run arbitrary code. Administrators must immediately apply the December 8 security updates and monitor IIS logs to prevent full server takeover and protect enterprise networks from active exploitation.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Canadian Centre for Cyber Security",
@@ -643,7 +743,15 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cisco Talos",
+        "sourceUrl": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-142748"
+    ]
   },
   {
     "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
@@ -8347,90 +8455,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
-    "sourceUrl": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
-    "title": "SnowSoul Ransomware Erases Originals, Hinders Recovery",
-    "headline": "SnowSoul Ransomware Erases Originals, Hinders Recovery",
-    "summary": "SnowSoul ransomware can delete original files before confirming that encrypted copies are usable, potentially rendering data unrecoverable. Some variants overwrite file contents before storing decryption keys, while others accept incomplete replacements and still erase originals, complicating recovery efforts. Security teams should back up critical data, avoid using SnowSoul, and employ file-integrity monitoring to detect and mitigate such destructive ransomware.",
-    "category": "RANSOMWARE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-07T13:08:17.000Z",
-    "ingestedAt": "2026-12-07T13:43:09.416Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
-    "title": "Google Adds Token Misuse Detector for AI Costs",
-    "headline": "Google Adds Token Misuse Detector for AI Costs",
-    "summary": "Google added a tool to help businesses spot AI assistants generating unnecessary text that could inflate costs. The Token Misuse detector, part of Agent Anomaly Detection on Gemini Enterprise Agent Platform, identifies excessive token usage. Enabled by default in private preview, it is available to teams using ADK 2.1.0 or later, enabling cost control.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-07T13:06:01.000Z",
-    "ingestedAt": "2026-12-07T13:43:22.485Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9532-1",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9532-1",
-    "title": "Ubuntu Updates MySQL to Address Multiple Vulnerabilities",
-    "headline": "Ubuntu Updates MySQL to Address Multiple Vulnerabilities",
-    "summary": "Ubuntu updated MySQL to 8.4.13.1 and 9.7.4.1 to fix multiple security issues. The patches address unspecified vulnerabilities, likely involving authentication or privilege escalation, but no CVE IDs or public exploits were disclosed. Users should upgrade to the latest MySQL packages and review release notes for compatibility changes.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-07T13:04:14.000Z",
-    "ingestedAt": "2026-12-07T15:43:18.654Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9532-1",
-    "additionalSources": []
-  },
-  {
-    "id": "https://therecord.media/lg-energy-cyberattack-factories",
-    "sourceUrl": "https://therecord.media/lg-energy-cyberattack-factories",
-    "title": "LG Energy Solution Halts Production After Cyberattack",
-    "headline": "LG Energy Solution Halts Production After Cyberattack",
-    "summary": "LG Energy Solution Co. suffered a cyberattack that crippled its global battery manufacturing network, forcing a complete production halt. The attack exploited an unknown flaw in the plants’ operational systems, disrupting production lines without confirmed data theft. LG isolated affected segments, applied emergency patches, and is collaborating with security teams to harden its infrastructure and resume full operations.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "The Record",
-    "publishedAt": "2026-12-07T13:00:00.000Z",
-    "ingestedAt": "2026-12-07T13:43:22.486Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://therecord.media/lg-energy-cyberattack-factories",
-    "additionalSources": [
-      {
-        "source": "BleepingComputer",
-        "sourceUrl": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
-      }
-    ]
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:109354",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109354",
-    "title": "Red Hat Releases Spice Security Update",
-    "headline": "Red Hat Releases Spice Security Update",
-    "summary": "Red Hat issued a security update for the Spice remote-desktop protocol on Enterprise Linux 8, addressing multiple vulnerabilities. The update is rated Important by Red Hat Product Security, and CVSS base scores for each CVE are listed in the references. Administrators should apply the patch promptly and verify that Spice is running the latest version to mitigate the disclosed weaknesses.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-07T12:57:12.000Z",
-    "ingestedAt": "2026-12-07T13:43:09.416Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:109354",
-    "additionalSources": []
   }
 ]

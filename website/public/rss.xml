@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:46:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:50:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>USN-9757-1: DCMTK vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9757-1-dcmtk-vulnerabilities-a88e43a5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9757-1-dcmtk-vulnerabilities-a88e43a5</guid>
+      <description><![CDATA[The fix for this issue was originally released for Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, and Ubuntu 22.04 LTS in USN-5882-1, but it was incomplete. (CVE-2022-2120) Zahra Mirzamomen and Marcel Böhme discovered that the dcmqrscp tool in DCMTK incorrectly handled malformed configuration files. A local attacker could possibly use this issue to cause DCMTK to crash, resulting in a denial of service.]]></description>
+      <pubDate>Thu, 10 Dec 2026 00:16:33 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9757-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Arctic Wolf Reports Rapid Exploitation of NemesIIS RCE</title>
       <link>https://secubuzz.com/news/arctic-wolf-reports-rapid-exploitation-of-nemesiis-b284afb9</link>
@@ -251,6 +260,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:111506: Important: gegl04 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111506-important-gegl04-security-update-70e72869</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111506-important-gegl04-security-update-70e72869</guid>
+      <description><![CDATA[An update for gegl04 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Wed, 09 Dec 2026 17:36:26 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111506">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:111514: Important: postgresql16 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111514-important-postgresql16-security-u-bc5ed435</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111514-important-postgresql16-security-u-bc5ed435</guid>
+      <description><![CDATA[An update for postgresql16 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 09 Dec 2026 17:32:31 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111514">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Bank Data Stolen Before Extortion Threat</title>
       <link>https://secubuzz.com/news/bank-data-stolen-before-extortion-threat-7a9fa3be</link>
       <guid isPermaLink="true">https://secubuzz.com/news/bank-data-stolen-before-extortion-threat-7a9fa3be</guid>
@@ -287,12 +314,30 @@
       <category>General</category>
     </item>
     <item>
+      <title>RHSA-2026:111473: Moderate: luksmeta security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111473-moderate-luksmeta-security-update-8291929f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111473-moderate-luksmeta-security-update-8291929f</guid>
+      <description><![CDATA[An update for luksmeta is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:49:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111473">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Chrome Update Addresses Six Critical Vulnerabilities</title>
       <link>https://secubuzz.com/news/chrome-update-addresses-six-critical-vulnerabiliti-a117c0bc</link>
       <guid isPermaLink="true">https://secubuzz.com/news/chrome-update-addresses-six-critical-vulnerabiliti-a117c0bc</guid>
       <description><![CDATA[Google released a December 8 Chrome update that incorporates 273 security fixes, including six flaws rated as critical. The critical issues, though not publicly exploited at the time, could have enabled remote code execution or privilege escalation if left unpatched. Users are advised to install the latest Chrome version immediately to mitigate potential risks.]]></description>
       <pubDate>Wed, 09 Dec 2026 16:33:04 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:111468: Important: openssl security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-111468-important-openssl-security-bug-fi-f37fd5fb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111468-important-openssl-security-bug-fi-f37fd5fb</guid>
+      <description><![CDATA[An update for openssl is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Wed, 09 Dec 2026 16:25:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111468">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -332,10 +377,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>Microsoft .NET Framework Vulnerability CVE-2026-142748</title>
-      <link>https://secubuzz.com/news/microsoft-net-framework-vulnerability-cve-2026-142-f1731cf0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-net-framework-vulnerability-cve-2026-142-f1731cf0</guid>
-      <description><![CDATA[CVE-2026-142748 exposes a critical flaw in Microsoft .NET Framework and ASP.NET on IIS, enabling attackers to exploit memory handling errors. The vulnerability allows unauthenticated remote code execution via crafted request headers, posing high risk to web services. Microsoft released a patch in its December 8 advisory; administrators should apply it immediately and monitor IIS logs.]]></description>
+      <title>Microsoft IIS Remote Code Execution Vulnerability (CVE-2026-142748) Exploited</title>
+      <link>https://secubuzz.com/news/microsoft-iis-remote-code-execution-vulnerability-b2380e47</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-iis-remote-code-execution-vulnerability-b2380e47</guid>
+      <description><![CDATA[Microsoft IIS and .NET Framework servers face a critical remote code execution flaw identified as CVE-2026-142748. Unauthenticated attackers can exploit memory handling errors via crafted request headers to run arbitrary code. Administrators must immediately apply the December 8 security updates and monitor IIS logs to prevent full server takeover and protect enterprise networks from active exploitation.]]></description>
       <pubDate>Wed, 09 Dec 2026 16:00:36 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
@@ -411,51 +456,6 @@
       <pubDate>Wed, 09 Dec 2026 15:01:11 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/">BleepingComputer</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Glibc 26-Year Flaw Enables Local Privilege Escalation</title>
-      <link>https://secubuzz.com/news/glibc-26-year-flaw-enables-local-privilege-escalat-e25433e3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/glibc-26-year-flaw-enables-local-privilege-escalat-e25433e3</guid>
-      <description><![CDATA[A 26-year-old flaw in glibc allows local attackers to elevate privileges via setuid programs on Ubuntu and Debian. Tracked as CVE-2026-136270 with CVSS 7.8, the flaw affects glibc 2.2-2.39 and allows local privilege escalation via setuid binaries. Red Hat and other vendors have released patched glibc packages; users should update to the latest version to mitigate the risk.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:54:01 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Fortinet Vulnerabilities Enable Remote Code Execution</title>
-      <link>https://secubuzz.com/news/fortinet-vulnerabilities-enable-remote-code-execut-3d484d29</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-vulnerabilities-enable-remote-code-execut-3d484d29</guid>
-      <description><![CDATA[Two critical Fortinet vulnerabilities allow remote attackers to execute code on FortiAnalyzer and FortiManager appliances without authentication. Censys identified publicly 3,065 exposed hosts, with roughly half exposing the vulnerable TCP ports, indicating widespread risk. Fortinet has released patches for the flaws; administrators should apply the updates immediately to prevent exploitation.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:52:14 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-fortinet-vulnerabilities/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Bedrock Data Launches Post-Quantum Readiness in ArgusAI</title>
-      <link>https://secubuzz.com/news/bedrock-data-launches-post-quantum-readiness-in-ar-125c9fa9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bedrock-data-launches-post-quantum-readiness-in-ar-125c9fa9</guid>
-      <description><![CDATA[Bedrock Data introduced readiness features in its ArgusAI platform, targeting AI agents that rely on classical cryptography. The Agent DLP component enforces prevention, stopping AI agents from integrating services that use quantum-vulnerable encryption, thereby reducing data exposure risk. Security teams should adopt metadata lake to map data sensitivity and lineage, and apply DLP rules to secure AI workflows during migration.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:46:05 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Wiz Launches Vulnerability Intel Exchange with OpenVEX</title>
-      <link>https://secubuzz.com/news/wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d</guid>
-      <description><![CDATA[Wiz has introduced the Vulnerability Intel Exchange, a platform that aggregates vendor-reported vulnerability data using the OpenVEX format. The exchange automatically applies verified vulnerability information across all shared customers, ensuring accurate impact assessments for affected products. Customers can subscribe to receive real-time updates and integrate the data into their own security workflows.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:42:29 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/wiz-openvex">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Woolworths Halts Shopping After Second Data Breach</title>
-      <link>https://secubuzz.com/news/woolworths-halts-shopping-after-second-data-breach-34f3c260</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-halts-shopping-after-second-data-breach-34f3c260</guid>
-      <description><![CDATA[Woolworths shut down its loyalty program after a second cyberattack exposed a customer database containing roughly 14 million Australian records. The compromised data included names, addresses, emails, phone numbers, loyalty card numbers, credit card details, and bank information, posing identity-theft risk. Security teams should enforce multi-factor authentication, conduct a forensic investigation, and notify affected customers while applying patches to systems.]]></description>
-      <pubDate>Wed, 09 Dec 2026 14:42:03 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/">Help Net Security</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
