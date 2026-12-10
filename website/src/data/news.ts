@@ -11,6 +11,141 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-112624-important-fence-agents-security-u-674b0080",
+    "title": "RHSA-2026:112624: Important: fence-agents security update",
+    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112624",
+    "publishedAt": "2026-12-10T10:31:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112624-important-fence-agents-security-u",
+      "article-674b0080",
+      "674b0080",
+      "rhsa-2026-112624-important-fence-agents-security-u-2eef84",
+      "rhsa-2026-112624-important-fence-agents-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112650-important-python-botocore-update-303d7453",
+    "title": "RHSA-2026:112650: Important: python-botocore update",
+    "summary": "An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112650",
+    "publishedAt": "2026-12-10T10:30:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112650-important-python-botocore-update",
+      "article-303d7453",
+      "303d7453",
+      "rhsa-2026-112650-important-python-botocore-update-2eef85"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112626-important-fence-agents-security-u-ed8deef0",
+    "title": "RHSA-2026:112626: Important: fence-agents security update",
+    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112626",
+    "publishedAt": "2026-12-10T10:01:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112626-important-fence-agents-security-u",
+      "article-ed8deef0",
+      "ed8deef0",
+      "rhsa-2026-112626-important-fence-agents-security-u-2eef84",
+      "rhsa-2026-112626-important-fence-agents-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112625-important-fence-agents-security-u-2700052c",
+    "title": "RHSA-2026:112625: Important: fence-agents security update",
+    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112625",
+    "publishedAt": "2026-12-10T09:57:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112625-important-fence-agents-security-u",
+      "article-2700052c",
+      "2700052c",
+      "rhsa-2026-112625-important-fence-agents-security-u-2eef84",
+      "rhsa-2026-112625-important-fence-agents-security-update"
+    ]
+  },
+  {
+    "slug": "cisco-issues-patch-for-exploited-secure-email-gate-d1bd6d6c",
+    "title": "Cisco Issues Patch for Exploited Secure Email Gateway Zero-Day",
+    "summary": "Cisco warned customers of an actively exploited AsyncOS zero-day flaw in Secure Email Gateways that permits root-level command execution. The vulnerability, identified as CVE-2026-131530, allows unauthenticated attackers to execute arbitrary code, potentially compromising email traffic and internal networks. Cisco has released an out-of-band patch; administrators should apply the update immediately and disable legacy AsyncOS features as a temporary mitigation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "publishedAt": "2026-12-10T09:44:22.000Z",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-issues-patch-for-exploited-secure-email-gate",
+      "article-d1bd6d6c",
+      "d1bd6d6c",
+      "cisco-issues-patch-for-exploited-secure-email-gate-7855a8",
+      "cisco-issues-patch-for-exploited-secure-email-gateway-zero-d"
+    ]
+  },
+  {
+    "slug": "hackers-breach-bunnings-exposing-personal-data-of-15202080",
+    "title": "Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers",
+    "summary": "Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records had been accessed.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/bunnings-data-breach/",
+    "publishedAt": "2026-12-10T09:30:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-breach-bunnings-exposing-personal-data-of",
+      "article-15202080",
+      "15202080",
+      "hackers-breach-bunnings-exposing-personal-data-of-575c57",
+      "hackers-breach-bunnings-exposing-personal-data-of-70-000-cus"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-zero-day-exposed-35-000-servers-b40fdc6e",
+    "title": "Microsoft Exchange Zero-Day Exposed 35,000 Servers",
+    "summary": "Shadowserver Foundation identified 34,836 internet-facing Microsoft Exchange Server instances exposed to an actively exploited zero-day flaw. The vulnerability, CVE-2026-145693, permits unauthenticated remote code execution, threatening email confidentiality and integrity across affected organizations. Microsoft has issued emergency protection; administrators should apply the patch immediately and verify that all Exchange servers are updated.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/",
+    "publishedAt": "2026-12-10T09:12:08.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-zero-day-exposed-35-000-servers",
+      "article-b40fdc6e",
+      "b40fdc6e",
+      "microsoft-exchange-zero-day-exposed-35-000-servers-264804"
+    ]
+  },
+  {
     "slug": "cisco-exploited-secure-email-gateway-vulnerability-e69d3abe",
     "title": "Cisco Exploited Secure Email Gateway Vulnerability",
     "summary": "Cisco has identified an exploited vulnerability in its Email Gateway that allows unauthenticated remote attackers to execute code with root privileges. The flaw, tracked as CVE-2026-131530, permits full system compromise without authentication, representing a critical remote code execution risk for devices. Cisco has released a patch in its security update; administrators should apply the fix immediately and verify configuration integrity.",
@@ -49,6 +184,45 @@ export const news: NewsBrief[] = [
       "ab5bf63b",
       "microsoft-asp-net-nemesiis-vulnerability-widely-ex-34c751",
       "microsoft-asp-net-nemesiis-vulnerability-widely-exploited"
+    ]
+  },
+  {
+    "slug": "apache-http-2-flaw-fixed-in-2-4-72-c7200915",
+    "title": "Apache HTTP/2 Flaw Fixed in 2.4.72",
+    "summary": "Apache HTTP Server's HTTP/2 module has a critical flaw that corrupts memory on servers with reverse DNS lookups. The flaw can crash child processes and, if exploited, may lead to remote code execution. Apache released 2.4.72 to patch the issue; upgrade immediately and disable reverse DNS lookups as a workaround.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "publishedAt": "2026-12-10T07:27:01.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apache-http-2-flaw-fixed-in-2-4-72",
+      "article-c7200915",
+      "c7200915",
+      "apache-http-2-flaw-fixed-in-2-4-72-1c5f2f"
+    ]
+  },
+  {
+    "slug": "f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-9bc3b1a9",
+    "title": "F5 Confirms Exploitation of BIG-IP APM RCE Vulnerability",
+    "summary": "F5 confirmed attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager when APM and VDI profiles are enabled. The vulnerability, CVE-2026-145717, permits unauthenticated code execution without login, threatening the integrity of virtual desktop infrastructures. F5 released a patch on December 9; administrators should apply the update immediately and disable VDI profiles until the fix is deployed.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/",
+    "publishedAt": "2026-12-10T07:15:37.000Z",
+    "cves": [
+      "CVE-2026-145717"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "f5-confirms-exploitation-of-big-ip-apm-rce-vulnera",
+      "article-9bc3b1a9",
+      "9bc3b1a9",
+      "f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-735f49",
+      "f5-confirms-exploitation-of-big-ip-apm-rce-vulnerability"
     ]
   },
   {
@@ -345,6 +519,24 @@ export const news: NewsBrief[] = [
       "article-dd34c441",
       "dd34c441",
       "openjs-eclipse-warn-against-sorona-bug-bounty-725c56"
+    ]
+  },
+  {
+    "slug": "usn-9760-1-asyncssh-vulnerability-872a2e2e",
+    "title": "USN-9760-1: AsyncSSH vulnerability",
+    "summary": "If a user or automated system were tricked into downloading files from a malicious or compromised SFTP server, a remote attacker could possibly use this issue to perform a directory traversal attack and write or overwrite arbitrary files with the privileges of the user invoking the program.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9760-1",
+    "publishedAt": "2026-12-10T05:06:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9760-1-asyncssh-vulnerability",
+      "article-872a2e2e",
+      "872a2e2e",
+      "usn-9760-1-asyncssh-vulnerability-7e245c"
     ]
   },
   {
@@ -4499,6 +4691,90 @@ export const news: NewsBrief[] = [
       "article-add267cb",
       "add267cb",
       "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "zdi-26-1239-adobe-acrobat-reader-dc-makeaccessible-d30d62c3",
+    "title": "ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140164.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1239/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140164"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1239-adobe-acrobat-reader-dc-makeaccessible",
+      "article-d30d62c3",
+      "d30d62c3",
+      "zdi-26-1239-adobe-acrobat-reader-dc-makeaccessible-77f42d",
+      "zdi-26-1239-adobe-acrobat-reader-dc-makeaccessible-out-of-bo"
+    ]
+  },
+  {
+    "slug": "zdi-26-1238-adobe-acrobat-reader-dc-makeaccessible-538b80f1",
+    "title": "ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140161.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1238/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140161"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1238-adobe-acrobat-reader-dc-makeaccessible",
+      "article-538b80f1",
+      "538b80f1",
+      "zdi-26-1238-adobe-acrobat-reader-dc-makeaccessible-77f42d",
+      "zdi-26-1238-adobe-acrobat-reader-dc-makeaccessible-out-of-bo"
+    ]
+  },
+  {
+    "slug": "zdi-26-1236-adobe-acrobat-reader-dc-agm-matrix-out-aaae95c3",
+    "title": "ZDI-26-1236: Adobe Acrobat Reader DC AGM Matrix Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140157.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1236/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140157"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1236-adobe-acrobat-reader-dc-agm-matrix-out",
+      "article-aaae95c3",
+      "aaae95c3",
+      "zdi-26-1236-adobe-acrobat-reader-dc-agm-matrix-out-77f42c",
+      "zdi-26-1236-adobe-acrobat-reader-dc-agm-matrix-out-of-bounds"
+    ]
+  },
+  {
+    "slug": "zdi-26-1235-adobe-acrobat-reader-dc-font-parsing-o-753730bb",
+    "title": "ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140154.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1235/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140154"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1235-adobe-acrobat-reader-dc-font-parsing-o",
+      "article-753730bb",
+      "753730bb",
+      "zdi-26-1235-adobe-acrobat-reader-dc-font-parsing-o-77f42c",
+      "zdi-26-1235-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
     ]
   },
   {
@@ -9486,267 +9762,6 @@ export const news: NewsBrief[] = [
       "article-7b52b26d",
       "7b52b26d",
       "whatsapp-deploys-on-device-scam-detection-242fce"
-    ]
-  },
-  {
-    "slug": "fortra-revokes-cobalt-strike-keys-after-attack-93b68ca7",
-    "title": "Fortra Revokes Cobalt Strike Keys After Attack",
-    "summary": "Fortra took its Cobalt Strike download server offline and revoked all license keys after an AI-driven cybersecurity event that compromised the platform. The incident exposed a flaw that let attackers misuse credentials, enabling remote code execution. Fortra recommends users delete existing keys, download fresh ones, and apply vendor hardening guidelines to mitigate future exploitation.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-    "publishedAt": "2026-12-08T07:36:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortra-revokes-cobalt-strike-keys-after-attack",
-      "article-93b68ca7",
-      "93b68ca7",
-      "fortra-revokes-cobalt-strike-keys-after-attack-71f043"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-flatpak-security-update-for-rhel-8-afaa5cd5",
-    "title": "Red Hat Issues Flatpak Security Update for RHEL 8.8",
-    "summary": "Red Hat released a Flatpak security update for RHEL 8.8 Update Services for SAP Solutions and RHEL 8.8 Telecommunications Update Service. The patch addresses several Important-rated vulnerabilities, each with a CVSS base score listed in the CVE references, indicating potential exploitation risk. Administrators should apply the update promptly and consult the CVE links for severity details and patch notes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110477",
-    "publishedAt": "2026-12-08T07:33:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-flatpak-security-update-for-rhel-8",
-      "article-afaa5cd5",
-      "afaa5cd5",
-      "red-hat-issues-flatpak-security-update-for-rhel-8-2eee95",
-      "red-hat-issues-flatpak-security-update-for-rhel-8-8"
-    ]
-  },
-  {
-    "slug": "thunderbird-vulnerability-allows-code-execution-on-c35985da",
-    "title": "Thunderbird Vulnerability Allows Code Execution on RHEL 9.4",
-    "summary": "Red Enterprise Linux 9.4 users encounter a thunderbird flaw that could allow arbitrary code execution through crafted email attachments. Red Product Security labels the issue Important, with a CVSS base score in the CVE references and no public exploit yet. Install the thunderbird update immediately; it is available for RHEL 9.4 Update Services for SAP Solutions.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110474",
-    "publishedAt": "2026-12-08T07:33:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "thunderbird-vulnerability-allows-code-execution-on",
-      "article-c35985da",
-      "c35985da",
-      "thunderbird-vulnerability-allows-code-execution-on-2eee95",
-      "thunderbird-vulnerability-allows-code-execution-on-rhel-9-4"
-    ]
-  },
-  {
-    "slug": "ai-vulnerability-discovery-runs-inside-the-windows-668c62b9",
-    "title": "AI vulnerability discovery runs inside the Windows build pipeline",
-    "summary": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
-    "publishedAt": "2026-12-08T07:30:59.000Z",
-    "cves": [
-      "CVE-2026-33827"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ai-vulnerability-discovery-runs-inside-the-windows",
-      "article-668c62b9",
-      "668c62b9",
-      "ai-vulnerability-discovery-runs-inside-the-windows-baee38",
-      "ai-vulnerability-discovery-runs-inside-the-windows-build-pip"
-    ]
-  },
-  {
-    "slug": "flatpak-flaw-enables-privilege-escalation-on-rhel-5c27ef6d",
-    "title": "Flatpak Flaw Enables Privilege Escalation on RHEL 8.4",
-    "summary": "Red Enterprise Linux 8.4 users face a flatpak flaw that could enable privilege escalation via malformed package metadata. Red Product Security rates it Important, with a CVSS base score in the CVE references but no public exploit. Apply the flatpak update now; it is available for RHEL 8.4 Advanced Mission Critical and Extended Update Support.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110478",
-    "publishedAt": "2026-12-08T07:29:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "flatpak-flaw-enables-privilege-escalation-on-rhel",
-      "article-5c27ef6d",
-      "5c27ef6d",
-      "flatpak-flaw-enables-privilege-escalation-on-rhel-2eee95",
-      "flatpak-flaw-enables-privilege-escalation-on-rhel-8-4"
-    ]
-  },
-  {
-    "slug": "thunderbird-security-update-for-rhel-8-6-ams-and-e-ed36539d",
-    "title": "Thunderbird Security Update for RHEL 8.6 AMS and EUS",
-    "summary": "Red Hat released a security update for Thunderbird on RHEL 8.6 AMS and EUS LLAO, fixing local privilege escalation flaws. Each flaw carries a CVSS base score, with the highest indicating high severity, yet no active exploitation has been reported. Apply the update via the RHEL package manager to ensure Thunderbird runs the patched version.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110473",
-    "publishedAt": "2026-12-08T07:16:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "thunderbird-security-update-for-rhel-8-6-ams-and-e",
-      "article-ed36539d",
-      "ed36539d",
-      "thunderbird-security-update-for-rhel-8-6-ams-and-e-2eee95",
-      "thunderbird-security-update-for-rhel-8-6-ams-and-eus"
-    ]
-  },
-  {
-    "slug": "flatpak-security-update-for-rhel-10-0-eus-c40f7b36",
-    "title": "Flatpak Security Update for RHEL 10.0 EUS",
-    "summary": "Red Hat released a security update for flatpak on RHEL 10.0 EUS, fixing vulnerabilities that could enable local privilege escalation or denial of service. Each flaw carries a CVSS base score, with the highest indicating high severity, though no active exploitation has been reported. Apply the update via the standard RHEL repositories to ensure flatpak runs the patched version.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110479",
-    "publishedAt": "2026-12-08T07:10:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "flatpak-security-update-for-rhel-10-0-eus",
-      "article-c40f7b36",
-      "c40f7b36",
-      "flatpak-security-update-for-rhel-10-0-eus-2eee95"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-thunderbird-security-update-7416daf0",
-    "title": "Red Hat Issues Thunderbird Security Update",
-    "summary": "A flaw in Red Hat Enterprise Linux 8.4’s Thunderbird client enables attackers to execute arbitrary code via malformed email content. Red Hat Product Security rates the issue as Important, assigning a CVSS base score of 7.8 and linking to CVE references. The vendor has released an update for RHEL 8.4; administrators should install Thunderbird package to eliminate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110475",
-    "publishedAt": "2026-12-08T07:06:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-thunderbird-security-update",
-      "article-7416daf0",
-      "7416daf0",
-      "red-hat-issues-thunderbird-security-update-2eee95"
-    ]
-  },
-  {
-    "slug": "vendor-outage-exposes-health-data-gaps-a05210a7",
-    "title": "Vendor Outage Exposes Health Data Gaps",
-    "summary": "The interview with xCures CEO Mika Newton shows most hospital recovery plans cover internal systems, leaving patient data stranded when a vendor goes offline. Newton proposes a low-cost contingency for a small oncology clinic and suggests tracking “time to a usable patient history” as a metric. She tests her outage plan, underscoring cross-vendor resilience and realistic recovery timelines.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/",
-    "publishedAt": "2026-12-08T07:00:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "vendor-outage-exposes-health-data-gaps",
-      "article-a05210a7",
-      "a05210a7",
-      "vendor-outage-exposes-health-data-gaps-7e76a4"
-    ]
-  },
-  {
-    "slug": "top-xdr-alternatives-to-microsoft-defender-in-2027-87289d14",
-    "title": "Top XDR Alternatives to Microsoft Defender in 2027",
-    "summary": "The article lists ten third-party XDR platforms that can replace Microsoft Defender XDR for non-Microsoft 365 E5 environments. It emphasizes autonomous response, deeper third-party correlation, and vendor focus on security, noting that many teams seek alternatives to avoid lock-in. Security teams should evaluate integration complexity, cost, and support before migrating from Defender XDR.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027/",
-    "publishedAt": "2026-12-08T06:58:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-xdr-alternatives-to-microsoft-defender-in-2027",
-      "article-87289d14",
-      "87289d14",
-      "top-xdr-alternatives-to-microsoft-defender-in-2027-1c0f76"
-    ]
-  },
-  {
-    "slug": "financial-institutions-adopt-xdr-for-regulatory-co-21cfea65",
-    "title": "Financial Institutions Adopt XDR for Regulatory Compliance",
-    "summary": "Financial institutions must integrate XDR across endpoints, identity, cloud, and network to meet regulatory demands. The complexity of correlating multi-domain data while satisfying EU DORA and other operational-resilience rules creates a high-stakes security environment. Adopting leading XDR platforms can streamline threat correlation, automate response, and provide audit trails required for compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-financial-services-in-2027/",
-    "publishedAt": "2026-12-08T06:56:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "financial-institutions-adopt-xdr-for-regulatory-co",
-      "article-21cfea65",
-      "21cfea65",
-      "financial-institutions-adopt-xdr-for-regulatory-co-63dfbb",
-      "financial-institutions-adopt-xdr-for-regulatory-compliance"
-    ]
-  },
-  {
-    "slug": "healthcare-uses-xdr-to-protect-patient-care-8c806bce",
-    "title": "Healthcare Uses XDR to Protect Patient Care",
-    "summary": "Healthcare organizations must correlate threats across endpoints, EHR systems, and medical devices while ensuring response actions do not disrupt patient care. The fragmented device ecosystem and critical care continuity create a high-stakes security environment demanding rapid detection and response. Deploying leading XDR platforms unifies threat signals, automates safe response workflows, and provides audit trails to meet healthcare regulations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-healthcare-in-2027/",
-    "publishedAt": "2026-12-08T06:53:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "healthcare-uses-xdr-to-protect-patient-care",
-      "article-8c806bce",
-      "8c806bce",
-      "healthcare-uses-xdr-to-protect-patient-care-4ce60c"
-    ]
-  },
-  {
-    "slug": "top-xdr-platforms-for-startups-2027-94458f93",
-    "title": "Top XDR Platforms for Startups 2027",
-    "summary": "The article reviews ten XDR platforms tailored for startup environments, highlighting their autonomous operation and ease of deployment. It emphasizes that by 2027, XDR solutions have become accessible to lean teams, offering integrated detection and response without extensive infrastructure. Security teams should evaluate these options based on scalability, cost, and vendor support to align with their threat detection requirements.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/xdr-platforms-for-startups-10-leading-options-in-2027/",
-    "publishedAt": "2026-12-08T06:51:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-xdr-platforms-for-startups-2027",
-      "article-94458f93",
-      "94458f93",
-      "top-xdr-platforms-for-startups-2027-e14d85"
-    ]
-  },
-  {
-    "slug": "microsoft-alerts-pcs-to-update-certificates-before-020d569f",
-    "title": "Microsoft Alerts PCs to Update Certificates Before 2027",
-    "summary": "Microsoft warned that Windows PCs and servers will cease receiving security patches in 2027 unless they install replacement certificates. The expiring certificates validate connections to Windows Update servers, and Microsoft is delivering replacements through monthly updates. Administrators should verify certificate status, apply the latest updates, and monitor for any update failures to maintain patch compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/",
-    "publishedAt": "2026-12-08T06:47:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-alerts-pcs-to-update-certificates-before",
-      "article-020d569f",
-      "020d569f",
-      "microsoft-alerts-pcs-to-update-certificates-before-16260f",
-      "microsoft-alerts-pcs-to-update-certificates-before-2027"
     ]
   }
 ];

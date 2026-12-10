@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:47:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:48:14 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:112624: Important: fence-agents security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112624-important-fence-agents-security-u-674b0080</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112624-important-fence-agents-security-u-674b0080</guid>
+      <description><![CDATA[An update for fence-agents is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:31:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112624">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112650: Important: python-botocore update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112650-important-python-botocore-update-303d7453</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112650-important-python-botocore-update-303d7453</guid>
+      <description><![CDATA[An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:30:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112650">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112626: Important: fence-agents security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112626-important-fence-agents-security-u-ed8deef0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112626-important-fence-agents-security-u-ed8deef0</guid>
+      <description><![CDATA[An update for fence-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:01:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112626">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112625: Important: fence-agents security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112625-important-fence-agents-security-u-2700052c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112625-important-fence-agents-security-u-2700052c</guid>
+      <description><![CDATA[An update for fence-agents is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 10 Dec 2026 09:57:15 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112625">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Cisco Issues Patch for Exploited Secure Email Gateway Zero-Day</title>
+      <link>https://secubuzz.com/news/cisco-issues-patch-for-exploited-secure-email-gate-d1bd6d6c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-issues-patch-for-exploited-secure-email-gate-d1bd6d6c</guid>
+      <description><![CDATA[Cisco warned customers of an actively exploited AsyncOS zero-day flaw in Secure Email Gateways that permits root-level command execution. The vulnerability, identified as CVE-2026-131530, allows unauthenticated attackers to execute arbitrary code, potentially compromising email traffic and internal networks. Cisco has released an out-of-band patch; administrators should apply the update immediately and disable legacy AsyncOS features as a temporary mitigation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 09:44:22 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers</title>
+      <link>https://secubuzz.com/news/hackers-breach-bunnings-exposing-personal-data-of-15202080</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-breach-bunnings-exposing-personal-data-of-15202080</guid>
+      <description><![CDATA[Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records had been accessed.]]></description>
+      <pubDate>Thu, 10 Dec 2026 09:30:56 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/bunnings-data-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Microsoft Exchange Zero-Day Exposed 35,000 Servers</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-zero-day-exposed-35-000-servers-b40fdc6e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-zero-day-exposed-35-000-servers-b40fdc6e</guid>
+      <description><![CDATA[Shadowserver Foundation identified 34,836 internet-facing Microsoft Exchange Server instances exposed to an actively exploited zero-day flaw. The vulnerability, CVE-2026-145693, permits unauthenticated remote code execution, threatening email confidentiality and integrity across affected organizations. Microsoft has issued emergency protection; administrators should apply the patch immediately and verify that all Exchange servers are updated.]]></description>
+      <pubDate>Thu, 10 Dec 2026 09:12:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Cisco Exploited Secure Email Gateway Vulnerability</title>
       <link>https://secubuzz.com/news/cisco-exploited-secure-email-gateway-vulnerability-e69d3abe</link>
@@ -23,6 +86,24 @@
       <description><![CDATA[Microsoft’s ASP.NET vulnerability, dubbed NemesIIS and identified as CVE-2026-142748, is now actively exploited in widespread attacks. The flaw permits unauthenticated remote code execution on unpatched web servers, enabling attackers to gain full system control without user interaction. Microsoft released security patches on Tuesday; administrators must apply the updates immediately and verify that ASP.NET services are hardened.]]></description>
       <pubDate>Thu, 10 Dec 2026 07:35:31 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Apache HTTP/2 Flaw Fixed in 2.4.72</title>
+      <link>https://secubuzz.com/news/apache-http-2-flaw-fixed-in-2-4-72-c7200915</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apache-http-2-flaw-fixed-in-2-4-72-c7200915</guid>
+      <description><![CDATA[Apache HTTP Server's HTTP/2 module has a critical flaw that corrupts memory on servers with reverse DNS lookups. The flaw can crash child processes and, if exploited, may lead to remote code execution. Apache released 2.4.72 to patch the issue; upgrade immediately and disable reverse DNS lookups as a workaround.]]></description>
+      <pubDate>Thu, 10 Dec 2026 07:27:01 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>F5 Confirms Exploitation of BIG-IP APM RCE Vulnerability</title>
+      <link>https://secubuzz.com/news/f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-9bc3b1a9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-9bc3b1a9</guid>
+      <description><![CDATA[F5 confirmed attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager when APM and VDI profiles are enabled. The vulnerability, CVE-2026-145717, permits unauthenticated code execution without login, threatening the integrity of virtual desktop infrastructures. F5 released a patch on December 9; administrators should apply the update immediately and disable VDI profiles until the fix is deployed.]]></description>
+      <pubDate>Thu, 10 Dec 2026 07:15:37 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/">Cyber Security News</source>
       <category>CVE</category>
     </item>
     <item>
@@ -159,6 +240,15 @@
       <pubDate>Thu, 10 Dec 2026 05:27:31 GMT</pubDate>
       <source url="https://socket.dev/blog/sorona-bug-bounty">Socket.dev</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>USN-9760-1: AsyncSSH vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9760-1-asyncssh-vulnerability-872a2e2e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9760-1-asyncssh-vulnerability-872a2e2e</guid>
+      <description><![CDATA[If a user or automated system were tricked into downloading files from a malicious or compromised SFTP server, a remote attacker could possibly use this issue to perform a directory traversal attack and write or overwrite arbitrary files with the privileges of the user invoking the program.]]></description>
+      <pubDate>Thu, 10 Dec 2026 05:06:19 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9760-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory</title>
@@ -366,96 +456,6 @@
       <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
       <source url="https://security.paloaltonetworks.com/CVE-2026-0340">Palo Alto Networks PSIRT</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>PAN-OS Vulnerability CVE-2026-0343 Enables Authenticated RCE</title>
-      <link>https://secubuzz.com/news/pan-os-vulnerability-cve-2026-0343-enables-authent-ee5e703c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pan-os-vulnerability-cve-2026-0343-enables-authent-ee5e703c</guid>
-      <description><![CDATA[CVE-2026-0343 is an authenticated remote code execution flaw in Palo Alto Networks PAN-OS that attackers exploit by logging in with privileged credentials. The flaw permits arbitrary code execution on the firewall, with a CVSS score of 7.8 and a publicly available PoC. Palo Alto recommends applying the vendor patch or upgrading to the latest PAN-OS release to close the vulnerability.]]></description>
-      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
-      <source url="https://security.paloaltonetworks.com/CVE-2026-0343">Palo Alto Networks PSIRT</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9755-1: tar vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9755-1-tar-vulnerabilities-2423ccab</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9755-1-tar-vulnerabilities-2423ccab</guid>
-      <description><![CDATA[A local attacker with write access to a directory being backed up could possibly use this issue to influence the restore process and create, rename or overwrite files outside the intended extraction directory, resulting in unauthorized file modification or privilege escalation. (CVE-2026-18477) It was discovered that tar incorrectly handled hardlink targets when extracting an archive with the --one-top-level option.]]></description>
-      <pubDate>Wed, 09 Dec 2026 22:15:28 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9755-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Ubuntu libXi Denial-of-Service Vulnerability</title>
-      <link>https://secubuzz.com/news/ubuntu-libxi-denial-of-service-vulnerability-5e35cde9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-libxi-denial-of-service-vulnerability-5e35cde9</guid>
-      <description><![CDATA[A remote denial-of-service flaw in libXi lets attackers crash applications by sending malformed X server replies. The bug, CVE-2026-93541, mismanages reply data, causing a crash without authentication or code execution. Ubuntu patched the issue in 18.04, 20.04, 22.04, 24.04, 26.04, and 26.10; users should update to mitigate the vulnerability across all affected releases.]]></description>
-      <pubDate>Wed, 09 Dec 2026 21:41:00 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9756-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Supreme Court Extends 1988 Act to Online Video</title>
-      <link>https://secubuzz.com/news/supreme-court-extends-1988-act-to-online-video-13c21cf0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/supreme-court-extends-1988-act-to-online-video-13c21cf0</guid>
-      <description><![CDATA[The Supreme Court ruled that the 1988 Video Privacy Protection Act applies to online video consumers. The decision extends the Act’s privacy protections to digital platforms, potentially affecting targeted advertising and data broker practices. Industry stakeholders should review compliance requirements and update privacy policies to align with the expanded legal scope.]]></description>
-      <pubDate>Wed, 09 Dec 2026 21:32:00 GMT</pubDate>
-      <source url="https://therecord.media/supreme-court-1988-vppa-online-video-ruling">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Libreswan Update for RHEL 9</title>
-      <link>https://secubuzz.com/news/red-hat-releases-libreswan-update-for-rhel-9-3750f09b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-libreswan-update-for-rhel-9-3750f09b</guid>
-      <description><![CDATA[Red Hat released a moderate-impact update for libreswan on RHEL 9, fixing several security bugs and adding enhancements. The advisory notes that each vulnerability has a CVSS base score, with links to the corresponding CVE entries for detailed severity. Red Hat recommends applying the update promptly to preserve secure IPsec operations and prevent exploitation of the identified flaws.]]></description>
-      <pubDate>Wed, 09 Dec 2026 21:20:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111605">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Fortra Confirms Cobalt Strike Disruption Was a Cyberattack</title>
-      <link>https://secubuzz.com/news/fortra-confirms-cobalt-strike-disruption-was-a-cyb-503f169a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortra-confirms-cobalt-strike-disruption-was-a-cyb-503f169a</guid>
-      <description><![CDATA[Fortra confirmed that an undisclosed incident involving the revocation of all Cobalt Strike licenses and the shutdown of its download server was a cyberattack. The attack reportedly included an AI-assisted component, suggesting automated exploitation of the tool’s distribution mechanism. Fortra advises users to revoke compromised licenses, monitor for unauthorized activity, and apply any available security updates to mitigate future incidents.]]></description>
-      <pubDate>Wed, 09 Dec 2026 21:14:07 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ChromeOS Update Addresses CacheStorage Vulnerability</title>
-      <link>https://secubuzz.com/news/chromeos-update-addresses-cachestorage-vulnerabili-9b062d9f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chromeos-update-addresses-cachestorage-vulnerabili-9b062d9f</guid>
-      <description><![CDATA[Google released ChromeOS OS 16868.39.0 and browser 158.0.8127.135, fixing a high-severity CacheStorage flaw identified as CVE-2026-148024. The vulnerability allows attackers to read or modify cached data without proper isolation, potentially exposing sensitive information or enabling code execution. Users should upgrade to the latest stable channel to apply the patch and mitigate the risk of data leakage or exploitation.]]></description>
-      <pubDate>Wed, 09 Dec 2026 21:05:20 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_01698210247.html">Google Chrome Releases</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Latitude.sh Breach Enables Customer Server Hacks</title>
-      <link>https://secubuzz.com/news/latitude-sh-breach-enables-customer-server-hacks-8beab6d8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/latitude-sh-breach-enables-customer-server-hacks-8beab6d8</guid>
-      <description><![CDATA[An attack on Latitude.sh’s bare-metal host disrupted its management platform and virtual machines, allowing attackers to compromise customer servers. The breach exploited an unspecified vulnerability in the host’s management interface, enabling unauthorized access and lateral movement. Latitude.sh has issued a patch and recommends customers update firmware and monitor logs promptly.]]></description>
-      <pubDate>Wed, 09 Dec 2026 20:57:15 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Chrome Early Stable Update 160.0.8195.19/20 Released</title>
-      <link>https://secubuzz.com/news/chrome-early-stable-update-160-0-8195-19-20-releas-f0e5262f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-early-stable-update-160-0-8195-19-20-releas-f0e5262f</guid>
-      <description><![CDATA[Google Chrome released a stable update to version 160.0.8195.19/20 for Windows and macOS, targeting a small percentage of users. The update includes bug fixes and security improvements, with a full list of changes documented in the release log. Users are advised to install the update via the browser’s update mechanism or manually download the installer to maintain current security posture.]]></description>
-      <pubDate>Wed, 09 Dec 2026 20:52:29 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Updates webkit2gtk3 for RHEL 8.6</title>
-      <link>https://secubuzz.com/news/red-hat-updates-webkit2gtk3-for-rhel-8-6-26b673ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-webkit2gtk3-for-rhel-8-6-26b673ad</guid>
-      <description><![CDATA[Red Hat released an Important security update for webkit2gtk3 on RHEL 8.6, addressing multiple vulnerabilities in the component. The update mitigates risks that could enable attackers to execute arbitrary code, with a CVSS score indicating high severity. Administrators should apply the update through the standard RHEL update channels and verify that webkit2gtk3 is at the latest patched version.]]></description>
-      <pubDate>Wed, 09 Dec 2026 20:51:25 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111913">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
