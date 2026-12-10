@@ -2,7 +2,7 @@ import { useCallback, useState } from 'react';
 
 import { getArticleRepository } from '../data/getArticleRepository';
 import type { Article } from '../models/article';
-import { updateSecuBuzzWidget } from '../widgets/SecuBuzzRadarWidget';
+import { updateSecuBuzzWidget, type WidgetSlideItem } from '../widgets/SecuBuzzRadarWidget';
 
 type ArticlesState =
   | { status: 'loading' }
@@ -22,17 +22,42 @@ export function useArticles() {
       const repository = getArticleRepository();
       const articles = await repository.getArticles();
       if (articles.length > 0) {
-        const criticalCount = articles.filter((a) => a.severity === 'CRITICAL').length;
-        const topBrief = articles.find((a) => a.severity === 'CRITICAL') || articles[0];
+        const highOrCrit = articles.filter((a) => a.severity === 'CRITICAL' || a.severity === 'HIGH');
+        const pool = highOrCrit.length > 0 ? highOrCrit : articles;
+        const firstBrief = pool[0];
+        const firstAdvisory =
+          articles.find((a) => a.id !== firstBrief.id && Boolean(a.dueDate || a.requiredAction || a.vendorProject)) ||
+          articles.find((a) => a.id !== firstBrief.id && (a.category === 'CVE' || a.category === 'VULNERABILITY'));
+
+        const picked: typeof articles = [firstBrief];
+        if (firstAdvisory) picked.push(firstAdvisory);
+        for (const item of pool) {
+          if (picked.length >= 4) break;
+          if (!picked.some((p) => p.id === item.id)) picked.push(item);
+        }
+
+        const slides: WidgetSlideItem[] = picked.map((a) => {
+          const isAdv = Boolean(a.dueDate || a.requiredAction || a.vendorProject);
+          const categoryLabel = isAdv
+            ? a.sourceName?.toUpperCase().includes('CISA')
+              ? 'CISA KEV'
+              : 'VENDOR-PSIRT'
+            : a.category.replace('_', '-');
+          return {
+            kind: isAdv ? 'ADVISORY' : 'BRIEF',
+            severity: a.severity,
+            category: categoryLabel,
+            sourceName: a.sourceName || 'SecuBuzz',
+            title: a.headline,
+            summary: a.summary || '',
+            publishedAt: a.publishedAt || new Date().toISOString(),
+            deepLink: `secubuzz://article/${encodeURIComponent(a.id)}`,
+          };
+        });
+
         updateSecuBuzzWidget({
-          criticalCount,
-          kevCount: 0,
-          topBriefTitle: topBrief.headline,
-          topBriefSeverity: topBrief.severity,
-          topBriefSource: topBrief.sourceName || 'SecuBuzz',
-          topKevCve: topBrief.cves?.[0] || '',
-          topKevProduct: '',
-          updatedAt: new Date().toISOString(),
+          slides,
+          activeIndex: 0,
         });
       }
       setState({

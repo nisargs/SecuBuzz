@@ -186,20 +186,12 @@ export function WhatsNewModal({ visible, onClose }: WhatsNewModalProps) {
                     </View>
                   </View>
 
-                  <View
-                    style={[
-                      styles.card,
-                      {
-                        backgroundColor: isDark ? '#111824' : '#F8FAFC',
-                        borderColor: colors.border,
-                      },
-                    ]}
-                  >
-                    <Text style={[styles.cardTitle, { color: colors.textPrimary }]}>
+                  <View style={{ paddingBottom: 14 }}>
+                    <Text style={[styles.highlightTitle, { color: colors.textPrimary }]}>
                       Android Home Screen Widget
                     </Text>
-                    <Text style={[styles.cardBody, { color: colors.textSecondary }]}>
-                      Pin SecuBuzz Threat Radar to your home screen for instant visibility into the latest CRITICAL and HIGH briefs. Long-press your home screen → Widgets → SecuBuzz to add it.
+                    <Text style={[styles.highlightDesc, { color: colors.textSecondary }]}>
+                      Pin SecuBuzz Threat Radar to your home screen for instant visibility into the latest CRITICAL and HIGH briefs and advisories. Long-press your home screen → Widgets → SecuBuzz to add it.
                     </Text>
                   </View>
                 </View>

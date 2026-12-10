@@ -220,6 +220,70 @@ export default function ArticleDetailScreen() {
     }
   }, [state.status, liveArticle, savedArticle, load]);
 
+  const isAdvisory =
+    Boolean(article) &&
+    (article?.sourceName === 'CISA KEV' ||
+      article?.sourceName === 'GITHUB' ||
+      article?.sourceName === 'NVD' ||
+      Boolean(article?.id.startsWith('CVE-')) ||
+      Boolean(article?.id.startsWith('GHSA-')));
+
+  const [advisoryDetails, setAdvisoryDetails] = useState<CveAdvisory | null>(null);
+  const [copied, setCopied] = useState(false);
+  const [epssData, setEpssData] = useState<{ epss: number; percentile: number } | null>(null);
+  const [epssLoading, setEpssLoading] = useState(false);
+
+  const cveId = useMemo(() => {
+    const raw = article?.id || advisoryDetails?.cveID || article?.headline || '';
+    const m = raw.match(/CVE-\d{4}-\d{4,7}/i);
+    return m ? m[0].toUpperCase() : null;
+  }, [article?.id, advisoryDetails?.cveID, article?.headline]);
+
+  useEffect(() => {
+    if (!isAdvisory || !article) return;
+    async function loadDetails() {
+      try {
+        let raw = await AsyncStorage.getItem('@secubuzz_advisories_v3');
+        if (!raw) raw = await AsyncStorage.getItem('@secubuzz_advisories_v2');
+        if (raw) {
+          const list = JSON.parse(raw);
+          if (Array.isArray(list)) {
+            const found = list.find(
+              (item: any) =>
+                item.id === article?.id ||
+                item.cveID === article?.id ||
+                (article?.sourceUrl && item.url === article.sourceUrl),
+            );
+            if (found) {
+              setAdvisoryDetails(found);
+            }
+          }
+        }
+      } catch {
+        // Fallback to article properties
+      }
+    }
+    void loadDetails();
+  }, [isAdvisory, article?.id, article?.sourceUrl]);
+
+  useEffect(() => {
+    if (!isAdvisory || !cveId) return;
+    let isMounted = true;
+    setEpssLoading(true);
+    void fetchEpssScore(cveId)
+      .then((res) => {
+        if (isMounted && res) {
+          setEpssData(res);
+        }
+      })
+      .finally(() => {
+        if (isMounted) setEpssLoading(false);
+      });
+    return () => {
+      isMounted = false;
+    };
+  }, [isAdvisory, cveId]);
+
   if (!isHydrated) {
     return (
       <SafeAreaView
@@ -298,16 +362,6 @@ export default function ArticleDetailScreen() {
   const saved = isSaved(article.id);
   const severityConfig = article.severity ? severityColors[article.severity] : null;
 
-  const isAdvisory =
-    article.sourceName === 'CISA KEV' ||
-    article.sourceName === 'GITHUB' ||
-    article.sourceName === 'NVD' ||
-    article.id.startsWith('CVE-') ||
-    article.id.startsWith('GHSA-');
-
-  const [advisoryDetails, setAdvisoryDetails] = useState<CveAdvisory | null>(null);
-  const [copied, setCopied] = useState(false);
-
   function handleCopy() {
     if (isAdvisory && advisoryDetails) {
       copyAdvisoryToClipboard(advisoryDetails);
@@ -320,33 +374,6 @@ export default function ArticleDetailScreen() {
     }, 2000);
   }
 
-  useEffect(() => {
-    if (!isAdvisory) return;
-    async function loadDetails() {
-      try {
-        let raw = await AsyncStorage.getItem('@secubuzz_advisories_v3');
-        if (!raw) raw = await AsyncStorage.getItem('@secubuzz_advisories_v2');
-        if (raw) {
-          const list = JSON.parse(raw);
-          if (Array.isArray(list)) {
-            const found = list.find(
-              (item: any) =>
-                item.id === article?.id ||
-                item.cveID === article?.id ||
-                (article?.sourceUrl && item.url === article.sourceUrl),
-            );
-            if (found) {
-              setAdvisoryDetails(found);
-            }
-          }
-        }
-      } catch {
-        // Fallback to article properties
-      }
-    }
-    void loadDetails();
-  }, [isAdvisory, article?.id, article?.sourceUrl]);
-
   const remediationDueDate = article.dueDate || advisoryDetails?.dueDate;
   const hasValidDueDate = isValidAdvisoryDate(remediationDueDate);
   const remediationFix = article.patchedVersion || advisoryDetails?.patchedVersion;
@@ -354,33 +381,6 @@ export default function ArticleDetailScreen() {
   const remediationRange = article.vulnerableVersionRange || advisoryDetails?.vulnerableVersionRange;
   const affectedVendor = article.vendorProject || advisoryDetails?.vendorProject;
   const affectedProduct = article.product || advisoryDetails?.product;
-
-  const [epssData, setEpssData] = useState<{ epss: number; percentile: number } | null>(null);
-  const [epssLoading, setEpssLoading] = useState(false);
-
-  const cveId = useMemo(() => {
-    const raw = article?.id || advisoryDetails?.cveID || article?.headline || '';
-    const m = raw.match(/CVE-\d{4}-\d{4,7}/i);
-    return m ? m[0].toUpperCase() : null;
-  }, [article?.id, advisoryDetails?.cveID, article?.headline]);
-
-  useEffect(() => {
-    if (!isAdvisory || !cveId) return;
-    let isMounted = true;
-    setEpssLoading(true);
-    void fetchEpssScore(cveId)
-      .then((res) => {
-        if (isMounted && res) {
-          setEpssData(res);
-        }
-      })
-      .finally(() => {
-        if (isMounted) setEpssLoading(false);
-      });
-    return () => {
-      isMounted = false;
-    };
-  }, [isAdvisory, cveId]);
 
   const cleanSummary = (article.summary || '')
     .replace(/^#+\s*.*$/gm, '')
