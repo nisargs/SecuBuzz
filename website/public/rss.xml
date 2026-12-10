@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:46:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:03:27 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability</title>
+      <link>https://secubuzz.com/news/cisco-ios-and-ios-xe-software-snmpv3-configuration-cda84c60</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-ios-and-ios-xe-software-snmpv3-configuration-cda84c60</guid>
+      <description><![CDATA[A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. The flaw is tracked as CVE-2025-20151.]]></description>
+      <pubDate>Thu, 10 Dec 2026 22:30:25 GMT</pubDate>
+      <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+IOS+and+IOS+XE+Software+SNMPv3+Configuration+Restriction+Vulnerability%26vs_k%3D1">Cisco PSIRT</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>TurnTag Malware Alters Water Utility PLC Settings</title>
+      <link>https://secubuzz.com/news/turntag-malware-alters-water-utility-plc-settings-05ea086a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/turntag-malware-alters-water-utility-plc-settings-05ea086a</guid>
+      <description><![CDATA[TurnTag malware has targeted U.S. water utilities, altering configuration values in Rockwell Automation CompactLogix and ControlLogix PLCs. The malware exploits a logic flaw that permits unauthorized manipulation of PLC parameters, potentially disrupting water treatment processes; no CVE is assigned. Operators should apply vendor firmware updates, enforce network segmentation, and monitor PLC parameter changes to mitigate the threat.]]></description>
+      <pubDate>Thu, 10 Dec 2026 21:38:10 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Advises Patch for Windows 10/11 Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-advises-patch-for-windows-10-11-vulnerab-0ac7a639</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-advises-patch-for-windows-10-11-vulnerab-0ac7a639</guid>
+      <description><![CDATA[Microsoft issued advisory AV26-1260 for a vulnerability affecting Windows 10, 11, and Server 2016/2019/2022/2025 across multiple builds. The flaw, present before specific build numbers, could enable attackers to exploit unspecified weaknesses in the operating system. Microsoft recommends applying the latest cumulative updates or the specific patches listed to mitigate the risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 20:44:55 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Red Hat OpenStack Python-Webob Vulnerability Update</title>
       <link>https://secubuzz.com/news/red-hat-openstack-python-webob-vulnerability-updat-72ae2924</link>
@@ -50,6 +77,15 @@
       <description><![CDATA[Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-webob that could allow attackers to compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.]]></description>
       <pubDate>Thu, 10 Dec 2026 20:15:58 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113209">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates Python-urllib3 for OpenStack Platform</title>
+      <link>https://secubuzz.com/news/red-hat-updates-python-urllib3-for-openstack-platf-5ac618e5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-python-urllib3-for-openstack-platf-5ac618e5</guid>
+      <description><![CDATA[Red Hat released a security update for python-urllib3 in OpenStack Platform 17.1 (Wallaby) to address authentication and data integrity issues. The patch mitigates multiple vulnerabilities referenced by CVE links, with CVSS scores indicating moderate severity, though no specific CVE IDs are named. Apply the update promptly, verify compatibility, and monitor authentication logs to ensure platform integrity.]]></description>
+      <pubDate>Thu, 10 Dec 2026 20:15:36 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113207">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -140,6 +176,15 @@
       <description><![CDATA[The NemesIIS vulnerability (CVE-2026-142748) is actively exploited, prompting SANS to raise its Infocon to yellow as honeypots record widespread scanning. About 400 scanning sources per hour trigger thousands of compromise reports, showing attackers use fresh infrastructure and long-compromised routers. Security teams should monitor for CVE-2026-142748 activity, apply vendor patches, and harden IIS configurations to block exploitation.]]></description>
       <pubDate>Thu, 10 Dec 2026 18:27:32 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33600">SANS Internet Storm Center</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Palo Alto PAN-OS SAML Flaw Exploited in Wild</title>
+      <link>https://secubuzz.com/news/palo-alto-pan-os-saml-flaw-exploited-in-wild-3bad0421</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-pan-os-saml-flaw-exploited-in-wild-3bad0421</guid>
+      <description><![CDATA[Palo Alto Networks disclosed an actively exploited flaw in PAN-OS SAML authentication, identified as CVE-2026-0342. The improper signature validation flaw, rated CVSS 8.3, permits attackers to forge authentication tokens and potentially disrupt firewall operations. Palo Alto recommends applying the latest PAN-OS update or the vendor-issued patch to eliminate the vulnerability.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:18:28 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html">The Hacker News</source>
       <category>CVE</category>
     </item>
     <item>
@@ -411,51 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 14:45:39 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Linux Kernel File System Vulnerability Fixed</title>
-      <link>https://secubuzz.com/news/linux-kernel-file-system-vulnerability-fixed-5bb5d669</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-file-system-vulnerability-fixed-5bb5d669</guid>
-      <description><![CDATA[A Linux kernel vulnerability affecting the file systems infrastructure subsystem was identified, potentially allowing attackers to compromise affected systems. The advisory does not disclose a specific root-cause mechanism or CVE identifier, but the flaw could be triggered via malformed file system operations. Kernel maintainers have released a patch; administrators should apply the update promptly to mitigate the potential compromise.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:43:50 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9781-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Linux Kernel Vulnerabilities Fixed Across Multiple Subsystems</title>
-      <link>https://secubuzz.com/news/linux-kernel-vulnerabilities-fixed-across-multiple-772bb86e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-vulnerabilities-fixed-across-multiple-772bb86e</guid>
-      <description><![CDATA[Linux kernel vulnerabilities, including CVE-2022-49385, CVE-2023-53285, CVE-2023-53331, CVE-2026-80844, and CVE-2026-99288, were found in drivers core, Ext4, Pstore, IPv4, and IPv6 subsystems, potentially allowing system compromise. Root-cause details are not disclosed, but the flaws could be triggered via malformed network packets or file system operations. Kernel maintainers released patches for all affected releases; administrators should apply updates promptly to mitigate risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:43:43 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9780-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Ubuntu Kernel Vulnerabilities Fixed in USN-9779-1</title>
-      <link>https://secubuzz.com/news/ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-fe3406a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-fe3406a6</guid>
-      <description><![CDATA[Ubuntu Linux kernel vulnerabilities were discovered, affecting Bluetooth, network, VHOST, Xen, filesystem, IPv4/IPv6, SCTP subsystems. The flaws, including CVE-2026-64564, allow attackers to potentially compromise the system via privilege escalation or denial of service, though no active exploitation has been reported. Ubuntu released USN-9779-1 patching all affected subsystems; administrators should apply the update promptly to mitigate potential exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:43:37 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9779-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Linux Kernel Patch Addresses Multiple Vulnerabilities</title>
-      <link>https://secubuzz.com/news/linux-kernel-patch-addresses-multiple-vulnerabilit-4c249787</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-patch-addresses-multiple-vulnerabilit-4c249787</guid>
-      <description><![CDATA[Ubuntu Security Notices lists five kernel CVEs-CVE-2026-74469, CVE-2026-74580, CVE-2026-80844, CVE-2026-81000, CVE-2026-99288-affecting network drivers, Virtio Host, IPv4/IPv6, and SCTP subsystems. The vulnerabilities allow attackers to potentially gain elevated privileges or disrupt network services, though no active exploitation has been reported. Ubuntu recommends applying the kernel update immediately and verifying system integrity to prevent potential privilege escalation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:43:29 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9778-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>GitLab releases patch for multiple CE/EE vulnerabilities</title>
-      <link>https://secubuzz.com/news/gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-2471a5a8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-2471a5a8</guid>
-      <description><![CDATA[The Canadian Centre for Cyber Security issued a security advisory for GitLab Community Edition and Enterprise Edition versions prior to 19.6.3, 19.5.10, and 19.4.12. The advisory notes that these versions contain undisclosed vulnerabilities that could allow attackers to compromise the application or gain unauthorized access. GitLab recommends upgrading to patch releases 19.6.3, 19.5.10, or 19.4.12 to remediate the vulnerabilities.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:36:21 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

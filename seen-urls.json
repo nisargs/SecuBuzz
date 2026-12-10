@@ -9520,5 +9520,17 @@
   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+December+16%2C+2026%2C+Security+Advisories%26vs_k%3D1",
   "https://ubuntu.com/security/notices/USN-9784-1",
   "https://arcticwolf.com/resources/glossary/vulnerability-management/",
-  "https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/"
+  "https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/",
+  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
+  "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+IOS+and+IOS+XE+Software+SNMPv3+Configuration+Restriction+Vulnerability%26vs_k%3D1",
+  "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+  "https://access.redhat.com/errata/RHSA-2026:113207",
+  "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
+  "https://cert.europa.eu/publications/security-advisories/2026-027/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1261/"
 ]

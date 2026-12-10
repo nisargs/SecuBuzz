@@ -11,6 +11,64 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cisco-ios-and-ios-xe-software-snmpv3-configuration-cda84c60",
+    "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+    "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. The flaw is tracked as CVE-2025-20151.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cisco PSIRT",
+    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+IOS+and+IOS+XE+Software+SNMPv3+Configuration+Restriction+Vulnerability%26vs_k%3D1",
+    "publishedAt": "2026-12-10T22:30:25.000Z",
+    "cves": [
+      "CVE-2025-20151"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-ios-and-ios-xe-software-snmpv3-configuration",
+      "article-cda84c60",
+      "cda84c60",
+      "cisco-ios-and-ios-xe-software-snmpv3-configuration-3726f9",
+      "cisco-ios-and-ios-xe-software-snmpv3-configuration-restricti"
+    ]
+  },
+  {
+    "slug": "turntag-malware-alters-water-utility-plc-settings-05ea086a",
+    "title": "TurnTag Malware Alters Water Utility PLC Settings",
+    "summary": "TurnTag malware has targeted U.S. water utilities, altering configuration values in Rockwell Automation CompactLogix and ControlLogix PLCs. The malware exploits a logic flaw that permits unauthorized manipulation of PLC parameters, potentially disrupting water treatment processes; no CVE is assigned. Operators should apply vendor firmware updates, enforce network segmentation, and monitor PLC parameter changes to mitigate the threat.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "publishedAt": "2026-12-10T21:38:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "turntag-malware-alters-water-utility-plc-settings",
+      "article-05ea086a",
+      "05ea086a",
+      "turntag-malware-alters-water-utility-plc-settings-52bf87"
+    ]
+  },
+  {
+    "slug": "microsoft-advises-patch-for-windows-10-11-vulnerab-0ac7a639",
+    "title": "Microsoft Advises Patch for Windows 10/11 Vulnerability",
+    "summary": "Microsoft issued advisory AV26-1260 for a vulnerability affecting Windows 10, 11, and Server 2016/2019/2022/2025 across multiple builds. The flaw, present before specific build numbers, could enable attackers to exploit unspecified weaknesses in the operating system. Microsoft recommends applying the latest cumulative updates or the specific patches listed to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
+    "publishedAt": "2026-12-10T20:44:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-advises-patch-for-windows-10-11-vulnerab",
+      "article-0ac7a639",
+      "0ac7a639",
+      "microsoft-advises-patch-for-windows-10-11-vulnerab-71afcd",
+      "microsoft-advises-patch-for-windows-10-11-vulnerability"
+    ]
+  },
+  {
     "slug": "red-hat-openstack-python-webob-vulnerability-updat-72ae2924",
     "title": "Red Hat OpenStack Python-Webob Vulnerability Update",
     "summary": "Red Hat released a security update for the python-webob component in OpenStack Platform 16.2, addressing a critical vulnerability. The update carries an Important security impact rating, and the CVSS base score for the underlying flaw is listed in the referenced CVE links. Administrators should apply the python-webob update immediately to eliminate the risk of exploitation.",
@@ -103,6 +161,25 @@ export const news: NewsBrief[] = [
       "e6ed1c13",
       "red-hat-issues-patch-for-openstack-python-webob-fl-2eefea",
       "red-hat-issues-patch-for-openstack-python-webob-flaw"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-python-urllib3-for-openstack-platf-5ac618e5",
+    "title": "Red Hat Updates Python-urllib3 for OpenStack Platform",
+    "summary": "Red Hat released a security update for python-urllib3 in OpenStack Platform 17.1 (Wallaby) to address authentication and data integrity issues. The patch mitigates multiple vulnerabilities referenced by CVE links, with CVSS scores indicating moderate severity, though no specific CVE IDs are named. Apply the update promptly, verify compatibility, and monitor authentication logs to ensure platform integrity.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113207",
+    "publishedAt": "2026-12-10T20:15:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-python-urllib3-for-openstack-platf",
+      "article-5ac618e5",
+      "5ac618e5",
+      "red-hat-updates-python-urllib3-for-openstack-platf-2eefea",
+      "red-hat-updates-python-urllib3-for-openstack-platform"
     ]
   },
   {
@@ -333,6 +410,26 @@ export const news: NewsBrief[] = [
       "fb50574b",
       "nemesiis-vulnerability-exploited-honeypots-detect-57dd84",
       "nemesiis-vulnerability-exploited-honeypots-detect-steady-sca"
+    ]
+  },
+  {
+    "slug": "palo-alto-pan-os-saml-flaw-exploited-in-wild-3bad0421",
+    "title": "Palo Alto PAN-OS SAML Flaw Exploited in Wild",
+    "summary": "Palo Alto Networks disclosed an actively exploited flaw in PAN-OS SAML authentication, identified as CVE-2026-0342. The improper signature validation flaw, rated CVSS 8.3, permits attackers to forge authentication tokens and potentially disrupt firewall operations. Palo Alto recommends applying the latest PAN-OS update or the vendor-issued patch to eliminate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "publishedAt": "2026-12-10T18:18:28.000Z",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-pan-os-saml-flaw-exploited-in-wild",
+      "article-3bad0421",
+      "3bad0421",
+      "palo-alto-pan-os-saml-flaw-exploited-in-wild-139468"
     ]
   },
   {
@@ -2606,6 +2703,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "project-zero-audits-zlib-binary-formats-5580de3f",
+    "title": "Project Zero Audits zlib Binary Formats",
+    "summary": "Project Zero researchers examined zlib compression library parsing to identify hidden attack surfaces. They found that complex low-level binary parsers are difficult to audit manually, and that large language models struggle to verify vulnerability hypotheses in deep code paths. The team built synthesizer tools to generate syntactically valid but semantically challenging inputs, improving testability for future security assessments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Project Zero",
+    "sourceUrl": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "project-zero-audits-zlib-binary-formats",
+      "article-5580de3f",
+      "5580de3f",
+      "project-zero-audits-zlib-binary-formats-3f3980"
+    ]
+  },
+  {
     "slug": "cisco-exploited-secure-email-gateway-vulnerability-e69d3abe",
     "title": "Cisco Exploited Secure Email Gateway Vulnerability",
     "summary": "Cisco has identified an exploited vulnerability in its Email Gateway that allows unauthenticated remote attackers to execute code with root privileges. The flaw, tracked as CVE-2026-131530, permits full system compromise without authentication, representing a critical remote code execution risk for devices. Cisco has released a patch in its security update; administrators should apply the fix immediately and verify configuration integrity.",
@@ -2683,6 +2798,24 @@ export const news: NewsBrief[] = [
       "9bc3b1a9",
       "f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-735f49",
       "f5-confirms-exploitation-of-big-ip-apm-rce-vulnerability"
+    ]
+  },
+  {
+    "slug": "fortinet-out-of-bounds-write-vulnerability-bc26a7e0",
+    "title": "Fortinet Out-of-Bounds Write Vulnerability",
+    "summary": "Fortinet disclosed an out-of-bounds write flaw in FortiMail, FortiVoice, FortiRecorder, and FortiNDR that can be triggered via crafted HTTP requests. The vulnerability, scored CVSSv3 7.7, permits unauthenticated attackers to execute arbitrary code or commands, posing a high-severity remote code execution risk. Fortinet has released patches for all affected products; administrators should apply updates immediately to mitigate the exploitation vector.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
+    "publishedAt": "2026-12-10T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-out-of-bounds-write-vulnerability",
+      "article-bc26a7e0",
+      "bc26a7e0",
+      "fortinet-out-of-bounds-write-vulnerability-3bcda5"
     ]
   },
   {
@@ -2874,6 +3007,89 @@ export const news: NewsBrief[] = [
       "8a05f94b",
       "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
       "adaptive-vendor-reviews-address-evolving-third-party-securit"
+    ]
+  },
+  {
+    "slug": "mariadb-connect-buffer-overflow-cve-2026-149741-5f5937c5",
+    "title": "MariaDB CONNECT Buffer Overflow CVE-2026-149741",
+    "summary": "ZDI identified a stack-based buffer overflow in MariaDB CONNECT storage engine, assigned CVE-2026-149741. The flaw requires authentication and enables remote attackers to execute arbitrary code with CVSS 7.5 severity in affected installations. MariaDB recommends applying the latest patch or upgrading to a fixed version in production to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149741"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mariadb-connect-buffer-overflow-cve-2026-149741",
+      "article-5f5937c5",
+      "5f5937c5",
+      "mariadb-connect-buffer-overflow-cve-2026-149741-77f438"
+    ]
+  },
+  {
+    "slug": "philips-hue-bridge-pro-race-condition-cve-2026-149-49211eff",
+    "title": "Philips Hue Bridge Pro Race Condition CVE-2026-149734",
+    "summary": "ZDI reported a race condition in Philips Hue Bridge Pro, assigned CVE-2026-149734. The flaw requires low-privileged code execution and allows local attackers to elevate privileges with CVSS 7.8 severity in affected devices. Philips recommends applying the latest firmware update or the vendor-issued patch in production to prevent privilege escalation for all users.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149734"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "philips-hue-bridge-pro-race-condition-cve-2026-149",
+      "article-49211eff",
+      "49211eff",
+      "philips-hue-bridge-pro-race-condition-cve-2026-149-77f438",
+      "philips-hue-bridge-pro-race-condition-cve-2026-149734"
+    ]
+  },
+  {
+    "slug": "zdi-26-1263-pwn2own-philips-hue-bridge-pro-zigbee-a450cb57",
+    "title": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
+    "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149731.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149731"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1263-pwn2own-philips-hue-bridge-pro-zigbee",
+      "article-a450cb57",
+      "a450cb57",
+      "zdi-26-1263-pwn2own-philips-hue-bridge-pro-zigbee-77f437",
+      "zdi-26-1263-pwn2own-philips-hue-bridge-pro-zigbee-firmware-f"
+    ]
+  },
+  {
+    "slug": "zdi-26-1261-pwn2own-philips-hue-bridge-pro-050-loa-c8493369",
+    "title": "ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The following CVEs are assigned: CVE-2026-149729.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1261/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149729"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1261-pwn2own-philips-hue-bridge-pro-050-loa",
+      "article-c8493369",
+      "c8493369",
+      "zdi-26-1261-pwn2own-philips-hue-bridge-pro-050-loa-77f437",
+      "zdi-26-1261-pwn2own-philips-hue-bridge-pro-050-load-containe"
     ]
   },
   {
@@ -9638,237 +9854,6 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
-    ]
-  },
-  {
-    "slug": "windows-smb-client-information-disclosure-vulnerab-e5261b77",
-    "title": "Windows SMB Client Information Disclosure Vulnerability",
-    "summary": "Windows SMB Client is vulnerable to a deserialization flaw that allows an unauthorized attacker to disclose information over a network. The flaw, CVE-2026-135318, does not provide remote code execution but can leak sensitive data; no public exploit is documented. Microsoft has issued a patch in the latest cumulative update; apply it to prevent data exposure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135318",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135318"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-smb-client-information-disclosure-vulnerab",
-      "article-e5261b77",
-      "e5261b77",
-      "windows-smb-client-information-disclosure-vulnerab-1fce4a",
-      "windows-smb-client-information-disclosure-vulnerability"
-    ]
-  },
-  {
-    "slug": "windows-desktop-app-client-cve-2026-135317-informa-53757aaf",
-    "title": "Windows Desktop App Client CVE-2026-135317 Information Disclosure",
-    "summary": "CVE-2026-135317 allows the Windows App Client to read uninitialized memory in the Remote Desktop Client, enabling network-based information disclosure. The vulnerability stems from a missing initialization check, exposing sensitive configuration or credential data. Microsoft released a patch that initializes the resource properly; administrators should apply it to stop data leakage.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135317",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135317"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-desktop-app-client-cve-2026-135317-informa",
-      "article-53757aaf",
-      "53757aaf",
-      "windows-desktop-app-client-cve-2026-135317-informa-1fce4a",
-      "windows-desktop-app-client-cve-2026-135317-information-discl"
-    ]
-  },
-  {
-    "slug": "microsoft-smb-client-flaw-exposes-network-informat-c82d45c7",
-    "title": "Microsoft SMB Client Flaw Exposes Network Information",
-    "summary": "Microsoft reported an information disclosure vulnerability affecting the Windows SMB Client component accessible over local or remote networks. Tracked as CVE-2026-135319, the security flaw stems from the use of an uninitialized resource, enabling unauthorized threat actors to access sensitive network data. Security administrators should apply Microsoft security updates to mitigate network exposure risks across affected Windows systems.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135319",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135319"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-smb-client-flaw-exposes-network-informat",
-      "article-c82d45c7",
-      "c82d45c7",
-      "microsoft-smb-client-flaw-exposes-network-informat-1fce4a",
-      "microsoft-smb-client-flaw-exposes-network-information"
-    ]
-  },
-  {
-    "slug": "microsoft-windows-file-server-resource-management-c3983f2c",
-    "title": "Microsoft Windows File Server Resource Management Privilege Escalation Flaw",
-    "summary": "Microsoft identified a local elevation of privilege vulnerability in the Windows File Server Resource Management Service. Designated as CVE-2026-135321, the flaw is caused by improper neutralization of special elements in a command, permitting authorized attackers to execute arbitrary commands locally. Enterprise administrators must deploy official Microsoft patches to prevent local users from gaining unauthorized elevated system privileges.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135321",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135321"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-windows-file-server-resource-management",
-      "article-c3983f2c",
-      "c3983f2c",
-      "microsoft-windows-file-server-resource-management-1fce4a",
-      "microsoft-windows-file-server-resource-management-privilege-"
-    ]
-  },
-  {
-    "slug": "windows-fax-service-dos-vulnerability-cve-2026-135-eea62f45",
-    "title": "Windows Fax Service DoS Vulnerability CVE-2026-135309",
-    "summary": "Windows Fax and Scan Service contains a CVE-2026-135309 out-of-bounds read flaw that permits an attacker to trigger a denial of service over the network. The vulnerability, classified as a read overflow, causes the service to crash without exposing data or enabling code execution; no active exploitation reported. Microsoft has released a patch; users should install the update and monitor availability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135309",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135309"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-fax-service-dos-vulnerability-cve-2026-135",
-      "article-eea62f45",
-      "eea62f45",
-      "windows-fax-service-dos-vulnerability-cve-2026-135-1fce4a",
-      "windows-fax-service-dos-vulnerability-cve-2026-135309"
-    ]
-  },
-  {
-    "slug": "windows-message-queuing-dos-vulnerability-cve-2026-3a44ac2d",
-    "title": "Windows Message Queuing DoS Vulnerability CVE-2026-135313",
-    "summary": "Windows Message Queuing Service contains a CVE-2026-135313 out-of-bounds read flaw that allows an unauthenticated attacker to trigger a denial of service over the network. The read overflow causes the service to crash without exposing data or enabling code execution; no active exploitation reported. Microsoft has released a patch; users should install the update and monitor availability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135313",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135313"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-message-queuing-dos-vulnerability-cve-2026",
-      "article-3a44ac2d",
-      "3a44ac2d",
-      "windows-message-queuing-dos-vulnerability-cve-2026-1fce4a",
-      "windows-message-queuing-dos-vulnerability-cve-2026-135313"
-    ]
-  },
-  {
-    "slug": "microsoft-windows-storage-port-driver-privilege-fl-9e2785e3",
-    "title": "Microsoft Windows Storage Port Driver Privilege Flaw CVE-2026-135315",
-    "summary": "Microsoft disclosed CVE-2026-135315, an elevation of privilege vulnerability in the Windows Storage Port Driver affecting Windows systems. The flaw stems from an out-of-bounds read that allows an authorized attacker with local access to elevate privileges, potentially gaining increased system control. Security teams should apply Microsoft's available Windows security updates and restrict local access to trusted users pending remediation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135315"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-windows-storage-port-driver-privilege-fl",
-      "article-9e2785e3",
-      "9e2785e3",
-      "microsoft-windows-storage-port-driver-privilege-fl-1fce4a",
-      "microsoft-windows-storage-port-driver-privilege-flaw-cve-202"
-    ]
-  },
-  {
-    "slug": "windows-iscsi-local-privilege-escalation-via-type-ac0f5aba",
-    "title": "Windows iSCSI Local Privilege Escalation via Type Confusion",
-    "summary": "A type-confusion flaw in Windows iSCSI permits an authorized attacker to elevate privileges locally. The vulnerability, identified as CVE-2026-135306, exploits improper type handling during resource access, enabling privilege escalation without additional credentials. Microsoft has issued a patch; security teams should apply the update immediately in order to prevent local privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135306"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-iscsi-local-privilege-escalation-via-type",
-      "article-ac0f5aba",
-      "ac0f5aba",
-      "windows-iscsi-local-privilege-escalation-via-type-1fce4a",
-      "windows-iscsi-local-privilege-escalation-via-type-confusion"
-    ]
-  },
-  {
-    "slug": "windows-work-folders-local-info-disclosure-via-oob-b43c0afc",
-    "title": "Windows Work Folders Local Info Disclosure via OOB Read",
-    "summary": "An out-of-bounds read flaw in Windows Work Folders enables an authorized attacker to disclose local information. Identified as CVE-2026-135307, the vulnerability allows reading memory beyond bounds during folder access, exposing sensitive data without privilege escalation. Microsoft released a patch; apply it immediately in order to eliminate the local information disclosure risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135307",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135307"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-work-folders-local-info-disclosure-via-oob",
-      "article-b43c0afc",
-      "b43c0afc",
-      "windows-work-folders-local-info-disclosure-via-oob-1fce4a",
-      "windows-work-folders-local-info-disclosure-via-oob-read"
-    ]
-  },
-  {
-    "slug": "windows-iscsi-local-privilege-escalation-cve-2026-d602a1ea",
-    "title": "Windows iSCSI Local Privilege Escalation CVE-2026-135304",
-    "summary": "A heap-based buffer overflow in Windows iSCSI enables authorized attackers to elevate privileges locally. CVE-2026-135304 exploits a memory corruption flaw in the iSCSI target driver, allowing local code execution with SYSTEM rights. Microsoft released a cumulative update; users should install the latest Windows 10/11 patches to mitigate the privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135304"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-iscsi-local-privilege-escalation-cve-2026",
-      "article-d602a1ea",
-      "d602a1ea",
-      "windows-iscsi-local-privilege-escalation-cve-2026-1fce4a",
-      "windows-iscsi-local-privilege-escalation-cve-2026-135304"
-    ]
-  },
-  {
-    "slug": "windows-fax-service-local-privilege-escalation-cve-cb650efa",
-    "title": "Windows Fax Service Local Privilege Escalation CVE-2026-135305",
-    "summary": "A use-after-free flaw in Windows Fax and Scan Service permits authorized attackers to elevate privileges locally. CVE-2026-135305 targets a dangling pointer in the Fax service, enabling local code execution with SYSTEM privileges. Microsoft issued a patch in the latest Windows update; administrators should apply it to prevent critical privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135305"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-fax-service-local-privilege-escalation-cve",
-      "article-cb650efa",
-      "cb650efa",
-      "windows-fax-service-local-privilege-escalation-cve-1fce4a",
-      "windows-fax-service-local-privilege-escalation-cve-2026-1353"
     ]
   }
 ];
