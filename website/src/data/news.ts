@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "gchq-recruitment-target-dropped-third-year-94b71790",
+    "title": "GCHQ Recruitment Target Dropped Third Year",
+    "summary": "British intelligence agency GCHQ has reduced its recruitment target for the third consecutive year, citing staffing challenges, according to Intelligence and Security Committee reports. The findings highlight ongoing recruitment difficulties that could impact operational readiness and the agency’s ability to meet national security objectives. No technical fix is required; the agency continues to pursue recruitment strategies to address the shortfall.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/gchq-recruitment-problem-getting-worse",
+    "publishedAt": "2026-12-10T13:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gchq-recruitment-target-dropped-third-year",
+      "article-94b71790",
+      "94b71790",
+      "gchq-recruitment-target-dropped-third-year-20b4a8"
+    ]
+  },
+  {
     "slug": "nemesiis-exploits-target-iis-steal-persistent-keys-9a257875",
     "title": "NemesIIS Exploits Target IIS, Steal Persistent Keys",
     "summary": "Attackers leveraged NemesIIS (CVE-2026-142748) to target internet-facing IIS servers, chaining three logic flaws for remote code execution. The exploit enables extraction of machine keys and other secrets that remain usable after patching, posing a long-term credential compromise risk. Microsoft has released ASP.NET fixes; administrators should apply the latest IIS updates and monitor for unauthorized key access.",
@@ -31,6 +49,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chatgpt-and-codex-web-outages-persist-8b825c61",
+    "title": "ChatGPT and Codex Web Outages Persist",
+    "summary": "OpenAI’s ChatGPT web interface and Codex Web are experiencing elevated errors, preventing users from loading conversations and accessing Projects, GPTs, and other features. The outages appear to result from unspecified backend issues rather than a disclosed vulnerability, causing service disruption for developers and general users. OpenAI is deploying a fix and monitoring the situation, advising users to wait for resolution.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+    "publishedAt": "2026-12-10T12:15:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chatgpt-and-codex-web-outages-persist",
+      "article-8b825c61",
+      "8b825c61",
+      "chatgpt-and-codex-web-outages-persist-66e36a"
+    ]
+  },
+  {
     "slug": "turntag-malware-hits-hundreds-of-plcs-worldwide-8bd11d7d",
     "title": "Turntag Malware Hits Hundreds of PLCs Worldwide",
     "summary": "The Turntag malware, the tenth known industrial control system threat, infected over 2,000 PLCs across multiple sectors in a recent campaign. The strain exploits firmware update mechanisms and remote command interfaces to gain persistence and exfiltrate configuration data, potentially disrupting critical processes. Operators should isolate affected devices, apply vendor firmware patches, and monitor for anomalous command traffic.",
@@ -46,6 +82,24 @@ export const news: NewsBrief[] = [
       "article-8bd11d7d",
       "8bd11d7d",
       "turntag-malware-hits-hundreds-of-plcs-worldwide-264fc2"
+    ]
+  },
+  {
+    "slug": "character-ai-plans-to-sell-chat-transcripts-b4b13166",
+    "title": "Character.ai Plans to Sell Chat Transcripts",
+    "summary": "Character.ai, now in bankruptcy proceedings, intends to sell millions of chat transcripts, prompting a coalition of state attorneys general to file a lawsuit to block the sale. The proposed transaction raises privacy concerns over personal data, though no breach or vulnerability has been reported. Legal action is underway, and the sale remains contested pending court rulings.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+    "publishedAt": "2026-12-10T12:03:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "character-ai-plans-to-sell-chat-transcripts",
+      "article-b4b13166",
+      "b4b13166",
+      "character-ai-plans-to-sell-chat-transcripts-75705f"
     ]
   },
   {
@@ -87,6 +141,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-openshift-4-15-72-security-update-d338428b",
+    "title": "Red Hat Issues OpenShift 4.15.72 Security Update",
+    "summary": "Red Hat released OpenShift Container Platform 4.15.72, fixing bugs and adding enhancements, including a security update for version 4.15. The update addresses multiple vulnerabilities, each with a CVSS base score listed via CVE links, and is rated Important by Red Hat Product Security. Apply the 4.15.72 packages and images to secure the platform against the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106665",
+    "publishedAt": "2026-12-10T11:44:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-openshift-4-15-72-security-update",
+      "article-d338428b",
+      "d338428b",
+      "red-hat-issues-openshift-4-15-72-security-update-2ee33f"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-openshift-4-13-74-security-update-ff38ae1f",
+    "title": "Red Hat Issues OpenShift 4.13.74 Security Update",
+    "summary": "Red Hat released OpenShift Container Platform 4.13.74, correcting bugs and adding enhancements, including a security update for version 4.13. The update mitigates multiple vulnerabilities, each with a CVSS base score available via CVE links, and is rated Important by Red Hat Product Security. Deploy the 4.13.74 packages and images to protect the platform from the identified flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106683",
+    "publishedAt": "2026-12-10T11:44:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-openshift-4-13-74-security-update",
+      "article-ff38ae1f",
+      "ff38ae1f",
+      "red-hat-issues-openshift-4-13-74-security-update-2ee33f"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106666-critical-openshift-container-plat-6464826e",
     "title": "RHSA-2026:106666: Critical: OpenShift Container Platform 4.15.72 bug fix and security update",
     "summary": "Red Hat OpenShift Container Platform release 4.15.72 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.15. Red Hat Product Security has rated this update as having a security impact of Critical.",
@@ -125,6 +215,64 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortinet-issues-fortimanager-exploit-warning-8730c8d2",
+    "title": "Fortinet Issues FortiManager Exploit Warning",
+    "summary": "Fortinet warns that FortiManager suffers a critical improper authentication flaw, tracked as CVE-2026-147577, exploitable via crafted HTTP or HTTPS requests. The vulnerability allows attackers to bypass authentication controls, potentially granting unauthorized access to the management interface and sensitive configuration data. Fortinet recommends applying the latest FortiManager firmware update or patch to eliminate the flaw and enforce strict authentication measures.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+    "publishedAt": "2026-12-10T11:32:54.000Z",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-issues-fortimanager-exploit-warning",
+      "article-8730c8d2",
+      "8730c8d2",
+      "fortinet-issues-fortimanager-exploit-warning-186f30"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112651-important-gstreamer1-security-upd-9337f3d1",
+    "title": "RHSA-2026:112651: Important: gstreamer1 security update",
+    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112651",
+    "publishedAt": "2026-12-10T11:32:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112651-important-gstreamer1-security-upd",
+      "article-9337f3d1",
+      "9337f3d1",
+      "rhsa-2026-112651-important-gstreamer1-security-upd-2eef85",
+      "rhsa-2026-112651-important-gstreamer1-security-update"
+    ]
+  },
+  {
+    "slug": "chinese-diabetes-monitors-vulnerable-to-fatal-over-56844245",
+    "title": "Chinese Diabetes Monitors Vulnerable to Fatal Overdoses",
+    "summary": "Certain Chinese IoT diabetes monitors lack timely patches, exposing patients to hacking that could trigger fatal insulin overdoses. The flaw permits remote manipulation of insulin delivery settings, potentially causing lethal overdoses, though no CVE has been assigned. Users should apply firmware updates when released, and vendors must expedite patches while security teams monitor for exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+    "publishedAt": "2026-12-10T11:20:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-diabetes-monitors-vulnerable-to-fatal-over",
+      "article-56844245",
+      "56844245",
+      "chinese-diabetes-monitors-vulnerable-to-fatal-over-319e39",
+      "chinese-diabetes-monitors-vulnerable-to-fatal-overdoses"
+    ]
+  },
+  {
     "slug": "agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f",
     "title": "Agentic AI Risk Concerns Drive Shift Toward Human Control",
     "summary": "Security experts predict that organizations deploying agentic artificial intelligence will shift focus back toward human governance by 2027. Unrestricted AI autonomy lacking adequate operational safeguards introduces severe risk vectors that outweigh projected enterprise productivity gains. Security teams must implement human oversight mechanisms and risk management frameworks to safeguard autonomous agentic AI systems.",
@@ -141,6 +289,24 @@ export const news: NewsBrief[] = [
       "9df62a2f",
       "agentic-ai-risk-concerns-drive-shift-toward-human-68ac2d",
       "agentic-ai-risk-concerns-drive-shift-toward-human-control"
+    ]
+  },
+  {
+    "slug": "microsoft-fixes-windows-update-printing-issue-73547032",
+    "title": "Microsoft Fixes Windows Update Printing Issue",
+    "summary": "Microsoft resolved an operational printing issue affecting Windows systems following the installation of the November 2026 security updates. The software flaw specifically corrupted output for documents containing complex formatting, impacting standard enterprise printing workflows. System administrators should apply the newly released Microsoft fix to restore normal document rendering and print processing capabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+    "publishedAt": "2026-12-10T10:52:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-windows-update-printing-issue",
+      "article-73547032",
+      "73547032",
+      "microsoft-fixes-windows-update-printing-issue-548d4b"
     ]
   },
   {
@@ -161,6 +327,25 @@ export const news: NewsBrief[] = [
       "article-ef562ddf",
       "ef562ddf",
       "f5-big-ip-apm-vulnerability-enables-rce-and-ssrf-6961b9"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f-c90ec1cf",
+    "title": "RHSA-2026:112634: Moderate: gstreamer1-plugins-bad-free security update",
+    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112634",
+    "publishedAt": "2026-12-10T10:46:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f",
+      "article-c90ec1cf",
+      "c90ec1cf",
+      "rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f-2eef85",
+      "rhsa-2026-112634-moderate-gstreamer1-plugins-bad-free-securi"
     ]
   },
   {
@@ -198,6 +383,26 @@ export const news: NewsBrief[] = [
       "article-5582f6c8",
       "5582f6c8",
       "apache-http-server-2-4-72-fixes-14-rce-flaws-48b147"
+    ]
+  },
+  {
+    "slug": "cisco-secure-email-gateway-root-access-exploit-91ae60c4",
+    "title": "Cisco Secure Email Gateway Root Access Exploit",
+    "summary": "Attackers exploit CVE-2026-131530 in Cisco Secure Email Gateway, sending crafted emails that trigger root-level command execution via the Anti-Spam engine. The flaw stems from insufficient safeguards in the email header parsing logic, enabling attackers to bypass authentication and gain full control of the appliance. Cisco advises applying the firmware update or patch and enforcing authentication to mitigate the root-access vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+    "publishedAt": "2026-12-10T10:33:53.000Z",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-secure-email-gateway-root-access-exploit",
+      "article-91ae60c4",
+      "91ae60c4",
+      "cisco-secure-email-gateway-root-access-exploit-54c87f"
     ]
   },
   {
@@ -332,6 +537,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cloudflare-to-suspend-1-1-1-1-public-dns-service-i-6daf623f",
+    "title": "Cloudflare to Suspend 1.1.1.1 Public DNS Service in Belgium",
+    "summary": "Cloudflare announced the upcoming termination of its 1.1.1.1 public DNS resolver service for all internet users residing within Belgium. The forced withdrawal results from a recent legal court order, generating operational concerns over user privacy and internet connectivity. Affected regional networks must transition to alternative public or private DNS resolution infrastructure prior to January 2, 2027.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "publishedAt": "2026-12-10T10:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-to-suspend-1-1-1-1-public-dns-service-i",
+      "article-6daf623f",
+      "6daf623f",
+      "cloudflare-to-suspend-1-1-1-1-public-dns-service-i-2f3cfb",
+      "cloudflare-to-suspend-1-1-1-1-public-dns-service-in-belgium"
+    ]
+  },
+  {
     "slug": "rhsa-2026-112625-important-fence-agents-security-u-2700052c",
     "title": "RHSA-2026:112625: Important: fence-agents security update",
     "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -408,6 +632,25 @@ export const news: NewsBrief[] = [
       "article-b40fdc6e",
       "b40fdc6e",
       "microsoft-exchange-zero-day-exposed-35-000-servers-264804"
+    ]
+  },
+  {
+    "slug": "microsoft-discovers-bluetooth-bug-in-december-wind-c856fdc3",
+    "title": "Microsoft Discovers Bluetooth Bug in December Windows 11 Patch",
+    "summary": "Microsoft acknowledged an operational peripheral flaw in Windows 11 environments caused by the December KB5135566 security update. The technical issue disrupts Bluetooth device driver communication, preventing users from making calls with paired hands-free hardware. System administrators must evaluate impact across enterprise endpoints while awaiting an official resolution or software patch from Microsoft.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+    "publishedAt": "2026-12-10T08:40:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-discovers-bluetooth-bug-in-december-wind",
+      "article-c856fdc3",
+      "c856fdc3",
+      "microsoft-discovers-bluetooth-bug-in-december-wind-2ac4a8",
+      "microsoft-discovers-bluetooth-bug-in-december-windows-11-pat"
     ]
   },
   {
@@ -679,6 +922,25 @@ export const news: NewsBrief[] = [
       "f0860398",
       "f5-warns-of-two-actively-exploited-flaws-including-3b9f23",
       "f5-warns-of-two-actively-exploited-flaws-including-critical-"
+    ]
+  },
+  {
+    "slug": "adaptive-vendor-reviews-address-evolving-third-par-8a05f94b",
+    "title": "Adaptive Vendor Reviews Address Evolving Third-Party Security Risks",
+    "summary": "Static point-in-time third-party risk management programs fail to protect organizations as vendor deployment scopes and security posture change over time. Initial procurement approvals quickly drift out of date, creating unmonitored operational exposures whenever vendor permissions or integration architectures expand. Security teams must adopt a four-step continuous risk assessment strategy to update vendor profiles dynamically as usage environments evolve.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/",
+    "publishedAt": "2026-12-10T06:00:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adaptive-vendor-reviews-address-evolving-third-par",
+      "article-8a05f94b",
+      "8a05f94b",
+      "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
+      "adaptive-vendor-reviews-address-evolving-third-party-securit"
     ]
   },
   {
@@ -4993,6 +5255,27 @@ export const news: NewsBrief[] = [
       "article-add267cb",
       "add267cb",
       "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-o-667415df",
+    "title": "ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140137.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1228/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140137"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-o",
+      "article-667415df",
+      "667415df",
+      "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-o-77f429",
+      "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
     ]
   },
   {
@@ -9502,287 +9785,6 @@ export const news: NewsBrief[] = [
       "article-b2fca5a5",
       "b2fca5a5",
       "ai-agents-execute-real-web-app-attacks-in-2026-aa2fa2"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110560-important-raptor2-security-update-84bcb706",
-    "title": "RHSA-2026:110560: Important: raptor2 security update",
-    "summary": "An update for raptor2 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110560",
-    "publishedAt": "2026-12-08T11:38:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110560-important-raptor2-security-update",
-      "article-84bcb706",
-      "84bcb706",
-      "rhsa-2026-110560-important-raptor2-security-update-2eee98"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-squid-security-update-for-rhel-10-eee765a1",
-    "title": "Red Hat Releases Squid Security Update for RHEL 10.0",
-    "summary": "Red Hat released an important security update for Squid on RHEL 10.0 Extended Update Support. The patch fixes authentication and memory-corruption bugs that could let local attackers gain elevated privileges, with CVSS scores up to 8.5. Apply the RHSA-2026:110567 update immediately via standard channels; no workarounds exist to ensure system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110567",
-    "publishedAt": "2026-12-08T11:37:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-squid-security-update-for-rhel-10",
-      "article-eee765a1",
-      "eee765a1",
-      "red-hat-releases-squid-security-update-for-rhel-10-2eee98",
-      "red-hat-releases-squid-security-update-for-rhel-10-0"
-    ]
-  },
-  {
-    "slug": "doordash-data-breach-stole-customer-and-driver-det-aa030559",
-    "title": "DoorDash Data Breach Stole Customer and Driver Details",
-    "summary": "DoorDash suffered a data breach in which attackers used AI-assisted techniques to harvest customer and driver personal information. The breach potentially exposed up to 274 million email addresses and other sensitive data, raising concerns about credential stuffing and phishing risks. DoorDash has notified affected users, advised password changes, and is investigating the incident while enhancing its AI-driven security controls.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
-    "publishedAt": "2026-12-08T11:30:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "doordash-data-breach-stole-customer-and-driver-det",
-      "article-aa030559",
-      "aa030559",
-      "doordash-data-breach-stole-customer-and-driver-det-22ef86",
-      "doordash-data-breach-stole-customer-and-driver-details"
-    ]
-  },
-  {
-    "slug": "google-releases-chrome-dev-161-for-android-ce67a972",
-    "title": "Google Releases Chrome Dev 161 for Android",
-    "summary": "Google released Chrome Dev 161.0.8207.0 for Android, making the development build available through Google Play. The announcement lists no vulnerability or exploit details, directing users to the Git log for partial changes. Users should consult the Chromium blog for features and web platform updates, and file bugs for new issues encountered.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_0703134679.html",
-    "publishedAt": "2026-12-08T11:28:33.290Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-releases-chrome-dev-161-for-android",
-      "article-ce67a972",
-      "ce67a972",
-      "google-releases-chrome-dev-161-for-android-19bf6e"
-    ]
-  },
-  {
-    "slug": "iproov-enables-human-approval-for-high-risk-ai-act-22c6ad36",
-    "title": "iProov Enables Human Approval for High-Risk AI Actions",
-    "summary": "iProov added a feature to its Workforce Solution Suite that requires a verified human to approve high-risk AI actions, ensuring accountability. Each approval generates verifiable proof that a specific authorized person approved a particular action, giving enterprises more agent autonomy while preserving security. Organizations should embed the approval workflow into governance and audit logs to enforce compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/",
-    "publishedAt": "2026-12-08T11:26:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iproov-enables-human-approval-for-high-risk-ai-act",
-      "article-22c6ad36",
-      "22c6ad36",
-      "iproov-enables-human-approval-for-high-risk-ai-act-566652",
-      "iproov-enables-human-approval-for-high-risk-ai-actions"
-    ]
-  },
-  {
-    "slug": "red-enterprise-linux-python-zstandard-update-fixes-e91a22a7",
-    "title": "Red Enterprise Linux python-zstandard update fixes privilege escalation",
-    "summary": "Red Enterprise Linux 10 receives a python-zstandard update that addresses a heap-based buffer overflow capable of local privilege escalation. The flaw is rated Important by Red Hat Product Security, with a CVSS base score in the CVE references indicating moderate to high exploitability. Apply the update immediately to patch the vulnerability and prevent privilege escalation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110562",
-    "publishedAt": "2026-12-08T11:22:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-enterprise-linux-python-zstandard-update-fixes",
-      "article-e91a22a7",
-      "e91a22a7",
-      "red-enterprise-linux-python-zstandard-update-fixes-2eee98",
-      "red-enterprise-linux-python-zstandard-update-fixes-privilege"
-    ]
-  },
-  {
-    "slug": "linux-issues-2-300-cve-notices-in-2-weeks-includin-fa4fa776",
-    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-    "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The flaw is tracked as CVE-2026-143532.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-    "publishedAt": "2026-12-08T11:20:18.000Z",
-    "cves": [
-      "CVE-2026-143532"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-issues-2-300-cve-notices-in-2-weeks-includin",
-      "article-fa4fa776",
-      "fa4fa776",
-      "linux-issues-2-300-cve-notices-in-2-weeks-includin-4d6aa1",
-      "linux-issues-2-300-cve-notices-in-2-weeks-including-9-year-o"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-launches-quantum-preparedness-review-7e2d352c",
-    "title": "Arctic Wolf Launches Quantum Preparedness Review",
-    "summary": "Arctic Wolf announced a Quantum Computing Preparedness Review to help organizations plan migration to post-quantum cryptography. The review addresses pressure from quantum advances and federal calls for accelerated adoption of quantum-resistant encryption. It helps teams map cryptographic usage across environments and assess how emerging threats could affect long-term security strategy.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/",
-    "publishedAt": "2026-12-08T11:18:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-launches-quantum-preparedness-review",
-      "article-7e2d352c",
-      "7e2d352c",
-      "arctic-wolf-launches-quantum-preparedness-review-4f7611"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-fence-agents-security-update-1144f8cd",
-    "title": "Red Hat Issues Fence-Agents Security Update",
-    "summary": "Red Hat released an important security update for fence-agents on Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. The update addresses multiple privilege-escalation and memory-corruption vulnerabilities that could allow local attackers to gain elevated privileges, with CVSS scores up to 8.3. Apply the RHSA-2026:110561 package immediately via standard channels; no workarounds exist to maintain system security.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110561",
-    "publishedAt": "2026-12-08T11:09:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-fence-agents-security-update",
-      "article-1144f8cd",
-      "1144f8cd",
-      "red-hat-issues-fence-agents-security-update-2eee98"
-    ]
-  },
-  {
-    "slug": "whatsapp-adds-scam-alerts-for-non-contact-messages-b2100c01",
-    "title": "WhatsApp Adds Scam Alerts for Non-Contact Messages",
-    "summary": "WhatsApp has introduced a Scam Alert feature that flags messages from non-contacts resembling known scams. The system pauses the chat, displays sender details and group membership, and offers a warning only to the recipient. Users can enable the feature in settings; no patch is required, and the update is optional.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/",
-    "publishedAt": "2026-12-08T11:07:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "whatsapp-adds-scam-alerts-for-non-contact-messages",
-      "article-b2100c01",
-      "b2100c01",
-      "whatsapp-adds-scam-alerts-for-non-contact-messages-bbcfee"
-    ]
-  },
-  {
-    "slug": "red-enterprise-linux-sqlite-update-patches-privile-38f40089",
-    "title": "Red Enterprise Linux sqlite update patches privilege escalation",
-    "summary": "Red Enterprise Linux 10.0 Extended Update Support receives a sqlite update that fixes a heap-based buffer overflow enabling local privilege escalation. Red Hat rates the flaw as Important, with a CVSS base score in the CVE references indicating moderate to high exploitability. Apply the patch immediately to mitigate the risk of privilege escalation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110558",
-    "publishedAt": "2026-12-08T10:55:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-enterprise-linux-sqlite-update-patches-privile",
-      "article-38f40089",
-      "38f40089",
-      "red-enterprise-linux-sqlite-update-patches-privile-2eee98",
-      "red-enterprise-linux-sqlite-update-patches-privilege-escalat"
-    ]
-  },
-  {
-    "slug": "lg-energy-solution-resumes-production-after-cybera-35238646",
-    "title": "LG Energy Solution Resumes Production After Cyberattack",
-    "summary": "LG Energy Solution, a South Korean battery supplier to Tesla and General Motors, resumed production after taking systems offline following an external cyberattack. The company detected the external cyberattack and proactively isolated affected systems, disrupting manufacturing operations before restoration. LG Energy Solution has not disclosed attacker identity, malware details, or data exposure, and production has resumed while investigations continue.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-    "publishedAt": "2026-12-08T10:50:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "lg-energy-solution-resumes-production-after-cybera",
-      "article-35238646",
-      "35238646",
-      "lg-energy-solution-resumes-production-after-cybera-ec2c76",
-      "lg-energy-solution-resumes-production-after-cyberattack"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110547-important-fence-agents-security-u-abfeb388",
-    "title": "RHSA-2026:110547: Important: fence-agents security update",
-    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110547",
-    "publishedAt": "2026-12-08T10:49:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110547-important-fence-agents-security-u",
-      "article-abfeb388",
-      "abfeb388",
-      "rhsa-2026-110547-important-fence-agents-security-u-2eee98",
-      "rhsa-2026-110547-important-fence-agents-security-update"
-    ]
-  },
-  {
-    "slug": "google-adds-nfc-relay-protections-in-android-18-be-bf8d2bf3",
-    "title": "Google Adds NFC Relay Protections in Android 18 Beta",
-    "summary": "Google released Android 18 Beta 1, adding protections against near-field communication (NFC) relay attacks that enabled card data theft. The update also introduces a Rust PNG codec in the Skia 2D graphics library, enhancing security and performance for image handling. Users should install the beta to benefit from NFC safeguards, and developers should test payment flows against the new protections.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-    "publishedAt": "2026-12-08T10:49:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-adds-nfc-relay-protections-in-android-18-be",
-      "article-bf8d2bf3",
-      "bf8d2bf3",
-      "google-adds-nfc-relay-protections-in-android-18-be-7e23d8",
-      "google-adds-nfc-relay-protections-in-android-18-beta"
-    ]
-  },
-  {
-    "slug": "google-com-server-side-template-injection-pays-75k-73b236d0",
-    "title": "Google.com Server-Side Template Injection Pays $75k",
-    "summary": "A researcher found a server-side template injection flaw in Google.com that allowed arbitrary code execution and potential internal service access. The flaw exploited template logic, granting the attacker code-run capabilities on the server and access to privileged data. Google has acknowledged the issue and is working on a patch; users should validate templates and apply vendor updates promptly.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-    "publishedAt": "2026-12-08T10:40:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-com-server-side-template-injection-pays-75k",
-      "article-73b236d0",
-      "73b236d0",
-      "google-com-server-side-template-injection-pays-75k-7bb299"
     ]
   }
 ];

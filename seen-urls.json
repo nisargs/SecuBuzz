@@ -9404,5 +9404,22 @@
   "http://www.zerodayinitiative.com/advisories/ZDI-26-1225/",
   "http://www.zerodayinitiative.com/advisories/ZDI-26-1224/",
   "https://access.redhat.com/errata/RHSA-2026:112632",
-  "https://access.redhat.com/errata/RHSA-2026:112636"
+  "https://access.redhat.com/errata/RHSA-2026:112636",
+  "https://cert.europa.eu/publications/security-advisories/2026-025/",
+  "https://access.redhat.com/errata/RHSA-2026:106665",
+  "https://access.redhat.com/errata/RHSA-2026:106683",
+  "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+  "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1228/",
+  "https://cert.europa.eu/publications/security-advisories/2026-026/",
+  "https://therecord.media/gchq-recruitment-problem-getting-worse",
+  "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+  "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+  "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+  "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+  "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/",
+  "https://access.redhat.com/errata/RHSA-2026:112634",
+  "https://access.redhat.com/errata/RHSA-2026:112651"
 ]

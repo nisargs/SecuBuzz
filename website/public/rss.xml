@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:47:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:46:34 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GCHQ Recruitment Target Dropped Third Year</title>
+      <link>https://secubuzz.com/news/gchq-recruitment-target-dropped-third-year-94b71790</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gchq-recruitment-target-dropped-third-year-94b71790</guid>
+      <description><![CDATA[British intelligence agency GCHQ has reduced its recruitment target for the third consecutive year, citing staffing challenges, according to Intelligence and Security Committee reports. The findings highlight ongoing recruitment difficulties that could impact operational readiness and the agency’s ability to meet national security objectives. No technical fix is required; the agency continues to pursue recruitment strategies to address the shortfall.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:30:00 GMT</pubDate>
+      <source url="https://therecord.media/gchq-recruitment-problem-getting-worse">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>NemesIIS Exploits Target IIS, Steal Persistent Keys</title>
       <link>https://secubuzz.com/news/nemesiis-exploits-target-iis-steal-persistent-keys-9a257875</link>
@@ -17,12 +26,30 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>ChatGPT and Codex Web Outages Persist</title>
+      <link>https://secubuzz.com/news/chatgpt-and-codex-web-outages-persist-8b825c61</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chatgpt-and-codex-web-outages-persist-8b825c61</guid>
+      <description><![CDATA[OpenAI’s ChatGPT web interface and Codex Web are experiencing elevated errors, preventing users from loading conversations and accessing Projects, GPTs, and other features. The outages appear to result from unspecified backend issues rather than a disclosed vulnerability, causing service disruption for developers and general users. OpenAI is deploying a fix and monitoring the situation, advising users to wait for resolution.]]></description>
+      <pubDate>Thu, 10 Dec 2026 12:15:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Turntag Malware Hits Hundreds of PLCs Worldwide</title>
       <link>https://secubuzz.com/news/turntag-malware-hits-hundreds-of-plcs-worldwide-8bd11d7d</link>
       <guid isPermaLink="true">https://secubuzz.com/news/turntag-malware-hits-hundreds-of-plcs-worldwide-8bd11d7d</guid>
       <description><![CDATA[The Turntag malware, the tenth known industrial control system threat, infected over 2,000 PLCs across multiple sectors in a recent campaign. The strain exploits firmware update mechanisms and remote command interfaces to gain persistence and exfiltrate configuration data, potentially disrupting critical processes. Operators should isolate affected devices, apply vendor firmware patches, and monitor for anomalous command traffic.]]></description>
       <pubDate>Thu, 10 Dec 2026 12:14:25 GMT</pubDate>
       <source url="https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Character.ai Plans to Sell Chat Transcripts</title>
+      <link>https://secubuzz.com/news/character-ai-plans-to-sell-chat-transcripts-b4b13166</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/character-ai-plans-to-sell-chat-transcripts-b4b13166</guid>
+      <description><![CDATA[Character.ai, now in bankruptcy proceedings, intends to sell millions of chat transcripts, prompting a coalition of state attorneys general to file a lawsuit to block the sale. The proposed transaction raises privacy concerns over personal data, though no breach or vulnerability has been reported. Legal action is underway, and the sale remains contested pending court rulings.]]></description>
+      <pubDate>Thu, 10 Dec 2026 12:03:43 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html">Schneier on Security</source>
       <category>General</category>
     </item>
     <item>
@@ -44,6 +71,24 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues OpenShift 4.15.72 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-openshift-4-15-72-security-update-d338428b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-openshift-4-15-72-security-update-d338428b</guid>
+      <description><![CDATA[Red Hat released OpenShift Container Platform 4.15.72, fixing bugs and adding enhancements, including a security update for version 4.15. The update addresses multiple vulnerabilities, each with a CVSS base score listed via CVE links, and is rated Important by Red Hat Product Security. Apply the 4.15.72 packages and images to secure the platform against the identified flaws.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:44:55 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106665">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues OpenShift 4.13.74 Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-issues-openshift-4-13-74-security-update-ff38ae1f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-openshift-4-13-74-security-update-ff38ae1f</guid>
+      <description><![CDATA[Red Hat released OpenShift Container Platform 4.13.74, correcting bugs and adding enhancements, including a security update for version 4.13. The update mitigates multiple vulnerabilities, each with a CVSS base score available via CVE links, and is rated Important by Red Hat Product Security. Deploy the 4.13.74 packages and images to protect the platform from the identified flaws.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:44:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106683">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:106666: Critical: OpenShift Container Platform 4.15.72 bug fix and security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-106666-critical-openshift-container-plat-6464826e</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106666-critical-openshift-container-plat-6464826e</guid>
@@ -62,12 +107,48 @@
       <category>General</category>
     </item>
     <item>
+      <title>Fortinet Issues FortiManager Exploit Warning</title>
+      <link>https://secubuzz.com/news/fortinet-issues-fortimanager-exploit-warning-8730c8d2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-issues-fortimanager-exploit-warning-8730c8d2</guid>
+      <description><![CDATA[Fortinet warns that FortiManager suffers a critical improper authentication flaw, tracked as CVE-2026-147577, exploitable via crafted HTTP or HTTPS requests. The vulnerability allows attackers to bypass authentication controls, potentially granting unauthorized access to the management interface and sensitive configuration data. Fortinet recommends applying the latest FortiManager firmware update or patch to eliminate the flaw and enforce strict authentication measures.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:32:54 GMT</pubDate>
+      <source url="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112651: Important: gstreamer1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112651-important-gstreamer1-security-upd-9337f3d1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112651-important-gstreamer1-security-upd-9337f3d1</guid>
+      <description><![CDATA[An update for gstreamer1 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:32:19 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112651">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chinese Diabetes Monitors Vulnerable to Fatal Overdoses</title>
+      <link>https://secubuzz.com/news/chinese-diabetes-monitors-vulnerable-to-fatal-over-56844245</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-diabetes-monitors-vulnerable-to-fatal-over-56844245</guid>
+      <description><![CDATA[Certain Chinese IoT diabetes monitors lack timely patches, exposing patients to hacking that could trigger fatal insulin overdoses. The flaw permits remote manipulation of insulin delivery settings, potentially causing lethal overdoses, though no CVE has been assigned. Users should apply firmware updates when released, and vendors must expedite patches while security teams monitor for exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:20:00 GMT</pubDate>
+      <source url="https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses">Dark Reading</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Agentic AI Risk Concerns Drive Shift Toward Human Control</title>
       <link>https://secubuzz.com/news/agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f</link>
       <guid isPermaLink="true">https://secubuzz.com/news/agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f</guid>
       <description><![CDATA[Security experts predict that organizations deploying agentic artificial intelligence will shift focus back toward human governance by 2027. Unrestricted AI autonomy lacking adequate operational safeguards introduces severe risk vectors that outweigh projected enterprise productivity gains. Security teams must implement human oversight mechanisms and risk management frameworks to safeguard autonomous agentic AI systems.]]></description>
       <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
       <source url="https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Fixes Windows Update Printing Issue</title>
+      <link>https://secubuzz.com/news/microsoft-fixes-windows-update-printing-issue-73547032</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-fixes-windows-update-printing-issue-73547032</guid>
+      <description><![CDATA[Microsoft resolved an operational printing issue affecting Windows systems following the installation of the November 2026 security updates. The software flaw specifically corrupted output for documents containing complex formatting, impacting standard enterprise printing workflows. System administrators should apply the newly released Microsoft fix to restore normal document rendering and print processing capabilities.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:52:26 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/">BleepingComputer</source>
       <category>General</category>
     </item>
     <item>
@@ -78,6 +159,15 @@
       <pubDate>Thu, 10 Dec 2026 10:47:11 GMT</pubDate>
       <source url="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/">SecurityWeek</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112634: Moderate: gstreamer1-plugins-bad-free security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f-c90ec1cf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112634-moderate-gstreamer1-plugins-bad-f-c90ec1cf</guid>
+      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:46:24 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112634">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs</title>
@@ -96,6 +186,15 @@
       <pubDate>Thu, 10 Dec 2026 10:34:12 GMT</pubDate>
       <source url="https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/">Cyber Security News</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Cisco Secure Email Gateway Root Access Exploit</title>
+      <link>https://secubuzz.com/news/cisco-secure-email-gateway-root-access-exploit-91ae60c4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisco-secure-email-gateway-root-access-exploit-91ae60c4</guid>
+      <description><![CDATA[Attackers exploit CVE-2026-131530 in Cisco Secure Email Gateway, sending crafted emails that trigger root-level command execution via the Anti-Spam engine. The flaw stems from insufficient safeguards in the email header parsing logic, enabling attackers to bypass authentication and gain full control of the appliance. Cisco advises applying the firmware update or patch and enforcing authentication to mitigate the root-access vulnerability.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:33:53 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/">Help Net Security</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>RHSA-2026:112624: Important: fence-agents security update</title>
@@ -161,6 +260,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Cloudflare to Suspend 1.1.1.1 Public DNS Service in Belgium</title>
+      <link>https://secubuzz.com/news/cloudflare-to-suspend-1-1-1-1-public-dns-service-i-6daf623f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-to-suspend-1-1-1-1-public-dns-service-i-6daf623f</guid>
+      <description><![CDATA[Cloudflare announced the upcoming termination of its 1.1.1.1 public DNS resolver service for all internet users residing within Belgium. The forced withdrawal results from a recent legal court order, generating operational concerns over user privacy and internet connectivity. Affected regional networks must transition to alternative public or private DNS resolution infrastructure prior to January 2, 2027.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>RHSA-2026:112625: Important: fence-agents security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-112625-important-fence-agents-security-u-2700052c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112625-important-fence-agents-security-u-2700052c</guid>
@@ -195,6 +303,15 @@
       <pubDate>Thu, 10 Dec 2026 09:12:08 GMT</pubDate>
       <source url="https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/">Cyber Security News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Discovers Bluetooth Bug in December Windows 11 Patch</title>
+      <link>https://secubuzz.com/news/microsoft-discovers-bluetooth-bug-in-december-wind-c856fdc3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-discovers-bluetooth-bug-in-december-wind-c856fdc3</guid>
+      <description><![CDATA[Microsoft acknowledged an operational peripheral flaw in Windows 11 environments caused by the December KB5135566 security update. The technical issue disrupts Bluetooth device driver communication, preventing users from making calls with paired hands-free hardware. System administrators must evaluate impact across enterprise endpoints while awaiting an official resolution or software patch from Microsoft.]]></description>
+      <pubDate>Thu, 10 Dec 2026 08:40:20 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/">BleepingComputer</source>
+      <category>General</category>
     </item>
     <item>
       <title>Texas and Maryland State Unemployment Systems Experience Cyber Disruptions</title>
@@ -323,138 +440,21 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Adaptive Vendor Reviews Address Evolving Third-Party Security Risks</title>
+      <link>https://secubuzz.com/news/adaptive-vendor-reviews-address-evolving-third-par-8a05f94b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/adaptive-vendor-reviews-address-evolving-third-par-8a05f94b</guid>
+      <description><![CDATA[Static point-in-time third-party risk management programs fail to protect organizations as vendor deployment scopes and security posture change over time. Initial procurement approvals quickly drift out of date, creating unmonitored operational exposures whenever vendor permissions or integration architectures expand. Security teams must adopt a four-step continuous risk assessment strategy to update vendor profiles dynamically as usage environments evolve.]]></description>
+      <pubDate>Thu, 10 Dec 2026 06:00:05 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability</title>
       <link>https://secubuzz.com/news/zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-4068ea3a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-4068ea3a</guid>
       <description><![CDATA[This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140192.]]></description>
       <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
       <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1246/">ZDI Advisories</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Adobe Reader CVE-2026-140195 Enables Remote Code Execution</title>
-      <link>https://secubuzz.com/news/adobe-reader-cve-2026-140195-enables-remote-code-e-36228b80</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adobe-reader-cve-2026-140195-enables-remote-code-e-36228b80</guid>
-      <description><![CDATA[Adobe Acrobat Reader DC has CVE-2026-140195, an out-of-bounds write in font parsing enabling remote code execution via malicious PDFs or web pages. The flaw requires user interaction; attackers must open a crafted file or visit a malicious site, and the ZDI rated it CVSS 7.8.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
-      <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1247/">ZDI Advisories</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Arista NG Firewall Command Injection RCE Vulnerability</title>
-      <link>https://secubuzz.com/news/arista-ng-firewall-command-injection-rce-vulnerabi-32ffa2d3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arista-ng-firewall-command-injection-rce-vulnerabi-32ffa2d3</guid>
-      <description><![CDATA[Arista NG Firewall’s upload command injection flaw, CVE-2026-136817, permits authenticated remote attackers to execute arbitrary code. With a CVSS score of 7.2, the vulnerability requires valid credentials and can compromise firewall configuration and network traffic. Arista released a patch; administrators should update firmware and enforce least-privilege access controls to mitigate the RCE.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
-      <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1250/">ZDI Advisories</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Adobe Acrobat Reader JBIG2 OOB Write RCE</title>
-      <link>https://secubuzz.com/news/adobe-acrobat-reader-jbig2-oob-write-rce-4eebcf35</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adobe-acrobat-reader-jbig2-oob-write-rce-4eebcf35</guid>
-      <description><![CDATA[Adobe Acrobat Reader DC’s JBIG2 parser contains an out-of-bounds write flaw, CVE-2026-140208, enabling remote code execution. The CVSS rating is 7.8; exploitation requires user interaction, such as opening a malicious file, and can compromise the host system. Adobe has issued a patch; users should install the update and avoid opening untrusted documents to prevent exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
-      <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1249/">ZDI Advisories</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Adobe Acrobat Reader JPEG2000 OOB Write RCE</title>
-      <link>https://secubuzz.com/news/adobe-acrobat-reader-jpeg2000-oob-write-rce-e3362886</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/adobe-acrobat-reader-jpeg2000-oob-write-rce-e3362886</guid>
-      <description><![CDATA[Adobe Acrobat Reader DC’s JPEG2000 parser has an out-of-bounds write flaw, CVE-2026-140198, that allows remote code execution. With a CVSS score of 7.8, the vulnerability needs user interaction, such as opening a malicious file, and can compromise the system. Adobe released a patch; users should apply it promptly and avoid opening untrusted documents to mitigate the risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
-      <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1248/">ZDI Advisories</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Palo Alto Exploit Attempts Target PAN-OS CVE-2026-0342</title>
-      <link>https://secubuzz.com/news/palo-alto-exploit-attempts-target-pan-os-cve-2026-d30a9c16</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-exploit-attempts-target-pan-os-cve-2026-d30a9c16</guid>
-      <description><![CDATA[Palo Alto Networks reports active exploit attempts against the high-severity PAN-OS vulnerability CVE-2026-0342, which can force firewalls to reboot. The flaw, with a CVSS score of 8.3, permits unauthenticated remote attackers to crash devices, creating a significant operational risk. Palo Alto released a patch in its latest update; administrators should apply it promptly and monitor firewall logs for reboot activity.]]></description>
-      <pubDate>Thu, 10 Dec 2026 05:37:40 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/pan-os-exploit-crash-firewalls/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>OpenJS, Eclipse Warn Against Sorona Bug Bounty</title>
-      <link>https://secubuzz.com/news/openjs-eclipse-warn-against-sorona-bug-bounty-dd34c441</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/openjs-eclipse-warn-against-sorona-bug-bounty-dd34c441</guid>
-      <description><![CDATA[OpenJS and Eclipse have issued a warning against Sorona, an unauthorized bug bounty platform alleged to collect vulnerability reports without providing payment. The organizations highlight concerns that Sorona’s model undermines bounty practices and may expose researchers to legal and financial risks. Stakeholders are advised to verify the legitimacy of bounty programs and ensure compliance with established open-source security contribution guidelines.]]></description>
-      <pubDate>Thu, 10 Dec 2026 05:27:31 GMT</pubDate>
-      <source url="https://socket.dev/blog/sorona-bug-bounty">Socket.dev</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9760-1: AsyncSSH vulnerability</title>
-      <link>https://secubuzz.com/news/usn-9760-1-asyncssh-vulnerability-872a2e2e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9760-1-asyncssh-vulnerability-872a2e2e</guid>
-      <description><![CDATA[If a user or automated system were tricked into downloading files from a malicious or compromised SFTP server, a remote attacker could possibly use this issue to perform a directory traversal attack and write or overwrite arbitrary files with the privileges of the user invoking the program.]]></description>
-      <pubDate>Thu, 10 Dec 2026 05:06:19 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9760-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory</title>
-      <link>https://secubuzz.com/news/nginx-discloses-six-security-flaws-that-could-let-d9a104fb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nginx-discloses-six-security-flaws-that-could-let-d9a104fb</guid>
-      <description><![CDATA[NGINX released version 1.30.9 on December 9, 2026, to fix six security vulnerabilities that can disrupt web traffic or expose server memory under certain configurations. The official release notes detail issues in request handling, TLS 1.3, HTTP/3, and MP4 processing. All six fixes are also available in NGINX Open Source 1.31.11, the mainline release.]]></description>
-      <pubDate>Thu, 10 Dec 2026 04:49:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nginx-vulnerability-expose-memory/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>MSI Investigating Possible Security Breach Following Suspected Unauthorized Access</title>
-      <link>https://secubuzz.com/news/msi-investigating-possible-security-breach-followi-12dd52f9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/msi-investigating-possible-security-breach-followi-12dd52f9</guid>
-      <description><![CDATA[MSI is investigating a possible security breach after detecting suspected unauthorized access to its membership service system. In a December 7, 2026 security statement, the PC hardware maker said some member data may be involved.]]></description>
-      <pubDate>Thu, 10 Dec 2026 03:46:37 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/msi-security-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>cloud-init Config Drive Data Leak Vulnerability</title>
-      <link>https://secubuzz.com/news/cloud-init-config-drive-data-leak-vulnerability-ae4dc4c9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloud-init-config-drive-data-leak-vulnerability-ae4dc4c9</guid>
-      <description><![CDATA[A flaw in cloud-init’s OpenStack config drive data source allows local attackers to read instance administrator passwords. The vulnerability stems from missing access controls, enabling privilege escalation; no public exploit yet, but potential for local code execution. Ubuntu has released patch USN-9759-1; administrators should update cloud-init to the latest version or apply the provided workaround.]]></description>
-      <pubDate>Thu, 10 Dec 2026 03:46:37 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9759-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>HashiCorp HCP Terraform Breach, Services Suspended</title>
-      <link>https://secubuzz.com/news/hashicorp-hcp-terraform-breach-services-suspended-19dc2b44</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hashicorp-hcp-terraform-breach-services-suspended-19dc2b44</guid>
-      <description><![CDATA[HashiCorp confirmed attackers accessed its HCP Terraform platform, the hosted infrastructure management service formerly known as Terraform Cloud. The breach involved unauthorized intrusion; HashiCorp suspended services to contain the incident, but no restoration date or evidence of data exfiltration was disclosed. Security teams should monitor for credential compromise, review access logs, and apply any vendor guidance from HCSEC-2026-64.]]></description>
-      <pubDate>Thu, 10 Dec 2026 03:43:04 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hashicorp-hcp-terraform-cloud/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>NemesIIS Vulnerability Exploited Across 1,500 IIS Servers</title>
-      <link>https://secubuzz.com/news/nemesiis-vulnerability-exploited-across-1-500-iis-f7e3e3b8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-vulnerability-exploited-across-1-500-iis-f7e3e3b8</guid>
-      <description><![CDATA[Microsoft’s NemesIIS .NET Framework flaw, CVE-2026-142748, was exploited after the vendor released a patch. The flaw permits remote code execution via crafted requests, enabling full system compromise; Huntress recorded attacks on 1,579 IIS servers across 1,437 organizations. Administrators must apply the Microsoft security update immediately, verify patch deployment, and monitor for anomalous activity to mitigate exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 02:30:45 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nemesiis-flaw-under-attack/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>GitHub Reports Five Incidents Degrading Service Performance</title>
-      <link>https://secubuzz.com/news/github-reports-five-incidents-degrading-service-pe-5b3a2cfc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-reports-five-incidents-degrading-service-pe-5b3a2cfc</guid>
-      <description><![CDATA[GitHub experienced five incidents in November that degraded performance across its services. The incidents caused intermittent slowdowns and timeouts for users accessing repositories, issues, and the API, but no data loss or breach was reported. GitHub has applied internal diagnostics and is monitoring service health, with no public patch required.]]></description>
-      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
-      <source url="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9757-1: DCMTK vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9757-1-dcmtk-vulnerabilities-a88e43a5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9757-1-dcmtk-vulnerabilities-a88e43a5</guid>
-      <description><![CDATA[The fix for this issue was originally released for Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, and Ubuntu 22.04 LTS in USN-5882-1, but it was incomplete. (CVE-2022-2120) Zahra Mirzamomen and Marcel Böhme discovered that the dcmqrscp tool in DCMTK incorrectly handled malformed configuration files. A local attacker could possibly use this issue to cause DCMTK to crash, resulting in a denial of service.]]></description>
-      <pubDate>Thu, 10 Dec 2026 00:16:33 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9757-1">Ubuntu Security Notices</source>
       <category>CVE</category>
     </item>
   </channel>
