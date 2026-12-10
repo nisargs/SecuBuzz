@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:46:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:47:09 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Lattice Deploys Deno-Based RAT to Windows PCs</title>
+      <link>https://secubuzz.com/news/lattice-deploys-deno-based-rat-to-windows-pcs-c78e2788</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/lattice-deploys-deno-based-rat-to-windows-pcs-c78e2788</guid>
+      <description><![CDATA[Lattice uses a Deno-compiled executable to deliver a remote access trojan to Windows PCs, granting attackers full control. The trojan embeds persistence routines and a backdoor listening on a non-standard port, exploiting the lightweight runtime’s cross-platform nature. Defenders should block traffic to the trojan’s command-and-control domain, apply Windows updates, and monitor for anomalous persistence processes.]]></description>
+      <pubDate>Thu, 10 Dec 2026 15:27:55 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Fortinet, F5 and Palo Alto Networks confirm attacks on their products</title>
+      <link>https://secubuzz.com/news/fortinet-f5-and-palo-alto-networks-confirm-attacks-486ade4c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-f5-and-palo-alto-networks-confirm-attacks-486ade4c</guid>
+      <description><![CDATA[NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo Alto are trying to exploit an improper signature validation in PAN-OS.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:50:46 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>GitLab releases patch for multiple CE/EE vulnerabilities</title>
       <link>https://secubuzz.com/news/gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-2471a5a8</link>
@@ -44,6 +62,42 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Australian Grocery Chain Shuts Down Online Platforms</title>
+      <link>https://secubuzz.com/news/australian-grocery-chain-shuts-down-online-platfor-9051e20e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/australian-grocery-chain-shuts-down-online-platfor-9051e20e</guid>
+      <description><![CDATA[A major Australian grocery chain disabled its online platforms after a cyber incident that disrupted service availability. The incident’s scope remains unclear, but the CEO announced no timeframe for restoring systems, indicating a significant operational impact. Security teams should conduct a rapid forensic assessment, isolate affected services, and verify the integrity of critical infrastructure before re-launching.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:10:00 GMT</pubDate>
+      <source url="https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Nestlé Breach Exposes Employee, Consumer, Partner Data</title>
+      <link>https://secubuzz.com/news/nestl-breach-exposes-employee-consumer-partner-dat-b591e1d5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestl-breach-exposes-employee-consumer-partner-dat-b591e1d5</guid>
+      <description><![CDATA[Nestlé confirmed that attackers breached its systems and accessed employee, consumer, and partner data, exposing sensitive personal information. The breach involved unauthorized access to internal databases, but the company has not disclosed the exact data categories or breach duration. Nestlé urged affected parties to monitor accounts, change credentials, and implemented additional security controls while investigating the incident.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:04:41 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cloudflare Artifacts GA Supports 40 Million Repos</title>
+      <link>https://secubuzz.com/news/cloudflare-artifacts-ga-supports-40-million-repos-194fc24c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-artifacts-ga-supports-40-million-repos-194fc24c</guid>
+      <description><![CDATA[Cloudflare released Artifacts as generally available, now supporting over 40 million repositories after a rapid three-month scaling effort. The service uses a distributed storage layer and a new indexing engine to keep latency low while handling the expanded dataset. Users can access the free tier; Cloudflare advises monitoring usage and applying rate limits to avoid degradation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:02:57 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts</title>
+      <link>https://secubuzz.com/news/critical-asp-net-nemesiis-flaw-under-mass-exploita-c711547f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/critical-asp-net-nemesiis-flaw-under-mass-exploita-c711547f</guid>
+      <description><![CDATA[A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server.]]></description>
+      <pubDate>Thu, 10 Dec 2026 14:00:57 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>GTA VI Launch Fuels Surge of Fake PC Malware</title>
       <link>https://secubuzz.com/news/gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845</link>
       <guid isPermaLink="true">https://secubuzz.com/news/gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845</guid>
@@ -60,6 +114,15 @@
       <pubDate>Thu, 10 Dec 2026 13:56:40 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112727: Moderate: rpm security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112727-moderate-rpm-security-update-fc8dfa32</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112727-moderate-rpm-security-update-fc8dfa32</guid>
+      <description><![CDATA[An update for rpm is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 13:43:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112727">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender</title>
@@ -132,6 +195,15 @@
       <pubDate>Thu, 10 Dec 2026 12:24:19 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/">Help Net Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112623: Important: .NET 11.0 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112623-important-net-11-0-security-bug-f-d071b17b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112623-important-net-11-0-security-bug-f-d071b17b</guid>
+      <description><![CDATA[An update for .NET 11.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 12:20:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112623">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>ChatGPT and Codex Web Outages Persist</title>
@@ -359,6 +431,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:112619: Important: .NET 10.0 security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112619-important-net-10-0-security-bug-f-0b0a1c12</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112619-important-net-10-0-security-bug-f-0b0a1c12</guid>
+      <description><![CDATA[An update for .NET 10.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:15:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112619">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112633: Moderate: gstreamer1-plugins-bad-free security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-234366cb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-234366cb</guid>
+      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:13:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112633">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>RHSA-2026:112635: Moderate: gstreamer1-plugins-bad-free security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-e9252ae3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-e9252ae3</guid>
@@ -366,96 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 10:09:50 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:112635">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112621: Important: .NET 10.0 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112621-important-net-10-0-security-bug-f-d4bde34e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112621-important-net-10-0-security-bug-f-d4bde34e</guid>
-      <description><![CDATA[An update for .NET 10.0 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:04:10 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112621">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112622: Important: .NET 11.0 security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112622-important-net-11-0-security-bug-f-3a1a7fcf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112622-important-net-11-0-security-bug-f-3a1a7fcf</guid>
-      <description><![CDATA[An update for .NET 11.0 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:03:30 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112622">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112626: Important: fence-agents security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112626-important-fence-agents-security-u-ed8deef0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112626-important-fence-agents-security-u-ed8deef0</guid>
-      <description><![CDATA[An update for fence-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:01:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112626">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cloudflare to Suspend 1.1.1.1 Public DNS Service in Belgium</title>
-      <link>https://secubuzz.com/news/cloudflare-to-suspend-1-1-1-1-public-dns-service-i-6daf623f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-to-suspend-1-1-1-1-public-dns-service-i-6daf623f</guid>
-      <description><![CDATA[Cloudflare announced the upcoming termination of its 1.1.1.1 public DNS resolver service for all internet users residing within Belgium. The forced withdrawal results from a recent legal court order, generating operational concerns over user privacy and internet connectivity. Affected regional networks must transition to alternative public or private DNS resolution infrastructure prior to January 2, 2027.]]></description>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112625: Important: fence-agents security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112625-important-fence-agents-security-u-2700052c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112625-important-fence-agents-security-u-2700052c</guid>
-      <description><![CDATA[An update for fence-agents is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Thu, 10 Dec 2026 09:57:15 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112625">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cisco Issues Patch for Exploited Secure Email Gateway Zero-Day</title>
-      <link>https://secubuzz.com/news/cisco-issues-patch-for-exploited-secure-email-gate-d1bd6d6c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-issues-patch-for-exploited-secure-email-gate-d1bd6d6c</guid>
-      <description><![CDATA[Cisco warned customers of an actively exploited AsyncOS zero-day flaw in Secure Email Gateways that permits root-level command execution. The vulnerability, identified as CVE-2026-131530, allows unauthenticated attackers to execute arbitrary code, potentially compromising email traffic and internal networks. Cisco has released an out-of-band patch; administrators should apply the update immediately and disable legacy AsyncOS features as a temporary mitigation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 09:44:22 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers</title>
-      <link>https://secubuzz.com/news/hackers-breach-bunnings-exposing-personal-data-of-15202080</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-breach-bunnings-exposing-personal-data-of-15202080</guid>
-      <description><![CDATA[Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records had been accessed.]]></description>
-      <pubDate>Thu, 10 Dec 2026 09:30:56 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/bunnings-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Microsoft Exchange Zero-Day Exposed 35,000 Servers</title>
-      <link>https://secubuzz.com/news/microsoft-exchange-zero-day-exposed-35-000-servers-b40fdc6e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-zero-day-exposed-35-000-servers-b40fdc6e</guid>
-      <description><![CDATA[Shadowserver Foundation identified 34,836 internet-facing Microsoft Exchange Server instances exposed to an actively exploited zero-day flaw. The vulnerability, CVE-2026-145693, permits unauthenticated remote code execution, threatening email confidentiality and integrity across affected organizations. Microsoft has issued emergency protection; administrators should apply the patch immediately and verify that all Exchange servers are updated.]]></description>
-      <pubDate>Thu, 10 Dec 2026 09:12:08 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Discovers Bluetooth Bug in December Windows 11 Patch</title>
-      <link>https://secubuzz.com/news/microsoft-discovers-bluetooth-bug-in-december-wind-c856fdc3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-discovers-bluetooth-bug-in-december-wind-c856fdc3</guid>
-      <description><![CDATA[Microsoft acknowledged an operational peripheral flaw in Windows 11 environments caused by the December KB5135566 security update. The technical issue disrupts Bluetooth device driver communication, preventing users from making calls with paired hands-free hardware. System administrators must evaluate impact across enterprise endpoints while awaiting an official resolution or software patch from Microsoft.]]></description>
-      <pubDate>Thu, 10 Dec 2026 08:40:20 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Texas and Maryland State Unemployment Systems Experience Cyber Disruptions</title>
-      <link>https://secubuzz.com/news/texas-and-maryland-state-unemployment-systems-expe-4519e52f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/texas-and-maryland-state-unemployment-systems-expe-4519e52f</guid>
-      <description><![CDATA[The Texas Workforce Commission and Maryland state agencies confirmed cyber incidents affecting unemployment portals following unauthorized claimant account hijackings. The ongoing cyber attacks disrupted system availability across at least 17 states, leading to widespread portal outages and compromised user accounts. The U.S. Labor Department launched a formal criminal investigation to address systemic portal security failures and mitigate state infrastructure risks.]]></description>
-      <pubDate>Thu, 10 Dec 2026 08:01:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

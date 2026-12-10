@@ -11,6 +11,45 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "lattice-deploys-deno-based-rat-to-windows-pcs-c78e2788",
+    "title": "Lattice Deploys Deno-Based RAT to Windows PCs",
+    "summary": "Lattice uses a Deno-compiled executable to deliver a remote access trojan to Windows PCs, granting attackers full control. The trojan embeds persistence routines and a backdoor listening on a non-standard port, exploiting the lightweight runtime’s cross-platform nature. Defenders should block traffic to the trojan’s command-and-control domain, apply Windows updates, and monitor for anomalous persistence processes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs",
+    "publishedAt": "2026-12-10T15:27:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lattice-deploys-deno-based-rat-to-windows-pcs",
+      "article-c78e2788",
+      "c78e2788",
+      "lattice-deploys-deno-based-rat-to-windows-pcs-284019"
+    ]
+  },
+  {
+    "slug": "fortinet-f5-and-palo-alto-networks-confirm-attacks-486ade4c",
+    "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+    "summary": "NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo Alto are trying to exploit an improper signature validation in PAN-OS.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
+    "publishedAt": "2026-12-10T14:50:46.000Z",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-f5-and-palo-alto-networks-confirm-attacks",
+      "article-486ade4c",
+      "486ade4c",
+      "fortinet-f5-and-palo-alto-networks-confirm-attacks-192eea",
+      "fortinet-f5-and-palo-alto-networks-confirm-attacks-on-their-"
+    ]
+  },
+  {
     "slug": "gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-2471a5a8",
     "title": "GitLab releases patch for multiple CE/EE vulnerabilities",
     "summary": "The Canadian Centre for Cyber Security issued a security advisory for GitLab Community Edition and Enterprise Edition versions prior to 19.6.3, 19.5.10, and 19.4.12. The advisory notes that these versions contain undisclosed vulnerabilities that could allow attackers to compromise the application or gain unauthorized access. GitLab recommends upgrading to patch releases 19.6.3, 19.5.10, or 19.4.12 to remediate the vulnerabilities.",
@@ -90,6 +129,83 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "australian-grocery-chain-shuts-down-online-platfor-9051e20e",
+    "title": "Australian Grocery Chain Shuts Down Online Platforms",
+    "summary": "A major Australian grocery chain disabled its online platforms after a cyber incident that disrupted service availability. The incident’s scope remains unclear, but the CEO announced no timeframe for restoring systems, indicating a significant operational impact. Security teams should conduct a rapid forensic assessment, isolate affected services, and verify the integrity of critical infrastructure before re-launching.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+    "publishedAt": "2026-12-10T14:10:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australian-grocery-chain-shuts-down-online-platfor",
+      "article-9051e20e",
+      "9051e20e",
+      "australian-grocery-chain-shuts-down-online-platfor-e721de",
+      "australian-grocery-chain-shuts-down-online-platforms"
+    ]
+  },
+  {
+    "slug": "nestl-breach-exposes-employee-consumer-partner-dat-b591e1d5",
+    "title": "Nestlé Breach Exposes Employee, Consumer, Partner Data",
+    "summary": "Nestlé confirmed that attackers breached its systems and accessed employee, consumer, and partner data, exposing sensitive personal information. The breach involved unauthorized access to internal databases, but the company has not disclosed the exact data categories or breach duration. Nestlé urged affected parties to monitor accounts, change credentials, and implemented additional security controls while investigating the incident.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+    "publishedAt": "2026-12-10T14:04:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestl-breach-exposes-employee-consumer-partner-dat",
+      "article-b591e1d5",
+      "b591e1d5",
+      "nestl-breach-exposes-employee-consumer-partner-dat-416f32",
+      "nestl-breach-exposes-employee-consumer-partner-data"
+    ]
+  },
+  {
+    "slug": "cloudflare-artifacts-ga-supports-40-million-repos-194fc24c",
+    "title": "Cloudflare Artifacts GA Supports 40 Million Repos",
+    "summary": "Cloudflare released Artifacts as generally available, now supporting over 40 million repositories after a rapid three-month scaling effort. The service uses a distributed storage layer and a new indexing engine to keep latency low while handling the expanded dataset. Users can access the free tier; Cloudflare advises monitoring usage and applying rate limits to avoid degradation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "publishedAt": "2026-12-10T14:02:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-artifacts-ga-supports-40-million-repos",
+      "article-194fc24c",
+      "194fc24c",
+      "cloudflare-artifacts-ga-supports-40-million-repos-61d4f7"
+    ]
+  },
+  {
+    "slug": "critical-asp-net-nemesiis-flaw-under-mass-exploita-c711547f",
+    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+    "publishedAt": "2026-12-10T14:00:57.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "critical-asp-net-nemesiis-flaw-under-mass-exploita",
+      "article-c711547f",
+      "c711547f",
+      "critical-asp-net-nemesiis-flaw-under-mass-exploita-36382d",
+      "critical-asp-net-nemesiis-flaw-under-mass-exploitation-impac"
+    ]
+  },
+  {
     "slug": "gta-vi-launch-fuels-surge-of-fake-pc-malware-90d6a845",
     "title": "GTA VI Launch Fuels Surge of Fake PC Malware",
     "summary": "GTA VI’s console-only release has spurred threat actors to push counterfeit PC installers and emulators on GitHub that embed malware. These binaries masquerade as legitimate game files, enabling credential theft, ransomware, or persistence once run. Users should avoid unverified downloads, verify file hashes, and enforce application whitelisting to mitigate execution.",
@@ -124,6 +240,24 @@ export const news: NewsBrief[] = [
       "135dd4ab",
       "bitgo-launches-managed-security-for-digital-asset-711f7f",
       "bitgo-launches-managed-security-for-digital-asset-code-revie"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112727-moderate-rpm-security-update-fc8dfa32",
+    "title": "RHSA-2026:112727: Moderate: rpm security update",
+    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112727",
+    "publishedAt": "2026-12-10T13:43:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112727-moderate-rpm-security-update",
+      "article-fc8dfa32",
+      "fc8dfa32",
+      "rhsa-2026-112727-moderate-rpm-security-update-2eef88"
     ]
   },
   {
@@ -287,6 +421,25 @@ export const news: NewsBrief[] = [
       "article-9a257875",
       "9a257875",
       "nemesiis-exploits-target-iis-steal-persistent-keys-2e42e7"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112623-important-net-11-0-security-bug-f-d071b17b",
+    "title": "RHSA-2026:112623: Important: .NET 11.0 security, bug fix, and enhancement update",
+    "summary": "An update for .NET 11.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112623",
+    "publishedAt": "2026-12-10T12:20:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112623-important-net-11-0-security-bug-f",
+      "article-d071b17b",
+      "d071b17b",
+      "rhsa-2026-112623-important-net-11-0-security-bug-f-2eef84",
+      "rhsa-2026-112623-important-net-11-0-security-bug-fix-and-enh"
     ]
   },
   {
@@ -756,6 +909,44 @@ export const news: NewsBrief[] = [
       "article-d2a92939",
       "d2a92939",
       "rhsa-2026-112648-important-python-botocore-update-2eef85"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112619-important-net-10-0-security-bug-f-0b0a1c12",
+    "title": "RHSA-2026:112619: Important: .NET 10.0 security, bug fix, and enhancement update",
+    "summary": "An update for .NET 10.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112619",
+    "publishedAt": "2026-12-10T10:15:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112619-important-net-10-0-security-bug-f",
+      "article-0b0a1c12",
+      "0b0a1c12",
+      "rhsa-2026-112619-important-net-10-0-security-bug-f-2eef84",
+      "rhsa-2026-112619-important-net-10-0-security-bug-fix-and-enh"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-234366cb",
+    "title": "RHSA-2026:112633: Moderate: gstreamer1-plugins-bad-free security update",
+    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112633",
+    "publishedAt": "2026-12-10T10:13:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f",
+      "article-234366cb",
+      "234366cb",
+      "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-2eef85",
+      "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-free-securi"
     ]
   },
   {
@@ -9605,173 +9796,6 @@ export const news: NewsBrief[] = [
       "df99f4e1",
       "fortra-revokes-all-current-cobalt-strike-license-k-69cb5b",
       "fortra-revokes-all-current-cobalt-strike-license-keys-after-"
-    ]
-  },
-  {
-    "slug": "datavisor-launches-agentic-detection-for-banks-bebd089e",
-    "title": "DataVisor Launches Agentic Detection for Banks",
-    "summary": "DataVisor introduced Agentic Detection, a feature that identifies when an AI agent operates in a digital session and its identity. The signals feed into DataVisor’s real-time engine, letting banks set policies and decide actions before the event completes. Deploying Agentic Detection involves integrating the module with existing monitoring tools, enabling banks to enforce real-time controls on AI activity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/",
-    "publishedAt": "2026-12-08T13:29:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "datavisor-launches-agentic-detection-for-banks",
-      "article-bebd089e",
-      "bebd089e",
-      "datavisor-launches-agentic-detection-for-banks-50e70d"
-    ]
-  },
-  {
-    "slug": "hashicorp-limits-releases-after-bot-account-breach-83ccd644",
-    "title": "HashiCorp Limits Releases After Bot Account Breach",
-    "summary": "HashiCorp restricted releases after attackers abused two bot accounts to steal secrets, including credentials that could sign and ship releases. The breach exposed privileged credentials that could tamper release integrity, risking malicious code distribution to users. HashiCorp revoked compromised credentials, tightened bot controls, and urged customers to verify release signatures and monitor anomalous activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-    "publishedAt": "2026-12-08T13:29:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hashicorp-limits-releases-after-bot-account-breach",
-      "article-83ccd644",
-      "83ccd644",
-      "hashicorp-limits-releases-after-bot-account-breach-1cab6a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110564-important-valkey-security-bug-fix-acb5c773",
-    "title": "RHSA-2026:110564: Important: valkey security, bug fix, and enhancement update",
-    "summary": "An update for valkey is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110564",
-    "publishedAt": "2026-12-08T12:59:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110564-important-valkey-security-bug-fix",
-      "article-acb5c773",
-      "acb5c773",
-      "rhsa-2026-110564-important-valkey-security-bug-fix-2eee98",
-      "rhsa-2026-110564-important-valkey-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110569-critical-kpatch-patch-5-14-0-741-bdbe0e4a",
-    "title": "RHSA-2026:110569: Critical: kpatch-patch-5_14_0-741_27_1 security update",
-    "summary": "An update for kpatch-patch-5_14_0-741_27_1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110569",
-    "publishedAt": "2026-12-08T12:53:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110569-critical-kpatch-patch-5-14-0-741",
-      "article-bdbe0e4a",
-      "bdbe0e4a",
-      "rhsa-2026-110569-critical-kpatch-patch-5-14-0-741-2eee98",
-      "rhsa-2026-110569-critical-kpatch-patch-5-14-0-741-27-1-secur"
-    ]
-  },
-  {
-    "slug": "latitude-sh-disables-virtual-machines-following-se-627c22d9",
-    "title": "Latitude.sh Disables Virtual Machines Following Security Incident",
-    "summary": "Cloud infrastructure provider Latitude.sh suspended virtual machine access and taken management services offline following a severe security incident. The operational disruption impacted cloud management platforms, prompting parent company Megaport to halt trading during the ongoing forensic investigation. Customers must immediately rotate all root passwords, audit authorized SSH keys, replace stored API secrets, and monitor infrastructure for unauthorized access.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-    "publishedAt": "2026-12-08T12:50:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "latitude-sh-disables-virtual-machines-following-se",
-      "article-627c22d9",
-      "627c22d9",
-      "latitude-sh-disables-virtual-machines-following-se-4448cd",
-      "latitude-sh-disables-virtual-machines-following-security-inc"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110568-important-mysql-8-4-security-upda-7ec3080d",
-    "title": "RHSA-2026:110568: Important: mysql:8.4 security update",
-    "summary": "An update for the mysql:8.4 module is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110568",
-    "publishedAt": "2026-12-08T12:42:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110568-important-mysql-8-4-security-upda",
-      "article-7ec3080d",
-      "7ec3080d",
-      "rhsa-2026-110568-important-mysql-8-4-security-upda-2eee98",
-      "rhsa-2026-110568-important-mysql-8-4-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110566-important-fence-agents-security-u-febca834",
-    "title": "RHSA-2026:110566: Important: fence-agents security update",
-    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110566",
-    "publishedAt": "2026-12-08T12:39:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110566-important-fence-agents-security-u",
-      "article-febca834",
-      "febca834",
-      "rhsa-2026-110566-important-fence-agents-security-u-2eee98",
-      "rhsa-2026-110566-important-fence-agents-security-update"
-    ]
-  },
-  {
-    "slug": "uk-sets-date-for-under-16-social-media-ban-f1f6e535",
-    "title": "UK Sets Date for Under-16 Social Media Ban",
-    "summary": "The United Kingdom has announced a specific date for implementing an under-16 social media ban, targeting platforms accessible to minors. The advisory raises concerns about whether the ban will effectively protect children and what implications it will have for broader internet users. Stakeholders are evaluating the policy’s potential impact on user safety, platform compliance, and the overall digital ecosystem.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer",
-    "publishedAt": "2026-12-08T12:31:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-sets-date-for-under-16-social-media-ban",
-      "article-f1f6e535",
-      "f1f6e535",
-      "uk-sets-date-for-under-16-social-media-ban-586c62"
-    ]
-  },
-  {
-    "slug": "apple-daemons-build-user-graph-for-llm-retrieval-8528e9b6",
-    "title": "Apple Daemons Build User Graph for LLM Retrieval",
-    "summary": "Apple Mac devices deploy daemons that compile a graph of user and contact data. The graph aggregates contacts, calendar, photos, messages, mail, location, screen time, and behavioral signals, stored locally and queryable by LLMs, raising privacy concerns. No vendor patch is required; users can review privacy settings and limit data sharing, while security teams should monitor for unauthorized data exfiltration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-    "publishedAt": "2026-12-08T12:07:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-daemons-build-user-graph-for-llm-retrieval",
-      "article-8528e9b6",
-      "8528e9b6",
-      "apple-daemons-build-user-graph-for-llm-retrieval-3160a0"
     ]
   }
 ];
