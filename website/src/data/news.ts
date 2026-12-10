@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25",
+    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+    "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+    "publishedAt": "2026-12-10T19:39:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "shinyhunters-fbi-breach-exposed-sensitive-data-of",
+      "article-ca4aba25",
+      "ca4aba25",
+      "shinyhunters-fbi-breach-exposed-sensitive-data-of-6f4ca3",
+      "shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-1"
+    ]
+  },
+  {
     "slug": "red-hat-issues-critical-update-for-httpd-and-mod-h-dee7eb40",
     "title": "Red Hat Issues Critical Update for httpd and mod_http2",
     "summary": "A critical update fixes vulnerabilities in Red Hat Enterprise Linux 10’s httpd and mod_http2 modules that could allow remote attackers to exploit the web server. Red Hat Product Security rates the flaws as high severity; exploitation could lead to remote code execution or privilege escalation. Administrators should apply the released patch immediately to mitigate the risk.",
@@ -48,6 +67,44 @@ export const news: NewsBrief[] = [
       "fb50574b",
       "nemesiis-vulnerability-exploited-honeypots-detect-57dd84",
       "nemesiis-vulnerability-exploited-honeypots-detect-steady-sca"
+    ]
+  },
+  {
+    "slug": "nvidia-zero-click-rce-linux-backdoor-antivirus-dri-c2ac1f32",
+    "title": "NVIDIA Zero-Click RCE, Linux Backdoor, Antivirus Driver Exploits",
+    "summary": "ThreatsDay highlighted a zero-click RCE in NVIDIA software, a resurfacing Linux backdoor, and an antivirus driver weaponized to deliver malware. These flaws enable privilege escalation and driver injection without user interaction, allowing attackers to run arbitrary code on vulnerable systems. Administrators should apply vendor patches, update drivers, and enforce signed-driver policies to mitigate the risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "publishedAt": "2026-12-10T18:07:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nvidia-zero-click-rce-linux-backdoor-antivirus-dri",
+      "article-c2ac1f32",
+      "c2ac1f32",
+      "nvidia-zero-click-rce-linux-backdoor-antivirus-dri-77aa3d",
+      "nvidia-zero-click-rce-linux-backdoor-antivirus-driver-exploi"
+    ]
+  },
+  {
+    "slug": "python-library-with-238-million-monthly-downloads-fcac994a",
+    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+    "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+    "publishedAt": "2026-12-10T17:43:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "python-library-with-238-million-monthly-downloads",
+      "article-fcac994a",
+      "fcac994a",
+      "python-library-with-238-million-monthly-downloads-735dcb",
+      "python-library-with-238-million-monthly-downloads-has-unpatc"
     ]
   },
   {
@@ -123,6 +180,44 @@ export const news: NewsBrief[] = [
       "2c33574c",
       "red-hat-satellite-6-17-receives-important-security-2eef90",
       "red-hat-satellite-6-17-receives-important-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112936-important-satellite-6-18-security-2d2408dc",
+    "title": "RHSA-2026:112936: Important: Satellite 6.18 security update",
+    "summary": "A security update for Red Hat Satellite 6.18 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE links in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112936",
+    "publishedAt": "2026-12-10T16:47:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112936-important-satellite-6-18-security",
+      "article-2d2408dc",
+      "2d2408dc",
+      "rhsa-2026-112936-important-satellite-6-18-security-2eef90",
+      "rhsa-2026-112936-important-satellite-6-18-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112931-important-satellite-6-16-eus-secu-0017543a",
+    "title": "RHSA-2026:112931: Important: Satellite 6.16 EUS security update",
+    "summary": "A security update for Red Hat Satellite 6.16 EUS is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112931",
+    "publishedAt": "2026-12-10T16:46:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112931-important-satellite-6-16-eus-secu",
+      "article-0017543a",
+      "0017543a",
+      "rhsa-2026-112931-important-satellite-6-16-eus-secu-2eef90",
+      "rhsa-2026-112931-important-satellite-6-16-eus-security-updat"
     ]
   },
   {
@@ -226,6 +321,68 @@ export const news: NewsBrief[] = [
       "17f31e3b",
       "apache-http-2-flaw-enables-unauthenticated-code-ex-6c320e",
       "apache-http-2-flaw-enables-unauthenticated-code-execution"
+    ]
+  },
+  {
+    "slug": "microsoft-iis-path-equivalence-rce-exploit-cve-202-763e8846",
+    "title": "Microsoft IIS Path Equivalence RCE Exploit CVE-2026-105519",
+    "summary": "Microsoft Internet Information Services contains a CVE-2026-105519 flaw that permits remote code execution via improper path equivalence resolution. The vulnerability allows attackers to craft URLs that bypass authentication checks, enabling arbitrary code execution on the server without credentials. Microsoft has released a patch; administrators should update IIS to the latest version and verify path handling settings to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-iis-path-equivalence-rce-exploit-cve-202",
+      "article-763e8846",
+      "763e8846",
+      "microsoft-iis-path-equivalence-rce-exploit-cve-202-1ff889",
+      "microsoft-iis-path-equivalence-rce-exploit-cve-2026-105519"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-rce-cve-2026-118158-exploit-06362c63",
+    "title": "Microsoft Exchange RCE CVE-2026-118158 Exploit",
+    "summary": "Microsoft Exchange Server is affected by CVE-2026-118158, a remote code execution vulnerability disclosed in the latest cumulative update. The flaw arises from improper handling of certain request headers, allowing attackers to execute arbitrary code on the server without authentication. Administrators should apply the cumulative update, review the FAQ, and ensure that only authenticated users can send privileged requests.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-118158"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-rce-cve-2026-118158-exploit",
+      "article-06362c63",
+      "06362c63",
+      "microsoft-exchange-rce-cve-2026-118158-exploit-1fe923"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-rce-cve-2026-132569-vulnerabili-3d0749ad",
+    "title": "Microsoft Exchange RCE CVE-2026-132569 Vulnerability",
+    "summary": "Microsoft Exchange Server is impacted by CVE-2026-132569, a remote code execution flaw disclosed in the latest cumulative update. The vulnerability stems from improper validation of XML request payloads, permitting unauthenticated attackers to run arbitrary code on the host. Apply the cumulative update, review the FAQ, and restrict XML processing to authenticated users to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132569"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-rce-cve-2026-132569-vulnerabili",
+      "article-3d0749ad",
+      "3d0749ad",
+      "microsoft-exchange-rce-cve-2026-132569-vulnerabili-1fcf9f",
+      "microsoft-exchange-rce-cve-2026-132569-vulnerability"
     ]
   },
   {
@@ -9696,130 +9853,6 @@ export const news: NewsBrief[] = [
       "7e6d51c2",
       "windows-server-gateway-health-monitoring-service-f-1fcec5",
       "windows-server-gateway-health-monitoring-service-flaw-enable"
-    ]
-  },
-  {
-    "slug": "microsoft-sql-server-dos-vulnerability-cve-2026-58-f5474d73",
-    "title": "Microsoft SQL Server DoS Vulnerability CVE-2026-58648",
-    "summary": "Microsoft SQL Server contains a DoS flaw, CVE-2026-58648, that lets an authorized attacker exhaust server resources over a network. The flaw arises from uncontrolled resource allocation during query processing, allowing a single malicious request to crash the service without elevated privileges. Microsoft has released a patch for SQL Server 2026; administrators should apply it promptly to prevent service disruption.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-58648"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-sql-server-dos-vulnerability-cve-2026-58",
-      "article-f5474d73",
-      "f5474d73",
-      "microsoft-sql-server-dos-vulnerability-cve-2026-58-7468e7",
-      "microsoft-sql-server-dos-vulnerability-cve-2026-58648"
-    ]
-  },
-  {
-    "slug": "windows-maps-use-after-free-enables-local-privileg-800761cc",
-    "title": "Windows Maps Use-After-Free Enables Local Privilege Escalation",
-    "summary": "A use-after-free flaw in Windows Maps (CVE-2026-85944) lets an authorized user locally elevate privileges. The flaw stems from improper memory handling during map rendering, enabling privileged code execution without authentication; no public exploit is known. Microsoft issued an out-of-band patch; apply it immediately and monitor for privilege changes in the environment.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-85944"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-maps-use-after-free-enables-local-privileg",
-      "article-800761cc",
-      "800761cc",
-      "windows-maps-use-after-free-enables-local-privileg-743ff2",
-      "windows-maps-use-after-free-enables-local-privilege-escalati"
-    ]
-  },
-  {
-    "slug": "cve-2026-135333-privilege-escalation-in-sharepoint-db1af385",
-    "title": "CVE-2026-135333 Privilege Escalation in SharePoint",
-    "summary": "CVE-2026-135333 allows privilege escalation in Microsoft Office SharePoint via cross-site scripting during page generation, impacting authorized users. Improper input neutralization lets attackers inject malicious scripts that elevate privileges, potentially granting admin rights; no public exploit reported yet. Microsoft has issued a patch in the latest Office update; apply it immediately and enforce least-privilege controls now today.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-135333"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-135333-privilege-escalation-in-sharepoint",
-      "article-db1af385",
-      "db1af385",
-      "cve-2026-135333-privilege-escalation-in-sharepoint-1fce4a"
-    ]
-  },
-  {
-    "slug": "microsoft-defender-for-identity-recursion-causes-n-b939f760",
-    "title": "Microsoft Defender for Identity Recursion Causes Network DoS",
-    "summary": "Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network. The flaw, CVE-2026-125568, causes stack exhaustion during authentication processing, potentially disrupting domain controllers. Microsoft has issued a patch in the latest Defender for Identity update; administrators should apply it to restore service availability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-125568"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-defender-for-identity-recursion-causes-n",
-      "article-b939f760",
-      "b939f760",
-      "microsoft-defender-for-identity-recursion-causes-n-1fdc59",
-      "microsoft-defender-for-identity-recursion-causes-network-dos"
-    ]
-  },
-  {
-    "slug": "windows-parental-controls-cve-2026-109458-privileg-989eaa1d",
-    "title": "Windows Parental Controls CVE-2026-109458 Privilege Escalation",
-    "summary": "Microsoft disclosed CVE-2026-109458, an out-of-bounds read in Windows Parental Controls that allows an authorized attacker to elevate privileges locally. The flaw arises from improper bounds checking during parental control configuration, enabling local privilege escalation without authentication and potentially granting full system access. Microsoft has released a patch; administrators should apply the update immediately to prevent exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-109458"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-parental-controls-cve-2026-109458-privileg",
-      "article-989eaa1d",
-      "989eaa1d",
-      "windows-parental-controls-cve-2026-109458-privileg-1ff6bb",
-      "windows-parental-controls-cve-2026-109458-privilege-escalati"
-    ]
-  },
-  {
-    "slug": "windows-workstation-service-local-info-disclosure-afb20809",
-    "title": "Windows Workstation Service Local Info Disclosure",
-    "summary": "A buffer over-read in Windows Workstation Service allows an authorized attacker to read local memory. The flaw, identified as CVE-2026-139913, permits disclosure of sensitive data without authentication, potentially exposing credentials or configuration details; no remote code execution is possible. Microsoft has issued an out-of-band patch; administrators should apply the update immediately to mitigate the information disclosure risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913",
-    "publishedAt": "2026-12-08T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-139913"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "windows-workstation-service-local-info-disclosure",
-      "article-afb20809",
-      "afb20809",
-      "windows-workstation-service-local-info-disclosure-1fcc62"
     ]
   }
 ];

@@ -1,5 +1,32 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "CVE-2026-133296",
+    "cveID": "CVE-2026-133296",
+    "slug": "cve-2026-133296",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+    "dateAdded": "2026-12-10",
+    "dueDate": "",
+    "cvss": 3.7,
+    "severity": "Low",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. Kestrel request-body minimum data rate enforcement for HTTP/2 and HTTP/3 can be evaded by slow streams on a connection, allowing a denial of service.",
+    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-c5hg-8685-jpp7"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133296"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-133298",
     "cveID": "CVE-2026-133298",
     "slug": "cve-2026-133298",
@@ -1306,29 +1333,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-q27g-6v5j-m8v3"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-hf4r-j8mx-g7pj",
-    "cveID": "GHSA-hf4r-j8mx-g7pj",
-    "slug": "ghsa-hf4r-j8mx-g7pj",
-    "vendor": "npm",
-    "product": "@wbce-d9/api",
-    "name": "d9: Directus's S3 assets become unavailable after a burst of HEAD requests",
-    "dateAdded": "2026-12-09",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "There's some tools that use Directus to sync content and assets. Some of those tools use HEAD method, like Shopify, to check the existence of files. Although, when making many HEAD requests at once, at some point, all assets are being served as 403.",
-    "requiredAction": "Upgrade @wbce-d9/api to version 12.7.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"
       }
     ],
     "source": "GITHUB"

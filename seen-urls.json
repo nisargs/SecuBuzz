@@ -9494,5 +9494,14 @@
   "https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/",
   "https://access.redhat.com/errata/RHSA-2026:112620",
   "https://access.redhat.com/errata/RHSA-2026:112639",
-  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+  "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+  "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
+  "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+  "https://access.redhat.com/errata/RHSA-2026:112936",
+  "https://access.redhat.com/errata/RHSA-2026:112931",
+  "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
 ]

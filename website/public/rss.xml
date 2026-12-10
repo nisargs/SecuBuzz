@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:47:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:47:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ShinyHunters FBI breach exposed sensitive data of at least 100,000 people</title>
+      <link>https://secubuzz.com/news/shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25</guid>
+      <description><![CDATA[The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:39:59 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/">BleepingComputer</source>
+      <category>Ransomware</category>
+    </item>
     <item>
       <title>Red Hat Issues Critical Update for httpd and mod_http2</title>
       <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-dee7eb40</link>
@@ -24,6 +33,24 @@
       <pubDate>Thu, 10 Dec 2026 18:27:32 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33600">SANS Internet Storm Center</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>NVIDIA Zero-Click RCE, Linux Backdoor, Antivirus Driver Exploits</title>
+      <link>https://secubuzz.com/news/nvidia-zero-click-rce-linux-backdoor-antivirus-dri-c2ac1f32</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-zero-click-rce-linux-backdoor-antivirus-dri-c2ac1f32</guid>
+      <description><![CDATA[ThreatsDay highlighted a zero-click RCE in NVIDIA software, a resurfacing Linux backdoor, and an antivirus driver weaponized to deliver malware. These flaws enable privilege escalation and driver injection without user interaction, allowing attackers to run arbitrary code on vulnerable systems. Administrators should apply vendor patches, update drivers, and enforce signed-driver policies to mitigate the risks.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:07:02 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws</title>
+      <link>https://secubuzz.com/news/python-library-with-238-million-monthly-downloads-fcac994a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/python-library-with-238-million-monthly-downloads-fcac994a</guid>
+      <description><![CDATA[Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing.]]></description>
+      <pubDate>Thu, 10 Dec 2026 17:43:18 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html">The Hacker News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat gdm Update Addresses Security Bugs</title>
@@ -59,6 +86,24 @@
       <description><![CDATA[Red Hat Satellite 6.17 has a new security update addressing multiple vulnerabilities that could affect management and provisioning functions. The update is rated Important by Red Hat Product Security; CVSS base scores for each flaw are listed in the CVE references. Administrators should apply the patch promptly to maintain secure satellite operations.]]></description>
       <pubDate>Thu, 10 Dec 2026 16:47:51 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:112933">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112936: Important: Satellite 6.18 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112936-important-satellite-6-18-security-2d2408dc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112936-important-satellite-6-18-security-2d2408dc</guid>
+      <description><![CDATA[A security update for Red Hat Satellite 6.18 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE links in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:47:02 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112936">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112931: Important: Satellite 6.16 EUS security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112931-important-satellite-6-16-eus-secu-0017543a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112931-important-satellite-6-16-eus-secu-0017543a</guid>
+      <description><![CDATA[A security update for Red Hat Satellite 6.16 EUS is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:46:11 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112931">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -104,6 +149,33 @@
       <description><![CDATA[Apache HTTP Server versions 2.4.17 through 2.4.71 contain a flaw that permits unauthenticated code execution via HTTP/2. CVE-2026-137827 exploits a missing authentication check during HTTP/2 hostname resolution, enabling remote attackers to run arbitrary code without credentials. Apache released version 2.4.72 on December 9, 2026; administrators should upgrade immediately to eliminate the vulnerability.]]></description>
       <pubDate>Thu, 10 Dec 2026 16:09:47 GMT</pubDate>
       <source url="https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft IIS Path Equivalence RCE Exploit CVE-2026-105519</title>
+      <link>https://secubuzz.com/news/microsoft-iis-path-equivalence-rce-exploit-cve-202-763e8846</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-iis-path-equivalence-rce-exploit-cve-202-763e8846</guid>
+      <description><![CDATA[Microsoft Internet Information Services contains a CVE-2026-105519 flaw that permits remote code execution via improper path equivalence resolution. The vulnerability allows attackers to craft URLs that bypass authentication checks, enabling arbitrary code execution on the server without credentials. Microsoft has released a patch; administrators should update IIS to the latest version and verify path handling settings to prevent exploitation.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Exchange RCE CVE-2026-118158 Exploit</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-rce-cve-2026-118158-exploit-06362c63</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-rce-cve-2026-118158-exploit-06362c63</guid>
+      <description><![CDATA[Microsoft Exchange Server is affected by CVE-2026-118158, a remote code execution vulnerability disclosed in the latest cumulative update. The flaw arises from improper handling of certain request headers, allowing attackers to execute arbitrary code on the server without authentication. Administrators should apply the cumulative update, review the FAQ, and ensure that only authenticated users can send privileged requests.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Exchange RCE CVE-2026-132569 Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-exchange-rce-cve-2026-132569-vulnerabili-3d0749ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-exchange-rce-cve-2026-132569-vulnerabili-3d0749ad</guid>
+      <description><![CDATA[Microsoft Exchange Server is impacted by CVE-2026-132569, a remote code execution flaw disclosed in the latest cumulative update. The vulnerability stems from improper validation of XML request payloads, permitting unauthenticated attackers to run arbitrary code on the host. Apply the cumulative update, review the FAQ, and restrict XML processing to authenticated users to mitigate the risk.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
     <item>
@@ -383,78 +455,6 @@
       <description><![CDATA[ITRS expanded Agentic SRE with Insights, enabling teams to question live telemetry in plain language through conversational incident investigation. ITRS also released an MCP server integrating Agentic SRE into AI tools, building on Root Cause Analysis and Product Support introduced in March 2026. Both Insights and the MCP server are available in beta for evaluation by operations teams.]]></description>
       <pubDate>Thu, 10 Dec 2026 13:39:08 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>NVIDIA Tegra Kernel Vulnerabilities Fixed in USN-9776-1</title>
-      <link>https://secubuzz.com/news/nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc</guid>
-      <description><![CDATA[The Linux kernel for NVIDIA Tegra devices contains multiple flaws, including CVE-2025-38734 and CVE-2026-99312, that could allow attackers to compromise the system. The vulnerabilities affect the x86 architecture and SMC socket subsystems, exploiting memory corruption and privilege escalation paths. Ubuntu Security Notices recommends applying the latest kernel update to patch the affected subsystems and mitigate potential exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:34:25 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9776-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Kernel Update Fixes NVIDIA-Related Vulnerabilities</title>
-      <link>https://secubuzz.com/news/kernel-update-fixes-nvidia-related-vulnerabilities-9c59a532</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kernel-update-fixes-nvidia-related-vulnerabilities-9c59a532</guid>
-      <description><![CDATA[Ubuntu Security Notices reports four kernel CVEs-CVE-2024-53224, CVE-2025-38734, CVE-2025-39859, CVE-2026-99312-impacting x86 architecture, InfiniBand drivers, PTP clock, and SMC sockets. These flaws could allow attackers to gain elevated privileges or disrupt kernel operations, yet no confirmed exploitation has been observed. Users should install the updated kernel promptly and monitor for any anomalous kernel behavior to mitigate risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:33:59 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9774-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>NVIDIA Tegra IGX Kernel Vulnerability Addressed</title>
-      <link>https://secubuzz.com/news/nvidia-tegra-igx-kernel-vulnerability-addressed-c013eec2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-tegra-igx-kernel-vulnerability-addressed-c013eec2</guid>
-      <description><![CDATA[A security flaw in the Linux kernel for NVIDIA Tegra IGX devices could enable attackers to compromise the system. The vulnerability affects the x86 architecture subsystem, potentially allowing privilege escalation through improper memory handling. Ubuntu Security Notices advises installing the latest kernel patch to correct the flaw and prevent exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:33:59 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9775-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Linux kernel vulnerabilities in Azure CVM patched</title>
-      <link>https://secubuzz.com/news/linux-kernel-vulnerabilities-in-azure-cvm-patched-7cabfdc9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/linux-kernel-vulnerabilities-in-azure-cvm-patched-7cabfdc9</guid>
-      <description><![CDATA[Ubuntu Security Notices released a patch for Linux kernel vulnerabilities affecting Azure Cloud Virtual Machines. The flaws involve x86, InfiniBand, network, NVME, PTP, IPv4/IPv6, and SMC socket subsystems, with CVE-2024-53224, CVE-2025-38734, CVE-2025-39859, CVE-2026-53009, CVE-2026-64320, CVE-2026-99288, and CVE-2026-99312, potentially enabling remote compromise. Ubuntu recommends applying the kernel update immediately; users should install the latest kernel package to mitigate the vulnerabilities.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:33:59 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9773-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Ubuntu Addresses Multiple Linux Kernel Vulnerabilities</title>
-      <link>https://secubuzz.com/news/ubuntu-addresses-multiple-linux-kernel-vulnerabili-7c2a2dc0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-addresses-multiple-linux-kernel-vulnerabili-7c2a2dc0</guid>
-      <description><![CDATA[Canonical issued Ubuntu Security Notice USN-9765-1 addressing security vulnerabilities in the Linux kernel across multiple subsystems and hardware architectures. Flaws in memory management, overlay file systems, cryptographic APIs, and device drivers could allow attackers to compromise affected systems. Administrators running affected Ubuntu installations must apply the updated kernel packages to resolve these security issues.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:33:40 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9765-1">Ubuntu Security Notices</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cisco Email Gateway Flaw Enables Root Access Without Login</title>
-      <link>https://secubuzz.com/news/cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-email-gateway-flaw-enables-root-access-witho-461d8ff9</guid>
-      <description><![CDATA[Cisco confirmed attackers are exploiting CVE-2026-131530 in Cisco Secure Email Gateway, enabling unauthenticated root-level command execution without requiring a login. The flaw allows arbitrary code execution on the gateway’s underlying operating system, potentially compromising all inbound and outbound email traffic. Cisco recommends applying the Anti-Spam engine update immediately, verifying the patch, and monitoring for suspicious activity to mitigate exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:30:25 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>International Operation Dismantles Chaos Ransomware Infrastructure and Arrests Four</title>
-      <link>https://secubuzz.com/news/international-operation-dismantles-chaos-ransomwar-e70fb095</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/international-operation-dismantles-chaos-ransomwar-e70fb095</guid>
-      <description><![CDATA[An international law enforcement operation targeted the Chaos ransomware network in a joint action. German police dismantled the group's operational infrastructure while Ukrainian cyber police arrested four suspected network members. The coordinated disruption successfully halted the gang's extortion activities, though security teams should continue monitoring for related indicators of compromise.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:30:00 GMT</pubDate>
-      <source url="https://therecord.media/germany-ransomware-blacksuit-chaos">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>GCHQ Recruitment Target Dropped Third Year</title>
-      <link>https://secubuzz.com/news/gchq-recruitment-target-dropped-third-year-94b71790</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gchq-recruitment-target-dropped-third-year-94b71790</guid>
-      <description><![CDATA[British intelligence agency GCHQ has reduced its recruitment target for the third consecutive year, citing staffing challenges, according to Intelligence and Security Committee reports. The findings highlight ongoing recruitment difficulties that could impact operational readiness and the agency’s ability to meet national security objectives. No technical fix is required; the agency continues to pursue recruitment strategies to address the shortfall.]]></description>
-      <pubDate>Thu, 10 Dec 2026 13:30:00 GMT</pubDate>
-      <source url="https://therecord.media/gchq-recruitment-problem-getting-worse">The Record</source>
       <category>General</category>
     </item>
   </channel>
