@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nemesiis-exploits-target-iis-steal-persistent-keys-9a257875",
+    "title": "NemesIIS Exploits Target IIS, Steal Persistent Keys",
+    "summary": "Attackers leveraged NemesIIS (CVE-2026-142748) to target internet-facing IIS servers, chaining three logic flaws for remote code execution. The exploit enables extraction of machine keys and other secrets that remain usable after patching, posing a long-term credential compromise risk. Microsoft has released ASP.NET fixes; administrators should apply the latest IIS updates and monitor for unauthorized key access.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+    "publishedAt": "2026-12-10T12:24:19.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-exploits-target-iis-steal-persistent-keys",
+      "article-9a257875",
+      "9a257875",
+      "nemesiis-exploits-target-iis-steal-persistent-keys-2e42e7"
+    ]
+  },
+  {
+    "slug": "turntag-malware-hits-hundreds-of-plcs-worldwide-8bd11d7d",
+    "title": "Turntag Malware Hits Hundreds of PLCs Worldwide",
+    "summary": "The Turntag malware, the tenth known industrial control system threat, infected over 2,000 PLCs across multiple sectors in a recent campaign. The strain exploits firmware update mechanisms and remote command interfaces to gain persistence and exfiltrate configuration data, potentially disrupting critical processes. Operators should isolate affected devices, apply vendor firmware patches, and monitor for anomalous command traffic.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+    "publishedAt": "2026-12-10T12:14:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "turntag-malware-hits-hundreds-of-plcs-worldwide",
+      "article-8bd11d7d",
+      "8bd11d7d",
+      "turntag-malware-hits-hundreds-of-plcs-worldwide-264fc2"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112638-important-json-glib-security-upda-a9b26d66",
+    "title": "RHSA-2026:112638: Important: json-glib security update",
+    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112638",
+    "publishedAt": "2026-12-10T12:03:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112638-important-json-glib-security-upda",
+      "article-a9b26d66",
+      "a9b26d66",
+      "rhsa-2026-112638-important-json-glib-security-upda-2eef85",
+      "rhsa-2026-112638-important-json-glib-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-eadc64cb",
+    "title": "RHSA-2026:112631: Moderate: gstreamer1-plugins-bad-free security update",
+    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112631",
+    "publishedAt": "2026-12-10T12:02:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f",
+      "article-eadc64cb",
+      "eadc64cb",
+      "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-2eef85",
+      "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-free-securi"
+    ]
+  },
+  {
     "slug": "rhsa-2026-106666-critical-openshift-container-plat-6464826e",
     "title": "RHSA-2026:106666: Critical: OpenShift Container Platform 4.15.72 bug fix and security update",
     "summary": "Red Hat OpenShift Container Platform release 4.15.72 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.15. Red Hat Product Security has rated this update as having a security impact of Critical.",
@@ -68,6 +144,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "f5-big-ip-apm-vulnerability-enables-rce-and-ssrf-ef562ddf",
+    "title": "F5 BIG-IP APM Vulnerability Enables RCE and SSRF",
+    "summary": "F5 BIG-IP APM and AI Security components contain a flaw (CVE-2026-144435) that permits remote code execution or server-side request forgery on affected appliances. The vulnerability arises from improper input validation in the APM configuration interface, enabling attackers to execute arbitrary code or trigger internal requests.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+    "publishedAt": "2026-12-10T10:47:11.000Z",
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "f5-big-ip-apm-vulnerability-enables-rce-and-ssrf",
+      "article-ef562ddf",
+      "ef562ddf",
+      "f5-big-ip-apm-vulnerability-enables-rce-and-ssrf-6961b9"
+    ]
+  },
+  {
     "slug": "hackers-turn-opencode-ai-coding-agent-into-an-atta-3fddbb72",
     "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
     "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said.",
@@ -84,6 +180,24 @@ export const news: NewsBrief[] = [
       "3fddbb72",
       "hackers-turn-opencode-ai-coding-agent-into-an-atta-12630c",
       "hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-us"
+    ]
+  },
+  {
+    "slug": "apache-http-server-2-4-72-fixes-14-rce-flaws-5582f6c8",
+    "title": "Apache HTTP Server 2.4.72 Fixes 14 RCE Flaws",
+    "summary": "Apache HTTP Server 2.4.72 addresses 14 vulnerabilities, including one critical flaw that permits remote code execution and authentication bypass on affected installations. The defects stem from improper input handling in core modules, allowing attackers to execute arbitrary code, reveal client IPs via reverse DNS, or crash the server. Users should upgrade to 2.4.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/",
+    "publishedAt": "2026-12-10T10:34:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apache-http-server-2-4-72-fixes-14-rce-flaws",
+      "article-5582f6c8",
+      "5582f6c8",
+      "apache-http-server-2-4-72-fixes-14-rce-flaws-48b147"
     ]
   },
   {
@@ -121,6 +235,44 @@ export const news: NewsBrief[] = [
       "article-303d7453",
       "303d7453",
       "rhsa-2026-112650-important-python-botocore-update-2eef85"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112636-moderate-gstreamer1-plugins-bad-f-98aa71d7",
+    "title": "RHSA-2026:112636: Moderate: gstreamer1-plugins-bad-free security update",
+    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112636",
+    "publishedAt": "2026-12-10T10:29:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112636-moderate-gstreamer1-plugins-bad-f",
+      "article-98aa71d7",
+      "98aa71d7",
+      "rhsa-2026-112636-moderate-gstreamer1-plugins-bad-f-2eef85",
+      "rhsa-2026-112636-moderate-gstreamer1-plugins-bad-free-securi"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112632-moderate-gstreamer1-plugins-bad-f-6ed5a1f7",
+    "title": "RHSA-2026:112632: Moderate: gstreamer1-plugins-bad-free security update",
+    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112632",
+    "publishedAt": "2026-12-10T10:29:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112632-moderate-gstreamer1-plugins-bad-f",
+      "article-6ed5a1f7",
+      "6ed5a1f7",
+      "rhsa-2026-112632-moderate-gstreamer1-plugins-bad-f-2eef85",
+      "rhsa-2026-112632-moderate-gstreamer1-plugins-bad-free-securi"
     ]
   },
   {
@@ -259,6 +411,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "texas-and-maryland-state-unemployment-systems-expe-4519e52f",
+    "title": "Texas and Maryland State Unemployment Systems Experience Cyber Disruptions",
+    "summary": "The Texas Workforce Commission and Maryland state agencies confirmed cyber incidents affecting unemployment portals following unauthorized claimant account hijackings. The ongoing cyber attacks disrupted system availability across at least 17 states, leading to widespread portal outages and compromised user accounts. The U.S. Labor Department launched a formal criminal investigation to address systemic portal security failures and mitigate state infrastructure risks.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+    "publishedAt": "2026-12-10T08:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "texas-and-maryland-state-unemployment-systems-expe",
+      "article-4519e52f",
+      "4519e52f",
+      "texas-and-maryland-state-unemployment-systems-expe-3a04a9",
+      "texas-and-maryland-state-unemployment-systems-experience-cyb"
+    ]
+  },
+  {
     "slug": "cisco-exploited-secure-email-gateway-vulnerability-e69d3abe",
     "title": "Cisco Exploited Secure Email Gateway Vulnerability",
     "summary": "Cisco has identified an exploited vulnerability in its Email Gateway that allows unauthenticated remote attackers to execute code with root privileges. The flaw, tracked as CVE-2026-131530, permits full system compromise without authentication, representing a critical remote code execution risk for devices. Cisco has released a patch in its security update; administrators should apply the fix immediately and verify configuration integrity.",
@@ -373,6 +544,24 @@ export const news: NewsBrief[] = [
       "20642eab",
       "leading-open-source-siem-tools-enhance-operational-50af53",
       "leading-open-source-siem-tools-enhance-operational-security-"
+    ]
+  },
+  {
+    "slug": "overview-of-top-free-siem-tools-for-organizations-45397af9",
+    "title": "Overview of Top Free SIEM Tools for Organizations",
+    "summary": "Managed service providers and educational institutions are increasingly adopting open-source Security Information and Event Management software for security operations. Free SIEM platforms enable centralized log collection, event correlation, customized alerting, and regulatory compliance reporting without recurring per-gigabyte licensing fees. Security teams must allocate dedicated engineering expertise to effectively deploy, maintain, and operate these open-source log management frameworks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-free-siem-tools-to-use-in-2027/",
+    "publishedAt": "2026-12-10T06:50:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "overview-of-top-free-siem-tools-for-organizations",
+      "article-45397af9",
+      "45397af9",
+      "overview-of-top-free-siem-tools-for-organizations-2afa9e"
     ]
   },
   {
@@ -4804,6 +4993,69 @@ export const news: NewsBrief[] = [
       "article-add267cb",
       "add267cb",
       "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "adobe-acrobat-reader-vulnerable-to-out-of-bounds-r-222d3a6b",
+    "title": "Adobe Acrobat Reader Vulnerable to Out-of-Bounds Read Flaw",
+    "summary": "Adobe Acrobat Reader DC is vulnerable to an out-of-bounds read issue during ACE color profile processing. Assigned CVE-2026-140141 with a CVSS rating of 3.3, the vulnerability enables remote attackers to access sensitive information if a target views a malicious file. Users and administrators should apply the latest vendor patches to mitigate potential information disclosure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1230/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140141"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-acrobat-reader-vulnerable-to-out-of-bounds-r",
+      "article-222d3a6b",
+      "222d3a6b",
+      "adobe-acrobat-reader-vulnerable-to-out-of-bounds-r-77f42c",
+      "adobe-acrobat-reader-vulnerable-to-out-of-bounds-read-flaw"
+    ]
+  },
+  {
+    "slug": "zdi-26-1225-adobe-acrobat-reader-dc-font-parsing-u-abdc5997",
+    "title": "ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-138020.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1225/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-138020"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1225-adobe-acrobat-reader-dc-font-parsing-u",
+      "article-abdc5997",
+      "abdc5997",
+      "zdi-26-1225-adobe-acrobat-reader-dc-font-parsing-u-77f429",
+      "zdi-26-1225-adobe-acrobat-reader-dc-font-parsing-use-after-f"
+    ]
+  },
+  {
+    "slug": "zdi-26-1224-adobe-acrobat-reader-dc-font-parsing-o-8b2ae8b7",
+    "title": "ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-138018.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1224/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-138018"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1224-adobe-acrobat-reader-dc-font-parsing-o",
+      "article-8b2ae8b7",
+      "8b2ae8b7",
+      "zdi-26-1224-adobe-acrobat-reader-dc-font-parsing-o-77f428",
+      "zdi-26-1224-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
     ]
   },
   {
@@ -9531,244 +9783,6 @@ export const news: NewsBrief[] = [
       "article-73b236d0",
       "73b236d0",
       "google-com-server-side-template-injection-pays-75k-7bb299"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110559-important-raptor2-security-update-cb8adc42",
-    "title": "RHSA-2026:110559: Important: raptor2 security update",
-    "summary": "An update for raptor2 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110559",
-    "publishedAt": "2026-12-08T10:37:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110559-important-raptor2-security-update",
-      "article-cb8adc42",
-      "cb8adc42",
-      "rhsa-2026-110559-important-raptor2-security-update-2eee98"
-    ]
-  },
-  {
-    "slug": "nestle-faces-alleged-data-theft-by-two-hacker-grou-14c3dde4",
-    "title": "Nestle Faces Alleged Data Theft by Two Hacker Groups",
-    "summary": "Two hacking groups claimed theft of over 987,000 Nestle employee and partner records. The breach reportedly involved credential compromise and exfiltration of personal data, though Nestle has not confirmed the extent of the compromise. Nestle is investigating the incident and has engaged security teams to assess impact and mitigate further exposure.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-    "publishedAt": "2026-12-08T10:30:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestle-faces-alleged-data-theft-by-two-hacker-grou",
-      "article-14c3dde4",
-      "14c3dde4",
-      "nestle-faces-alleged-data-theft-by-two-hacker-grou-58eaed",
-      "nestle-faces-alleged-data-theft-by-two-hacker-groups"
-    ]
-  },
-  {
-    "slug": "australia-post-data-breach-exposes-five-million-cu-b967d5b0",
-    "title": "Australia Post Data Breach Exposes Five Million Customers",
-    "summary": "A December 4, 2026 cyberattack on Australia Post compromised personal data of about five million customers and 335,000 employees. The breach used an access vector, exposing names, addresses, dates of birth, and contact details, yet postal services remained unaffected. Australia Post apologized, notified parties, contained the incident, and urged teams to strengthen access controls and monitor for further exploitation.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/australia-post-hacked/",
-    "publishedAt": "2026-12-08T10:28:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australia-post-data-breach-exposes-five-million-cu",
-      "article-b967d5b0",
-      "b967d5b0",
-      "australia-post-data-breach-exposes-five-million-cu-2c18a9",
-      "australia-post-data-breach-exposes-five-million-customers"
-    ]
-  },
-  {
-    "slug": "whatsapp-adds-on-device-ai-scam-alerts-761b5b0c",
-    "title": "WhatsApp Adds On-Device AI Scam Alerts",
-    "summary": "WhatsApp began rolling out an optional Scam Alert on December 8, 2026, warning users when messages from unknown contacts appear fraudulent. The feature runs locally on the recipient’s phone, avoiding server-side message review and preserving end-to-end encryption. WhatsApp is initially deploying the warning in select countries, giving users a defensive prompt without breaking encryption constraints.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/whatsapp-rolls-out-ai-scam-alert/",
-    "publishedAt": "2026-12-08T10:18:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "whatsapp-adds-on-device-ai-scam-alerts",
-      "article-761b5b0c",
-      "761b5b0c",
-      "whatsapp-adds-on-device-ai-scam-alerts-575417"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110542-important-fence-agents-security-u-e564a97c",
-    "title": "RHSA-2026:110542: Important: fence-agents security update",
-    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110542",
-    "publishedAt": "2026-12-08T10:16:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110542-important-fence-agents-security-u",
-      "article-e564a97c",
-      "e564a97c",
-      "rhsa-2026-110542-important-fence-agents-security-u-2eee98",
-      "rhsa-2026-110542-important-fence-agents-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-sqlite-security-update-fff315ad",
-    "title": "Red Hat Releases Important SQLite Security Update",
-    "summary": "Red Hat issued security update RHSA-2026:110544 for sqlite affecting Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security rated impact Important, with CVSS base scores available via CVE links in References section for each vulnerability addressed. Administrators should apply the available sqlite update to systems running the affected RHEL 9.4 SAP Solutions release.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110544",
-    "publishedAt": "2026-12-08T10:11:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-sqlite-security-update",
-      "article-fff315ad",
-      "fff315ad",
-      "red-hat-releases-important-sqlite-security-update-2eee98"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-postgresql-15-security-update-7075b7b8",
-    "title": "Red Hat Releases PostgreSQL 15 Security Update",
-    "summary": "Red Hat issued a PostgreSQL 15 update for RHEL8.8 and SAP solutions addressing multiple critical security vulnerabilities. Each vulnerability is documented with a CVSS score in the CVE references, indicating potential remote code execution risks. The patch is available via RHEL8.8 Update Services; administrators should apply it to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110549",
-    "publishedAt": "2026-12-08T10:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-postgresql-15-security-update",
-      "article-7075b7b8",
-      "7075b7b8",
-      "red-hat-releases-postgresql-15-security-update-2eee98"
-    ]
-  },
-  {
-    "slug": "australia-post-reports-5-3-million-data-breach-156d11aa",
-    "title": "Australia Post Reports 5.3 Million Data Breach",
-    "summary": "Australia Post disclosed a data breach that exposed personal information of 5 million customers and 335,000 employees. The breach involved unauthorized access to customer records, including names, addresses, and payment details, though the extent of data exfiltration remains under investigation. Australia Post is cooperating with law enforcement and has notified affected individuals while implementing additional security controls to prevent recurrence.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-    "publishedAt": "2026-12-08T09:57:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australia-post-reports-5-3-million-data-breach",
-      "article-156d11aa",
-      "156d11aa",
-      "australia-post-reports-5-3-million-data-breach-7b9f28"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-gstreamer1-security-update-9216f9bb",
-    "title": "Red Hat Releases gstreamer1 Security Update",
-    "summary": "A security flaw in Red Hat Enterprise Linux 9.6 EUS gstreamer1 component permits exploitation via the multimedia framework. Rated Important by Red Hat Product Security, the flaw carries a CVSS base score listed in the advisory’s CVE references, indicating high severity. Red Hat has issued a gstreamer1 update; administrators should apply it to mitigate the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110537",
-    "publishedAt": "2026-12-08T09:50:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-gstreamer1-security-update",
-      "article-9216f9bb",
-      "9216f9bb",
-      "red-hat-releases-gstreamer1-security-update-2eee98"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-valkey-security-patch-e3ca76fc",
-    "title": "Red Hat Issues valkey Security Patch",
-    "summary": "A security issue in Red Hat Enterprise Linux 10’s valkey component enables potential exploitation through the key-value store. Red Hat Product Security rates the flaw as Important, with a CVSS base score referenced in the advisory’s CVE links, signifying high severity. Red Hat has released a valkey update; administrators should install it promptly to address the vulnerability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110541",
-    "publishedAt": "2026-12-08T09:37:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-valkey-security-patch",
-      "article-e3ca76fc",
-      "e3ca76fc",
-      "red-hat-issues-valkey-security-patch-2eee98"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gstreamer1-plugins-base-security-up-5e4f0b21",
-    "title": "Red Hat Issues gstreamer1-plugins-base Security Update",
-    "summary": "Red Hat released an important security update for gstreamer1-plugins-base on RHEL 10.2 EUS, addressing multiple vulnerabilities. The advisory cites CVSS base scores for each flaw, indicating moderate to high severity, but no active exploitation has been reported. Red Hat recommends applying the update immediately and reviewing affected systems for any residual configuration issues.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110459",
-    "publishedAt": "2026-12-08T08:55:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gstreamer1-plugins-base-security-up",
-      "article-5e4f0b21",
-      "5e4f0b21",
-      "red-hat-issues-gstreamer1-plugins-base-security-up-2eee95",
-      "red-hat-issues-gstreamer1-plugins-base-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-firefox-security-update-f167a7c2",
-    "title": "Red Hat Issues Firefox Security Update",
-    "summary": "Red Hat released a security update for Firefox on RHEL 8.4 AMCS and EUS LLA platforms. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via referenced CVE links, indicating potential exploitation risk. Users should apply the update immediately through standard RHEL package channels to mitigate the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110460",
-    "publishedAt": "2026-12-08T08:54:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-firefox-security-update",
-      "article-f167a7c2",
-      "f167a7c2",
-      "red-hat-issues-firefox-security-update-2eee95"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-thunderbird-security-update-f72efc57",
-    "title": "Red Hat Releases Thunderbird Security Update",
-    "summary": "Red Hat issued an important security update for Thunderbird on RHEL 10.0 EUS, fixing several identified vulnerabilities. The advisory references CVSS base scores that range from moderate to high, yet no active exploitation has been observed. Users should apply the patch promptly and verify that their email clients are correctly configured to prevent potential compromise.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110454",
-    "publishedAt": "2026-12-08T08:52:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-thunderbird-security-update",
-      "article-f72efc57",
-      "f72efc57",
-      "red-hat-releases-thunderbird-security-update-2eee95"
     ]
   }
 ];
