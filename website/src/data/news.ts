@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-106666-critical-openshift-container-plat-6464826e",
+    "title": "RHSA-2026:106666: Critical: OpenShift Container Platform 4.15.72 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.15.72 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.15. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106666",
+    "publishedAt": "2026-12-10T11:35:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106666-critical-openshift-container-plat",
+      "article-6464826e",
+      "6464826e",
+      "rhsa-2026-106666-critical-openshift-container-plat-2ee33f",
+      "rhsa-2026-106666-critical-openshift-container-platform-4-15-"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-106684-important-openshift-container-pla-eebf65b1",
+    "title": "RHSA-2026:106684: Important: OpenShift Container Platform 4.13.74 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.13.74 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.13. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106684",
+    "publishedAt": "2026-12-10T11:35:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-106684-important-openshift-container-pla",
+      "article-eebf65b1",
+      "eebf65b1",
+      "rhsa-2026-106684-important-openshift-container-pla-2ee33f",
+      "rhsa-2026-106684-important-openshift-container-platform-4-13"
+    ]
+  },
+  {
+    "slug": "agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f",
+    "title": "Agentic AI Risk Concerns Drive Shift Toward Human Control",
+    "summary": "Security experts predict that organizations deploying agentic artificial intelligence will shift focus back toward human governance by 2027. Unrestricted AI autonomy lacking adequate operational safeguards introduces severe risk vectors that outweigh projected enterprise productivity gains. Security teams must implement human oversight mechanisms and risk management frameworks to safeguard autonomous agentic AI systems.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
+    "publishedAt": "2026-12-10T11:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "agentic-ai-risk-concerns-drive-shift-toward-human",
+      "article-9df62a2f",
+      "9df62a2f",
+      "agentic-ai-risk-concerns-drive-shift-toward-human-68ac2d",
+      "agentic-ai-risk-concerns-drive-shift-toward-human-control"
+    ]
+  },
+  {
+    "slug": "hackers-turn-opencode-ai-coding-agent-into-an-atta-3fddbb72",
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "publishedAt": "2026-12-10T10:45:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-turn-opencode-ai-coding-agent-into-an-atta",
+      "article-3fddbb72",
+      "3fddbb72",
+      "hackers-turn-opencode-ai-coding-agent-into-an-atta-12630c",
+      "hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-us"
+    ]
+  },
+  {
     "slug": "rhsa-2026-112624-important-fence-agents-security-u-674b0080",
     "title": "RHSA-2026:112624: Important: fence-agents security update",
     "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
@@ -45,6 +121,43 @@ export const news: NewsBrief[] = [
       "article-303d7453",
       "303d7453",
       "rhsa-2026-112650-important-python-botocore-update-2eef85"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112648-important-python-botocore-update-d2a92939",
+    "title": "RHSA-2026:112648: Important: python-botocore update",
+    "summary": "An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112648",
+    "publishedAt": "2026-12-10T10:28:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112648-important-python-botocore-update",
+      "article-d2a92939",
+      "d2a92939",
+      "rhsa-2026-112648-important-python-botocore-update-2eef85"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-e9252ae3",
+    "title": "RHSA-2026:112635: Moderate: gstreamer1-plugins-bad-free security update",
+    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112635",
+    "publishedAt": "2026-12-10T10:09:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f",
+      "article-e9252ae3",
+      "e9252ae3",
+      "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-2eef85",
+      "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-free-securi"
     ]
   },
   {
@@ -4691,6 +4804,69 @@ export const news: NewsBrief[] = [
       "article-add267cb",
       "add267cb",
       "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-o-1bb128c5",
+    "title": "ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140151.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1234/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140151"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-o",
+      "article-1bb128c5",
+      "1bb128c5",
+      "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-o-77f42c",
+      "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
+    ]
+  },
+  {
+    "slug": "zdi-26-1233-adobe-acrobat-reader-dc-font-parsing-o-682c9ffb",
+    "title": "ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140149.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1233/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140149"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1233-adobe-acrobat-reader-dc-font-parsing-o",
+      "article-682c9ffb",
+      "682c9ffb",
+      "zdi-26-1233-adobe-acrobat-reader-dc-font-parsing-o-77f42c",
+      "zdi-26-1233-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
+    ]
+  },
+  {
+    "slug": "adobe-acrobat-reader-vulnerable-to-jpeg-parsing-fl-58ecbb04",
+    "title": "Adobe Acrobat Reader Vulnerable to JPEG Parsing Flaw",
+    "summary": "An out-of-bounds read flaw impacts Adobe Acrobat Reader DC when parsing malicious JPEG images via remote vectors. Assigned CVE-2026-140146 with a 3.3 CVSS score, the weakness enables information disclosure requiring user interaction with crafted content. Organizations should deploy the vendor software update to eliminate exposure risks on affected endpoint installations.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1232/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140146"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-acrobat-reader-vulnerable-to-jpeg-parsing-fl",
+      "article-58ecbb04",
+      "58ecbb04",
+      "adobe-acrobat-reader-vulnerable-to-jpeg-parsing-fl-77f42c",
+      "adobe-acrobat-reader-vulnerable-to-jpeg-parsing-flaw"
     ]
   },
   {
@@ -9593,175 +9769,6 @@ export const news: NewsBrief[] = [
       "article-f72efc57",
       "f72efc57",
       "red-hat-releases-thunderbird-security-update-2eee95"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-announces-cloud-cyber-security-expo-4a528140",
-    "title": "Arctic Wolf Announces Cloud & Cyber Security Expo",
-    "summary": "Arctic Wolf announced the Cloud & Cyber Security Expo, a conference on cloud security trends and emerging threats. The event will feature keynotes, technical workshops, and vendor showcases for security professionals and cloud architects. Registration opens December 15, 2026, with virtual online daily sessions available through the Arctic Wolf platform.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/upcoming-events-and-webinars-uk/cloud-cyber-security-expo/",
-    "publishedAt": "2026-12-08T08:51:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-announces-cloud-cyber-security-expo",
-      "article-4a528140",
-      "4a528140",
-      "arctic-wolf-announces-cloud-cyber-security-expo-141bcc"
-    ]
-  },
-  {
-    "slug": "woolworths-shuts-website-after-breach-71ebd2fb",
-    "title": "Woolworths Shuts Website After Breach",
-    "summary": "A security breach forced Woolworths, Australia’s largest supermarket chain, to shut down its website and online shopping platform. The incident exposed vulnerabilities in the e-commerce infrastructure, but no evidence of credential theft or data exfiltration has been confirmed. Woolworths has deployed emergency patches, disabled affected services, and is conducting a forensic investigation to assess the scope and mitigate future risk.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-    "publishedAt": "2026-12-08T08:38:40.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "woolworths-shuts-website-after-breach",
-      "article-71ebd2fb",
-      "71ebd2fb",
-      "woolworths-shuts-website-after-breach-235fc4"
-    ]
-  },
-  {
-    "slug": "7-zip-vulnerabilities-enable-code-execution-via-ma-ea70d336",
-    "title": "7-Zip Vulnerabilities Enable Code Execution via Malicious Archives",
-    "summary": "Six new vulnerabilities in older 7-Zip, p7zip, and p7zip-project releases allow code execution via malicious archive files. Two memory-corruption flaws enable arbitrary code execution, while four bugs cause crashes or leak limited memory, rated CVSS 7.5-8.0. Update to the latest 7-Zip version or apply vendor patches; older releases remain vulnerable until fixed.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/multiple-7zip-vulnerabilities/",
-    "publishedAt": "2026-12-08T08:36:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "7-zip-vulnerabilities-enable-code-execution-via-ma",
-      "article-ea70d336",
-      "ea70d336",
-      "7-zip-vulnerabilities-enable-code-execution-via-ma-739f41",
-      "7-zip-vulnerabilities-enable-code-execution-via-malicious-ar"
-    ]
-  },
-  {
-    "slug": "hashicorp-halts-releases-after-github-ci-breach-ex-c05a6412",
-    "title": "HashiCorp Halts Releases After GitHub CI Breach Exposing Credentials",
-    "summary": "HashiCorp experienced a GitHub CI pipeline compromise on December 5, 2026, exposing privileged automation credentials and internal access tokens. The breach enabled attackers to harvest secrets without user interaction, threatening persistent infrastructure access and binary integrity. HashiCorp halted new Terraform and Vault releases, paused automated upgrades, and is investigating the incident while preparing a security bulletin.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hashicorp-restricts-terraform/",
-    "publishedAt": "2026-12-08T08:35:21.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
-      }
-    ],
-    "aliases": [
-      "hashicorp-halts-releases-after-github-ci-breach-ex",
-      "article-c05a6412",
-      "c05a6412",
-      "hashicorp-halts-releases-after-github-ci-breach-ex-9edbc6",
-      "hashicorp-halts-releases-after-github-ci-breach-exposing-cre"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-sqlite-update-f4d38aae",
-    "title": "Red Hat Issues Important SQLite Update",
-    "summary": "Red Hat released a security update for SQLite on Enterprise Linux 9.2, addressing local privilege escalation vulnerabilities. The advisory cites multiple CVE identifiers with CVSS scores indicating moderate potential risk, though no active exploitation has been reported. Systems should apply the update immediately and monitor logs for unauthorized activity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110513",
-    "publishedAt": "2026-12-08T08:09:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-sqlite-update",
-      "article-f4d38aae",
-      "f4d38aae",
-      "red-hat-issues-important-sqlite-update-2eee98"
-    ]
-  },
-  {
-    "slug": "github-repos-deceive-users-into-password-theft-5a9faa9e",
-    "title": "GitHub Repos Deceive Users Into Password Theft",
-    "summary": "Hackers published hundreds of fake GitHub repositories masquerading as popular Windows applications to lure users. The repos contained no software but redirected visitors to counterfeit download pages that prompted execution of a command, enabling attackers to harvest credentials; investigators later recovered password-stealing payloads. Security teams should verify repository authenticity, avoid executing unknown commands, and monitor for credential-stealing activity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-windows-apps/",
-    "publishedAt": "2026-12-08T08:03:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-repos-deceive-users-into-password-theft",
-      "article-5a9faa9e",
-      "5a9faa9e",
-      "github-repos-deceive-users-into-password-theft-793955"
-    ]
-  },
-  {
-    "slug": "red-hat-recommends-thunderbird-update-for-rhel-9-6-3e2fafb7",
-    "title": "Red Hat Recommends Thunderbird Update for RHEL 9.6",
-    "summary": "Red Hat released an important security update for Thunderbird on Red Hat Enterprise Linux 9.6 Extended Update Support. The advisory references multiple CVEs that expose Thunderbird to potential remote code execution or privilege escalation, with CVSS scores indicating significant risk. Administrators should apply the available patch immediately and review system logs for any anomalous activity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110480",
-    "publishedAt": "2026-12-08T07:58:12.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-recommends-thunderbird-update-for-rhel-9-6",
-      "article-3e2fafb7",
-      "3e2fafb7",
-      "red-hat-recommends-thunderbird-update-for-rhel-9-6-2eee95"
-    ]
-  },
-  {
-    "slug": "infosecurity-europe-2027-conference-cd44d544",
-    "title": "Infosecurity Europe 2027 Conference",
-    "summary": "Infosecurity Europe 2027 is a major cybersecurity conference scheduled for the upcoming year, drawing global participants. The event will feature industry leaders, product showcases, and sessions on emerging threats, regulatory changes, and defense strategies. Attendees should plan early to secure participation, network with vendors, and stay informed on the latest security developments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/upcoming-events-and-webinars-uk/infosecurity-europe-2027/",
-    "publishedAt": "2026-12-08T07:55:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "infosecurity-europe-2027-conference",
-      "article-cd44d544",
-      "cd44d544",
-      "infosecurity-europe-2027-conference-79add9"
-    ]
-  },
-  {
-    "slug": "whatsapp-deploys-on-device-scam-detection-7b52b26d",
-    "title": "WhatsApp Deploys On-Device Scam Detection",
-    "summary": "Meta’s WhatsApp is rolling out Scam Alert, an optional on-device feature that warns users when a message may be a scam. The tool pauses the chat, displays sender location and group details, and provides guidance without compromising end-to-end encryption. Users can enable the feature in settings, and the system relies on local heuristics to detect suspicious patterns, reducing phishing risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-    "publishedAt": "2026-12-08T07:44:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "whatsapp-deploys-on-device-scam-detection",
-      "article-7b52b26d",
-      "7b52b26d",
-      "whatsapp-deploys-on-device-scam-detection-242fce"
     ]
   }
 ];

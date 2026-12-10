@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:48:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:48:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:106666: Critical: OpenShift Container Platform 4.15.72 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106666-critical-openshift-container-plat-6464826e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106666-critical-openshift-container-plat-6464826e</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.15.72 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.15. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:35:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106666">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:106684: Important: OpenShift Container Platform 4.13.74 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-106684-important-openshift-container-pla-eebf65b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-106684-important-openshift-container-pla-eebf65b1</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.13.74 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.13. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:35:51 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:106684">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Agentic AI Risk Concerns Drive Shift Toward Human Control</title>
+      <link>https://secubuzz.com/news/agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/agentic-ai-risk-concerns-drive-shift-toward-human-9df62a2f</guid>
+      <description><![CDATA[Security experts predict that organizations deploying agentic artificial intelligence will shift focus back toward human governance by 2027. Unrestricted AI autonomy lacking adequate operational safeguards introduces severe risk vectors that outweigh projected enterprise productivity gains. Security teams must implement human oversight mechanisms and risk management frameworks to safeguard autonomous agentic AI systems.]]></description>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs</title>
+      <link>https://secubuzz.com/news/hackers-turn-opencode-ai-coding-agent-into-an-atta-3fddbb72</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-turn-opencode-ai-coding-agent-into-an-atta-3fddbb72</guid>
+      <description><![CDATA[Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. "The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box," the tech giant said.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:45:54 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>RHSA-2026:112624: Important: fence-agents security update</title>
       <link>https://secubuzz.com/news/rhsa-2026-112624-important-fence-agents-security-u-674b0080</link>
@@ -23,6 +59,24 @@
       <description><![CDATA[An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Thu, 10 Dec 2026 10:30:05 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:112650">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112648: Important: python-botocore update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112648-important-python-botocore-update-d2a92939</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112648-important-python-botocore-update-d2a92939</guid>
+      <description><![CDATA[An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:28:38 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112648">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:112635: Moderate: gstreamer1-plugins-bad-free security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-e9252ae3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-e9252ae3</guid>
+      <description><![CDATA[An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 10:09:50 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112635">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -401,60 +455,6 @@
       <description><![CDATA[Palo Alto Networks disclosed a security vulnerability in Idira Secrets Manager affecting Windows operating system deployments. Designated as CVE-2026-0333 with a medium severity rating, the flaw permits man-in-the-middle attackers to execute arbitrary code during communications. Security teams should implement official patches from the vendor and enforce encrypted communication channels to mitigate execution risks.]]></description>
       <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
       <source url="https://security.paloaltonetworks.com/CVE-2026-0333">Palo Alto Networks PSIRT</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Palo Alto Discloses Idira PAM Authorization Flaw CVE-2026-0339</title>
-      <link>https://secubuzz.com/news/palo-alto-discloses-idira-pam-authorization-flaw-c-dc3b557f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-discloses-idira-pam-authorization-flaw-c-dc3b557f</guid>
-      <description><![CDATA[Palo Alto Networks PSIRT disclosed CVE-2026-0339 affecting Idira PAM Self-Hosted Digital Vault. The vulnerability is an improper authorization flaw rated MEDIUM severity, indicating inadequate access control enforcement within the Digital Vault component. Administrators operating Idira PAM Self-Hosted should review the Palo Alto Networks PSIRT advisory for CVE-2026-0339 and apply vendor-provided remediation guidance to affected deployments.]]></description>
-      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
-      <source url="https://security.paloaltonetworks.com/CVE-2026-0339">Palo Alto Networks PSIRT</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Idira PAM Digital Vault PKI Authorization Flaw</title>
-      <link>https://secubuzz.com/news/idira-pam-digital-vault-pki-authorization-flaw-4bd19fdf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/idira-pam-digital-vault-pki-authorization-flaw-4bd19fdf</guid>
-      <description><![CDATA[CVE-2026-0334 exposes an improper authorization flaw in Idira PAM Self-Hosted Digital Vault’s PKI implementation, allowing attackers to bypass authentication controls. The vulnerability permits unauthorized elevation of privileges and potential data exfiltration, with a CVSS score indicating medium severity. Idira has issued a patch; security teams should apply the update immediately and verify PKI configuration integrity.]]></description>
-      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
-      <source url="https://security.paloaltonetworks.com/CVE-2026-0334">Palo Alto Networks PSIRT</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>PAN-OS Improper Signature Validation Vulnerability</title>
-      <link>https://secubuzz.com/news/pan-os-improper-signature-validation-vulnerability-ebe14289</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pan-os-improper-signature-validation-vulnerability-ebe14289</guid>
-      <description><![CDATA[CVE-2026-0342 reveals an improper signature validation flaw in Palo Alto Networks PAN-OS, enabling attackers to forge valid signatures and bypass authentication mechanisms. The vulnerability allows unauthorized configuration changes and potential remote code execution, with a CVSS score reflecting high severity. Palo Alto Networks has released a patch; administrators should apply the update promptly and validate signature verification settings.]]></description>
-      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
-      <source url="https://security.paloaltonetworks.com/CVE-2026-0342">Palo Alto Networks PSIRT</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Idira PAM Vulnerability Exposes Improper Authorization</title>
-      <link>https://secubuzz.com/news/idira-pam-vulnerability-exposes-improper-authoriza-9fdf91fe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/idira-pam-vulnerability-exposes-improper-authoriza-9fdf91fe</guid>
-      <description><![CDATA[Idira PAM Self-Hosted Digital Vault suffers an improper authorization flaw (CVE-2026-0335) that allows authenticated users to access privileged functions beyond their intended scope. The vulnerability arises from insufficient role-based access checks during configuration changes, enabling privilege escalation within the vault management interface. Idira recommends applying the latest patch, enforcing least-privilege roles, and reviewing audit logs for unauthorized changes.]]></description>
-      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
-      <source url="https://security.paloaltonetworks.com/CVE-2026-0335">Palo Alto Networks PSIRT</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Idira PAM Exposes Sensitive Data in Logs</title>
-      <link>https://secubuzz.com/news/idira-pam-exposes-sensitive-data-in-logs-f3d037f7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/idira-pam-exposes-sensitive-data-in-logs-f3d037f7</guid>
-      <description><![CDATA[Idira PAM Self-Hosted Digital Vault contains a medium-severity flaw (CVE-2026-0336) that leaks sensitive information through deployment logs. The issue stems from unfiltered logging of authentication tokens and configuration parameters during deployment, exposing credentials to anyone with log access. Idira advises updating to the latest release, disabling verbose logging, and rotating credentials to mitigate exposure.]]></description>
-      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
-      <source url="https://security.paloaltonetworks.com/CVE-2026-0336">Palo Alto Networks PSIRT</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CVE-2026-0340 Idira PAM Self-Hosted Enables Authenticated RCE</title>
-      <link>https://secubuzz.com/news/cve-2026-0340-idira-pam-self-hosted-enables-authen-d1b450a6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-0340-idira-pam-self-hosted-enables-authen-d1b450a6</guid>
-      <description><![CDATA[CVE-2026-0340 is an authenticated remote code execution flaw in Idira PAM Self-Hosted that attackers exploit by authenticating as privileged users. The vulnerability allows attackers to run arbitrary code on the PAM server, with a CVSS score of 7.5 and a PoC. Palo Alto recommends applying the vendor-issued patch or upgrading to the latest Idira PAM version to mitigate the risk.]]></description>
-      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
-      <source url="https://security.paloaltonetworks.com/CVE-2026-0340">Palo Alto Networks PSIRT</source>
       <category>CVE</category>
     </item>
   </channel>
