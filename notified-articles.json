@@ -8495,5 +8495,14 @@
   "https://www.huntress.com/blog/cmmc-change-control",
   "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
   "https://socket.dev/blog/npm-batch-approval",
-  "https://access.redhat.com/errata/RHSA-2026:111499"
+  "https://access.redhat.com/errata/RHSA-2026:111499",
+  "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/",
+  "https://cybersecuritynews.com/msi-security-breach/",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135309",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135313",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
+  "https://security.paloaltonetworks.com/CVE-2026-0339"
 ]

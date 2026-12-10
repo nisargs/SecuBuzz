@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nginx-discloses-six-security-flaws-that-could-let-d9a104fb",
+    "title": "NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory",
+    "summary": "NGINX released version 1.30.9 on December 9, 2026, to fix six security vulnerabilities that can disrupt web traffic or expose server memory under certain configurations. The official release notes detail issues in request handling, TLS 1.3, HTTP/3, and MP4 processing. All six fixes are also available in NGINX Open Source 1.31.11, the mainline release.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/",
+    "publishedAt": "2026-12-10T04:49:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nginx-discloses-six-security-flaws-that-could-let",
+      "article-d9a104fb",
+      "d9a104fb",
+      "nginx-discloses-six-security-flaws-that-could-let-3228dd",
+      "nginx-discloses-six-security-flaws-that-could-let-hackers-cr"
+    ]
+  },
+  {
+    "slug": "msi-investigating-possible-security-breach-followi-12dd52f9",
+    "title": "MSI Investigating Possible Security Breach Following Suspected Unauthorized Access",
+    "summary": "MSI is investigating a possible security breach after detecting suspected unauthorized access to its membership service system. In a December 7, 2026 security statement, the PC hardware maker said some member data may be involved.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/msi-security-breach/",
+    "publishedAt": "2026-12-10T03:46:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "msi-investigating-possible-security-breach-followi",
+      "article-12dd52f9",
+      "12dd52f9",
+      "msi-investigating-possible-security-breach-followi-1981b9",
+      "msi-investigating-possible-security-breach-following-suspect"
+    ]
+  },
+  {
     "slug": "cloud-init-config-drive-data-leak-vulnerability-ae4dc4c9",
     "title": "cloud-init Config Drive Data Leak Vulnerability",
     "summary": "A flaw in cloud-init’s OpenStack config drive data source allows local attackers to read instance administrator passwords. The vulnerability stems from missing access controls, enabling privilege escalation; no public exploit yet, but potential for local code execution. Ubuntu has released patch USN-9759-1; administrators should update cloud-init to the latest version or apply the provided workaround.",
@@ -220,6 +258,27 @@ export const news: NewsBrief[] = [
       "a8dce6be",
       "unit-42-details-active-exploitation-of-nemesiis-vu-7b914b",
       "unit-42-details-active-exploitation-of-nemesiis-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "palo-alto-discloses-idira-pam-authorization-flaw-c-dc3b557f",
+    "title": "Palo Alto Discloses Idira PAM Authorization Flaw CVE-2026-0339",
+    "summary": "Palo Alto Networks PSIRT disclosed CVE-2026-0339 affecting Idira PAM Self-Hosted Digital Vault. The vulnerability is an improper authorization flaw rated MEDIUM severity, indicating inadequate access control enforcement within the Digital Vault component. Administrators operating Idira PAM Self-Hosted should review the Palo Alto Networks PSIRT advisory for CVE-2026-0339 and apply vendor-provided remediation guidance to affected deployments.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0339",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0339"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-discloses-idira-pam-authorization-flaw-c",
+      "article-dc3b557f",
+      "dc3b557f",
+      "palo-alto-discloses-idira-pam-authorization-flaw-c-7ae305",
+      "palo-alto-discloses-idira-pam-authorization-flaw-cve-2026-03"
     ]
   },
   {
@@ -3522,6 +3581,61 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortisiem-api-access-control-flaws-expose-data-5862c90b",
+    "title": "FortiSIEM API Access Control Flaws Expose Data",
+    "summary": "FortiSIEM API endpoints contain multiple improper access control flaws that could let attackers retrieve confidential data. The vulnerabilities, rated CVSSv3 7.5 and identified as CWE-284, enable crafted requests to bypass authorization checks, potentially exposing sensitive information; no active exploitation reported. Fortinet has released a patch; security teams should apply the update immediately and verify that API authentication controls are enforced.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortisiem-api-access-control-flaws-expose-data",
+      "article-5862c90b",
+      "5862c90b",
+      "fortisiem-api-access-control-flaws-expose-data-3bcda5"
+    ]
+  },
+  {
+    "slug": "fortios-capwap-daemon-crash-vulnerability-0f4f2c68",
+    "title": "FortiOS CAPWAP Daemon Crash Vulnerability",
+    "summary": "FortiOS contains an out-of-bounds write flaw in the CAPWAP daemon that could be triggered by unauthenticated UDP packets. The CVSSv3 5.0 CWE-787 vulnerability allows memory corruption, potentially causing a crash but not remote code execution; no evidence of exploitation in the wild. Fortinet has issued a patch; administrators should update FortiOS firmware and monitor CAPWAP traffic for anomalous packets.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortios-capwap-daemon-crash-vulnerability",
+      "article-0f4f2c68",
+      "0f4f2c68",
+      "fortios-capwap-daemon-crash-vulnerability-3bcda5"
+    ]
+  },
+  {
+    "slug": "session-hijacking-via-global-scope-override-in-ssl-4e19692a",
+    "title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
+    "summary": "CVSSv3 Score: 4.9 Improperly Implemented Security Check for Standard vulnerability [CWE-358] in FortiOS Web-Mode SSLVPN may allow a remote unauthenticated attacker to hijack a user session via a Global Scope Override in the SSL VPN Portal JavaScript.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "session-hijacking-via-global-scope-override-in-ssl",
+      "article-4e19692a",
+      "4e19692a",
+      "session-hijacking-via-global-scope-override-in-ssl-3bcda5",
+      "session-hijacking-via-global-scope-override-in-sslvpn-portal"
+    ]
+  },
+  {
     "slug": "fortisiem-os-command-injection-via-snmp-trap-5480dd4f",
     "title": "FortiSIEM OS Command Injection via SNMP Trap",
     "summary": "FortiSIEM contains an OS command injection flaw in SNMP trap handling, letting authenticated attackers run arbitrary code via crafted HTTP requests. Rated CVSS 8.2 and identified as CWE-78, the flaw permits code execution without privilege escalation, compromising the OS and enabling data exfiltration. Fortinet released a patch; apply it immediately or block unauthorized SNMP traffic to mitigate the risk.",
@@ -5794,6 +5908,69 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-fax-service-dos-vulnerability-cve-2026-135-eea62f45",
+    "title": "Windows Fax Service DoS Vulnerability CVE-2026-135309",
+    "summary": "Windows Fax and Scan Service contains a CVE-2026-135309 out-of-bounds read flaw that permits an attacker to trigger a denial of service over the network. The vulnerability, classified as a read overflow, causes the service to crash without exposing data or enabling code execution; no active exploitation reported. Microsoft has released a patch; users should install the update and monitor availability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135309",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135309"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-fax-service-dos-vulnerability-cve-2026-135",
+      "article-eea62f45",
+      "eea62f45",
+      "windows-fax-service-dos-vulnerability-cve-2026-135-1fce4a",
+      "windows-fax-service-dos-vulnerability-cve-2026-135309"
+    ]
+  },
+  {
+    "slug": "windows-message-queuing-dos-vulnerability-cve-2026-3a44ac2d",
+    "title": "Windows Message Queuing DoS Vulnerability CVE-2026-135313",
+    "summary": "Windows Message Queuing Service contains a CVE-2026-135313 out-of-bounds read flaw that allows an unauthenticated attacker to trigger a denial of service over the network. The read overflow causes the service to crash without exposing data or enabling code execution; no active exploitation reported. Microsoft has released a patch; users should install the update and monitor availability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135313",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135313"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-message-queuing-dos-vulnerability-cve-2026",
+      "article-3a44ac2d",
+      "3a44ac2d",
+      "windows-message-queuing-dos-vulnerability-cve-2026-1fce4a",
+      "windows-message-queuing-dos-vulnerability-cve-2026-135313"
+    ]
+  },
+  {
+    "slug": "microsoft-windows-storage-port-driver-privilege-fl-9e2785e3",
+    "title": "Microsoft Windows Storage Port Driver Privilege Flaw CVE-2026-135315",
+    "summary": "Microsoft disclosed CVE-2026-135315, an elevation of privilege vulnerability in the Windows Storage Port Driver affecting Windows systems. The flaw stems from an out-of-bounds read that allows an authorized attacker with local access to elevate privileges, potentially gaining increased system control. Security teams should apply Microsoft's available Windows security updates and restrict local access to trusted users pending remediation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135315"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-windows-storage-port-driver-privilege-fl",
+      "article-9e2785e3",
+      "9e2785e3",
+      "microsoft-windows-storage-port-driver-privilege-fl-1fce4a",
+      "microsoft-windows-storage-port-driver-privilege-flaw-cve-202"
     ]
   },
   {
@@ -9571,177 +9748,6 @@ export const news: NewsBrief[] = [
       "36081de8",
       "red-hat-releases-moderate-iscsi-initiator-utils-up-2ee4a4",
       "red-hat-releases-moderate-iscsi-initiator-utils-update"
-    ]
-  },
-  {
-    "slug": "github-fake-repos-spread-infostealers-749192c3",
-    "title": "GitHub Fake Repos Spread Infostealers",
-    "summary": "Hackers are flooding GitHub with fake repositories that masquerade as popular Windows applications to deliver information-stealing malware via ClickFix attacks. The malicious repos exploit users’ trust in official software, enabling credential theft and data exfiltration without requiring privileged access. Security teams should verify repository authenticity, use signed code, and monitor for suspicious downloads; GitHub can enforce stricter vetting.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-    "publishedAt": "2026-12-07T22:32:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-fake-repos-spread-infostealers",
-      "article-749192c3",
-      "749192c3",
-      "github-fake-repos-spread-infostealers-4ee30b"
-    ]
-  },
-  {
-    "slug": "nvidia-driver-flaws-compromise-nhn-cloud-b3c41a49",
-    "title": "NVIDIA Driver Flaws Compromise NHN Cloud",
-    "summary": "Hackers compromised NHN Cloud’s infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers used within its hypervisor environment. The driver flaws allowed unauthenticated remote code execution, granting attackers full control over virtual machines and enabling data exfiltration. NHN Cloud has applied vendor patches and is conducting a forensic investigation; security teams should update GPU drivers and monitor for anomalous activity.",
-    "category": "Breach",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-    "publishedAt": "2026-12-07T22:15:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nvidia-driver-flaws-compromise-nhn-cloud",
-      "article-b3c41a49",
-      "b3c41a49",
-      "nvidia-driver-flaws-compromise-nhn-cloud-109dde"
-    ]
-  },
-  {
-    "slug": "fbi-advises-automated-credential-revocation-for-ar-096e085a",
-    "title": "FBI Advises Automated Credential Revocation for Artex Attacks",
-    "summary": "The FBI issued an advisory warning that Artex, a credential-stealing tool, can rapidly exfiltrate credentials, outpacing manual containment. Artex abuses weak authentication and session hijacking to harvest credentials from compromised systems, potentially enabling widespread lateral movement. The advisory recommends automated credential revocation, rapid system isolation, and continuous monitoring to mitigate the high-speed attack vector.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-    "publishedAt": "2026-12-07T21:35:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fbi-advises-automated-credential-revocation-for-ar",
-      "article-096e085a",
-      "096e085a",
-      "fbi-advises-automated-credential-revocation-for-ar-7a8d60",
-      "fbi-advises-automated-credential-revocation-for-artex-attack"
-    ]
-  },
-  {
-    "slug": "meta-removes-1-5-million-under-16-accounts-72d5dca3",
-    "title": "Meta Removes 1.5 Million Under-16 Accounts",
-    "summary": "Meta says it has deleted more than 1.5 million under-16 accounts after Australian regulatory pressure. The move follows Australia’s ban on social media use for minors under 16, aiming to enforce age restrictions. Meta has not detailed enforcement methods, but the deletion reflects compliance with the law and a broader industry trend toward age verification.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/australia-under-16-social-media-ban-meta",
-    "publishedAt": "2026-12-07T20:44:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "meta-removes-1-5-million-under-16-accounts",
-      "article-72d5dca3",
-      "72d5dca3",
-      "meta-removes-1-5-million-under-16-accounts-6eb53c"
-    ]
-  },
-  {
-    "slug": "openstack-neutron-multiple-vulnerabilities-exploit-adfeaaa9",
-    "title": "OpenStack Neutron Multiple Vulnerabilities Exploitable by Authenticated Users",
-    "summary": "OpenStack Neutron includes authentication-based flaws, such as CVE-2021-40085, that mishandle extra_dhcp_opts values. These flaws let privileged users reconfigure dnsmasq, bypass anti-spoofing and security groups, and alter subnets on shared networks, creating a high-severity risk. Ubuntu recommends applying the latest Neutron patches or upgrading to supported releases to mitigate the configuration-bypass vulnerabilities.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9638-1",
-    "publishedAt": "2026-12-07T20:32:10.000Z",
-    "cves": [
-      "CVE-2021-40085"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "openstack-neutron-multiple-vulnerabilities-exploit",
-      "article-adfeaaa9",
-      "adfeaaa9",
-      "openstack-neutron-multiple-vulnerabilities-exploit-7e33b3",
-      "openstack-neutron-multiple-vulnerabilities-exploitable-by-au"
-    ]
-  },
-  {
-    "slug": "openjpeg-vulnerability-causes-out-of-bounds-read-w-1c79794d",
-    "title": "OpenJPEG Vulnerability Causes Out-of-Bounds Read/Write",
-    "summary": "OpenJPEG mishandles images with empty resolution levels, enabling an attacker to trigger an out-of-bounds read and write during encoding. The memory corruption can crash the library, causing denial of service; no remote code execution is confirmed, and exploitation requires local image processing. Ubuntu issued USN-9722-1; users should update OpenJPEG to the latest release or apply the patch to avoid crashes.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9722-1",
-    "publishedAt": "2026-12-07T20:22:34.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "openjpeg-vulnerability-causes-out-of-bounds-read-w",
-      "article-1c79794d",
-      "1c79794d",
-      "openjpeg-vulnerability-causes-out-of-bounds-read-w-7e2626",
-      "openjpeg-vulnerability-causes-out-of-bounds-read-write"
-    ]
-  },
-  {
-    "slug": "avoid-panic-over-autonomous-ai-attackers-d6b48cd0",
-    "title": "Avoid Panic Over Autonomous AI Attackers",
-    "summary": "The article argues against overreacting to claims about autonomous AI attackers, noting that marketing narratives often exaggerate threats. It highlights that many vendor claims about Agentic Offensive Frameworks lack evidence and that AI capabilities do not yet pose a risk of autonomous attacks. The piece recommends focusing on proven security controls and realistic threat modeling rather than speculative AI scenarios.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33582",
-    "publishedAt": "2026-12-07T20:05:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "avoid-panic-over-autonomous-ai-attackers",
-      "article-d6b48cd0",
-      "d6b48cd0",
-      "avoid-panic-over-autonomous-ai-attackers-57dd82"
-    ]
-  },
-  {
-    "slug": "ubuntu-qt-denial-of-service-vulnerabilities-fixed-f1e3e9ef",
-    "title": "Ubuntu Qt Denial-of-Service Vulnerabilities Fixed",
-    "summary": "Ubuntu Qt, Qt6Base, and Qt5Compat users face denial-of-service vulnerabilities from malformed XML and HTTP headers. CVE-2026-11573, CVE-2026-19248, and CVE-2026-76151 expose parsing logic that can exhaust memory or crash the application, affecting Ubuntu 18.04, 20.04, 22.04, 24.04, and 26.04 LTS releases. Canonical has released security updates for all affected releases; users should apply the latest packages to mitigate the denial-of-service risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9721-1",
-    "publishedAt": "2026-12-07T19:58:58.000Z",
-    "cves": [
-      "CVE-2026-11573",
-      "CVE-2026-19248",
-      "CVE-2026-76151"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-qt-denial-of-service-vulnerabilities-fixed",
-      "article-f1e3e9ef",
-      "f1e3e9ef",
-      "ubuntu-qt-denial-of-service-vulnerabilities-fixed-7e262a"
-    ]
-  },
-  {
-    "slug": "usn-9584-1-icu-vulnerability-3c791537",
-    "title": "USN-9584-1: ICU vulnerability",
-    "summary": "It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9584-1",
-    "publishedAt": "2026-12-07T19:47:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9584-1-icu-vulnerability",
-      "article-3c791537",
-      "3c791537",
-      "usn-9584-1-icu-vulnerability-7e3f94"
     ]
   }
 ];

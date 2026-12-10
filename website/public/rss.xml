@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:45:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:45:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NGINX Discloses Six Security Flaws That Could Let Hackers Crash Web Servers and Leak Memory</title>
+      <link>https://secubuzz.com/news/nginx-discloses-six-security-flaws-that-could-let-d9a104fb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nginx-discloses-six-security-flaws-that-could-let-d9a104fb</guid>
+      <description><![CDATA[NGINX released version 1.30.9 on December 9, 2026, to fix six security vulnerabilities that can disrupt web traffic or expose server memory under certain configurations. The official release notes detail issues in request handling, TLS 1.3, HTTP/3, and MP4 processing. All six fixes are also available in NGINX Open Source 1.31.11, the mainline release.]]></description>
+      <pubDate>Thu, 10 Dec 2026 04:49:06 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nginx-vulnerability-expose-memory/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>MSI Investigating Possible Security Breach Following Suspected Unauthorized Access</title>
+      <link>https://secubuzz.com/news/msi-investigating-possible-security-breach-followi-12dd52f9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/msi-investigating-possible-security-breach-followi-12dd52f9</guid>
+      <description><![CDATA[MSI is investigating a possible security breach after detecting suspected unauthorized access to its membership service system. In a December 7, 2026 security statement, the PC hardware maker said some member data may be involved.]]></description>
+      <pubDate>Thu, 10 Dec 2026 03:46:37 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/msi-security-breach/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>cloud-init Config Drive Data Leak Vulnerability</title>
       <link>https://secubuzz.com/news/cloud-init-config-drive-data-leak-vulnerability-ae4dc4c9</link>
@@ -95,6 +113,15 @@
       <description><![CDATA[Unit 42 reports that NemesIIS (CVE-2026-142748) is a critical unauthenticated RCE flaw in Microsoft IIS ASP.NET exploited in the wild. The vulnerability permits arbitrary code execution via crafted requests, with public PoC and confirmed active exploitation. Administrators should apply vendor patches immediately, monitor traffic for suspicious requests, and enable additional logging.]]></description>
       <pubDate>Wed, 09 Dec 2026 22:30:29 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/">Unit 42</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Palo Alto Discloses Idira PAM Authorization Flaw CVE-2026-0339</title>
+      <link>https://secubuzz.com/news/palo-alto-discloses-idira-pam-authorization-flaw-c-dc3b557f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-discloses-idira-pam-authorization-flaw-c-dc3b557f</guid>
+      <description><![CDATA[Palo Alto Networks PSIRT disclosed CVE-2026-0339 affecting Idira PAM Self-Hosted Digital Vault. The vulnerability is an improper authorization flaw rated MEDIUM severity, indicating inadequate access control enforcement within the Digital Vault component. Administrators operating Idira PAM Self-Hosted should review the Palo Alto Networks PSIRT advisory for CVE-2026-0339 and apply vendor-provided remediation guidance to affected deployments.]]></description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
+      <source url="https://security.paloaltonetworks.com/CVE-2026-0339">Palo Alto Networks PSIRT</source>
       <category>CVE</category>
     </item>
     <item>
@@ -429,33 +456,6 @@
       <pubDate>Wed, 09 Dec 2026 18:45:00 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>MongoDB security advisory (AV26-1245)</title>
-      <link>https://secubuzz.com/news/mongodb-security-advisory-av26-1245-8c229224</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mongodb-security-advisory-av26-1245-8c229224</guid>
-      <description><![CDATA[Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:39:48 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245">Canadian Centre for Cyber Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>WatchGuard security advisory (AV26-1244)</title>
-      <link>https://secubuzz.com/news/watchguard-security-advisory-av26-1244-497440c2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/watchguard-security-advisory-av26-1244-497440c2</guid>
-      <description><![CDATA[Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:32:23 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244">Canadian Centre for Cyber Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Artist Explores Coding from Algoraves to Quantum</title>
-      <link>https://secubuzz.com/news/artist-explores-coding-from-algoraves-to-quantum-e7853ce7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/artist-explores-coding-from-algoraves-to-quantum-e7853ce7</guid>
-      <description><![CDATA[GitHub Blog interviewed computational artist Char Stiles about continuous learning in creative coding. Stiles discussed projects spanning algoraves, generative art, and quantum computing, emphasizing interdisciplinary experimentation. The interview highlights how curiosity drives innovation across emerging technology domains, encouraging developers to explore beyond conventional boundaries in the rapidly evolving tech landscape.]]></description>
-      <pubDate>Wed, 09 Dec 2026 18:29:37 GMT</pubDate>
-      <source url="https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/">GitHub Security Blog</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
