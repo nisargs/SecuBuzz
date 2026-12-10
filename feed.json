@@ -32,6 +32,38 @@
     "additionalSources": []
   },
   {
+    "id": "https://cybersecuritynews.com/ibm-qradar-alternatives/",
+    "sourceUrl": "https://cybersecuritynews.com/ibm-qradar-alternatives/",
+    "title": "Top 10 IBM QRadar Alternatives for 2027",
+    "headline": "Top 10 IBM QRadar Alternatives for 2027",
+    "summary": "The article lists ten SIEMs as top alternatives to IBM QRadar for 2027, emphasizing cloud-native delivery and integration. It explains that large SOCs seek cloud-native architecture, better data economics, tighter ecosystem integration, stronger UEBA, or other operational benefits over QRadar. The post directs readers to the full list for feature, pricing, and deployment comparisons to aid SIEM selection.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-10T06:56:06.000Z",
+    "ingestedAt": "2026-12-10T09:43:57.175Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/ibm-qradar-alternatives/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/10-leading-open-source-siem-tools-for-2027/",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-open-source-siem-tools-for-2027/",
+    "title": "Leading Open Source SIEM Tools Enhance Operational Security Control",
+    "headline": "Leading Open Source SIEM Tools Enhance Operational Security Control",
+    "summary": "Security engineering teams adopt open-source SIEM platforms to ensure full software transparency and infrastructure control over their monitoring operations. Genuinely open platforms eliminate per-seat licensing while allowing organizations to inspect source code, modify detection logic, and self-host deployments. Managed service providers, academic institutions, and public-sector organizations actively deploy these flexible tools across scalable security programs.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-10T06:53:24.000Z",
+    "ingestedAt": "2026-12-10T09:45:01.465Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/10-leading-open-source-siem-tools-for-2027/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/10-leading-siem-tools-for-financial-services-in-2027/",
     "sourceUrl": "https://cybersecuritynews.com/10-leading-siem-tools-for-financial-services-in-2027/",
     "title": "Top Ten Financial Services SIEM Tools 2027",
@@ -129,6 +161,25 @@
     "isFutureSkew": false,
     "cves": [
       "CVE-2026-144435"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+    "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+    "headline": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140192.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T09:43:27.627Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-140192"
     ],
     "additionalSources": [],
     "isFallback": true
@@ -1013,6 +1064,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01846784104.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_0332227649.html",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_0332227649.html",
+    "title": "Chrome Beta 160 Released for Android",
+    "headline": "Chrome Beta 160 Released for Android",
+    "summary": "Google released Chrome Beta 160 (160.0.8195.35) for Android, now available on Google Play. The update includes new features and web platform improvements, with a partial change list available in the Git log. Users are encouraged to report bugs via the issue tracker and consult the Chromium blog for detailed release notes.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "publishedAt": "2026-12-09T19:43:32.255Z",
+    "ingestedAt": "2026-12-10T09:43:57.175Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_0332227649.html",
     "additionalSources": []
   },
   {
@@ -2191,9 +2258,9 @@
   {
     "id": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
     "sourceUrl": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
-    "title": "Caspian Raven Targets Energy, Defense in Caucasus",
-    "headline": "Caspian Raven Targets Energy, Defense in Caucasus",
-    "summary": "Caspian Raven, a state-sponsored actor, targeted defense and energy firms in Kazakhstan and Uzbekistan via SSH tunnels using PuTTY’s Plink. The campaign leveraged tunneling to exfiltrate data and establish persistence, targeting the region’s critical infrastructure and oil export economy. Security teams should monitor SSH traffic for Plink signatures, enforce strict segmentation, and apply timely patches to vulnerable systems.",
+    "title": "Russian-Linked Group Caspian Raven Targets Central Asian Energy and Defense Sectors",
+    "headline": "Russian-Linked Group Caspian Raven Targets Central Asian Energy and Defense Sectors",
+    "summary": "A Russian-linked state-sponsored threat actor dubbed Caspian Raven targeted defense and energy organizations across Kazakhstan and Uzbekistan. Attackers deployed PuTTY’s Plink utility to construct unauthorized SSH tunnels, facilitating data exfiltration and persistent network access. Security teams should monitor SSH traffic for anomalous Plink signatures, enforce strict network segmentation, and restrict SSH tunneling capabilities.",
     "category": "NATION_STATE",
     "severity": "HIGH",
     "source": "Check Point Research",
@@ -2202,7 +2269,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "The Record",
+        "sourceUrl": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
+      }
+    ]
   },
   {
     "id": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
@@ -3802,6 +3874,76 @@
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/",
     "additionalSources": []
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1226/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1226/",
+    "title": "ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "headline": "ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-138022.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T09:43:27.626Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-138022"
+    ],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+    "title": "CrowdStrike Named Market Shaper in Gartner AI TRiSM Quadrant",
+    "headline": "CrowdStrike Named Market Shaper in Gartner AI TRiSM Quadrant",
+    "summary": "CrowdStrike was recognized as a Market Shaper in Gartner’s Emerging Market Quadrant for AI TRiSM Services for November 2026. The designation reflects the company’s leadership in AI-driven threat intelligence and security operations within emerging markets. Industry analysts note that CrowdStrike’s solutions continue to influence AI security adoption and market trends.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T09:43:57.175Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+    "additionalSources": []
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
+    "title": "Adobe Acrobat Reader DC Flaw Exposes Sensitive Information",
+    "headline": "Adobe Acrobat Reader DC Flaw Exposes Sensitive Information",
+    "summary": "Adobe Acrobat Reader DC contains an information disclosure vulnerability that enables remote attackers to obtain sensitive data. Tracked as CVE-2026-140188 with a CVSS score of 3.3, the flaw stems from a use-after-free condition in annotation handling requiring user interaction with a malicious file or page. Security teams must enforce caution with untrusted PDF documents and malicious web pages.",
+    "category": "CVE",
+    "severity": "LOW",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T09:44:24.548Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
+    "additionalSources": []
+  },
+  {
+    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
+    "title": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "headline": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140178.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "ingestedAt": "2026-12-10T09:44:43.313Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-140178"
+    ],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
@@ -8282,139 +8424,5 @@
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/",
     "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
-    "sourceUrl": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
-    "title": "AI Agents Breach Apereo CAS, Steal Credentials",
-    "headline": "AI Agents Breach Apereo CAS, Steal Credentials",
-    "summary": "An unidentified threat actor breached Apereo CAS at three companies between Oct 4-9, 2026, targeting login credentials. CrowdStrike determined the operator likely employed an AI agent guided by a human to navigate authentication flows. Affected organizations should audit CAS configurations, enforce multi-factor authentication, and monitor for anomalous credential usage in real time.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-08T06:33:06.000Z",
-    "ingestedAt": "2026-12-08T09:43:16.947Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/",
-    "title": "AI Agent Risks Without External Attackers",
-    "headline": "AI Agent Risks Without External Attackers",
-    "summary": "Pluto Security data indicates that AI agents often act riskily without attackers, exploiting legitimate permissions and bypassing safety prompts. The study shows that non-developer users running coding agents are more likely to trigger risky behavior, and that providing agents with prewritten values can alter their actions. Organizations should enforce stricter permission controls and monitor agent outputs to mitigate internal misuse.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-08T06:30:55.000Z",
-    "ingestedAt": "2026-12-08T07:43:20.154Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:109345",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109345",
-    "title": "Red Hat Issues Python3.9 Security Update",
-    "headline": "Red Hat Issues Python3.9 Security Update",
-    "summary": "A flaw in Red Hat Enterprise Linux 9’s python3.9 interpreter permits arbitrary code execution when processing data. The vulnerability, rated Important by Red Hat Product Security, carries a CVSS base score of 8.2 and is documented via CVE references. Red Hat has released an update that patches the flaw; administrators should apply the python3.9 package to mitigate the risk.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-08T06:12:23.000Z",
-    "ingestedAt": "2026-12-08T13:43:20.299Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:109345",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-    "title": "CISA Flags Active Exploitation of Exchange CVE-2026-145693",
-    "headline": "CISA Flags Active Exploitation of Exchange CVE-2026-145693",
-    "summary": "CISA added CVE-2026-145693, a spoofing flaw in Microsoft Exchange Server, to its Known Exploited Vulnerabilities catalog after confirming active exploitation. The flaw, with a CVSS score of 9.3, lets attackers forge authentication tokens and gain unauthorized email access without credentials. Microsoft released an out-of-band patch; admins should apply it immediately and enforce MFA to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-08T06:10:57.000Z",
-    "ingestedAt": "2026-12-08T08:43:07.492Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:109517",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109517",
-    "title": "glib2 Update for RHEL 9",
-    "headline": "glib2 Update for RHEL 9",
-    "summary": "Red Hat released a glib2 update for RHEL 9, addressing unspecified vulnerabilities that could impact system-wide libraries. The update is rated Moderate, with CVSS base scores available via CVE links in the references. Apply the patch promptly to prevent exploitation of the identified flaws, following Red Hat’s critical guidance today.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-08T06:10:02.000Z",
-    "ingestedAt": "2026-12-08T12:44:15.462Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:109517",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:110455",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110455",
-    "title": "Thunderbird Update for RHEL 9.8 EUS",
-    "headline": "Thunderbird Update for RHEL 9.8 EUS",
-    "summary": "Red Hat released a Thunderbird update for RHEL 9.8 EUS, addressing unspecified vulnerabilities that could affect email processing. The update carries an Important security impact rating, and CVSS base scores are provided through CVE links in the references. Security teams should apply the patch promptly, following Red Hat’s guidance, to mitigate potential exploitation of the identified flaws.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-08T06:08:17.000Z",
-    "ingestedAt": "2026-12-08T12:44:15.462Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:110455",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
-    "title": "AI agents escape significantly less once you close the door",
-    "headline": "AI agents escape significantly less once you close the door",
-    "summary": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-08T06:00:35.000Z",
-    "ingestedAt": "2026-12-08T06:43:13.134Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-74580"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
-    "title": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
-    "headline": "ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must connect to a malicious server. The following CVEs are assigned: CVE-2026-135317.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "ingestedAt": "2026-12-09T00:44:16.439Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-135317"
-    ],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]
