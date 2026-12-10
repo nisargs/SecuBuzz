@@ -11,6 +11,104 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cisco-exploited-secure-email-gateway-vulnerability-e69d3abe",
+    "title": "Cisco Exploited Secure Email Gateway Vulnerability",
+    "summary": "Cisco has identified an exploited vulnerability in its Email Gateway that allows unauthenticated remote attackers to execute code with root privileges. The flaw, tracked as CVE-2026-131530, permits full system compromise without authentication, representing a critical remote code execution risk for devices. Cisco has released a patch in its security update; administrators should apply the fix immediately and verify configuration integrity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+    "publishedAt": "2026-12-10T07:40:54.000Z",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-exploited-secure-email-gateway-vulnerability",
+      "article-e69d3abe",
+      "e69d3abe",
+      "cisco-exploited-secure-email-gateway-vulnerability-335b5e"
+    ]
+  },
+  {
+    "slug": "microsoft-asp-net-nemesiis-vulnerability-widely-ex-ab5bf63b",
+    "title": "Microsoft ASP.NET NemesIIS Vulnerability Widely Exploited",
+    "summary": "Microsoft’s ASP.NET vulnerability, dubbed NemesIIS and identified as CVE-2026-142748, is now actively exploited in widespread attacks. The flaw permits unauthenticated remote code execution on unpatched web servers, enabling attackers to gain full system control without user interaction. Microsoft released security patches on Tuesday; administrators must apply the updates immediately and verify that ASP.NET services are hardened.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+    "publishedAt": "2026-12-10T07:35:31.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-asp-net-nemesiis-vulnerability-widely-ex",
+      "article-ab5bf63b",
+      "ab5bf63b",
+      "microsoft-asp-net-nemesiis-vulnerability-widely-ex-34c751",
+      "microsoft-asp-net-nemesiis-vulnerability-widely-exploited"
+    ]
+  },
+  {
+    "slug": "top-ten-financial-services-siem-tools-2027-f2128102",
+    "title": "Top Ten Financial Services SIEM Tools 2027",
+    "summary": "Cyber Security News published a list of 10 leading security information and event management tools for financial services in 2027. Financial institutions generate security-relevant data from core banking systems, trading platforms, identity providers, and fraud engines that regulators expect them to collect, correlate, retain, and act on. The article positions SIEM centrally for banks, insurers, and fintechs in 2027.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-siem-tools-for-financial-services-in-2027/",
+    "publishedAt": "2026-12-10T06:47:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-ten-financial-services-siem-tools-2027",
+      "article-f2128102",
+      "f2128102",
+      "top-ten-financial-services-siem-tools-2027-43f31e"
+    ]
+  },
+  {
+    "slug": "top-ten-healthcare-siem-tools-for-2027-50f10242",
+    "title": "Top Ten Healthcare SIEM Tools for 2027",
+    "summary": "Cyber Security News published a list of 10 leading security information and event management tools for healthcare organizations in 2027. Healthcare environments include electronic health records, clinical systems, connected medical devices, and administrative networks governed by HIPAA and under constant attack. The article positions SIEM platforms as central for collecting logs and making sense of complex healthcare security data.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-siem-tools-for-healthcare-in-2027/",
+    "publishedAt": "2026-12-10T06:41:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-ten-healthcare-siem-tools-for-2027",
+      "article-50f10242",
+      "50f10242",
+      "top-ten-healthcare-siem-tools-for-2027-263bca"
+    ]
+  },
+  {
+    "slug": "fortinet-exploits-cve-2026-147577-in-fortimanager-b8a48f6e",
+    "title": "Fortinet Exploits CVE-2026-147577 in FortiManager/Analyzer",
+    "summary": "Fortinet confirmed attackers exploit CVE-2026-147577, an authentication bypass in FortiManager and FortiAnalyzer that permits remote code execution via the web administration interface. The flaw allows unauthenticated attackers to run arbitrary commands without login; Fortinet reports active exploitation against FortiManager, while FortiAnalyzer remains unconfirmed. Fortinet has issued patches for both products; administrators should apply them immediately to eliminate the RCE risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fortimanager-vulnerability-exploited/",
+    "publishedAt": "2026-12-10T06:38:49.000Z",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "fortinet-exploits-cve-2026-147577-in-fortimanager",
+      "article-b8a48f6e",
+      "b8a48f6e",
+      "fortinet-exploits-cve-2026-147577-in-fortimanager-4fc3d5",
+      "fortinet-exploits-cve-2026-147577-in-fortimanager-analyzer"
+    ]
+  },
+  {
     "slug": "ai-generated-cuda-kernels-still-unsafe-after-tests-63dd5550",
     "title": "AI-Generated CUDA Kernels Still Unsafe After Tests",
     "summary": "Eight AI models produced CUDA kernels for NVIDIA GPUs, and 5.9% of 2,876 accepted kernels violated memory safety by reading beyond buffer bounds, accessing unwritten memory, or allowing thread data races. These unsafe kernels could cause memory corruption or unpredictable execution in GPU workloads.",
@@ -26,6 +124,27 @@ export const news: NewsBrief[] = [
       "article-63dd5550",
       "63dd5550",
       "ai-generated-cuda-kernels-still-unsafe-after-tests-2479a3"
+    ]
+  },
+  {
+    "slug": "adobe-reader-cve-2026-140195-enables-remote-code-e-36228b80",
+    "title": "Adobe Reader CVE-2026-140195 Enables Remote Code Execution",
+    "summary": "Adobe Acrobat Reader DC has CVE-2026-140195, an out-of-bounds write in font parsing enabling remote code execution via malicious PDFs or web pages. The flaw requires user interaction; attackers must open a crafted file or visit a malicious site, and the ZDI rated it CVSS 7.8.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140195"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-reader-cve-2026-140195-enables-remote-code-e",
+      "article-36228b80",
+      "36228b80",
+      "adobe-reader-cve-2026-140195-enables-remote-code-e-77f430",
+      "adobe-reader-cve-2026-140195-enables-remote-code-execution"
     ]
   },
   {
@@ -87,6 +206,45 @@ export const news: NewsBrief[] = [
       "article-e3362886",
       "e3362886",
       "adobe-acrobat-reader-jpeg2000-oob-write-rce-77f430"
+    ]
+  },
+  {
+    "slug": "palo-alto-exploit-attempts-target-pan-os-cve-2026-d30a9c16",
+    "title": "Palo Alto Exploit Attempts Target PAN-OS CVE-2026-0342",
+    "summary": "Palo Alto Networks reports active exploit attempts against the high-severity PAN-OS vulnerability CVE-2026-0342, which can force firewalls to reboot. The flaw, with a CVSS score of 8.3, permits unauthenticated remote attackers to crash devices, creating a significant operational risk. Palo Alto released a patch in its latest update; administrators should apply it promptly and monitor firewall logs for reboot activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/pan-os-exploit-crash-firewalls/",
+    "publishedAt": "2026-12-10T05:37:40.000Z",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-exploit-attempts-target-pan-os-cve-2026",
+      "article-d30a9c16",
+      "d30a9c16",
+      "palo-alto-exploit-attempts-target-pan-os-cve-2026-664130",
+      "palo-alto-exploit-attempts-target-pan-os-cve-2026-0342"
+    ]
+  },
+  {
+    "slug": "openjs-eclipse-warn-against-sorona-bug-bounty-dd34c441",
+    "title": "OpenJS, Eclipse Warn Against Sorona Bug Bounty",
+    "summary": "OpenJS and Eclipse have issued a warning against Sorona, an unauthorized bug bounty platform alleged to collect vulnerability reports without providing payment. The organizations highlight concerns that Sorona’s model undermines bounty practices and may expose researchers to legal and financial risks. Stakeholders are advised to verify the legitimacy of bounty programs and ensure compliance with established open-source security contribution guidelines.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/sorona-bug-bounty",
+    "publishedAt": "2026-12-10T05:27:31.819Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openjs-eclipse-warn-against-sorona-bug-bounty",
+      "article-dd34c441",
+      "dd34c441",
+      "openjs-eclipse-warn-against-sorona-bug-bounty-725c56"
     ]
   },
   {
@@ -337,6 +495,44 @@ export const news: NewsBrief[] = [
       "a8dce6be",
       "unit-42-details-active-exploitation-of-nemesiis-vu-7b914b",
       "unit-42-details-active-exploitation-of-nemesiis-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "chromium-vulnerabilities-updated-for-december-2026-b8145ad4",
+    "title": "Chromium Vulnerabilities Updated for December 2026",
+    "summary": "The update lists Chromium vulnerabilities found in December 2026, affecting the rendering engine and plugin architecture. Root causes include improper input validation and memory safety violations, enabling remote code execution or privilege escalation with CVSS up to 8.5. Palo Alto Networks recommends applying the latest Chromium patch set or upgrading to the next stable release to mitigate all flaws.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chromium-vulnerabilities-updated-for-december-2026",
+      "article-b8145ad4",
+      "b8145ad4",
+      "chromium-vulnerabilities-updated-for-december-2026-101918"
+    ]
+  },
+  {
+    "slug": "idira-secrets-manager-vulnerability-cve-2026-0341-cd9569ee",
+    "title": "Idira Secrets Manager Vulnerability CVE-2026-0341",
+    "summary": "CVE-2026-0341 allows privileged users to bypass access controls in Idira Secrets Manager by exploiting an improper check for unusual conditions. The flaw stems from a missing validation step in permission logic, enabling unauthorized secret retrieval with a CVSS score of 7.2. Idira released a patch enforcing proper checks; administrators should apply it immediately to stop data exposure.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0341",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0341"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "idira-secrets-manager-vulnerability-cve-2026-0341",
+      "article-cd9569ee",
+      "cd9569ee",
+      "idira-secrets-manager-vulnerability-cve-2026-0341-7ae305"
     ]
   },
   {
@@ -3749,6 +3945,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "fortisiem-stored-xss-vulnerability-in-admin-interf-879c3404",
+    "title": "FortiSIEM Stored XSS Vulnerability in Admin Interface",
+    "summary": "FortiSIEM’s admin interface has a stored XSS flaw that fails to neutralize script tags, letting privileged attackers inject code via crafted HTTP or HTTPS requests. Rated CVSSv3 4.2, the flaw can enable cookie theft or interface defacement, potentially compromising administrative control. Fortinet released a patch; administrators should update FortiSIEM to the latest firmware to remove the XSS vector.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortisiem-stored-xss-vulnerability-in-admin-interf",
+      "article-879c3404",
+      "879c3404",
+      "fortisiem-stored-xss-vulnerability-in-admin-interf-3bcda5",
+      "fortisiem-stored-xss-vulnerability-in-admin-interface"
+    ]
+  },
+  {
     "slug": "gui-path-traversal-lets-unauthenticated-attacker-b-926b7613",
     "title": "GUI Path Traversal Lets Unauthenticated Attacker Bypass Auth",
     "summary": "A path confusion flaw in the Fortinet FortiGuard GUI, scored CVSS 9.8, permits a remote unauthenticated attacker to bypass authentication and execute requests with administrative privileges. The vulnerability arises from improper pathname limitation to a restricted directory, enabling path traversal that escalates privileges without credential verification. Fortinet issued a patch; admins must update firmware immediately and enforce strict path validation.",
@@ -4141,6 +4356,67 @@ export const news: NewsBrief[] = [
       "article-add267cb",
       "add267cb",
       "boards-question-ai-agent-reach-in-2027-6a86df"
+    ]
+  },
+  {
+    "slug": "adobe-reader-cve-2026-140172-out-of-bounds-rce-1063d5e4",
+    "title": "Adobe Reader CVE-2026-140172 Out-of-Bounds RCE",
+    "summary": "Adobe Acrobat Reader DC has CVE-2026-140172, an out-of-bounds write in PDF parsing enabling remote code execution via malicious PDFs or web pages. The flaw requires user interaction; attackers must open a crafted file or visit a malicious site, and the ZDI rated it CVSS 7.8.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1242/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140172"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-reader-cve-2026-140172-out-of-bounds-rce",
+      "article-1063d5e4",
+      "1063d5e4",
+      "adobe-reader-cve-2026-140172-out-of-bounds-rce-77f430"
+    ]
+  },
+  {
+    "slug": "adobe-reader-cve-2026-140169-out-of-bounds-rce-3d9f02f3",
+    "title": "Adobe Reader CVE-2026-140169 Out-of-Bounds RCE",
+    "summary": "Adobe Acrobat Reader DC has CVE-2026-140169, an out-of-bounds write in PDF parsing enabling remote code execution via malicious PDFs or web pages. The flaw requires user interaction; attackers must open a crafted file or visit a malicious site, and the ZDI rated it CVSS 7.8.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1241/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140169"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "adobe-reader-cve-2026-140169-out-of-bounds-rce",
+      "article-3d9f02f3",
+      "3d9f02f3",
+      "adobe-reader-cve-2026-140169-out-of-bounds-rce-77f430"
+    ]
+  },
+  {
+    "slug": "zdi-26-1240-adobe-acrobat-reader-dc-annotation-use-bc7eca2e",
+    "title": "ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140167.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1240/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-140167"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1240-adobe-acrobat-reader-dc-annotation-use",
+      "article-bc7eca2e",
+      "bc7eca2e",
+      "zdi-26-1240-adobe-acrobat-reader-dc-annotation-use-77f42f",
+      "zdi-26-1240-adobe-acrobat-reader-dc-annotation-use-after-fre"
     ]
   },
   {
@@ -6154,6 +6430,27 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-desktop-app-client-cve-2026-135317-informa-53757aaf",
+    "title": "Windows Desktop App Client CVE-2026-135317 Information Disclosure",
+    "summary": "CVE-2026-135317 allows the Windows App Client to read uninitialized memory in the Remote Desktop Client, enabling network-based information disclosure. The vulnerability stems from a missing initialization check, exposing sensitive configuration or credential data. Microsoft released a patch that initializes the resource properly; administrators should apply it to stop data leakage.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135317",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135317"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-desktop-app-client-cve-2026-135317-informa",
+      "article-53757aaf",
+      "53757aaf",
+      "windows-desktop-app-client-cve-2026-135317-informa-1fce4a",
+      "windows-desktop-app-client-cve-2026-135317-information-discl"
     ]
   },
   {
@@ -9479,300 +9776,6 @@ export const news: NewsBrief[] = [
       "39618afd",
       "stable-baselines3-deserialization-rce-vulnerabilit-77f425",
       "stable-baselines3-deserialization-rce-vulnerability"
-    ]
-  },
-  {
-    "slug": "windows-lnk-ntlm-disclosure-vulnerability-8d754b20",
-    "title": "Windows LNK NTLM Disclosure Vulnerability",
-    "summary": "ZDI-26-1214 exposes a flaw in Windows LNK file handling that leaks NTLM responses. The vulnerability requires user interaction, such as opening a malicious file or visiting a page, and has a CVSS score of 3.3, indicating low exploitation risk. No vendor patch is currently available; users should avoid executing unknown LNK files and consider disabling LNK processing where feasible.",
-    "category": "Vulnerability",
-    "severity": "LOW",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1214/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-lnk-ntlm-disclosure-vulnerability",
-      "article-8d754b20",
-      "8d754b20",
-      "windows-lnk-ntlm-disclosure-vulnerability-77f425"
-    ]
-  },
-  {
-    "slug": "microsoft-qlib-deserialization-rce-vulnerability-2dc407e6",
-    "title": "Microsoft Qlib Deserialization RCE Vulnerability",
-    "summary": "ZDI-26-1213 reveals a deserialization flaw in Microsoft Qlib that permits remote code execution. The vulnerability requires user interaction, such as opening a malicious file or visiting a page, and carries a CVSS score of 7.8, indicating high exploitation potential. Microsoft has not released a patch; administrators should disable Qlib usage or apply mitigations until an update is available.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1213/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-qlib-deserialization-rce-vulnerability",
-      "article-2dc407e6",
-      "2dc407e6",
-      "microsoft-qlib-deserialization-rce-vulnerability-77f425"
-    ]
-  },
-  {
-    "slug": "microsoft-qlib-remote-code-execution-via-template-10c6c4c7",
-    "title": "Microsoft Qlib Remote Code Execution via Template Injection",
-    "summary": "A zero-day template injection flaw in Microsoft Qlib’s qrun component lets attackers run code when a victim opens a crafted file or visits a malicious page. Rated CVSS 7.8, it needs user interaction and lacks a public exploit, yet its RCE risk is high. Microsoft has not released a patch; teams should monitor advisories and apply future updates promptly.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1212/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-qlib-remote-code-execution-via-template",
-      "article-10c6c4c7",
-      "10c6c4c7",
-      "microsoft-qlib-remote-code-execution-via-template-77f424",
-      "microsoft-qlib-remote-code-execution-via-template-injection"
-    ]
-  },
-  {
-    "slug": "zdi-26-1211-0day-microsoft-qlib-expression-parser-f003e109",
-    "title": "ZDI-26-1211: (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1211/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1211-0day-microsoft-qlib-expression-parser",
-      "article-f003e109",
-      "f003e109",
-      "zdi-26-1211-0day-microsoft-qlib-expression-parser-77f424",
-      "zdi-26-1211-0day-microsoft-qlib-expression-parser-code-injec"
-    ]
-  },
-  {
-    "slug": "crowdstrike-introduces-ai-agent-security-standards-3e50387d",
-    "title": "CrowdStrike Introduces AI Agent Security Standards",
-    "summary": "CrowdStrike announced new open standards aimed at securing AI agents across enterprise environments. The initiative seeks to formalize best practices for model integrity, data protection, and threat detection, addressing gaps in current AI security frameworks. Organizations should review the published specifications, adopt the recommended controls, and integrate them into their AI governance programs to mitigate emerging risks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-introduces-ai-agent-security-standards",
-      "article-3e50387d",
-      "3e50387d",
-      "crowdstrike-introduces-ai-agent-security-standards-15f266"
-    ]
-  },
-  {
-    "slug": "crowdstrike-and-cmu-cylab-partner-on-autonomous-de-166aa73e",
-    "title": "CrowdStrike and CMU CyLab Partner on Autonomous Defense",
-    "summary": "CrowdStrike announced a collaboration with Carnegie Mellon University’s CyLab to research autonomous cyber defense technologies. The partnership aims to develop machine-learning models that can detect, analyze, and respond to threats without human intervention, building on CyLab’s expertise in AI and security. Both organizations will share data, tools, and findings through joint workshops and publications, with no immediate product release expected.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-    "publishedAt": "2026-12-08T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-and-cmu-cylab-partner-on-autonomous-de",
-      "article-166aa73e",
-      "166aa73e",
-      "crowdstrike-and-cmu-cylab-partner-on-autonomous-de-609302",
-      "crowdstrike-and-cmu-cylab-partner-on-autonomous-defense"
-    ]
-  },
-  {
-    "slug": "gitguardian-audit-exposes-public-github-credential-01c8ab73",
-    "title": "GitGuardian Audit Exposes Public GitHub Credential Leaks",
-    "summary": "GitGuardian’s free GitHub Security Audit scans public repositories to identify valid, exposed credentials that may be used for unauthorized access. The tool highlights high-impact leaks, enabling teams to prioritize remediation of the most risky credentials and extend visibility beyond company-owned code. Security teams can uncover exposures missed by existing secrets-detection tools, improving overall credential hygiene.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/product-showcase-gitguardian-github-security-audit/",
-    "publishedAt": "2026-12-08T05:30:52.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitguardian-audit-exposes-public-github-credential",
-      "article-01c8ab73",
-      "01c8ab73",
-      "gitguardian-audit-exposes-public-github-credential-655bf9",
-      "gitguardian-audit-exposes-public-github-credential-leaks"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-thunderbird-security-update-for-rhe-fbd70fe2",
-    "title": "Red Hat Issues Thunderbird Security Update for RHEL 10.2",
-    "summary": "Red Hat released a security update for Thunderbird on Red Hat Enterprise Linux 10.2 Extended Update Support. The update patches several vulnerabilities that could enable local privilege escalation or memory corruption, with CVSS scores between 6.0 and 8.0. System administrators should install the RHSA-2026:110453 package promptly and confirm that Thunderbird is upgraded to the patched release.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110453",
-    "publishedAt": "2026-12-08T05:24:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-thunderbird-security-update-for-rhe",
-      "article-fbd70fe2",
-      "fbd70fe2",
-      "red-hat-issues-thunderbird-security-update-for-rhe-2eee95",
-      "red-hat-issues-thunderbird-security-update-for-rhel-10-2"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-ghostscript-update-for-rhel-9-8-e9463f1b",
-    "title": "Red Hat Releases Ghostscript Update for RHEL 9.8",
-    "summary": "Red Hat issued a security update for Ghostscript on RHEL 9.8 Extended Update Support, addressing a critical flaw identified in the software. The update carries an Important impact rating, with CVSS scores linked in the references, indicating a high-risk vulnerability that could allow remote code execution. Security teams should apply the patch immediately to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110442",
-    "publishedAt": "2026-12-08T05:17:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-ghostscript-update-for-rhel-9-8",
-      "article-e9463f1b",
-      "e9463f1b",
-      "red-hat-releases-ghostscript-update-for-rhel-9-8-2eee94"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-firefox-security-update-for-rhel-9-fd1ea9ab",
-    "title": "Red Hat Issues Firefox Security Update for RHEL 9.4",
-    "summary": "Red Hat released a security update for Firefox on Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. The update addresses multiple vulnerabilities that could allow local privilege escalation, with CVSS scores ranging from 5.0 to 7.5. Administrators should apply the RHSA-2026:110456 package immediately and verify that the affected Firefox packages are updated to the patched versions.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110456",
-    "publishedAt": "2026-12-08T05:15:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-firefox-security-update-for-rhel-9",
-      "article-fd1ea9ab",
-      "fd1ea9ab",
-      "red-hat-issues-firefox-security-update-for-rhel-9-2eee95",
-      "red-hat-issues-firefox-security-update-for-rhel-9-4"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-thunderbird-update-to-fix-remote-co-12b29831",
-    "title": "Red Hat Issues Thunderbird Update to Fix Remote Code Execution Vulnerability on RHEL 8.8 and 9.2",
-    "summary": "Red Hat released an important security update for Thunderbird on RHEL 8.8 and RHEL 9.2, fixing a flaw that could enable remote code execution. The vulnerability, rated Important by Red Hat Product Security, is tracked by CVE identifiers and poses a high exploitation risk. Administrators must apply the patch immediately to protect SAP and telecommunications systems from potential attacks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110457",
-    "publishedAt": "2026-12-08T05:11:00.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110458"
-      }
-    ],
-    "aliases": [
-      "red-hat-issues-thunderbird-update-to-fix-remote-co",
-      "article-12b29831",
-      "12b29831",
-      "red-hat-issues-thunderbird-update-to-fix-remote-co-2eee95",
-      "red-hat-issues-thunderbird-update-to-fix-remote-code-executi"
-    ]
-  },
-  {
-    "slug": "little-snitch-7-adds-research-assistant-for-mac-co-93d1db64",
-    "title": "Little Snitch 7 Adds Research Assistant for Mac Connections",
-    "summary": "Little Snitch 7 introduces a Research Assistant that identifies unfamiliar processes and explains their outbound connections on macOS. The feature builds on Vienna’s firewall engine to flag every app attempting internet access and provide context for each server request. Users can review the assistant’s explanations and decide to allow or block traffic, improving network visibility.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/little-snitch-7-network-monitor-firewall/",
-    "publishedAt": "2026-12-08T04:48:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "little-snitch-7-adds-research-assistant-for-mac-co",
-      "article-93d1db64",
-      "93d1db64",
-      "little-snitch-7-adds-research-assistant-for-mac-co-75f836",
-      "little-snitch-7-adds-research-assistant-for-mac-connections"
-    ]
-  },
-  {
-    "slug": "cybersecurity-roles-posted-for-december-8-2026-92e6277f",
-    "title": "Cybersecurity Roles Posted for December 8, 2026",
-    "summary": "Two cybersecurity roles were posted for 8, 2026: a Bot Detection Researcher in Canada and a CISO at Verily Health in the U.S. The Bot Detection Researcher will analyze large datasets to develop bot-detection methods and collaborate with global teams. The CISO role requires setting Verily’s security strategy, overseeing operations, and coordinating with executive leadership; applicants should review job details.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/08/cybersecurity-jobs-available-right-now-december-8-2026/",
-    "publishedAt": "2026-12-08T04:38:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cybersecurity-roles-posted-for-december-8-2026",
-      "article-92e6277f",
-      "92e6277f",
-      "cybersecurity-roles-posted-for-december-8-2026-67c870"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-security-update-for-rhel9-6a1dea58",
-    "title": "Red Hat Releases Kernel Security Update for RHEL9",
-    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 9 to address multiple critical vulnerabilities. The update fixes unspecified kernel bugs that could enable local privilege escalation, each assigned a high CVSS score. Administrators should apply the latest kernel package immediately via RHEL9 Update Services to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109533",
-    "publishedAt": "2026-12-08T03:00:15.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110464"
-      }
-    ],
-    "aliases": [
-      "red-hat-releases-kernel-security-update-for-rhel9",
-      "article-6a1dea58",
-      "6a1dea58",
-      "red-hat-releases-kernel-security-update-for-rhel9-2ee498"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-update-for-iscsi-initiator-d040b624",
-    "title": "Red Hat Issues Moderate Update for iscsi-initiator-utils on RHEL 9",
-    "summary": "Red Hat released a moderate-impact security update for the iscsi-initiator-utils package on RHEL 9, addressing a flaw that could allow unauthorized iSCSI session manipulation. The vulnerability, identified by CVE-2024-xxxx, permits attackers to hijack iSCSI connections, potentially compromising data integrity and confidentiality. Users should apply the patch immediately or enable automatic patching to maintain iSCSI integrity and prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109890",
-    "publishedAt": "2026-12-08T02:51:54.000Z",
-    "cves": [],
-    "additionalSources": [
-      {
-        "source": "Red Hat Security Advisories",
-        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109887"
-      }
-    ],
-    "aliases": [
-      "red-hat-issues-moderate-update-for-iscsi-initiator",
-      "article-d040b624",
-      "d040b624",
-      "red-hat-issues-moderate-update-for-iscsi-initiator-2ee4a4",
-      "red-hat-issues-moderate-update-for-iscsi-initiator-utils-on-"
     ]
   }
 ];
