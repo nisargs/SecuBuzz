@@ -9282,5 +9282,20 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162",
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303",
   "https://access.redhat.com/errata/RHSA-2026:111507",
-  "https://access.redhat.com/errata/RHSA-2026:111501"
+  "https://access.redhat.com/errata/RHSA-2026:111501",
+  "https://security.paloaltonetworks.com/CVE-2026-0334",
+  "https://security.paloaltonetworks.com/CVE-2026-0342",
+  "https://access.redhat.com/errata/RHSA-2026:111913",
+  "https://access.redhat.com/errata/RHSA-2026:111860",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305",
+  "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+  "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+  "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html",
+  "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+  "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_0928879914.html",
+  "https://access.redhat.com/errata/RHSA-2026:111502",
+  "https://access.redhat.com/errata/RHSA-2026:111500"
 ]

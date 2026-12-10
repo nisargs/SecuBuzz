@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "github-reports-five-incidents-degrading-service-pe-5b3a2cfc",
+    "title": "GitHub Reports Five Incidents Degrading Service Performance",
+    "summary": "GitHub experienced five incidents in November that degraded performance across its services. The incidents caused intermittent slowdowns and timeouts for users accessing repositories, issues, and the API, but no data loss or breach was reported. GitHub has applied internal diagnostics and is monitoring service health, with no public patch required.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "publishedAt": "2026-12-10T01:36:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-reports-five-incidents-degrading-service-pe",
+      "article-5b3a2cfc",
+      "5b3a2cfc",
+      "github-reports-five-incidents-degrading-service-pe-1ad0f5",
+      "github-reports-five-incidents-degrading-service-performance"
+    ]
+  },
+  {
     "slug": "usn-9757-1-dcmtk-vulnerabilities-a88e43a5",
     "title": "USN-9757-1: DCMTK vulnerabilities",
     "summary": "The fix for this issue was originally released for Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, and Ubuntu 22.04 LTS in USN-5882-1, but it was incomplete. (CVE-2022-2120) Zahra Mirzamomen and Marcel Böhme discovered that the dcmqrscp tool in DCMTK incorrectly handled malformed configuration files. A local attacker could possibly use this issue to cause DCMTK to crash, resulting in a denial of service.",
@@ -88,6 +107,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "bias-in-cybersecurity-undermines-risk-prioritizati-27ec3d6f",
+    "title": "Bias in Cybersecurity Undermines Risk Prioritization",
+    "summary": "The article examines how incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from actual risks. Bias in data collection and analysis leads to misaligned threat assessments and suboptimal allocation of security budgets. The author recommends objective metrics, continuous monitoring, and bias mitigation practices to align security efforts with real risk exposure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+    "publishedAt": "2026-12-09T23:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bias-in-cybersecurity-undermines-risk-prioritizati",
+      "article-27ec3d6f",
+      "27ec3d6f",
+      "bias-in-cybersecurity-undermines-risk-prioritizati-6b1a07",
+      "bias-in-cybersecurity-undermines-risk-prioritization"
+    ]
+  },
+  {
     "slug": "red-hat-releases-luksmeta-update-for-moderate-vuln-4f91023c",
     "title": "Red Hat Releases Luksmeta Update for Moderate Vulnerability",
     "summary": "Red Hat issued a security update for the luksmeta component in RHEL 9.8 Extended Update Support, addressing a moderate-impact vulnerability. The flaw allows local users to gain elevated privileges through improper handling of metadata files, potentially enabling unauthorized system modifications. Red Hat recommends applying the patch immediately and reviewing system logs for anomalous activity; no workarounds are currently available.",
@@ -125,6 +163,46 @@ export const news: NewsBrief[] = [
       "a8dce6be",
       "unit-42-details-active-exploitation-of-nemesiis-vu-7b914b",
       "unit-42-details-active-exploitation-of-nemesiis-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "idira-pam-digital-vault-pki-authorization-flaw-4bd19fdf",
+    "title": "Idira PAM Digital Vault PKI Authorization Flaw",
+    "summary": "CVE-2026-0334 exposes an improper authorization flaw in Idira PAM Self-Hosted Digital Vault’s PKI implementation, allowing attackers to bypass authentication controls. The vulnerability permits unauthorized elevation of privileges and potential data exfiltration, with a CVSS score indicating medium severity. Idira has issued a patch; security teams should apply the update immediately and verify PKI configuration integrity.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0334",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0334"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "idira-pam-digital-vault-pki-authorization-flaw",
+      "article-4bd19fdf",
+      "4bd19fdf",
+      "idira-pam-digital-vault-pki-authorization-flaw-7ae305"
+    ]
+  },
+  {
+    "slug": "pan-os-improper-signature-validation-vulnerability-ebe14289",
+    "title": "PAN-OS Improper Signature Validation Vulnerability",
+    "summary": "CVE-2026-0342 reveals an improper signature validation flaw in Palo Alto Networks PAN-OS, enabling attackers to forge valid signatures and bypass authentication mechanisms. The vulnerability allows unauthorized configuration changes and potential remote code execution, with a CVSS score reflecting high severity. Palo Alto Networks has released a patch; administrators should apply the update promptly and validate signature verification settings.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Palo Alto Networks PSIRT",
+    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0342",
+    "publishedAt": "2026-12-09T22:20:00.000Z",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "pan-os-improper-signature-validation-vulnerability",
+      "article-ebe14289",
+      "ebe14289",
+      "pan-os-improper-signature-validation-vulnerability-7ae305"
     ]
   },
   {
@@ -346,6 +424,61 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-early-stable-update-160-0-8195-19-20-releas-f0e5262f",
+    "title": "Chrome Early Stable Update 160.0.8195.19/20 Released",
+    "summary": "Google Chrome released a stable update to version 160.0.8195.19/20 for Windows and macOS, targeting a small percentage of users. The update includes bug fixes and security improvements, with a full list of changes documented in the release log. Users are advised to install the update via the browser’s update mechanism or manually download the installer to maintain current security posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html",
+    "publishedAt": "2026-12-09T20:52:29.966Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-early-stable-update-160-0-8195-19-20-releas",
+      "article-f0e5262f",
+      "f0e5262f",
+      "chrome-early-stable-update-160-0-8195-19-20-releas-16d8dc",
+      "chrome-early-stable-update-160-0-8195-19-20-released"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-webkit2gtk3-for-rhel-8-6-26b673ad",
+    "title": "Red Hat Updates webkit2gtk3 for RHEL 8.6",
+    "summary": "Red Hat released an Important security update for webkit2gtk3 on RHEL 8.6, addressing multiple vulnerabilities in the component. The update mitigates risks that could enable attackers to execute arbitrary code, with a CVSS score indicating high severity. Administrators should apply the update through the standard RHEL update channels and verify that webkit2gtk3 is at the latest patched version.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111913",
+    "publishedAt": "2026-12-09T20:51:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-webkit2gtk3-for-rhel-8-6",
+      "article-26b673ad",
+      "26b673ad",
+      "red-hat-updates-webkit2gtk3-for-rhel-8-6-2eef1b"
+    ]
+  },
+  {
+    "slug": "red-hat-updates-dovecot-for-rhel-9-4-0651d34c",
+    "title": "Red Hat Updates dovecot for RHEL 9.4",
+    "summary": "Red Hat issued an Important security update for dovecot on RHEL 9.4, addressing multiple vulnerabilities in the mail server component. The patch mitigates risks that could allow attackers to execute arbitrary code, with a CVSS score indicating high severity. System administrators should apply the update via RHEL update tools and confirm dovecot is running the latest patched version.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111860",
+    "publishedAt": "2026-12-09T20:40:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-updates-dovecot-for-rhel-9-4",
+      "article-0651d34c",
+      "0651d34c",
+      "red-hat-updates-dovecot-for-rhel-9-4-2eef18"
+    ]
+  },
+  {
     "slug": "cloudflare-open-sources-new-security-audit-skill-41c5ecd2",
     "title": "Cloudflare Open-Sources New Security-Audit Skill",
     "summary": "Cloudflare Security released an open-source security-audit skill designed to detect bugs that other tools miss and improve coverage. The skill runs on modern frontier models and incorporates lessons learned from large-scale bug-finding efforts. Users can integrate the tool into their CI pipelines to improve coverage and uncover previously undetected vulnerabilities.",
@@ -361,6 +494,24 @@ export const news: NewsBrief[] = [
       "article-41c5ecd2",
       "41c5ecd2",
       "cloudflare-open-sources-new-security-audit-skill-4844e9"
+    ]
+  },
+  {
+    "slug": "clickfix-deploys-opencode-ai-agent-to-steal-data-e59cdf8b",
+    "title": "ClickFix Deploys OpenCode AI Agent to Steal Data",
+    "summary": "ClickFix, a malicious campaign targeting cryptocurrency users, abuses the legitimate OpenCode app to install scripts that instruct AI agents on compromised Windows systems. The scripts enable AI agents to exfiltrate wallet credentials and transaction data, bypassing typical antivirus detection. Security teams should block OpenCode from untrusted sources, monitor AI agent activity, and apply latest Windows updates to mitigate exploitation.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "publishedAt": "2026-12-09T20:11:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "clickfix-deploys-opencode-ai-agent-to-steal-data",
+      "article-e59cdf8b",
+      "e59cdf8b",
+      "clickfix-deploys-opencode-ai-agent-to-steal-data-5cb101"
     ]
   },
   {
@@ -390,6 +541,24 @@ export const news: NewsBrief[] = [
       "article-7f142f84",
       "7f142f84",
       "usn-9754-1-icinga-2-vulnerabilities-7e24c2"
+    ]
+  },
+  {
+    "slug": "chrome-for-android-update-823703b9",
+    "title": "Chrome for Android Update",
+    "summary": "We've just released Chrome 160 (160.0.8195.35) for Android to a small percentage of users. It'll become available on Google Play over the next few days. If you find a new issue, please let us know by filing a bug .",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_0928879914.html",
+    "publishedAt": "2026-12-09T19:56:56.196Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-for-android-update",
+      "article-823703b9",
+      "823703b9",
+      "chrome-for-android-update-226cb4"
     ]
   },
   {
@@ -953,6 +1122,42 @@ export const news: NewsBrief[] = [
       "article-008497b5",
       "008497b5",
       "rhsa-2026-111508-important-gegl04-security-update-2eef0c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111500-important-gegl-security-update-b3d13bb9",
+    "title": "RHSA-2026:111500: Important: gegl security update",
+    "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111500",
+    "publishedAt": "2026-12-09T17:03:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111500-important-gegl-security-update",
+      "article-b3d13bb9",
+      "b3d13bb9",
+      "rhsa-2026-111500-important-gegl-security-update-2eef0c"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-111502-important-iperf3-security-update-7120b2a3",
+    "title": "RHSA-2026:111502: Important: iperf3 security update",
+    "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111502",
+    "publishedAt": "2026-12-09T17:02:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-111502-important-iperf3-security-update",
+      "article-7120b2a3",
+      "7120b2a3",
+      "rhsa-2026-111502-important-iperf3-security-update-2eef0c"
     ]
   },
   {
@@ -3112,6 +3317,43 @@ export const news: NewsBrief[] = [
       "article-71362a75",
       "71362a75",
       "rawtrail-monitors-claude-code-activity-on-macos-42cc9f"
+    ]
+  },
+  {
+    "slug": "fortimanager-denial-of-service-via-incorrect-compa-d6f19883",
+    "title": "FortiManager Denial-of-Service via Incorrect Comparison",
+    "summary": "An incorrect comparison flaw in FortiManager, FortiAnalyzer, and cloud variants permits unauthenticated attackers to trigger a denial-of-service via crafted HTTP requests. Rated CVSSv3 8.2, the flaw misclassifies request parameters, letting repeated requests exhaust server resources without authentication. Fortinet released a patch in version 7.2.1; apply it or block endpoints to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortimanager-denial-of-service-via-incorrect-compa",
+      "article-d6f19883",
+      "d6f19883",
+      "fortimanager-denial-of-service-via-incorrect-compa-3bcda5",
+      "fortimanager-denial-of-service-via-incorrect-comparison"
+    ]
+  },
+  {
+    "slug": "fortios-dos-from-memory-leak-in-iked-2dda6092",
+    "title": "FortiOS DoS from Memory Leak in iked",
+    "summary": "A missing memory release in FortiOS’s iked component allows unauthenticated attackers to cause a denial-of-service through crafted TCP requests. The flaw, rated CVSSv3 7.5, results from a failure to free memory after its effective lifetime, enabling repeated requests to exhaust resources. Fortinet issued a patch in FortiOS 7.2.1; administrators should update or isolate affected devices to prevent service disruption.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
+    "publishedAt": "2026-12-09T07:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fortios-dos-from-memory-leak-in-iked",
+      "article-2dda6092",
+      "2dda6092",
+      "fortios-dos-from-memory-leak-in-iked-3bcda5"
     ]
   },
   {
@@ -5332,6 +5574,48 @@ export const news: NewsBrief[] = [
       "28ff36e9",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-7e2614",
       "tinyxml2-vulnerabilities-enable-dos-via-assertion-failure"
+    ]
+  },
+  {
+    "slug": "windows-iscsi-local-privilege-escalation-cve-2026-d602a1ea",
+    "title": "Windows iSCSI Local Privilege Escalation CVE-2026-135304",
+    "summary": "A heap-based buffer overflow in Windows iSCSI enables authorized attackers to elevate privileges locally. CVE-2026-135304 exploits a memory corruption flaw in the iSCSI target driver, allowing local code execution with SYSTEM rights. Microsoft released a cumulative update; users should install the latest Windows 10/11 patches to mitigate the privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135304"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-iscsi-local-privilege-escalation-cve-2026",
+      "article-d602a1ea",
+      "d602a1ea",
+      "windows-iscsi-local-privilege-escalation-cve-2026-1fce4a",
+      "windows-iscsi-local-privilege-escalation-cve-2026-135304"
+    ]
+  },
+  {
+    "slug": "windows-fax-service-local-privilege-escalation-cve-cb650efa",
+    "title": "Windows Fax Service Local Privilege Escalation CVE-2026-135305",
+    "summary": "A use-after-free flaw in Windows Fax and Scan Service permits authorized attackers to elevate privileges locally. CVE-2026-135305 targets a dangling pointer in the Fax service, enabling local code execution with SYSTEM privileges. Microsoft issued a patch in the latest Windows update; administrators should apply it to prevent critical privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-135305"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-fax-service-local-privilege-escalation-cve",
+      "article-cb650efa",
+      "cb650efa",
+      "windows-fax-service-local-privilege-escalation-cve-1fce4a",
+      "windows-fax-service-local-privilege-escalation-cve-2026-1353"
     ]
   },
   {
@@ -9470,298 +9754,6 @@ export const news: NewsBrief[] = [
       "article-a35b0fd0",
       "a35b0fd0",
       "apple-releases-macos-27-3-release-candidate-288a9d"
-    ]
-  },
-  {
-    "slug": "apple-releases-tvos-27-3-rc-1e5e1c9c",
-    "title": "Apple Releases tvOS 27.3 RC",
-    "summary": "Apple released the tvOS 27.3 release candidate, offering early access to the latest tvOS features. The candidate contains minor bug fixes and performance improvements, with no publicly disclosed security issues or CVEs. Users should download the RC from Apple’s official site, test in a controlled environment, and verify stability before deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207d/",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-tvos-27-3-rc",
-      "article-1e5e1c9c",
-      "1e5e1c9c",
-      "apple-releases-tvos-27-3-rc-288a9d"
-    ]
-  },
-  {
-    "slug": "apple-releases-visionos-27-3-rc-6fb37771",
-    "title": "Apple Releases visionOS 27.3 RC",
-    "summary": "Apple released the visionOS 27.3 release candidate, giving developers early access to the latest visionOS features. The candidate includes minor bug fixes and performance improvements, with no publicly disclosed security vulnerabilities or CVEs. Users should download the RC from Apple’s official site, test in a staging environment, and verify stability before production deployment.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207c/",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apple-releases-visionos-27-3-rc",
-      "article-6fb37771",
-      "6fb37771",
-      "apple-releases-visionos-27-3-rc-288a9d"
-    ]
-  },
-  {
-    "slug": "xcode-27-3-rc-released-4515c5df",
-    "title": "Xcode 27.3 RC Released",
-    "summary": "Apple released Xcode 27.3 RC (27C47) as a pre-release version. The release includes updated toolchains, new Swift language features, and bug fixes, but no security advisories are associated with this version. Developers should download the RC from the official Apple Developer portal and test compatibility before deploying to production today.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207h/",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "xcode-27-3-rc-released",
-      "article-4515c5df",
-      "4515c5df",
-      "xcode-27-3-rc-released-288a9d"
-    ]
-  },
-  {
-    "slug": "ios-27-3-rc-released-383b25d4",
-    "title": "iOS 27.3 RC Released",
-    "summary": "Apple released iOS 27.3 RC (24C65) as a pre-release version for developers. The release contains new features, performance improvements, and bug fixes, but no security advisories are linked to this version. Developers should download the RC from the official Apple Developer portal, test device compatibility, and avoid deploying to production until the final release.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207g/",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ios-27-3-rc-released",
-      "article-383b25d4",
-      "383b25d4",
-      "ios-27-3-rc-released-288a9d"
-    ]
-  },
-  {
-    "slug": "ipados-27-3-rc-released-7d70ebcc",
-    "title": "iPadOS 27.3 RC Released",
-    "summary": "Apple released the iPadOS 27.3 release candidate (24C65) as part of its ongoing OS updates. The candidate includes minor bug fixes and performance improvements, but no security vulnerabilities or patches are disclosed in the release notes. Users should download the RC to test new features and report any issues before the final stable release.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Apple Security Updates",
-    "sourceUrl": "https://developer.apple.com/news/releases/release-20261207f/",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ipados-27-3-rc-released",
-      "article-7d70ebcc",
-      "7d70ebcc",
-      "ipados-27-3-rc-released-288a9d"
-    ]
-  },
-  {
-    "slug": "ai-assisted-attack-steals-9-000-apereo-mfa-secrets-74188ef3",
-    "title": "AI-Assisted Attack Steals 9,000 Apereo MFA Secrets",
-    "summary": "An unknown threat actor used a large-language-model assisted workflow to compromise Apereo CAS servers, extracting roughly 9,000 MFA secrets. The attack leveraged automated credential-stealing scripts, bypassing standard authentication; no evidence of active exploitation beyond secret theft. Apereo should revoke compromised MFA secrets, enforce multi-factor enforcement, and review server hardening to mitigate future LLM-guided attacks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-    "publishedAt": "2026-12-07T17:50:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-assisted-attack-steals-9-000-apereo-mfa-secrets",
-      "article-74188ef3",
-      "74188ef3",
-      "ai-assisted-attack-steals-9-000-apereo-mfa-secrets-24f249"
-    ]
-  },
-  {
-    "slug": "eye-of-gnome-png-vulnerabilities-enable-arbitrary-5626f8c0",
-    "title": "Eye of GNOME PNG Vulnerabilities Enable Arbitrary Code Execution",
-    "summary": "Eye of GNOME has two PNG parsing flaws that let attackers crash or run code when a user opens a image. The first flaw (CVE-2026-107651) fails to track parser state across metadata chunks; the second (CVE-2026-118475) ignores color profile validation, enabling remote code execution. GNOME released patches for both CVEs; users should update Eye of GNOME promptly to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9554-1",
-    "publishedAt": "2026-12-07T17:32:08.000Z",
-    "cves": [
-      "CVE-2026-107651",
-      "CVE-2026-118475"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "eye-of-gnome-png-vulnerabilities-enable-arbitrary",
-      "article-5626f8c0",
-      "5626f8c0",
-      "eye-of-gnome-png-vulnerabilities-enable-arbitrary-7e40f1",
-      "eye-of-gnome-png-vulnerabilities-enable-arbitrary-code-execu"
-    ]
-  },
-  {
-    "slug": "aws-re-invent-highlights-key-security-announcement-4692f263",
-    "title": "AWS re:Invent Highlights Key Security Announcements 2026",
-    "summary": "AWS re:Invent 2026 presented a series of security-focused announcements relevant to security teams. Key topics included updates to cloud security controls, new threat detection services, and enhancements to compliance tooling, though no specific CVE or exploit was disclosed. Security teams should review the new releases, apply any available patches, and update monitoring configurations accordingly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026",
-    "publishedAt": "2026-12-07T17:22:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "aws-re-invent-highlights-key-security-announcement",
-      "article-4692f263",
-      "4692f263",
-      "aws-re-invent-highlights-key-security-announcement-3d4ba2",
-      "aws-re-invent-highlights-key-security-announcements-2026"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-advisory-for-multiple-product-vulne-c161f698",
-    "title": "Red Hat Issues Advisory for Multiple Product Vulnerabilities",
-    "summary": "Red Hat released advisory AV26-1235 addressing vulnerabilities in RHEL 10/8/9, Hardened Images, and OpenShift Container Platform 4/5. The flaws involve insufficient input validation and privilege escalation paths that could allow local attackers to gain elevated privileges. Administrators should apply the vendor patches as soon as available and review system hardening guidelines to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
-    "publishedAt": "2026-12-07T17:01:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-advisory-for-multiple-product-vulne",
-      "article-c161f698",
-      "c161f698",
-      "red-hat-issues-advisory-for-multiple-product-vulne-cc2dd6",
-      "red-hat-issues-advisory-for-multiple-product-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "ubuntu-releases-mod-perl-patches-for-rce-flaws-acedf53b",
-    "title": "Ubuntu Releases mod_perl Patches for RCE Flaws",
-    "summary": "Ubuntu disclosed mod_perl vulnerabilities in Apache HTTP Server allowing remote denial-of-service or arbitrary code execution. The issues comprise a NULL pointer dereference (CVE-2026-116001) and stack buffer overflows in credential handling (CVE-2026-116005, CVE-2026-116032) enabling potential remote code execution. Ubuntu provides updated packages; administrators must apply security patches promptly to prevent exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9596-1",
-    "publishedAt": "2026-12-07T17:01:04.000Z",
-    "cves": [
-      "CVE-2026-116001",
-      "CVE-2026-116005",
-      "CVE-2026-116032"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-releases-mod-perl-patches-for-rce-flaws",
-      "article-acedf53b",
-      "acedf53b",
-      "ubuntu-releases-mod-perl-patches-for-rce-flaws-7e3f18"
-    ]
-  },
-  {
-    "slug": "usn-9149-2-minimagick-regression-45a07642",
-    "title": "USN-9149-2: MiniMagick regression",
-    "summary": "USN-9149-1 fixed a vulnerability in MiniMagick. Unfortunately, the fix for CVE-2019-13574 caused MiniMagick to fail to open local files whose names contained spaces, percent signs, non-ASCII characters, or colons. This update also provides the fix for Ubuntu 16.04 LTS.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9149-2",
-    "publishedAt": "2026-12-07T16:59:40.000Z",
-    "cves": [
-      "CVE-2019-13574"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9149-2-minimagick-regression",
-      "article-45a07642",
-      "45a07642",
-      "usn-9149-2-minimagick-regression-7e79b0"
-    ]
-  },
-  {
-    "slug": "copilot-fusion-tops-coding-agent-index-at-lower-co-05ef3fe3",
-    "title": "Copilot Fusion Tops Coding Agent Index at Lower Cost",
-    "summary": "GitHub introduced Copilot Fusion, an agentic coding tool that selects models, workflow, and reasoning for each coding turn. The system achieved first place on the Artificial Analysis Coding Agent Index, outperforming competitors while reducing cost to one-third of alternatives. Developers can adopt Copilot Fusion to accelerate coding tasks and lower expenses, though performance may vary with project complexity.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "publishedAt": "2026-12-07T16:54:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "copilot-fusion-tops-coding-agent-index-at-lower-co",
-      "article-05ef3fe3",
-      "05ef3fe3",
-      "copilot-fusion-tops-coding-agent-index-at-lower-co-15a614",
-      "copilot-fusion-tops-coding-agent-index-at-lower-cost"
-    ]
-  },
-  {
-    "slug": "apache-polaris-vulnerability-cve-2026-129974-explo-5eb06e88",
-    "title": "Apache Polaris Vulnerability CVE-2026-129974 Exploits Authorization",
-    "summary": "Apache released advisory AV26-1234 for a CVE-2026-129974 flaw in Polaris versions 1.9.0 and earlier. The issue allows attackers to bypass authorization during table rename operations, potentially escalating privileges within the database. Apply the latest Polaris patch or upgrade to a supported version and eliminate the privilege escalation risk in the system.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
-    "publishedAt": "2026-12-07T16:52:56.000Z",
-    "cves": [
-      "CVE-2026-129974"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "apache-polaris-vulnerability-cve-2026-129974-explo",
-      "article-5eb06e88",
-      "5eb06e88",
-      "apache-polaris-vulnerability-cve-2026-129974-explo-5d2c7c",
-      "apache-polaris-vulnerability-cve-2026-129974-exploits-author"
-    ]
-  },
-  {
-    "slug": "freecad-rce-vulnerabilities-allow-arbitrary-comman-79481d0c",
-    "title": "FreeCAD RCE Vulnerabilities Allow Arbitrary Command Execution",
-    "summary": "FreeCAD users face three RCE flaws (CVE-2021-45844, CVE-2021-45845, CVE-2026-34789) that let attackers run arbitrary commands by opening crafted DWG files, job reports, or documents. Root cause is unsanitized file names, unvalidated path workbench input, and unrestricted Python imports, enabling unauthenticated RCE. Users should avoid opening untrusted files and apply vendor patches that sanitize inputs and restrict module imports.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9564-1",
-    "publishedAt": "2026-12-07T16:52:03.000Z",
-    "cves": [
-      "CVE-2021-45844",
-      "CVE-2021-45845",
-      "CVE-2026-34789"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "freecad-rce-vulnerabilities-allow-arbitrary-comman",
-      "article-79481d0c",
-      "79481d0c",
-      "freecad-rce-vulnerabilities-allow-arbitrary-comman-7e407c",
-      "freecad-rce-vulnerabilities-allow-arbitrary-command-executio"
-    ]
-  },
-  {
-    "slug": "dell-secure-connect-gateway-vulnerabilities-adviso-d139a76d",
-    "title": "Dell Secure Connect Gateway Vulnerabilities Advisory",
-    "summary": "Dell has issued a security advisory for the Secure Connect Gateway - Virtual Edition, affecting versions prior to 5.36.00.16. The advisory lists multiple vulnerabilities that could allow attackers to gain unauthorized access or disrupt gateway services, though no exploitation evidence is reported. Administrators should review the Dell Security Advisory DSA-2026-507, apply the latest firmware updates, and verify connectivity after patching.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233",
-    "publishedAt": "2026-12-07T16:45:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dell-secure-connect-gateway-vulnerabilities-adviso",
-      "article-d139a76d",
-      "d139a76d",
-      "dell-secure-connect-gateway-vulnerabilities-adviso-699b87",
-      "dell-secure-connect-gateway-vulnerabilities-advisory"
     ]
   }
 ];

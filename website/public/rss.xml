@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:51:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:39:00 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub Reports Five Incidents Degrading Service Performance</title>
+      <link>https://secubuzz.com/news/github-reports-five-incidents-degrading-service-pe-5b3a2cfc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-reports-five-incidents-degrading-service-pe-5b3a2cfc</guid>
+      <description><![CDATA[GitHub experienced five incidents in November that degraded performance across its services. The incidents caused intermittent slowdowns and timeouts for users accessing repositories, issues, and the API, but no data loss or breach was reported. GitHub has applied internal diagnostics and is monitoring service health, with no public patch required.]]></description>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
+      <source url="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/">GitHub Security Blog</source>
+      <category>General</category>
+    </item>
     <item>
       <title>USN-9757-1: DCMTK vulnerabilities</title>
       <link>https://secubuzz.com/news/usn-9757-1-dcmtk-vulnerabilities-a88e43a5</link>
@@ -35,6 +44,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Bias in Cybersecurity Undermines Risk Prioritization</title>
+      <link>https://secubuzz.com/news/bias-in-cybersecurity-undermines-risk-prioritizati-27ec3d6f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bias-in-cybersecurity-undermines-risk-prioritizati-27ec3d6f</guid>
+      <description><![CDATA[The article examines how incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from actual risks. Bias in data collection and analysis leads to misaligned threat assessments and suboptimal allocation of security budgets. The author recommends objective metrics, continuous monitoring, and bias mitigation practices to align security efforts with real risk exposure.]]></description>
+      <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
+      <source url="https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Red Hat Releases Luksmeta Update for Moderate Vulnerability</title>
       <link>https://secubuzz.com/news/red-hat-releases-luksmeta-update-for-moderate-vuln-4f91023c</link>
       <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-luksmeta-update-for-moderate-vuln-4f91023c</guid>
@@ -50,6 +68,24 @@
       <description><![CDATA[Unit 42 reports that NemesIIS (CVE-2026-142748) is a critical unauthenticated RCE flaw in Microsoft IIS ASP.NET exploited in the wild. The vulnerability permits arbitrary code execution via crafted requests, with public PoC and confirmed active exploitation. Administrators should apply vendor patches immediately, monitor traffic for suspicious requests, and enable additional logging.]]></description>
       <pubDate>Wed, 09 Dec 2026 22:30:29 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/">Unit 42</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Idira PAM Digital Vault PKI Authorization Flaw</title>
+      <link>https://secubuzz.com/news/idira-pam-digital-vault-pki-authorization-flaw-4bd19fdf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/idira-pam-digital-vault-pki-authorization-flaw-4bd19fdf</guid>
+      <description><![CDATA[CVE-2026-0334 exposes an improper authorization flaw in Idira PAM Self-Hosted Digital Vault’s PKI implementation, allowing attackers to bypass authentication controls. The vulnerability permits unauthorized elevation of privileges and potential data exfiltration, with a CVSS score indicating medium severity. Idira has issued a patch; security teams should apply the update immediately and verify PKI configuration integrity.]]></description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
+      <source url="https://security.paloaltonetworks.com/CVE-2026-0334">Palo Alto Networks PSIRT</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>PAN-OS Improper Signature Validation Vulnerability</title>
+      <link>https://secubuzz.com/news/pan-os-improper-signature-validation-vulnerability-ebe14289</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pan-os-improper-signature-validation-vulnerability-ebe14289</guid>
+      <description><![CDATA[CVE-2026-0342 reveals an improper signature validation flaw in Palo Alto Networks PAN-OS, enabling attackers to forge valid signatures and bypass authentication mechanisms. The vulnerability allows unauthorized configuration changes and potential remote code execution, with a CVSS score reflecting high severity. Palo Alto Networks has released a patch; administrators should apply the update promptly and validate signature verification settings.]]></description>
+      <pubDate>Wed, 09 Dec 2026 22:20:00 GMT</pubDate>
+      <source url="https://security.paloaltonetworks.com/CVE-2026-0342">Palo Alto Networks PSIRT</source>
       <category>CVE</category>
     </item>
     <item>
@@ -152,6 +188,33 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Chrome Early Stable Update 160.0.8195.19/20 Released</title>
+      <link>https://secubuzz.com/news/chrome-early-stable-update-160-0-8195-19-20-releas-f0e5262f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-early-stable-update-160-0-8195-19-20-releas-f0e5262f</guid>
+      <description><![CDATA[Google Chrome released a stable update to version 160.0.8195.19/20 for Windows and macOS, targeting a small percentage of users. The update includes bug fixes and security improvements, with a full list of changes documented in the release log. Users are advised to install the update via the browser’s update mechanism or manually download the installer to maintain current security posture.]]></description>
+      <pubDate>Wed, 09 Dec 2026 20:52:29 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Red Hat Updates webkit2gtk3 for RHEL 8.6</title>
+      <link>https://secubuzz.com/news/red-hat-updates-webkit2gtk3-for-rhel-8-6-26b673ad</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-webkit2gtk3-for-rhel-8-6-26b673ad</guid>
+      <description><![CDATA[Red Hat released an Important security update for webkit2gtk3 on RHEL 8.6, addressing multiple vulnerabilities in the component. The update mitigates risks that could enable attackers to execute arbitrary code, with a CVSS score indicating high severity. Administrators should apply the update through the standard RHEL update channels and verify that webkit2gtk3 is at the latest patched version.]]></description>
+      <pubDate>Wed, 09 Dec 2026 20:51:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111913">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Updates dovecot for RHEL 9.4</title>
+      <link>https://secubuzz.com/news/red-hat-updates-dovecot-for-rhel-9-4-0651d34c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-dovecot-for-rhel-9-4-0651d34c</guid>
+      <description><![CDATA[Red Hat issued an Important security update for dovecot on RHEL 9.4, addressing multiple vulnerabilities in the mail server component. The patch mitigates risks that could allow attackers to execute arbitrary code, with a CVSS score indicating high severity. System administrators should apply the update via RHEL update tools and confirm dovecot is running the latest patched version.]]></description>
+      <pubDate>Wed, 09 Dec 2026 20:40:20 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:111860">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Cloudflare Open-Sources New Security-Audit Skill</title>
       <link>https://secubuzz.com/news/cloudflare-open-sources-new-security-audit-skill-41c5ecd2</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-open-sources-new-security-audit-skill-41c5ecd2</guid>
@@ -161,6 +224,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>ClickFix Deploys OpenCode AI Agent to Steal Data</title>
+      <link>https://secubuzz.com/news/clickfix-deploys-opencode-ai-agent-to-steal-data-e59cdf8b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/clickfix-deploys-opencode-ai-agent-to-steal-data-e59cdf8b</guid>
+      <description><![CDATA[ClickFix, a malicious campaign targeting cryptocurrency users, abuses the legitimate OpenCode app to install scripts that instruct AI agents on compromised Windows systems. The scripts enable AI agents to exfiltrate wallet credentials and transaction data, bypassing typical antivirus detection. Security teams should block OpenCode from untrusted sources, monitor AI agent activity, and apply latest Windows updates to mitigate exploitation.]]></description>
+      <pubDate>Wed, 09 Dec 2026 20:11:08 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>USN-9754-1: Icinga 2 vulnerabilities</title>
       <link>https://secubuzz.com/news/usn-9754-1-icinga-2-vulnerabilities-7f142f84</link>
       <guid isPermaLink="true">https://secubuzz.com/news/usn-9754-1-icinga-2-vulnerabilities-7f142f84</guid>
@@ -168,6 +240,15 @@
       <pubDate>Wed, 09 Dec 2026 20:04:08 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9754-1">Ubuntu Security Notices</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Chrome for Android Update</title>
+      <link>https://secubuzz.com/news/chrome-for-android-update-823703b9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-for-android-update-823703b9</guid>
+      <description><![CDATA[We've just released Chrome 160 (160.0.8195.35) for Android to a small percentage of users. It'll become available on Google Play over the next few days. If you find a new issue, please let us know by filing a bug .]]></description>
+      <pubDate>Wed, 09 Dec 2026 19:56:56 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_0928879914.html">Google Chrome Releases</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHSA-2026:111497: Important: redis:7 security, bug fix, and enhancement update</title>
@@ -374,87 +455,6 @@
       <description><![CDATA[Adversaries now employ agentic AI to target healthcare systems at machine speed, enabling rapid exploitation of clinical AI workflows. The technique leverages automated prompt injection, increasing the likelihood of unauthorized access to patient records and disrupting care delivery. Security teams should harden AI models, enforce strict data-access controls, and monitor for anomalous inference patterns to close the defensive window.]]></description>
       <pubDate>Wed, 09 Dec 2026 17:40:58 GMT</pubDate>
       <source url="https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/">Unit 42</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111506: Important: gegl04 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111506-important-gegl04-security-update-70e72869</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111506-important-gegl04-security-update-70e72869</guid>
-      <description><![CDATA[An update for gegl04 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:36:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111506">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111514: Important: postgresql16 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111514-important-postgresql16-security-u-bc5ed435</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111514-important-postgresql16-security-u-bc5ed435</guid>
-      <description><![CDATA[An update for postgresql16 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:32:31 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111514">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Bank Data Stolen Before Extortion Threat</title>
-      <link>https://secubuzz.com/news/bank-data-stolen-before-extortion-threat-7a9fa3be</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bank-data-stolen-before-extortion-threat-7a9fa3be</guid>
-      <description><![CDATA[Hackers stole Social Security numbers and account details from International Bank of Commerce customers during a November incident. The breach exposed sensitive personal data, potentially enabling identity theft and financial fraud, though no exploitation of a specific vulnerability was disclosed. The bank has not released a patch but has notified affected customers and is investigating the intrusion source.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:30:00 GMT</pubDate>
-      <source url="https://therecord.media/texas-bank-cyberattack-ransomware">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign</title>
-      <link>https://secubuzz.com/news/russia-linked-caspian-raven-hackers-target-36-enti-476339b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russia-linked-caspian-raven-hackers-target-36-enti-476339b5</guid>
-      <description><![CDATA[Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:28:54 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHEL 9.4 Updates iperf3 Security Vulnerability</title>
-      <link>https://secubuzz.com/news/rhel-9-4-updates-iperf3-security-vulnerability-58ad54a3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhel-9-4-updates-iperf3-security-vulnerability-58ad54a3</guid>
-      <description><![CDATA[Red Hat released an iperf3 security update for RHEL 9.4 Update Services for SAP Solutions, addressing a critical flaw. The vulnerability, detailed in the advisory, permits unauthenticated remote code execution via malformed network traffic, with a CVSS base score indicating high risk. Administrators should apply the latest iperf3 package immediately and verify the update through Red Hat’s package manager.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:17:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111503">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111508: Important: gegl04 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111508-important-gegl04-security-update-008497b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111508-important-gegl04-security-update-008497b5</guid>
-      <description><![CDATA[An update for gegl04 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:16:06 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111508">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>12 years of the GitHub Security Bug Bounty program</title>
-      <link>https://secubuzz.com/news/12-years-of-the-github-security-bug-bounty-program-55f5922c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/12-years-of-the-github-security-bug-bounty-program-55f5922c</guid>
-      <description><![CDATA[2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:01:50 GMT</pubDate>
-      <source url="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/">GitHub Security Blog</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111501: Important: gegl security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111501-important-gegl-security-update-b138ddcf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111501-important-gegl-security-update-b138ddcf</guid>
-      <description><![CDATA[An update for gegl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 09 Dec 2026 17:01:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111501">Red Hat Security Advisories</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:111507: Important: gegl04 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-111507-important-gegl04-security-update-bfef2403</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-111507-important-gegl04-security-update-bfef2403</guid>
-      <description><![CDATA[An update for gegl04 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
-      <pubDate>Wed, 09 Dec 2026 16:59:26 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:111507">Red Hat Security Advisories</source>
       <category>General</category>
     </item>
   </channel>
