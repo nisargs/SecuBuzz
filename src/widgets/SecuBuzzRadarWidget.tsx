@@ -69,8 +69,8 @@ const SecuBuzzWidgetLayout = (props: SecuBuzzWidgetProps) => {
 
   const titleLen = current.title?.length ?? 0;
   const titleFontSize =
-    titleLen <= 55 ? 15 : titleLen <= 85 ? 14 : titleLen <= 115 ? 13 : 12;
-  const summaryMaxLines = titleLen <= 45 ? 5 : titleLen <= 75 ? 3 : 2;
+    titleLen <= 55 ? 17 : titleLen <= 85 ? 16 : titleLen <= 115 ? 15 : 14;
+  const summaryMaxLines = titleLen <= 45 ? 6 : titleLen <= 75 ? 4 : 3;
 
   return (
     <Box
@@ -95,7 +95,7 @@ const SecuBuzzWidgetLayout = (props: SecuBuzzWidgetProps) => {
           </Text>
 
           {current.summary ? (
-            <Text maxLines={summaryMaxLines} style={{ fontSize: 12 }} color="#94A3B8">
+            <Text maxLines={summaryMaxLines} style={{ fontSize: 13 }} color="#94A3B8">
               {current.summary}
             </Text>
           ) : null}
