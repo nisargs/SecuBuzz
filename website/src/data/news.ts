@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agents-trigger-81-incident-rate-demand-kill-swi-6954fd5f",
+    "title": "AI Agents Trigger 81% Incident Rate, Demand Kill Switch",
+    "summary": "AI agents that write code and move data in production systems triggered 81% of organizations to report incidents, per Harness’ 2026 report. The study notes 41% of firms run over 1,000 agents and 59% experienced multiple incidents, underscoring the risk of uncontrolled autonomous actions exposing customer data or disrupting financial systems before detection. Implementing a human-controlled kill switch is advised.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
+    "publishedAt": "2026-12-11T06:00:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-trigger-81-incident-rate-demand-kill-swi",
+      "article-6954fd5f",
+      "6954fd5f",
+      "ai-agents-trigger-81-incident-rate-demand-kill-swi-62b8c6",
+      "ai-agents-trigger-81-incident-rate-demand-kill-switch"
+    ]
+  },
+  {
     "slug": "10-million-losses-more-common-at-firms-hit-by-bot-42d2cc29",
     "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
     "summary": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks.",
@@ -1059,6 +1078,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "raskin-demands-fbi-answers-on-sensitive-data-hacks-96bad8f8",
+    "title": "Raskin Demands FBI Answers on Sensitive Data Hacks",
+    "summary": "Rep. Jamie Raskin of Maryland wrote a letter to FBI Director Christopher Wray demanding answers about hacks that compromised sensitive data. The letter requests Wray to appear before the committee by the end of the year to explain the incidents. No specific breach details are disclosed, but the action signals congressional scrutiny of federal cyber incident handling.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+    "publishedAt": "2026-12-10T17:09:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "raskin-demands-fbi-answers-on-sensitive-data-hacks",
+      "article-96bad8f8",
+      "96bad8f8",
+      "raskin-demands-fbi-answers-on-sensitive-data-hacks-551a14"
+    ]
+  },
+  {
+    "slug": "anthropic-tightens-claude-encryption-amid-ai-safet-75360eed",
+    "title": "Anthropic Tightens Claude Encryption Amid AI Safety Calls",
+    "summary": "Anthropic has tightened Claude’s encryption rules in response to identified weaknesses in its cryptographic implementation. The update addresses vulnerabilities that could allow attackers to decrypt or tamper with data exchanged between Claude and users. Microsoft has called for AI safety legislation to prevent future doomsday scenarios, urging Congress to act.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
+    "publishedAt": "2026-12-10T17:04:55.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "anthropic-tightens-claude-encryption-amid-ai-safet",
+      "article-75360eed",
+      "75360eed",
+      "anthropic-tightens-claude-encryption-amid-ai-safet-238564",
+      "anthropic-tightens-claude-encryption-amid-ai-safety-calls"
+    ]
+  },
+  {
     "slug": "red-hat-satellite-6-19-receives-important-security-4f3a787e",
     "title": "Red Hat Satellite 6.19 Receives Important Security Update",
     "summary": "Red Hat issued an Important security update for Satellite 6.19, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores in the 7-8 range, potentially enabling local privilege escalation or denial of service within the Satellite management platform. System administrators should install the update promptly to secure the Satellite environment.",
@@ -1271,6 +1327,90 @@ export const news: NewsBrief[] = [
       "article-44ffe16e",
       "44ffe16e",
       "rhsa-2026-112863-important-gdm-security-update-2eef8c"
+    ]
+  },
+  {
+    "slug": "windows-admin-center-path-traversal-privilege-esca-ad58ba49",
+    "title": "Windows Admin Center Path Traversal Privilege Escalation",
+    "summary": "A relative path traversal flaw in Windows Admin Center permits an authenticated attacker to elevate privileges over a network. The vulnerability, identified as CVE-2026-145711, allows path manipulation to bypass access controls, potentially granting administrative rights without additional credentials. Microsoft has released an emergency patch; administrators should apply the update immediately to prevent privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145711"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-admin-center-path-traversal-privilege-esca",
+      "article-ad58ba49",
+      "ad58ba49",
+      "windows-admin-center-path-traversal-privilege-esca-1fc023",
+      "windows-admin-center-path-traversal-privilege-escalation"
+    ]
+  },
+  {
+    "slug": "microsoft-teams-sdk-signature-verification-spoofin-1c33392d",
+    "title": "Microsoft Teams SDK Signature Verification Spoofing",
+    "summary": "An improper cryptographic signature verification in the Microsoft Teams SDK enables an unauthorized attacker to spoof messages over a network. The flaw, catalogued as CVE-2026-139933, permits attackers to forge SDK communications, potentially deceiving users into accepting malicious content. Microsoft has issued a patch; users should update the Teams SDK to mitigate spoofing risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-139933"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-teams-sdk-signature-verification-spoofin",
+      "article-1c33392d",
+      "1c33392d",
+      "microsoft-teams-sdk-signature-verification-spoofin-1fcc62",
+      "microsoft-teams-sdk-signature-verification-spoofing"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-server-spoofing-flaw-cve-2026-1-8b795cfa",
+    "title": "Microsoft Exchange Server Spoofing Flaw CVE-2026-145693 Disclosed",
+    "summary": "Microsoft disclosed CVE-2026-145693, a spoofing vulnerability affecting Microsoft Exchange Server. The advisory provides no additional technical mechanism, severity score, or exploitation status beyond the spoofing classification for CVE-2026-145693. Microsoft added an FAQ explaining special circumstances for installing Exchange Subscription Edition Cumulative Update 1 and directed Exchange Server customers to the Exchange Blog Post.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-server-spoofing-flaw-cve-2026-1",
+      "article-8b795cfa",
+      "8b795cfa",
+      "microsoft-exchange-server-spoofing-flaw-cve-2026-1-1fc026",
+      "microsoft-exchange-server-spoofing-flaw-cve-2026-145693-disc"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-server-cve-2026-118155-enables-6d058a8d",
+    "title": "Microsoft Exchange Server CVE-2026-118155 Enables Privilege Elevation",
+    "summary": "Microsoft disclosed CVE-2026-118155, an Elevation of Privilege vulnerability in Microsoft Exchange Server. The advisory provides no severity score, exploitability status, or root-cause mechanism beyond the privilege elevation classification for affected Exchange Server installations. Microsoft added an FAQ on special circumstances for Exchange Subscription Edition Cumulative Update 1 installation and directs customers to the Exchange Blog Post.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-118155"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-server-cve-2026-118155-enables",
+      "article-6d058a8d",
+      "6d058a8d",
+      "microsoft-exchange-server-cve-2026-118155-enables-1fe923",
+      "microsoft-exchange-server-cve-2026-118155-enables-privilege-"
     ]
   },
   {
@@ -1568,6 +1708,26 @@ export const news: NewsBrief[] = [
       "article-c78e2788",
       "c78e2788",
       "lattice-deploys-deno-based-rat-to-windows-pcs-284019"
+    ]
+  },
+  {
+    "slug": "ubuntu-jq-vulnerabilities-enable-code-execution-23d2a44a",
+    "title": "Ubuntu jq Vulnerabilities Enable Code Execution",
+    "summary": "Ubuntu 26.04 LTS's jq utility contains CVE-2026-40612, a flaw that lets attackers trigger denial-of-service or arbitrary code execution via malformed JSON. It results from inadequate recursion depth checks, while related CVEs exploit mishandling of long numerics, large strings, and NaN values. Ubuntu has issued security updates; administrators should install the latest jq package to mitigate these risks.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9782-1",
+    "publishedAt": "2026-12-10T15:18:19.000Z",
+    "cves": [
+      "CVE-2026-40612"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-jq-vulnerabilities-enable-code-execution",
+      "article-23d2a44a",
+      "23d2a44a",
+      "ubuntu-jq-vulnerabilities-enable-code-execution-7e236c"
     ]
   },
   {
@@ -9618,175 +9778,6 @@ export const news: NewsBrief[] = [
       "article-426346a4",
       "426346a4",
       "uk-bans-under-16s-from-social-media-e8f8de"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110760-important-wpa-supplicant-security-6bb27968",
-    "title": "RHSA-2026:110760: Important: wpa_supplicant security update",
-    "summary": "An update for wpa_supplicant is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110760",
-    "publishedAt": "2026-12-08T21:22:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110760-important-wpa-supplicant-security",
-      "article-6bb27968",
-      "6bb27968",
-      "rhsa-2026-110760-important-wpa-supplicant-security-2eeea0",
-      "rhsa-2026-110760-important-wpa-supplicant-security-update"
-    ]
-  },
-  {
-    "slug": "massive-mops-stealer-campaign-floods-github-with-m-8064809e",
-    "title": "Massive Mops Stealer Campaign Floods GitHub With Malicious Repositories",
-    "summary": "Threat actors deployed a sprawling Mops Stealer campaign targeting developer environments through malicious public GitHub repositories. Attackers spent months establishing fake account activity before rapidly publishing over 3,500 fraudulent repositories designed to distribute information-stealing malware to unsuspecting users. Security teams should audit repository dependencies, monitor anomalous code downloads, and implement strict endpoint protection against infostealer payloads.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-    "publishedAt": "2026-12-08T21:19:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "massive-mops-stealer-campaign-floods-github-with-m",
-      "article-8064809e",
-      "8064809e",
-      "massive-mops-stealer-campaign-floods-github-with-m-11ccb1",
-      "massive-mops-stealer-campaign-floods-github-with-malicious-r"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110592-important-qemu-kvm-security-updat-0d08a198",
-    "title": "RHSA-2026:110592: Important: qemu-kvm security update",
-    "summary": "An update for qemu-kvm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110592",
-    "publishedAt": "2026-12-08T21:03:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110592-important-qemu-kvm-security-updat",
-      "article-0d08a198",
-      "0d08a198",
-      "rhsa-2026-110592-important-qemu-kvm-security-updat-2eee99",
-      "rhsa-2026-110592-important-qemu-kvm-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-maven-3-8-security-update-68a1c989",
-    "title": "Red Hat Releases Maven 3.8 Security Update",
-    "summary": "Red Hat released a security update for the maven:3.8 module on RHEL 8, addressing several vulnerabilities that could compromise system integrity. Each vulnerability is linked to a CVE entry with a CVSS base score, but no active exploitation has been reported. Red Hat recommends applying the update via standard RHEL update channels to mitigate potential risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110596",
-    "publishedAt": "2026-12-08T20:59:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-maven-3-8-security-update",
-      "article-68a1c989",
-      "68a1c989",
-      "red-hat-releases-maven-3-8-security-update-2eee99"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-update-for-oci-seccomp-bpf-3f562f1b",
-    "title": "Red Hat Issues Moderate Update for oci-seccomp-bpf-hook",
-    "summary": "Red Hat released a moderate-impact update for oci-seccomp-bpf-hook in RHEL 10.2, fixing a flaw that could enable privilege escalation or denial of service. The flaw, rated moderate by Red Hat Product Security, has a CVSS base score in the CVE references, indicating local exploitation potential. Apply RHSA-2026:110598 immediately and review seccomp settings for container workloads to mitigate the issue.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110598",
-    "publishedAt": "2026-12-08T20:57:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-update-for-oci-seccomp-bpf",
-      "article-3f562f1b",
-      "3f562f1b",
-      "red-hat-issues-moderate-update-for-oci-seccomp-bpf-2eee99",
-      "red-hat-issues-moderate-update-for-oci-seccomp-bpf-hook"
-    ]
-  },
-  {
-    "slug": "usn-9748-1-strongswan-vulnerabilities-03b9e37a",
-    "title": "USN-9748-1: strongSwan vulnerabilities",
-    "summary": "If a user or automated system were tricked into connecting to a malicious server, a remote attacker could possibly use this issue to cause strongSwan to crash, resulting in a denial of service, or possibly execute arbitrary code. (CVE-2025-62291) Kazuma Matsumoto discovered that strongSwan incorrectly handled EAP-TTLS AVPs when using the eap-ttls plugin.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9748-1",
-    "publishedAt": "2026-12-08T20:56:07.000Z",
-    "cves": [
-      "CVE-2025-62291",
-      "CVE-2026-25075",
-      "CVE-2026-35329",
-      "CVE-2026-35330",
-      "CVE-2026-35331",
-      "CVE-2026-35332",
-      "CVE-2026-35333",
-      "CVE-2026-35334",
-      "CVE-2026-47895",
-      "CVE-2026-78123",
-      "CVE-2026-78124",
-      "CVE-2026-78126",
-      "CVE-2026-78127",
-      "CVE-2026-78129",
-      "CVE-2026-78130",
-      "CVE-2026-78131",
-      "CVE-2026-78132",
-      "CVE-2026-78134"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9748-1-strongswan-vulnerabilities",
-      "article-03b9e37a",
-      "03b9e37a",
-      "usn-9748-1-strongswan-vulnerabilities-7e2527"
-    ]
-  },
-  {
-    "slug": "extendthemes-supply-chain-attack-generates-rogue-w-dada5382",
-    "title": "ExtendThemes Supply Chain Attack Generates Rogue WordPress Admins",
-    "summary": "A supply-chain compromise poisoned the notification feeds of eight ExtendThemes WordPress plugins, injecting malicious JavaScript that creates rogue administrator accounts. The attack bypasses normal authentication, granting attackers full control over affected sites and enabling persistent backdoor access. Site owners should update plugins to the latest versions, remove compromised feeds, and audit administrator accounts for unauthorized additions.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-    "publishedAt": "2026-12-08T20:55:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "extendthemes-supply-chain-attack-generates-rogue-w",
-      "article-dada5382",
-      "dada5382",
-      "extendthemes-supply-chain-attack-generates-rogue-w-513160",
-      "extendthemes-supply-chain-attack-generates-rogue-wordpress-a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110597-important-maven-3-9-security-upda-5aa0881e",
-    "title": "RHSA-2026:110597: Important: maven:3.9 security update",
-    "summary": "An update for the maven:3.9 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110597",
-    "publishedAt": "2026-12-08T20:55:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110597-important-maven-3-9-security-upda",
-      "article-5aa0881e",
-      "5aa0881e",
-      "rhsa-2026-110597-important-maven-3-9-security-upda-2eee99",
-      "rhsa-2026-110597-important-maven-3-9-security-update"
     ]
   }
 ];
