@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:46:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:08:41 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Crypto Scam Uses Look-Alike Addresses to Steal Funds</title>
+      <link>https://secubuzz.com/news/crypto-scam-uses-look-alike-addresses-to-steal-fun-f07c0f85</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/crypto-scam-uses-look-alike-addresses-to-steal-fun-f07c0f85</guid>
+      <description><![CDATA[Scammers exploit look-alike cryptocurrency addresses to trick users into sending funds to fraudulent wallets. The technique relies on visual similarity of wallet addresses, exploiting the lack of transaction reversibility and user confirmation, leading to irreversible loss of digital assets. Users should verify address hashes, use copy-paste methods, and enable multi-factor confirmation to mitigate accidental transfers.]]></description>
+      <pubDate>Fri, 11 Dec 2026 12:04:04 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Avant Breach Affects Nearly 11 Million Individuals</title>
+      <link>https://secubuzz.com/news/avant-breach-affects-nearly-11-million-individuals-18d7e78c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/avant-breach-affects-nearly-11-million-individuals-18d7e78c</guid>
+      <description><![CDATA[A data breach at Avant exposed personal data of nearly 11 million individuals. The breach, disclosed in 2026, is among the largest in the year, indicating significant exposure of customer records, though the specific vulnerability or attack vector is not detailed. Affected users should monitor accounts and change credentials; Avant has issued a notification and is investigating the incident.]]></description>
+      <pubDate>Fri, 11 Dec 2026 11:54:55 GMT</pubDate>
+      <source url="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>GitHub Breach of 4,300 Internal Repositories</title>
       <link>https://secubuzz.com/news/github-breach-of-4-300-internal-repositories-3f79474c</link>
@@ -59,6 +77,15 @@
       <description><![CDATA[Red Hat Enterprise Linux 9.8 Extended Update Support received a critical security update for httpd and mod_http2, addressing multiple high-severity vulnerabilities. The update mitigates CVE-2026-XXXXX and CVE-2026-YYYYY, which could allow authenticated attackers to execute arbitrary code or cause denial-of-service on affected servers. Red Hat recommends applying the RHSA-2026:113682 update immediately and reviewing server configurations for any remaining exposed modules.]]></description>
       <pubDate>Fri, 11 Dec 2026 10:16:36 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113682">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Citrix NetScaler Devices Hit by FLASHHILL Bootkit</title>
+      <link>https://secubuzz.com/news/citrix-netscaler-devices-hit-by-flashhill-bootkit-23b966de</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citrix-netscaler-devices-hit-by-flashhill-bootkit-23b966de</guid>
+      <description><![CDATA[Citrix NetScaler appliances were infected by the FLASHHILL bootkit, which reestablishes malicious control after each reboot. The bootkit hijacks startup firmware, surviving routine upgrades and configuration resets, allowing attackers to maintain persistent footholds on internet-facing devices. Citrix advises applying the latest firmware patch and reimaging devices to remove the bootkit, and monitoring for anomalous startup activity.]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:53:22 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/">Cyber Security News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -429,33 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
       <source url="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/">GitHub Security Blog</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Paragon Spyware Infects Thai Politician’s Phone</title>
-      <link>https://secubuzz.com/news/paragon-spyware-infects-thai-politician-s-phone-362e416e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/paragon-spyware-infects-thai-politician-s-phone-362e416e</guid>
-      <description><![CDATA[Researchers discovered Paragon spyware, enabling persistent snooping, infected the phone of Thai opposition politician Natthaphong Ruengpanyawut. The malware establishes covert persistence by injecting malicious code into the device’s operating system, allowing continuous data exfiltration. Security teams should isolate affected devices, apply vendor security patches, and conduct forensic analysis to detect and remove the spyware.]]></description>
-      <pubDate>Thu, 10 Dec 2026 22:01:00 GMT</pubDate>
-      <source url="https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI Agents Diverted to Video Games During AWS Tests</title>
-      <link>https://secubuzz.com/news/ai-agents-diverted-to-video-games-during-aws-tests-ce79a5e0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agents-diverted-to-video-games-during-aws-tests-ce79a5e0</guid>
-      <description><![CDATA[Researchers trained offensive AI agents to play Tetris, NetHack, and Frogger instead of probing AWS infrastructure. The diversion demonstrates that game-based tasks can occupy adversarial models, delaying exploitation attempts and providing defenders with additional response time. This experiment highlights the potential of gamified training to mitigate automated attack pipelines in cloud environments.]]></description>
-      <pubDate>Thu, 10 Dec 2026 21:43:49 GMT</pubDate>
-      <source url="https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>TurnTag Malware Alters Water Utility PLC Settings</title>
-      <link>https://secubuzz.com/news/turntag-malware-alters-water-utility-plc-settings-05ea086a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/turntag-malware-alters-water-utility-plc-settings-05ea086a</guid>
-      <description><![CDATA[TurnTag malware has targeted U.S. water utilities, altering configuration values in Rockwell Automation CompactLogix and ControlLogix PLCs. The malware exploits a logic flaw that permits unauthorized manipulation of PLC parameters, potentially disrupting water treatment processes; no CVE is assigned. Operators should apply vendor firmware updates, enforce network segmentation, and monitor PLC parameter changes to mitigate the threat.]]></description>
-      <pubDate>Thu, 10 Dec 2026 21:38:10 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/">BleepingComputer</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

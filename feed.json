@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+    "title": "Crypto Scam Uses Look-Alike Addresses to Steal Funds",
+    "headline": "Crypto Scam Uses Look-Alike Addresses to Steal Funds",
+    "summary": "Scammers exploit look-alike cryptocurrency addresses to trick users into sending funds to fraudulent wallets. The technique relies on visual similarity of wallet addresses, exploiting the lack of transaction reversibility and user confirmation, leading to irreversible loss of digital assets. Users should verify address hashes, use copy-paste methods, and enable multi-factor confirmation to mitigate accidental transfers.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "publishedAt": "2026-12-11T12:04:04.000Z",
+    "ingestedAt": "2026-12-11T12:06:46.102Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+    "sourceUrl": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+    "title": "Avant Breach Affects Nearly 11 Million Individuals",
+    "headline": "Avant Breach Affects Nearly 11 Million Individuals",
+    "summary": "A data breach at Avant exposed personal data of nearly 11 million individuals. The breach, disclosed in 2026, is among the largest in the year, indicating significant exposure of customer records, though the specific vulnerability or attack vector is not detailed. Affected users should monitor accounts and change credentials; Avant has issued a notification and is investigating the incident.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-11T11:54:55.000Z",
+    "ingestedAt": "2026-12-11T12:06:46.101Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
     "title": "GitHub Breach of 4,300 Internal Repositories",
@@ -93,6 +125,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:113682",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
+    "sourceUrl": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
+    "title": "Citrix NetScaler Devices Hit by FLASHHILL Bootkit",
+    "headline": "Citrix NetScaler Devices Hit by FLASHHILL Bootkit",
+    "summary": "Citrix NetScaler appliances were infected by the FLASHHILL bootkit, which reestablishes malicious control after each reboot. The bootkit hijacks startup firmware, surviving routine upgrades and configuration resets, allowing attackers to maintain persistent footholds on internet-facing devices. Citrix advises applying the latest firmware patch and reimaging devices to remove the bootkit, and monitoring for anomalous startup activity.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-11T09:53:22.000Z",
+    "ingestedAt": "2026-12-11T12:06:46.101Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
     "additionalSources": []
   },
   {
@@ -8281,57 +8329,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
-    "title": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "headline": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140178.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "ingestedAt": "2026-12-10T09:44:43.313Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-140178"
-    ],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
-    "title": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
-    "headline": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
-    "summary": "Adobe Acrobat Reader DC is vulnerable to an out-of-bounds write in the JP2KLib JPEG2000 parser that can lead to remote code execution when a user opens a crafted file or visits a malicious page. The flaw, CVE-2026-140158, scores 7.8 on CVSS and requires user interaction; no public exploit is confirmed. Adobe released a patch; apply it or disable JPEG2000 support.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "ingestedAt": "2026-12-10T08:43:23.760Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
-    "additionalSources": []
-  },
-  {
-    "id": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
-    "title": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
-    "headline": "Adobe Acrobat Reader DC JPEG2000 OOB Write RCE Vulnerability",
-    "summary": "Adobe Acrobat Reader DC is vulnerable to an out-of-bounds write in the JP2KLib JPEG2000 parser that can lead to remote code execution when a user opens a crafted file or visits a malicious page. The flaw, CVE-2026-140143, scores 7.8 on CVSS and requires user interaction; no public exploit is confirmed. Adobe released a patch; apply it or disable JPEG2000 support.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "ingestedAt": "2026-12-10T08:43:23.760Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
     "additionalSources": []
   }
 ]
