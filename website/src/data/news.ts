@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-issues-patch-for-exploited-iis-rce-cve-2-d4528bca",
+    "title": "Microsoft Issues Patch for Exploited IIS RCE CVE-2026-105519",
+    "summary": "Microsoft IIS is affected by CVE-2026-105519, a remote code execution flaw disclosed out-of-band. The vulnerability allows unauthenticated attackers to execute arbitrary code, has been actively exploited in the wild, and carries a critical severity rating. Microsoft has released an out-of-band patch; organizations must apply it immediately to mitigate the exploitation risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cisco Talos",
+    "sourceUrl": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+    "publishedAt": "2026-12-11T01:30:30.000Z",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-issues-patch-for-exploited-iis-rce-cve-2",
+      "article-d4528bca",
+      "d4528bca",
+      "microsoft-issues-patch-for-exploited-iis-rce-cve-2-55d19d",
+      "microsoft-issues-patch-for-exploited-iis-rce-cve-2026-105519"
+    ]
+  },
+  {
     "slug": "microsoft-iis-path-equivalence-vulnerability-cve-2-53a93993",
     "title": "Microsoft IIS Path Equivalence Vulnerability CVE-2026-105519",
     "summary": "A path equivalence flaw (CWE-41) in Microsoft Internet Information Services (IIS) allows attackers to manipulate file paths. The flaw, identified as CVE-2026-105519, permits unauthorized access to restricted directories and could lead to privilege escalation if exploited; no public exploit reported. Microsoft has issued an advisory and released a patch; administrators should apply the update immediately and verify path handling configurations.",
@@ -566,6 +587,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "nassri-discusses-ai-driven-software-security-e0cc5aca",
+    "title": "Nassri Discusses AI-Driven Software Security",
+    "summary": "Socket CTO Ahmad Nassri appears on The Changelog podcast to discuss AI-driven development practices. He highlights emerging threats to package registries and the evolving tactics of software supply chain attacks, emphasizing the need for rigorous verification. Listeners gain insights into defensive strategies for securing codebases in an AI-augmented development environment, including automated scanning and supply-chain monitoring.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/changelog-ai-agents",
+    "publishedAt": "2026-12-10T18:02:04.441Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nassri-discusses-ai-driven-software-security",
+      "article-e0cc5aca",
+      "e0cc5aca",
+      "nassri-discusses-ai-driven-software-security-16a314"
+    ]
+  },
+  {
     "slug": "python-library-with-238-million-monthly-downloads-fcac994a",
     "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
     "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing.",
@@ -695,6 +734,24 @@ export const news: NewsBrief[] = [
       "0017543a",
       "rhsa-2026-112931-important-satellite-6-16-eus-secu-2eef90",
       "rhsa-2026-112931-important-satellite-6-16-eus-security-updat"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-portal-enhances-security-visibility-d737e272",
+    "title": "Arctic Wolf Portal Enhances Security Visibility",
+    "summary": "Arctic Wolf Portal delivers visibility and self-service capabilities via Aurora Super Intelligence Platform for AI-era threats. The portal integrates AI-driven threat intelligence to track security health, correlate alerts, and enable automated response actions. Security teams can adopt the portal to streamline operations, reduce mean-time-to-respond, and improve overall resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-the-unified-portal-delivers-visibility-and-functionality/",
+    "publishedAt": "2026-12-10T16:36:16.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-portal-enhances-security-visibility",
+      "article-d737e272",
+      "d737e272",
+      "arctic-wolf-portal-enhances-security-visibility-598a79"
     ]
   },
   {
@@ -939,6 +996,43 @@ export const news: NewsBrief[] = [
       "f647af98",
       "red-hat-image-builder-update-addresses-security-fl-2eef89",
       "red-hat-image-builder-update-addresses-security-flaws"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112781-moderate-rpm-security-update-fdacbdd6",
+    "title": "RHSA-2026:112781: Moderate: rpm security update",
+    "summary": "An update for rpm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112781",
+    "publishedAt": "2026-12-10T15:41:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112781-moderate-rpm-security-update",
+      "article-fdacbdd6",
+      "fdacbdd6",
+      "rhsa-2026-112781-moderate-rpm-security-update-2eef89"
+    ]
+  },
+  {
+    "slug": "zero-trust-insufficient-for-interconnected-ai-agen-61372c90",
+    "title": "Zero Trust Insufficient for Interconnected AI Agents",
+    "summary": "Check Point Research finds zero trust architectures fail to secure interconnected AI agent systems where legitimate interactions propagate errors. Authenticated agents can still spread inaccurate information, lose critical instructions, and trigger unsafe behaviors across delegated tasks. Organizations must implement system-level guardrails, cross-agent monitoring, and behavioral analytics to mitigate emergent risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Check Point Research",
+    "sourceUrl": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
+    "publishedAt": "2026-12-10T15:38:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zero-trust-insufficient-for-interconnected-ai-agen",
+      "article-61372c90",
+      "61372c90",
+      "zero-trust-insufficient-for-interconnected-ai-agen-76db4d",
+      "zero-trust-insufficient-for-interconnected-ai-agents"
     ]
   },
   {
@@ -1534,6 +1628,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cloudflare-ends-1-1-1-1-dns-service-in-belgium-21e69f2b",
+    "title": "Cloudflare Ends 1.1.1.1 DNS Service in Belgium",
+    "summary": "Cloudflare will cease serving its 1.1.1.1 public DNS resolver to Belgium-geolocated IP addresses on January 2, 2027. The discontinuation stems from regulatory compliance requirements and may disrupt website and application loading for dependent users and businesses. Affected organizations should migrate to alternative DNS resolvers or configure fallback mechanisms before the cutoff date to maintain connectivity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
+    "publishedAt": "2026-12-10T13:36:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-ends-1-1-1-1-dns-service-in-belgium",
+      "article-21e69f2b",
+      "21e69f2b",
+      "cloudflare-ends-1-1-1-1-dns-service-in-belgium-1eef17"
+    ]
+  },
+  {
     "slug": "nvidia-tegra-kernel-vulnerabilities-fixed-in-usn-9-d268ddfc",
     "title": "NVIDIA Tegra Kernel Vulnerabilities Fixed in USN-9776-1",
     "summary": "The Linux kernel for NVIDIA Tegra devices contains multiple flaws, including CVE-2025-38734 and CVE-2026-99312, that could allow attackers to compromise the system. The vulnerabilities affect the x86 architecture and SMC socket subsystems, exploiting memory corruption and privilege escalation paths. Ubuntu Security Notices recommends applying the latest kernel update to patch the affected subsystems and mitigate potential exploitation.",
@@ -1639,6 +1751,24 @@ export const news: NewsBrief[] = [
       "7c2a2dc0",
       "ubuntu-addresses-multiple-linux-kernel-vulnerabili-7e244a",
       "ubuntu-addresses-multiple-linux-kernel-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "hashicorp-suspends-hcp-terraform-after-breach-7b90676e",
+    "title": "HashiCorp Suspends HCP Terraform After Breach",
+    "summary": "Unauthorized access within HCP Terraform prompted HashiCorp to suspend the cloud service following detected malicious build system activity. The intrusion compromised the Terraform SaaS platform used by enterprises for infrastructure-as-code management, triggering incident response containment measures. Customers must await forensic results, rotate potentially exposed credentials, and monitor HashiCorp security bulletins for service restoration updates.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+    "publishedAt": "2026-12-10T13:32:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hashicorp-suspends-hcp-terraform-after-breach",
+      "article-7b90676e",
+      "7b90676e",
+      "hashicorp-suspends-hcp-terraform-after-breach-61444f"
     ]
   },
   {
@@ -3121,6 +3251,69 @@ export const news: NewsBrief[] = [
       "8a05f94b",
       "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
       "adaptive-vendor-reviews-address-evolving-third-party-securit"
+    ]
+  },
+  {
+    "slug": "zdi-26-1255-philips-hue-bridge-pro-null-pointer-de-6e33b390",
+    "title": "ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability",
+    "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149722.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149722"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1255-philips-hue-bridge-pro-null-pointer-de",
+      "article-6e33b390",
+      "6e33b390",
+      "zdi-26-1255-philips-hue-bridge-pro-null-pointer-de-77f434",
+      "zdi-26-1255-philips-hue-bridge-pro-null-pointer-dereference-"
+    ]
+  },
+  {
+    "slug": "zdi-26-1253-pwn2own-philips-hue-bridge-homekit-acc-43dbb136",
+    "title": "ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149720.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149720"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1253-pwn2own-philips-hue-bridge-homekit-acc",
+      "article-43dbb136",
+      "43dbb136",
+      "zdi-26-1253-pwn2own-philips-hue-bridge-homekit-acc-77f434",
+      "zdi-26-1253-pwn2own-philips-hue-bridge-homekit-accessory-pro"
+    ]
+  },
+  {
+    "slug": "zdi-26-1252-pwn2own-philips-hue-bridge-homekit-acc-190db2e8",
+    "title": "ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability",
+    "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149719.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149719"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1252-pwn2own-philips-hue-bridge-homekit-acc",
+      "article-190db2e8",
+      "190db2e8",
+      "zdi-26-1252-pwn2own-philips-hue-bridge-homekit-acc-77f433",
+      "zdi-26-1252-pwn2own-philips-hue-bridge-homekit-accessory-pro"
     ]
   },
   {
@@ -9698,196 +9891,6 @@ export const news: NewsBrief[] = [
       "article-9d099d9a",
       "9d099d9a",
       "qualcomm-security-advisory-av26-1241-41869a"
-    ]
-  },
-  {
-    "slug": "windows-11-kb5135566-kb5131087-cumulative-updates-31bb86ae",
-    "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-    "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-    "publishedAt": "2026-12-08T18:41:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-11-kb5135566-kb5131087-cumulative-updates",
-      "article-31bb86ae",
-      "31bb86ae",
-      "windows-11-kb5135566-kb5131087-cumulative-updates-6af407",
-      "windows-11-kb5135566-kb5131087-cumulative-updates-released"
-    ]
-  },
-  {
-    "slug": "outlook-outage-highlights-need-for-faster-remediat-2d7dd417",
-    "title": "Outlook Outage Highlights Need for Faster Remediation",
-    "summary": "The article discusses lessons learned from the recent Outlook outage and broader service disruptions. It highlights the increasing frequency of downtime events and the need for security operations teams to adapt to a faster incident response cycle. The piece recommends adopting automated remediation workflows, continuous monitoring, and cross-team collaboration to reduce outage impact.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-    "publishedAt": "2026-12-08T18:37:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "outlook-outage-highlights-need-for-faster-remediat",
-      "article-2d7dd417",
-      "2d7dd417",
-      "outlook-outage-highlights-need-for-faster-remediat-27d552",
-      "outlook-outage-highlights-need-for-faster-remediation"
-    ]
-  },
-  {
-    "slug": "microsoft-patch-tuesday-fixes-1-326-vulnerabilitie-bd5a6892",
-    "title": "Microsoft Patch Tuesday Fixes 1,326 Vulnerabilities, Two Zero-Days",
-    "summary": "Microsoft released its December 2026 Patch Tuesday, correcting 1,326 vulnerabilities across Windows, Office, Exchange, SQL Server, Azure, and developer tools, including two disclosed zero-days. Both zero-days were marked as Important, with no detected exploitation reported, but they still pose remote code execution risks with high severity scores. Administrators must apply the released patches immediately and verify installation to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/",
-    "publishedAt": "2026-12-08T18:27:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patch-tuesday-fixes-1-326-vulnerabilitie",
-      "article-bd5a6892",
-      "bd5a6892",
-      "microsoft-patch-tuesday-fixes-1-326-vulnerabilitie-656d00",
-      "microsoft-patch-tuesday-fixes-1-326-vulnerabilities-two-zero"
-    ]
-  },
-  {
-    "slug": "ghostscript-update-for-rhel-9-6-eus-eb1e1890",
-    "title": "Ghostscript update for RHEL 9.6 EUS",
-    "summary": "A security update for Ghostscript on Red Hat Enterprise Linux 9.6 Extended Update Support addresses multiple vulnerabilities. The update mitigates flaws that could allow remote code execution or privilege escalation, with CVSS scores ranging from 7.0 to 8.9; each vulnerability is referenced by a CVE link. Red Hat recommends applying the RHSA-2026-110680 package immediately to secure affected systems.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110680",
-    "publishedAt": "2026-12-08T18:23:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ghostscript-update-for-rhel-9-6-eus",
-      "article-eb1e1890",
-      "eb1e1890",
-      "ghostscript-update-for-rhel-9-6-eus-2eee9c"
-    ]
-  },
-  {
-    "slug": "android-issues-december-2026-security-bulletin-ccfd8930",
-    "title": "Android Issues December 2026 Security Bulletin",
-    "summary": "Android released a December 2026 security bulletin addressing multiple device vulnerabilities. The bulletin lists unspecified local and remote flaws that could allow attackers to compromise device integrity, though no active exploitation has been reported. Administrators should review the advisory link and apply the available updates as soon as they are released.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240",
-    "publishedAt": "2026-12-08T18:22:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "android-issues-december-2026-security-bulletin",
-      "article-ccfd8930",
-      "ccfd8930",
-      "android-issues-december-2026-security-bulletin-46dc34"
-    ]
-  },
-  {
-    "slug": "sudo-rs-file-existence-disclosure-vulnerability-16b7839d",
-    "title": "sudo-rs File Existence Disclosure Vulnerability",
-    "summary": "sudo-rs fails to verify file existence before authorizing su --shell, potentially exposing directory contents. A local attacker could use this flaw to determine whether protected files exist, causing information disclosure without elevated privileges. Apply the latest sudo-rs patch or upgrade to a corrected version to eliminate the disclosure risk in the system.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9731-1",
-    "publishedAt": "2026-12-08T18:22:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "sudo-rs-file-existence-disclosure-vulnerability",
-      "article-16b7839d",
-      "16b7839d",
-      "sudo-rs-file-existence-disclosure-vulnerability-7e25b6"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-flatpak-security-update-7c231d16",
-    "title": "Red Hat Issues Flatpak Security Update",
-    "summary": "Red Hat issued a Flatpak update for Enterprise Linux 8, fixing a flaw that could enable privilege escalation. The advisory rates the issue as Important and links CVE entries where each vulnerability’s CVSS base score is provided. Apply the Flatpak patch immediately and consult the CVE references for remediation steps.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110688",
-    "publishedAt": "2026-12-08T18:18:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-flatpak-security-update",
-      "article-7c231d16",
-      "7c231d16",
-      "red-hat-issues-flatpak-security-update-2eee9c"
-    ]
-  },
-  {
-    "slug": "anthropic-prohibits-claude-assistance-developing-c-2f00736d",
-    "title": "Anthropic Prohibits Claude Assistance Developing Cryptography Attacks",
-    "summary": "Anthropic expanded Claude AI safeguards on December 8 to stop users developing new or improved attacks on widely used cryptography. The protections cover encryption securing online banking and email, and the Usage Policy now prohibits using Claude to solve underlying mathematical problems. Organizations should enforce this restriction in Claude acceptable-use policies and block requests seeking cryptographic attack development assistance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/claude-cryptography-safeguards/",
-    "publishedAt": "2026-12-08T18:08:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-prohibits-claude-assistance-developing-c",
-      "article-2f00736d",
-      "2f00736d",
-      "anthropic-prohibits-claude-assistance-developing-c-2f3ecc",
-      "anthropic-prohibits-claude-assistance-developing-cryptograph"
-    ]
-  },
-  {
-    "slug": "australia-post-breach-exposes-employee-salary-data-9d05dc37",
-    "title": "Australia Post Breach Exposes Employee Salary Data",
-    "summary": "Australia Post experienced a breach exposing salary and retirement fund data for 5 million employees. The leak of compensation details could facilitate identity theft or targeted phishing, underscoring weak employee data safeguards. Organizations should conduct a comprehensive audit of employee data practices, tighten access controls, and notify affected staff in line with legal obligations.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-    "publishedAt": "2026-12-08T18:08:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australia-post-breach-exposes-employee-salary-data",
-      "article-9d05dc37",
-      "9d05dc37",
-      "australia-post-breach-exposes-employee-salary-data-2ccf82"
-    ]
-  },
-  {
-    "slug": "usn-9728-1-d-bus-vulnerabilities-6422fb8f",
-    "title": "USN-9728-1: D-Bus vulnerabilities",
-    "summary": "When a privileged monitoring client was attached, a local attacker could possibly use this issue to cause dbus-daemon to crash, resulting in a denial of service. (CVE-2026-120749) It was discovered that D-Bus incorrectly handled authentication for nonce-tcp transport connections. A local attacker could possibly use this issue to forge replies and perform privilege escalation. (CVE-2026-143951) It was discovered that D-Bus incorrectly validated reply messages.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9728-1",
-    "publishedAt": "2026-12-08T18:03:40.000Z",
-    "cves": [
-      "CVE-2026-120749",
-      "CVE-2026-143951",
-      "CVE-2026-128886",
-      "CVE-2026-128987",
-      "CVE-2026-143952"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9728-1-d-bus-vulnerabilities",
-      "article-6422fb8f",
-      "6422fb8f",
-      "usn-9728-1-d-bus-vulnerabilities-7e2610"
     ]
   }
 ];

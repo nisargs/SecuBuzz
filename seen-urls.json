@@ -9546,5 +9546,15 @@
   "https://access.redhat.com/errata/RHSA-2026:112863",
   "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
   "http://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
-  "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/"
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
+  "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+  "https://socket.dev/blog/changelog-ai-agents",
+  "https://access.redhat.com/errata/RHSA-2026:112781",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
+  "https://arcticwolf.com/resources/technical-videos/how-the-unified-portal-delivers-visibility-and-functionality/",
+  "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
+  "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
+  "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/"
 ]
