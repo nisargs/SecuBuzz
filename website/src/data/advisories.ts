@@ -2,6 +2,141 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-85710",
+    "cveID": "CVE-2026-85710",
+    "slug": "cve-2026-85710",
+    "vendor": "npm",
+    "product": "middleware-if-unless",
+    "name": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 7.4,
+    "severity": "High",
+    "cwe": "CWE-288",
+    "ransomware": false,
+    "description": "The fastHashEndpoints() function in middleware-if-unless v1.6.0 (index.js:20–34) computes router cache keys using only the endpoint array's length, first element, and last element. Two arrays that share the same length, first, and last endpoints but differ in any middle element produce an identical cache key.",
+    "requiredAction": "Upgrade middleware-if-unless to version 1.6.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85710"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85998",
+    "cveID": "CVE-2026-85998",
+    "slug": "cve-2026-85998",
+    "vendor": "Go",
+    "product": "sdns · semihalev",
+    "name": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-345",
+    "ransomware": false,
+    "description": "A validating sdns instance (dnssec = \"on\") does not isolate the DNSSEC validation state of cached data across the CD (Checking Disabled) bit. A single query with CD=1 for a Bogus (validation-failing) name causes sdns to cache the unvalidated answer and then serve it as NOERROR to subsequent CD=0 queries — which, per DNSSEC, must receive SERVFAIL.",
+    "requiredAction": "Upgrade sdns · semihalev to version 1.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g5mh-6738-qgh9"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85998"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85997",
+    "cveID": "CVE-2026-85997",
+    "slug": "cve-2026-85997",
+    "vendor": "Go",
+    "product": "sdns · semihalev",
+    "name": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-672",
+    "ransomware": false,
+    "description": "There appears to be a ghost-domain behavior in SDNS when cache prefetch is enabled. In a local Docker lab, after the parent zone had already withdrawn the delegation for loop.ghostzone. and was returning NXDOMAIN for descendants, SDNS still refreshed the former child-side NS RRset from the old child authoritative server and continued returning positive answers below the withdrawn child.",
+    "requiredAction": "Upgrade sdns · semihalev to version 1.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85997"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-67532",
+    "cveID": "CVE-2026-67532",
+    "slug": "cve-2026-67532",
+    "vendor": "npm",
+    "product": "@frontmcp/auth",
+    "name": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "verifyTransparentToken() in @frontmcp/auth v1.4.0 extracts the iss claim from the unverified JWT payload and appends it to the issuer allowlist passed to jose's jwtVerify. This makes the issuer check a tautology — a token's own claimed issuer is always accepted — allowing any token signed by a configured JWKS key to authenticate regardless of its actual issuer.",
+    "requiredAction": "Upgrade @frontmcp/auth to version 1.5.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-85991",
+    "cveID": "CVE-2026-85991",
+    "slug": "cve-2026-85991",
+    "vendor": "Go",
+    "product": "deja-vu · vshulcz",
+    "name": "deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 6.7,
+    "severity": "Medium",
+    "cwe": "CWE-78",
+    "ransomware": false,
+    "description": "Two security weaknesses were found while reviewing deja-vu's trust boundaries around agent-config installation and session resume. Both are present in the current v0.12.0 release and in main at 0134378914a99f989f14ed8089fa88cc075e4663 (2026-07-18). 1. deja install creates long-lived .bak copies of agent configuration files with mode 0644, and creates new agent config files with mode 0644.",
+    "requiredAction": "Upgrade deja-vu · vshulcz to version 0.13.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x885-hr98-9crg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85991"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-85989",
     "cveID": "CVE-2026-85989",
     "slug": "cve-2026-85989",
@@ -1312,141 +1447,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133286"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-144411",
-    "cveID": "CVE-2026-144411",
-    "slug": "cve-2026-144411",
-    "vendor": "Pip",
-    "product": "hermes-agent",
-    "name": "Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
-    "dateAdded": "2026-12-10",
-    "dueDate": "",
-    "cvss": 7.2,
-    "severity": "High",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "On a messaging gateway, any chat user allowed to talk to the agent could run shell commands as the Hermes process by adding a goal quality gate. /goal gate add <command> stored the sender's command, and the goal loop later ran it with shell=True in the gateway process itself, outside the configured terminal backend. No admin entry and no approval was needed.",
-    "requiredAction": "Upgrade hermes-agent to version 0.21.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8hwc-9vw4-p6q9"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144411"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141401",
-    "cveID": "CVE-2026-141401",
-    "slug": "cve-2026-141401",
-    "vendor": "npm",
-    "product": "css-what",
-    "name": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
-    "dateAdded": "2026-12-10",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-116",
-    "ransomware": false,
-    "description": "Applications that parse untrusted selectors with css-what and then put them into a stylesheet are affected. The parser accepts raw rule delimiters in names, and stringify() removes necessary escapes from names containing those characters. An attacker can use the resulting CSS to change rules outside the intended selector scope. >= 3.0.0, <= 8.0.0, except the empty 6.2.0 package.",
-    "requiredAction": "Upgrade css-what to version 8.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-4x64-245j-54h4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141401"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141400",
-    "cveID": "CVE-2026-141400",
-    "slug": "cve-2026-141400",
-    "vendor": "npm",
-    "product": "css-what",
-    "name": "css-what: Deeply nested selectors overflow the parser call stack",
-    "dateAdded": "2026-12-10",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-674",
-    "ransomware": false,
-    "description": "Applications that pass untrusted selectors to css-what's parse() are affected. parse() handled each nested selector-valued pseudo-class, such as :is(), :not(), :has() or :where(), with a recursive call.",
-    "requiredAction": "Upgrade css-what to version 8.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2xp8-p559-r942"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141400"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141399",
-    "cveID": "CVE-2026-141399",
-    "slug": "cve-2026-141399",
-    "vendor": "npm",
-    "product": "css-what",
-    "name": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
-    "dateAdded": "2026-12-10",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-674",
-    "ransomware": false,
-    "description": "Applications that serialize selector ASTs built from untrusted input with css-what's stringify(), for example stringify(parse(selector)), are affected. In css-what 8.0.0, stringify() recursively processed nested selector-valued pseudo-classes and could throw a RangeError even when parse() successfully returned an AST. Catching parse errors therefore does not protect the serialization step.",
-    "requiredAction": "Upgrade css-what to version 8.1.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141399"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-141398",
-    "cveID": "CVE-2026-141398",
-    "slug": "cve-2026-141398",
-    "vendor": "Composer",
-    "product": "nesbot/carbon",
-    "name": "Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string",
-    "dateAdded": "2026-12-10",
-    "dueDate": "",
-    "cvss": 6.3,
-    "severity": "Medium",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Carbon::isoFormat() walks the format with mb_substr($format, $i, 1), copies the remainder of the format with mb_substr($format, $i) for every character, and splices the output of every unit token and macro-format back into $format. Each of those steps is linear in the format length, so the method is quadratic in the number of tokens, with a large constant from mb_* on UTF-8.",
-    "requiredAction": "Upgrade nesbot/carbon to version 3.15.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2v85-79j8-g549"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141398"
       }
     ],
     "source": "GITHUB"

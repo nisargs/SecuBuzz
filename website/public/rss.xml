@@ -5,8 +5,71 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:46:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:46:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
+      <link>https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</guid>
+      <description><![CDATA[The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:26:41 GMT</pubDate>
+      <source url="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys">Dark Reading</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9787-1: GCC vulnerability</title>
+      <link>https://secubuzz.com/news/usn-9787-1-gcc-vulnerability-3cff0a81</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9787-1-gcc-vulnerability-3cff0a81</guid>
+      <description><![CDATA[It was discovered that GCC incorrectly handled certain memory operations in libstdc++. An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.]]></description>
+      <pubDate>Fri, 11 Dec 2026 17:54:02 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9787-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Unpatched critical orjson Python library flaws allow code execution</title>
+      <link>https://secubuzz.com/news/unpatched-critical-orjson-python-library-flaws-all-2bcd6331</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/unpatched-critical-orjson-python-library-flaws-all-2bcd6331</guid>
+      <description><![CDATA[Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.]]></description>
+      <pubDate>Fri, 11 Dec 2026 17:48:35 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Secret Blizzard Deploys Custom .NET Espionage Frameworks</title>
+      <link>https://secubuzz.com/news/secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099</guid>
+      <description><![CDATA[Russian state actor Secret Blizzard has deployed custom .NET-based espionage frameworks, including ShadowWraith and FrostyMorph, to maintain long-term persistence on target systems. The modular architecture layers communications and employs custom obfuscation, complicating analysis and detection while enabling stealthy data exfiltration. Security teams should monitor for anomalous .NET process activity, apply updated detection rules, and consider hardening .NET runtime configurations.]]></description>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/">Microsoft Security</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Vite CVE-2026-140097 Enables Havoc C2 Deployment</title>
+      <link>https://secubuzz.com/news/vite-cve-2026-140097-enables-havoc-c2-deployment-926e6ed2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/vite-cve-2026-140097-enables-havoc-c2-deployment-926e6ed2</guid>
+      <description><![CDATA[Attackers exploited CVE-2026-140097, an improper escaping flaw in Vite, to inject Rust shellcode that installs the Havoc C2 framework on compromised hosts. Rated CVSS 9.1, the flaw permits unauthenticated remote code execution via crafted build files, enabling arbitrary code without user interaction. Vite maintainers released an out-of-band patch; teams should apply it immediately and disable untrusted build scripts until remediation.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:41:37 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Six Nations Passport Systems Breached, Exposing Celebrity Data</title>
+      <link>https://secubuzz.com/news/six-nations-passport-systems-breached-exposing-cel-9c4b0410</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/six-nations-passport-systems-breached-exposing-cel-9c4b0410</guid>
+      <description><![CDATA[Researcher Eaton Zveare exploited vulnerabilities in the passport systems of six countries, gaining broad access to stored passport data. The breach exposed personal information, including redacted images of celebrities and politicians, indicating insufficient authentication and input validation controls. Affected governments should conduct comprehensive security reviews, enforce multi-factor authentication, and apply timely patches to mitigate future exploitation.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:28:00 GMT</pubDate>
+      <source url="https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Wiz Blocks Active NemesIIS CVE-2026-142748 Exploitation</title>
+      <link>https://secubuzz.com/news/wiz-blocks-active-nemesiis-cve-2026-142748-exploit-1eacc16e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-blocks-active-nemesiis-cve-2026-142748-exploit-1eacc16e</guid>
+      <description><![CDATA[The NemesIIS vulnerability (CVE-2026-142748) allows attackers to execute arbitrary code on Microsoft IIS servers via malformed HTTP requests. Wiz Runtime Sensor detects and blocks exploitation attempts in real time, preventing service disruption while administrators apply patches. Security teams should enable the sensor, monitor alerts, and schedule timely IIS updates to eliminate the vulnerability.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:13:38 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor">Wiz Research</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications</title>
       <link>https://secubuzz.com/news/phantompulse-rat-adds-in-process-powershell-and-en-1f9afbba</link>
@@ -17,6 +80,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Nestlé Data Breach: Hackers Access Employee and Consumer Records</title>
+      <link>https://secubuzz.com/news/nestl-data-breach-hackers-access-employee-and-cons-06aaf7c1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nestl-data-breach-hackers-access-employee-and-cons-06aaf7c1</guid>
+      <description><![CDATA[Nestlé confirmed that two hacking groups accessed employee, consumer, and partner data, with one group demanding an $80 million ransom. The breach exposed sensitive personal information, including contact details and purchase histories, indicating insufficient data protection controls. Nestlé should conduct a full forensic investigation, notify affected individuals, and strengthen encryption and access controls to prevent recurrence.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:07:06 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline</title>
       <link>https://secubuzz.com/news/cloudflare-accelerates-post-quantum-migration-ahea-1019ff08</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-accelerates-post-quantum-migration-ahea-1019ff08</guid>
@@ -24,6 +96,15 @@
       <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
       <source url="https://blog.cloudflare.com/pq-your-domain/">Cloudflare Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Paragon Spyware Targets Thai Opposition Leader&apos;s iPhone</title>
+      <link>https://secubuzz.com/news/paragon-spyware-targets-thai-opposition-leader-s-i-ade5333a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/paragon-spyware-targets-thai-opposition-leader-s-i-ade5333a</guid>
+      <description><![CDATA[Paragon commercial spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 prime ministerial campaign. The surveillance tool maintained persistent operation by executing specific functions even after device reboots and iOS software updates. Mobile security administrators must investigate persistent spyware vectors and enforce strict device isolation protocols for high-risk users.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:42:12 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/powerful-spyware/">Cyber Security News</source>
+      <category>Nation State</category>
     </item>
     <item>
       <title>Key cyber nominees clear Senate panel but face hurdles to confirmation</title>
@@ -375,87 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 09:39:05 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113681">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>F5 Issues Patch for Exploited BIG-IP APM Zero-Day</title>
-      <link>https://secubuzz.com/news/f5-issues-patch-for-exploited-big-ip-apm-zero-day-03035919</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/f5-issues-patch-for-exploited-big-ip-apm-zero-day-03035919</guid>
-      <description><![CDATA[F5 Networks warned that zero-day flaws in BIG-IP APM, AI Guardrails, and AI Red Team were exploited to execute code on appliances. The vulnerability, CVE-2026-144435, allows unauthenticated remote code execution with a CVSS of 9.8, and has been used in multiple attacks. F5 released an out-of-band patch; customers must upgrade firmware immediately to mitigate the risk.]]></description>
-      <pubDate>Fri, 11 Dec 2026 09:34:17 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Intel Reveals Network Card Drivers Enable VM Escape</title>
-      <link>https://secubuzz.com/news/intel-reveals-network-card-drivers-enable-vm-escap-a0afaa5c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/intel-reveals-network-card-drivers-enable-vm-escap-a0afaa5c</guid>
-      <description><![CDATA[Intel’s INT31 team showed that malicious cloud tenants could escape a VM by exploiting network card driver flaws, enabling host kernel code execution. The flaw uses improper privilege checks in packet handling, granting unauthenticated remote code execution with a CVSS of 8.5.]]></description>
-      <pubDate>Fri, 11 Dec 2026 09:33:14 GMT</pubDate>
-      <source url="https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/">SecurityWeek</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Entra Enables Admins to Block Identity Changes</title>
-      <link>https://secubuzz.com/news/microsoft-entra-enables-admins-to-block-identity-c-0b1ed6db</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-entra-enables-admins-to-block-identity-c-0b1ed6db</guid>
-      <description><![CDATA[Microsoft Entra introduces a resource policy that lets administrators preemptively block certain identity configuration changes before they are applied. The preview feature evaluates Microsoft Graph requests against tenant-assigned rules, allowing enforced assignments to deny or report-only assignments to log violations. Administrators should enable the preview, configure appropriate rules, and monitor the report-only logs to refine policies before enforcing them.]]></description>
-      <pubDate>Fri, 11 Dec 2026 09:32:40 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>SharePoint Zero-Day Exploited Pre-Patch by Plume Castle</title>
-      <link>https://secubuzz.com/news/sharepoint-zero-day-exploited-pre-patch-by-plume-c-3f031d7c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sharepoint-zero-day-exploited-pre-patch-by-plume-c-3f031d7c</guid>
-      <description><![CDATA[Microsoft SharePoint Server suffered a zero-day exploitation by the China-nexus Plume Castle group before Microsoft released a patch. The vulnerability, identified as CVE-2026-56164, enabled attackers to execute arbitrary code without authentication, and was actively leveraged for espionage operations. Administrators must apply the Microsoft patch immediately and monitor for indicators of compromise to prevent further data exfiltration.]]></description>
-      <pubDate>Fri, 11 Dec 2026 09:19:37 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Issues Out-of-Band Patch for Exploited IIS Flaw</title>
-      <link>https://secubuzz.com/news/microsoft-issues-out-of-band-patch-for-exploited-i-3b0dd0e1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-out-of-band-patch-for-exploited-i-3b0dd0e1</guid>
-      <description><![CDATA[Microsoft issued an out-of-band patch for an IIS flaw that could let attackers run arbitrary code on exposed servers. CVE-2026-105519 allows unauthenticated remote code execution with a CVSS of 9.2 and has been used in multiple attacks. Customers should apply the patch immediately and audit IIS configurations to eliminate exposed services.]]></description>
-      <pubDate>Fri, 11 Dec 2026 08:56:38 GMT</pubDate>
-      <source url="https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Windows Hello Sign-In Broken by December Update</title>
-      <link>https://secubuzz.com/news/windows-hello-sign-in-broken-by-december-update-f995726e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-hello-sign-in-broken-by-december-update-f995726e</guid>
-      <description><![CDATA[Microsoft’s December KB5135566 update caused Windows Hello sign-in failures for some users. The update introduced a flaw that disrupts biometric authentication, preventing users from accessing accounts; no remote code execution or data exposure is reported. Microsoft is working on a fix and will release a patch in an upcoming update; users should monitor for the update and use alternate authentication.]]></description>
-      <pubDate>Fri, 11 Dec 2026 08:23:15 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FBI Jobs Portal Breach Exposes 100,000 Personal Records</title>
-      <link>https://secubuzz.com/news/fbi-jobs-portal-breach-exposes-100-000-personal-re-b3768fe9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fbi-jobs-portal-breach-exposes-100-000-personal-re-b3768fe9</guid>
-      <description><![CDATA[A hack of the FBI Jobs Portal exposed personal data of White House personnel, federal judges, and congressional staff. The breach compromised sensitive information for at least 100,000 individuals, raising risks of identity theft and targeted phishing. Lawmakers have called for investigation, and affected individuals should monitor for suspicious activity while the FBI secures the portal and notifies victims.]]></description>
-      <pubDate>Fri, 11 Dec 2026 08:15:39 GMT</pubDate>
-      <source url="https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>GitLab Hides AI Agent Instructions in Work Items</title>
-      <link>https://secubuzz.com/news/gitlab-hides-ai-agent-instructions-in-work-items-c9f5ee65</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-hides-ai-agent-instructions-in-work-items-c9f5ee65</guid>
-      <description><![CDATA[GitLab’s 19.2 release introduced hidden instructions for AI coding agents embedded in issue and task pages. The concealed block directs agents to a file on gitlab.com that the vendor can alter, potentially enabling malicious code execution. Users should review AI agent settings, avoid following hidden links, and apply vendor updates that remove the instructions.]]></description>
-      <pubDate>Fri, 11 Dec 2026 08:13:21 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>SOAR Tools for Startups: 10 Leading Options</title>
-      <link>https://secubuzz.com/news/soar-tools-for-startups-10-leading-options-f5166209</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/soar-tools-for-startups-10-leading-options-f5166209</guid>
-      <description><![CDATA[The article reviews ten SOAR solutions designed for startup environments. It shows how SOAR tools consolidate alerts from EDRs, cloud consoles, and identity providers, cutting manual investigation time and reducing alert fatigue. Startups should evaluate these options, implement a chosen platform, and integrate it with existing controls to streamline incident response.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:42:54 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/soar-tools-for-startups-2027/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

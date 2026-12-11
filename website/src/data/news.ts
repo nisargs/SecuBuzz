@@ -11,6 +11,143 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3",
+    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+    "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+    "publishedAt": "2026-12-11T18:26:41.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-exploitation-surges-as-attackers-hunt-for",
+      "article-e28348c3",
+      "e28348c3",
+      "nemesiis-exploitation-surges-as-attackers-hunt-for-24b649",
+      "nemesiis-exploitation-surges-as-attackers-hunt-for-asp-net-k"
+    ]
+  },
+  {
+    "slug": "usn-9787-1-gcc-vulnerability-3cff0a81",
+    "title": "USN-9787-1: GCC vulnerability",
+    "summary": "It was discovered that GCC incorrectly handled certain memory operations in libstdc++. An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9787-1",
+    "publishedAt": "2026-12-11T17:54:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9787-1-gcc-vulnerability",
+      "article-3cff0a81",
+      "3cff0a81",
+      "usn-9787-1-gcc-vulnerability-7e2359"
+    ]
+  },
+  {
+    "slug": "unpatched-critical-orjson-python-library-flaws-all-2bcd6331",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "publishedAt": "2026-12-11T17:48:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "unpatched-critical-orjson-python-library-flaws-all",
+      "article-2bcd6331",
+      "2bcd6331",
+      "unpatched-critical-orjson-python-library-flaws-all-1013fb",
+      "unpatched-critical-orjson-python-library-flaws-allow-code-ex"
+    ]
+  },
+  {
+    "slug": "secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099",
+    "title": "Secret Blizzard Deploys Custom .NET Espionage Frameworks",
+    "summary": "Russian state actor Secret Blizzard has deployed custom .NET-based espionage frameworks, including ShadowWraith and FrostyMorph, to maintain long-term persistence on target systems. The modular architecture layers communications and employs custom obfuscation, complicating analysis and detection while enabling stealthy data exfiltration. Security teams should monitor for anomalous .NET process activity, apply updated detection rules, and consider hardening .NET runtime configurations.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "secret-blizzard-deploys-custom-net-espionage-frame",
+      "article-fd2e9099",
+      "fd2e9099",
+      "secret-blizzard-deploys-custom-net-espionage-frame-31868d",
+      "secret-blizzard-deploys-custom-net-espionage-frameworks"
+    ]
+  },
+  {
+    "slug": "vite-cve-2026-140097-enables-havoc-c2-deployment-926e6ed2",
+    "title": "Vite CVE-2026-140097 Enables Havoc C2 Deployment",
+    "summary": "Attackers exploited CVE-2026-140097, an improper escaping flaw in Vite, to inject Rust shellcode that installs the Havoc C2 framework on compromised hosts. Rated CVSS 9.1, the flaw permits unauthenticated remote code execution via crafted build files, enabling arbitrary code without user interaction. Vite maintainers released an out-of-band patch; teams should apply it immediately and disable untrusted build scripts until remediation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "publishedAt": "2026-12-11T16:41:37.000Z",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "vite-cve-2026-140097-enables-havoc-c2-deployment",
+      "article-926e6ed2",
+      "926e6ed2",
+      "vite-cve-2026-140097-enables-havoc-c2-deployment-5294cb"
+    ]
+  },
+  {
+    "slug": "six-nations-passport-systems-breached-exposing-cel-9c4b0410",
+    "title": "Six Nations Passport Systems Breached, Exposing Celebrity Data",
+    "summary": "Researcher Eaton Zveare exploited vulnerabilities in the passport systems of six countries, gaining broad access to stored passport data. The breach exposed personal information, including redacted images of celebrities and politicians, indicating insufficient authentication and input validation controls. Affected governments should conduct comprehensive security reviews, enforce multi-factor authentication, and apply timely patches to mitigate future exploitation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+    "publishedAt": "2026-12-11T16:28:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "six-nations-passport-systems-breached-exposing-cel",
+      "article-9c4b0410",
+      "9c4b0410",
+      "six-nations-passport-systems-breached-exposing-cel-1eb987",
+      "six-nations-passport-systems-breached-exposing-celebrity-dat"
+    ]
+  },
+  {
+    "slug": "wiz-blocks-active-nemesiis-cve-2026-142748-exploit-1eacc16e",
+    "title": "Wiz Blocks Active NemesIIS CVE-2026-142748 Exploitation",
+    "summary": "The NemesIIS vulnerability (CVE-2026-142748) allows attackers to execute arbitrary code on Microsoft IIS servers via malformed HTTP requests. Wiz Runtime Sensor detects and blocks exploitation attempts in real time, preventing service disruption while administrators apply patches. Security teams should enable the sensor, monitor alerts, and schedule timely IIS updates to eliminate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
+    "publishedAt": "2026-12-11T16:13:38.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-blocks-active-nemesiis-cve-2026-142748-exploit",
+      "article-1eacc16e",
+      "1eacc16e",
+      "wiz-blocks-active-nemesiis-cve-2026-142748-exploit-24e45f",
+      "wiz-blocks-active-nemesiis-cve-2026-142748-exploitation"
+    ]
+  },
+  {
     "slug": "phantompulse-rat-adds-in-process-powershell-and-en-1f9afbba",
     "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
     "summary": "PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the server address is harder to recover, and a sender check blocks a redirection technique that worked against the earlier version.",
@@ -30,6 +167,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "nestl-data-breach-hackers-access-employee-and-cons-06aaf7c1",
+    "title": "Nestlé Data Breach: Hackers Access Employee and Consumer Records",
+    "summary": "Nestlé confirmed that two hacking groups accessed employee, consumer, and partner data, with one group demanding an $80 million ransom. The breach exposed sensitive personal information, including contact details and purchase histories, indicating insufficient data protection controls. Nestlé should conduct a full forensic investigation, notify affected individuals, and strengthen encryption and access controls to prevent recurrence.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+    "publishedAt": "2026-12-11T16:07:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nestl-data-breach-hackers-access-employee-and-cons",
+      "article-06aaf7c1",
+      "06aaf7c1",
+      "nestl-data-breach-hackers-access-employee-and-cons-42db3f",
+      "nestl-data-breach-hackers-access-employee-and-consumer-recor"
+    ]
+  },
+  {
     "slug": "cloudflare-accelerates-post-quantum-migration-ahea-1019ff08",
     "title": "Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline",
     "summary": "Weaknesses in P-256 CA keys will cause browsers to reject them from March 2027, forcing domain owners to migrate to quantum-safe algorithms. The flaw stems from insufficient quantum-resistance, exposing domains to certificate validation failures and potential downgrade attacks if unaddressed. Cloudflare has deployed interim post-quantum key rotations and offers customers guidance to transition to quantum-safe certificates before the browser deadline.",
@@ -46,6 +202,25 @@ export const news: NewsBrief[] = [
       "1019ff08",
       "cloudflare-accelerates-post-quantum-migration-ahea-79fa34",
       "cloudflare-accelerates-post-quantum-migration-ahead-of-2027-"
+    ]
+  },
+  {
+    "slug": "paragon-spyware-targets-thai-opposition-leader-s-i-ade5333a",
+    "title": "Paragon Spyware Targets Thai Opposition Leader's iPhone",
+    "summary": "Paragon commercial spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 prime ministerial campaign. The surveillance tool maintained persistent operation by executing specific functions even after device reboots and iOS software updates. Mobile security administrators must investigate persistent spyware vectors and enforce strict device isolation protocols for high-risk users.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/powerful-spyware/",
+    "publishedAt": "2026-12-11T15:42:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "paragon-spyware-targets-thai-opposition-leader-s-i",
+      "article-ade5333a",
+      "ade5333a",
+      "paragon-spyware-targets-thai-opposition-leader-s-i-1783e5",
+      "paragon-spyware-targets-thai-opposition-leader-s-iphone"
     ]
   },
   {
@@ -9539,174 +9714,6 @@ export const news: NewsBrief[] = [
       "06e96f3f",
       "iis2bleed-turns-windows-memory-leak-into-unauthent-24c067",
       "iis2bleed-turns-windows-memory-leak-into-unauthenticated-rce"
-    ]
-  },
-  {
-    "slug": "rawtrail-monitors-claude-code-activity-on-macos-71362a75",
-    "title": "RawTrail Monitors Claude Code Activity on macOS",
-    "summary": "RawTrail is a macOS tool that records processes, file changes, and network connections initiated by the Claude Code coding agent. It correlates activity to the Claude session, alerting when the session accesses an SSH key or cloud credential via an external program, and can block such reads in protect mode. Deploy RawTrail to monitor workflows and prevent accidental credential exposure.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
-    "publishedAt": "2026-12-09T07:00:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rawtrail-monitors-claude-code-activity-on-macos",
-      "article-71362a75",
-      "71362a75",
-      "rawtrail-monitors-claude-code-activity-on-macos-42cc9f"
-    ]
-  },
-  {
-    "slug": "fortinet-fixes-critical-rce-vulnerability-in-clust-0ce23571",
-    "title": "Fortinet Fixes Critical RCE Vulnerability in Clusterd Service",
-    "summary": "Fortinet reported a critical security flaw within the clusterd component of FortiManager, FortiAnalyzer, and their respective cloud services. Traced to path traversal weakness CWE-22 with a CVSSv3 score of 9.8, the flaw enables unauthenticated attackers to execute arbitrary commands using crafted packets. Administrators should review the updated security advisory and apply vendor patches to prevent remote systems compromise.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-fixes-critical-rce-vulnerability-in-clust",
-      "article-0ce23571",
-      "0ce23571",
-      "fortinet-fixes-critical-rce-vulnerability-in-clust-3bcda5",
-      "fortinet-fixes-critical-rce-vulnerability-in-clusterd-servic"
-    ]
-  },
-  {
-    "slug": "fortisiem-stored-xss-vulnerability-in-admin-interf-879c3404",
-    "title": "FortiSIEM Stored XSS Vulnerability in Admin Interface",
-    "summary": "FortiSIEM’s admin interface has a stored XSS flaw that fails to neutralize script tags, letting privileged attackers inject code via crafted HTTP or HTTPS requests. Rated CVSSv3 4.2, the flaw can enable cookie theft or interface defacement, potentially compromising administrative control. Fortinet released a patch; administrators should update FortiSIEM to the latest firmware to remove the XSS vector.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortisiem-stored-xss-vulnerability-in-admin-interf",
-      "article-879c3404",
-      "879c3404",
-      "fortisiem-stored-xss-vulnerability-in-admin-interf-3bcda5",
-      "fortisiem-stored-xss-vulnerability-in-admin-interface"
-    ]
-  },
-  {
-    "slug": "gui-path-traversal-lets-unauthenticated-attacker-b-926b7613",
-    "title": "GUI Path Traversal Lets Unauthenticated Attacker Bypass Auth",
-    "summary": "A path confusion flaw in the Fortinet FortiGuard GUI, scored CVSS 9.8, permits a remote unauthenticated attacker to bypass authentication and execute requests with administrative privileges. The vulnerability arises from improper pathname limitation to a restricted directory, enabling path traversal that escalates privileges without credential verification. Fortinet issued a patch; admins must update firmware immediately and enforce strict path validation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gui-path-traversal-lets-unauthenticated-attacker-b",
-      "article-926b7613",
-      "926b7613",
-      "gui-path-traversal-lets-unauthenticated-attacker-b-3bcda5",
-      "gui-path-traversal-lets-unauthenticated-attacker-bypass-auth"
-    ]
-  },
-  {
-    "slug": "fortinet-fixes-unauthenticated-dos-flaw-across-mul-efd1d0e9",
-    "title": "Fortinet Fixes Unauthenticated DoS Flaw Across Multiple Products",
-    "summary": "Fortinet disclosed a resource exhaustion vulnerability affecting the web management interfaces of FortiMail, FortiVoice, FortiRecorder, and FortiNDR devices. Classified as CWE-1050 with a CVSSv3 score of 7.3, the flaw allows unauthenticated remote attackers to trigger denial-of-service conditions using crafted HTTP requests. Network administrators should update affected appliance software to the latest versions to mitigate potential resource depletion attacks.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-282",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-fixes-unauthenticated-dos-flaw-across-mul",
-      "article-efd1d0e9",
-      "efd1d0e9",
-      "fortinet-fixes-unauthenticated-dos-flaw-across-mul-3bcda5",
-      "fortinet-fixes-unauthenticated-dos-flaw-across-multiple-prod"
-    ]
-  },
-  {
-    "slug": "fortinet-discloses-critical-password-recovery-vuln-00e2ec8c",
-    "title": "Fortinet Discloses Critical Password Recovery Vulnerability",
-    "summary": "Fortinet reported a critical security flaw involving a weak password recovery mechanism affecting user account authentication systems. Classified under CWE-640 with a CVSSv3 score of 9.1, the vulnerability enables unauthenticated remote attackers to gain unauthorized access to user accounts. Security administrators should consult Fortinet FortiGuard PSIRT advisories to apply recommended firmware updates and enforce updated access controls.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-discloses-critical-password-recovery-vuln",
-      "article-00e2ec8c",
-      "00e2ec8c",
-      "fortinet-discloses-critical-password-recovery-vuln-3bcda5",
-      "fortinet-discloses-critical-password-recovery-vulnerability"
-    ]
-  },
-  {
-    "slug": "fortisiem-api-access-control-flaws-expose-data-5862c90b",
-    "title": "FortiSIEM API Access Control Flaws Expose Data",
-    "summary": "FortiSIEM API endpoints contain multiple improper access control flaws that could let attackers retrieve confidential data. The vulnerabilities, rated CVSSv3 7.5 and identified as CWE-284, enable crafted requests to bypass authorization checks, potentially exposing sensitive information; no active exploitation reported. Fortinet has released a patch; security teams should apply the update immediately and verify that API authentication controls are enforced.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortisiem-api-access-control-flaws-expose-data",
-      "article-5862c90b",
-      "5862c90b",
-      "fortisiem-api-access-control-flaws-expose-data-3bcda5"
-    ]
-  },
-  {
-    "slug": "fortios-capwap-daemon-crash-vulnerability-0f4f2c68",
-    "title": "FortiOS CAPWAP Daemon Crash Vulnerability",
-    "summary": "FortiOS contains an out-of-bounds write flaw in the CAPWAP daemon that could be triggered by unauthenticated UDP packets. The CVSSv3 5.0 CWE-787 vulnerability allows memory corruption, potentially causing a crash but not remote code execution; no evidence of exploitation in the wild. Fortinet has issued a patch; administrators should update FortiOS firmware and monitor CAPWAP traffic for anomalous packets.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortios-capwap-daemon-crash-vulnerability",
-      "article-0f4f2c68",
-      "0f4f2c68",
-      "fortios-capwap-daemon-crash-vulnerability-3bcda5"
-    ]
-  },
-  {
-    "slug": "session-hijacking-via-global-scope-override-in-ssl-4e19692a",
-    "title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
-    "summary": "CVSSv3 Score: 4.9 Improperly Implemented Security Check for Standard vulnerability [CWE-358] in FortiOS Web-Mode SSLVPN may allow a remote unauthenticated attacker to hijack a user session via a Global Scope Override in the SSL VPN Portal JavaScript.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "session-hijacking-via-global-scope-override-in-ssl",
-      "article-4e19692a",
-      "4e19692a",
-      "session-hijacking-via-global-scope-override-in-ssl-3bcda5",
-      "session-hijacking-via-global-scope-override-in-sslvpn-portal"
     ]
   }
 ];
