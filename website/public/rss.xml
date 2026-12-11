@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:11:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:44:40 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>US Cyber Command Breached by Unknown Attackers</title>
+      <link>https://secubuzz.com/news/us-cyber-command-breached-by-unknown-attackers-2cfb8d77</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/us-cyber-command-breached-by-unknown-attackers-2cfb8d77</guid>
+      <description><![CDATA[Unknown attackers breached US Cyber Command, the U.S. military's cyberspace operations hub, targeting Pentagon networks. The intrusion exploited an undisclosed vulnerability in USCYBERCOM's perimeter defenses, allowing unauthorized access to classified command and control systems; no evidence of data exfiltration yet. USCYBERCOM has initiated containment procedures, applied security hardening patches, and is coordinating with DoD cyber units to investigate the breach.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:04:46 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>AI Cyberattacks Reduce Cost, Shift Security Spending</title>
+      <link>https://secubuzz.com/news/ai-cyberattacks-reduce-cost-shift-security-spendin-685dec85</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-cyberattacks-reduce-cost-shift-security-spendin-685dec85</guid>
+      <description><![CDATA[The interview explains how AI tools lower cyberattack costs and speed, raising threat frequency. Automation enables attackers to generate malware, harvest credentials, and launch phishing campaigns with minimal expertise. Defenders should focus on behavioral detection, rank vulnerabilities by exploitability, reduce standing privileges, and align board risk discussions and prioritize security spending adjustments.]]></description>
+      <pubDate>Fri, 11 Dec 2026 06:30:39 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AI Agents Trigger 81% Incident Rate, Demand Kill Switch</title>
       <link>https://secubuzz.com/news/ai-agents-trigger-81-incident-rate-demand-kill-swi-6954fd5f</link>
@@ -132,6 +150,15 @@
       <pubDate>Fri, 11 Dec 2026 00:05:04 GMT</pubDate>
       <source url="https://isc.sans.edu/diary/rss/33604">SANS Internet Storm Center</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>NemesiIIS Malware Upload Detected on Honeypot</title>
+      <link>https://secubuzz.com/news/nemesiiis-malware-upload-detected-on-honeypot-c08faeec</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiiis-malware-upload-detected-on-honeypot-c08faeec</guid>
+      <description><![CDATA[Security researchers observed a NemesiIIS malware upload targeting Windows systems on a honeypot during the week of December 10. The payload leverages known exploitation techniques and references a Microsoft emergency patch, indicating a potential vulnerability in unpatched systems. Operators should apply the latest Microsoft patch, monitor for NemesiIIS indicators, and enforce strict network segmentation to contain the threat.]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:04:25 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33602">SANS Internet Storm Center</source>
+      <category>General</category>
     </item>
     <item>
       <title>Ransomware Server Exposes 238 FortiGate Compromises</title>
@@ -429,33 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 18:18:28 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html">The Hacker News</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>NVIDIA Zero-Click RCE, Linux Backdoor, Antivirus Driver Exploits</title>
-      <link>https://secubuzz.com/news/nvidia-zero-click-rce-linux-backdoor-antivirus-dri-c2ac1f32</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nvidia-zero-click-rce-linux-backdoor-antivirus-dri-c2ac1f32</guid>
-      <description><![CDATA[ThreatsDay highlighted a zero-click RCE in NVIDIA software, a resurfacing Linux backdoor, and an antivirus driver weaponized to deliver malware. These flaws enable privilege escalation and driver injection without user interaction, allowing attackers to run arbitrary code on vulnerable systems. Administrators should apply vendor patches, update drivers, and enforce signed-driver policies to mitigate the risks.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:07:02 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Vulnerability Management</title>
-      <link>https://secubuzz.com/news/vulnerability-management-74b55910</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vulnerability-management-74b55910</guid>
-      <description><![CDATA[What Is Vulnerability Management? Vulnerability management is the continuous process of finding, assessing, prioritizing, and fixing security weaknesses in an organization’s software, systems, and configurations. Security and IT teams use it to shrink the window attackers have to exploit known flaws.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:04:16 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/glossary/vulnerability-management/">Arctic Wolf</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Nassri Discusses AI-Driven Software Security</title>
-      <link>https://secubuzz.com/news/nassri-discusses-ai-driven-software-security-e0cc5aca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nassri-discusses-ai-driven-software-security-e0cc5aca</guid>
-      <description><![CDATA[Socket CTO Ahmad Nassri appears on The Changelog podcast to discuss AI-driven development practices. He highlights emerging threats to package registries and the evolving tactics of software supply chain attacks, emphasizing the need for rigorous verification. Listeners gain insights into defensive strategies for securing codebases in an AI-augmented development environment, including automated scanning and supply-chain monitoring.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:02:04 GMT</pubDate>
-      <source url="https://socket.dev/blog/changelog-ai-agents">Socket.dev</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

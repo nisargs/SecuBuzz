@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "us-cyber-command-breached-by-unknown-attackers-2cfb8d77",
+    "title": "US Cyber Command Breached by Unknown Attackers",
+    "summary": "Unknown attackers breached US Cyber Command, the U.S. military's cyberspace operations hub, targeting Pentagon networks. The intrusion exploited an undisclosed vulnerability in USCYBERCOM's perimeter defenses, allowing unauthorized access to classified command and control systems; no evidence of data exfiltration yet. USCYBERCOM has initiated containment procedures, applied security hardening patches, and is coordinating with DoD cyber units to investigate the breach.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "publishedAt": "2026-12-11T07:04:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "us-cyber-command-breached-by-unknown-attackers",
+      "article-2cfb8d77",
+      "2cfb8d77",
+      "us-cyber-command-breached-by-unknown-attackers-4404b8"
+    ]
+  },
+  {
+    "slug": "ai-cyberattacks-reduce-cost-shift-security-spendin-685dec85",
+    "title": "AI Cyberattacks Reduce Cost, Shift Security Spending",
+    "summary": "The interview explains how AI tools lower cyberattack costs and speed, raising threat frequency. Automation enables attackers to generate malware, harvest credentials, and launch phishing campaigns with minimal expertise. Defenders should focus on behavioral detection, rank vulnerabilities by exploitability, reduce standing privileges, and align board risk discussions and prioritize security spending adjustments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
+    "publishedAt": "2026-12-11T06:30:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-cyberattacks-reduce-cost-shift-security-spendin",
+      "article-685dec85",
+      "685dec85",
+      "ai-cyberattacks-reduce-cost-shift-security-spendin-28117b",
+      "ai-cyberattacks-reduce-cost-shift-security-spending"
+    ]
+  },
+  {
     "slug": "ai-agents-trigger-81-incident-rate-demand-kill-swi-6954fd5f",
     "title": "AI Agents Trigger 81% Incident Rate, Demand Kill Switch",
     "summary": "AI agents that write code and move data in production systems triggered 81% of organizations to report incidents, per Harness’ 2026 report. The study notes 41% of firms run over 1,000 agents and 59% experienced multiple incidents, underscoring the risk of uncontrolled autonomous actions exposing customer data or disrupting financial systems before detection. Implementing a human-controlled kill switch is advised.",
@@ -282,6 +319,24 @@ export const news: NewsBrief[] = [
       "article-a1202c58",
       "a1202c58",
       "netgear-router-cve-2024-12847-monero-miner-exploit-57dd85"
+    ]
+  },
+  {
+    "slug": "nemesiiis-malware-upload-detected-on-honeypot-c08faeec",
+    "title": "NemesiIIS Malware Upload Detected on Honeypot",
+    "summary": "Security researchers observed a NemesiIIS malware upload targeting Windows systems on a honeypot during the week of December 10. The payload leverages known exploitation techniques and references a Microsoft emergency patch, indicating a potential vulnerability in unpatched systems. Operators should apply the latest Microsoft patch, monitor for NemesiIIS indicators, and enforce strict network segmentation to contain the threat.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33602",
+    "publishedAt": "2026-12-11T00:04:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiiis-malware-upload-detected-on-honeypot",
+      "article-c08faeec",
+      "c08faeec",
+      "nemesiiis-malware-upload-detected-on-honeypot-57dd84"
     ]
   },
   {
@@ -1327,6 +1382,47 @@ export const news: NewsBrief[] = [
       "article-44ffe16e",
       "44ffe16e",
       "rhsa-2026-112863-important-gdm-security-update-2eef8c"
+    ]
+  },
+  {
+    "slug": "microsoft-fixes-exchange-spoofing-vulnerability-5c7d00cf",
+    "title": "Microsoft Fixes Exchange Spoofing Vulnerability",
+    "summary": "Microsoft disclosed a spoofing vulnerability in Exchange Server, identified as CVE-2026-132573, that could allow attackers to forge authentication credentials. The flaw arises from improper validation of sender addresses during mailbox authentication, enabling credential spoofing without user interaction; no exploit reported. Microsoft recommends installing Exchange Subscription Edition Cumulative Update 1, which contains the fix, and reviewing the FAQ for deployment guidance.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132573"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-fixes-exchange-spoofing-vulnerability",
+      "article-5c7d00cf",
+      "5c7d00cf",
+      "microsoft-fixes-exchange-spoofing-vulnerability-1fcf9f"
+    ]
+  },
+  {
+    "slug": "microsoft-patch-addresses-exchange-privilege-escal-e92864be",
+    "title": "Microsoft Patch Addresses Exchange Privilege Escalation",
+    "summary": "Microsoft disclosed an elevation-of-privilege flaw in Exchange Server, CVE-2026-132576, that could let attackers gain higher privileges on the host. The vulnerability stems from insufficient access checks on privileged mailbox operations, allowing privilege escalation without authentication; no exploitation has been observed. Microsoft recommends applying Exchange Subscription Edition Cumulative Update 1, which contains the fix, and reviewing the FAQ for deployment guidance.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132576"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patch-addresses-exchange-privilege-escal",
+      "article-e92864be",
+      "e92864be",
+      "microsoft-patch-addresses-exchange-privilege-escal-1fcf9f",
+      "microsoft-patch-addresses-exchange-privilege-escalation"
     ]
   },
   {
@@ -2520,6 +2616,24 @@ export const news: NewsBrief[] = [
       "02b7723c",
       "lawfulrat-mac-malware-hijacks-accounts-redirects-c-182921",
       "lawfulrat-mac-malware-hijacks-accounts-redirects-crypto"
+    ]
+  },
+  {
+    "slug": "ai-attacks-disrupt-17-state-unemployment-systems-f4492b14",
+    "title": "AI Attacks Disrupt 17 State Unemployment Systems",
+    "summary": "AI-driven attacks disrupted unemployment systems in at least 17 U.S. states and shut down seven state portals. The incidents used advanced AI tools to identify and exploit web application weaknesses, causing denial-of-service outages but no data exfiltration. State agencies should review security controls, apply vendor patches, and monitor traffic for anomalous AI-generated requests to prevent future disruptions.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+    "publishedAt": "2026-12-10T12:29:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-attacks-disrupt-17-state-unemployment-systems",
+      "article-f4492b14",
+      "f4492b14",
+      "ai-attacks-disrupt-17-state-unemployment-systems-16fd19"
     ]
   },
   {
@@ -3950,6 +4064,24 @@ export const news: NewsBrief[] = [
       "8a05f94b",
       "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
       "adaptive-vendor-reviews-address-evolving-third-party-securit"
+    ]
+  },
+  {
+    "slug": "openclaw-reveals-limits-of-llm-self-security-e5b2d948",
+    "title": "OpenClaw Reveals Limits of LLM Self-Security",
+    "summary": "CrowdStrike’s OpenClaw research demonstrates that large language models cannot fully enforce security policies on their own. The study shows that LLMs can misinterpret policy constraints, generate unsafe code, and fail to detect malicious inputs, exposing gaps in automated defense mechanisms. Security teams should supplement LLM-based controls with human oversight, rigorous testing, and complementary rule-based systems to mitigate these limitations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "openclaw-reveals-limits-of-llm-self-security",
+      "article-e5b2d948",
+      "e5b2d948",
+      "openclaw-reveals-limits-of-llm-self-security-5805d8"
     ]
   },
   {
@@ -9645,139 +9777,6 @@ export const news: NewsBrief[] = [
       "32840a3b",
       "microsoft-issues-december-patch-tuesday-update-fix-5e0bb8",
       "microsoft-issues-december-patch-tuesday-update-fixing-1-300-"
-    ]
-  },
-  {
-    "slug": "llm-assisted-attackers-steal-auth-secrets-from-ape-2154ef33",
-    "title": "LLM-Assisted Attackers Steal Auth Secrets from Apereo CAS",
-    "summary": "An attacker employing a large-language-model-assisted framework compromised three organizations using the open-source Apereo Central Authentication Service (CAS) single sign-on solution. The breach involved exfiltration of authentication secrets, enabling unauthorized access to protected resources, and was facilitated by automated credential-guessing and phishing techniques. Security teams should enforce multi-factor authentication, rotate secrets, and monitor for anomalous credential usage to mitigate similar attacks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-    "publishedAt": "2026-12-08T22:26:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "llm-assisted-attackers-steal-auth-secrets-from-ape",
-      "article-2154ef33",
-      "2154ef33",
-      "llm-assisted-attackers-steal-auth-secrets-from-ape-59e985",
-      "llm-assisted-attackers-steal-auth-secrets-from-apereo-cas"
-    ]
-  },
-  {
-    "slug": "microsoft-patch-tuesday-december-2026-tue-dec-8th-7e482ab6",
-    "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
-    "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33588",
-    "publishedAt": "2026-12-08T22:19:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patch-tuesday-december-2026-tue-dec-8th",
-      "article-7e482ab6",
-      "7e482ab6",
-      "microsoft-patch-tuesday-december-2026-tue-dec-8th-57dd82"
-    ]
-  },
-  {
-    "slug": "usn-9751-1-gdcm-vulnerabilities-d942e99d",
-    "title": "USN-9751-1: GDCM vulnerabilities",
-    "summary": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9751-1",
-    "publishedAt": "2026-12-08T22:14:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9751-1-gdcm-vulnerabilities",
-      "article-d942e99d",
-      "d942e99d",
-      "usn-9751-1-gdcm-vulnerabilities-7e24cd"
-    ]
-  },
-  {
-    "slug": "microsoft-releases-december-2026-patch-tuesday-133-28f5d8f4",
-    "title": "Microsoft Releases December 2026 Patch Tuesday, 1330 Vulnerabilities",
-    "summary": "Microsoft released its December 2026 Patch Tuesday, addressing 1330 vulnerabilities across multiple products, including 108 rated critical. Two vulnerabilities were confirmed exploited in the wild, indicating active exploitation of at least one critical flaw. Microsoft has issued patches for all affected products; security teams should apply updates immediately to mitigate risk.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cisco Talos",
-    "sourceUrl": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-    "publishedAt": "2026-12-08T21:47:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-releases-december-2026-patch-tuesday-133",
-      "article-28f5d8f4",
-      "28f5d8f4",
-      "microsoft-releases-december-2026-patch-tuesday-133-4452ee",
-      "microsoft-releases-december-2026-patch-tuesday-1330-vulnerab"
-    ]
-  },
-  {
-    "slug": "mcp-servers-harbor-100-vulnerabilities-threatening-2651cc59",
-    "title": "MCP Servers Harbor 100+ Vulnerabilities Threatening AI Systems",
-    "summary": "Researchers discovered over 100 vulnerabilities in widely deployed MCP servers, exposing AI systems and corporate networks to manipulation. The flaws stem from insecure configuration handling and insufficient input validation, allowing attackers to inject malicious commands or alter model outputs. No vendor patch is currently available; organizations should disable unused MCP services, apply least-privilege controls, and monitor for anomalous AI behavior.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-    "publishedAt": "2026-12-08T21:38:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mcp-servers-harbor-100-vulnerabilities-threatening",
-      "article-2651cc59",
-      "2651cc59",
-      "mcp-servers-harbor-100-vulnerabilities-threatening-74bd10",
-      "mcp-servers-harbor-100-vulnerabilities-threatening-ai-system"
-    ]
-  },
-  {
-    "slug": "ubuntu-14-04-glib-vulnerabilities-allow-remote-cod-5df70d90",
-    "title": "Ubuntu 14.04 GLib Vulnerabilities Allow Remote Code Execution",
-    "summary": "Ubuntu 14.04 LTS is affected by multiple GLib flaws that mishandle large buffers and symlinks. These defects, identified as CVE-2021-27218 and CVE-2021-27219, enable remote attackers to crash applications or potentially execute code. Canonical recommends applying the latest security updates for Ubuntu 14.04, though the release is end-of-life, to mitigate risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9750-1",
-    "publishedAt": "2026-12-08T21:30:30.000Z",
-    "cves": [
-      "CVE-2021-27218",
-      "CVE-2021-27219"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-14-04-glib-vulnerabilities-allow-remote-cod",
-      "article-5df70d90",
-      "5df70d90",
-      "ubuntu-14-04-glib-vulnerabilities-allow-remote-cod-7e24d1",
-      "ubuntu-14-04-glib-vulnerabilities-allow-remote-code-executio"
-    ]
-  },
-  {
-    "slug": "uk-bans-under-16s-from-social-media-426346a4",
-    "title": "UK Bans Under-16s from Social Media",
-    "summary": "The UK government has introduced regulations that will prohibit users under 16 from accessing social media platforms, effective from May. The proposal follows months of work by the executive branch, which announced its drafting in June. Stakeholders should review the forthcoming legislation, adjust compliance programs, and ensure alignment with the new rules.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-    "publishedAt": "2026-12-08T21:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-bans-under-16s-from-social-media",
-      "article-426346a4",
-      "426346a4",
-      "uk-bans-under-16s-from-social-media-e8f8de"
     ]
   }
 ];
