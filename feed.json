@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://cybersecuritynews.com/phantompulse-rat/",
+    "sourceUrl": "https://cybersecuritynews.com/phantompulse-rat/",
+    "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
+    "headline": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
+    "summary": "PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the server address is harder to recover, and a sender check blocks a redirection technique that worked against the earlier version.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-11T16:08:55.000Z",
+    "ingestedAt": "2026-12-11T17:43:37.286Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://blog.cloudflare.com/pq-your-domain/",
     "sourceUrl": "https://blog.cloudflare.com/pq-your-domain/",
     "title": "Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline",
@@ -3370,6 +3387,26 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
+    "id": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "title": "Critical . Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "headline": "Critical . Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. The vulnerability, CVE-2026-142748, is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "ingestedAt": "2026-12-11T17:43:11.511Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
     "additionalSources": [],
     "isFallback": true
   },
@@ -8269,37 +8306,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
-    "title": "FortiSIEM OS Command Injection via SNMP Trap",
-    "headline": "FortiSIEM OS Command Injection via SNMP Trap",
-    "summary": "FortiSIEM contains an OS command injection flaw in SNMP trap handling, letting authenticated attackers run arbitrary code via crafted HTTP requests. Rated CVSS 8.2 and identified as CWE-78, the flaw permits code execution without privilege escalation, compromising the OS and enabling data exfiltration. Fortinet released a patch; apply it immediately or block unauthorized SNMP traffic to mitigate the risk.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Fortinet FortiGuard PSIRT",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "ingestedAt": "2026-12-10T04:43:26.272Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
-    "additionalSources": []
-  },
-  {
-    "id": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
-    "title": "FortiManager Denial-of-Service via Incorrect Comparison",
-    "headline": "FortiManager Denial-of-Service via Incorrect Comparison",
-    "summary": "An incorrect comparison flaw in FortiManager, FortiAnalyzer, and cloud variants permits unauthenticated attackers to trigger a denial-of-service via crafted HTTP requests. Rated CVSSv3 8.2, the flaw misclassifies request parameters, letting repeated requests exhaust server resources without authentication. Fortinet released a patch in version 7.2.1; apply it or block endpoints to mitigate the risk.",
-    "category": "VULNERABILITY",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "ingestedAt": "2026-12-10T03:36:32.014Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
-    "additionalSources": []
   }
 ]

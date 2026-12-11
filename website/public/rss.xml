@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:46:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:46:54 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications</title>
+      <link>https://secubuzz.com/news/phantompulse-rat-adds-in-process-powershell-and-en-1f9afbba</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/phantompulse-rat-adds-in-process-powershell-and-en-1f9afbba</guid>
+      <description><![CDATA[PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the server address is harder to recover, and a sender check blocks a redirection technique that worked against the earlier version.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:08:55 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/phantompulse-rat/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline</title>
       <link>https://secubuzz.com/news/cloudflare-accelerates-post-quantum-migration-ahea-1019ff08</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[The article reviews ten SOAR solutions designed for startup environments. It shows how SOAR tools consolidate alerts from EDRs, cloud consoles, and identity providers, cutting manual investigation time and reducing alert fatigue. Startups should evaluate these options, implement a chosen platform, and integrate it with existing controls to streamline incident response.]]></description>
       <pubDate>Fri, 11 Dec 2026 07:42:54 GMT</pubDate>
       <source url="https://cybersecuritynews.com/soar-tools-for-startups-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Small Businesses Adopt Low-Code SOAR Platforms</title>
-      <link>https://secubuzz.com/news/small-businesses-adopt-low-code-soar-platforms-12e5a178</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/small-businesses-adopt-low-code-soar-platforms-12e5a178</guid>
-      <description><![CDATA[The article outlines how small businesses are adopting low-code SOAR platforms to automate security operations. These platforms replace manual playbook creation, enabling lean teams to enrich alerts, quarantine assets, and orchestrate responses without dedicated engineers. The piece lists ten leading options for 2027, illustrating the growing accessibility of SOAR for smaller organizations.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:39:57 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/soar-tools-for-small-businesses-10-leading-options-in-2027/">Cyber Security News</source>
       <category>General</category>
     </item>
   </channel>
