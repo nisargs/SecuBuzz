@@ -9702,5 +9702,12 @@
   "https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/",
   "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
   "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-  "https://access.redhat.com/errata/RHSA-2026:113744"
+  "https://access.redhat.com/errata/RHSA-2026:113744",
+  "https://access.redhat.com/errata/RHSA-2026:113743",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
+  "https://access.redhat.com/errata/RHSA-2026:113741",
+  "https://access.redhat.com/errata/RHSA-2026:113740",
+  "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+  "https://access.redhat.com/errata/RHSA-2026:109527"
 ]

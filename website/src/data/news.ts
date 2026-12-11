@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5",
+    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+    "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+    "publishedAt": "2026-12-11T21:22:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-failed-to-test-cyber-tools-deployed-to-nearly",
+      "article-82123cd5",
+      "82123cd5",
+      "cisa-failed-to-test-cyber-tools-deployed-to-nearly-8ddec5",
+      "cisa-failed-to-test-cyber-tools-deployed-to-nearly-100-feder"
+    ]
+  },
+  {
     "slug": "pgadmin-4-vulnerabilities-prompt-update-advisory-b9187a4e",
     "title": "pgAdmin 4 Vulnerabilities Prompt Update Advisory",
     "summary": "Canadian Centre for Cyber Security disclosed vulnerabilities in pgAdmin 4 versions before 9.20, affecting PostgreSQL’s web administration interface. The bugs enable unauthenticated attackers to alter database settings and potentially run arbitrary code, though no public exploit is available. Users should review the advisory and install pgAdmin 4 v9.20 or later patches to close the security gap.",
@@ -450,6 +469,64 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-kernel-security-update-for-rhel-8-ec9988b8",
+    "title": "Red Hat Issues Kernel Security Update for RHEL 8",
+    "summary": "Red Hat released a kernel update for RHEL 8 addressing multiple security bugs and enhancements. The update carries an Important impact rating, with CVSS base scores linked to each CVE in the references, but no active exploitation is reported. Security teams should apply the kernel patch promptly, following Red Hat’s guidance, to mitigate the identified vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113743",
+    "publishedAt": "2026-12-11T16:00:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-security-update-for-rhel-8",
+      "article-ec9988b8",
+      "ec9988b8",
+      "red-hat-issues-kernel-security-update-for-rhel-8-2eeffd"
+    ]
+  },
+  {
+    "slug": "microsoft-publishes-azure-cli-rce-cve-2026-125590-35f3548e",
+    "title": "Microsoft Publishes Azure CLI RCE CVE-2026-125590",
+    "summary": "Microsoft announced a CVE-2026-125590 vulnerability affecting Azure CLI that could allow remote code execution. The advisory notes that the update table has been corrected and the change is informational, with no active exploitation reported. Users should apply the Azure CLI patch when available, following Microsoft’s guidance, to eliminate the potential RCE vector.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
+    "publishedAt": "2026-12-11T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-125590"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-publishes-azure-cli-rce-cve-2026-125590",
+      "article-35f3548e",
+      "35f3548e",
+      "microsoft-publishes-azure-cli-rce-cve-2026-125590-1fdc59"
+    ]
+  },
+  {
+    "slug": "microsoft-publishes-azure-cli-rce-cve-2026-126522-04afa252",
+    "title": "Microsoft Publishes Azure CLI RCE CVE-2026-126522",
+    "summary": "Microsoft disclosed a CVE-2026-126522 vulnerability in Azure CLI that could enable remote code execution. The advisory indicates the security updates table has been corrected, and the change is informational with no active exploitation reported. Apply the Azure CLI patch when released, following Microsoft’s instructions, to remove the RCE risk promptly.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
+    "publishedAt": "2026-12-11T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-126522"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-publishes-azure-cli-rce-cve-2026-126522",
+      "article-04afa252",
+      "04afa252",
+      "microsoft-publishes-azure-cli-rce-cve-2026-126522-1fdbe5"
+    ]
+  },
+  {
     "slug": "cloudflare-accelerates-post-quantum-migration-ahea-1019ff08",
     "title": "Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline",
     "summary": "Weaknesses in P-256 CA keys will cause browsers to reject them from March 2027, forcing domain owners to migrate to quantum-safe algorithms. The flaw stems from insufficient quantum-resistance, exposing domains to certificate validation failures and potential downgrade attacks if unaddressed. Cloudflare has deployed interim post-quantum key rotations and offers customers guidance to transition to quantum-safe certificates before the browser deadline.",
@@ -504,6 +581,61 @@ export const news: NewsBrief[] = [
       "ade5333a",
       "paragon-spyware-targets-thai-opposition-leader-s-i-1783e5",
       "paragon-spyware-targets-thai-opposition-leader-s-iphone"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-8-8-sap-e4c652b9",
+    "title": "Red Hat Issues Kernel Update for RHEL 8.8 SAP",
+    "summary": "Red Hat issued a kernel update for RHEL 8.8 targeting SAP Solutions and Telecommunications services. The update is rated Important, with CVSS base scores linked to each CVE in the references, but no active exploitation is reported. Security teams should apply the patch promptly, following Red Hat’s guidance, to mitigate the identified kernel vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113741",
+    "publishedAt": "2026-12-11T15:41:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-8-8-sap",
+      "article-e4c652b9",
+      "e4c652b9",
+      "red-hat-issues-kernel-update-for-rhel-8-8-sap-2eeffd"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113740-important-kernel-security-update-72e318cb",
+    "title": "RHSA-2026:113740: Important: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113740",
+    "publishedAt": "2026-12-11T15:37:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113740-important-kernel-security-update",
+      "article-72e318cb",
+      "72e318cb",
+      "rhsa-2026-113740-important-kernel-security-update-2eeffd"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1-5e00392a",
+    "title": "RHSA-2026:109527: Critical: AMQ Broker 7.13.7.OPR.1.GA Container Images release and security update",
+    "summary": "This is the multiarch release of the AMQ Broker 7.13.7 aligned Operator and associated container images on Red Hat Enterprise Linux for the OpenShift Container Platform. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109527",
+    "publishedAt": "2026-12-11T15:23:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1",
+      "article-5e00392a",
+      "5e00392a",
+      "rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1-2ee498",
+      "rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1-ga-contain"
     ]
   },
   {
@@ -9584,139 +9716,6 @@ export const news: NewsBrief[] = [
       "3b88ca4a",
       "windows-lock-screen-bypass-flaw-fixed-in-latest-up-1bee4d",
       "windows-lock-screen-bypass-flaw-fixed-in-latest-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111343-important-libimobiledevice-securi-985e54f9",
-    "title": "RHSA-2026:111343: Important: libimobiledevice security update",
-    "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111343",
-    "publishedAt": "2026-12-09T11:23:46.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111343-important-libimobiledevice-securi",
-      "article-985e54f9",
-      "985e54f9",
-      "rhsa-2026-111343-important-libimobiledevice-securi-2eef05",
-      "rhsa-2026-111343-important-libimobiledevice-security-update"
-    ]
-  },
-  {
-    "slug": "top-xdr-platforms-highlighted-for-indian-regulator-02927621",
-    "title": "Top XDR Platforms Highlighted for Indian Regulatory Compliance",
-    "summary": "Indian enterprises are rapidly deploying Extended Detection and Response solutions to mitigate rising cyber threats across digital operations. Compliance requirements under the DPDP Act and CERT-In mandates directing six-hour incident reporting drive the adoption of automated detection capabilities. Security teams are evaluating top XDR platforms to accelerate incident response workflows and fulfill local statutory data security obligations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-indian-businesses-in-2027/",
-    "publishedAt": "2026-12-09T11:15:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-xdr-platforms-highlighted-for-indian-regulator",
-      "article-02927621",
-      "02927621",
-      "top-xdr-platforms-highlighted-for-indian-regulator-2ea0b5",
-      "top-xdr-platforms-highlighted-for-indian-regulatory-complian"
-    ]
-  },
-  {
-    "slug": "analysis-compares-pricing-models-of-10-xdr-platfor-a8d98bb4",
-    "title": "Analysis Compares Pricing Models of 10 XDR Platforms",
-    "summary": "Security research evaluates the complex pricing structures and value propositions of 10 Extended Detection and Response (XDR) platforms. Vendor pricing models often obscure total costs through unlisted quotes, feature bundling, tiered modules, and data-retention surcharges that drive up data economics at enterprise scale.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-xdr-platforms-compared-on-pricing-value-2027/",
-    "publishedAt": "2026-12-09T11:13:13.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "analysis-compares-pricing-models-of-10-xdr-platfor",
-      "article-a8d98bb4",
-      "a8d98bb4",
-      "analysis-compares-pricing-models-of-10-xdr-platfor-766115",
-      "analysis-compares-pricing-models-of-10-xdr-platforms"
-    ]
-  },
-  {
-    "slug": "wordpress-plugin-feeds-poisoned-to-create-rogue-ad-a240a5a9",
-    "title": "WordPress Plugin Feeds Poisoned to Create Rogue Admins",
-    "summary": "A supply-chain attack poisoned notification feeds for eight WordPress plugins, injecting malicious JavaScript that creates hidden administrator accounts. Attackers avoided modifying plugin code on WordPress.org, instead compromising the remote feed delivery to inject the payload without user interaction. Security teams should verify plugin notification URLs, block malicious feeds, and audit administrator accounts for unauthorized additions.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-    "publishedAt": "2026-12-09T11:07:42.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wordpress-plugin-feeds-poisoned-to-create-rogue-ad",
-      "article-a240a5a9",
-      "a240a5a9",
-      "wordpress-plugin-feeds-poisoned-to-create-rogue-ad-1b2a72",
-      "wordpress-plugin-feeds-poisoned-to-create-rogue-admins"
-    ]
-  },
-  {
-    "slug": "anthropic-enables-claude-agents-to-use-individual-e1c40b5d",
-    "title": "Anthropic Enables Claude Agents to Use Individual Credentials",
-    "summary": "Anthropic introduced Workload Authorization Grant (WAG), an OAuth-based mechanism that lets Claude agents request service access under their own identities, replacing shared API keys. The change resolves ambiguity where shared credentials obscure which agent performed a request, potentially granting excessive permissions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
-    "publishedAt": "2026-12-09T11:05:17.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-enables-claude-agents-to-use-individual",
-      "article-e1c40b5d",
-      "e1c40b5d",
-      "anthropic-enables-claude-agents-to-use-individual-4b61ae",
-      "anthropic-enables-claude-agents-to-use-individual-credential"
-    ]
-  },
-  {
-    "slug": "emperador-ransomware-disables-security-with-system-9ba8777e",
-    "title": "Emperador Ransomware Disables Security with SystemKiller",
-    "summary": "The Emperador ransomware group employs a Microsoft-signed custom tool called SystemKiller to disable security products from 30 vendors before encrypting victim files. SystemKiller leverages legitimate signed binaries to evade detection, terminating antivirus, endpoint protection, and security-information-event-management services. Security teams should block SystemKiller binaries, enforce application whitelisting, and monitor for process termination events to defend against this threat.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-    "publishedAt": "2026-12-09T11:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "emperador-ransomware-disables-security-with-system",
-      "article-9ba8777e",
-      "9ba8777e",
-      "emperador-ransomware-disables-security-with-system-528863",
-      "emperador-ransomware-disables-security-with-systemkiller"
-    ]
-  },
-  {
-    "slug": "munich-re-offline-after-cyberattacks-on-multiple-c-eff0beeb",
-    "title": "Munich Re Offline After Cyberattacks on Multiple Companies",
-    "summary": "Cyberattacks forced Munich Re Group to take its internet-facing systems offline worldwide, impacting several subsidiary companies. The attacks remain under investigation, with the insurer probing whether customer data was accessed or exfiltrated during the incidents. Munich Re has not confirmed a data breach yet but has advised affected clients to monitor accounts and report suspicious activity.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-    "publishedAt": "2026-12-09T10:54:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "munich-re-offline-after-cyberattacks-on-multiple-c",
-      "article-eff0beeb",
-      "eff0beeb",
-      "munich-re-offline-after-cyberattacks-on-multiple-c-295334",
-      "munich-re-offline-after-cyberattacks-on-multiple-companies"
     ]
   }
 ];

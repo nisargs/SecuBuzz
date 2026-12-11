@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:46:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:45:42 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says</title>
+      <link>https://secubuzz.com/news/cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5</guid>
+      <description><![CDATA[The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.]]></description>
+      <pubDate>Fri, 11 Dec 2026 21:22:00 GMT</pubDate>
+      <source url="https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies">The Record</source>
+      <category>General</category>
+    </item>
     <item>
       <title>pgAdmin 4 Vulnerabilities Prompt Update Advisory</title>
       <link>https://secubuzz.com/news/pgadmin-4-vulnerabilities-prompt-update-advisory-b9187a4e</link>
@@ -215,6 +224,33 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Red Hat Issues Kernel Security Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-8-ec9988b8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel-8-ec9988b8</guid>
+      <description><![CDATA[Red Hat released a kernel update for RHEL 8 addressing multiple security bugs and enhancements. The update carries an Important impact rating, with CVSS base scores linked to each CVE in the references, but no active exploitation is reported. Security teams should apply the kernel patch promptly, following Red Hat’s guidance, to mitigate the identified vulnerabilities.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:00:39 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113743">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Publishes Azure CLI RCE CVE-2026-125590</title>
+      <link>https://secubuzz.com/news/microsoft-publishes-azure-cli-rce-cve-2026-125590-35f3548e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-publishes-azure-cli-rce-cve-2026-125590-35f3548e</guid>
+      <description><![CDATA[Microsoft announced a CVE-2026-125590 vulnerability affecting Azure CLI that could allow remote code execution. The advisory notes that the update table has been corrected and the change is informational, with no active exploitation reported. Users should apply the Azure CLI patch when available, following Microsoft’s guidance, to eliminate the potential RCE vector.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Microsoft Publishes Azure CLI RCE CVE-2026-126522</title>
+      <link>https://secubuzz.com/news/microsoft-publishes-azure-cli-rce-cve-2026-126522-04afa252</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-publishes-azure-cli-rce-cve-2026-126522-04afa252</guid>
+      <description><![CDATA[Microsoft disclosed a CVE-2026-126522 vulnerability in Azure CLI that could enable remote code execution. The advisory indicates the security updates table has been corrected, and the change is informational with no active exploitation reported. Apply the Azure CLI patch when released, following Microsoft’s instructions, to remove the RCE risk promptly.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline</title>
       <link>https://secubuzz.com/news/cloudflare-accelerates-post-quantum-migration-ahea-1019ff08</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-accelerates-post-quantum-migration-ahea-1019ff08</guid>
@@ -240,6 +276,33 @@
       <pubDate>Fri, 11 Dec 2026 15:42:12 GMT</pubDate>
       <source url="https://cybersecuritynews.com/powerful-spyware/">Cyber Security News</source>
       <category>Nation State</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 8.8 SAP</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-8-sap-e4c652b9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-8-sap-e4c652b9</guid>
+      <description><![CDATA[Red Hat issued a kernel update for RHEL 8.8 targeting SAP Solutions and Telecommunications services. The update is rated Important, with CVSS base scores linked to each CVE in the references, but no active exploitation is reported. Security teams should apply the patch promptly, following Red Hat’s guidance, to mitigate the identified kernel vulnerabilities.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:41:03 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113741">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113740: Important: kernel security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113740-important-kernel-security-update-72e318cb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113740-important-kernel-security-update-72e318cb</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:37:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113740">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109527: Critical: AMQ Broker 7.13.7.OPR.1.GA Container Images release and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1-5e00392a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109527-critical-amq-broker-7-13-7-opr-1-5e00392a</guid>
+      <description><![CDATA[This is the multiarch release of the AMQ Broker 7.13.7 aligned Operator and associated container images on Red Hat Enterprise Linux for the OpenShift Container Platform. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:23:04 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109527">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Patches Kernel-RT Vulnerabilities in RHEL 8</title>
@@ -392,69 +455,6 @@
       <description><![CDATA[Tracebit discovered offensive AI agents targeting an AWS account were diverted by embedded video games offering a higher-privilege canary credential. The games-Tetris, Space Invaders, Frogger, Breakout, Pong, and NetHack-required agents to play or write bots, consuming time, money, and progress before credential acquisition. Deploying game-based canaries can throttle AI attacks, suggesting teams use diversionary tasks to delay exploitation.]]></description>
       <pubDate>Fri, 11 Dec 2026 13:10:05 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Cryptomus Rebrands as Enigmoss, Adopts Botnet Model</title>
-      <link>https://secubuzz.com/news/cryptomus-rebrands-as-enigmoss-adopts-botnet-model-d56b29f9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cryptomus-rebrands-as-enigmoss-adopts-botnet-model-d56b29f9</guid>
-      <description><![CDATA[The UK sanctioned exchange Cryptomus, which processed billions for Russian banks, has rebranded to Enigmoss and adopted a botnet-like infrastructure. The new architecture lets the platform swap storefronts and brand identities quickly when domains are seized, keeping operations alive. Security teams should monitor domain registrations and certificate logs for Enigmoss to detect and disrupt its evolving front-end infrastructure.]]></description>
-      <pubDate>Fri, 11 Dec 2026 13:07:34 GMT</pubDate>
-      <source url="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">Krebs on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks</title>
-      <link>https://secubuzz.com/news/pgadmin-4-discloses-14-security-flaws-including-cr-0fd04dfe</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pgadmin-4-discloses-14-security-flaws-including-cr-0fd04dfe</guid>
-      <description><![CDATA[The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let attackers run operating system commands.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:49:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/pgadmin-4/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Citrix NetScaler Console Vulnerabilities Enable Remote Code Execution</title>
-      <link>https://secubuzz.com/news/citrix-netscaler-console-vulnerabilities-enable-re-8bc9afe8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citrix-netscaler-console-vulnerabilities-enable-re-8bc9afe8</guid>
-      <description><![CDATA[Citrix disclosed two critical vulnerabilities in NetScaler Console and its Console Agent that enable remote code execution and potential root access. CVE-2026-141122 and CVE-2026-141123 carry a CVSS 9.4 score and affect Console 14.1 builds before 14.1-74.36, exposing attackers to full system compromise. Citrix issued a patch in its Dec. 10 bulletin; admins should upgrade to 14.1-74.36 or later immediately.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:42:06 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>AI Agent Exposes Price Manipulation Flaw in Retail Checkout</title>
-      <link>https://secubuzz.com/news/ai-agent-exposes-price-manipulation-flaw-in-retail-fa416694</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-exposes-price-manipulation-flaw-in-retail-fa416694</guid>
-      <description><![CDATA[Pentera’s AI testing agent discovered that a retail checkout accepted a customer-supplied price of 1 cent, bypassing the displayed $599.99. The flaw stems from insufficient input validation and lack of server-side price enforcement, enabling unauthorized price manipulation and potential revenue loss. Developers should implement strict server-side price checks, sanitize user inputs, and enforce business logic to prevent such exploitation.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:40:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Grafana Labs Debuts AI Models for Infrastructure Observability</title>
-      <link>https://secubuzz.com/news/grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038</guid>
-      <description><![CDATA[Grafana Labs released two specialized AI models, Grafana O11y-1 Flash and Grafana Gavel-1, targeting infrastructure incident investigation and agent monitoring. Grafana O11y-1 Flash constructs telemetry dashboards and queries, while Grafana Gavel-1 evaluates AI agent conversations to detect silent workflow failures. According to Grafana Labs, these open-weight decision models help operations teams audit autonomous software agents within private infrastructure.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:38:00 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chrome Dev 161 Released for Android</title>
-      <link>https://secubuzz.com/news/chrome-dev-161-released-for-android-685182f6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-161-released-for-android-685182f6</guid>
-      <description><![CDATA[Chrome Dev 161 for Android has been released, adding new features and bug fixes. The update includes performance improvements, security patches, updates to the Chromium engine, and new debugging tools. Users can download the build from Google Play and report issues via the Chrome Release Team bug tracker for enterprise users.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:28:32 GMT</pubDate>
-      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01544846799.html">Google Chrome Releases</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Sembi Launches ASPM Credential Scanner</title>
-      <link>https://secubuzz.com/news/sembi-launches-aspm-credential-scanner-d62fb821</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/sembi-launches-aspm-credential-scanner-d62fb821</guid>
-      <description><![CDATA[Sembi announced ASPM, a platform that scans code and config files for exposed credentials. The tool extends Kiuwan's SAST and SCA by adding secrets scanning, enabling teams to detect hard-coded credentials that may be discovered only during audits. Developers can integrate ASPM into CI pipelines to prioritize remediation of exposed secrets and reduce credential leakage risk.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:22:50 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/">Help Net Security</source>
       <category>General</category>
     </item>
   </channel>
