@@ -5,8 +5,62 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:45:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:45:56 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>$10 million+ losses more common at firms hit by both AI agent and identity incidents</title>
+      <link>https://secubuzz.com/news/10-million-losses-more-common-at-firms-hit-by-bot-42d2cc29</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/10-million-losses-more-common-at-firms-hit-by-bot-42d2cc29</guid>
+      <description><![CDATA[Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks.]]></description>
+      <pubDate>Fri, 11 Dec 2026 05:30:59 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Patches Actively Exploited IIS RCE Flaw</title>
+      <link>https://secubuzz.com/news/microsoft-patches-actively-exploited-iis-rce-flaw-d57bd702</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patches-actively-exploited-iis-rce-flaw-d57bd702</guid>
+      <description><![CDATA[Microsoft released an emergency patch for a critical IIS RCE flaw that has been actively exploited in the wild. The flaw, CVE-2026-105519 with CVSS 8.1, arises from improper path equivalence resolution in ASP.NET Forms, enabling unauthenticated attackers to execute arbitrary code. Microsoft issued an out-of-band update; administrators should apply the patch immediately and verify ASP.NET Forms settings to mitigate exploitation.]]></description>
+      <pubDate>Fri, 11 Dec 2026 05:03:54 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Phishing Emails Claiming Miracle Cures Target Employees</title>
+      <link>https://secubuzz.com/news/phishing-emails-claiming-miracle-cures-target-empl-81b1db18</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/phishing-emails-claiming-miracle-cures-target-empl-81b1db18</guid>
+      <description><![CDATA[Employees reported a 33% rise in emails masquerading as CNN and CBS News, claiming miracle cures. The phishing vectors bypassed filters, exploiting social engineering to lure users into clicking malicious links or attachments, potentially exposing credentials or malware. Security teams should enforce stricter filtering, conduct targeted phishing simulations, and reinforce user training to recognize spoofed news outlets.]]></description>
+      <pubDate>Fri, 11 Dec 2026 05:00:31 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/hoxhunt-recruitment-phishing-scams-report/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Insignary Launches Clarity RX to Expose Running Vulnerable Software</title>
+      <link>https://secubuzz.com/news/insignary-launches-clarity-rx-to-expose-running-vu-9dcdd7a5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/insignary-launches-clarity-rx-to-expose-running-vu-9dcdd7a5</guid>
+      <description><![CDATA[Insignary announced Clarity RX (Runtime eXposure), a new module for its Insignary Clarity binary software composition analysis platform. The module identifies which vulnerable components are actively in use and potentially reachable from the internet, enabling teams to prioritize remediation by highest risk. Security teams can use Clarity RX to focus remediation on exposed vulnerable software running in environments.]]></description>
+      <pubDate>Fri, 11 Dec 2026 03:39:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>orjson Library Exposes Unpatched Code Execution Flaws</title>
+      <link>https://secubuzz.com/news/orjson-library-exposes-unpatched-code-execution-fl-b687043a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/orjson-library-exposes-unpatched-code-execution-fl-b687043a</guid>
+      <description><![CDATA[Security researchers Trail of Bits and OpenAI disclosed critical vulnerabilities in the orjson Python library, used by 8 million daily downloads. The flaws enable arbitrary code execution or access-control bypass in Python apps, with both teams demonstrating successful exploitation in tests. Developers should replace orjson with a patched version or apply vendor patches once released, as no fix is available.]]></description>
+      <pubDate>Fri, 11 Dec 2026 03:20:19 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/python-json-library-orjson-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CISA Adds Six Exploited Flaws to Catalog</title>
+      <link>https://secubuzz.com/news/cisa-adds-six-exploited-flaws-to-catalog-de110690</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cisa-adds-six-exploited-flaws-to-catalog-de110690</guid>
+      <description><![CDATA[CISA added six exploited flaws to its Exploited Vulnerabilities Catalog, covering Microsoft .NET Framework, Cisco Secure Email Gateway, two F5 products, the Linux kernel, and Meta’s WhatsApp for Android. The catalog cites active exploitation, with attackers using zero-day flaws to gain unauthorized access or deploy ransomware. Security teams should review the catalog, apply patches, and enforce MFA to mitigate risk.]]></description>
+      <pubDate>Fri, 11 Dec 2026 03:12:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Hikvision Exposes Four Remote Code Execution Flaws</title>
       <link>https://secubuzz.com/news/hikvision-exposes-four-remote-code-execution-flaws-5397c11d</link>
@@ -278,12 +332,39 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Unemployment Systems Targeted in 17-State Cyberattacks</title>
+      <link>https://secubuzz.com/news/unemployment-systems-targeted-in-17-state-cyberatt-205426a4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/unemployment-systems-targeted-in-17-state-cyberatt-205426a4</guid>
+      <description><![CDATA[Cyberattacks disrupted unemployment systems in at least 17 U.S. states, enabling fraudsters to file claims in deceased individuals' names. Attackers exploited system vulnerabilities to alter claimants’ bank details, redirecting payouts and compromising state financial integrity. State agencies must apply security patches, enforce multi-factor authentication, and monitor anomalous claim activity to mitigate further fraud.]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:17:17 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states">Malwarebytes Labs</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Cisco Announces Upcoming Firewall Security Advisories</title>
       <link>https://secubuzz.com/news/cisco-announces-upcoming-firewall-security-advisor-434fe41a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cisco-announces-upcoming-firewall-security-advisor-434fe41a</guid>
       <description><![CDATA[Cisco PSIRT will publish security advisories on December 16, 2026, detailing vulnerabilities in Secure Firewall ASA and FTD software. The advisories will include fixed software releases, and Cisco recommends customers upgrade to the indicated versions to remediate the disclosed issues. The security impact rating for the upcoming advisories is informational, indicating no immediate exploitation risk.]]></description>
       <pubDate>Thu, 10 Dec 2026 19:15:00 GMT</pubDate>
       <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+December+16%2C+2026%2C+Security+Advisories%26vs_k%3D1">Cisco PSIRT</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Holiday Cybersecurity Event Planning Tips</title>
+      <link>https://secubuzz.com/news/holiday-cybersecurity-event-planning-tips-383e0521</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/holiday-cybersecurity-event-planning-tips-383e0521</guid>
+      <description><![CDATA[During the holiday season, security professionals face increased threat activity and workforce fatigue. New attack vectors, such as supply-chain compromises and phishing spikes, can exploit complacency, leading to data breaches. Pierre recommends proactive threat hunting, reinforcing employee training, scheduling regular security briefings, and ensuring daily timely patching to maintain vigilance.]]></description>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 GMT</pubDate>
+      <source url="https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/">Cisco Talos</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Trump Nominee Promises to Tackle Escalating Cyber Threats</title>
+      <link>https://secubuzz.com/news/trump-nominee-promises-to-tackle-escalating-cyber-b3a08b71</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/trump-nominee-promises-to-tackle-escalating-cyber-b3a08b71</guid>
+      <description><![CDATA[Donald Trump nominated a cyber chief to lead the White House cyber office amid rising AI-enabled attacks. The nominee outlined plans to rebuild a depleted federal cyber workforce and counter sophisticated AI-driven threat actors and outline a comprehensive strategy. However, the nominee avoided addressing specific policy gaps or the 2020 election interference allegations.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:45:00 GMT</pubDate>
+      <source url="https://therecord.media/national-cyber-director-trump">The Record</source>
       <category>General</category>
     </item>
     <item>
@@ -375,87 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 17:43:51 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9756-2">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws</title>
-      <link>https://secubuzz.com/news/python-library-with-238-million-monthly-downloads-fcac994a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/python-library-with-238-million-monthly-downloads-fcac994a</guid>
-      <description><![CDATA[Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing.]]></description>
-      <pubDate>Thu, 10 Dec 2026 17:43:18 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat gdm Update Addresses Security Bugs</title>
-      <link>https://secubuzz.com/news/red-hat-gdm-update-addresses-security-bugs-770b03ad</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-gdm-update-addresses-security-bugs-770b03ad</guid>
-      <description><![CDATA[Red Hat released an Important gdm update for RHEL 9, addressing security bugs and adding enhancements. The advisory lists multiple CVEs with CVSS scores in the 7-8 range, indicating high-severity vulnerabilities that could allow local privilege escalation or denial of service. Administrators should apply the update immediately to patch the gdm component and mitigate the identified risks.]]></description>
-      <pubDate>Thu, 10 Dec 2026 17:29:12 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112866">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Threat hunting with Wazuh: Finding threats that evade detection</title>
-      <link>https://secubuzz.com/news/threat-hunting-with-wazuh-finding-threats-that-eva-16d53341</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/threat-hunting-with-wazuh-finding-threats-that-eva-16d53341</guid>
-      <description><![CDATA[Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques.]]></description>
-      <pubDate>Thu, 10 Dec 2026 17:28:06 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Satellite 6.19 Receives Important Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-satellite-6-19-receives-important-security-4f3a787e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-satellite-6-19-receives-important-security-4f3a787e</guid>
-      <description><![CDATA[Red Hat issued an Important security update for Satellite 6.19, addressing multiple vulnerabilities. The advisory references several CVEs with CVSS scores in the 7-8 range, potentially enabling local privilege escalation or denial of service within the Satellite management platform. System administrators should install the update promptly to secure the Satellite environment.]]></description>
-      <pubDate>Thu, 10 Dec 2026 16:48:32 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112937">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Satellite 6.17 Receives Important Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-satellite-6-17-receives-important-security-2c33574c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-satellite-6-17-receives-important-security-2c33574c</guid>
-      <description><![CDATA[Red Hat Satellite 6.17 has a new security update addressing multiple vulnerabilities that could affect management and provisioning functions. The update is rated Important by Red Hat Product Security; CVSS base scores for each flaw are listed in the CVE references. Administrators should apply the patch promptly to maintain secure satellite operations.]]></description>
-      <pubDate>Thu, 10 Dec 2026 16:47:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112933">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112936: Important: Satellite 6.18 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112936-important-satellite-6-18-security-2d2408dc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112936-important-satellite-6-18-security-2d2408dc</guid>
-      <description><![CDATA[A security update for Red Hat Satellite 6.18 is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE links in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 16:47:02 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112936">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:112931: Important: Satellite 6.16 EUS security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-112931-important-satellite-6-16-eus-secu-0017543a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112931-important-satellite-6-16-eus-secu-0017543a</guid>
-      <description><![CDATA[A security update for Red Hat Satellite 6.16 EUS is now available. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 16:46:11 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112931">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Arctic Wolf Portal Enhances Security Visibility</title>
-      <link>https://secubuzz.com/news/arctic-wolf-portal-enhances-security-visibility-d737e272</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-portal-enhances-security-visibility-d737e272</guid>
-      <description><![CDATA[Arctic Wolf Portal delivers visibility and self-service capabilities via Aurora Super Intelligence Platform for AI-era threats. The portal integrates AI-driven threat intelligence to track security health, correlate alerts, and enable automated response actions. Security teams can adopt the portal to streamline operations, reduce mean-time-to-respond, and improve overall resilience.]]></description>
-      <pubDate>Thu, 10 Dec 2026 16:36:16 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/technical-videos/how-the-unified-portal-delivers-visibility-and-functionality/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Emperador Ransomware Spreads to Sister Company</title>
-      <link>https://secubuzz.com/news/emperador-ransomware-spreads-to-sister-company-34d807b5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/emperador-ransomware-spreads-to-sister-company-34d807b5</guid>
-      <description><![CDATA[The Imperialis threat group leveraged credentials stolen from an initial intrusion to launch an Emperador ransomware attack against a sister company. The coordinated operation demonstrates credential reuse across corporate entities, potentially enabling lateral movement and data exfiltration before encryption. Security teams should enforce strict credential hygiene, monitor for lateral activity, and apply the Emperador ransomware mitigations released by vendors.]]></description>
-      <pubDate>Thu, 10 Dec 2026 16:33:02 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another">Dark Reading</source>
-      <category>Ransomware</category>
     </item>
   </channel>
 </rss>

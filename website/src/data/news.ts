@@ -11,6 +11,120 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "10-million-losses-more-common-at-firms-hit-by-bot-42d2cc29",
+    "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+    "summary": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
+    "publishedAt": "2026-12-11T05:30:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "10-million-losses-more-common-at-firms-hit-by-bot",
+      "article-42d2cc29",
+      "42d2cc29",
+      "10-million-losses-more-common-at-firms-hit-by-bot-165e0e",
+      "10-million-losses-more-common-at-firms-hit-by-both-ai-agent-"
+    ]
+  },
+  {
+    "slug": "microsoft-patches-actively-exploited-iis-rce-flaw-d57bd702",
+    "title": "Microsoft Patches Actively Exploited IIS RCE Flaw",
+    "summary": "Microsoft released an emergency patch for a critical IIS RCE flaw that has been actively exploited in the wild. The flaw, CVE-2026-105519 with CVSS 8.1, arises from improper path equivalence resolution in ASP.NET Forms, enabling unauthenticated attackers to execute arbitrary code. Microsoft issued an out-of-band update; administrators should apply the patch immediately and verify ASP.NET Forms settings to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "publishedAt": "2026-12-11T05:03:54.000Z",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-patches-actively-exploited-iis-rce-flaw",
+      "article-d57bd702",
+      "d57bd702",
+      "microsoft-patches-actively-exploited-iis-rce-flaw-b274cf"
+    ]
+  },
+  {
+    "slug": "phishing-emails-claiming-miracle-cures-target-empl-81b1db18",
+    "title": "Phishing Emails Claiming Miracle Cures Target Employees",
+    "summary": "Employees reported a 33% rise in emails masquerading as CNN and CBS News, claiming miracle cures. The phishing vectors bypassed filters, exploiting social engineering to lure users into clicking malicious links or attachments, potentially exposing credentials or malware. Security teams should enforce stricter filtering, conduct targeted phishing simulations, and reinforce user training to recognize spoofed news outlets.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/hoxhunt-recruitment-phishing-scams-report/",
+    "publishedAt": "2026-12-11T05:00:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishing-emails-claiming-miracle-cures-target-empl",
+      "article-81b1db18",
+      "81b1db18",
+      "phishing-emails-claiming-miracle-cures-target-empl-688f28",
+      "phishing-emails-claiming-miracle-cures-target-employees"
+    ]
+  },
+  {
+    "slug": "insignary-launches-clarity-rx-to-expose-running-vu-9dcdd7a5",
+    "title": "Insignary Launches Clarity RX to Expose Running Vulnerable Software",
+    "summary": "Insignary announced Clarity RX (Runtime eXposure), a new module for its Insignary Clarity binary software composition analysis platform. The module identifies which vulnerable components are actively in use and potentially reachable from the internet, enabling teams to prioritize remediation by highest risk. Security teams can use Clarity RX to focus remediation on exposed vulnerable software running in environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/",
+    "publishedAt": "2026-12-11T03:39:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "insignary-launches-clarity-rx-to-expose-running-vu",
+      "article-9dcdd7a5",
+      "9dcdd7a5",
+      "insignary-launches-clarity-rx-to-expose-running-vu-2b69c8",
+      "insignary-launches-clarity-rx-to-expose-running-vulnerable-s"
+    ]
+  },
+  {
+    "slug": "orjson-library-exposes-unpatched-code-execution-fl-b687043a",
+    "title": "orjson Library Exposes Unpatched Code Execution Flaws",
+    "summary": "Security researchers Trail of Bits and OpenAI disclosed critical vulnerabilities in the orjson Python library, used by 8 million daily downloads. The flaws enable arbitrary code execution or access-control bypass in Python apps, with both teams demonstrating successful exploitation in tests. Developers should replace orjson with a patched version or apply vendor patches once released, as no fix is available.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/python-json-library-orjson-flaws/",
+    "publishedAt": "2026-12-11T03:20:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "orjson-library-exposes-unpatched-code-execution-fl",
+      "article-b687043a",
+      "b687043a",
+      "orjson-library-exposes-unpatched-code-execution-fl-11b594",
+      "orjson-library-exposes-unpatched-code-execution-flaws"
+    ]
+  },
+  {
+    "slug": "cisa-adds-six-exploited-flaws-to-catalog-de110690",
+    "title": "CISA Adds Six Exploited Flaws to Catalog",
+    "summary": "CISA added six exploited flaws to its Exploited Vulnerabilities Catalog, covering Microsoft .NET Framework, Cisco Secure Email Gateway, two F5 products, the Linux kernel, and Meta’s WhatsApp for Android. The catalog cites active exploitation, with attackers using zero-day flaws to gain unauthorized access or deploy ransomware. Security teams should review the catalog, apply patches, and enforce MFA to mitigate risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/",
+    "publishedAt": "2026-12-11T03:12:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-six-exploited-flaws-to-catalog",
+      "article-de110690",
+      "de110690",
+      "cisa-adds-six-exploited-flaws-to-catalog-61d7cc"
+    ]
+  },
+  {
     "slug": "hikvision-exposes-four-remote-code-execution-flaws-5397c11d",
     "title": "Hikvision Exposes Four Remote Code Execution Flaws",
     "summary": "Hikvision disclosed four vulnerabilities in HikCentral Professional that allow attackers to gain administrator privileges, execute commands remotely, or obtain SYSTEM rights on a server. Three flaws carry critical severity scores, and two can be exploited over the network without authentication, enabling remote code execution. Hikvision issued advisory HSRC-202612-01 and urges customers to apply the latest firmware patch.",
@@ -605,6 +719,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "unemployment-systems-targeted-in-17-state-cyberatt-205426a4",
+    "title": "Unemployment Systems Targeted in 17-State Cyberattacks",
+    "summary": "Cyberattacks disrupted unemployment systems in at least 17 U.S. states, enabling fraudsters to file claims in deceased individuals' names. Attackers exploited system vulnerabilities to alter claimants’ bank details, redirecting payouts and compromising state financial integrity. State agencies must apply security patches, enforce multi-factor authentication, and monitor anomalous claim activity to mitigate further fraud.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+    "publishedAt": "2026-12-10T19:17:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "unemployment-systems-targeted-in-17-state-cyberatt",
+      "article-205426a4",
+      "205426a4",
+      "unemployment-systems-targeted-in-17-state-cyberatt-7ee1bb",
+      "unemployment-systems-targeted-in-17-state-cyberattacks"
+    ]
+  },
+  {
     "slug": "cisco-announces-upcoming-firewall-security-advisor-434fe41a",
     "title": "Cisco Announces Upcoming Firewall Security Advisories",
     "summary": "Cisco PSIRT will publish security advisories on December 16, 2026, detailing vulnerabilities in Secure Firewall ASA and FTD software. The advisories will include fixed software releases, and Cisco recommends customers upgrade to the indicated versions to remediate the disclosed issues. The security impact rating for the upcoming advisories is informational, indicating no immediate exploitation risk.",
@@ -621,6 +754,43 @@ export const news: NewsBrief[] = [
       "434fe41a",
       "cisco-announces-upcoming-firewall-security-advisor-64bd8b",
       "cisco-announces-upcoming-firewall-security-advisories"
+    ]
+  },
+  {
+    "slug": "holiday-cybersecurity-event-planning-tips-383e0521",
+    "title": "Holiday Cybersecurity Event Planning Tips",
+    "summary": "During the holiday season, security professionals face increased threat activity and workforce fatigue. New attack vectors, such as supply-chain compromises and phishing spikes, can exploit complacency, leading to data breaches. Pierre recommends proactive threat hunting, reinforcing employee training, scheduling regular security briefings, and ensuring daily timely patching to maintain vigilance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cisco Talos",
+    "sourceUrl": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+    "publishedAt": "2026-12-10T19:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "holiday-cybersecurity-event-planning-tips",
+      "article-383e0521",
+      "383e0521",
+      "holiday-cybersecurity-event-planning-tips-7de0eb"
+    ]
+  },
+  {
+    "slug": "trump-nominee-promises-to-tackle-escalating-cyber-b3a08b71",
+    "title": "Trump Nominee Promises to Tackle Escalating Cyber Threats",
+    "summary": "Donald Trump nominated a cyber chief to lead the White House cyber office amid rising AI-enabled attacks. The nominee outlined plans to rebuild a depleted federal cyber workforce and counter sophisticated AI-driven threat actors and outline a comprehensive strategy. However, the nominee avoided addressing specific policy gaps or the 2020 election interference allegations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/national-cyber-director-trump",
+    "publishedAt": "2026-12-10T18:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trump-nominee-promises-to-tackle-escalating-cyber",
+      "article-b3a08b71",
+      "b3a08b71",
+      "trump-nominee-promises-to-tackle-escalating-cyber-7e152e",
+      "trump-nominee-promises-to-tackle-escalating-cyber-threats"
     ]
   },
   {
@@ -9617,281 +9787,6 @@ export const news: NewsBrief[] = [
       "5aa0881e",
       "rhsa-2026-110597-important-maven-3-9-security-upda-2eee99",
       "rhsa-2026-110597-important-maven-3-9-security-update"
-    ]
-  },
-  {
-    "slug": "edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab-076d583e",
-    "title": "EDK II Heap Overflows Expose TPM 2.0 Boot Vulnerabilities",
-    "summary": "EDK II fails to validate GPT partition tables during measured boot with TPM 2.0, creating heap-based buffer overflows that could allow denial of service or code execution. The same flaw miscalculates measurement event sizes for certain PE images, enabling similar overflows and privilege escalation. Ubuntu 20.04 LTS users should install USN-6638-1, which patches CVE-2022-36763 and CVE-2022-36764, to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9738-1",
-    "publishedAt": "2026-12-08T20:37:23.000Z",
-    "cves": [
-      "CVE-2022-36763",
-      "CVE-2022-36764"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab",
-      "article-076d583e",
-      "076d583e",
-      "edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerab-7e259b",
-      "edk-ii-heap-overflows-expose-tpm-2-0-boot-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "usn-9737-1-drupal-vulnerabilities-85786c2e",
-    "title": "USN-9737-1: Drupal vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2014-2983) It was discovered that the multisite feature in Drupal incorrectly handled certain HTTP Host headers. A remote attacker could possibly use this issue to cause Drupal to consume excessive resources, leading to a denial of service. A remote attacker could possibly use this issue to cause Drupal to consume excessive resources, leading to a denial of service.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9737-1",
-    "publishedAt": "2026-12-08T20:36:05.000Z",
-    "cves": [
-      "CVE-2014-2983",
-      "CVE-2014-5019",
-      "CVE-2014-5020",
-      "CVE-2014-5021",
-      "CVE-2014-5022",
-      "CVE-2014-5265",
-      "CVE-2014-5266",
-      "CVE-2014-5267",
-      "CVE-2014-9015",
-      "CVE-2014-9016",
-      "CVE-2015-3231",
-      "CVE-2015-3232",
-      "CVE-2015-3233",
-      "CVE-2015-7943",
-      "CVE-2015-3234",
-      "CVE-2015-6658",
-      "CVE-2015-6659",
-      "CVE-2015-6660",
-      "CVE-2015-6661",
-      "CVE-2015-6665",
-      "CVE-2016-3162",
-      "CVE-2016-3163",
-      "CVE-2016-3164",
-      "CVE-2016-3168",
-      "CVE-2016-3169",
-      "CVE-2016-3170",
-      "CVE-2016-6211",
-      "CVE-2016-9449",
-      "CVE-2016-9451",
-      "CVE-2017-6922",
-      "CVE-2017-6927",
-      "CVE-2017-6928",
-      "CVE-2017-6929",
-      "CVE-2017-6932",
-      "CVE-2019-6339",
-      "CVE-2019-6341",
-      "CVE-2019-11358",
-      "CVE-2020-13662",
-      "CVE-2020-13663",
-      "CVE-2020-13666",
-      "CVE-2020-13672",
-      "CVE-2021-32610",
-      "CVE-2022-25271"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9737-1-drupal-vulnerabilities",
-      "article-85786c2e",
-      "85786c2e",
-      "usn-9737-1-drupal-vulnerabilities-7e259f"
-    ]
-  },
-  {
-    "slug": "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-fada3c1d",
-    "title": "AWS CDK Bootstrap Bucket Ownership Vulnerability CVE-2026-146623",
-    "summary": "AWS disclosed CVE-2026-146623, a flaw in Aspire.Hosting.AWS .NET that lets unauthenticated actors access the CDK bootstrap S3 bucket during provisioning. The flaw allows reading of Lambda deployment packages and nested CloudFormation templates, and replacing Lambda code, which could enable arbitrary code execution. AWS recommends upgrading to Aspire.Hosting.AWS 13.7.4+ and tightening S3 bucket permissions.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
-    "publishedAt": "2026-12-08T20:27:26.000Z",
-    "cves": [
-      "CVE-2026-146623"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "aws-cdk-bootstrap-bucket-ownership-vulnerability-c",
-      "article-fada3c1d",
-      "fada3c1d",
-      "aws-cdk-bootstrap-bucket-ownership-vulnerability-c-214825",
-      "aws-cdk-bootstrap-bucket-ownership-vulnerability-cve-2026-14"
-    ]
-  },
-  {
-    "slug": "docker-vulnerabilities-enable-container-escalation-5cf064fd",
-    "title": "Docker Vulnerabilities Enable Container Escalation and Spoofing",
-    "summary": "Docker allowed containers to send IPv6 router advertisements, enabling a CAP_NET_RAW container to spoof external hosts or cause denial of service. Improper handling of the --userns-remap option let a remapped root user elevate to real root, and malformed image manifests could crash Docker. Ubuntu 16.04 LTS users should install USN-9736-1, patching CVE-2020-13401, CVE-2021-21284, and manifest flaws, to secure Docker.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9736-1",
-    "publishedAt": "2026-12-08T20:24:05.000Z",
-    "cves": [
-      "CVE-2020-13401",
-      "CVE-2021-21284"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "docker-vulnerabilities-enable-container-escalation",
-      "article-5cf064fd",
-      "5cf064fd",
-      "docker-vulnerabilities-enable-container-escalation-7e25a3",
-      "docker-vulnerabilities-enable-container-escalation-and-spoof"
-    ]
-  },
-  {
-    "slug": "usn-9749-1-suricata-vulnerabilities-b2dfc02e",
-    "title": "USN-9749-1: Suricata vulnerabilities",
-    "summary": "This issue only affected Ubuntu 16.04 LTS. (CVE-2016-10728) It was discovered that Suricata did not check the IP protocol when matching IPv4 fragments during reassembly. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2017-7177) It was discovered that Suricata performed redundant content inspection on network traffic matching certain signatures.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9749-1",
-    "publishedAt": "2026-12-08T20:15:37.000Z",
-    "cves": [
-      "CVE-2016-10728",
-      "CVE-2017-7177",
-      "CVE-2017-15377",
-      "CVE-2018-6794",
-      "CVE-2018-10242",
-      "CVE-2019-18625",
-      "CVE-2019-18792",
-      "CVE-2023-35852",
-      "CVE-2024-32663",
-      "CVE-2024-37151",
-      "CVE-2024-38535",
-      "CVE-2024-45796",
-      "CVE-2024-55626",
-      "CVE-2025-29918"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9749-1-suricata-vulnerabilities",
-      "article-b2dfc02e",
-      "b2dfc02e",
-      "usn-9749-1-suricata-vulnerabilities-7e2523"
-    ]
-  },
-  {
-    "slug": "usn-9744-1-prosody-vulnerabilities-0dd30258",
-    "title": "USN-9744-1: Prosody vulnerabilities",
-    "summary": "After this update, only local users can use the proxy65 component by default, unless the proxy65_open_access or proxy65_acl option is set. (CVE-2021-32917) Travis Burtrum discovered that the default settings of Prosody did not sufficiently limit the resources used by remote connections. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2021-32919) Kim Alvefur discovered that Prosody did not limit TLS renegotiation requests.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9744-1",
-    "publishedAt": "2026-12-08T20:09:00.000Z",
-    "cves": [
-      "CVE-2021-32917",
-      "CVE-2021-32919",
-      "CVE-2017-18265",
-      "CVE-2018-10847",
-      "CVE-2021-32918",
-      "CVE-2021-32920",
-      "CVE-2021-32921",
-      "CVE-2022-0217",
-      "CVE-2026-43504",
-      "CVE-2026-43505",
-      "CVE-2026-43506",
-      "CVE-2026-43507"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9744-1-prosody-vulnerabilities",
-      "article-0dd30258",
-      "0dd30258",
-      "usn-9744-1-prosody-vulnerabilities-7e2536"
-    ]
-  },
-  {
-    "slug": "chrome-159-adds-273-security-fixes-including-angle-60e7c1a9",
-    "title": "Chrome 159 Adds 273 Security Fixes, Including ANGLE Overflow",
-    "summary": "Google Chrome 159 is promoted to the stable channel, delivering 273 security fixes across Windows, Mac, and Linux platforms. Among the updates, CVE-2026-147933, a buffer overflow in the ANGLE graphics layer, is addressed, preventing potential remote code execution. Users should update to Chrome 159.0.8154.58 or later to apply the patches and maintain system integrity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-    "publishedAt": "2026-12-08T20:08:25.807Z",
-    "cves": [
-      "CVE-2026-147933"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-159-adds-273-security-fixes-including-angle",
-      "article-60e7c1a9",
-      "60e7c1a9",
-      "chrome-159-adds-273-security-fixes-including-angle-6a5559",
-      "chrome-159-adds-273-security-fixes-including-angle-overflow"
-    ]
-  },
-  {
-    "slug": "chrome-extended-stable-update-addresses-25-cves-e921d925",
-    "title": "Chrome Extended Stable Update Addresses 25 CVEs",
-    "summary": "Google Chrome released Extended Stable update 156.0.8078.149 for Windows and Mac, fixing 25 security issues. The update patches multiple vulnerabilities, notably CVE-2026-141683, CVE-2026-141692, and CVE-2026-147989, all rated Critical, plus several High CVEs. Users should install the update promptly to mitigate the identified critical risks via the Chrome update channel today.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01679392821.html",
-    "publishedAt": "2026-12-08T20:08:16.152Z",
-    "cves": [
-      "CVE-2026-141683",
-      "CVE-2026-141692",
-      "CVE-2026-147989"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-extended-stable-update-addresses-25-cves",
-      "article-e921d925",
-      "e921d925",
-      "chrome-extended-stable-update-addresses-25-cves-6d327a"
-    ]
-  },
-  {
-    "slug": "usn-9740-1-gstreamer-bad-plugins-vulnerabilities-cbb670a1",
-    "title": "USN-9740-1: GStreamer Bad Plugins vulnerabilities",
-    "summary": "This issue was previously fixed for Ubuntu 16.04 LTS and Ubuntu 18.04 LTS in USN-8205-1, but that fix could cause GStreamer Bad Plugins to crash when handling certain invalid MXF files. (CVE-2023-40474) Michael Randrianantenaina discovered that the MXF demuxer in GStreamer Bad Plugins incorrectly handled certain AES3 audio data, which could lead to an integer overflow.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9740-1",
-    "publishedAt": "2026-12-08T20:07:35.000Z",
-    "cves": [
-      "CVE-2023-40474",
-      "CVE-2016-9809",
-      "CVE-2016-9812",
-      "CVE-2016-9813",
-      "CVE-2017-5843",
-      "CVE-2017-5848",
-      "CVE-2021-3185",
-      "CVE-2023-37329",
-      "CVE-2023-40475",
-      "CVE-2023-44446",
-      "CVE-2026-2923",
-      "CVE-2026-3082",
-      "CVE-2026-12891",
-      "CVE-2026-12892",
-      "CVE-2026-14935",
-      "CVE-2026-52718",
-      "CVE-2026-52719",
-      "CVE-2026-52720",
-      "CVE-2026-52722",
-      "CVE-2026-53702",
-      "CVE-2026-59691",
-      "CVE-2026-59692"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9740-1-gstreamer-bad-plugins-vulnerabilities",
-      "article-cbb670a1",
-      "cbb670a1",
-      "usn-9740-1-gstreamer-bad-plugins-vulnerabilities-7e2545"
     ]
   }
 ];
