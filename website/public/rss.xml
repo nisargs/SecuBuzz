@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:47:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:45:48 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Red Hat Issues Critical httpd Update for RHEL10.2</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-httpd-update-for-rhel10-2-a2017433</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-httpd-update-for-rhel10-2-a2017433</guid>
+      <description><![CDATA[Red Hat released a critical security update for httpd and mod_http2 on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses multiple vulnerabilities with high CVSS scores, and each flaw’s severity is detailed via CVE references. Administrators should apply the patch promptly to eliminate the risk of remote code execution and maintain system integrity.]]></description>
+      <pubDate>Fri, 11 Dec 2026 10:33:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113684">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Issues Emergency Patch for Exploited IIS Vulnerability</title>
+      <link>https://secubuzz.com/news/microsoft-issues-emergency-patch-for-exploited-iis-e1b02f48</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-emergency-patch-for-exploited-iis-e1b02f48</guid>
+      <description><![CDATA[Microsoft released an emergency patch for IIS after attackers exploited CVE-2026-105519, a path equivalence flaw that bypasses application access controls. The vulnerability, with a CVSS score of 8.1, allows unauthenticated attackers to send crafted requests and potentially access sensitive data. Administrators must apply the Microsoft update immediately and verify that application permissions are correctly enforced to prevent further exploitation.]]></description>
+      <pubDate>Fri, 11 Dec 2026 10:30:49 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/">Help Net Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Security Update for RHEL9</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel9-d17d544a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel9-d17d544a</guid>
+      <description><![CDATA[Red Hat released a kernel update for Red Hat Enterprise Linux 9, addressing multiple security bugs and enhancements. The update carries an Important security impact rating, with CVSS base scores provided for each vulnerability via CVE references. Administrators should apply the patch immediately to mitigate the identified system-wide risks.]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:40:40 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113668">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Critical Update for httpd and mod_http2</title>
+      <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-e9c49ca4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-e9c49ca4</guid>
+      <description><![CDATA[Red Hat issued a critical update for httpd and mod_http2 on RHEL 9.4, fixing a flaw that could allow remote code execution via malformed HTTP/2 requests. The flaw, rated CVSS 9.0, permits unauthenticated attackers to execute arbitrary code on affected servers, potentially compromising web services. Red Hat released the patch; administrators should apply it immediately to mitigate the risk.]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:39:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113681">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>F5 Issues Patch for Exploited BIG-IP APM Zero-Day</title>
       <link>https://secubuzz.com/news/f5-issues-patch-for-exploited-big-ip-apm-zero-day-03035919</link>
@@ -33,6 +69,15 @@
       <pubDate>Fri, 11 Dec 2026 09:32:40 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>SharePoint Zero-Day Exploited Pre-Patch by Plume Castle</title>
+      <link>https://secubuzz.com/news/sharepoint-zero-day-exploited-pre-patch-by-plume-c-3f031d7c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/sharepoint-zero-day-exploited-pre-patch-by-plume-c-3f031d7c</guid>
+      <description><![CDATA[Microsoft SharePoint Server suffered a zero-day exploitation by the China-nexus Plume Castle group before Microsoft released a patch. The vulnerability, identified as CVE-2026-56164, enabled attackers to execute arbitrary code without authentication, and was actively leveraged for espionage operations. Administrators must apply the Microsoft patch immediately and monitor for indicators of compromise to prevent further data exfiltration.]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:19:37 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Microsoft Issues Out-of-Band Patch for Exploited IIS Flaw</title>
@@ -410,51 +455,6 @@
       <description><![CDATA[Red Hat released a security update for the python-webob component in OpenStack Platform 16.2, addressing a critical vulnerability. The update carries an Important security impact rating, and the CVSS base score for the underlying flaw is listed in the referenced CVE links. Administrators should apply the python-webob update immediately to eliminate the risk of exploitation.]]></description>
       <pubDate>Thu, 10 Dec 2026 20:25:01 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113212">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113211: Important: Red Hat OpenStack Platform 16.2 (python-pyasn1) security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113211-important-red-hat-openstack-platf-12442693</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113211-important-red-hat-openstack-platf-12442693</guid>
-      <description><![CDATA[An update for python-pyasn1 is now available for Red Hat OpenStack Platform 16.2 (Train). Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:24:51 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113211">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Patches Exploited IIS Zero-Day Vulnerability</title>
-      <link>https://secubuzz.com/news/microsoft-patches-exploited-iis-zero-day-vulnerabi-f78ac7e5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-patches-exploited-iis-zero-day-vulnerabi-f78ac7e5</guid>
-      <description><![CDATA[Microsoft issued an emergency out-of-band patch for a newly discovered critical IIS vulnerability that attackers exploited via a zero-day attack. The flaw permits unauthenticated remote code execution through the IIS web server by manipulating HTTP requests. Administrators should apply the update immediately or upgrade to the latest IIS release to eliminate the risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:18:19 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Patch for OpenStack python-pyasn1 Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-issues-patch-for-openstack-python-pyasn1-f-65dd5bc1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-patch-for-openstack-python-pyasn1-f-65dd5bc1</guid>
-      <description><![CDATA[Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-pyasn1 that could let attackers compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:17:00 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113208">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Patch for OpenStack python-webob Flaw</title>
-      <link>https://secubuzz.com/news/red-hat-issues-patch-for-openstack-python-webob-fl-e6ed1c13</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-patch-for-openstack-python-webob-fl-e6ed1c13</guid>
-      <description><![CDATA[Red Hat OpenStack Platform 17.1 (Wallaby) contains a flaw in python-webob that could allow attackers to compromise the platform. Red Hat rates the issue as Important and provides a CVSS base score for each referenced CVE, indicating moderate risk. The vendor has issued an update; administrators should apply the patch immediately to mitigate the vulnerability.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:15:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113209">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Updates Python-urllib3 for OpenStack Platform</title>
-      <link>https://secubuzz.com/news/red-hat-updates-python-urllib3-for-openstack-platf-5ac618e5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-updates-python-urllib3-for-openstack-platf-5ac618e5</guid>
-      <description><![CDATA[Red Hat released a security update for python-urllib3 in OpenStack Platform 17.1 (Wallaby) to address authentication and data integrity issues. The patch mitigates multiple vulnerabilities referenced by CVE links, with CVSS scores indicating moderate severity, though no specific CVE IDs are named. Apply the update promptly, verify compatibility, and monitor authentication logs to ensure platform integrity.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:15:36 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113207">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

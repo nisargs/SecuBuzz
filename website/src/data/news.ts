@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-issues-critical-httpd-update-for-rhel10-2-a2017433",
+    "title": "Red Hat Issues Critical httpd Update for RHEL10.2",
+    "summary": "Red Hat released a critical security update for httpd and mod_http2 on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses multiple vulnerabilities with high CVSS scores, and each flaw’s severity is detailed via CVE references. Administrators should apply the patch promptly to eliminate the risk of remote code execution and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113684",
+    "publishedAt": "2026-12-11T10:33:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-httpd-update-for-rhel10-2",
+      "article-a2017433",
+      "a2017433",
+      "red-hat-issues-critical-httpd-update-for-rhel10-2-2eeff9"
+    ]
+  },
+  {
+    "slug": "microsoft-issues-emergency-patch-for-exploited-iis-e1b02f48",
+    "title": "Microsoft Issues Emergency Patch for Exploited IIS Vulnerability",
+    "summary": "Microsoft released an emergency patch for IIS after attackers exploited CVE-2026-105519, a path equivalence flaw that bypasses application access controls. The vulnerability, with a CVSS score of 8.1, allows unauthenticated attackers to send crafted requests and potentially access sensitive data. Administrators must apply the Microsoft update immediately and verify that application permissions are correctly enforced to prevent further exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+    "publishedAt": "2026-12-11T10:30:49.000Z",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-issues-emergency-patch-for-exploited-iis",
+      "article-e1b02f48",
+      "e1b02f48",
+      "microsoft-issues-emergency-patch-for-exploited-iis-20c99f",
+      "microsoft-issues-emergency-patch-for-exploited-iis-vulnerabi"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-security-update-for-rhel9-d17d544a",
+    "title": "Red Hat Issues Kernel Security Update for RHEL9",
+    "summary": "Red Hat released a kernel update for Red Hat Enterprise Linux 9, addressing multiple security bugs and enhancements. The update carries an Important security impact rating, with CVSS base scores provided for each vulnerability via CVE references. Administrators should apply the patch immediately to mitigate the identified system-wide risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113668",
+    "publishedAt": "2026-12-11T09:40:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-security-update-for-rhel9",
+      "article-d17d544a",
+      "d17d544a",
+      "red-hat-issues-kernel-security-update-for-rhel9-2eeff9"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-update-for-httpd-and-mod-h-e9c49ca4",
+    "title": "Red Hat Issues Critical Update for httpd and mod_http2",
+    "summary": "Red Hat issued a critical update for httpd and mod_http2 on RHEL 9.4, fixing a flaw that could allow remote code execution via malformed HTTP/2 requests. The flaw, rated CVSS 9.0, permits unauthenticated attackers to execute arbitrary code on affected servers, potentially compromising web services. Red Hat released the patch; administrators should apply it immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113681",
+    "publishedAt": "2026-12-11T09:39:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-update-for-httpd-and-mod-h",
+      "article-e9c49ca4",
+      "e9c49ca4",
+      "red-hat-issues-critical-update-for-httpd-and-mod-h-2eeff9",
+      "red-hat-issues-critical-update-for-httpd-and-mod-http2"
+    ]
+  },
+  {
     "slug": "f5-issues-patch-for-exploited-big-ip-apm-zero-day-03035919",
     "title": "F5 Issues Patch for Exploited BIG-IP APM Zero-Day",
     "summary": "F5 Networks warned that zero-day flaws in BIG-IP APM, AI Guardrails, and AI Red Team were exploited to execute code on appliances. The vulnerability, CVE-2026-144435, allows unauthenticated remote code execution with a CVSS of 9.8, and has been used in multiple attacks. F5 released an out-of-band patch; customers must upgrade firmware immediately to mitigate the risk.",
@@ -66,6 +142,27 @@ export const news: NewsBrief[] = [
       "0b1ed6db",
       "microsoft-entra-enables-admins-to-block-identity-c-7fb622",
       "microsoft-entra-enables-admins-to-block-identity-changes"
+    ]
+  },
+  {
+    "slug": "sharepoint-zero-day-exploited-pre-patch-by-plume-c-3f031d7c",
+    "title": "SharePoint Zero-Day Exploited Pre-Patch by Plume Castle",
+    "summary": "Microsoft SharePoint Server suffered a zero-day exploitation by the China-nexus Plume Castle group before Microsoft released a patch. The vulnerability, identified as CVE-2026-56164, enabled attackers to execute arbitrary code without authentication, and was actively leveraged for espionage operations. Administrators must apply the Microsoft patch immediately and monitor for indicators of compromise to prevent further data exfiltration.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "publishedAt": "2026-12-11T09:19:37.000Z",
+    "cves": [
+      "CVE-2026-56164"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sharepoint-zero-day-exploited-pre-patch-by-plume-c",
+      "article-3f031d7c",
+      "3f031d7c",
+      "sharepoint-zero-day-exploited-pre-patch-by-plume-c-353a4a",
+      "sharepoint-zero-day-exploited-pre-patch-by-plume-castle"
     ]
   },
   {
@@ -1202,25 +1299,6 @@ export const news: NewsBrief[] = [
       "article-9132fc65",
       "9132fc65",
       "usn-9784-1-apache-http-server-vulnerabilities-7e2365"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-critical-update-for-httpd-and-mod-h-dee7eb40",
-    "title": "Red Hat Issues Critical Update for httpd and mod_http2",
-    "summary": "A critical update fixes vulnerabilities in Red Hat Enterprise Linux 10’s httpd and mod_http2 modules that could allow remote attackers to exploit the web server. Red Hat Product Security rates the flaws as high severity; exploitation could lead to remote code execution or privilege escalation. Administrators should apply the released patch immediately to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112930",
-    "publishedAt": "2026-12-10T18:35:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-critical-update-for-httpd-and-mod-h",
-      "article-dee7eb40",
-      "dee7eb40",
-      "red-hat-issues-critical-update-for-httpd-and-mod-h-2eef90",
-      "red-hat-issues-critical-update-for-httpd-and-mod-http2"
     ]
   },
   {
@@ -9642,120 +9720,6 @@ export const news: NewsBrief[] = [
       "bb7033ce",
       "allegra-xml-entity-flaw-enables-authenticated-disc-77f428",
       "allegra-xml-entity-flaw-enables-authenticated-disclosure"
-    ]
-  },
-  {
-    "slug": "phishing-mimics-haulier-emails-to-hijack-cargo-17c20535",
-    "title": "Phishing Mimics Haulier Emails to Hijack Cargo",
-    "summary": "European cargo owners face phishing emails that imitate legitimate haulier addresses, enabling thieves to hijack shipments. Europol reports the tactic uses domain spoofing and social engineering to redirect truckloads of steel, coffee, and cheese from rest areas. Operators should verify sender authenticity, enforce domain-based authentication, and train staff to spot subtle email alterations to stop cargo fraud.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/",
-    "publishedAt": "2026-12-09T05:30:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "phishing-mimics-haulier-emails-to-hijack-cargo",
-      "article-17c20535",
-      "17c20535",
-      "phishing-mimics-haulier-emails-to-hijack-cargo-1d3375"
-    ]
-  },
-  {
-    "slug": "microsoft-releases-exchange-server-security-update-aeaba352",
-    "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
-    "summary": "Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deliver a permanent fix in a future Exchange SE update.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
-    "publishedAt": "2026-12-09T05:15:30.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-releases-exchange-server-security-update",
-      "article-aeaba352",
-      "aeaba352",
-      "microsoft-releases-exchange-server-security-update-2da14c",
-      "microsoft-releases-exchange-server-security-updates-but-acti"
-    ]
-  },
-  {
-    "slug": "ai-agent-off-switch-governance-lacks-unified-contr-ae05a01b",
-    "title": "AI Agent Off-Switch Governance Lacks Unified Control",
-    "summary": "A survey of 214 security leaders shows disabling a misbehaving AI agent requires multiple steps across different systems. Two-thirds of respondents cannot cut an agent off in a single move, revealing fragmented control logic and absent unified off-switch mechanisms. Security teams should centralize agent management, enforce consistent shutdown protocols, and conduct regular drills to enable rapid deactivation of rogue AI.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/",
-    "publishedAt": "2026-12-09T05:00:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-off-switch-governance-lacks-unified-contr",
-      "article-ae05a01b",
-      "ae05a01b",
-      "ai-agent-off-switch-governance-lacks-unified-contr-258c44",
-      "ai-agent-off-switch-governance-lacks-unified-control"
-    ]
-  },
-  {
-    "slug": "huntress-publishes-43-deepfake-fraud-statistics-fo-9ac8c0ad",
-    "title": "Huntress Publishes 43 Deepfake Fraud Statistics for 2027",
-    "summary": "According to a report by Huntress, Gartner, and IBM, 43 deepfake fraud statistics for 2027 document fake faces and voices in fraud. The report states verifying requests is more effective than attempting to spot a fake face or voice. Security teams should prioritize request verification procedures over visual or auditory detection of synthetic media during interactions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/deepfake-fraud-statistics",
-    "publishedAt": "2026-12-09T05:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "huntress-publishes-43-deepfake-fraud-statistics-fo",
-      "article-9ac8c0ad",
-      "9ac8c0ad",
-      "huntress-publishes-43-deepfake-fraud-statistics-fo-4cc35f",
-      "huntress-publishes-43-deepfake-fraud-statistics-for-2027"
-    ]
-  },
-  {
-    "slug": "anthropic-blocks-claude-ai-for-cryptography-attack-a128aa98",
-    "title": "Anthropic Blocks Claude AI for Cryptography Attacks",
-    "summary": "Anthropic announced safeguards that prohibit its Claude AI models from aiding in creating new methods to compromise widely used cryptographic systems. The policy update, effective immediately, targets potential misuse of AI in developing cryptanalysis techniques that could undermine encryption protocols. Developers must comply with the revised terms, and organizations should review AI integration practices to align with Anthropic's restrictions.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-    "publishedAt": "2026-12-09T04:52:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-blocks-claude-ai-for-cryptography-attack",
-      "article-a128aa98",
-      "a128aa98",
-      "anthropic-blocks-claude-ai-for-cryptography-attack-11b66e",
-      "anthropic-blocks-claude-ai-for-cryptography-attacks"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-gstreamer1-for-security-f2e71f8e",
-    "title": "Red Hat Updates GStreamer1 for Security",
-    "summary": "Red Hat issued a security update for gstreamer1 on RHEL 8.4, rated Important by Product Security. The patch addresses multiple vulnerabilities, each with a CVSS base score provided in the CVE references, preventing potential remote code execution. Administrators should apply the update to all gstreamer1 installations to maintain system integrity and comply with security guidelines.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111081",
-    "publishedAt": "2026-12-09T04:22:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-gstreamer1-for-security",
-      "article-f2e71f8e",
-      "f2e71f8e",
-      "red-hat-updates-gstreamer1-for-security-2eeefa"
     ]
   }
 ];
