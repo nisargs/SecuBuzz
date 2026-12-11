@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:46:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:46:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline</title>
+      <link>https://secubuzz.com/news/cloudflare-accelerates-post-quantum-migration-ahea-1019ff08</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-accelerates-post-quantum-migration-ahea-1019ff08</guid>
+      <description><![CDATA[Weaknesses in P-256 CA keys will cause browsers to reject them from March 2027, forcing domain owners to migrate to quantum-safe algorithms. The flaw stems from insufficient quantum-resistance, exposing domains to certificate validation failures and potential downgrade attacks if unaddressed. Cloudflare has deployed interim post-quantum key rotations and offers customers guidance to transition to quantum-safe certificates before the browser deadline.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/pq-your-domain/">Cloudflare Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Key cyber nominees clear Senate panel but face hurdles to confirmation</title>
       <link>https://secubuzz.com/news/key-cyber-nominees-clear-senate-panel-but-face-hur-b6ae4475</link>
@@ -15,6 +24,24 @@
       <pubDate>Fri, 11 Dec 2026 15:19:00 GMT</pubDate>
       <source url="https://therecord.media/key-cyber-nominees-clear-senate-panel">The Record</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Mobile Networks Remain Enterprise Security Blind Spot</title>
+      <link>https://secubuzz.com/news/mobile-networks-remain-enterprise-security-blind-s-2e04689c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mobile-networks-remain-enterprise-security-blind-s-2e04689c</guid>
+      <description><![CDATA[Enterprise security programs focus on endpoints, cloud, and identity, leaving mobile network infrastructure as a critical blind spot. The lack of carrier-level visibility exposes organizations to routing hijacks, IMSI catchers, and network-based credential theft, undermining overall threat posture. Security teams should adopt carrier-grade monitoring, enforce network segmentation, and collaborate with telecom operators to implement secure transport and authentication controls.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:01:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Pentagon Networks Breached by Foreign Adversary</title>
+      <link>https://secubuzz.com/news/pentagon-networks-breached-by-foreign-adversary-b7a3d153</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pentagon-networks-breached-by-foreign-adversary-b7a3d153</guid>
+      <description><![CDATA[A foreign adversary breached two US Cyber Command networks, according to sources. Investigators suspect the attackers employed a modified AI tool, though no exploitation details or data exfiltration have been confirmed. Cyber Command has not issued a patch; security teams should monitor for anomalous activity and apply standard network hardening practices.]]></description>
+      <pubDate>Fri, 11 Dec 2026 14:30:18 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks">Malwarebytes Labs</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>RHEL10.0 httpd update fixes critical security flaw</title>
@@ -53,6 +80,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Infire: Rust Inference Engine Open-Sourced for GPU Efficiency</title>
+      <link>https://secubuzz.com/news/infire-rust-inference-engine-open-sourced-for-gpu-9d4f0a4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/infire-rust-inference-engine-open-sourced-for-gpu-9d4f0a4e</guid>
+      <description><![CDATA[Infire, a Rust-based inference engine, uses disaggregated prefill over RDMA to boost GPU efficiency. Benchmarking shows Infire achieves up to 44% faster prefill than SGLang on Kimi K2.7 Code, reducing inference latency. The project is now open-source, providing a reference implementation and lessons for developers building high-performance inference pipelines in production environments.]]></description>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/open-sourcing-infire/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>IBM Expands Post-Quantum Offerings Amid AI, Quantum Pressure</title>
       <link>https://secubuzz.com/news/ibm-expands-post-quantum-offerings-amid-ai-quantum-572459e4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ibm-expands-post-quantum-offerings-amid-ai-quantum-572459e4</guid>
@@ -69,6 +105,15 @@
       <pubDate>Fri, 11 Dec 2026 13:49:54 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft IIS2Bleed Vulnerability Probed by NemesIIS</title>
+      <link>https://secubuzz.com/news/microsoft-iis2bleed-vulnerability-probed-by-nemesi-c562be58</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-iis2bleed-vulnerability-probed-by-nemesi-c562be58</guid>
+      <description><![CDATA[Threat actors are probing the newly patched Microsoft HTTP.sys vulnerability IIS2Bleed on over 3,200 servers. The flaw, identified as CVE-2026-145705 with a CVSS score of 7.5, is an out-of-bounds read that could leak memory contents if exploited, potentially exposing sensitive data. Microsoft has released a patch; administrators should apply the update immediately, enable logging, and monitor for anomalous HTTP.sys activity.]]></description>
+      <pubDate>Fri, 11 Dec 2026 13:37:18 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>GitHub Confirms Customer Data Stolen in May Attack</title>
@@ -134,6 +179,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>AI Agent Exposes Price Manipulation Flaw in Retail Checkout</title>
+      <link>https://secubuzz.com/news/ai-agent-exposes-price-manipulation-flaw-in-retail-fa416694</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-exposes-price-manipulation-flaw-in-retail-fa416694</guid>
+      <description><![CDATA[Pentera’s AI testing agent discovered that a retail checkout accepted a customer-supplied price of 1 cent, bypassing the displayed $599.99. The flaw stems from insufficient input validation and lack of server-side price enforcement, enabling unauthorized price manipulation and potential revenue loss. Developers should implement strict server-side price checks, sanitize user inputs, and enforce business logic to prevent such exploitation.]]></description>
+      <pubDate>Fri, 11 Dec 2026 12:40:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Grafana Labs Debuts AI Models for Infrastructure Observability</title>
       <link>https://secubuzz.com/news/grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038</link>
       <guid isPermaLink="true">https://secubuzz.com/news/grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038</guid>
@@ -185,6 +239,15 @@
       <description><![CDATA[Scammers exploit look-alike cryptocurrency addresses to trick users into sending funds to fraudulent wallets. The technique relies on visual similarity of wallet addresses, exploiting the lack of transaction reversibility and user confirmation, leading to irreversible loss of digital assets. Users should verify address hashes, use copy-paste methods, and enable multi-factor confirmation to mitigate accidental transfers.]]></description>
       <pubDate>Fri, 11 Dec 2026 12:04:04 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Thanking Dr. Johannes Ullrich on Retirement</title>
+      <link>https://secubuzz.com/news/thanking-dr-johannes-ullrich-on-retirement-d3b2b042</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/thanking-dr-johannes-ullrich-on-retirement-d3b2b042</guid>
+      <description><![CDATA[The ISC Handler writes a thank-you note to Dr. Johannes Ullrich, who will retire as Director of the Internet Storm Center on December 31, 2026. The note reflects on Ullrich's influence on the ISC community and the diary format, acknowledging his role in shaping the craft. No security vulnerabilities or incidents are discussed; the entry serves as a farewell tribute.]]></description>
+      <pubDate>Fri, 11 Dec 2026 12:00:14 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33608">SANS Internet Storm Center</source>
       <category>General</category>
     </item>
     <item>
@@ -393,69 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 07:39:57 GMT</pubDate>
       <source url="https://cybersecuritynews.com/soar-tools-for-small-businesses-10-leading-options-in-2027/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Top SOAR Tools for Small Businesses 2027</title>
-      <link>https://secubuzz.com/news/top-soar-tools-for-small-businesses-2027-3a5c9f87</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-soar-tools-for-small-businesses-2027-3a5c9f87</guid>
-      <description><![CDATA[The article reviews ten no-code and low-code SOAR platforms that have become accessible to small businesses in 2027. These solutions automate repetitive response tasks, enrich alerts, and quarantine threats without requiring dedicated security engineers or extensive playbook development. Organizations should evaluate pricing, integration capabilities, and vendor support before adopting a platform to ensure alignment with existing security workflows.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:37:17 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/soar-tools-for-small-businesses-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Top SIEM Solutions Address Indian Security and Regulatory Requirements</title>
-      <link>https://secubuzz.com/news/top-siem-solutions-address-indian-security-and-reg-ebaa385b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/top-siem-solutions-address-indian-security-and-reg-ebaa385b</guid>
-      <description><![CDATA[Regulatory mandates including CERT-In six-hour incident reporting and the Digital Personal Data Protection Act drive SIEM adoption across Indian organizations. Security Information and Event Management systems aggregate logs from enterprise and government bodies to monitor a rapidly digitizing economy. Security teams utilize top SIEM tools to fulfill log-retention expectations and respond efficiently to targeted threats.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:34:23 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/10-leading-siem-tools-for-indian-businesses-in-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>VERIMORPH Shortens Credential Lifespan to Minutes</title>
-      <link>https://secubuzz.com/news/verimorph-shortens-credential-lifespan-to-minutes-77ae302b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/verimorph-shortens-credential-lifespan-to-minutes-77ae302b</guid>
-      <description><![CDATA[VERIMORPH proposes an AI-driven framework that shortens stolen passwords and API keys to minutes during attacks in real-time. By dynamically reducing secret lifetimes as threat levels rise, it limits attackers’ exploitation window and mitigates credential reuse. The research paper by Dr. Isuru Senarath outlines integration into existing identity management systems.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:30:11 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>SIEM Tool Pricing Comparison 2027</title>
-      <link>https://secubuzz.com/news/siem-tool-pricing-comparison-2027-af62d3b6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/siem-tool-pricing-comparison-2027-af62d3b6</guid>
-      <description><![CDATA[The comparison examines ten SIEM platforms, highlighting how data ingestion volume, retention, and compute pricing models drive total cost of ownership. Tiered feature sets, premium support, and integrated SOAR modules can cause significant bill variations even for similar headline rates. Decision makers should model realistic log volumes and evaluate support options to avoid unexpected cost spikes.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:29:53 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/siem-tools-pricing-comparison-2027/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Thai Leader’s iPhone Targeted by Persistent Spyware</title>
-      <link>https://secubuzz.com/news/thai-leader-s-iphone-targeted-by-persistent-spywar-35140999</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/thai-leader-s-iphone-targeted-by-persistent-spywar-35140999</guid>
-      <description><![CDATA[iPhone of Thai opposition leader Natthaphong Ruengpanyawut was compromised by Paragon spyware. The spyware, designed to survive reboots and iOS updates, enabled message theft and persisted across multiple attacks between February and June, indicating advanced persistence capabilities.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:19:57 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Citrix Releases Patches for Six NetScaler RCE Flaws</title>
-      <link>https://secubuzz.com/news/citrix-releases-patches-for-six-netscaler-rce-flaw-8b6b3def</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citrix-releases-patches-for-six-netscaler-rce-flaw-8b6b3def</guid>
-      <description><![CDATA[Citrix released patches for six NetScaler ADC, Gateway, and Console flaws that could allow remote code execution and authentication bypass. The flaw stems from improper input validation in NetScaler’s configuration interface and is identified as CVE-2026-120868. Citrix advises applying the latest cumulative patch set immediately; no work-arounds exist, and customers should verify firmware versions and update.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:06:30 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>US Cyber Command Breached by Unknown Attackers</title>
-      <link>https://secubuzz.com/news/us-cyber-command-breached-by-unknown-attackers-2cfb8d77</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-cyber-command-breached-by-unknown-attackers-2cfb8d77</guid>
-      <description><![CDATA[Unknown attackers breached US Cyber Command, the U.S. military's cyberspace operations hub, targeting Pentagon networks. The intrusion exploited an undisclosed vulnerability in USCYBERCOM's perimeter defenses, allowing unauthorized access to classified command and control systems; no evidence of data exfiltration yet. USCYBERCOM has initiated containment procedures, applied security hardening patches, and is coordinating with DoD cyber units to investigate the breach.]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:04:46 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

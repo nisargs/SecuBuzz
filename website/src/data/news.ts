@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cloudflare-accelerates-post-quantum-migration-ahea-1019ff08",
+    "title": "Cloudflare Accelerates Post-Quantum Migration Ahead of 2027 Deadline",
+    "summary": "Weaknesses in P-256 CA keys will cause browsers to reject them from March 2027, forcing domain owners to migrate to quantum-safe algorithms. The flaw stems from insufficient quantum-resistance, exposing domains to certificate validation failures and potential downgrade attacks if unaddressed. Cloudflare has deployed interim post-quantum key rotations and offers customers guidance to transition to quantum-safe certificates before the browser deadline.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/pq-your-domain/",
+    "publishedAt": "2026-12-11T15:59:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-accelerates-post-quantum-migration-ahea",
+      "article-1019ff08",
+      "1019ff08",
+      "cloudflare-accelerates-post-quantum-migration-ahea-79fa34",
+      "cloudflare-accelerates-post-quantum-migration-ahead-of-2027-"
+    ]
+  },
+  {
     "slug": "key-cyber-nominees-clear-senate-panel-but-face-hur-b6ae4475",
     "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
     "summary": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
@@ -27,6 +46,43 @@ export const news: NewsBrief[] = [
       "b6ae4475",
       "key-cyber-nominees-clear-senate-panel-but-face-hur-58988b",
       "key-cyber-nominees-clear-senate-panel-but-face-hurdles-to-co"
+    ]
+  },
+  {
+    "slug": "mobile-networks-remain-enterprise-security-blind-s-2e04689c",
+    "title": "Mobile Networks Remain Enterprise Security Blind Spot",
+    "summary": "Enterprise security programs focus on endpoints, cloud, and identity, leaving mobile network infrastructure as a critical blind spot. The lack of carrier-level visibility exposes organizations to routing hijacks, IMSI catchers, and network-based credential theft, undermining overall threat posture. Security teams should adopt carrier-grade monitoring, enforce network segmentation, and collaborate with telecom operators to implement secure transport and authentication controls.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "publishedAt": "2026-12-11T15:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mobile-networks-remain-enterprise-security-blind-s",
+      "article-2e04689c",
+      "2e04689c",
+      "mobile-networks-remain-enterprise-security-blind-s-4d3ced",
+      "mobile-networks-remain-enterprise-security-blind-spot"
+    ]
+  },
+  {
+    "slug": "pentagon-networks-breached-by-foreign-adversary-b7a3d153",
+    "title": "Pentagon Networks Breached by Foreign Adversary",
+    "summary": "A foreign adversary breached two US Cyber Command networks, according to sources. Investigators suspect the attackers employed a modified AI tool, though no exploitation details or data exfiltration have been confirmed. Cyber Command has not issued a patch; security teams should monitor for anomalous activity and apply standard network hardening practices.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+    "publishedAt": "2026-12-11T14:30:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pentagon-networks-breached-by-foreign-adversary",
+      "article-b7a3d153",
+      "b7a3d153",
+      "pentagon-networks-breached-by-foreign-adversary-17d768"
     ]
   },
   {
@@ -103,6 +159,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "infire-rust-inference-engine-open-sourced-for-gpu-9d4f0a4e",
+    "title": "Infire: Rust Inference Engine Open-Sourced for GPU Efficiency",
+    "summary": "Infire, a Rust-based inference engine, uses disaggregated prefill over RDMA to boost GPU efficiency. Benchmarking shows Infire achieves up to 44% faster prefill than SGLang on Kimi K2.7 Code, reducing inference latency. The project is now open-source, providing a reference implementation and lessons for developers building high-performance inference pipelines in production environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "infire-rust-inference-engine-open-sourced-for-gpu",
+      "article-9d4f0a4e",
+      "9d4f0a4e",
+      "infire-rust-inference-engine-open-sourced-for-gpu-4200b0",
+      "infire-rust-inference-engine-open-sourced-for-gpu-efficiency"
+    ]
+  },
+  {
     "slug": "ibm-expands-post-quantum-offerings-amid-ai-quantum-572459e4",
     "title": "IBM Expands Post-Quantum Offerings Amid AI, Quantum Pressure",
     "summary": "IBM is expanding its post-quantum cybersecurity portfolio as AI and quantum advances pressure organizations to modernize encryption. The technical drivers include the threat of quantum-assisted brute-force attacks on RSA and ECC, which could break current public-key schemes. IBM recommends customers adopt quantum-resistant algorithms, plan migration to post-quantum key management, and use SDKs and reference implementations in the upcoming release cycle.",
@@ -138,6 +213,27 @@ export const news: NewsBrief[] = [
       "73b6b052",
       "mongodb-python-driver-vulnerable-to-out-of-bounds-399fb6",
       "mongodb-python-driver-vulnerable-to-out-of-bounds-read"
+    ]
+  },
+  {
+    "slug": "microsoft-iis2bleed-vulnerability-probed-by-nemesi-c562be58",
+    "title": "Microsoft IIS2Bleed Vulnerability Probed by NemesIIS",
+    "summary": "Threat actors are probing the newly patched Microsoft HTTP.sys vulnerability IIS2Bleed on over 3,200 servers. The flaw, identified as CVE-2026-145705 with a CVSS score of 7.5, is an out-of-bounds read that could leak memory contents if exploited, potentially exposing sensitive data. Microsoft has released a patch; administrators should apply the update immediately, enable logging, and monitor for anomalous HTTP.sys activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "publishedAt": "2026-12-11T13:37:18.000Z",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-iis2bleed-vulnerability-probed-by-nemesi",
+      "article-c562be58",
+      "c562be58",
+      "microsoft-iis2bleed-vulnerability-probed-by-nemesi-7b3ecf",
+      "microsoft-iis2bleed-vulnerability-probed-by-nemesiis"
     ]
   },
   {
@@ -273,6 +369,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-agent-exposes-price-manipulation-flaw-in-retail-fa416694",
+    "title": "AI Agent Exposes Price Manipulation Flaw in Retail Checkout",
+    "summary": "Pentera’s AI testing agent discovered that a retail checkout accepted a customer-supplied price of 1 cent, bypassing the displayed $599.99. The flaw stems from insufficient input validation and lack of server-side price enforcement, enabling unauthorized price manipulation and potential revenue loss. Developers should implement strict server-side price checks, sanitize user inputs, and enforce business logic to prevent such exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "publishedAt": "2026-12-11T12:40:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-exposes-price-manipulation-flaw-in-retail",
+      "article-fa416694",
+      "fa416694",
+      "ai-agent-exposes-price-manipulation-flaw-in-retail-50d998",
+      "ai-agent-exposes-price-manipulation-flaw-in-retail-checkout"
+    ]
+  },
+  {
     "slug": "grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038",
     "title": "Grafana Labs Debuts AI Models for Infrastructure Observability",
     "summary": "Grafana Labs released two specialized AI models, Grafana O11y-1 Flash and Grafana Gavel-1, targeting infrastructure incident investigation and agent monitoring. Grafana O11y-1 Flash constructs telemetry dashboards and queries, while Grafana Gavel-1 evaluates AI agent conversations to detect silent workflow failures. According to Grafana Labs, these open-weight decision models help operations teams audit autonomous software agents within private infrastructure.",
@@ -381,6 +496,24 @@ export const news: NewsBrief[] = [
       "f07c0f85",
       "crypto-scam-uses-look-alike-addresses-to-steal-fun-5e23b8",
       "crypto-scam-uses-look-alike-addresses-to-steal-funds"
+    ]
+  },
+  {
+    "slug": "thanking-dr-johannes-ullrich-on-retirement-d3b2b042",
+    "title": "Thanking Dr. Johannes Ullrich on Retirement",
+    "summary": "The ISC Handler writes a thank-you note to Dr. Johannes Ullrich, who will retire as Director of the Internet Storm Center on December 31, 2026. The note reflects on Ullrich's influence on the ISC community and the diary format, acknowledging his role in shaping the craft. No security vulnerabilities or incidents are discussed; the entry serves as a farewell tribute.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33608",
+    "publishedAt": "2026-12-11T12:00:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "thanking-dr-johannes-ullrich-on-retirement",
+      "article-d3b2b042",
+      "d3b2b042",
+      "thanking-dr-johannes-ullrich-on-retirement-57dd85"
     ]
   },
   {
@@ -9570,136 +9703,6 @@ export const news: NewsBrief[] = [
       "d6f19883",
       "fortimanager-denial-of-service-via-incorrect-compa-3bcda5",
       "fortimanager-denial-of-service-via-incorrect-comparison"
-    ]
-  },
-  {
-    "slug": "fortios-dos-from-memory-leak-in-iked-2dda6092",
-    "title": "FortiOS DoS from Memory Leak in iked",
-    "summary": "A missing memory release in FortiOS’s iked component allows unauthenticated attackers to cause a denial-of-service through crafted TCP requests. The flaw, rated CVSSv3 7.5, results from a failure to free memory after its effective lifetime, enabling repeated requests to exhaust resources. Fortinet issued a patch in FortiOS 7.2.1; administrators should update or isolate affected devices to prevent service disruption.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortios-dos-from-memory-leak-in-iked",
-      "article-2dda6092",
-      "2dda6092",
-      "fortios-dos-from-memory-leak-in-iked-3bcda5"
-    ]
-  },
-  {
-    "slug": "fortimanager-oftp-authentication-flaw-1e491384",
-    "title": "FortiManager OFTP Authentication Flaw",
-    "summary": "FortiManager and FortiAnalyzer have a CWE-287 authentication flaw that lets unauthenticated attackers access the OFTP port with crafted requests. With a CVSS v3 score of 8.3, the flaw allows attackers to authenticate without credentials, potentially gaining full device control. Fortinet advises applying the latest firmware or disabling OFTP to mitigate the risk until a patch is released.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortimanager-oftp-authentication-flaw",
-      "article-1e491384",
-      "1e491384",
-      "fortimanager-oftp-authentication-flaw-3bcda5"
-    ]
-  },
-  {
-    "slug": "fortisiem-agent-templates-allow-authenticated-para-79fa09ed",
-    "title": "FortiSIEM Agent Templates Allow Authenticated Parameter Injection",
-    "summary": "Improper input validation in FortiSIEM Windows Agent templates allows authenticated attackers to submit invalid parameters through proxied requests. The flaw, identified as CWE-20, has a CVSSv3 score of 2.2, indicating low exploitation risk and limited impact. Fortinet has issued a patch; security teams should apply the latest FortiSIEM update and enforce strict input validation controls.",
-    "category": "Vulnerability",
-    "severity": "LOW",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortisiem-agent-templates-allow-authenticated-para",
-      "article-79fa09ed",
-      "79fa09ed",
-      "fortisiem-agent-templates-allow-authenticated-para-3bcda5",
-      "fortisiem-agent-templates-allow-authenticated-parameter-inje"
-    ]
-  },
-  {
-    "slug": "fortimanager-admin-interface-bypass-exploited-9e85ba76",
-    "title": "FortiManager Admin Interface Bypass Exploited",
-    "summary": "An authentication bypass flaw in FortiManager and FortiAnalyzer administrative interfaces allows unauthenticated attackers to send crafted HTTP/HTTPS requests and execute arbitrary code. The flaw, rated CVSS 9.6, was exploited, with attackers uploading a file to /tmp/a_auth_keys.bak and using IPs 166.88.100.226, 13.193.195.208, 96.126.191.254, 107.149.105.246. Fortinet has issued a patch; administrators should update firmware immediately and monitor logs for unauthorized file creation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortimanager-admin-interface-bypass-exploited",
-      "article-9e85ba76",
-      "9e85ba76",
-      "fortimanager-admin-interface-bypass-exploited-3bcda5"
-    ]
-  },
-  {
-    "slug": "concurrent-execution-using-shared-resource-with-im-bc3efae3",
-    "title": "Concurrent execution using shared resource with improper synchronization in httpd",
-    "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "concurrent-execution-using-shared-resource-with-im",
-      "article-bc3efae3",
-      "bc3efae3",
-      "concurrent-execution-using-shared-resource-with-im-3bcda5",
-      "concurrent-execution-using-shared-resource-with-improper-syn"
-    ]
-  },
-  {
-    "slug": "denial-of-service-in-the-sslvpn-a47c0462",
-    "title": "Denial of service in the SSLVPN",
-    "summary": "CVSSv3 Score: 5.9 An excessive iteration vulnerability [CWE-834] in the FortiOS SSL VPN FTP proxy response parsing may allow a remote unauthenticated attacker to cause a Denial of Service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
-    "publishedAt": "2026-12-09T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "denial-of-service-in-the-sslvpn",
-      "article-a47c0462",
-      "a47c0462",
-      "denial-of-service-in-the-sslvpn-3bcda5"
-    ]
-  },
-  {
-    "slug": "microsoft-fixes-critical-asp-net-rce-vulnerability-5f895541",
-    "title": "Microsoft Fixes Critical ASP.NET RCE Vulnerability",
-    "summary": "A critical flaw in classic ASP.NET allows unauthenticated code execution on IIS servers with ASP.NET enabled. The vulnerability, identified as CVE-2026-142748 (NemesIIS), carries a CVSS score of 9.8 and has no known active exploitation. Microsoft released a patch in the latest security update; apply it immediately to eliminate the risk for all affected systems.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-    "publishedAt": "2026-12-09T06:42:54.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-fixes-critical-asp-net-rce-vulnerability",
-      "article-5f895541",
-      "5f895541",
-      "microsoft-fixes-critical-asp-net-rce-vulnerability-22cfdd"
     ]
   }
 ];
