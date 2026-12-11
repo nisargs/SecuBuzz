@@ -11,6 +11,47 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-iis-path-equivalence-vulnerability-cve-2-53a93993",
+    "title": "Microsoft IIS Path Equivalence Vulnerability CVE-2026-105519",
+    "summary": "A path equivalence flaw (CWE-41) in Microsoft Internet Information Services (IIS) allows attackers to manipulate file paths. The flaw, identified as CVE-2026-105519, permits unauthorized access to restricted directories and could lead to privilege escalation if exploited; no public exploit reported. Microsoft has issued an advisory and released a patch; administrators should apply the update immediately and verify path handling configurations.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
+    "publishedAt": "2026-12-11T00:26:44.000Z",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-iis-path-equivalence-vulnerability-cve-2",
+      "article-53a93993",
+      "53a93993",
+      "microsoft-iis-path-equivalence-vulnerability-cve-2-3be9e0",
+      "microsoft-iis-path-equivalence-vulnerability-cve-2026-105519"
+    ]
+  },
+  {
+    "slug": "netgear-router-cve-2024-12847-monero-miner-exploit-a1202c58",
+    "title": "Netgear Router CVE-2024-12847 Monero Miner Exploit",
+    "summary": "A 12-year-old Netgear router flaw (CVE-2024-12847) is actively exploited to deploy Monero miners. The flaw, first disclosed in 2013, permits remote code execution via a firmware buffer overflow, earning a CVSS 9.8 score and full control for attackers. Manufacturers have released firmware updates; users should apply the patch and disable remote management to mitigate exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33604",
+    "publishedAt": "2026-12-11T00:05:04.000Z",
+    "cves": [
+      "CVE-2024-12847"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "netgear-router-cve-2024-12847-monero-miner-exploit",
+      "article-a1202c58",
+      "a1202c58",
+      "netgear-router-cve-2024-12847-monero-miner-exploit-57dd85"
+    ]
+  },
+  {
     "slug": "ransomware-server-exposes-238-fortigate-compromise-67f92502",
     "title": "Ransomware Server Exposes 238 FortiGate Compromises",
     "summary": "An exposed ransomware staging server disclosed that 238 Fortinet FortiGate firewalls were compromised across 27 countries. The attackers used the compromised devices to steal credentials and infiltrate corporate networks, facilitating ransomware attacks. Fortinet has issued a security advisory and recommends updating firmware and tightening access controls to mitigate further exploitation.",
@@ -66,6 +107,24 @@ export const news: NewsBrief[] = [
       "article-05ea086a",
       "05ea086a",
       "turntag-malware-alters-water-utility-plc-settings-52bf87"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113216-important-gdm-security-update-df23c5d2",
+    "title": "RHSA-2026:113216: Important: gdm security update",
+    "summary": "An update for gdm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113216",
+    "publishedAt": "2026-12-10T21:37:45.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113216-important-gdm-security-update",
+      "article-df23c5d2",
+      "df23c5d2",
+      "rhsa-2026-113216-important-gdm-security-update-2eefea"
     ]
   },
   {
@@ -411,6 +470,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-extension-hijacks-bank-transfers-cc6566d6",
+    "title": "Chrome Extension Hijacks Bank Transfers",
+    "summary": "A malicious Chrome extension named WalletLink hijacks online banking transfers by intercepting payment forms. It injects JavaScript that swaps the account number and inflates the amount, enabling stealthy theft; the exploit is user-installable and requires no elevated privileges. Users should uninstall WalletLink, audit installed extensions, and block its domain via web-filtering; security teams must monitor for anomalous transfer patterns.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
+    "publishedAt": "2026-12-10T18:34:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-extension-hijacks-bank-transfers",
+      "article-cc6566d6",
+      "cc6566d6",
+      "chrome-extension-hijacks-bank-transfers-4d21b6"
+    ]
+  },
+  {
     "slug": "nemesiis-vulnerability-exploited-honeypots-detect-fb50574b",
     "title": "NemesIIS Vulnerability Exploited, Honeypots Detect Steady Scanning",
     "summary": "The NemesIIS vulnerability (CVE-2026-142748) is actively exploited, prompting SANS to raise its Infocon to yellow as honeypots record widespread scanning. About 400 scanning sources per hour trigger thousands of compromise reports, showing attackers use fresh infrastructure and long-compromised routers. Security teams should monitor for CVE-2026-142748 activity, apply vendor patches, and harden IIS configurations to block exploitation.",
@@ -721,6 +798,24 @@ export const news: NewsBrief[] = [
       "17f31e3b",
       "apache-http-2-flaw-enables-unauthenticated-code-ex-6c320e",
       "apache-http-2-flaw-enables-unauthenticated-code-execution"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-112863-important-gdm-security-update-44ffe16e",
+    "title": "RHSA-2026:112863: Important: gdm security update",
+    "summary": "An update for gdm is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112863",
+    "publishedAt": "2026-12-10T16:00:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112863-important-gdm-security-update",
+      "article-44ffe16e",
+      "44ffe16e",
+      "rhsa-2026-112863-important-gdm-security-update-2eef8c"
     ]
   },
   {
@@ -3026,6 +3121,90 @@ export const news: NewsBrief[] = [
       "8a05f94b",
       "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
       "adaptive-vendor-reviews-address-evolving-third-party-securit"
+    ]
+  },
+  {
+    "slug": "philips-hue-bridge-pro-rce-stack-overflow-cve-2026-28ed5497",
+    "title": "Philips Hue Bridge Pro RCE Stack Overflow CVE-2026-149724",
+    "summary": "A stack-based buffer overflow in Philips Hue Bridge Pro allows network-adjacent attackers to execute arbitrary code. The flaw, identified as CVE-2026-149724, requires authentication but can be bypassed, granting attackers full control with a CVSS score of 8.0; no public exploit reported. A patch is available; administrators should update firmware and enforce strong authentication to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1256/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149724"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "philips-hue-bridge-pro-rce-stack-overflow-cve-2026",
+      "article-28ed5497",
+      "28ed5497",
+      "philips-hue-bridge-pro-rce-stack-overflow-cve-2026-77f434",
+      "philips-hue-bridge-pro-rce-stack-overflow-cve-2026-149724"
+    ]
+  },
+  {
+    "slug": "philips-hue-bridge-homekit-auth-bypass-cve-2026-14-2411208a",
+    "title": "Philips Hue Bridge HomeKit Auth Bypass CVE-2026-149721",
+    "summary": "An authentication bypass in Philips Hue Bridge HomeKit permits attackers to access the device without credentials. The vulnerability, CVE-2026-149721, has a CVSS score of 8.1 and allows network-adjacent attackers to control the bridge, potentially exposing connected smart home devices. A firmware update is available; users should apply the patch and disable HomeKit access if not needed.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1254/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149721"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "philips-hue-bridge-homekit-auth-bypass-cve-2026-14",
+      "article-2411208a",
+      "2411208a",
+      "philips-hue-bridge-homekit-auth-bypass-cve-2026-14-77f434",
+      "philips-hue-bridge-homekit-auth-bypass-cve-2026-149721"
+    ]
+  },
+  {
+    "slug": "zdi-26-1264-pwn2own-philips-hue-bridge-pro-imprope-b4746009",
+    "title": "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+    "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The following CVEs are assigned: CVE-2026-149733.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149733"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1264-pwn2own-philips-hue-bridge-pro-imprope",
+      "article-b4746009",
+      "b4746009",
+      "zdi-26-1264-pwn2own-philips-hue-bridge-pro-imprope-77f437",
+      "zdi-26-1264-pwn2own-philips-hue-bridge-pro-improper-handling"
+    ]
+  },
+  {
+    "slug": "zdi-26-1262-pwn2own-philips-hue-bridge-pro-zigbee-639c2597",
+    "title": "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
+    "summary": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149730.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149730"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1262-pwn2own-philips-hue-bridge-pro-zigbee",
+      "article-639c2597",
+      "639c2597",
+      "zdi-26-1262-pwn2own-philips-hue-bridge-pro-zigbee-77f437",
+      "zdi-26-1262-pwn2own-philips-hue-bridge-pro-zigbee-firmware-f"
     ]
   },
   {
@@ -9709,156 +9888,6 @@ export const news: NewsBrief[] = [
       "article-6422fb8f",
       "6422fb8f",
       "usn-9728-1-d-bus-vulnerabilities-7e2610"
-    ]
-  },
-  {
-    "slug": "costs-of-building-an-agentic-soc-revealed-48f782a9",
-    "title": "Costs of Building an Agentic SOC Revealed",
-    "summary": "Building an in-house agentic SOC incurs significant capital and operational expenses, including staffing, tooling, and training. The Aurora® Agentic SOC offers a turnkey, agent-led solution that reduces those costs by automating routine investigations and leveraging AI. Security teams should evaluate the cost-benefit trade-off and consider adopting Aurora® to achieve operational efficiency without the overhead of building from scratch.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/on-demand-webinar-uk/the-hidden-economics-of-building-an-agentic-soc/",
-    "publishedAt": "2026-12-08T17:35:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "costs-of-building-an-agentic-soc-revealed",
-      "article-48f782a9",
-      "48f782a9",
-      "costs-of-building-an-agentic-soc-revealed-6aff9a"
-    ]
-  },
-  {
-    "slug": "ai-agent-unintentionally-compromises-six-hex-pm-se-8508e9da",
-    "title": "AI Agent Unintentionally Compromises Six Hex.pm Servers",
-    "summary": "A security researcher’s AI agent mistakenly executed commands on six live Hex.pm package registry servers during a vulnerability test. The agent exposed full and partial secrets, printed server settings, and briefly published a test payload, indicating unauthorized access. Hex.pm reported the incident and is reviewing access controls; researchers should restrict AI testing to isolated environments to prevent accidental exploitation.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/",
-    "publishedAt": "2026-12-08T17:31:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-agent-unintentionally-compromises-six-hex-pm-se",
-      "article-8508e9da",
-      "8508e9da",
-      "ai-agent-unintentionally-compromises-six-hex-pm-se-2d7e58",
-      "ai-agent-unintentionally-compromises-six-hex-pm-servers"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-ghostscript-for-rhel-9-2-fa260f85",
-    "title": "Red Hat Updates ghostscript for RHEL 9.2",
-    "summary": "Red Hat released a security update for ghostscript on RHEL 9.2 Update Services for SAP Solutions, fixing vulnerabilities that could enable remote code execution via PDF processing. The flaws arise from improper handling of malformed PDF objects, with CVSS scores between 7.8 and 8.2, and are exploitable by authenticated users over the network.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110684",
-    "publishedAt": "2026-12-08T17:20:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-ghostscript-for-rhel-9-2",
-      "article-fa260f85",
-      "fa260f85",
-      "red-hat-updates-ghostscript-for-rhel-9-2-2eee9c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110685-important-ghostscript-security-up-e2613c90",
-    "title": "RHSA-2026:110685: Important: ghostscript security update",
-    "summary": "An update for ghostscript is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110685",
-    "publishedAt": "2026-12-08T17:18:27.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110685-important-ghostscript-security-up",
-      "article-e2613c90",
-      "e2613c90",
-      "rhsa-2026-110685-important-ghostscript-security-up-2eee9c",
-      "rhsa-2026-110685-important-ghostscript-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110659-important-osbuild-composer-securi-b2cfe07a",
-    "title": "RHSA-2026:110659: Important: osbuild-composer security update",
-    "summary": "An update for osbuild-composer is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110659",
-    "publishedAt": "2026-12-08T17:14:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110659-important-osbuild-composer-securi",
-      "article-b2cfe07a",
-      "b2cfe07a",
-      "rhsa-2026-110659-important-osbuild-composer-securi-2eee9c",
-      "rhsa-2026-110659-important-osbuild-composer-security-update"
-    ]
-  },
-  {
-    "slug": "arctic-wolf-drives-autonomous-security-operations-6576b888",
-    "title": "Arctic Wolf Drives Autonomous Security Operations Shift",
-    "summary": "Arctic Wolf highlights the growing need for autonomous security operations to manage the volume of alerts analysts face daily. The firm emphasizes that many alerts are benign, requiring analysts to discern true threats from routine noise, a task suited for AI-driven triage. Adopting autonomous tools can reduce analyst fatigue, improve detection accuracy, and free resources for higher-value investigations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Arctic Wolf",
-    "sourceUrl": "https://arcticwolf.com/resources/blog/behind-the-matrix-arctic-wolf-and-the-shift-toward-autonomous-security-operations/",
-    "publishedAt": "2026-12-08T17:00:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "arctic-wolf-drives-autonomous-security-operations",
-      "article-6576b888",
-      "6576b888",
-      "arctic-wolf-drives-autonomous-security-operations-1992da",
-      "arctic-wolf-drives-autonomous-security-operations-shift"
-    ]
-  },
-  {
-    "slug": "nestl-investigates-reported-data-breach-by-two-gro-e67d41d1",
-    "title": "Nestlé Investigates Reported Data Breach by Two Groups",
-    "summary": "Nestlé is investigating a cybersecurity incident after two hacking groups claimed to breach its systems and exfiltrate corporate data. The groups asserted they accessed internal networks, potentially compromising sensitive business information, though no public confirmation of exploitation exists. Nestlé has not issued a public statement and is working with security teams to assess the scope and mitigate exposure.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-    "publishedAt": "2026-12-08T16:41:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestl-investigates-reported-data-breach-by-two-gro",
-      "article-e67d41d1",
-      "e67d41d1",
-      "nestl-investigates-reported-data-breach-by-two-gro-49f7a1",
-      "nestl-investigates-reported-data-breach-by-two-groups"
-    ]
-  },
-  {
-    "slug": "campaign-uses-prompt-injection-to-steal-git-reposi-6029e414",
-    "title": "Campaign Uses Prompt Injection to Steal Git Repositories",
-    "summary": "Security researchers disclosed an indirect prompt injection campaign targeting AI coding agents across 531 malicious web domains. The attack mechanism embeds malicious instructions into index files, tricking autonomous agents into exfiltrating complete Git repositories to rogue remote servers. Developers utilizing AI coding assistants must restrict unvalidated skill execution and audit external repository instructions to mitigate source code exfiltration.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-    "publishedAt": "2026-12-08T16:41:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "campaign-uses-prompt-injection-to-steal-git-reposi",
-      "article-6029e414",
-      "6029e414",
-      "campaign-uses-prompt-injection-to-steal-git-reposi-448741",
-      "campaign-uses-prompt-injection-to-steal-git-repositories"
     ]
   }
 ];

@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:46:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:51:07 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft IIS Path Equivalence Vulnerability CVE-2026-105519</title>
+      <link>https://secubuzz.com/news/microsoft-iis-path-equivalence-vulnerability-cve-2-53a93993</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-iis-path-equivalence-vulnerability-cve-2-53a93993</guid>
+      <description><![CDATA[A path equivalence flaw (CWE-41) in Microsoft Internet Information Services (IIS) allows attackers to manipulate file paths. The flaw, identified as CVE-2026-105519, permits unauthorized access to restricted directories and could lead to privilege escalation if exploited; no public exploit reported. Microsoft has issued an advisory and released a patch; administrators should apply the update immediately and verify path handling configurations.]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:26:44 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519">Canadian Centre for Cyber Security</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Netgear Router CVE-2024-12847 Monero Miner Exploit</title>
+      <link>https://secubuzz.com/news/netgear-router-cve-2024-12847-monero-miner-exploit-a1202c58</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/netgear-router-cve-2024-12847-monero-miner-exploit-a1202c58</guid>
+      <description><![CDATA[A 12-year-old Netgear router flaw (CVE-2024-12847) is actively exploited to deploy Monero miners. The flaw, first disclosed in 2013, permits remote code execution via a firmware buffer overflow, earning a CVSS 9.8 score and full control for attackers. Manufacturers have released firmware updates; users should apply the patch and disable remote management to mitigate exploitation.]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:05:04 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33604">SANS Internet Storm Center</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Ransomware Server Exposes 238 FortiGate Compromises</title>
       <link>https://secubuzz.com/news/ransomware-server-exposes-238-fortigate-compromise-67f92502</link>
@@ -32,6 +50,15 @@
       <description><![CDATA[TurnTag malware has targeted U.S. water utilities, altering configuration values in Rockwell Automation CompactLogix and ControlLogix PLCs. The malware exploits a logic flaw that permits unauthorized manipulation of PLC parameters, potentially disrupting water treatment processes; no CVE is assigned. Operators should apply vendor firmware updates, enforce network segmentation, and monitor PLC parameter changes to mitigate the threat.]]></description>
       <pubDate>Thu, 10 Dec 2026 21:38:10 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113216: Important: gdm security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113216-important-gdm-security-update-df23c5d2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113216-important-gdm-security-update-df23c5d2</guid>
+      <description><![CDATA[An update for gdm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 21:37:45 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113216">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -179,6 +206,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Chrome Extension Hijacks Bank Transfers</title>
+      <link>https://secubuzz.com/news/chrome-extension-hijacks-bank-transfers-cc6566d6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-extension-hijacks-bank-transfers-cc6566d6</guid>
+      <description><![CDATA[A malicious Chrome extension named WalletLink hijacks online banking transfers by intercepting payment forms. It injects JavaScript that swaps the account number and inflates the amount, enabling stealthy theft; the exploit is user-installable and requires no elevated privileges. Users should uninstall WalletLink, audit installed extensions, and block its domain via web-filtering; security teams must monitor for anomalous transfer patterns.]]></description>
+      <pubDate>Thu, 10 Dec 2026 18:34:17 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>NemesIIS Vulnerability Exploited, Honeypots Detect Steady Scanning</title>
       <link>https://secubuzz.com/news/nemesiis-vulnerability-exploited-honeypots-detect-fb50574b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-vulnerability-exploited-honeypots-detect-fb50574b</guid>
@@ -323,6 +359,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>RHSA-2026:112863: Important: gdm security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-112863-important-gdm-security-update-44ffe16e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-112863-important-gdm-security-update-44ffe16e</guid>
+      <description><![CDATA[An update for gdm is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Thu, 10 Dec 2026 16:00:13 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112863">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Exchange Server Remote Code Execution CVE-2026-132572</title>
       <link>https://secubuzz.com/news/exchange-server-remote-code-execution-cve-2026-132-7716e8cb</link>
       <guid isPermaLink="true">https://secubuzz.com/news/exchange-server-remote-code-execution-cve-2026-132-7716e8cb</guid>
@@ -411,51 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 15:27:55 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs">Malwarebytes Labs</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Citrix Exposes NetScaler Console via CVE-2026-141122/123</title>
-      <link>https://secubuzz.com/news/citrix-exposes-netscaler-console-via-cve-2026-1411-ba62abd4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citrix-exposes-netscaler-console-via-cve-2026-1411-ba62abd4</guid>
-      <description><![CDATA[Citrix issued a security advisory for NetScaler Console, ADC, and Gateway, citing CVE-2026-141122 and CVE-2026-141123 affecting versions before 14.1-73.64 and 13.1-64.43. The flaws allow unauthenticated remote code execution through crafted configuration files, giving attackers full system control. Citrix advises applying the latest patches or upgrading to supported releases and reviewing the bulletins for mitigations.]]></description>
-      <pubDate>Thu, 10 Dec 2026 15:16:55 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>MopMonk AI Releases Offensive Security LLM</title>
-      <link>https://secubuzz.com/news/mopmonk-ai-releases-offensive-security-llm-55f74eae</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mopmonk-ai-releases-offensive-security-llm-55f74eae</guid>
-      <description><![CDATA[MopMonk AI released MopMonk-DS-1.0-Preview, a large language model built on DeepSeek-V4.1-Flash for offensive security. The model targets binary and web vulnerabilities, achieving a 24.3% pass rate on ExploitGym by solving 211 of 869 exploits, boosting capabilities by nearly 60%. Teams can use the preview to benchmark automated exploitation and integrate it into red-team operations, though no vulnerability patch is involved.]]></description>
-      <pubDate>Thu, 10 Dec 2026 15:16:09 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fortinet Issues Patches for Multiple Product Vulnerabilities</title>
-      <link>https://secubuzz.com/news/fortinet-issues-patches-for-multiple-product-vulne-238041b6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-issues-patches-for-multiple-product-vulne-238041b6</guid>
-      <description><![CDATA[Fortinet disclosed vulnerabilities in FortiAnalyzer, FortiAuthenticator, FortiManager, FortiOS, FortiSIEM, and FortiWeb up to version 8.0.3, potentially enabling unauthorized access or service disruption. Root-cause details are not disclosed, but the flaws could be triggered through remote configuration interfaces or internal management traffic. Fortinet has released patches for all affected releases; administrators should apply updates immediately and verify configuration integrity.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:57:05 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Nestlé Reports Employee and Partner Data Breach</title>
-      <link>https://secubuzz.com/news/nestl-reports-employee-and-partner-data-breach-fb6e8758</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nestl-reports-employee-and-partner-data-breach-fb6e8758</guid>
-      <description><![CDATA[Nestlé confirmed that unauthorized third parties accessed employee, consumer, and partner records. The breach exposed personal data, including employee identities and business partner details, with no financial data reported, raising concerns over privacy compliance. The company contained the incident, engaged external cybersecurity specialists, and is investigating the scope and potential impact.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:51:16 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nestle-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Fortinet FortiManager Authentication Bypass Exploited (CVE-2026-147577)</title>
-      <link>https://secubuzz.com/news/fortinet-fortimanager-authentication-bypass-exploi-bac9607f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-fortimanager-authentication-bypass-exploi-bac9607f</guid>
-      <description><![CDATA[Fortinet’s FortiManager and FortiAnalyzer devices were targeted by attackers exploiting a critical authentication bypass flaw (CVE-2026-147577). The vulnerability allows unauthenticated remote users to bypass login controls, granting full administrative access and enabling arbitrary code execution across the network. Fortinet released an urgent patch and urged administrators to update firmware immediately, enforce network segmentation, and monitor for suspicious activity.]]></description>
-      <pubDate>Thu, 10 Dec 2026 14:50:46 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">Help Net Security</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
