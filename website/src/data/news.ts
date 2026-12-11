@@ -11,6 +11,85 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "f5-issues-patch-for-exploited-big-ip-apm-zero-day-03035919",
+    "title": "F5 Issues Patch for Exploited BIG-IP APM Zero-Day",
+    "summary": "F5 Networks warned that zero-day flaws in BIG-IP APM, AI Guardrails, and AI Red Team were exploited to execute code on appliances. The vulnerability, CVE-2026-144435, allows unauthenticated remote code execution with a CVSS of 9.8, and has been used in multiple attacks. F5 released an out-of-band patch; customers must upgrade firmware immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "publishedAt": "2026-12-11T09:34:17.000Z",
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "f5-issues-patch-for-exploited-big-ip-apm-zero-day",
+      "article-03035919",
+      "03035919",
+      "f5-issues-patch-for-exploited-big-ip-apm-zero-day-2553b4"
+    ]
+  },
+  {
+    "slug": "intel-reveals-network-card-drivers-enable-vm-escap-a0afaa5c",
+    "title": "Intel Reveals Network Card Drivers Enable VM Escape",
+    "summary": "Intel’s INT31 team showed that malicious cloud tenants could escape a VM by exploiting network card driver flaws, enabling host kernel code execution. The flaw uses improper privilege checks in packet handling, granting unauthenticated remote code execution with a CVSS of 8.5.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+    "publishedAt": "2026-12-11T09:33:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "intel-reveals-network-card-drivers-enable-vm-escap",
+      "article-a0afaa5c",
+      "a0afaa5c",
+      "intel-reveals-network-card-drivers-enable-vm-escap-7c4a5c",
+      "intel-reveals-network-card-drivers-enable-vm-escape"
+    ]
+  },
+  {
+    "slug": "microsoft-entra-enables-admins-to-block-identity-c-0b1ed6db",
+    "title": "Microsoft Entra Enables Admins to Block Identity Changes",
+    "summary": "Microsoft Entra introduces a resource policy that lets administrators preemptively block certain identity configuration changes before they are applied. The preview feature evaluates Microsoft Graph requests against tenant-assigned rules, allowing enforced assignments to deny or report-only assignments to log violations. Administrators should enable the preview, configure appropriate rules, and monitor the report-only logs to refine policies before enforcing them.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
+    "publishedAt": "2026-12-11T09:32:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-entra-enables-admins-to-block-identity-c",
+      "article-0b1ed6db",
+      "0b1ed6db",
+      "microsoft-entra-enables-admins-to-block-identity-c-7fb622",
+      "microsoft-entra-enables-admins-to-block-identity-changes"
+    ]
+  },
+  {
+    "slug": "microsoft-issues-out-of-band-patch-for-exploited-i-3b0dd0e1",
+    "title": "Microsoft Issues Out-of-Band Patch for Exploited IIS Flaw",
+    "summary": "Microsoft issued an out-of-band patch for an IIS flaw that could let attackers run arbitrary code on exposed servers. CVE-2026-105519 allows unauthenticated remote code execution with a CVSS of 9.2 and has been used in multiple attacks. Customers should apply the patch immediately and audit IIS configurations to eliminate exposed services.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+    "publishedAt": "2026-12-11T08:56:38.000Z",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-issues-out-of-band-patch-for-exploited-i",
+      "article-3b0dd0e1",
+      "3b0dd0e1",
+      "microsoft-issues-out-of-band-patch-for-exploited-i-c80998",
+      "microsoft-issues-out-of-band-patch-for-exploited-iis-flaw"
+    ]
+  },
+  {
     "slug": "windows-hello-sign-in-broken-by-december-update-f995726e",
     "title": "Windows Hello Sign-In Broken by December Update",
     "summary": "Microsoft’s December KB5135566 update caused Windows Hello sign-in failures for some users. The update introduced a flaw that disrupts biometric authentication, preventing users from accessing accounts; no remote code execution or data exposure is reported. Microsoft is working on a fix and will release a patch in an upcoming update; users should monitor for the update and use alternate authentication.",
@@ -102,6 +181,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "top-soar-tools-for-small-businesses-2027-3a5c9f87",
+    "title": "Top SOAR Tools for Small Businesses 2027",
+    "summary": "The article reviews ten no-code and low-code SOAR platforms that have become accessible to small businesses in 2027. These solutions automate repetitive response tasks, enrich alerts, and quarantine threats without requiring dedicated security engineers or extensive playbook development. Organizations should evaluate pricing, integration capabilities, and vendor support before adopting a platform to ensure alignment with existing security workflows.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/soar-tools-for-small-businesses-2027/",
+    "publishedAt": "2026-12-11T07:37:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-soar-tools-for-small-businesses-2027",
+      "article-3a5c9f87",
+      "3a5c9f87",
+      "top-soar-tools-for-small-businesses-2027-3461b7"
+    ]
+  },
+  {
     "slug": "top-siem-solutions-address-indian-security-and-reg-ebaa385b",
     "title": "Top SIEM Solutions Address Indian Security and Regulatory Requirements",
     "summary": "Regulatory mandates including CERT-In six-hour incident reporting and the Digital Personal Data Protection Act drive SIEM adoption across Indian organizations. Security Information and Event Management systems aggregate logs from enterprise and government bodies to monitor a rapidly digitizing economy. Security teams utilize top SIEM tools to fulfill log-retention expectations and respond efficiently to targeted threats.",
@@ -136,6 +233,43 @@ export const news: NewsBrief[] = [
       "article-77ae302b",
       "77ae302b",
       "verimorph-shortens-credential-lifespan-to-minutes-2eeacb"
+    ]
+  },
+  {
+    "slug": "siem-tool-pricing-comparison-2027-af62d3b6",
+    "title": "SIEM Tool Pricing Comparison 2027",
+    "summary": "The comparison examines ten SIEM platforms, highlighting how data ingestion volume, retention, and compute pricing models drive total cost of ownership. Tiered feature sets, premium support, and integrated SOAR modules can cause significant bill variations even for similar headline rates. Decision makers should model realistic log volumes and evaluate support options to avoid unexpected cost spikes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/siem-tools-pricing-comparison-2027/",
+    "publishedAt": "2026-12-11T07:29:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "siem-tool-pricing-comparison-2027",
+      "article-af62d3b6",
+      "af62d3b6",
+      "siem-tool-pricing-comparison-2027-2853e9"
+    ]
+  },
+  {
+    "slug": "thai-leader-s-iphone-targeted-by-persistent-spywar-35140999",
+    "title": "Thai Leader’s iPhone Targeted by Persistent Spyware",
+    "summary": "iPhone of Thai opposition leader Natthaphong Ruengpanyawut was compromised by Paragon spyware. The spyware, designed to survive reboots and iOS updates, enabled message theft and persisted across multiple attacks between February and June, indicating advanced persistence capabilities.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "publishedAt": "2026-12-11T07:19:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "thai-leader-s-iphone-targeted-by-persistent-spywar",
+      "article-35140999",
+      "35140999",
+      "thai-leader-s-iphone-targeted-by-persistent-spywar-5cb449",
+      "thai-leader-s-iphone-targeted-by-persistent-spyware"
     ]
   },
   {
@@ -1540,6 +1674,89 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-addresses-exchange-denial-of-service-cve-02fdde8a",
+    "title": "Microsoft Addresses Exchange Denial-of-Service CVE",
+    "summary": "Microsoft released a cumulative update for Exchange Subscription Edition that mitigates CVE-2026-132577, a denial-of-service flaw affecting server availability. The vulnerability permits attackers to trigger a crash via malformed requests, resulting in a temporary service outage without code execution. Microsoft advises installing the cumulative update and monitoring for abnormal traffic patterns to prevent exploitation.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132577"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-addresses-exchange-denial-of-service-cve",
+      "article-02fdde8a",
+      "02fdde8a",
+      "microsoft-addresses-exchange-denial-of-service-cve-1fcf9f"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-spoofing-vulnerability-cve-2026-44b79336",
+    "title": "Microsoft Exchange Spoofing Vulnerability CVE-2026-132578",
+    "summary": "CVE-2026-132578 is a spoofing flaw in Microsoft Exchange Server that lets attackers forge email headers to impersonate legitimate senders. The flaw stems from inadequate validation of the 'From' field during routing, enabling phishing or spoofed delivery without authentication. Microsoft released a cumulative update; admins should apply Exchange Subscription Edition Cumulative Update 1 and consult the FAQ for deployment guidance.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132578"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-spoofing-vulnerability-cve-2026",
+      "article-44b79336",
+      "44b79336",
+      "microsoft-exchange-spoofing-vulnerability-cve-2026-1fcf9f",
+      "microsoft-exchange-spoofing-vulnerability-cve-2026-132578"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-server-elevation-of-privilege-f-5493e83c",
+    "title": "Microsoft Exchange Server Elevation of Privilege Flaw CVE-2026-139917",
+    "summary": "Microsoft disclosed CVE-2026-139917, an Elevation of Privilege vulnerability affecting Microsoft Exchange Server deployments. The advisory provides no additional technical root cause, severity score, or exploitation status beyond the privilege escalation classification in the title. Microsoft added an FAQ on special circumstances for installing Exchange Subscription Edition Cumulative Update 1 and directs Exchange Server customers to the related Exchange Blog Post.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-139917"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-server-elevation-of-privilege-f",
+      "article-5493e83c",
+      "5493e83c",
+      "microsoft-exchange-server-elevation-of-privilege-f-1fcc62",
+      "microsoft-exchange-server-elevation-of-privilege-flaw-cve-20"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-server-elevation-vulnerability-467c38f3",
+    "title": "Microsoft Exchange Server Elevation Vulnerability CVE-2026-139921",
+    "summary": "A CVE-2026-139921 elevation of privilege flaw exists in Microsoft Exchange Server. The flaw allows privileged escalation under specific conditions during installation of Exchange Subscription Edition Cumulative Update 1, potentially enabling attackers to gain higher access. Microsoft recommends applying the cumulative update and reviewing the FAQ for mitigation steps.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-139921"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-server-elevation-vulnerability",
+      "article-467c38f3",
+      "467c38f3",
+      "microsoft-exchange-server-elevation-vulnerability-1fcc62",
+      "microsoft-exchange-server-elevation-vulnerability-cve-2026-1"
+    ]
+  },
+  {
     "slug": "microsoft-exchange-elevation-of-privilege-vulnerab-5856efff",
     "title": "Microsoft Exchange Elevation of Privilege Vulnerability CVE-2026-132570",
     "summary": "Microsoft Exchange Server contains an elevation of privilege flaw that allows authenticated users to gain higher privileges on the server. The vulnerability, identified as CVE-2026-132570, exploits a flaw in the Exchange mailbox database access control logic. Microsoft recommends applying the latest cumulative update for Exchange Server; no work-arounds are available, and administrators should verify mailbox permissions.",
@@ -2776,6 +2993,24 @@ export const news: NewsBrief[] = [
       "article-94b71790",
       "94b71790",
       "gchq-recruitment-target-dropped-third-year-20b4a8"
+    ]
+  },
+  {
+    "slug": "wiz-dev-companion-enhances-ai-coding-security-c1204cb1",
+    "title": "Wiz Dev Companion Enhances AI Coding Security",
+    "summary": "Wiz launched Dev Companion, a preview tool embedding security checks into AI coding agents like Claude Code, Cursor, Copilot, and Codex. The companion scans code as the agent writes it, flagging vulnerabilities before they reach the repository, cutting insecure code injection. Users enable the preview in agent settings and review flagged items in real time, with Wiz offering remediation guidance.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/introducing-wiz-dev-companion",
+    "publishedAt": "2026-12-10T13:29:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-dev-companion-enhances-ai-coding-security",
+      "article-c1204cb1",
+      "c1204cb1",
+      "wiz-dev-companion-enhances-ai-coding-security-f54dd0"
     ]
   },
   {
@@ -9521,263 +9756,6 @@ export const news: NewsBrief[] = [
       "article-f2e71f8e",
       "f2e71f8e",
       "red-hat-updates-gstreamer1-for-security-2eeefa"
-    ]
-  },
-  {
-    "slug": "microsoft-teams-android-vulnerability-could-let-ha-514c7b71",
-    "title": "Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts",
-    "summary": "Microsoft patched a vulnerability in Teams for Android that could let a signed-in attacker steal another participant’s login tokens through an alert displayed during a meeting. The attacker needs permission to send messages in the meeting, and the target must tap the alert in the Android app.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/microsoft-teams-android-flaw/",
-    "publishedAt": "2026-12-09T03:46:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-teams-android-vulnerability-could-let-ha",
-      "article-514c7b71",
-      "514c7b71",
-      "microsoft-teams-android-vulnerability-could-let-ha-3a31e3",
-      "microsoft-teams-android-vulnerability-could-let-hackers-stea"
-    ]
-  },
-  {
-    "slug": "microsoft-iis-nemesiis-flaw-lets-hackers-take-over-74a115f6",
-    "title": "Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request",
-    "summary": "Microsoft has released a security update for NemesIIS, a critical vulnerability that lets an attacker run code on an affected Microsoft Internet Information Services (IIS) web server with a single HTTP request. Searchlight Cyber reproduced the issue on a fresh Windows installation with IIS and ASP.NET enabled and the default website configuration left unchanged.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nemesiis-vulnerability/",
-    "publishedAt": "2026-12-09T02:56:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-iis-nemesiis-flaw-lets-hackers-take-over",
-      "article-74a115f6",
-      "74a115f6",
-      "microsoft-iis-nemesiis-flaw-lets-hackers-take-over-2a170a",
-      "microsoft-iis-nemesiis-flaw-lets-hackers-take-over-web-serve"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-ghostscript-security-update-a6248b66",
-    "title": "Red Hat Issues Ghostscript Security Update",
-    "summary": "Red Hat released a security update for Ghostscript on RHEL 8.8 Update Services for SAP and Telecommunications. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via CVE links. Users should apply the Ghostscript update immediately to mitigate the identified security risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111015",
-    "publishedAt": "2026-12-09T02:06:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-ghostscript-security-update",
-      "article-a6248b66",
-      "a6248b66",
-      "red-hat-issues-ghostscript-security-update-2eeef9"
-    ]
-  },
-  {
-    "slug": "asian-financial-centers-hit-by-multiple-breaches-d115f10b",
-    "title": "Asian Financial Centers Hit by Multiple Breaches",
-    "summary": "Threat actors breached financial institutions in South Korea, Singapore, and Hong Kong within days, compromising customer data and operational systems. The attacks exploited known vulnerabilities and credential theft, exposing sensitive financial information and disrupting banking services; no evidence of ransomware was reported.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-    "publishedAt": "2026-12-09T02:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "asian-financial-centers-hit-by-multiple-breaches",
-      "article-d115f10b",
-      "d115f10b",
-      "asian-financial-centers-hit-by-multiple-breaches-5848fb"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-ghostscript-update-for-rhel-8-6-1ab19f75",
-    "title": "Red Hat Issues Ghostscript Update for RHEL 8.6",
-    "summary": "Red Hat released a security update for Ghostscript on RHEL 8.6 Advanced Mission Critical and Extended Update Support. The update addresses multiple vulnerabilities rated Important by Red Hat Product Security, each with a CVSS base score available via CVE links. Users should apply the Ghostscript update immediately to mitigate the identified security risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111011",
-    "publishedAt": "2026-12-09T01:54:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-ghostscript-update-for-rhel-8-6",
-      "article-1ab19f75",
-      "1ab19f75",
-      "red-hat-issues-ghostscript-update-for-rhel-8-6-2eeef9"
-    ]
-  },
-  {
-    "slug": "chrome-159-released-for-android-42397f6d",
-    "title": "Chrome 159 Released for Android",
-    "summary": "Google released Chrome 159 for Android, providing stability and performance improvements across the mobile browser. The update includes the same security fixes as the corresponding desktop releases, ensuring consistent protection across platforms. Administrators should update via Google Play within the next few days to maintain up-to-date security posture and compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01806572868.html",
-    "publishedAt": "2026-12-09T01:45:15.694Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-159-released-for-android",
-      "article-42397f6d",
-      "42397f6d",
-      "chrome-159-released-for-android-3babe0"
-    ]
-  },
-  {
-    "slug": "ubuntu-php-regression-fixes-multiple-vulnerabiliti-8b3f294b",
-    "title": "Ubuntu PHP Regression Fixes Multiple Vulnerabilities",
-    "summary": "Ubuntu 26.10 and 26.04 LTS face PHP regression vulnerabilities in worker shutdown, OpenSSL-signed Phar archives, and CGI path handling. The flaws stem from improper memory management and signature verification, enabling arbitrary code execution or denial of service; CVE-2026-129182 is identified. Ubuntu has released an update correcting these regressions; administrators should apply the latest PHP package to mitigate the risks.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9185-2",
-    "publishedAt": "2026-12-09T00:54:11.000Z",
-    "cves": [
-      "CVE-2026-129182"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-php-regression-fixes-multiple-vulnerabiliti",
-      "article-8b3f294b",
-      "8b3f294b",
-      "ubuntu-php-regression-fixes-multiple-vulnerabiliti-7e77ee",
-      "ubuntu-php-regression-fixes-multiple-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "nemesiis-exploits-asp-net-machine-keys-via-cve-202-cae73a79",
-    "title": "NemesIIS Exploits ASP.NET Machine Keys via CVE-2026-142748",
-    "summary": "NemesIIS exploits a flaw in ASP.NET machine key handling, identified as CVE-2026-142748, targeting IIS web servers. The flaw lets attackers decrypt machine keys and inject code, enabling remote execution even on patched systems. Microsoft has released an out-of-band patch; administrators should update IIS to the latest version and disable legacy machine key encryption if possible.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Sophos Threat Research",
-    "sourceUrl": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
-    "publishedAt": "2026-12-09T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-exploits-asp-net-machine-keys-via-cve-202",
-      "article-cae73a79",
-      "cae73a79",
-      "nemesiis-exploits-asp-net-machine-keys-via-cve-202-759da5",
-      "nemesiis-exploits-asp-net-machine-keys-via-cve-2026-142748"
-    ]
-  },
-  {
-    "slug": "threatwatch-nemesiis-cve-2026-142748-tracker-464ebce0",
-    "title": "ThreatWatch: NemesIIS (CVE-2026-142748) Tracker",
-    "summary": "GreyNoise is tracking threat activity assessed to be related to CVE-2026-142748, also known as NemesIIS: IPs targeting the vulnerability, IPs focused on Microsoft IIS and Exchange, and the disclosure timeline.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "GreyNoise Labs",
-    "sourceUrl": "https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker",
-    "publishedAt": "2026-12-09T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "threatwatch-nemesiis-cve-2026-142748-tracker",
-      "article-464ebce0",
-      "464ebce0",
-      "threatwatch-nemesiis-cve-2026-142748-tracker-7a3cea"
-    ]
-  },
-  {
-    "slug": "uk-unveils-national-cyber-action-plan-75eb324a",
-    "title": "UK Unveils National Cyber Action Plan",
-    "summary": "The UK government has launched its National Cyber Action Plan, a policy aimed at strengthening cyber defenses across the country. The plan emphasizes mandatory adoption of basic security controls by all organizations to counter criminal and state-sponsored hacking threats. Implementation will involve guidance, compliance monitoring, and potential regulatory enforcement to ensure widespread baseline security practices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/uk-national-cyber-action-plan",
-    "publishedAt": "2026-12-09T00:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "uk-unveils-national-cyber-action-plan",
-      "article-75eb324a",
-      "75eb324a",
-      "uk-unveils-national-cyber-action-plan-5c8f5b"
-    ]
-  },
-  {
-    "slug": "gitlab-patch-release-19-6-3-19-5-10-19-4-12-fe2a61fc",
-    "title": "GitLab Patch Release: 19.6.3, 19.5.10, 19.4.12",
-    "summary": "On December 9, 2026, we released versions 19.6.3, 19.5.10, 19.4.12 for GitLab Community Edition (CE) and Enterprise Edition (EE). These versions contain important bug and security fixes, and we strongly recommend that all self-managed GitLab installations be upgraded to one of these versions immediately. GitLab releases fixes for vulnerabilities in patch releases. The vulnerabilities are tracked as CVE-2026-109113, CVE-2026-137111, CVE-2026-137112.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "GitLab Security Releases",
-    "sourceUrl": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/",
-    "publishedAt": "2026-12-09T00:00:00.000Z",
-    "cves": [
-      "CVE-2026-109113",
-      "CVE-2026-137111",
-      "CVE-2026-137112",
-      "CVE-2026-1006",
-      "CVE-2026-13349",
-      "CVE-2026-100167",
-      "CVE-2026-144707",
-      "CVE-2026-92884",
-      "CVE-2026-137740",
-      "CVE-2026-141365",
-      "CVE-2026-145260",
-      "CVE-2026-141181",
-      "CVE-2026-110942",
-      "CVE-2026-135063",
-      "CVE-2026-107339",
-      "CVE-2026-146781",
-      "CVE-2026-108294",
-      "CVE-2026-102431",
-      "CVE-2026-140331",
-      "CVE-2026-18735",
-      "CVE-2026-102494",
-      "CVE-2026-137125",
-      "CVE-2026-137811",
-      "CVE-2026-108091",
-      "CVE-2026-19227",
-      "CVE-2026-104903",
-      "CVE-2026-103689",
-      "CVE-2026-144987",
-      "CVE-2026-144986",
-      "CVE-2026-139868"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-patch-release-19-6-3-19-5-10-19-4-12",
-      "article-fe2a61fc",
-      "fe2a61fc",
-      "gitlab-patch-release-19-6-3-19-5-10-19-4-12-1f34b0"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-flatpak-security-update-a0702fe8",
-    "title": "Red Hat Releases Flatpak Security Update",
-    "summary": "Red Enterprise Linux 10 now receives a flatpak security update addressing multiple vulnerabilities. The update, rated Important by Red Hat Product Security, mitigates unspecified flaws that could allow privilege escalation or code execution, though no CVE identifiers are listed. Users should apply the latest flatpak package via the RHEL package manager to ensure protection against the identified weaknesses.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110820",
-    "publishedAt": "2026-12-08T23:48:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-flatpak-security-update",
-      "article-a0702fe8",
-      "a0702fe8",
-      "red-hat-releases-flatpak-security-update-2eeea3"
     ]
   }
 ];

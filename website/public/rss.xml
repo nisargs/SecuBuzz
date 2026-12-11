@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:48:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:47:35 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>F5 Issues Patch for Exploited BIG-IP APM Zero-Day</title>
+      <link>https://secubuzz.com/news/f5-issues-patch-for-exploited-big-ip-apm-zero-day-03035919</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/f5-issues-patch-for-exploited-big-ip-apm-zero-day-03035919</guid>
+      <description><![CDATA[F5 Networks warned that zero-day flaws in BIG-IP APM, AI Guardrails, and AI Red Team were exploited to execute code on appliances. The vulnerability, CVE-2026-144435, allows unauthenticated remote code execution with a CVSS of 9.8, and has been used in multiple attacks. F5 released an out-of-band patch; customers must upgrade firmware immediately to mitigate the risk.]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:34:17 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Intel Reveals Network Card Drivers Enable VM Escape</title>
+      <link>https://secubuzz.com/news/intel-reveals-network-card-drivers-enable-vm-escap-a0afaa5c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/intel-reveals-network-card-drivers-enable-vm-escap-a0afaa5c</guid>
+      <description><![CDATA[Intel’s INT31 team showed that malicious cloud tenants could escape a VM by exploiting network card driver flaws, enabling host kernel code execution. The flaw uses improper privilege checks in packet handling, granting unauthenticated remote code execution with a CVSS of 8.5.]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:33:14 GMT</pubDate>
+      <source url="https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Entra Enables Admins to Block Identity Changes</title>
+      <link>https://secubuzz.com/news/microsoft-entra-enables-admins-to-block-identity-c-0b1ed6db</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-entra-enables-admins-to-block-identity-c-0b1ed6db</guid>
+      <description><![CDATA[Microsoft Entra introduces a resource policy that lets administrators preemptively block certain identity configuration changes before they are applied. The preview feature evaluates Microsoft Graph requests against tenant-assigned rules, allowing enforced assignments to deny or report-only assignments to log violations. Administrators should enable the preview, configure appropriate rules, and monitor the report-only logs to refine policies before enforcing them.]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:32:40 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Microsoft Issues Out-of-Band Patch for Exploited IIS Flaw</title>
+      <link>https://secubuzz.com/news/microsoft-issues-out-of-band-patch-for-exploited-i-3b0dd0e1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-out-of-band-patch-for-exploited-i-3b0dd0e1</guid>
+      <description><![CDATA[Microsoft issued an out-of-band patch for an IIS flaw that could let attackers run arbitrary code on exposed servers. CVE-2026-105519 allows unauthenticated remote code execution with a CVSS of 9.2 and has been used in multiple attacks. Customers should apply the patch immediately and audit IIS configurations to eliminate exposed services.]]></description>
+      <pubDate>Fri, 11 Dec 2026 08:56:38 GMT</pubDate>
+      <source url="https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Windows Hello Sign-In Broken by December Update</title>
       <link>https://secubuzz.com/news/windows-hello-sign-in-broken-by-december-update-f995726e</link>
@@ -53,6 +89,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Top SOAR Tools for Small Businesses 2027</title>
+      <link>https://secubuzz.com/news/top-soar-tools-for-small-businesses-2027-3a5c9f87</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-soar-tools-for-small-businesses-2027-3a5c9f87</guid>
+      <description><![CDATA[The article reviews ten no-code and low-code SOAR platforms that have become accessible to small businesses in 2027. These solutions automate repetitive response tasks, enrich alerts, and quarantine threats without requiring dedicated security engineers or extensive playbook development. Organizations should evaluate pricing, integration capabilities, and vendor support before adopting a platform to ensure alignment with existing security workflows.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:37:17 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/soar-tools-for-small-businesses-2027/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Top SIEM Solutions Address Indian Security and Regulatory Requirements</title>
       <link>https://secubuzz.com/news/top-siem-solutions-address-indian-security-and-reg-ebaa385b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/top-siem-solutions-address-indian-security-and-reg-ebaa385b</guid>
@@ -69,6 +114,24 @@
       <pubDate>Fri, 11 Dec 2026 07:30:11 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/">Help Net Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>SIEM Tool Pricing Comparison 2027</title>
+      <link>https://secubuzz.com/news/siem-tool-pricing-comparison-2027-af62d3b6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/siem-tool-pricing-comparison-2027-af62d3b6</guid>
+      <description><![CDATA[The comparison examines ten SIEM platforms, highlighting how data ingestion volume, retention, and compute pricing models drive total cost of ownership. Tiered feature sets, premium support, and integrated SOAR modules can cause significant bill variations even for similar headline rates. Decision makers should model realistic log volumes and evaluate support options to avoid unexpected cost spikes.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:29:53 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/siem-tools-pricing-comparison-2027/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Thai Leader’s iPhone Targeted by Persistent Spyware</title>
+      <link>https://secubuzz.com/news/thai-leader-s-iphone-targeted-by-persistent-spywar-35140999</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/thai-leader-s-iphone-targeted-by-persistent-spywar-35140999</guid>
+      <description><![CDATA[iPhone of Thai opposition leader Natthaphong Ruengpanyawut was compromised by Paragon spyware. The spyware, designed to survive reboots and iOS updates, enabled message theft and persisted across multiple attacks between February and June, indicating advanced persistence capabilities.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:19:57 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html">The Hacker News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Citrix Releases Patches for Six NetScaler RCE Flaws</title>
@@ -393,69 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 20:15:36 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113207">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ShinyHunters FBI breach exposed sensitive data of at least 100,000 people</title>
-      <link>https://secubuzz.com/news/shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/shinyhunters-fbi-breach-exposed-sensitive-data-of-ca4aba25</guid>
-      <description><![CDATA[The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.]]></description>
-      <pubDate>Thu, 10 Dec 2026 19:39:59 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/">BleepingComputer</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Supply Chain Risks Amplify Industry Cyberattack Impact</title>
-      <link>https://secubuzz.com/news/supply-chain-risks-amplify-industry-cyberattack-im-88394fd7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/supply-chain-risks-amplify-industry-cyberattack-im-88394fd7</guid>
-      <description><![CDATA[Industries increasingly depend on shared operational technology and software supply chains, raising the economic impact of cyberattacks. Experts warn that a single compromised system can cascade through interconnected networks, causing widespread operational disruptions. Organizations should diversify supply chains, implement rigorous vendor risk assessments, and enforce zero-trust principles to mitigate cascading failures.]]></description>
-      <pubDate>Thu, 10 Dec 2026 19:38:50 GMT</pubDate>
-      <source url="https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>USN-9753-2: CUPS regression</title>
-      <link>https://secubuzz.com/news/usn-9753-2-cups-regression-c35983a2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9753-2-cups-regression-c35983a2</guid>
-      <description><![CDATA[USN-9753-1 fixed vulnerabilities in CUPS. This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. This update disables support for job ticket comments by default. (CVE-2026-107655) It was discovered that CUPS did not properly handle job submission timeouts while a Send-Document request was in progress.]]></description>
-      <pubDate>Thu, 10 Dec 2026 19:37:44 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9753-2">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>SolarWinds Web Help Desk Exposes RCE and Access Control Flaws</title>
-      <link>https://secubuzz.com/news/solarwinds-web-help-desk-exposes-rce-and-access-co-4c4fc7df</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/solarwinds-web-help-desk-exposes-rce-and-access-co-4c4fc7df</guid>
-      <description><![CDATA[SolarWinds issued a security advisory for Web Help Desk, citing two critical flaws: RCE (CVE-2026-28333) and broken access control (CVE-2026-127238). The RCE flaw lets unauthenticated attackers run arbitrary code via crafted HTTP requests; the access control bug enables privilege escalation. Apply vendor patches or upgrade to the latest Web Help Desk release to mitigate the vulnerabilities.]]></description>
-      <pubDate>Thu, 10 Dec 2026 19:35:10 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Mbed TLS Vulnerabilities Allow Client Cert Bypass</title>
-      <link>https://secubuzz.com/news/mbed-tls-vulnerabilities-allow-client-cert-bypass-3f44f9fd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mbed-tls-vulnerabilities-allow-client-cert-bypass-3f44f9fd</guid>
-      <description><![CDATA[Ubuntu’s Mbed TLS library has two flaws that can compromise secure connections. CVE-2026-93776 lets a remote attacker resume a TLS session with a different virtual host, bypassing client-certificate authentication, and another flaw leaks key material via speculative-execution side-channels. Ubuntu released an update that separates session caches and adds host-policy enforcement; users should patch to stop authentication bypass and key leakage.]]></description>
-      <pubDate>Thu, 10 Dec 2026 19:23:09 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9785-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Unemployment Systems Targeted in 17-State Cyberattacks</title>
-      <link>https://secubuzz.com/news/unemployment-systems-targeted-in-17-state-cyberatt-205426a4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/unemployment-systems-targeted-in-17-state-cyberatt-205426a4</guid>
-      <description><![CDATA[Cyberattacks disrupted unemployment systems in at least 17 U.S. states, enabling fraudsters to file claims in deceased individuals' names. Attackers exploited system vulnerabilities to alter claimants’ bank details, redirecting payouts and compromising state financial integrity. State agencies must apply security patches, enforce multi-factor authentication, and monitor anomalous claim activity to mitigate further fraud.]]></description>
-      <pubDate>Thu, 10 Dec 2026 19:17:17 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states">Malwarebytes Labs</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Cisco Announces Upcoming Firewall Security Advisories</title>
-      <link>https://secubuzz.com/news/cisco-announces-upcoming-firewall-security-advisor-434fe41a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-announces-upcoming-firewall-security-advisor-434fe41a</guid>
-      <description><![CDATA[Cisco PSIRT will publish security advisories on December 16, 2026, detailing vulnerabilities in Secure Firewall ASA and FTD software. The advisories will include fixed software releases, and Cisco recommends customers upgrade to the indicated versions to remediate the disclosed issues. The security impact rating for the upcoming advisories is informational, indicating no immediate exploitation risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 19:15:00 GMT</pubDate>
-      <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+December+16%2C+2026%2C+Security+Advisories%26vs_k%3D1">Cisco PSIRT</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
