@@ -11,6 +11,155 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "windows-hello-sign-in-broken-by-december-update-f995726e",
+    "title": "Windows Hello Sign-In Broken by December Update",
+    "summary": "Microsoft’s December KB5135566 update caused Windows Hello sign-in failures for some users. The update introduced a flaw that disrupts biometric authentication, preventing users from accessing accounts; no remote code execution or data exposure is reported. Microsoft is working on a fix and will release a patch in an upcoming update; users should monitor for the update and use alternate authentication.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "publishedAt": "2026-12-11T08:23:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-hello-sign-in-broken-by-december-update",
+      "article-f995726e",
+      "f995726e",
+      "windows-hello-sign-in-broken-by-december-update-45a59f"
+    ]
+  },
+  {
+    "slug": "fbi-jobs-portal-breach-exposes-100-000-personal-re-b3768fe9",
+    "title": "FBI Jobs Portal Breach Exposes 100,000 Personal Records",
+    "summary": "A hack of the FBI Jobs Portal exposed personal data of White House personnel, federal judges, and congressional staff. The breach compromised sensitive information for at least 100,000 individuals, raising risks of identity theft and targeted phishing. Lawmakers have called for investigation, and affected individuals should monitor for suspicious activity while the FBI secures the portal and notifies victims.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+    "publishedAt": "2026-12-11T08:15:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fbi-jobs-portal-breach-exposes-100-000-personal-re",
+      "article-b3768fe9",
+      "b3768fe9",
+      "fbi-jobs-portal-breach-exposes-100-000-personal-re-6687f4",
+      "fbi-jobs-portal-breach-exposes-100-000-personal-records"
+    ]
+  },
+  {
+    "slug": "gitlab-hides-ai-agent-instructions-in-work-items-c9f5ee65",
+    "title": "GitLab Hides AI Agent Instructions in Work Items",
+    "summary": "GitLab’s 19.2 release introduced hidden instructions for AI coding agents embedded in issue and task pages. The concealed block directs agents to a file on gitlab.com that the vendor can alter, potentially enabling malicious code execution. Users should review AI agent settings, avoid following hidden links, and apply vendor updates that remove the instructions.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "publishedAt": "2026-12-11T08:13:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-hides-ai-agent-instructions-in-work-items",
+      "article-c9f5ee65",
+      "c9f5ee65",
+      "gitlab-hides-ai-agent-instructions-in-work-items-3aa6d9"
+    ]
+  },
+  {
+    "slug": "soar-tools-for-startups-10-leading-options-f5166209",
+    "title": "SOAR Tools for Startups: 10 Leading Options",
+    "summary": "The article reviews ten SOAR solutions designed for startup environments. It shows how SOAR tools consolidate alerts from EDRs, cloud consoles, and identity providers, cutting manual investigation time and reducing alert fatigue. Startups should evaluate these options, implement a chosen platform, and integrate it with existing controls to streamline incident response.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/soar-tools-for-startups-2027/",
+    "publishedAt": "2026-12-11T07:42:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "soar-tools-for-startups-10-leading-options",
+      "article-f5166209",
+      "f5166209",
+      "soar-tools-for-startups-10-leading-options-3d651c"
+    ]
+  },
+  {
+    "slug": "small-businesses-adopt-low-code-soar-platforms-12e5a178",
+    "title": "Small Businesses Adopt Low-Code SOAR Platforms",
+    "summary": "The article outlines how small businesses are adopting low-code SOAR platforms to automate security operations. These platforms replace manual playbook creation, enabling lean teams to enrich alerts, quarantine assets, and orchestrate responses without dedicated engineers. The piece lists ten leading options for 2027, illustrating the growing accessibility of SOAR for smaller organizations.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/soar-tools-for-small-businesses-10-leading-options-in-2027/",
+    "publishedAt": "2026-12-11T07:39:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "small-businesses-adopt-low-code-soar-platforms",
+      "article-12e5a178",
+      "12e5a178",
+      "small-businesses-adopt-low-code-soar-platforms-651537"
+    ]
+  },
+  {
+    "slug": "top-siem-solutions-address-indian-security-and-reg-ebaa385b",
+    "title": "Top SIEM Solutions Address Indian Security and Regulatory Requirements",
+    "summary": "Regulatory mandates including CERT-In six-hour incident reporting and the Digital Personal Data Protection Act drive SIEM adoption across Indian organizations. Security Information and Event Management systems aggregate logs from enterprise and government bodies to monitor a rapidly digitizing economy. Security teams utilize top SIEM tools to fulfill log-retention expectations and respond efficiently to targeted threats.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-siem-tools-for-indian-businesses-in-2027/",
+    "publishedAt": "2026-12-11T07:34:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-siem-solutions-address-indian-security-and-reg",
+      "article-ebaa385b",
+      "ebaa385b",
+      "top-siem-solutions-address-indian-security-and-reg-47d45c",
+      "top-siem-solutions-address-indian-security-and-regulatory-re"
+    ]
+  },
+  {
+    "slug": "verimorph-shortens-credential-lifespan-to-minutes-77ae302b",
+    "title": "VERIMORPH Shortens Credential Lifespan to Minutes",
+    "summary": "VERIMORPH proposes an AI-driven framework that shortens stolen passwords and API keys to minutes during attacks in real-time. By dynamically reducing secret lifetimes as threat levels rise, it limits attackers’ exploitation window and mitigates credential reuse. The research paper by Dr. Isuru Senarath outlines integration into existing identity management systems.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+    "publishedAt": "2026-12-11T07:30:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "verimorph-shortens-credential-lifespan-to-minutes",
+      "article-77ae302b",
+      "77ae302b",
+      "verimorph-shortens-credential-lifespan-to-minutes-2eeacb"
+    ]
+  },
+  {
+    "slug": "citrix-releases-patches-for-six-netscaler-rce-flaw-8b6b3def",
+    "title": "Citrix Releases Patches for Six NetScaler RCE Flaws",
+    "summary": "Citrix released patches for six NetScaler ADC, Gateway, and Console flaws that could allow remote code execution and authentication bypass. The flaw stems from improper input validation in NetScaler’s configuration interface and is identified as CVE-2026-120868. Citrix advises applying the latest cumulative patch set immediately; no work-arounds exist, and customers should verify firmware versions and update.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "publishedAt": "2026-12-11T07:06:30.000Z",
+    "cves": [
+      "CVE-2026-120868"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-releases-patches-for-six-netscaler-rce-flaw",
+      "article-8b6b3def",
+      "8b6b3def",
+      "citrix-releases-patches-for-six-netscaler-rce-flaw-ea11a0",
+      "citrix-releases-patches-for-six-netscaler-rce-flaws"
+    ]
+  },
+  {
     "slug": "us-cyber-command-breached-by-unknown-attackers-2cfb8d77",
     "title": "US Cyber Command Breached by Unknown Attackers",
     "summary": "Unknown attackers breached US Cyber Command, the U.S. military's cyberspace operations hub, targeting Pentagon networks. The intrusion exploited an undisclosed vulnerability in USCYBERCOM's perimeter defenses, allowing unauthorized access to classified command and control systems; no evidence of data exfiltration yet. USCYBERCOM has initiated containment procedures, applied security hardening patches, and is coordinating with DoD cyber units to investigate the breach.",
@@ -941,21 +1090,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "chrome-extension-hijacks-bank-transfers-cc6566d6",
-    "title": "Chrome Extension Hijacks Bank Transfers",
-    "summary": "A malicious Chrome extension named WalletLink hijacks online banking transfers by intercepting payment forms. It injects JavaScript that swaps the account number and inflates the amount, enabling stealthy theft; the exploit is user-installable and requires no elevated privileges. Users should uninstall WalletLink, audit installed extensions, and block its domain via web-filtering; security teams must monitor for anomalous transfer patterns.",
+    "slug": "malicious-chrome-extension-walletlink-hijacks-bank-af5dad9a",
+    "title": "Malicious Chrome Extension WalletLink Hijacks Bank Transfers",
+    "summary": "A malicious Chrome extension named WalletLink hijacks online banking sessions on Windows, silently injecting code to alter transfer recipient details and amounts. The malware captures transaction data, enabling fraudsters to redirect funds and inflate amounts during the transfer process. Security teams should block WalletLink via policy, uninstall the extension, enforce multi-factor authentication, and monitor for anomalous transfer patterns.",
     "category": "Vulnerability",
     "severity": "HIGH",
     "source": "Malwarebytes Labs",
     "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
     "publishedAt": "2026-12-10T18:34:17.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+      }
+    ],
     "aliases": [
-      "chrome-extension-hijacks-bank-transfers",
-      "article-cc6566d6",
-      "cc6566d6",
-      "chrome-extension-hijacks-bank-transfers-4d21b6"
+      "malicious-chrome-extension-walletlink-hijacks-bank",
+      "article-af5dad9a",
+      "af5dad9a",
+      "malicious-chrome-extension-walletlink-hijacks-bank-4d21b6",
+      "malicious-chrome-extension-walletlink-hijacks-bank-transfers"
     ]
   },
   {
@@ -1382,6 +1537,48 @@ export const news: NewsBrief[] = [
       "article-44ffe16e",
       "44ffe16e",
       "rhsa-2026-112863-important-gdm-security-update-2eef8c"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-elevation-of-privilege-vulnerab-5856efff",
+    "title": "Microsoft Exchange Elevation of Privilege Vulnerability CVE-2026-132570",
+    "summary": "Microsoft Exchange Server contains an elevation of privilege flaw that allows authenticated users to gain higher privileges on the server. The vulnerability, identified as CVE-2026-132570, exploits a flaw in the Exchange mailbox database access control logic. Microsoft recommends applying the latest cumulative update for Exchange Server; no work-arounds are available, and administrators should verify mailbox permissions.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132570"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-elevation-of-privilege-vulnerab",
+      "article-5856efff",
+      "5856efff",
+      "microsoft-exchange-elevation-of-privilege-vulnerab-1fcf9f",
+      "microsoft-exchange-elevation-of-privilege-vulnerability-cve-"
+    ]
+  },
+  {
+    "slug": "microsoft-exchange-information-disclosure-vulnerab-ef02f5e7",
+    "title": "Microsoft Exchange Information Disclosure Vulnerability CVE-2026-132571",
+    "summary": "Microsoft Exchange Server has an information disclosure flaw that permits authenticated users to read sensitive mailbox data. The flaw, CVE-2026-132571, arises from improper validation of mailbox access requests, exposing private messages. Microsoft advises applying the latest cumulative update; administrators should audit mailbox permissions, enforce least-privilege access, and monitor for anomalous access patterns.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-132571"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-exchange-information-disclosure-vulnerab",
+      "article-ef02f5e7",
+      "ef02f5e7",
+      "microsoft-exchange-information-disclosure-vulnerab-1fcf9f",
+      "microsoft-exchange-information-disclosure-vulnerability-cve-"
     ]
   },
   {
@@ -9581,202 +9778,6 @@ export const news: NewsBrief[] = [
       "article-a0702fe8",
       "a0702fe8",
       "red-hat-releases-flatpak-security-update-2eeea3"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gvisor-tap-vsock-security-update-03340d12",
-    "title": "Red Hat Issues gvisor-tap-vsock Security Update",
-    "summary": "Red Hat released an important security update for the gvisor-tap-vsock component in RHEL 9.4 Update Services for SAP Solutions. The update addresses vulnerabilities with a CVSS base score that can enable remote code execution or privilege escalation, as detailed in the linked CVE references. Security teams should apply the update immediately and review the CVE references for detailed remediation guidance.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110848",
-    "publishedAt": "2026-12-08T23:21:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gvisor-tap-vsock-security-update",
-      "article-03340d12",
-      "03340d12",
-      "red-hat-issues-gvisor-tap-vsock-security-update-2eeea3"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gvisor-tap-vsock-update-for-rhel-9-8a124623",
-    "title": "Red Hat Issues gvisor-tap-vsock Update for RHEL 9.8",
-    "summary": "Red Hat released an important security update for the gvisor-tap-vsock component in RHEL 9.8 Extended Update Support. The update mitigates vulnerabilities with a CVSS base score that could allow remote code execution or privilege escalation, as outlined in the CVE references. Apply the update promptly and consult the CVE links for detailed remediation steps.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110842",
-    "publishedAt": "2026-12-08T23:20:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gvisor-tap-vsock-update-for-rhel-9",
-      "article-8a124623",
-      "8a124623",
-      "red-hat-issues-gvisor-tap-vsock-update-for-rhel-9-2eeea3",
-      "red-hat-issues-gvisor-tap-vsock-update-for-rhel-9-8"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110850-moderate-container-tools-rhel8-se-273769de",
-    "title": "RHSA-2026:110850: Moderate: container-tools:rhel8 security update",
-    "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110850",
-    "publishedAt": "2026-12-08T23:18:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110850-moderate-container-tools-rhel8-se",
-      "article-273769de",
-      "273769de",
-      "rhsa-2026-110850-moderate-container-tools-rhel8-se-2eeea4",
-      "rhsa-2026-110850-moderate-container-tools-rhel8-security-upd"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-gvisor-tap-vsock-update-27270021",
-    "title": "Red Hat Issues gvisor-tap-vsock Update",
-    "summary": "Red Enterprise Linux 9.6 EUS now includes a gvisor-tap-vsock security patch. The Important update addresses multiple vulnerabilities that could enable unauthorized code execution or privilege escalation, though specific CVE identifiers are not disclosed. Administrators should install the updated gvisor-tap-vsock package via the RHEL package manager to mitigate the risks system.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110846",
-    "publishedAt": "2026-12-08T23:16:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-gvisor-tap-vsock-update",
-      "article-27270021",
-      "27270021",
-      "red-hat-issues-gvisor-tap-vsock-update-2eeea3"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-container-tools-update-87e72088",
-    "title": "Red Hat Releases Moderate Container-Tools Update",
-    "summary": "Red Hat released a security update for container-tools:rhel8, targeting vulnerabilities in RHEL 8.6 Advanced Mission Critical and Extended Update Support. The patch addresses moderate-severity flaws with CVSS scores up to 6.9, reducing risks of container escape and privilege escalation. Administrators should apply RHSA-2026:110849 immediately and verify container runtime integrity post-installation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110849",
-    "publishedAt": "2026-12-08T23:15:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-container-tools-update",
-      "article-87e72088",
-      "87e72088",
-      "red-hat-releases-moderate-container-tools-update-2eeea3"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110844-important-gvisor-tap-vsock-securi-0b424396",
-    "title": "RHSA-2026:110844: Important: gvisor-tap-vsock security update",
-    "summary": "An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110844",
-    "publishedAt": "2026-12-08T23:12:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110844-important-gvisor-tap-vsock-securi",
-      "article-0b424396",
-      "0b424396",
-      "rhsa-2026-110844-important-gvisor-tap-vsock-securi-2eeea3",
-      "rhsa-2026-110844-important-gvisor-tap-vsock-security-update"
-    ]
-  },
-  {
-    "slug": "google-releases-chromeos-beta-update-16905-10-0-6e1d5019",
-    "title": "Google Releases ChromeOS Beta Update 16905.10.0",
-    "summary": "Google has released a ChromeOS beta channel update to version 16905.10.0 with browser version 160.0.8195.17 for most devices. The release includes unspecified improvements and bug fixes without detailing security vulnerabilities. Beta users receive the update automatically; administrators should monitor stability closely and report issues via official channels.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01000898261.html",
-    "publishedAt": "2026-12-08T23:11:28.621Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-releases-chromeos-beta-update-16905-10-0",
-      "article-6e1d5019",
-      "6e1d5019",
-      "google-releases-chromeos-beta-update-16905-10-0-6c39c0"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110841-important-gvisor-tap-vsock-securi-095b5d36",
-    "title": "RHSA-2026:110841: Important: gvisor-tap-vsock security update",
-    "summary": "An update for gvisor-tap-vsock is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110841",
-    "publishedAt": "2026-12-08T23:10:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110841-important-gvisor-tap-vsock-securi",
-      "article-095b5d36",
-      "095b5d36",
-      "rhsa-2026-110841-important-gvisor-tap-vsock-securi-2eeea3",
-      "rhsa-2026-110841-important-gvisor-tap-vsock-security-update"
-    ]
-  },
-  {
-    "slug": "anthropic-blocks-ai-cryptanalysis-of-ecc-5c8ed7b5",
-    "title": "Anthropic Blocks AI Cryptanalysis of ECC",
-    "summary": "Anthropic updated its usage policy to block Claude AI models from developing new methods to break widely used cryptography amid concerns over a reported ECC weakness. The change targets potential AI-assisted cryptanalysis but does not reference a specific vulnerability or CVE. Security teams should review Anthropic’s policy updates and monitor for future ECC disclosures.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-    "publishedAt": "2026-12-08T22:56:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "anthropic-blocks-ai-cryptanalysis-of-ecc",
-      "article-5c8ed7b5",
-      "5c8ed7b5",
-      "anthropic-blocks-ai-cryptanalysis-of-ecc-2121d0"
-    ]
-  },
-  {
-    "slug": "microsoft-issues-december-patch-tuesday-update-fix-32840a3b",
-    "title": "Microsoft Issues December Patch Tuesday Update Fixing 1,300+ Flaws, Including Critical Exchange Zero-Day CVE-2026-145693",
-    "summary": "Microsoft released a December Patch Tuesday update addressing over 1,300 security flaws, including a critical, unpatched CVE-2026-145693 that allows attackers to read or send email via vulnerable Exchange Server mailboxes. The update also fixes other zero-day vulnerabilities and a severe .NET flaw named NemesIIS. Administrators must apply the patches immediately to mitigate exploitation risks.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-    "publishedAt": "2026-12-08T22:35:06.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [
-      {
-        "source": "CrowdStrike",
-        "sourceUrl": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/"
-      },
-      {
-        "source": "Krebs on Security",
-        "sourceUrl": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-      }
-    ],
-    "aliases": [
-      "microsoft-issues-december-patch-tuesday-update-fix",
-      "article-32840a3b",
-      "32840a3b",
-      "microsoft-issues-december-patch-tuesday-update-fix-5e0bb8",
-      "microsoft-issues-december-patch-tuesday-update-fixing-1-300-"
     ]
   }
 ];

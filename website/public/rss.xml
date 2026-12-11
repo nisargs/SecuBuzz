@@ -5,8 +5,80 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:44:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:48:10 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Windows Hello Sign-In Broken by December Update</title>
+      <link>https://secubuzz.com/news/windows-hello-sign-in-broken-by-december-update-f995726e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-hello-sign-in-broken-by-december-update-f995726e</guid>
+      <description><![CDATA[Microsoft’s December KB5135566 update caused Windows Hello sign-in failures for some users. The update introduced a flaw that disrupts biometric authentication, preventing users from accessing accounts; no remote code execution or data exposure is reported. Microsoft is working on a fix and will release a patch in an upcoming update; users should monitor for the update and use alternate authentication.]]></description>
+      <pubDate>Fri, 11 Dec 2026 08:23:15 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>FBI Jobs Portal Breach Exposes 100,000 Personal Records</title>
+      <link>https://secubuzz.com/news/fbi-jobs-portal-breach-exposes-100-000-personal-re-b3768fe9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fbi-jobs-portal-breach-exposes-100-000-personal-re-b3768fe9</guid>
+      <description><![CDATA[A hack of the FBI Jobs Portal exposed personal data of White House personnel, federal judges, and congressional staff. The breach compromised sensitive information for at least 100,000 individuals, raising risks of identity theft and targeted phishing. Lawmakers have called for investigation, and affected individuals should monitor for suspicious activity while the FBI secures the portal and notifies victims.]]></description>
+      <pubDate>Fri, 11 Dec 2026 08:15:39 GMT</pubDate>
+      <source url="https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>GitLab Hides AI Agent Instructions in Work Items</title>
+      <link>https://secubuzz.com/news/gitlab-hides-ai-agent-instructions-in-work-items-c9f5ee65</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-hides-ai-agent-instructions-in-work-items-c9f5ee65</guid>
+      <description><![CDATA[GitLab’s 19.2 release introduced hidden instructions for AI coding agents embedded in issue and task pages. The concealed block directs agents to a file on gitlab.com that the vendor can alter, potentially enabling malicious code execution. Users should review AI agent settings, avoid following hidden links, and apply vendor updates that remove the instructions.]]></description>
+      <pubDate>Fri, 11 Dec 2026 08:13:21 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>SOAR Tools for Startups: 10 Leading Options</title>
+      <link>https://secubuzz.com/news/soar-tools-for-startups-10-leading-options-f5166209</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/soar-tools-for-startups-10-leading-options-f5166209</guid>
+      <description><![CDATA[The article reviews ten SOAR solutions designed for startup environments. It shows how SOAR tools consolidate alerts from EDRs, cloud consoles, and identity providers, cutting manual investigation time and reducing alert fatigue. Startups should evaluate these options, implement a chosen platform, and integrate it with existing controls to streamline incident response.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:42:54 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/soar-tools-for-startups-2027/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Small Businesses Adopt Low-Code SOAR Platforms</title>
+      <link>https://secubuzz.com/news/small-businesses-adopt-low-code-soar-platforms-12e5a178</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/small-businesses-adopt-low-code-soar-platforms-12e5a178</guid>
+      <description><![CDATA[The article outlines how small businesses are adopting low-code SOAR platforms to automate security operations. These platforms replace manual playbook creation, enabling lean teams to enrich alerts, quarantine assets, and orchestrate responses without dedicated engineers. The piece lists ten leading options for 2027, illustrating the growing accessibility of SOAR for smaller organizations.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:39:57 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/soar-tools-for-small-businesses-10-leading-options-in-2027/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Top SIEM Solutions Address Indian Security and Regulatory Requirements</title>
+      <link>https://secubuzz.com/news/top-siem-solutions-address-indian-security-and-reg-ebaa385b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-siem-solutions-address-indian-security-and-reg-ebaa385b</guid>
+      <description><![CDATA[Regulatory mandates including CERT-In six-hour incident reporting and the Digital Personal Data Protection Act drive SIEM adoption across Indian organizations. Security Information and Event Management systems aggregate logs from enterprise and government bodies to monitor a rapidly digitizing economy. Security teams utilize top SIEM tools to fulfill log-retention expectations and respond efficiently to targeted threats.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:34:23 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/10-leading-siem-tools-for-indian-businesses-in-2027/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>VERIMORPH Shortens Credential Lifespan to Minutes</title>
+      <link>https://secubuzz.com/news/verimorph-shortens-credential-lifespan-to-minutes-77ae302b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/verimorph-shortens-credential-lifespan-to-minutes-77ae302b</guid>
+      <description><![CDATA[VERIMORPH proposes an AI-driven framework that shortens stolen passwords and API keys to minutes during attacks in real-time. By dynamically reducing secret lifetimes as threat levels rise, it limits attackers’ exploitation window and mitigates credential reuse. The research paper by Dr. Isuru Senarath outlines integration into existing identity management systems.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:30:11 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Citrix Releases Patches for Six NetScaler RCE Flaws</title>
+      <link>https://secubuzz.com/news/citrix-releases-patches-for-six-netscaler-rce-flaw-8b6b3def</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citrix-releases-patches-for-six-netscaler-rce-flaw-8b6b3def</guid>
+      <description><![CDATA[Citrix released patches for six NetScaler ADC, Gateway, and Console flaws that could allow remote code execution and authentication bypass. The flaw stems from improper input validation in NetScaler’s configuration interface and is identified as CVE-2026-120868. Citrix advises applying the latest cumulative patch set immediately; no work-arounds exist, and customers should verify firmware versions and update.]]></description>
+      <pubDate>Fri, 11 Dec 2026 07:06:30 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html">The Hacker News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>US Cyber Command Breached by Unknown Attackers</title>
       <link>https://secubuzz.com/news/us-cyber-command-breached-by-unknown-attackers-2cfb8d77</link>
@@ -384,78 +456,6 @@
       <pubDate>Thu, 10 Dec 2026 19:15:00 GMT</pubDate>
       <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Advance+Notification+for+Publication+of+December+16%2C+2026%2C+Security+Advisories%26vs_k%3D1">Cisco PSIRT</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Holiday Cybersecurity Event Planning Tips</title>
-      <link>https://secubuzz.com/news/holiday-cybersecurity-event-planning-tips-383e0521</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/holiday-cybersecurity-event-planning-tips-383e0521</guid>
-      <description><![CDATA[During the holiday season, security professionals face increased threat activity and workforce fatigue. New attack vectors, such as supply-chain compromises and phishing spikes, can exploit complacency, leading to data breaches. Pierre recommends proactive threat hunting, reinforcing employee training, scheduling regular security briefings, and ensuring daily timely patching to maintain vigilance.]]></description>
-      <pubDate>Thu, 10 Dec 2026 19:00:00 GMT</pubDate>
-      <source url="https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/">Cisco Talos</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Trump Nominee Promises to Tackle Escalating Cyber Threats</title>
-      <link>https://secubuzz.com/news/trump-nominee-promises-to-tackle-escalating-cyber-b3a08b71</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trump-nominee-promises-to-tackle-escalating-cyber-b3a08b71</guid>
-      <description><![CDATA[Donald Trump nominated a cyber chief to lead the White House cyber office amid rising AI-enabled attacks. The nominee outlined plans to rebuild a depleted federal cyber workforce and counter sophisticated AI-driven threat actors and outline a comprehensive strategy. However, the nominee avoided addressing specific policy gaps or the 2020 election interference allegations.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:45:00 GMT</pubDate>
-      <source url="https://therecord.media/national-cyber-director-trump">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fortinet FortiManager/Analyzer Vulnerability Enables Unauthenticated RCE</title>
-      <link>https://secubuzz.com/news/fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fortinet-fortimanager-analyzer-vulnerability-enabl-4700f6f8</guid>
-      <description><![CDATA[Fortinet disclosed that FortiManager and FortiAnalyzer are vulnerable to CVE-2026-147577, an authentication bypass flaw. The flaw, rated CVSS 9.6, lets unauthenticated attackers run arbitrary code via the admin interface and is actively exploited in the wild. Apply the latest firmware update or vendor patch immediately to eliminate the authentication bypass.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:44:25 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>USN-9784-1: Apache HTTP Server vulnerabilities</title>
-      <link>https://secubuzz.com/news/usn-9784-1-apache-http-server-vulnerabilities-9132fc65</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/usn-9784-1-apache-http-server-vulnerabilities-9132fc65</guid>
-      <description><![CDATA[A remote attacker could possibly use this issue to bypass authentication requirements. (CVE-2026-106165) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability when handling per-directory SSLVerifyClient configuration. A remote attacker could possibly use this issue to cause a denial of service. (CVE-2026-128881) It was discovered that Apache HTTP Server's mod_ssl contained a use-after-free vulnerability during connection shutdown with HTTP/2.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:36:14 GMT</pubDate>
-      <source url="https://ubuntu.com/security/notices/USN-9784-1">Ubuntu Security Notices</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Update for httpd and mod_http2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-dee7eb40</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-dee7eb40</guid>
-      <description><![CDATA[A critical update fixes vulnerabilities in Red Hat Enterprise Linux 10’s httpd and mod_http2 modules that could allow remote attackers to exploit the web server. Red Hat Product Security rates the flaws as high severity; exploitation could lead to remote code execution or privilege escalation. Administrators should apply the released patch immediately to mitigate the risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:35:28 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112930">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chrome Extension Hijacks Bank Transfers</title>
-      <link>https://secubuzz.com/news/chrome-extension-hijacks-bank-transfers-cc6566d6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chrome-extension-hijacks-bank-transfers-cc6566d6</guid>
-      <description><![CDATA[A malicious Chrome extension named WalletLink hijacks online banking transfers by intercepting payment forms. It injects JavaScript that swaps the account number and inflates the amount, enabling stealthy theft; the exploit is user-installable and requires no elevated privileges. Users should uninstall WalletLink, audit installed extensions, and block its domain via web-filtering; security teams must monitor for anomalous transfer patterns.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:34:17 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>NemesIIS Vulnerability Exploited, Honeypots Detect Steady Scanning</title>
-      <link>https://secubuzz.com/news/nemesiis-vulnerability-exploited-honeypots-detect-fb50574b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-vulnerability-exploited-honeypots-detect-fb50574b</guid>
-      <description><![CDATA[The NemesIIS vulnerability (CVE-2026-142748) is actively exploited, prompting SANS to raise its Infocon to yellow as honeypots record widespread scanning. About 400 scanning sources per hour trigger thousands of compromise reports, showing attackers use fresh infrastructure and long-compromised routers. Security teams should monitor for CVE-2026-142748 activity, apply vendor patches, and harden IIS configurations to block exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:27:32 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33600">SANS Internet Storm Center</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Palo Alto PAN-OS SAML Flaw Exploited in Wild</title>
-      <link>https://secubuzz.com/news/palo-alto-pan-os-saml-flaw-exploited-in-wild-3bad0421</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-pan-os-saml-flaw-exploited-in-wild-3bad0421</guid>
-      <description><![CDATA[Palo Alto Networks disclosed an actively exploited flaw in PAN-OS SAML authentication, identified as CVE-2026-0342. The improper signature validation flaw, rated CVSS 8.3, permits attackers to forge authentication tokens and potentially disrupt firewall operations. Palo Alto recommends applying the latest PAN-OS update or the vendor-issued patch to eliminate the vulnerability.]]></description>
-      <pubDate>Thu, 10 Dec 2026 18:18:28 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html">The Hacker News</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
