@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+    "sourceUrl": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+    "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+    "headline": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+    "summary": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
+    "category": "GENERAL",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "publishedAt": "2026-12-11T15:19:00.000Z",
+    "ingestedAt": "2026-12-11T15:44:06.804Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:113732",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113732",
     "title": "RHEL10.0 httpd update fixes critical security flaw",
@@ -13,6 +30,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:113732",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+    "sourceUrl": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+    "title": "Board Oversight Must Focus on Cyber Incident Recovery Timelines",
+    "headline": "Board Oversight Must Focus on Cyber Incident Recovery Timelines",
+    "summary": "SecurityWeek published an analysis addressing corporate board oversight of enterprise cyber resilience and system recovery operational metrics. The piece highlights that organizational leaders often focus on prevention budgets while neglecting post-incident recovery timelines needed to maintain critical operations during cyberattack failures.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-11T14:15:00.000Z",
+    "ingestedAt": "2026-12-11T15:44:45.985Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
     "additionalSources": []
   },
   {
@@ -177,6 +210,22 @@
     "isFallback": true
   },
   {
+    "id": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
+    "sourceUrl": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
+    "title": "Citrix NetScaler Console Vulnerabilities Enable Remote Code Execution",
+    "headline": "Citrix NetScaler Console Vulnerabilities Enable Remote Code Execution",
+    "summary": "Citrix disclosed two critical vulnerabilities in NetScaler Console and its Console Agent that enable remote code execution and potential root access. CVE-2026-141122 and CVE-2026-141123 carry a CVSS 9.4 score and affect Console 14.1 builds before 14.1-74.36, exposing attackers to full system compromise. Citrix issued a patch in its Dec. 10 bulletin; admins should upgrade to 14.1-74.36 or later immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-11T12:42:06.000Z",
+    "ingestedAt": "2026-12-11T15:43:45.741Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
     "title": "Grafana Labs Debuts AI Models for Infrastructure Observability",
@@ -222,6 +271,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+    "sourceUrl": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+    "title": "Authorities Seize Chaos Ransomware Infrastructure",
+    "headline": "Authorities Seize Chaos Ransomware Infrastructure",
+    "summary": "Investigators dismantled the Chaos ransomware group’s infrastructure by seizing its Tor-based domains and arresting four suspected members in Ukraine. The operation disrupted the group’s command-and-control channels, halting its ability to distribute ransomware payloads to victims. Security teams should monitor for residual domain registrations and update threat intelligence feeds to detect any re-emergence of Chaos infrastructure.",
+    "category": "RANSOMWARE",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-11T12:15:28.000Z",
+    "ingestedAt": "2026-12-11T15:43:45.741Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
     "additionalSources": []
   },
   {
@@ -8237,70 +8302,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
-    "title": "Adversa AI AIDR Platform Mitigates Coding Agent Risks",
-    "headline": "Adversa AI AIDR Platform Mitigates Coding Agent Risks",
-    "summary": "Adversa introduced its AIDR platform to monitor AI coding agents that operate with employee permissions. The platform tracks agents like Claude Code, Copilot, Cursor, and Codex, monitoring their interactions with MCP servers and other tools to detect configuration drift and damage. Security teams should deploy AIDR to observe agent behavior, enforce consistent configurations, and reduce the backlog of incident investigations.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-09T06:30:47.000Z",
-    "ingestedAt": "2026-12-09T08:43:23.736Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-    "title": "Microsoft Addresses 1,329 Flaws, Two Actively Exploited",
-    "headline": "Microsoft Addresses 1,329 Flaws, Two Actively Exploited",
-    "summary": "Microsoft released a security update fixing a record 1,329 flaws across Windows, Office, SQL Server, Developer Tools, and SharePoint. Two publicly known vulnerabilities were actively exploited at the time of release, underscoring the urgency of applying the patches. Security teams should deploy the update immediately and verify that all affected components are patched.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-09T06:22:36.000Z",
-    "ingestedAt": "2026-12-09T07:43:16.180Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-    "sourceUrl": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-    "title": "Ivanti, SAP, WatchGuard Patch Critical CVSS 10.0 Flaws",
-    "headline": "Ivanti, SAP, WatchGuard Patch Critical CVSS 10.0 Flaws",
-    "summary": "Ivanti, SAP, and WatchGuard issued patches for three CVSS 10.0 bugs that require no login. The most severe flaw permits remote code execution on Ivanti IT Service Management servers, while the others allow data read and modification in SAP Commerce Cloud. Apply the vendor patches immediately and verify that all affected systems are updated to mitigate the high-risk vulnerabilities.",
-    "category": "VULNERABILITY",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "publishedAt": "2026-12-09T06:22:09.000Z",
-    "ingestedAt": "2026-12-09T07:43:16.180Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111088",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111088",
-    "title": "Red Hat Updates GCC Toolset 16 for Security",
-    "headline": "Red Hat Updates GCC Toolset 16 for Security",
-    "summary": "Red Hat released a security update for gcc-toolset-16-gcc on RHEL 8, rated Moderate by Product Security. The update addresses multiple vulnerabilities, each with a CVSS base score listed in the CVE references, and mitigates potential code-execution risks. Administrators should apply the patch to all affected gcc-toolset installations to ensure compliance with the latest security posture.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T06:09:07.000Z",
-    "ingestedAt": "2026-12-09T08:43:14.591Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:111088",
     "additionalSources": []
   }
 ]

@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "key-cyber-nominees-clear-senate-panel-but-face-hur-b6ae4475",
+    "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+    "summary": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+    "publishedAt": "2026-12-11T15:19:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "key-cyber-nominees-clear-senate-panel-but-face-hur",
+      "article-b6ae4475",
+      "b6ae4475",
+      "key-cyber-nominees-clear-senate-panel-but-face-hur-58988b",
+      "key-cyber-nominees-clear-senate-panel-but-face-hurdles-to-co"
+    ]
+  },
+  {
     "slug": "rhel10-0-httpd-update-fixes-critical-security-flaw-2594af8e",
     "title": "RHEL10.0 httpd update fixes critical security flaw",
     "summary": "Red Hat released a critical security update for the httpd web server and its mod_http2 module on Enterprise Linux 10.0 Extended Update Support. The patch addresses multiple vulnerabilities with CVSS scores provided in the CVE references, though no individual CVE identifiers are disclosed. Administrators should install the httpd update immediately to prevent exploitation of the identified weaknesses.",
@@ -26,6 +45,25 @@ export const news: NewsBrief[] = [
       "article-2594af8e",
       "2594af8e",
       "rhel10-0-httpd-update-fixes-critical-security-flaw-2eeffd"
+    ]
+  },
+  {
+    "slug": "board-oversight-must-focus-on-cyber-incident-recov-dec0bdcf",
+    "title": "Board Oversight Must Focus on Cyber Incident Recovery Timelines",
+    "summary": "SecurityWeek published an analysis addressing corporate board oversight of enterprise cyber resilience and system recovery operational metrics. The piece highlights that organizational leaders often focus on prevention budgets while neglecting post-incident recovery timelines needed to maintain critical operations during cyberattack failures.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+    "publishedAt": "2026-12-11T14:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "board-oversight-must-focus-on-cyber-incident-recov",
+      "article-dec0bdcf",
+      "dec0bdcf",
+      "board-oversight-must-focus-on-cyber-incident-recov-b84536",
+      "board-oversight-must-focus-on-cyber-incident-recovery-timeli"
     ]
   },
   {
@@ -213,6 +251,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "citrix-netscaler-console-vulnerabilities-enable-re-8bc9afe8",
+    "title": "Citrix NetScaler Console Vulnerabilities Enable Remote Code Execution",
+    "summary": "Citrix disclosed two critical vulnerabilities in NetScaler Console and its Console Agent that enable remote code execution and potential root access. CVE-2026-141122 and CVE-2026-141123 carry a CVSS 9.4 score and affect Console 14.1 builds before 14.1-74.36, exposing attackers to full system compromise. Citrix issued a patch in its Dec. 10 bulletin; admins should upgrade to 14.1-74.36 or later immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
+    "publishedAt": "2026-12-11T12:42:06.000Z",
+    "cves": [
+      "CVE-2026-141122",
+      "CVE-2026-141123"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-netscaler-console-vulnerabilities-enable-re",
+      "article-8bc9afe8",
+      "8bc9afe8",
+      "citrix-netscaler-console-vulnerabilities-enable-re-5da088",
+      "citrix-netscaler-console-vulnerabilities-enable-remote-code-"
+    ]
+  },
+  {
     "slug": "grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038",
     "title": "Grafana Labs Debuts AI Models for Infrastructure Observability",
     "summary": "Grafana Labs released two specialized AI models, Grafana O11y-1 Flash and Grafana Gavel-1, targeting infrastructure incident investigation and agent monitoring. Grafana O11y-1 Flash constructs telemetry dashboards and queries, while Grafana Gavel-1 evaluates AI agent conversations to detect silent workflow failures. According to Grafana Labs, these open-weight decision models help operations teams audit autonomous software agents within private infrastructure.",
@@ -265,6 +325,24 @@ export const news: NewsBrief[] = [
       "article-d62fb821",
       "d62fb821",
       "sembi-launches-aspm-credential-scanner-4d0701"
+    ]
+  },
+  {
+    "slug": "authorities-seize-chaos-ransomware-infrastructure-f0fd4735",
+    "title": "Authorities Seize Chaos Ransomware Infrastructure",
+    "summary": "Investigators dismantled the Chaos ransomware group’s infrastructure by seizing its Tor-based domains and arresting four suspected members in Ukraine. The operation disrupted the group’s command-and-control channels, halting its ability to distribute ransomware payloads to victims. Security teams should monitor for residual domain registrations and update threat intelligence feeds to detect any re-emergence of Chaos infrastructure.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+    "publishedAt": "2026-12-11T12:15:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "authorities-seize-chaos-ransomware-infrastructure",
+      "article-f0fd4735",
+      "f0fd4735",
+      "authorities-seize-chaos-ransomware-infrastructure-9dc60f"
     ]
   },
   {
@@ -9622,81 +9700,6 @@ export const news: NewsBrief[] = [
       "article-5f895541",
       "5f895541",
       "microsoft-fixes-critical-asp-net-rce-vulnerability-22cfdd"
-    ]
-  },
-  {
-    "slug": "adversa-ai-aidr-platform-mitigates-coding-agent-ri-e1800982",
-    "title": "Adversa AI AIDR Platform Mitigates Coding Agent Risks",
-    "summary": "Adversa introduced its AIDR platform to monitor AI coding agents that operate with employee permissions. The platform tracks agents like Claude Code, Copilot, Cursor, and Codex, monitoring their interactions with MCP servers and other tools to detect configuration drift and damage. Security teams should deploy AIDR to observe agent behavior, enforce consistent configurations, and reduce the backlog of incident investigations.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
-    "publishedAt": "2026-12-09T06:30:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "adversa-ai-aidr-platform-mitigates-coding-agent-ri",
-      "article-e1800982",
-      "e1800982",
-      "adversa-ai-aidr-platform-mitigates-coding-agent-ri-2a640a",
-      "adversa-ai-aidr-platform-mitigates-coding-agent-risks"
-    ]
-  },
-  {
-    "slug": "microsoft-addresses-1-329-flaws-two-actively-explo-e1c9dd02",
-    "title": "Microsoft Addresses 1,329 Flaws, Two Actively Exploited",
-    "summary": "Microsoft released a security update fixing a record 1,329 flaws across Windows, Office, SQL Server, Developer Tools, and SharePoint. Two publicly known vulnerabilities were actively exploited at the time of release, underscoring the urgency of applying the patches. Security teams should deploy the update immediately and verify that all affected components are patched.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-    "publishedAt": "2026-12-09T06:22:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-addresses-1-329-flaws-two-actively-explo",
-      "article-e1c9dd02",
-      "e1c9dd02",
-      "microsoft-addresses-1-329-flaws-two-actively-explo-2c527e",
-      "microsoft-addresses-1-329-flaws-two-actively-exploited"
-    ]
-  },
-  {
-    "slug": "ivanti-sap-watchguard-patch-critical-cvss-10-0-fla-190de777",
-    "title": "Ivanti, SAP, WatchGuard Patch Critical CVSS 10.0 Flaws",
-    "summary": "Ivanti, SAP, and WatchGuard issued patches for three CVSS 10.0 bugs that require no login. The most severe flaw permits remote code execution on Ivanti IT Service Management servers, while the others allow data read and modification in SAP Commerce Cloud. Apply the vendor patches immediately and verify that all affected systems are updated to mitigate the high-risk vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-    "publishedAt": "2026-12-09T06:22:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-sap-watchguard-patch-critical-cvss-10-0-fla",
-      "article-190de777",
-      "190de777",
-      "ivanti-sap-watchguard-patch-critical-cvss-10-0-fla-511067",
-      "ivanti-sap-watchguard-patch-critical-cvss-10-0-flaws"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-gcc-toolset-16-for-security-7bc4d816",
-    "title": "Red Hat Updates GCC Toolset 16 for Security",
-    "summary": "Red Hat released a security update for gcc-toolset-16-gcc on RHEL 8, rated Moderate by Product Security. The update addresses multiple vulnerabilities, each with a CVSS base score listed in the CVE references, and mitigates potential code-execution risks. Administrators should apply the patch to all affected gcc-toolset installations to ensure compliance with the latest security posture.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111088",
-    "publishedAt": "2026-12-09T06:09:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-gcc-toolset-16-for-security",
-      "article-7bc4d816",
-      "7bc4d816",
-      "red-hat-updates-gcc-toolset-16-for-security-2eeefa"
     ]
   }
 ];
