@@ -11,6 +11,99 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "pgadmin-4-vulnerabilities-prompt-update-advisory-b9187a4e",
+    "title": "pgAdmin 4 Vulnerabilities Prompt Update Advisory",
+    "summary": "Canadian Centre for Cyber Security disclosed vulnerabilities in pgAdmin 4 versions before 9.20, affecting PostgreSQL’s web administration interface. The bugs enable unauthenticated attackers to alter database settings and potentially run arbitrary code, though no public exploit is available. Users should review the advisory and install pgAdmin 4 v9.20 or later patches to close the security gap.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
+    "publishedAt": "2026-12-11T20:19:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pgadmin-4-vulnerabilities-prompt-update-advisory",
+      "article-b9187a4e",
+      "b9187a4e",
+      "pgadmin-4-vulnerabilities-prompt-update-advisory-3495ff"
+    ]
+  },
+  {
+    "slug": "ryanair-payment-provider-breach-exposes-500k-passe-c7ec37b2",
+    "title": "Ryanair Payment Provider Breach Exposes 500k Passenger Data",
+    "summary": "Ryanair disclosed a breach at payment processor APEXX that exposed personal data of about 500,000 passengers. The leak contains names, contact details, and possibly payment credentials, but no financial loss or credential theft has been reported. Ryanair advises passengers to monitor accounts and change passwords while awaiting a full incident report from APEXX.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "publishedAt": "2026-12-11T20:16:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ryanair-payment-provider-breach-exposes-500k-passe",
+      "article-c7ec37b2",
+      "c7ec37b2",
+      "ryanair-payment-provider-breach-exposes-500k-passe-1e3e03",
+      "ryanair-payment-provider-breach-exposes-500k-passenger-data"
+    ]
+  },
+  {
+    "slug": "nasem-rejects-new-cyber-force-proposal-f9ec2cd4",
+    "title": "NASEM Rejects New Cyber Force Proposal",
+    "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) rejected the proposal to establish a new cyber force, arguing it would create new seams in national security. Instead, NASEM recommends adopting workforce and acquisition reforms to strengthen existing cyber capabilities. The think tank's stance emphasizes incremental improvements over creating a separate cyber service.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+    "publishedAt": "2026-12-11T19:44:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nasem-rejects-new-cyber-force-proposal",
+      "article-f9ec2cd4",
+      "f9ec2cd4",
+      "nasem-rejects-new-cyber-force-proposal-96f438"
+    ]
+  },
+  {
+    "slug": "logitech-harmony-cloud-outage-disrupts-universal-r-419f3506",
+    "title": "Logitech Harmony Cloud Outage Disrupts Universal Remote Control",
+    "summary": "Logitech Harmony smart remotes suffered a multi-day disruption following a widespread cloud service outage beginning December 9. The failure prevents users from remotely managing connected televisions, home theater systems, and related hardware peripherals. Logitech has not detailed the underlying architectural cause or provided an expected timeline for full cloud service restoration.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "publishedAt": "2026-12-11T19:28:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "logitech-harmony-cloud-outage-disrupts-universal-r",
+      "article-419f3506",
+      "419f3506",
+      "logitech-harmony-cloud-outage-disrupts-universal-r-464bed",
+      "logitech-harmony-cloud-outage-disrupts-universal-remote-cont"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-reports-surging-machine-speed-cyber-in-088af185",
+    "title": "Arctic Wolf Reports Surging Machine-Speed Cyber Incident Response Demands",
+    "summary": "According to an operational report by Arctic Wolf, incident response case volumes reached record levels during October amid automated attacks. The vendor logged a 78 percent surge in engagements from organizations lacking proactive incident response coverage. Security teams are advised to establish formal incident response retainers to mitigate rapidly executing machine-speed intrusions.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/",
+    "publishedAt": "2026-12-11T19:01:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "arctic-wolf-reports-surging-machine-speed-cyber-in",
+      "article-088af185",
+      "088af185",
+      "arctic-wolf-reports-surging-machine-speed-cyber-in-79d02b",
+      "arctic-wolf-reports-surging-machine-speed-cyber-incident-res"
+    ]
+  },
+  {
     "slug": "nemesiis-exploits-using-cmd-x-headers-for-command-107b6e83",
     "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
     "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. The vulnerability is tracked as CVE-2026-145705.",
@@ -32,6 +125,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "labor-department-coordinates-state-response-to-une-cb806a78",
+    "title": "Labor Department Coordinates State Response to Unemployment Outages",
+    "summary": "Multiple state unemployment systems experienced operational outages following a series of disruptive cyberattacks reported on Thursday. The United States Department of Labor is actively coordinating with affected state agencies to manage response and recovery efforts. Officials have not disclosed specific threat actor attribution, root cause mechanisms, or estimated restoration schedules.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+    "publishedAt": "2026-12-11T18:55:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "labor-department-coordinates-state-response-to-une",
+      "article-cb806a78",
+      "cb806a78",
+      "labor-department-coordinates-state-response-to-une-58f3c5",
+      "labor-department-coordinates-state-response-to-unemployment-"
+    ]
+  },
+  {
     "slug": "nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3",
     "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
     "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.",
@@ -50,6 +162,44 @@ export const news: NewsBrief[] = [
       "e28348c3",
       "nemesiis-exploitation-surges-as-attackers-hunt-for-24b649",
       "nemesiis-exploitation-surges-as-attackers-hunt-for-asp-net-k"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113779-important-kernel-rt-security-bug-083eda1f",
+    "title": "RHSA-2026:113779: Important: kernel-rt security, bug fix, and enhancement update",
+    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113779",
+    "publishedAt": "2026-12-11T18:25:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113779-important-kernel-rt-security-bug",
+      "article-083eda1f",
+      "083eda1f",
+      "rhsa-2026-113779-important-kernel-rt-security-bug-2eeffd",
+      "rhsa-2026-113779-important-kernel-rt-security-bug-fix-and-en"
+    ]
+  },
+  {
+    "slug": "github-patches-public-workflow-security-flaw-amid-6d27619b",
+    "title": "GitHub Patches Public Workflow Security Flaw Amid Risks",
+    "summary": "GitHub implemented security modifications to mitigate an abused development workflow vulnerability affecting public software repositories. Security researchers warn that related workflow exposure risks persist across the platform despite this remediation. Development teams must review automated repository actions and implement defensive permission hardening across all continuous integration continuous deployment pipelines.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+    "publishedAt": "2026-12-11T18:24:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-patches-public-workflow-security-flaw-amid",
+      "article-6d27619b",
+      "6d27619b",
+      "github-patches-public-workflow-security-flaw-amid-6d69d2",
+      "github-patches-public-workflow-security-flaw-amid-risks"
     ]
   },
   {
@@ -127,6 +277,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "police-seize-chaos-ransomware-sites-linked-to-blac-6b763016",
+    "title": "Police Seize Chaos Ransomware Sites Linked to BlackSuit",
+    "summary": "German authorities seized the Chaos ransomware infrastructure and confirmed its operational link to the BlackSuit gang following a July 2025 takedown. The seizure involved domain registrations, hosting accounts, and command-and-control servers, illustrating the gang’s distributed architecture. Law enforcement recommends organizations monitor for related domain activity and apply standard ransomware defenses to mitigate potential threats.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "publishedAt": "2026-12-11T17:09:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "police-seize-chaos-ransomware-sites-linked-to-blac",
+      "article-6b763016",
+      "6b763016",
+      "police-seize-chaos-ransomware-sites-linked-to-blac-791593",
+      "police-seize-chaos-ransomware-sites-linked-to-blacksuit"
+    ]
+  },
+  {
     "slug": "secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099",
     "title": "Secret Blizzard Deploys Custom .NET Espionage Frameworks",
     "summary": "Russian state actor Secret Blizzard has deployed custom .NET-based espionage frameworks, including ShadowWraith and FrostyMorph, to maintain long-term persistence on target systems. The modular architecture layers communications and employs custom obfuscation, complicating analysis and detection while enabling stealthy data exfiltration. Security teams should monitor for anomalous .NET process activity, apply updated detection rules, and consider hardening .NET runtime configurations.",
@@ -143,6 +312,25 @@ export const news: NewsBrief[] = [
       "fd2e9099",
       "secret-blizzard-deploys-custom-net-espionage-frame-31868d",
       "secret-blizzard-deploys-custom-net-espionage-frameworks"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113742-important-kernel-security-bug-fix-ba6f89de",
+    "title": "RHSA-2026:113742: Important: kernel security, bug fix, and enhancement update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113742",
+    "publishedAt": "2026-12-11T16:42:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113742-important-kernel-security-bug-fix",
+      "article-ba6f89de",
+      "ba6f89de",
+      "rhsa-2026-113742-important-kernel-security-bug-fix-2eeffd",
+      "rhsa-2026-113742-important-kernel-security-bug-fix-and-enhan"
     ]
   },
   {
@@ -182,6 +370,24 @@ export const news: NewsBrief[] = [
       "9c4b0410",
       "six-nations-passport-systems-breached-exposing-cel-1eb987",
       "six-nations-passport-systems-breached-exposing-celebrity-dat"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113750-important-kernel-security-update-5abdf11d",
+    "title": "RHSA-2026:113750: Important: kernel security update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113750",
+    "publishedAt": "2026-12-11T16:25:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113750-important-kernel-security-update",
+      "article-5abdf11d",
+      "5abdf11d",
+      "rhsa-2026-113750-important-kernel-security-update-2eeffd"
     ]
   },
   {
@@ -263,6 +469,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "github-stole-4-300-internal-repositories-no-custom-612d8423",
+    "title": "GitHub Stole 4,300 Internal Repositories, No Customer Data Accessed",
+    "summary": "GitHub confirmed that attackers copied about 4,300 private repositories in May 2026, some containing customer names and contact details. The breach did not involve direct access to customer enterprises or stored data, and GitHub found no evidence of further exploitation. GitHub urges affected customers to review repository permissions and implement stricter access controls to prevent future leaks.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/github-data-breach-customer/",
+    "publishedAt": "2026-12-11T15:58:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-stole-4-300-internal-repositories-no-custom",
+      "article-612d8423",
+      "612d8423",
+      "github-stole-4-300-internal-repositories-no-custom-4964fb",
+      "github-stole-4-300-internal-repositories-no-customer-data-ac"
+    ]
+  },
+  {
     "slug": "paragon-spyware-targets-thai-opposition-leader-s-i-ade5333a",
     "title": "Paragon Spyware Targets Thai Opposition Leader's iPhone",
     "summary": "Paragon commercial spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 prime ministerial campaign. The surveillance tool maintained persistent operation by executing specific functions even after device reboots and iOS software updates. Mobile security administrators must investigate persistent spyware vectors and enforce strict device isolation protocols for high-risk users.",
@@ -279,6 +504,25 @@ export const news: NewsBrief[] = [
       "ade5333a",
       "paragon-spyware-targets-thai-opposition-leader-s-i-1783e5",
       "paragon-spyware-targets-thai-opposition-leader-s-iphone"
+    ]
+  },
+  {
+    "slug": "red-hat-patches-kernel-rt-vulnerabilities-in-rhel-78ca869f",
+    "title": "Red Hat Patches Kernel-RT Vulnerabilities in RHEL 8",
+    "summary": "Red Hat issued a security update for the kernel-rt package affecting Red Hat Enterprise Linux 8 systems. The underlying flaws impact kernel functionality and present security risks rated as Important severity by Red Hat Product Security. Security teams should deploy the updated kernel-rt packages immediately through standard system updates to mitigate potential exposure.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113744",
+    "publishedAt": "2026-12-11T15:22:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-patches-kernel-rt-vulnerabilities-in-rhel",
+      "article-78ca869f",
+      "78ca869f",
+      "red-hat-patches-kernel-rt-vulnerabilities-in-rhel-2eeffd",
+      "red-hat-patches-kernel-rt-vulnerabilities-in-rhel-8"
     ]
   },
   {
@@ -806,6 +1050,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cisa-adds-cve-2026-140097-to-exploited-vulnerabili-f8b38024",
+    "title": "CISA Adds CVE-2026-140097 to Exploited Vulnerabilities Catalog",
+    "summary": "CISA added CVE-2026-140097, an improper encoding or escaping flaw in Vite, to its Known Exploited Vulnerabilities catalog after confirming active exploitation. The vulnerability permits attackers to inject malicious output into web applications, potentially enabling remote code execution on publicly exposed assets. Federal agencies must prioritize patching or applying mitigations per BOD 26-04 to prevent total control takeover.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "publishedAt": "2026-12-11T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cisa-adds-cve-2026-140097-to-exploited-vulnerabili",
+      "article-f8b38024",
+      "f8b38024",
+      "cisa-adds-cve-2026-140097-to-exploited-vulnerabili-4c8d33",
+      "cisa-adds-cve-2026-140097-to-exploited-vulnerabilities-catal"
+    ]
+  },
+  {
     "slug": "avant-breach-affects-nearly-11-million-individuals-18d7e78c",
     "title": "Avant Breach Affects Nearly 11 Million Individuals",
     "summary": "A data breach at Avant exposed personal data of nearly 11 million individuals. The breach, disclosed in 2026, is among the largest in the year, indicating significant exposure of customer records, though the specific vulnerability or attack vector is not detailed. Affected users should monitor accounts and change credentials; Avant has issued a notification and is investigating the incident.",
@@ -821,6 +1086,24 @@ export const news: NewsBrief[] = [
       "article-18d7e78c",
       "18d7e78c",
       "avant-breach-affects-nearly-11-million-individuals-b217a5"
+    ]
+  },
+  {
+    "slug": "border-control-flaws-expose-millions-of-passports-986aed94",
+    "title": "Border Control Flaws Expose Millions of Passports",
+    "summary": "Critical flaws in visa, immigration systems across six countries exposed millions of application records and gave a researcher access to border tools. In Ethiopia and Ghana, the researcher found unauthorized users could change visa decisions; in Nigeria, the breach extended to passenger records and watchlists. Must apply patches, enforce role-based access controls, and conduct security reviews to stop further exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/critical-border-control-flaws/",
+    "publishedAt": "2026-12-11T11:25:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "border-control-flaws-expose-millions-of-passports",
+      "article-986aed94",
+      "986aed94",
+      "border-control-flaws-expose-millions-of-passports-31b670"
     ]
   },
   {
@@ -1386,6 +1669,27 @@ export const news: NewsBrief[] = [
       "6954fd5f",
       "ai-agents-trigger-81-incident-rate-demand-kill-swi-62b8c6",
       "ai-agents-trigger-81-incident-rate-demand-kill-switch"
+    ]
+  },
+  {
+    "slug": "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-me-dec6dc0d",
+    "title": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-149744.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "ZDI Advisories",
+    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
+    "publishedAt": "2026-12-11T06:00:00.000Z",
+    "cves": [
+      "CVE-2026-149744"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-me",
+      "article-dec6dc0d",
+      "dec6dc0d",
+      "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-me-77f438",
+      "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-memory-remot"
     ]
   },
   {
@@ -9413,315 +9717,6 @@ export const news: NewsBrief[] = [
       "eff0beeb",
       "munich-re-offline-after-cyberattacks-on-multiple-c-295334",
       "munich-re-offline-after-cyberattacks-on-multiple-companies"
-    ]
-  },
-  {
-    "slug": "ivanti-itsm-remote-code-execution-flaw-patched-2aa4335d",
-    "title": "Ivanti ITSM Remote Code Execution Flaw Patched",
-    "summary": "Ivanti issued a patch for a maximum-severity remote code execution flaw in its IT Service Management platforms that could let attackers run arbitrary code on unpatched systems. The flaw stems from inadequate input validation in the web interface, permitting unauthenticated payload injection. Apply the patch immediately and restrict web interface exposure to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-    "publishedAt": "2026-12-09T10:50:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-itsm-remote-code-execution-flaw-patched",
-      "article-2aa4335d",
-      "2aa4335d",
-      "ivanti-itsm-remote-code-execution-flaw-patched-3c87ad"
-    ]
-  },
-  {
-    "slug": "ubuntu-26-04-affected-by-libheif-cve-denial-of-ser-135d0e5e",
-    "title": "Ubuntu 26.04 Affected by libheif CVE Denial of Service",
-    "summary": "Ubuntu 26.04 LTS users face multiple CVE-2026-142494, CVE-2026-142495, and CVE-2026-142496 vulnerabilities in libheif that can trigger denial of service. Each flaw arises from improper handling of crafted HEIF or AVIF files, leading to excessive CPU usage, memory exhaustion, or null pointer dereference. Ubuntu recommends installing the latest libheif update immediately; no work-arounds are available.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9752-1",
-    "publishedAt": "2026-12-09T10:46:02.000Z",
-    "cves": [
-      "CVE-2026-142494",
-      "CVE-2026-142495",
-      "CVE-2026-142496"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-26-04-affected-by-libheif-cve-denial-of-ser",
-      "article-135d0e5e",
-      "135d0e5e",
-      "ubuntu-26-04-affected-by-libheif-cve-denial-of-ser-7e24c9",
-      "ubuntu-26-04-affected-by-libheif-cve-denial-of-service"
-    ]
-  },
-  {
-    "slug": "node-js-releases-17-vulnerabilities-fixes-10626fa9",
-    "title": "Node.js Releases 17 Vulnerabilities Fixes",
-    "summary": "Node.js released security updates on December 9, 2026, addressing 17 vulnerabilities across its 26.x, 24.x, and 22.x release lines. The advisory lists four high-severity flaws, 12 medium-severity, and one low-severity issue that could allow remote attackers to crash HTTP/2 servers or bypass authentication. Administrators should apply Node.js security patches or upgrade to supported release lines to mitigate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/node-js-discloses-17-security-vulnerabilities/",
-    "publishedAt": "2026-12-09T10:32:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "node-js-releases-17-vulnerabilities-fixes",
-      "article-10626fa9",
-      "10626fa9",
-      "node-js-releases-17-vulnerabilities-fixes-51bc80"
-    ]
-  },
-  {
-    "slug": "idira-pam-flaw-exposes-sensitive-data-in-deploymen-d0f0b0a0",
-    "title": "Idira PAM Flaw Exposes Sensitive Data in Deployment Logs",
-    "summary": "Palo Alto Networks identified an information disclosure flaw in Idira PAM Self-Hosted Password Vault Web Access deployment logs. Tracked as CVE-2026-0338 with a medium severity rating, the vulnerability allows unauthorized exposure of sensitive operational data within log files. System administrators must apply vendor-supplied patches and restrict permissions on deployment logs to prevent unauthorized data exposure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Palo Alto Networks PSIRT",
-    "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0338",
-    "publishedAt": "2026-12-09T10:20:00.000Z",
-    "cves": [
-      "CVE-2026-0338"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "idira-pam-flaw-exposes-sensitive-data-in-deploymen",
-      "article-d0f0b0a0",
-      "d0f0b0a0",
-      "idira-pam-flaw-exposes-sensitive-data-in-deploymen-7ae305",
-      "idira-pam-flaw-exposes-sensitive-data-in-deployment-logs"
-    ]
-  },
-  {
-    "slug": "nestl-investigates-breach-claims-by-two-hacking-gr-476650a6",
-    "title": "Nestlé Investigates Breach Claims by Two Hacking Groups",
-    "summary": "Nestlé is investigating claims that two hacking groups breached its systems, with one group demanding an $80 million ransom. The company has not reported any operational impact or data exfiltration yet, and has engaged third-party cybersecurity experts to assess the incident.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/",
-    "publishedAt": "2026-12-09T10:08:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestl-investigates-breach-claims-by-two-hacking-gr",
-      "article-476650a6",
-      "476650a6",
-      "nestl-investigates-breach-claims-by-two-hacking-gr-351875",
-      "nestl-investigates-breach-claims-by-two-hacking-groups"
-    ]
-  },
-  {
-    "slug": "microsoft-resolves-boot-issues-from-windows-11-upd-6d49562f",
-    "title": "Microsoft Resolves Boot Issues from Windows 11 Updates",
-    "summary": "Microsoft resolved a boot failure issue affecting Windows 11 systems with PxHlpa64.sys drivers after recent updates. The flaw caused kernel driver incompatibility, leading to system hangs during POST; no remote code execution or data loss was reported, but affected machines could not boot. Microsoft released a patch that updates PxHlpa64.sys and recommends applying the cumulative update to all affected devices.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-    "publishedAt": "2026-12-09T09:44:22.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-resolves-boot-issues-from-windows-11-upd",
-      "article-6d49562f",
-      "6d49562f",
-      "microsoft-resolves-boot-issues-from-windows-11-upd-5bbdb0",
-      "microsoft-resolves-boot-issues-from-windows-11-updates"
-    ]
-  },
-  {
-    "slug": "hackers-hijack-opencode-ai-agent-to-steal-browser-d713c892",
-    "title": "Hackers Hijack OpenCode AI Agent to Steal Browser Data in ClickFix Attacks on Crypto Users",
-    "summary": "Hackers are targeting people looking up cryptocurrency prices with fake CAPTCHA checks that install a malicious browser extension and put OpenCode, a legitimate AI coding agent, to work on infected Windows PCs. The extension masquerades as a PDF viewer, but it can collect browser cookies, capture screenshots and read information users enter into web forms.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent/",
-    "publishedAt": "2026-12-09T09:44:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-hijack-opencode-ai-agent-to-steal-browser",
-      "article-d713c892",
-      "d713c892",
-      "hackers-hijack-opencode-ai-agent-to-steal-browser-cfe891",
-      "hackers-hijack-opencode-ai-agent-to-steal-browser-data-in-cl"
-    ]
-  },
-  {
-    "slug": "nist-updates-privacy-framework-to-address-ai-data-4491756d",
-    "title": "NIST Updates Privacy Framework to Address AI Data Risks",
-    "summary": "The National Institute of Standards and Technology released version 1.1 of its Privacy Framework addressing artificial intelligence risks. The updated guidance outlines mechanisms where artificial intelligence systems infer undisclosed sensitive personal data or introduce algorithmic bias while tracking information throughout its lifecycle. Organizations can utilize the voluntary framework alongside Cybersecurity Framework 2.0 to evaluate internal data processing practices.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/",
-    "publishedAt": "2026-12-09T09:36:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nist-updates-privacy-framework-to-address-ai-data",
-      "article-4491756d",
-      "4491756d",
-      "nist-updates-privacy-framework-to-address-ai-data-7b4a26",
-      "nist-updates-privacy-framework-to-address-ai-data-risks"
-    ]
-  },
-  {
-    "slug": "adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi-22ef7030",
-    "title": "Adobe, Fortra, Ivanti, Nvidia Patch Tuesday Vulnerabilities",
-    "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard issued Patch Tuesday advisories addressing multiple vulnerabilities in their respective software stacks. The flaws involve authentication bypass, buffer overflows, and privilege escalation, but no active exploitation reports were cited. All vendors have released patches; security teams should apply updates promptly to mitigate potential risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-    "publishedAt": "2026-12-09T09:11:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi",
-      "article-22ef7030",
-      "22ef7030",
-      "adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabi-4ba2f1",
-      "adobe-fortra-ivanti-nvidia-patch-tuesday-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "github-releases-gh-secure-cli-for-repository-setti-5f8310e4",
-    "title": "GitHub Releases gh secure CLI for Repository Settings Check",
-    "summary": "GitHub Security Lab introduced gh secure, a CLI extension that audits five core security settings in public repositories. The tool verifies branch protection, private vulnerability reporting, secret scanning, Dependabot alerts, and CodeQL code scanning, flagging any disabled configuration linked to known failures, including CVE-2026-145693. Security teams should run gh secure to identify gaps and enable missing safeguards before potential exploitation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/",
-    "publishedAt": "2026-12-09T09:09:03.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "github-releases-gh-secure-cli-for-repository-setti",
-      "article-5f8310e4",
-      "5f8310e4",
-      "github-releases-gh-secure-cli-for-repository-setti-750294",
-      "github-releases-gh-secure-cli-for-repository-settings-check"
-    ]
-  },
-  {
-    "slug": "nemesiis-vulnerability-enables-zero-click-iis-atta-36e51ae2",
-    "title": "NemesIIS Vulnerability Enables Zero-Click IIS Attacks",
-    "summary": "Microsoft IIS and ASP.NET servers suffer NemesIIS (CVE-2026-142748), enabling attackers to execute code via a single unauthenticated HTTP request. The flaw permits remote code execution with a CVSS score of 9.8, threatening Exchange, RD Web Access, and Citrix portals. Microsoft has issued a patch; administrators should update IIS immediately and disable remote management services as a temporary safeguard.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-    "publishedAt": "2026-12-09T09:00:37.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-vulnerability-enables-zero-click-iis-atta",
-      "article-36e51ae2",
-      "36e51ae2",
-      "nemesiis-vulnerability-enables-zero-click-iis-atta-393b86",
-      "nemesiis-vulnerability-enables-zero-click-iis-attacks"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111226-important-glib-networking-securit-1ea3daee",
-    "title": "RHSA-2026:111226: Important: glib-networking security update",
-    "summary": "An update for glib-networking is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111226",
-    "publishedAt": "2026-12-09T08:29:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111226-important-glib-networking-securit",
-      "article-1ea3daee",
-      "1ea3daee",
-      "rhsa-2026-111226-important-glib-networking-securit-2eef01",
-      "rhsa-2026-111226-important-glib-networking-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111140-moderate-gcc-security-update-92e4afd8",
-    "title": "RHSA-2026:111140: Moderate: gcc security update",
-    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111140",
-    "publishedAt": "2026-12-09T08:23:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111140-moderate-gcc-security-update",
-      "article-92e4afd8",
-      "92e4afd8",
-      "rhsa-2026-111140-moderate-gcc-security-update-2eeefd"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111228-important-glib-networking-securit-6298dfda",
-    "title": "RHSA-2026:111228: Important: glib-networking security update",
-    "summary": "An update for glib-networking is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111228",
-    "publishedAt": "2026-12-09T08:23:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111228-important-glib-networking-securit",
-      "article-6298dfda",
-      "6298dfda",
-      "rhsa-2026-111228-important-glib-networking-securit-2eef01",
-      "rhsa-2026-111228-important-glib-networking-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111229-moderate-gcc-security-update-718593ec",
-    "title": "RHSA-2026:111229: Moderate: gcc security update",
-    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111229",
-    "publishedAt": "2026-12-09T08:23:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111229-moderate-gcc-security-update",
-      "article-718593ec",
-      "718593ec",
-      "rhsa-2026-111229-moderate-gcc-security-update-2eef01"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111173-moderate-gcc-security-update-a2adf274",
-    "title": "RHSA-2026:111173: Moderate: gcc security update",
-    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111173",
-    "publishedAt": "2026-12-09T08:12:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111173-moderate-gcc-security-update",
-      "article-a2adf274",
-      "a2adf274",
-      "rhsa-2026-111173-moderate-gcc-security-update-2eeefe"
     ]
   }
 ];

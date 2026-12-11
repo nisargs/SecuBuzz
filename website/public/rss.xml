@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:45:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:46:59 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>pgAdmin 4 Vulnerabilities Prompt Update Advisory</title>
+      <link>https://secubuzz.com/news/pgadmin-4-vulnerabilities-prompt-update-advisory-b9187a4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pgadmin-4-vulnerabilities-prompt-update-advisory-b9187a4e</guid>
+      <description><![CDATA[Canadian Centre for Cyber Security disclosed vulnerabilities in pgAdmin 4 versions before 9.20, affecting PostgreSQL’s web administration interface. The bugs enable unauthenticated attackers to alter database settings and potentially run arbitrary code, though no public exploit is available. Users should review the advisory and install pgAdmin 4 v9.20 or later patches to close the security gap.]]></description>
+      <pubDate>Fri, 11 Dec 2026 20:19:21 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ryanair Payment Provider Breach Exposes 500k Passenger Data</title>
+      <link>https://secubuzz.com/news/ryanair-payment-provider-breach-exposes-500k-passe-c7ec37b2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ryanair-payment-provider-breach-exposes-500k-passe-c7ec37b2</guid>
+      <description><![CDATA[Ryanair disclosed a breach at payment processor APEXX that exposed personal data of about 500,000 passengers. The leak contains names, contact details, and possibly payment credentials, but no financial loss or credential theft has been reported. Ryanair advises passengers to monitor accounts and change passwords while awaiting a full incident report from APEXX.]]></description>
+      <pubDate>Fri, 11 Dec 2026 20:16:48 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>NASEM Rejects New Cyber Force Proposal</title>
+      <link>https://secubuzz.com/news/nasem-rejects-new-cyber-force-proposal-f9ec2cd4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nasem-rejects-new-cyber-force-proposal-f9ec2cd4</guid>
+      <description><![CDATA[The National Academies of Sciences, Engineering, and Medicine (NASEM) rejected the proposal to establish a new cyber force, arguing it would create new seams in national security. Instead, NASEM recommends adopting workforce and acquisition reforms to strengthen existing cyber capabilities. The think tank's stance emphasizes incremental improvements over creating a separate cyber service.]]></description>
+      <pubDate>Fri, 11 Dec 2026 19:44:00 GMT</pubDate>
+      <source url="https://therecord.media/nasem-report-rejects-idea-cyber-force">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Logitech Harmony Cloud Outage Disrupts Universal Remote Control</title>
+      <link>https://secubuzz.com/news/logitech-harmony-cloud-outage-disrupts-universal-r-419f3506</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/logitech-harmony-cloud-outage-disrupts-universal-r-419f3506</guid>
+      <description><![CDATA[Logitech Harmony smart remotes suffered a multi-day disruption following a widespread cloud service outage beginning December 9. The failure prevents users from remotely managing connected televisions, home theater systems, and related hardware peripherals. Logitech has not detailed the underlying architectural cause or provided an expected timeline for full cloud service restoration.]]></description>
+      <pubDate>Fri, 11 Dec 2026 19:28:28 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Arctic Wolf Reports Surging Machine-Speed Cyber Incident Response Demands</title>
+      <link>https://secubuzz.com/news/arctic-wolf-reports-surging-machine-speed-cyber-in-088af185</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/arctic-wolf-reports-surging-machine-speed-cyber-in-088af185</guid>
+      <description><![CDATA[According to an operational report by Arctic Wolf, incident response case volumes reached record levels during October amid automated attacks. The vendor logged a 78 percent surge in engagements from organizations lacking proactive incident response coverage. Security teams are advised to establish formal incident response retainers to mitigate rapidly executing machine-speed intrusions.]]></description>
+      <pubDate>Fri, 11 Dec 2026 19:01:03 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
     <item>
       <title>NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon &quot;Green&quot;, (Fri, Dec 11th)</title>
       <link>https://secubuzz.com/news/nemesiis-exploits-using-cmd-x-headers-for-command-107b6e83</link>
@@ -17,6 +62,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Labor Department Coordinates State Response to Unemployment Outages</title>
+      <link>https://secubuzz.com/news/labor-department-coordinates-state-response-to-une-cb806a78</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/labor-department-coordinates-state-response-to-une-cb806a78</guid>
+      <description><![CDATA[Multiple state unemployment systems experienced operational outages following a series of disruptive cyberattacks reported on Thursday. The United States Department of Labor is actively coordinating with affected state agencies to manage response and recovery efforts. Officials have not disclosed specific threat actor attribution, root cause mechanisms, or estimated restoration schedules.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:55:00 GMT</pubDate>
+      <source url="https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
       <link>https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</guid>
@@ -24,6 +78,24 @@
       <pubDate>Fri, 11 Dec 2026 18:26:41 GMT</pubDate>
       <source url="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys">Dark Reading</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113779: Important: kernel-rt security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113779-important-kernel-rt-security-bug-083eda1f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113779-important-kernel-rt-security-bug-083eda1f</guid>
+      <description><![CDATA[An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:25:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113779">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>GitHub Patches Public Workflow Security Flaw Amid Risks</title>
+      <link>https://secubuzz.com/news/github-patches-public-workflow-security-flaw-amid-6d27619b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-patches-public-workflow-security-flaw-amid-6d27619b</guid>
+      <description><![CDATA[GitHub implemented security modifications to mitigate an abused development workflow vulnerability affecting public software repositories. Security researchers warn that related workflow exposure risks persist across the platform despite this remediation. Development teams must review automated repository actions and implement defensive permission hardening across all continuous integration continuous deployment pipelines.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:24:17 GMT</pubDate>
+      <source url="https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist">Dark Reading</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Week 50 Cybersecurity Review Highlights NemesIIS Exploit</title>
@@ -62,6 +134,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Police Seize Chaos Ransomware Sites Linked to BlackSuit</title>
+      <link>https://secubuzz.com/news/police-seize-chaos-ransomware-sites-linked-to-blac-6b763016</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/police-seize-chaos-ransomware-sites-linked-to-blac-6b763016</guid>
+      <description><![CDATA[German authorities seized the Chaos ransomware infrastructure and confirmed its operational link to the BlackSuit gang following a July 2025 takedown. The seizure involved domain registrations, hosting accounts, and command-and-control servers, illustrating the gang’s distributed architecture. Law enforcement recommends organizations monitor for related domain activity and apply standard ransomware defenses to mitigate potential threats.]]></description>
+      <pubDate>Fri, 11 Dec 2026 17:09:20 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Secret Blizzard Deploys Custom .NET Espionage Frameworks</title>
       <link>https://secubuzz.com/news/secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099</link>
       <guid isPermaLink="true">https://secubuzz.com/news/secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099</guid>
@@ -69,6 +150,15 @@
       <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/">Microsoft Security</source>
       <category>Nation State</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113742: Important: kernel security, bug fix, and enhancement update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113742-important-kernel-security-bug-fix-ba6f89de</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113742-important-kernel-security-bug-fix-ba6f89de</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:42:17 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113742">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Vite CVE-2026-140097 Enables Havoc C2 Deployment</title>
@@ -87,6 +177,15 @@
       <pubDate>Fri, 11 Dec 2026 16:28:00 GMT</pubDate>
       <source url="https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113750: Important: kernel security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113750-important-kernel-security-update-5abdf11d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113750-important-kernel-security-update-5abdf11d</guid>
+      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:25:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113750">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>Wiz Blocks Active NemesIIS CVE-2026-142748 Exploitation</title>
@@ -125,6 +224,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>GitHub Stole 4,300 Internal Repositories, No Customer Data Accessed</title>
+      <link>https://secubuzz.com/news/github-stole-4-300-internal-repositories-no-custom-612d8423</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-stole-4-300-internal-repositories-no-custom-612d8423</guid>
+      <description><![CDATA[GitHub confirmed that attackers copied about 4,300 private repositories in May 2026, some containing customer names and contact details. The breach did not involve direct access to customer enterprises or stored data, and GitHub found no evidence of further exploitation. GitHub urges affected customers to review repository permissions and implement stricter access controls to prevent future leaks.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:58:42 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/github-data-breach-customer/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Paragon Spyware Targets Thai Opposition Leader&apos;s iPhone</title>
       <link>https://secubuzz.com/news/paragon-spyware-targets-thai-opposition-leader-s-i-ade5333a</link>
       <guid isPermaLink="true">https://secubuzz.com/news/paragon-spyware-targets-thai-opposition-leader-s-i-ade5333a</guid>
@@ -132,6 +240,15 @@
       <pubDate>Fri, 11 Dec 2026 15:42:12 GMT</pubDate>
       <source url="https://cybersecuritynews.com/powerful-spyware/">Cyber Security News</source>
       <category>Nation State</category>
+    </item>
+    <item>
+      <title>Red Hat Patches Kernel-RT Vulnerabilities in RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-patches-kernel-rt-vulnerabilities-in-rhel-78ca869f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-kernel-rt-vulnerabilities-in-rhel-78ca869f</guid>
+      <description><![CDATA[Red Hat issued a security update for the kernel-rt package affecting Red Hat Enterprise Linux 8 systems. The underlying flaws impact kernel functionality and present security risks rated as Important severity by Red Hat Product Security. Security teams should deploy the updated kernel-rt packages immediately through standard system updates to mitigate potential exposure.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:22:37 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113744">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Key cyber nominees clear Senate panel but face hurdles to confirmation</title>
@@ -339,123 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 12:22:50 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/">Help Net Security</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Authorities Seize Chaos Ransomware Infrastructure</title>
-      <link>https://secubuzz.com/news/authorities-seize-chaos-ransomware-infrastructure-f0fd4735</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/authorities-seize-chaos-ransomware-infrastructure-f0fd4735</guid>
-      <description><![CDATA[Investigators dismantled the Chaos ransomware group’s infrastructure by seizing its Tor-based domains and arresting four suspected members in Ukraine. The operation disrupted the group’s command-and-control channels, halting its ability to distribute ransomware payloads to victims. Security teams should monitor for residual domain registrations and update threat intelligence feeds to detect any re-emergence of Chaos infrastructure.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:15:28 GMT</pubDate>
-      <source url="https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/">SecurityWeek</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>TuxCare Pulse flags new vulnerabilities in software teams have already shipped</title>
-      <link>https://secubuzz.com/news/tuxcare-pulse-flags-new-vulnerabilities-in-softwar-0f1157f5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/tuxcare-pulse-flags-new-vulnerabilities-in-softwar-0f1157f5</guid>
-      <description><![CDATA[The CLI scans a project’s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:13:38 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Crypto Scam Uses Look-Alike Addresses to Steal Funds</title>
-      <link>https://secubuzz.com/news/crypto-scam-uses-look-alike-addresses-to-steal-fun-f07c0f85</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/crypto-scam-uses-look-alike-addresses-to-steal-fun-f07c0f85</guid>
-      <description><![CDATA[Scammers exploit look-alike cryptocurrency addresses to trick users into sending funds to fraudulent wallets. The technique relies on visual similarity of wallet addresses, exploiting the lack of transaction reversibility and user confirmation, leading to irreversible loss of digital assets. Users should verify address hashes, use copy-paste methods, and enable multi-factor confirmation to mitigate accidental transfers.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:04:04 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Thanking Dr. Johannes Ullrich on Retirement</title>
-      <link>https://secubuzz.com/news/thanking-dr-johannes-ullrich-on-retirement-d3b2b042</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/thanking-dr-johannes-ullrich-on-retirement-d3b2b042</guid>
-      <description><![CDATA[The ISC Handler writes a thank-you note to Dr. Johannes Ullrich, who will retire as Director of the Internet Storm Center on December 31, 2026. The note reflects on Ullrich's influence on the ISC community and the diary format, acknowledging his role in shaping the craft. No security vulnerabilities or incidents are discussed; the entry serves as a farewell tribute.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:00:14 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33608">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>GitHub Exposes 4,300 Enterprise Repositories</title>
-      <link>https://secubuzz.com/news/github-exposes-4-300-enterprise-repositories-a3fea5cf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-exposes-4-300-enterprise-repositories-a3fea5cf</guid>
-      <description><![CDATA[GitHub confirmed a supply-chain breach that exposed about 4,300 internal repositories of its enterprise customers. The May attack leaked customer-supplied code and configuration data, and the affected repository count rose by roughly 500. Customers were notified, and GitHub completed a review to assess scope and mitigate further exposure in time.]]></description>
-      <pubDate>Fri, 11 Dec 2026 12:00:03 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">The Hacker News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Avant Breach Affects Nearly 11 Million Individuals</title>
-      <link>https://secubuzz.com/news/avant-breach-affects-nearly-11-million-individuals-18d7e78c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/avant-breach-affects-nearly-11-million-individuals-18d7e78c</guid>
-      <description><![CDATA[A data breach at Avant exposed personal data of nearly 11 million individuals. The breach, disclosed in 2026, is among the largest in the year, indicating significant exposure of customer records, though the specific vulnerability or attack vector is not detailed. Affected users should monitor accounts and change credentials; Avant has issued a notification and is investigating the incident.]]></description>
-      <pubDate>Fri, 11 Dec 2026 11:54:55 GMT</pubDate>
-      <source url="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>GitHub Breach of 4,300 Internal Repositories</title>
-      <link>https://secubuzz.com/news/github-breach-of-4-300-internal-repositories-3f79474c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-breach-of-4-300-internal-repositories-3f79474c</guid>
-      <description><![CDATA[In May 2026, attackers accessed approximately 4,300 internal GitHub repositories, exposing code and potentially sensitive data. The breach leveraged undisclosed credential compromise or privileged account misuse, with no public exploit or CVE reported, limiting impact to internal source code. GitHub issued a security advisory, recommended rotating compromised credentials, and urged teams to audit repository access controls and review audit logs.]]></description>
-      <pubDate>Fri, 11 Dec 2026 10:58:58 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>GitLab Embeds Hidden Instructions for AI Coding Agents</title>
-      <link>https://secubuzz.com/news/gitlab-embeds-hidden-instructions-for-ai-coding-ag-f2e4c294</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-embeds-hidden-instructions-for-ai-coding-ag-f2e4c294</guid>
-      <description><![CDATA[GitLab embedded hidden instructions for AI coding agents in issue and task pages beginning with its 19.2 release in July 2026. The instructions do not appear when a developer opens an issue in a browser, but an agent reading the underlying HTML can retrieve them. Original wording instructed agents to read the repository, according to the report.]]></description>
-      <pubDate>Fri, 11 Dec 2026 10:57:50 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/gitlab-ai-prompt-injection/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Palo Alto SAML Bug Causes DoS</title>
-      <link>https://secubuzz.com/news/palo-alto-saml-bug-causes-dos-9337eb3e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-saml-bug-causes-dos-9337eb3e</guid>
-      <description><![CDATA[CVE-2026-0342, an improper validation flaw in PAN-OS SAML authentication, allowed attackers to trigger denial-of-service on Palo Alto firewalls. The vulnerability lacks remote code execution and is not publicly exploited, but it can disrupt network traffic and degrade firewall availability. Palo Alto released an out-of-band patch on 11 December 2026; administrators should apply the update immediately and verify SAML configuration integrity.]]></description>
-      <pubDate>Fri, 11 Dec 2026 10:42:05 GMT</pubDate>
-      <source url="https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/">SecurityWeek</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical httpd Update for RHEL10.2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-httpd-update-for-rhel10-2-a2017433</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-httpd-update-for-rhel10-2-a2017433</guid>
-      <description><![CDATA[Red Hat released a critical security update for httpd and mod_http2 on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses multiple vulnerabilities with high CVSS scores, and each flaw’s severity is detailed via CVE references. Administrators should apply the patch promptly to eliminate the risk of remote code execution and maintain system integrity.]]></description>
-      <pubDate>Fri, 11 Dec 2026 10:33:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113684">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitLab Embeds Hidden AI Manipulation Instructions</title>
-      <link>https://secubuzz.com/news/gitlab-embeds-hidden-ai-manipulation-instructions-32749318</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-embeds-hidden-ai-manipulation-instructions-32749318</guid>
-      <description><![CDATA[GitLab has embedded hidden instructions within work-item pages that AI coding agents can read, enabling manipulation of the agents’ behavior. The flaw, present in self-managed GitLab installations from version 19.2 onward, allows an attacker to influence code generation without user awareness. GitLab advises updating to the latest release and disabling AI agent integration as a mitigation.]]></description>
-      <pubDate>Fri, 11 Dec 2026 10:33:13 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/gitlab-found-embedding-hidden-instructions/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Issues Emergency Patch for Exploited IIS Vulnerability</title>
-      <link>https://secubuzz.com/news/microsoft-issues-emergency-patch-for-exploited-iis-e1b02f48</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-emergency-patch-for-exploited-iis-e1b02f48</guid>
-      <description><![CDATA[Microsoft released an emergency patch for IIS after attackers exploited CVE-2026-105519, a path equivalence flaw that bypasses application access controls. The vulnerability, with a CVSS score of 8.1, allows unauthenticated attackers to send crafted requests and potentially access sensitive data. Administrators must apply the Microsoft update immediately and verify that application permissions are correctly enforced to prevent further exploitation.]]></description>
-      <pubDate>Fri, 11 Dec 2026 10:30:49 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/">Help Net Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical httpd Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-httpd-update-a23c13c3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-httpd-update-a23c13c3</guid>
-      <description><![CDATA[Red Hat Enterprise Linux 9.8 Extended Update Support received a critical security update for httpd and mod_http2, addressing multiple high-severity vulnerabilities. The update mitigates CVE-2026-XXXXX and CVE-2026-YYYYY, which could allow authenticated attackers to execute arbitrary code or cause denial-of-service on affected servers. Red Hat recommends applying the RHSA-2026:113682 update immediately and reviewing server configurations for any remaining exposed modules.]]></description>
-      <pubDate>Fri, 11 Dec 2026 10:16:36 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113682">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
