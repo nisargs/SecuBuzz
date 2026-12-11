@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nemesiis-exploits-using-cmd-x-headers-for-command-107b6e83",
+    "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+    "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. The vulnerability is tracked as CVE-2026-145705.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33616",
+    "publishedAt": "2026-12-11T18:57:58.000Z",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-exploits-using-cmd-x-headers-for-command",
+      "article-107b6e83",
+      "107b6e83",
+      "nemesiis-exploits-using-cmd-x-headers-for-command-57dd85",
+      "nemesiis-exploits-using-cmd-x-headers-for-command-execution-"
+    ]
+  },
+  {
     "slug": "nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3",
     "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
     "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.",
@@ -29,6 +50,25 @@ export const news: NewsBrief[] = [
       "e28348c3",
       "nemesiis-exploitation-surges-as-attackers-hunt-for-24b649",
       "nemesiis-exploitation-surges-as-attackers-hunt-for-asp-net-k"
+    ]
+  },
+  {
+    "slug": "week-50-cybersecurity-review-highlights-nemesiis-e-d076b6f7",
+    "title": "Week 50 Cybersecurity Review Highlights NemesIIS Exploit",
+    "summary": "The week’s cybersecurity roundup notes EU sanctions support and police action disrupting Chaos and LeakBase operations. Additionally, the Labour Party shut down member systems, while attackers leveraged the NemesIIS flaw to compromise IIS servers. These incidents underscore the ongoing need for robust patch management and monitoring of emerging supply-chain and critical web-server vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SentinelOne",
+    "sourceUrl": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/",
+    "publishedAt": "2026-12-11T18:21:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "week-50-cybersecurity-review-highlights-nemesiis-e",
+      "article-d076b6f7",
+      "d076b6f7",
+      "week-50-cybersecurity-review-highlights-nemesiis-e-72050b",
+      "week-50-cybersecurity-review-highlights-nemesiis-exploit"
     ]
   },
   {
@@ -66,6 +106,24 @@ export const news: NewsBrief[] = [
       "2bcd6331",
       "unpatched-critical-orjson-python-library-flaws-all-1013fb",
       "unpatched-critical-orjson-python-library-flaws-allow-code-ex"
+    ]
+  },
+  {
+    "slug": "fl-studio-issues-rce-fix-for-all-versions-db126d81",
+    "title": "FL Studio Issues RCE Fix for All Versions",
+    "summary": "Image-Line discovered a code execution flaw in FL Studio 2.7-2026.1, where opening a crafted .flp file can run arbitrary code. The company issued an important security update, noting it had not seen malicious project files until late 2026, but the flaw remains exploitable. Users should apply the update immediately to prevent remote code execution via malicious project files.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "publishedAt": "2026-12-11T17:30:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fl-studio-issues-rce-fix-for-all-versions",
+      "article-db126d81",
+      "db126d81",
+      "fl-studio-issues-rce-fix-for-all-versions-43db76"
     ]
   },
   {
@@ -332,6 +390,25 @@ export const news: NewsBrief[] = [
       "article-38736f3c",
       "38736f3c",
       "runa-gift-card-balances-vanish-in-cyberattack-wave-259423"
+    ]
+  },
+  {
+    "slug": "wiz-launches-supply-chain-gateway-to-block-malicio-eb4fdfb3",
+    "title": "Wiz Launches Supply Chain Gateway to Block Malicious Packages",
+    "summary": "AI coding agents install open-source npm and PyPI packages at machine speed, creating new supply chain risks for development environments. Wiz Supply Chain Gateway intercepts package installation, using policies and Wiz threat intelligence to block malicious packages before they reach the build system.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway",
+    "publishedAt": "2026-12-11T14:08:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "wiz-launches-supply-chain-gateway-to-block-malicio",
+      "article-eb4fdfb3",
+      "eb4fdfb3",
+      "wiz-launches-supply-chain-gateway-to-block-malicio-4d858b",
+      "wiz-launches-supply-chain-gateway-to-block-malicious-package"
     ]
   },
   {
@@ -1444,9 +1521,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-issues-emergency-iis-patch-amid-active-e-d2d030ae",
-    "title": "Microsoft Issues Emergency IIS Patch Amid Active Exploitation",
-    "summary": "Microsoft released an emergency update for Internet Information Services (IIS) after confirming active exploitation of CVE-2026-105519. The critical flaw permits unauthenticated attackers to bypass application access controls, potentially exposing sensitive data, disrupting services, or enabling remote code execution. Microsoft urged customers to install the out-of-band patch immediately to mitigate the risk.",
+    "slug": "microsoft-issues-emergency-patch-for-critical-iis-ec0d4eed",
+    "title": "Microsoft Issues Emergency Patch for Critical IIS Remote Code Execution Vulnerability CVE-2026-105519",
+    "summary": "Microsoft disclosed a critical remote-code-execution vulnerability (CVE-2026-105519) affecting Internet Information Services (IIS) on Windows Server, enabling unauthenticated attackers to execute arbitrary code. The flaw permits bypassing application access controls, potentially exposing sensitive data, disrupting services, or allowing full system compromise. Microsoft issued an emergency out-of-band patch and urged all IIS customers to apply it immediately to mitigate the risk.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Cyber Security News",
@@ -1455,13 +1532,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-105519"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "AWS Security Bulletins",
+        "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/"
+      }
+    ],
     "aliases": [
-      "microsoft-issues-emergency-iis-patch-amid-active-e",
-      "article-d2d030ae",
-      "d2d030ae",
-      "microsoft-issues-emergency-iis-patch-amid-active-e-4434d2",
-      "microsoft-issues-emergency-iis-patch-amid-active-exploitatio"
+      "microsoft-issues-emergency-patch-for-critical-iis",
+      "article-ec0d4eed",
+      "ec0d4eed",
+      "microsoft-issues-emergency-patch-for-critical-iis-4434d2",
+      "microsoft-issues-emergency-patch-for-critical-iis-remote-cod"
     ]
   },
   {
@@ -9640,80 +9722,6 @@ export const news: NewsBrief[] = [
       "article-a2adf274",
       "a2adf274",
       "rhsa-2026-111173-moderate-gcc-security-update-2eeefe"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111227-moderate-gcc-security-update-4ff509cc",
-    "title": "RHSA-2026:111227: Moderate: gcc security update",
-    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111227",
-    "publishedAt": "2026-12-09T08:12:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111227-moderate-gcc-security-update",
-      "article-4ff509cc",
-      "4ff509cc",
-      "rhsa-2026-111227-moderate-gcc-security-update-2eef01"
-    ]
-  },
-  {
-    "slug": "microsoft-ai-safety-framework-treats-agents-as-ins-51ff0671",
-    "title": "Microsoft AI Safety Framework Treats Agents as Insider Risks",
-    "summary": "Microsoft unveiled its 'AI Safety Can't Wait' framework, treating AI agents as insider threats. The framework requires AI agents to have identities, enforce kill switches on systems, and mandates government testing of advanced models before release, with mandatory incident reporting. Adopting organizations must implement identity controls, enforce kill switches, and comply with testing and reporting obligations to mitigate insider risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/",
-    "publishedAt": "2026-12-09T07:30:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-ai-safety-framework-treats-agents-as-ins",
-      "article-51ff0671",
-      "51ff0671",
-      "microsoft-ai-safety-framework-treats-agents-as-ins-317e43",
-      "microsoft-ai-safety-framework-treats-agents-as-insider-risks"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111139-moderate-gcc-security-update-84082c90",
-    "title": "RHSA-2026:111139: Moderate: gcc security update",
-    "summary": "An update for gcc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111139",
-    "publishedAt": "2026-12-09T07:11:49.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111139-moderate-gcc-security-update",
-      "article-84082c90",
-      "84082c90",
-      "rhsa-2026-111139-moderate-gcc-security-update-2eeefd"
-    ]
-  },
-  {
-    "slug": "iis2bleed-turns-windows-memory-leak-into-unauthent-06e96f3f",
-    "title": "IIS2Bleed Turns Windows Memory Leak into Unauthenticated RCE",
-    "summary": "A flaw in HTTP.sys, the Windows driver for IIS, can leak server memory to any network user. Researchers showed the leak exposes ASP.NET cryptographic keys, enabling unauthenticated command execution, a 7.5-rated vulnerability. Microsoft has issued a patch; apply it immediately to block exploitation in the wild for all affected servers and monitor logs daily.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-    "publishedAt": "2026-12-09T07:04:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "iis2bleed-turns-windows-memory-leak-into-unauthent",
-      "article-06e96f3f",
-      "06e96f3f",
-      "iis2bleed-turns-windows-memory-leak-into-unauthent-24c067",
-      "iis2bleed-turns-windows-memory-leak-into-unauthenticated-rce"
     ]
   }
 ];

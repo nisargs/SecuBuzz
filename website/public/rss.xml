@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:46:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:45:38 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon &quot;Green&quot;, (Fri, Dec 11th)</title>
+      <link>https://secubuzz.com/news/nemesiis-exploits-using-cmd-x-headers-for-command-107b6e83</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploits-using-cmd-x-headers-for-command-107b6e83</guid>
+      <description><![CDATA[We decided to move the Infocon back to "Green". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. The vulnerability is tracked as CVE-2026-145705.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:57:58 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33616">SANS Internet Storm Center</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
       <link>https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</link>
@@ -15,6 +24,15 @@
       <pubDate>Fri, 11 Dec 2026 18:26:41 GMT</pubDate>
       <source url="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys">Dark Reading</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Week 50 Cybersecurity Review Highlights NemesIIS Exploit</title>
+      <link>https://secubuzz.com/news/week-50-cybersecurity-review-highlights-nemesiis-e-d076b6f7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/week-50-cybersecurity-review-highlights-nemesiis-e-d076b6f7</guid>
+      <description><![CDATA[The week’s cybersecurity roundup notes EU sanctions support and police action disrupting Chaos and LeakBase operations. Additionally, the Labour Party shut down member systems, while attackers leveraged the NemesIIS flaw to compromise IIS servers. These incidents underscore the ongoing need for robust patch management and monitoring of emerging supply-chain and critical web-server vulnerabilities.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:21:50 GMT</pubDate>
+      <source url="https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/">SentinelOne</source>
+      <category>General</category>
     </item>
     <item>
       <title>USN-9787-1: GCC vulnerability</title>
@@ -32,6 +50,15 @@
       <description><![CDATA[Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.]]></description>
       <pubDate>Fri, 11 Dec 2026 17:48:35 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/">BleepingComputer</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>FL Studio Issues RCE Fix for All Versions</title>
+      <link>https://secubuzz.com/news/fl-studio-issues-rce-fix-for-all-versions-db126d81</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fl-studio-issues-rce-fix-for-all-versions-db126d81</guid>
+      <description><![CDATA[Image-Line discovered a code execution flaw in FL Studio 2.7-2026.1, where opening a crafted .flp file can run arbitrary code. The company issued an important security update, noting it had not seen malicious project files until late 2026, but the flaw remains exploitable. Users should apply the update immediately to prevent remote code execution via malicious project files.]]></description>
+      <pubDate>Fri, 11 Dec 2026 17:30:58 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/">BleepingComputer</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -159,6 +186,15 @@
       <pubDate>Fri, 11 Dec 2026 14:11:00 GMT</pubDate>
       <source url="https://therecord.media/runa-britain-gift-card-cyberattacks">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Wiz Launches Supply Chain Gateway to Block Malicious Packages</title>
+      <link>https://secubuzz.com/news/wiz-launches-supply-chain-gateway-to-block-malicio-eb4fdfb3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/wiz-launches-supply-chain-gateway-to-block-malicio-eb4fdfb3</guid>
+      <description><![CDATA[AI coding agents install open-source npm and PyPI packages at machine speed, creating new supply chain risks for development environments. Wiz Supply Chain Gateway intercepts package installation, using policies and Wiz threat intelligence to block malicious packages before they reach the build system.]]></description>
+      <pubDate>Fri, 11 Dec 2026 14:08:14 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway">Wiz Research</source>
+      <category>General</category>
     </item>
     <item>
       <title>RHEL8 kernel update fixes important security bugs</title>
@@ -419,42 +455,6 @@
       <description><![CDATA[Red Hat Enterprise Linux 9.8 Extended Update Support received a critical security update for httpd and mod_http2, addressing multiple high-severity vulnerabilities. The update mitigates CVE-2026-XXXXX and CVE-2026-YYYYY, which could allow authenticated attackers to execute arbitrary code or cause denial-of-service on affected servers. Red Hat recommends applying the RHSA-2026:113682 update immediately and reviewing server configurations for any remaining exposed modules.]]></description>
       <pubDate>Fri, 11 Dec 2026 10:16:36 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113682">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Citrix NetScaler Devices Hit by FLASHHILL Bootkit</title>
-      <link>https://secubuzz.com/news/citrix-netscaler-devices-hit-by-flashhill-bootkit-23b966de</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/citrix-netscaler-devices-hit-by-flashhill-bootkit-23b966de</guid>
-      <description><![CDATA[Citrix NetScaler appliances were infected by the FLASHHILL bootkit, which reestablishes malicious control after each reboot. The bootkit hijacks startup firmware, surviving routine upgrades and configuration resets, allowing attackers to maintain persistent footholds on internet-facing devices. Citrix advises applying the latest firmware patch and reimaging devices to remove the bootkit, and monitoring for anomalous startup activity.]]></description>
-      <pubDate>Fri, 11 Dec 2026 09:53:22 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Critical Update for httpd:2.4</title>
-      <link>https://secubuzz.com/news/red-hat-releases-critical-update-for-httpd-2-4-732c0fcf</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-update-for-httpd-2-4-732c0fcf</guid>
-      <description><![CDATA[Red Hat issued a critical security update for the httpd:2.4 module on RHEL8, addressing multiple high-severity vulnerabilities. The flaws, detailed in linked CVE references, allow remote attackers to exploit the web server, potentially leading to unauthorized code execution. Red Hat recommends applying the update immediately, as it contains the latest patches and mitigations.]]></description>
-      <pubDate>Fri, 11 Dec 2026 09:45:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113680">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Security Update for RHEL9</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel9-d17d544a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-security-update-for-rhel9-d17d544a</guid>
-      <description><![CDATA[Red Hat released a kernel update for Red Hat Enterprise Linux 9, addressing multiple security bugs and enhancements. The update carries an Important security impact rating, with CVSS base scores provided for each vulnerability via CVE references. Administrators should apply the patch immediately to mitigate the identified system-wide risks.]]></description>
-      <pubDate>Fri, 11 Dec 2026 09:40:40 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113668">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Critical Update for httpd and mod_http2</title>
-      <link>https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-e9c49ca4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-critical-update-for-httpd-and-mod-h-e9c49ca4</guid>
-      <description><![CDATA[Red Hat issued a critical update for httpd and mod_http2 on RHEL 9.4, fixing a flaw that could allow remote code execution via malformed HTTP/2 requests. The flaw, rated CVSS 9.0, permits unauthenticated attackers to execute arbitrary code on affected servers, potentially compromising web services. Red Hat released the patch; administrators should apply it immediately to mitigate the risk.]]></description>
-      <pubDate>Fri, 11 Dec 2026 09:39:05 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113681">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>
