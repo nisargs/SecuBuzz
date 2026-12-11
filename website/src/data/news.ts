@@ -32,6 +32,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "cve-2026-149916-causes-dos-in-s2n-quic-fips-builds-7d63446d",
+    "title": "CVE-2026-149916 Causes DoS in s2n-quic FIPS Builds",
+    "summary": "CVE-2026-149916 lets an unauthenticated peer cause a denial-of-service in s2n-quic servers built with the FIPS TLS provider. The flaw drops all QUIC connections and halts new ones until a restart, while clients may also fail on retry packets; non-FIPS builds are safe. Apply the latest s2n-quic patch or disable the FIPS TLS provider to mitigate the service disruption.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
+    "publishedAt": "2026-12-11T21:56:26.000Z",
+    "cves": [
+      "CVE-2026-149916"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-149916-causes-dos-in-s2n-quic-fips-builds",
+      "article-7d63446d",
+      "7d63446d",
+      "cve-2026-149916-causes-dos-in-s2n-quic-fips-builds-1c299c"
+    ]
+  },
+  {
     "slug": "cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5",
     "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
     "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
@@ -48,6 +68,42 @@ export const news: NewsBrief[] = [
       "82123cd5",
       "cisa-failed-to-test-cyber-tools-deployed-to-nearly-8ddec5",
       "cisa-failed-to-test-cyber-tools-deployed-to-nearly-100-feder"
+    ]
+  },
+  {
+    "slug": "chaos-ransomware-group-takedown-four-arrests-fdbe1917",
+    "title": "Chaos Ransomware Group Takedown, Four Arrests",
+    "summary": "International police forces dismantled the Chaos ransomware network, arresting four members in a coordinated operation. The takedown followed investigations that linked the group to multiple extortion campaigns targeting businesses, though no new attacks were reported during the operation. Law enforcement agencies released a statement urging organizations to remain vigilant against ransomware threats and report suspicious activity.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+    "publishedAt": "2026-12-11T21:13:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chaos-ransomware-group-takedown-four-arrests",
+      "article-fdbe1917",
+      "fdbe1917",
+      "chaos-ransomware-group-takedown-four-arrests-282ce0"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-security-update-for-rhel9-e0c407ca",
+    "title": "Red Hat Releases Kernel Security Update for RHEL9",
+    "summary": "Red Hat released a kernel security update for Red Hat Enterprise Linux 9, addressing multiple vulnerabilities. The update fixes unspecified kernel bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should apply the RHSA-2026:113789 update immediately to mitigate potential risks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113789",
+    "publishedAt": "2026-12-11T21:10:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-security-update-for-rhel9",
+      "article-e0c407ca",
+      "e0c407ca",
+      "red-hat-releases-kernel-security-update-for-rhel9-2eeffd"
     ]
   },
   {
@@ -240,6 +296,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-critical-httpd-and-mod-http2-update-b4060ade",
+    "title": "Red Hat Issues Critical httpd and mod_http2 Update",
+    "summary": "Red Hat released a critical security update for httpd and mod_http2 on Red Hat Enterprise Linux 9.6 EUS, addressing multiple vulnerabilities. The update mitigates potential remote code execution or denial-of-service conditions, with CVSS scores available via referenced CVE links, though no active exploitation has been reported. Users should apply the RHSA-2026:113766 update immediately to secure their web servers.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113766",
+    "publishedAt": "2026-12-11T18:39:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-httpd-and-mod-http2-update",
+      "article-b4060ade",
+      "b4060ade",
+      "red-hat-issues-critical-httpd-and-mod-http2-update-2eeffd"
+    ]
+  },
+  {
     "slug": "nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3",
     "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
     "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.",
@@ -334,6 +408,24 @@ export const news: NewsBrief[] = [
       "318e554b",
       "czech-ministry-shuts-it-systems-amid-serious-cyber-599b2d",
       "czech-ministry-shuts-it-systems-amid-serious-cyberattack"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-critical-httpd-2-4-update-24762074",
+    "title": "Red Hat Issues Critical httpd:2.4 Update",
+    "summary": "Red Hat released a critical httpd:2.4 update for RHEL 8.8 SAP and Telecommunications Update Services. The advisory cites multiple CVE entries with CVSS base scores indicating remote code execution risk, though no specific CVE ID is disclosed. Red Hat recommends applying the httpd:2.4 update immediately; administrators should verify module versions and monitor for anomalous behavior post-patch.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113768",
+    "publishedAt": "2026-12-11T18:17:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-critical-httpd-2-4-update",
+      "article-24762074",
+      "24762074",
+      "red-hat-issues-critical-httpd-2-4-update-2eeffd"
     ]
   },
   {
@@ -466,6 +558,25 @@ export const news: NewsBrief[] = [
       "article-926e6ed2",
       "926e6ed2",
       "vite-cve-2026-140097-enables-havoc-c2-deployment-5294cb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-security-update-for-quarkus-3-40-1-56fb0bd0",
+    "title": "Red Hat Issues Security Update for Quarkus 3.40.1.SP1",
+    "summary": "A critical flaw was discovered in the Red Hat build of Quarkus 3.40.1.SP1, exposing the application framework to exploitation. The vulnerability, rated Important by Red Hat Product Security, lacks a CVE identifier but carries a CVSS base score indicating high risk. Red Hat has issued an update; administrators should apply the Quarkus 3.40.1.SP1 patch immediately to mitigate the flaw.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112897",
+    "publishedAt": "2026-12-11T16:32:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-security-update-for-quarkus-3-40-1",
+      "article-56fb0bd0",
+      "56fb0bd0",
+      "red-hat-issues-security-update-for-quarkus-3-40-1-2eef8d",
+      "red-hat-issues-security-update-for-quarkus-3-40-1-sp1"
     ]
   },
   {
@@ -9596,124 +9707,6 @@ export const news: NewsBrief[] = [
       "article-f3f2f5f2",
       "f3f2f5f2",
       "microsoft-patches-nemesiis-iis-rce-vulnerability-78d469"
-    ]
-  },
-  {
-    "slug": "transmit-security-releases-ai-agent-authorization-0ebd0ae5",
-    "title": "Transmit Security Releases AI Agent Authorization for CIAM Stacks",
-    "summary": "Transmit Security announced Agent Identity Firewall, a module providing continuous runtime authorization for Customer Identity and Access Management stacks. Deployed inline via content delivery networks including Cloudflare, Akamai, and Fastly, the tool detects undeclared autonomous agents without requiring application code changes. The firewall enforces per-interaction policies to grant scoped access, mandate step-up authentication, and block malicious bot automation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
-    "publishedAt": "2026-12-09T11:55:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "transmit-security-releases-ai-agent-authorization",
-      "article-0ebd0ae5",
-      "0ebd0ae5",
-      "transmit-security-releases-ai-agent-authorization-40a349",
-      "transmit-security-releases-ai-agent-authorization-for-ciam-s"
-    ]
-  },
-  {
-    "slug": "nemesiis-rce-vulnerability-cve-2026-142748-exposed-b51de55b",
-    "title": "NemesIIS RCE Vulnerability (CVE-2026-142748) Exposed",
-    "summary": "A critical remote code execution flaw (CVE-2026-142748) was discovered in the Microsoft .NET Framework runtime compilation engine, affecting ASP.NET applications. The vulnerability allows unauthenticated attackers to execute arbitrary code with application-level privileges, potentially compromising the entire web server. Microsoft has released a patch; administrators should apply the update immediately and verify ASP.NET runtime configurations to prevent exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
-    "publishedAt": "2026-12-09T11:55:05.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-rce-vulnerability-cve-2026-142748-exposed",
-      "article-b51de55b",
-      "b51de55b",
-      "nemesiis-rce-vulnerability-cve-2026-142748-exposed-6244e9"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111439-important-resource-agents-securit-9857a67e",
-    "title": "RHSA-2026:111439: Important: resource-agents security update",
-    "summary": "An update for resource-agents is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111439",
-    "publishedAt": "2026-12-09T11:53:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111439-important-resource-agents-securit",
-      "article-9857a67e",
-      "9857a67e",
-      "rhsa-2026-111439-important-resource-agents-securit-2eef09",
-      "rhsa-2026-111439-important-resource-agents-security-update"
-    ]
-  },
-  {
-    "slug": "nemesiis-rce-exploitation-observed-in-wild-9ad78f25",
-    "title": "NemesIIS RCE Exploitation Observed in Wild",
-    "summary": "Hackers have exploited the NemesIIS pre-authentication RCE flaw affecting IIS servers running classic ASP.NET. CVE-2026-142748 allows attackers to execute arbitrary code on internet-facing hosts without credentials, with a CVSS score of 9.8, and has been observed in the wild. Microsoft released a patch on December 8, 2026; administrators should apply the cumulative update or install the specific security bulletin.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/",
-    "publishedAt": "2026-12-09T11:47:07.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-rce-exploitation-observed-in-wild",
-      "article-9ad78f25",
-      "9ad78f25",
-      "nemesiis-rce-exploitation-observed-in-wild-232719"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111423-important-resource-agents-securit-b2950a1e",
-    "title": "RHSA-2026:111423: Important: resource-agents security update",
-    "summary": "An update for resource-agents is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111423",
-    "publishedAt": "2026-12-09T11:46:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111423-important-resource-agents-securit",
-      "article-b2950a1e",
-      "b2950a1e",
-      "rhsa-2026-111423-important-resource-agents-securit-2eef09",
-      "rhsa-2026-111423-important-resource-agents-security-update"
-    ]
-  },
-  {
-    "slug": "nemesiis-vulnerability-exploited-hours-after-discl-a4a27360",
-    "title": "NemesIIS Vulnerability Exploited Hours After Disclosure",
-    "summary": "CVE-2026-142748, a critical unauthenticated remote code execution flaw in Microsoft IIS with classic ASP.NET, was exploited within hours of its public disclosure. The flaw, scoring CVSS 9.8, allows attackers to run arbitrary code via malformed HTTP requests without authentication, potentially compromising exposed IIS instances. Microsoft released a patch; administrators should apply it immediately and disable ASP.NET on non-ASP.NET sites.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-    "publishedAt": "2026-12-09T11:41:47.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-vulnerability-exploited-hours-after-discl",
-      "article-a4a27360",
-      "a4a27360",
-      "nemesiis-vulnerability-exploited-hours-after-discl-34667b",
-      "nemesiis-vulnerability-exploited-hours-after-disclosure"
     ]
   }
 ];

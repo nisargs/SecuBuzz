@@ -27,6 +27,121 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "GHSA-3422-566c-6jgv",
+    "cveID": "GHSA-3422-566c-6jgv",
+    "slug": "ghsa-3422-566c-6jgv",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-1321",
+    "ransomware": false,
+    "description": "A single unauthenticated GET request to the Directus items API can crash the Node.js process and keep it down. The deep query parameter, when supplied as a JSON string, is parsed and its keys are used to build an object path that is written with a prototype-walking setter, with no validation of the key names.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3422-566c-6jgv"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-vj8w-6ggc-jp53",
+    "cveID": "GHSA-vj8w-6ggc-jp53",
+    "slug": "ghsa-vj8w-6ggc-jp53",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-306",
+    "ransomware": false,
+    "description": "Directus exposed the utility endpoints POST /utils/hash/generate and POST /utils/hash/verify to unauthenticated callers. The verify endpoint validated a caller-supplied Argon2 hash directly.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-x6rf-prwv-q8pp",
+    "cveID": "GHSA-x6rf-prwv-q8pp",
+    "slug": "ghsa-x6rf-prwv-q8pp",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Denial of service on GET /assets/<id> in Directus. The transform-eligibility check in AssetsService.getAsset validates only the source image's stored dimensions against ASSETS_TRANSFORM_IMAGE_MAX_DIMENSION (default 6000).",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-8fq9-3c25-x53p",
+    "cveID": "GHSA-8fq9-3c25-x53p",
+    "slug": "ghsa-8fq9-3c25-x53p",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "AuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that object, so item k is validated against a rule nested k levels deep and validating N items costs O(N²). A batch of 2,000 small items keeps one database connection for about 70 seconds instead of 6.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-8882-8vh7-g5jc",
+    "cveID": "GHSA-8882-8vh7-g5jc",
+    "slug": "ghsa-8882-8vh7-g5jc",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Public registration sends the verification email to the submitted address instead of the matched account",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 5.3,
+    "severity": "Medium",
+    "cwe": "CWE-706",
+    "ransomware": false,
+    "description": "Public registration resolves existing accounts with a case-normalized email comparison, but it builds the email verification token and selects the email recipient from the address exactly as submitted in the request.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-x9gr-mm2r-m58r",
     "cveID": "GHSA-x9gr-mm2r-m58r",
     "slug": "ghsa-x9gr-mm2r-m58r",
@@ -1230,114 +1345,6 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
-    "cve": "CVE-2026-136570",
-    "cveID": "CVE-2026-136570",
-    "slug": "cve-2026-136570",
-    "vendor": ".NET (NuGet)",
-    "product": "Microsoft.NETCore.App.Runtime.win-arm64",
-    "name": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. Unbounded caching of JSON property names in System.Text.Json can exhaust memory and cause a denial of service.",
-    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136570"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-133301",
-    "cveID": "CVE-2026-133301",
-    "slug": "cve-2026-133301",
-    "vendor": ".NET (NuGet)",
-    "product": "Microsoft.NETCore.App.Runtime.linux-arm",
-    "name": "Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-693",
-    "ransomware": false,
-    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. Incorrect TLS channel-binding calculation on Linux can weaken authentication protections.",
-    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.linux-arm to version 10.0.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-jwwr-vjj5-fwh3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133301"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-133284",
-    "cveID": "CVE-2026-133284",
-    "slug": "cve-2026-133284",
-    "vendor": ".NET (NuGet)",
-    "product": "Microsoft.NETCore.App.Runtime.linux-arm",
-    "name": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-299",
-    "ransomware": false,
-    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. Improper OCSP response validation on Linux can allow TLS certificate authentication to be bypassed.",
-    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.linux-arm to version 10.0.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133284"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-133290",
-    "cveID": "CVE-2026-133290",
-    "slug": "cve-2026-133290",
-    "vendor": ".NET (NuGet)",
-    "product": "Microsoft.NETCore.App.Runtime.linux-arm",
-    "name": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-290",
-    "ransomware": false,
-    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. On Linux, Negotiate authentication can fail to bind LDAP security identifiers to the authenticated Kerberos principal, allowing an authenticated attacker to elevate privileges.",
-    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.linux-arm to version 10.0.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h75v-rcgg-854x"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133290"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
     "cve": "CVE-2026-136858",
     "slug": "cve-2026-136858",
     "vendor": "JetBrains",
@@ -1436,33 +1443,6 @@ export const advisories: Advisory[] = [
       }
     ],
     "source": "CISA KEV"
-  },
-  {
-    "cve": "CVE-2026-133289",
-    "cveID": "CVE-2026-133289",
-    "slug": "cve-2026-133289",
-    "vendor": ".NET (NuGet)",
-    "product": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-    "name": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
-    "dateAdded": "2026-12-10",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-407",
-    "ransomware": false,
-    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components. Costly Unicode normalization in ASP.NET Core Identity can be triggered with crafted input to consume excessive CPU and cause a denial of service.",
-    "requiredAction": "Upgrade Microsoft.AspNetCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133289"
-      }
-    ],
-    "source": "GITHUB"
   },
   {
     "cve": "CVE-2026-23871",
