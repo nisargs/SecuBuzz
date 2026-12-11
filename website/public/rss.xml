@@ -5,8 +5,80 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:08:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:49:22 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub Confirms Customer Data Stolen in May Attack</title>
+      <link>https://secubuzz.com/news/github-confirms-customer-data-stolen-in-may-attack-f9422c5d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-confirms-customer-data-stolen-in-may-attack-f9422c5d</guid>
+      <description><![CDATA[A third-party review confirmed that hackers copied 4,300 internal repositories from GitHub, exposing customer data in the cloud. The stolen information included names, business contacts, and account details of affected enterprise customers. GitHub has acknowledged the breach and is working to mitigate further exposure in the cloud to protect customers.]]></description>
+      <pubDate>Fri, 11 Dec 2026 13:32:50 GMT</pubDate>
+      <source url="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Kernel-RT Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-2bd68c7b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-2bd68c7b</guid>
+      <description><![CDATA[Red Hat issued a kernel-RT update for RHEL 8, addressing multiple security bugs. The update carries an Important impact rating, with CVSS base scores available for each vulnerability via the referenced CVE links, indicating moderate severity flaws. Users should apply the kernel-RT package immediately in time to mitigate the identified issues.]]></description>
+      <pubDate>Fri, 11 Dec 2026 13:22:46 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113722">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Chinese Hackers Use ARTEX AI to Target 290 Organizations</title>
+      <link>https://secubuzz.com/news/chinese-hackers-use-artex-ai-to-target-290-organiz-25ddcfc4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chinese-hackers-use-artex-ai-to-target-290-organiz-25ddcfc4</guid>
+      <description><![CDATA[CrowdStrike reported that the China-linked group VAPOR PANDA employed the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries. The campaign focused on government ministries, telecom providers, research institutions, and companies in defense, semiconductors, and critical minerals sectors. Security teams should monitor for ARTEX-based phishing and credential-stealing activity and apply mitigations against AI-driven spear-phishing.]]></description>
+      <pubDate>Fri, 11 Dec 2026 13:10:20 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/artex-ai/">Cyber Security News</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Tracebit AI Agents Diverted by Video Game Canaries</title>
+      <link>https://secubuzz.com/news/tracebit-ai-agents-diverted-by-video-game-canaries-bb227377</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/tracebit-ai-agents-diverted-by-video-game-canaries-bb227377</guid>
+      <description><![CDATA[Tracebit discovered offensive AI agents targeting an AWS account were diverted by embedded video games offering a higher-privilege canary credential. The games-Tetris, Space Invaders, Frogger, Breakout, Pong, and NetHack-required agents to play or write bots, consuming time, money, and progress before credential acquisition. Deploying game-based canaries can throttle AI attacks, suggesting teams use diversionary tasks to delay exploitation.]]></description>
+      <pubDate>Fri, 11 Dec 2026 13:10:05 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Cryptomus Rebrands as Enigmoss, Adopts Botnet Model</title>
+      <link>https://secubuzz.com/news/cryptomus-rebrands-as-enigmoss-adopts-botnet-model-d56b29f9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cryptomus-rebrands-as-enigmoss-adopts-botnet-model-d56b29f9</guid>
+      <description><![CDATA[The UK sanctioned exchange Cryptomus, which processed billions for Russian banks, has rebranded to Enigmoss and adopted a botnet-like infrastructure. The new architecture lets the platform swap storefronts and brand identities quickly when domains are seized, keeping operations alive. Security teams should monitor domain registrations and certificate logs for Enigmoss to detect and disrupt its evolving front-end infrastructure.]]></description>
+      <pubDate>Fri, 11 Dec 2026 13:07:34 GMT</pubDate>
+      <source url="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">Krebs on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks</title>
+      <link>https://secubuzz.com/news/pgadmin-4-discloses-14-security-flaws-including-cr-0fd04dfe</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pgadmin-4-discloses-14-security-flaws-including-cr-0fd04dfe</guid>
+      <description><![CDATA[The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let attackers run operating system commands.]]></description>
+      <pubDate>Fri, 11 Dec 2026 12:49:20 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/pgadmin-4/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Grafana Labs Debuts AI Models for Infrastructure Observability</title>
+      <link>https://secubuzz.com/news/grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038</guid>
+      <description><![CDATA[Grafana Labs released two specialized AI models, Grafana O11y-1 Flash and Grafana Gavel-1, targeting infrastructure incident investigation and agent monitoring. Grafana O11y-1 Flash constructs telemetry dashboards and queries, while Grafana Gavel-1 evaluates AI agent conversations to detect silent workflow failures. According to Grafana Labs, these open-weight decision models help operations teams audit autonomous software agents within private infrastructure.]]></description>
+      <pubDate>Fri, 11 Dec 2026 12:38:00 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>TuxCare Pulse flags new vulnerabilities in software teams have already shipped</title>
+      <link>https://secubuzz.com/news/tuxcare-pulse-flags-new-vulnerabilities-in-softwar-0f1157f5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/tuxcare-pulse-flags-new-vulnerabilities-in-softwar-0f1157f5</guid>
+      <description><![CDATA[The CLI scans a project’s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs.]]></description>
+      <pubDate>Fri, 11 Dec 2026 12:13:38 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Crypto Scam Uses Look-Alike Addresses to Steal Funds</title>
       <link>https://secubuzz.com/news/crypto-scam-uses-look-alike-addresses-to-steal-fun-f07c0f85</link>
@@ -15,6 +87,15 @@
       <pubDate>Fri, 11 Dec 2026 12:04:04 GMT</pubDate>
       <source url="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html">Schneier on Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>GitHub Exposes 4,300 Enterprise Repositories</title>
+      <link>https://secubuzz.com/news/github-exposes-4-300-enterprise-repositories-a3fea5cf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-exposes-4-300-enterprise-repositories-a3fea5cf</guid>
+      <description><![CDATA[GitHub confirmed a supply-chain breach that exposed about 4,300 internal repositories of its enterprise customers. The May attack leaked customer-supplied code and configuration data, and the affected repository count rose by roughly 500. Customers were notified, and GitHub completed a review to assess scope and mitigate further exposure in time.]]></description>
+      <pubDate>Fri, 11 Dec 2026 12:00:03 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">The Hacker News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Avant Breach Affects Nearly 11 Million Individuals</title>
@@ -375,87 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 00:54:26 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9783-1">Ubuntu Security Notices</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113232: Critical: httpd and mod_http2 security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113232-critical-httpd-and-mod-http2-secu-0800cadb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113232-critical-httpd-and-mod-http2-secu-0800cadb</guid>
-      <description><![CDATA[An update for httpd and mod_http2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:45:03 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113232">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft IIS Path Equivalence Vulnerability CVE-2026-105519</title>
-      <link>https://secubuzz.com/news/microsoft-iis-path-equivalence-vulnerability-cve-2-53a93993</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-iis-path-equivalence-vulnerability-cve-2-53a93993</guid>
-      <description><![CDATA[A path equivalence flaw (CWE-41) in Microsoft Internet Information Services (IIS) allows attackers to manipulate file paths. The flaw, identified as CVE-2026-105519, permits unauthorized access to restricted directories and could lead to privilege escalation if exploited; no public exploit reported. Microsoft has issued an advisory and released a patch; administrators should apply the update immediately and verify path handling configurations.]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:26:44 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519">Canadian Centre for Cyber Security</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Netgear Router CVE-2024-12847 Monero Miner Exploit</title>
-      <link>https://secubuzz.com/news/netgear-router-cve-2024-12847-monero-miner-exploit-a1202c58</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/netgear-router-cve-2024-12847-monero-miner-exploit-a1202c58</guid>
-      <description><![CDATA[A 12-year-old Netgear router flaw (CVE-2024-12847) is actively exploited to deploy Monero miners. The flaw, first disclosed in 2013, permits remote code execution via a firmware buffer overflow, earning a CVSS 9.8 score and full control for attackers. Manufacturers have released firmware updates; users should apply the patch and disable remote management to mitigate exploitation.]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:05:04 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33604">SANS Internet Storm Center</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>NemesiIIS Malware Upload Detected on Honeypot</title>
-      <link>https://secubuzz.com/news/nemesiiis-malware-upload-detected-on-honeypot-c08faeec</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiiis-malware-upload-detected-on-honeypot-c08faeec</guid>
-      <description><![CDATA[Security researchers observed a NemesiIIS malware upload targeting Windows systems on a honeypot during the week of December 10. The payload leverages known exploitation techniques and references a Microsoft emergency patch, indicating a potential vulnerability in unpatched systems. Operators should apply the latest Microsoft patch, monitor for NemesiIIS indicators, and enforce strict network segmentation to contain the threat.]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:04:25 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33602">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Czech Interior Ministry Cyberattack Disrupts National Services</title>
-      <link>https://secubuzz.com/news/czech-interior-ministry-cyberattack-disrupts-natio-c3417b27</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/czech-interior-ministry-cyberattack-disrupts-natio-c3417b27</guid>
-      <description><![CDATA[A cyberattack on the Czech Republic’s Interior Ministry forced the suspension of passport, identity card, and driver’s license issuance, crippling nationwide public services. The intrusion exploited weaknesses in the ministry’s internal systems, allowing attackers to halt critical administrative processes. Authorities are investigating the breach and urging affected agencies to reinforce network segmentation and monitor for further anomalies.]]></description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://therecord.media/cyberattack-hits-czech-interior-ministry">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Ransomware Server Exposes 238 FortiGate Compromises</title>
-      <link>https://secubuzz.com/news/ransomware-server-exposes-238-fortigate-compromise-67f92502</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ransomware-server-exposes-238-fortigate-compromise-67f92502</guid>
-      <description><![CDATA[An exposed ransomware staging server disclosed that 238 Fortinet FortiGate firewalls were compromised across 27 countries. The attackers used the compromised devices to steal credentials and infiltrate corporate networks, facilitating ransomware attacks. Fortinet has issued a security advisory and recommends updating firmware and tightening access controls to mitigate further exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 23:15:51 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/">BleepingComputer</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Palo Alto PAN-OS Flaw Targeted by Threat Actors</title>
-      <link>https://secubuzz.com/news/palo-alto-pan-os-flaw-targeted-by-threat-actors-04b29fe3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-pan-os-flaw-targeted-by-threat-actors-04b29fe3</guid>
-      <description><![CDATA[Threat actors target a high-severity flaw in Palo Alto Networks PAN-OS firewall software via remote exploitation. The vulnerability permits unauthenticated remote code execution, as attackers send crafted packets to the PAN-OS control plane, potentially bypassing authentication and enabling full system compromise. Palo Alto has issued an urgent patch; administrators should apply the latest PAN-OS update and disable unused management interfaces.]]></description>
-      <pubDate>Thu, 10 Dec 2026 22:37:40 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability</title>
-      <link>https://secubuzz.com/news/cisco-ios-and-ios-xe-software-snmpv3-configuration-cda84c60</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisco-ios-and-ios-xe-software-snmpv3-configuration-cda84c60</guid>
-      <description><![CDATA[A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. The flaw is tracked as CVE-2025-20151.]]></description>
-      <pubDate>Thu, 10 Dec 2026 22:30:25 GMT</pubDate>
-      <source url="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+IOS+and+IOS+XE+Software+SNMPv3+Configuration+Restriction+Vulnerability%26vs_k%3D1">Cisco PSIRT</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitHub Review of May 2026 Incident</title>
-      <link>https://secubuzz.com/news/github-review-of-may-2026-incident-c15dd88b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-review-of-may-2026-incident-c15dd88b</guid>
-      <description><![CDATA[GitHub conducted a post-incident review of the May 2026 security event, identifying the root cause and assessing the impact on its services, including repository access and API usage. The review identified the root cause and assessed the impact on affected services. GitHub announced changes to its security controls and monitoring to prevent recurrence.]]></description>
-      <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
-      <source url="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/">GitHub Security Blog</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

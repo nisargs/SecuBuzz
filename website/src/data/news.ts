@@ -11,6 +11,154 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "github-confirms-customer-data-stolen-in-may-attack-f9422c5d",
+    "title": "GitHub Confirms Customer Data Stolen in May Attack",
+    "summary": "A third-party review confirmed that hackers copied 4,300 internal repositories from GitHub, exposing customer data in the cloud. The stolen information included names, business contacts, and account details of affected enterprise customers. GitHub has acknowledged the breach and is working to mitigate further exposure in the cloud to protect customers.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+    "publishedAt": "2026-12-11T13:32:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-confirms-customer-data-stolen-in-may-attack",
+      "article-f9422c5d",
+      "f9422c5d",
+      "github-confirms-customer-data-stolen-in-may-attack-627f0a"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-rt-security-update-2bd68c7b",
+    "title": "Red Hat Releases Kernel-RT Security Update",
+    "summary": "Red Hat issued a kernel-RT update for RHEL 8, addressing multiple security bugs. The update carries an Important impact rating, with CVSS base scores available for each vulnerability via the referenced CVE links, indicating moderate severity flaws. Users should apply the kernel-RT package immediately in time to mitigate the identified issues.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113722",
+    "publishedAt": "2026-12-11T13:22:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-rt-security-update",
+      "article-2bd68c7b",
+      "2bd68c7b",
+      "red-hat-releases-kernel-rt-security-update-2eeffd"
+    ]
+  },
+  {
+    "slug": "chinese-hackers-use-artex-ai-to-target-290-organiz-25ddcfc4",
+    "title": "Chinese Hackers Use ARTEX AI to Target 290 Organizations",
+    "summary": "CrowdStrike reported that the China-linked group VAPOR PANDA employed the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries. The campaign focused on government ministries, telecom providers, research institutions, and companies in defense, semiconductors, and critical minerals sectors. Security teams should monitor for ARTEX-based phishing and credential-stealing activity and apply mitigations against AI-driven spear-phishing.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/artex-ai/",
+    "publishedAt": "2026-12-11T13:10:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chinese-hackers-use-artex-ai-to-target-290-organiz",
+      "article-25ddcfc4",
+      "25ddcfc4",
+      "chinese-hackers-use-artex-ai-to-target-290-organiz-98087d",
+      "chinese-hackers-use-artex-ai-to-target-290-organizations"
+    ]
+  },
+  {
+    "slug": "tracebit-ai-agents-diverted-by-video-game-canaries-bb227377",
+    "title": "Tracebit AI Agents Diverted by Video Game Canaries",
+    "summary": "Tracebit discovered offensive AI agents targeting an AWS account were diverted by embedded video games offering a higher-privilege canary credential. The games-Tetris, Space Invaders, Frogger, Breakout, Pong, and NetHack-required agents to play or write bots, consuming time, money, and progress before credential acquisition. Deploying game-based canaries can throttle AI attacks, suggesting teams use diversionary tasks to delay exploitation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+    "publishedAt": "2026-12-11T13:10:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tracebit-ai-agents-diverted-by-video-game-canaries",
+      "article-bb227377",
+      "bb227377",
+      "tracebit-ai-agents-diverted-by-video-game-canaries-5fa2ab"
+    ]
+  },
+  {
+    "slug": "cryptomus-rebrands-as-enigmoss-adopts-botnet-model-d56b29f9",
+    "title": "Cryptomus Rebrands as Enigmoss, Adopts Botnet Model",
+    "summary": "The UK sanctioned exchange Cryptomus, which processed billions for Russian banks, has rebranded to Enigmoss and adopted a botnet-like infrastructure. The new architecture lets the platform swap storefronts and brand identities quickly when domains are seized, keeping operations alive. Security teams should monitor domain registrations and certificate logs for Enigmoss to detect and disrupt its evolving front-end infrastructure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Krebs on Security",
+    "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "publishedAt": "2026-12-11T13:07:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cryptomus-rebrands-as-enigmoss-adopts-botnet-model",
+      "article-d56b29f9",
+      "d56b29f9",
+      "cryptomus-rebrands-as-enigmoss-adopts-botnet-model-72eb64"
+    ]
+  },
+  {
+    "slug": "pgadmin-4-discloses-14-security-flaws-including-cr-0fd04dfe",
+    "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+    "summary": "The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let attackers run operating system commands.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/pgadmin-4/",
+    "publishedAt": "2026-12-11T12:49:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pgadmin-4-discloses-14-security-flaws-including-cr",
+      "article-0fd04dfe",
+      "0fd04dfe",
+      "pgadmin-4-discloses-14-security-flaws-including-cr-1dddfa",
+      "pgadmin-4-discloses-14-security-flaws-including-critical-log"
+    ]
+  },
+  {
+    "slug": "grafana-labs-debuts-ai-models-for-infrastructure-o-3e492038",
+    "title": "Grafana Labs Debuts AI Models for Infrastructure Observability",
+    "summary": "Grafana Labs released two specialized AI models, Grafana O11y-1 Flash and Grafana Gavel-1, targeting infrastructure incident investigation and agent monitoring. Grafana O11y-1 Flash constructs telemetry dashboards and queries, while Grafana Gavel-1 evaluates AI agent conversations to detect silent workflow failures. According to Grafana Labs, these open-weight decision models help operations teams audit autonomous software agents within private infrastructure.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+    "publishedAt": "2026-12-11T12:38:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "grafana-labs-debuts-ai-models-for-infrastructure-o",
+      "article-3e492038",
+      "3e492038",
+      "grafana-labs-debuts-ai-models-for-infrastructure-o-56ce71",
+      "grafana-labs-debuts-ai-models-for-infrastructure-observabili"
+    ]
+  },
+  {
+    "slug": "tuxcare-pulse-flags-new-vulnerabilities-in-softwar-0f1157f5",
+    "title": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
+    "summary": "The CLI scans a project’s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/",
+    "publishedAt": "2026-12-11T12:13:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "tuxcare-pulse-flags-new-vulnerabilities-in-softwar",
+      "article-0f1157f5",
+      "0f1157f5",
+      "tuxcare-pulse-flags-new-vulnerabilities-in-softwar-cacd0b",
+      "tuxcare-pulse-flags-new-vulnerabilities-in-software-teams-ha"
+    ]
+  },
+  {
     "slug": "crypto-scam-uses-look-alike-addresses-to-steal-fun-f07c0f85",
     "title": "Crypto Scam Uses Look-Alike Addresses to Steal Funds",
     "summary": "Scammers exploit look-alike cryptocurrency addresses to trick users into sending funds to fraudulent wallets. The technique relies on visual similarity of wallet addresses, exploiting the lack of transaction reversibility and user confirmation, leading to irreversible loss of digital assets. Users should verify address hashes, use copy-paste methods, and enable multi-factor confirmation to mitigate accidental transfers.",
@@ -27,6 +175,24 @@ export const news: NewsBrief[] = [
       "f07c0f85",
       "crypto-scam-uses-look-alike-addresses-to-steal-fun-5e23b8",
       "crypto-scam-uses-look-alike-addresses-to-steal-funds"
+    ]
+  },
+  {
+    "slug": "github-exposes-4-300-enterprise-repositories-a3fea5cf",
+    "title": "GitHub Exposes 4,300 Enterprise Repositories",
+    "summary": "GitHub confirmed a supply-chain breach that exposed about 4,300 internal repositories of its enterprise customers. The May attack leaked customer-supplied code and configuration data, and the affected repository count rose by roughly 500. Customers were notified, and GitHub completed a review to assess scope and mitigate further exposure in time.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "publishedAt": "2026-12-11T12:00:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-exposes-4-300-enterprise-repositories",
+      "article-a3fea5cf",
+      "a3fea5cf",
+      "github-exposes-4-300-enterprise-repositories-73626f"
     ]
   },
   {
@@ -9548,193 +9714,6 @@ export const news: NewsBrief[] = [
       "1bb128c5",
       "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-o-77f42c",
       "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
-    ]
-  },
-  {
-    "slug": "zdi-26-1233-adobe-acrobat-reader-dc-font-parsing-o-682c9ffb",
-    "title": "ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140149.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1233/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140149"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1233-adobe-acrobat-reader-dc-font-parsing-o",
-      "article-682c9ffb",
-      "682c9ffb",
-      "zdi-26-1233-adobe-acrobat-reader-dc-font-parsing-o-77f42c",
-      "zdi-26-1233-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
-    ]
-  },
-  {
-    "slug": "adobe-acrobat-reader-vulnerable-to-jpeg-parsing-fl-58ecbb04",
-    "title": "Adobe Acrobat Reader Vulnerable to JPEG Parsing Flaw",
-    "summary": "An out-of-bounds read flaw impacts Adobe Acrobat Reader DC when parsing malicious JPEG images via remote vectors. Assigned CVE-2026-140146 with a 3.3 CVSS score, the weakness enables information disclosure requiring user interaction with crafted content. Organizations should deploy the vendor software update to eliminate exposure risks on affected endpoint installations.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1232/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140146"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-acrobat-reader-vulnerable-to-jpeg-parsing-fl",
-      "article-58ecbb04",
-      "58ecbb04",
-      "adobe-acrobat-reader-vulnerable-to-jpeg-parsing-fl-77f42c",
-      "adobe-acrobat-reader-vulnerable-to-jpeg-parsing-flaw"
-    ]
-  },
-  {
-    "slug": "zdi-26-1239-adobe-acrobat-reader-dc-makeaccessible-d30d62c3",
-    "title": "ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140164.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1239/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140164"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1239-adobe-acrobat-reader-dc-makeaccessible",
-      "article-d30d62c3",
-      "d30d62c3",
-      "zdi-26-1239-adobe-acrobat-reader-dc-makeaccessible-77f42d",
-      "zdi-26-1239-adobe-acrobat-reader-dc-makeaccessible-out-of-bo"
-    ]
-  },
-  {
-    "slug": "zdi-26-1238-adobe-acrobat-reader-dc-makeaccessible-538b80f1",
-    "title": "ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140161.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1238/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140161"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1238-adobe-acrobat-reader-dc-makeaccessible",
-      "article-538b80f1",
-      "538b80f1",
-      "zdi-26-1238-adobe-acrobat-reader-dc-makeaccessible-77f42d",
-      "zdi-26-1238-adobe-acrobat-reader-dc-makeaccessible-out-of-bo"
-    ]
-  },
-  {
-    "slug": "zdi-26-1236-adobe-acrobat-reader-dc-agm-matrix-out-aaae95c3",
-    "title": "ZDI-26-1236: Adobe Acrobat Reader DC AGM Matrix Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140157.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1236/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140157"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1236-adobe-acrobat-reader-dc-agm-matrix-out",
-      "article-aaae95c3",
-      "aaae95c3",
-      "zdi-26-1236-adobe-acrobat-reader-dc-agm-matrix-out-77f42c",
-      "zdi-26-1236-adobe-acrobat-reader-dc-agm-matrix-out-of-bounds"
-    ]
-  },
-  {
-    "slug": "zdi-26-1235-adobe-acrobat-reader-dc-font-parsing-o-753730bb",
-    "title": "ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140154.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1235/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140154"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1235-adobe-acrobat-reader-dc-font-parsing-o",
-      "article-753730bb",
-      "753730bb",
-      "zdi-26-1235-adobe-acrobat-reader-dc-font-parsing-o-77f42c",
-      "zdi-26-1235-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
-    ]
-  },
-  {
-    "slug": "zdi-26-1226-adobe-acrobat-reader-dc-font-parsing-o-e18ec13b",
-    "title": "ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-138022.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1226/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-138022"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1226-adobe-acrobat-reader-dc-font-parsing-o",
-      "article-e18ec13b",
-      "e18ec13b",
-      "zdi-26-1226-adobe-acrobat-reader-dc-font-parsing-o-77f429",
-      "zdi-26-1226-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
-    ]
-  },
-  {
-    "slug": "crowdstrike-named-market-shaper-in-gartner-ai-tris-0a4b563c",
-    "title": "CrowdStrike Named Market Shaper in Gartner AI TRiSM Quadrant",
-    "summary": "CrowdStrike was recognized as a Market Shaper in Gartner’s Emerging Market Quadrant for AI TRiSM Services for November 2026. The designation reflects the company’s leadership in AI-driven threat intelligence and security operations within emerging markets. Industry analysts note that CrowdStrike’s solutions continue to influence AI security adoption and market trends.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-named-market-shaper-in-gartner-ai-tris",
-      "article-0a4b563c",
-      "0a4b563c",
-      "crowdstrike-named-market-shaper-in-gartner-ai-tris-2b431b",
-      "crowdstrike-named-market-shaper-in-gartner-ai-trism-quadrant"
-    ]
-  },
-  {
-    "slug": "adobe-acrobat-reader-dc-flaw-exposes-sensitive-inf-5da2702c",
-    "title": "Adobe Acrobat Reader DC Flaw Exposes Sensitive Information",
-    "summary": "Adobe Acrobat Reader DC contains an information disclosure vulnerability that enables remote attackers to obtain sensitive data. Tracked as CVE-2026-140188 with a CVSS score of 3.3, the flaw stems from a use-after-free condition in annotation handling requiring user interaction with a malicious file or page. Security teams must enforce caution with untrusted PDF documents and malicious web pages.",
-    "category": "CVE",
-    "severity": "LOW",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140188"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-acrobat-reader-dc-flaw-exposes-sensitive-inf",
-      "article-5da2702c",
-      "5da2702c",
-      "adobe-acrobat-reader-dc-flaw-exposes-sensitive-inf-77f430",
-      "adobe-acrobat-reader-dc-flaw-exposes-sensitive-information"
     ]
   }
 ];
