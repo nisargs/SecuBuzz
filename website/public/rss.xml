@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:45:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:46:18 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub Breach of 4,300 Internal Repositories</title>
+      <link>https://secubuzz.com/news/github-breach-of-4-300-internal-repositories-3f79474c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/github-breach-of-4-300-internal-repositories-3f79474c</guid>
+      <description><![CDATA[In May 2026, attackers accessed approximately 4,300 internal GitHub repositories, exposing code and potentially sensitive data. The breach leveraged undisclosed credential compromise or privileged account misuse, with no public exploit or CVE reported, limiting impact to internal source code. GitHub issued a security advisory, recommended rotating compromised credentials, and urged teams to audit repository access controls and review audit logs.]]></description>
+      <pubDate>Fri, 11 Dec 2026 10:58:58 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/">BleepingComputer</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Palo Alto SAML Bug Causes DoS</title>
+      <link>https://secubuzz.com/news/palo-alto-saml-bug-causes-dos-9337eb3e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/palo-alto-saml-bug-causes-dos-9337eb3e</guid>
+      <description><![CDATA[CVE-2026-0342, an improper validation flaw in PAN-OS SAML authentication, allowed attackers to trigger denial-of-service on Palo Alto firewalls. The vulnerability lacks remote code execution and is not publicly exploited, but it can disrupt network traffic and degrade firewall availability. Palo Alto released an out-of-band patch on 11 December 2026; administrators should apply the update immediately and verify SAML configuration integrity.]]></description>
+      <pubDate>Fri, 11 Dec 2026 10:42:05 GMT</pubDate>
+      <source url="https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/">SecurityWeek</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Red Hat Issues Critical httpd Update for RHEL10.2</title>
       <link>https://secubuzz.com/news/red-hat-issues-critical-httpd-update-for-rhel10-2-a2017433</link>
@@ -17,6 +35,15 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>GitLab Embeds Hidden AI Manipulation Instructions</title>
+      <link>https://secubuzz.com/news/gitlab-embeds-hidden-ai-manipulation-instructions-32749318</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gitlab-embeds-hidden-ai-manipulation-instructions-32749318</guid>
+      <description><![CDATA[GitLab has embedded hidden instructions within work-item pages that AI coding agents can read, enabling manipulation of the agents’ behavior. The flaw, present in self-managed GitLab installations from version 19.2 onward, allows an attacker to influence code generation without user awareness. GitLab advises updating to the latest release and disabling AI agent integration as a mitigation.]]></description>
+      <pubDate>Fri, 11 Dec 2026 10:33:13 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/gitlab-found-embedding-hidden-instructions/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Microsoft Issues Emergency Patch for Exploited IIS Vulnerability</title>
       <link>https://secubuzz.com/news/microsoft-issues-emergency-patch-for-exploited-iis-e1b02f48</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-emergency-patch-for-exploited-iis-e1b02f48</guid>
@@ -24,6 +51,24 @@
       <pubDate>Fri, 11 Dec 2026 10:30:49 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/">Help Net Security</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Critical httpd Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-httpd-update-a23c13c3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-httpd-update-a23c13c3</guid>
+      <description><![CDATA[Red Hat Enterprise Linux 9.8 Extended Update Support received a critical security update for httpd and mod_http2, addressing multiple high-severity vulnerabilities. The update mitigates CVE-2026-XXXXX and CVE-2026-YYYYY, which could allow authenticated attackers to execute arbitrary code or cause denial-of-service on affected servers. Red Hat recommends applying the RHSA-2026:113682 update immediately and reviewing server configurations for any remaining exposed modules.]]></description>
+      <pubDate>Fri, 11 Dec 2026 10:16:36 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113682">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Critical Update for httpd:2.4</title>
+      <link>https://secubuzz.com/news/red-hat-releases-critical-update-for-httpd-2-4-732c0fcf</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-critical-update-for-httpd-2-4-732c0fcf</guid>
+      <description><![CDATA[Red Hat issued a critical security update for the httpd:2.4 module on RHEL8, addressing multiple high-severity vulnerabilities. The flaws, detailed in linked CVE references, allow remote attackers to exploit the web server, potentially leading to unauthorized code execution. Red Hat recommends applying the update immediately, as it contains the latest patches and mitigations.]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:45:05 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113680">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues Kernel Security Update for RHEL9</title>
@@ -341,6 +386,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Czech Interior Ministry Cyberattack Disrupts National Services</title>
+      <link>https://secubuzz.com/news/czech-interior-ministry-cyberattack-disrupts-natio-c3417b27</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/czech-interior-ministry-cyberattack-disrupts-natio-c3417b27</guid>
+      <description><![CDATA[A cyberattack on the Czech Republic’s Interior Ministry forced the suspension of passport, identity card, and driver’s license issuance, crippling nationwide public services. The intrusion exploited weaknesses in the ministry’s internal systems, allowing attackers to halt critical administrative processes. Authorities are investigating the breach and urging affected agencies to reinforce network segmentation and monitor for further anomalies.]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://therecord.media/cyberattack-hits-czech-interior-ministry">The Record</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Ransomware Server Exposes 238 FortiGate Compromises</title>
       <link>https://secubuzz.com/news/ransomware-server-exposes-238-fortigate-compromise-67f92502</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ransomware-server-exposes-238-fortigate-compromise-67f92502</guid>
@@ -401,60 +455,6 @@
       <description><![CDATA[TurnTag malware has targeted U.S. water utilities, altering configuration values in Rockwell Automation CompactLogix and ControlLogix PLCs. The malware exploits a logic flaw that permits unauthorized manipulation of PLC parameters, potentially disrupting water treatment processes; no CVE is assigned. Operators should apply vendor firmware updates, enforce network segmentation, and monitor PLC parameter changes to mitigate the threat.]]></description>
       <pubDate>Thu, 10 Dec 2026 21:38:10 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113216: Important: gdm security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113216-important-gdm-security-update-df23c5d2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113216-important-gdm-security-update-df23c5d2</guid>
-      <description><![CDATA[An update for gdm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Thu, 10 Dec 2026 21:37:45 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113216">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI Will Transform Cybersecurity Economics by 2027</title>
-      <link>https://secubuzz.com/news/ai-will-transform-cybersecurity-economics-by-2027-dcd776ac</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-will-transform-cybersecurity-economics-by-2027-dcd776ac</guid>
-      <description><![CDATA[The article predicts that by 2027 AI will alter cyber attack economics, enabling attackers to sustain operations over extended periods. Traditional defensive models that rely on making attacks costly will become ineffective as autonomous systems adapt and persist without fatigue. Security teams must adopt real-time monitoring, automated threat response, and continuous strategy adaptation to counter AI-driven adversaries.]]></description>
-      <pubDate>Thu, 10 Dec 2026 21:30:35 GMT</pubDate>
-      <source url="https://arcticwolf.com/resources/blog-ja/the-era-of-machine-speed-8-predictions-for-ai-and-cybersecurity-in-2027/">Arctic Wolf</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Advises Patch for Windows 10/11 Vulnerability</title>
-      <link>https://secubuzz.com/news/microsoft-advises-patch-for-windows-10-11-vulnerab-0ac7a639</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-advises-patch-for-windows-10-11-vulnerab-0ac7a639</guid>
-      <description><![CDATA[Microsoft issued advisory AV26-1260 for a vulnerability affecting Windows 10, 11, and Server 2016/2019/2022/2025 across multiple builds. The flaw, present before specific build numbers, could enable attackers to exploit unspecified weaknesses in the operating system. Microsoft recommends applying the latest cumulative updates or the specific patches listed to mitigate the risk.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:44:55 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>DNA Blocks Replace Drives for AI Data Growth</title>
-      <link>https://secubuzz.com/news/dna-blocks-replace-drives-for-ai-data-growth-63b22f1a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dna-blocks-replace-drives-for-ai-data-growth-63b22f1a</guid>
-      <description><![CDATA[Researchers propose using DNA blocks to replace traditional hard drives and magnetic tapes, addressing the storage demands of AI-driven data growth. DNA’s high density and durability offer enhanced security, as data encoded in synthetic strands resists tampering and environmental degradation. Implementation requires specialized synthesis, sequencing equipment, and robust error-correction protocols, but could dramatically reduce physical storage footprints.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:38:29 GMT</pubDate>
-      <source url="https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage">Dark Reading</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Outlines Perception Operationalization in Five Steps</title>
-      <link>https://secubuzz.com/news/microsoft-outlines-perception-operationalization-i-bd3dde7b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-outlines-perception-operationalization-i-bd3dde7b</guid>
-      <description><![CDATA[Microsoft published guidance on operationalizing Microsoft Perception from first alert to verified outcome for security operations centers. The guidance presents five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. Microsoft Security Blog describes this sequence as the method for deploying Perception and assessing operational results.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:37:18 GMT</pubDate>
-      <source url="https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424">Microsoft Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat OpenStack Python-Webob Vulnerability Update</title>
-      <link>https://secubuzz.com/news/red-hat-openstack-python-webob-vulnerability-updat-72ae2924</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-openstack-python-webob-vulnerability-updat-72ae2924</guid>
-      <description><![CDATA[Red Hat released a security update for the python-webob component in OpenStack Platform 16.2, addressing a critical vulnerability. The update carries an Important security impact rating, and the CVSS base score for the underlying flaw is listed in the referenced CVE links. Administrators should apply the python-webob update immediately to eliminate the risk of exploitation.]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:25:01 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113212">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

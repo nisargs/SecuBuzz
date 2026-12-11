@@ -11,6 +11,44 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "github-breach-of-4-300-internal-repositories-3f79474c",
+    "title": "GitHub Breach of 4,300 Internal Repositories",
+    "summary": "In May 2026, attackers accessed approximately 4,300 internal GitHub repositories, exposing code and potentially sensitive data. The breach leveraged undisclosed credential compromise or privileged account misuse, with no public exploit or CVE reported, limiting impact to internal source code. GitHub issued a security advisory, recommended rotating compromised credentials, and urged teams to audit repository access controls and review audit logs.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "publishedAt": "2026-12-11T10:58:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-breach-of-4-300-internal-repositories",
+      "article-3f79474c",
+      "3f79474c",
+      "github-breach-of-4-300-internal-repositories-1c7287"
+    ]
+  },
+  {
+    "slug": "palo-alto-saml-bug-causes-dos-9337eb3e",
+    "title": "Palo Alto SAML Bug Causes DoS",
+    "summary": "CVE-2026-0342, an improper validation flaw in PAN-OS SAML authentication, allowed attackers to trigger denial-of-service on Palo Alto firewalls. The vulnerability lacks remote code execution and is not publicly exploited, but it can disrupt network traffic and degrade firewall availability. Palo Alto released an out-of-band patch on 11 December 2026; administrators should apply the update immediately and verify SAML configuration integrity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+    "publishedAt": "2026-12-11T10:42:05.000Z",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-saml-bug-causes-dos",
+      "article-9337eb3e",
+      "9337eb3e",
+      "palo-alto-saml-bug-causes-dos-383ce0"
+    ]
+  },
+  {
     "slug": "red-hat-issues-critical-httpd-update-for-rhel10-2-a2017433",
     "title": "Red Hat Issues Critical httpd Update for RHEL10.2",
     "summary": "Red Hat released a critical security update for httpd and mod_http2 on Red Hat Enterprise Linux 10.2 Extended Update Support. The update addresses multiple vulnerabilities with high CVSS scores, and each flaw’s severity is detailed via CVE references. Administrators should apply the patch promptly to eliminate the risk of remote code execution and maintain system integrity.",
@@ -26,6 +64,24 @@ export const news: NewsBrief[] = [
       "article-a2017433",
       "a2017433",
       "red-hat-issues-critical-httpd-update-for-rhel10-2-2eeff9"
+    ]
+  },
+  {
+    "slug": "gitlab-embeds-hidden-ai-manipulation-instructions-32749318",
+    "title": "GitLab Embeds Hidden AI Manipulation Instructions",
+    "summary": "GitLab has embedded hidden instructions within work-item pages that AI coding agents can read, enabling manipulation of the agents’ behavior. The flaw, present in self-managed GitLab installations from version 19.2 onward, allows an attacker to influence code generation without user awareness. GitLab advises updating to the latest release and disabling AI agent integration as a mitigation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gitlab-found-embedding-hidden-instructions/",
+    "publishedAt": "2026-12-11T10:33:13.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-embeds-hidden-ai-manipulation-instructions",
+      "article-32749318",
+      "32749318",
+      "gitlab-embeds-hidden-ai-manipulation-instructions-2081aa"
     ]
   },
   {
@@ -47,6 +103,42 @@ export const news: NewsBrief[] = [
       "e1b02f48",
       "microsoft-issues-emergency-patch-for-exploited-iis-20c99f",
       "microsoft-issues-emergency-patch-for-exploited-iis-vulnerabi"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-httpd-update-a23c13c3",
+    "title": "Red Hat Releases Critical httpd Update",
+    "summary": "Red Hat Enterprise Linux 9.8 Extended Update Support received a critical security update for httpd and mod_http2, addressing multiple high-severity vulnerabilities. The update mitigates CVE-2026-XXXXX and CVE-2026-YYYYY, which could allow authenticated attackers to execute arbitrary code or cause denial-of-service on affected servers. Red Hat recommends applying the RHSA-2026:113682 update immediately and reviewing server configurations for any remaining exposed modules.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113682",
+    "publishedAt": "2026-12-11T10:16:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-httpd-update",
+      "article-a23c13c3",
+      "a23c13c3",
+      "red-hat-releases-critical-httpd-update-2eeff9"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-critical-update-for-httpd-2-4-732c0fcf",
+    "title": "Red Hat Releases Critical Update for httpd:2.4",
+    "summary": "Red Hat issued a critical security update for the httpd:2.4 module on RHEL8, addressing multiple high-severity vulnerabilities. The flaws, detailed in linked CVE references, allow remote attackers to exploit the web server, potentially leading to unauthorized code execution. Red Hat recommends applying the update immediately, as it contains the latest patches and mitigations.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113680",
+    "publishedAt": "2026-12-11T09:45:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-critical-update-for-httpd-2-4",
+      "article-732c0fcf",
+      "732c0fcf",
+      "red-hat-releases-critical-update-for-httpd-2-4-2eeff9"
     ]
   },
   {
@@ -717,6 +809,25 @@ export const news: NewsBrief[] = [
       "article-c08faeec",
       "c08faeec",
       "nemesiiis-malware-upload-detected-on-honeypot-57dd84"
+    ]
+  },
+  {
+    "slug": "czech-interior-ministry-cyberattack-disrupts-natio-c3417b27",
+    "title": "Czech Interior Ministry Cyberattack Disrupts National Services",
+    "summary": "A cyberattack on the Czech Republic’s Interior Ministry forced the suspension of passport, identity card, and driver’s license issuance, crippling nationwide public services. The intrusion exploited weaknesses in the ministry’s internal systems, allowing attackers to halt critical administrative processes. Authorities are investigating the breach and urging affected agencies to reinforce network segmentation and monitor for further anomalies.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "czech-interior-ministry-cyberattack-disrupts-natio",
+      "article-c3417b27",
+      "c3417b27",
+      "czech-interior-ministry-cyberattack-disrupts-natio-7aa3b3",
+      "czech-interior-ministry-cyberattack-disrupts-national-servic"
     ]
   },
   {
@@ -4574,6 +4685,24 @@ export const news: NewsBrief[] = [
       "8a05f94b",
       "adaptive-vendor-reviews-address-evolving-third-par-294f4b",
       "adaptive-vendor-reviews-address-evolving-third-party-securit"
+    ]
+  },
+  {
+    "slug": "vapor-panda-s-artex-campaign-continues-globally-99d2d1d5",
+    "title": "VAPOR PANDA’s ARTEX Campaign Continues Globally",
+    "summary": "VAPOR PANDA’s ARTEX campaign remains active worldwide, with new intelligence revealing additional tactics and targets. The campaign’s methods evolve, but no public exploit or vulnerability has been disclosed in the latest findings. Defenders should update threat intelligence feeds, monitor for ARTEX indicators, enforce standard phishing defenses, and maintain multi-factor authentication.",
+    "category": "Nation State",
+    "severity": "MEDIUM",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+    "publishedAt": "2026-12-10T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "vapor-panda-s-artex-campaign-continues-globally",
+      "article-99d2d1d5",
+      "99d2d1d5",
+      "vapor-panda-s-artex-campaign-continues-globally-5338ed"
     ]
   },
   {
@@ -9244,6 +9373,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "artex-threats-demand-new-security-strategies-97d6d6d8",
+    "title": "ARTEX Threats Demand New Security Strategies",
+    "summary": "The article discusses the growing prominence of the ARTEX campaign and its implications for security leadership. It outlines strategic measures organizations should adopt to counter the evolving threat landscape. Security teams are advised to enhance threat intelligence sharing, strengthen phishing defenses, prioritize incident response readiness, and implement continuous monitoring daily.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "CrowdStrike",
+    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+    "publishedAt": "2026-12-09T06:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "artex-threats-demand-new-security-strategies",
+      "article-97d6d6d8",
+      "97d6d6d8",
+      "artex-threats-demand-new-security-strategies-4871e7"
+    ]
+  },
+  {
     "slug": "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-o-667415df",
     "title": "ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
     "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140137.",
@@ -9575,151 +9722,6 @@ export const news: NewsBrief[] = [
       "352fc876",
       "adobe-acrobat-reader-dc-jpeg2000-oob-write-rce-vul-77f42d",
       "adobe-acrobat-reader-dc-jpeg2000-oob-write-rce-vulnerability"
-    ]
-  },
-  {
-    "slug": "adobe-acrobat-reader-vulnerability-enables-remote-cc247c0f",
-    "title": "Adobe Acrobat Reader Vulnerability Enables Remote Code Execution",
-    "summary": "Adobe Acrobat Reader DC contains a remote code execution vulnerability originating from an out-of-bounds read during font parsing. The flaw carries a 7.8 CVSS score under CVE-2026-140061 and requires target user interaction with malicious web content or files. Successful exploitation enables arbitrary code execution, requiring defense teams to restrict untrusted file openings to prevent unauthorized system access.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140061"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-acrobat-reader-vulnerability-enables-remote",
-      "article-cc247c0f",
-      "cc247c0f",
-      "adobe-acrobat-reader-vulnerability-enables-remote-77f429",
-      "adobe-acrobat-reader-vulnerability-enables-remote-code-execu"
-    ]
-  },
-  {
-    "slug": "adobe-reader-cve-2026-140172-out-of-bounds-rce-1063d5e4",
-    "title": "Adobe Reader CVE-2026-140172 Out-of-Bounds RCE",
-    "summary": "Adobe Acrobat Reader DC has CVE-2026-140172, an out-of-bounds write in PDF parsing enabling remote code execution via malicious PDFs or web pages. The flaw requires user interaction; attackers must open a crafted file or visit a malicious site, and the ZDI rated it CVSS 7.8.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1242/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140172"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-reader-cve-2026-140172-out-of-bounds-rce",
-      "article-1063d5e4",
-      "1063d5e4",
-      "adobe-reader-cve-2026-140172-out-of-bounds-rce-77f430"
-    ]
-  },
-  {
-    "slug": "adobe-reader-cve-2026-140169-out-of-bounds-rce-3d9f02f3",
-    "title": "Adobe Reader CVE-2026-140169 Out-of-Bounds RCE",
-    "summary": "Adobe Acrobat Reader DC has CVE-2026-140169, an out-of-bounds write in PDF parsing enabling remote code execution via malicious PDFs or web pages. The flaw requires user interaction; attackers must open a crafted file or visit a malicious site, and the ZDI rated it CVSS 7.8.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1241/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140169"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-reader-cve-2026-140169-out-of-bounds-rce",
-      "article-3d9f02f3",
-      "3d9f02f3",
-      "adobe-reader-cve-2026-140169-out-of-bounds-rce-77f430"
-    ]
-  },
-  {
-    "slug": "zdi-26-1240-adobe-acrobat-reader-dc-annotation-use-bc7eca2e",
-    "title": "ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140167.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1240/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140167"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1240-adobe-acrobat-reader-dc-annotation-use",
-      "article-bc7eca2e",
-      "bc7eca2e",
-      "zdi-26-1240-adobe-acrobat-reader-dc-annotation-use-77f42f",
-      "zdi-26-1240-adobe-acrobat-reader-dc-annotation-use-after-fre"
-    ]
-  },
-  {
-    "slug": "zdi-26-1244-adobe-acrobat-reader-dc-annotation-use-0ed21dfe",
-    "title": "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140185.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1244/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140185"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1244-adobe-acrobat-reader-dc-annotation-use",
-      "article-0ed21dfe",
-      "0ed21dfe",
-      "zdi-26-1244-adobe-acrobat-reader-dc-annotation-use-77f430",
-      "zdi-26-1244-adobe-acrobat-reader-dc-annotation-use-after-fre"
-    ]
-  },
-  {
-    "slug": "crowdstrike-alerts-to-global-exploitation-of-cve-2-5225914c",
-    "title": "CrowdStrike Alerts to Global Exploitation of CVE-2026-142748",
-    "summary": "CrowdStrike reports widespread opportunistic exploitation of CVE-2026-142748, a vulnerability in NemesIIS, affecting numerous servers worldwide. The flaw permits authenticated attackers to execute arbitrary code via malformed requests, and public proof-of-concept exploits have been observed in the wild, indicating active exploitation. CrowdStrike urges affected organizations to apply the vendor’s patch, enable defensive controls, and monitor logs for suspicious activity.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "crowdstrike-alerts-to-global-exploitation-of-cve-2",
-      "article-5225914c",
-      "5225914c",
-      "crowdstrike-alerts-to-global-exploitation-of-cve-2-3e90b1",
-      "crowdstrike-alerts-to-global-exploitation-of-cve-2026-142748"
-    ]
-  },
-  {
-    "slug": "allegra-xml-entity-flaw-enables-authenticated-disc-bb7033ce",
-    "title": "Allegra XML Entity Flaw Enables Authenticated Disclosure",
-    "summary": "ZDI identified CVE-2026-126959, an external XML entity processing flaw in Allegra’s importFile function that permits information disclosure. The vulnerability requires authentication and has a CVSS score of 4.9, allowing attackers to read sensitive data from affected installations. Administrators should apply the vendor’s patch or update Allegra to a version that disables external entity processing to mitigate the risk.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1223/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-126959"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "allegra-xml-entity-flaw-enables-authenticated-disc",
-      "article-bb7033ce",
-      "bb7033ce",
-      "allegra-xml-entity-flaw-enables-authenticated-disc-77f428",
-      "allegra-xml-entity-flaw-enables-authenticated-disclosure"
     ]
   }
 ];
