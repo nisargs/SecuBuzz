@@ -16,6 +16,23 @@
     "additionalSources": []
   },
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:113232",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113232",
+    "title": "RHSA-2026:113232: Critical: httpd and mod_http2 security update",
+    "headline": "RHSA-2026:113232: Critical: httpd and mod_http2 security update",
+    "summary": "An update for httpd and mod_http2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-11T00:45:03.000Z",
+    "ingestedAt": "2026-12-11T02:43:51.012Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
     "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
     "title": "Microsoft IIS Path Equivalence Vulnerability CVE-2026-105519",
@@ -1127,6 +1144,23 @@
     "isFutureSkew": false,
     "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
     "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:112741",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112741",
+    "title": "RHSA-2026:112741: Moderate: luksmeta security update",
+    "headline": "RHSA-2026:112741: Moderate: luksmeta security update",
+    "summary": "An update for luksmeta is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-10T14:24:33.000Z",
+    "ingestedAt": "2026-12-11T02:44:53.659Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
   },
   {
     "id": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
@@ -8486,38 +8520,5 @@
     "isFutureSkew": false,
     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
     "additionalSources": []
-  },
-  {
-    "id": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "title": "LawfulRAT: Rust-Based macOS Malware Uses Virtual Display",
-    "headline": "LawfulRAT: Rust-Based macOS Malware Uses Virtual Display",
-    "summary": "A new Rust-based macOS malware, LawfulRAT, disguises itself as system components to hide remote access capabilities. The malware allows operators to control infected machines and manipulate installed browsers, enabling stealthy data exfiltration and remote manipulation. Security teams should monitor for anomalous display processes, apply macOS updates, and employ endpoint detection tools to detect and block LawfulRAT activity.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "publishedAt": "2026-12-08T18:55:03.000Z",
-    "ingestedAt": "2026-12-08T20:43:47.557Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241",
-    "title": "Qualcomm security advisory (AV26-1241)",
-    "headline": "Qualcomm security advisory (AV26-1241)",
-    "summary": "Serial number: AV26-1241 Date: December 8, 2026 As of December 8, 2026, Qualcomm published a security bulletin to address vulnerabilities affecting Qualcomm products. The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "publishedAt": "2026-12-08T18:52:22.000Z",
-    "ingestedAt": "2026-12-08T19:43:48.270Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

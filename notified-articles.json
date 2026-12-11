@@ -8739,5 +8739,7 @@
   "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
   "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
   "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
-  "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/"
+  "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
+  "https://access.redhat.com/errata/RHSA-2026:113232",
+  "https://access.redhat.com/errata/RHSA-2026:112741"
 ]
