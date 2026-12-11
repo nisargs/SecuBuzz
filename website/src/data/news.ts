@@ -11,6 +11,98 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhel10-0-httpd-update-fixes-critical-security-flaw-2594af8e",
+    "title": "RHEL10.0 httpd update fixes critical security flaw",
+    "summary": "Red Hat released a critical security update for the httpd web server and its mod_http2 module on Enterprise Linux 10.0 Extended Update Support. The patch addresses multiple vulnerabilities with CVSS scores provided in the CVE references, though no individual CVE identifiers are disclosed. Administrators should install the httpd update immediately to prevent exploitation of the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113732",
+    "publishedAt": "2026-12-11T14:28:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhel10-0-httpd-update-fixes-critical-security-flaw",
+      "article-2594af8e",
+      "2594af8e",
+      "rhel10-0-httpd-update-fixes-critical-security-flaw-2eeffd"
+    ]
+  },
+  {
+    "slug": "runa-gift-card-balances-vanish-in-cyberattack-wave-38736f3c",
+    "title": "Runa gift card balances vanish in cyberattack wave",
+    "summary": "Runa, a British gift-card provider, and several of its business customers reported a breach that caused consumer card balances to disappear during a series of cyberattacks. The incident exposed financial information and left consumers uncertain about reimbursement, while Runa filed breach notifications to authorities. Affected users should monitor account activity and contact Runa for guidance on recovering lost balances.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+    "publishedAt": "2026-12-11T14:11:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "runa-gift-card-balances-vanish-in-cyberattack-wave",
+      "article-38736f3c",
+      "38736f3c",
+      "runa-gift-card-balances-vanish-in-cyberattack-wave-259423"
+    ]
+  },
+  {
+    "slug": "rhel8-kernel-update-fixes-important-security-bugs-8f2430cd",
+    "title": "RHEL8 kernel update fixes important security bugs",
+    "summary": "A kernel update for Red Hat Enterprise Linux 8 addresses multiple security bugs affecting the operating system kernel. The update includes fixes for vulnerabilities with CVSS base scores listed in the CVE references, but no specific CVE identifiers are named. Security teams should apply the kernel patch immediately to eliminate the identified weaknesses and maintain system integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113721",
+    "publishedAt": "2026-12-11T14:00:31.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhel8-kernel-update-fixes-important-security-bugs",
+      "article-8f2430cd",
+      "8f2430cd",
+      "rhel8-kernel-update-fixes-important-security-bugs-2eeffd"
+    ]
+  },
+  {
+    "slug": "ibm-expands-post-quantum-offerings-amid-ai-quantum-572459e4",
+    "title": "IBM Expands Post-Quantum Offerings Amid AI, Quantum Pressure",
+    "summary": "IBM is expanding its post-quantum cybersecurity portfolio as AI and quantum advances pressure organizations to modernize encryption. The technical drivers include the threat of quantum-assisted brute-force attacks on RSA and ECC, which could break current public-key schemes. IBM recommends customers adopt quantum-resistant algorithms, plan migration to post-quantum key management, and use SDKs and reference implementations in the upcoming release cycle.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ibm-expands-post-quantum-offerings-amid-ai-quantum",
+      "article-572459e4",
+      "572459e4",
+      "ibm-expands-post-quantum-offerings-amid-ai-quantum-1c02dd",
+      "ibm-expands-post-quantum-offerings-amid-ai-quantum-pressure"
+    ]
+  },
+  {
+    "slug": "mongodb-python-driver-vulnerable-to-out-of-bounds-73b6b052",
+    "title": "MongoDB Python driver vulnerable to out-of-bounds read",
+    "summary": "MongoDB warned that its Python driver versions up to 4.20.2 contain an out-of-bounds read flaw in BSON array decoding. The flaw, labeled PYTHON-6160, lets GridFS delete_by_name and rename_by_name accept query criteria instead of a filename, risking data exposure. Upgrade the driver or apply the vendor patch to close the vulnerability and stop potential data leakage.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261",
+    "publishedAt": "2026-12-11T13:49:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mongodb-python-driver-vulnerable-to-out-of-bounds",
+      "article-73b6b052",
+      "73b6b052",
+      "mongodb-python-driver-vulnerable-to-out-of-bounds-399fb6",
+      "mongodb-python-driver-vulnerable-to-out-of-bounds-read"
+    ]
+  },
+  {
     "slug": "github-confirms-customer-data-stolen-in-may-attack-f9422c5d",
     "title": "GitHub Confirms Customer Data Stolen in May Attack",
     "summary": "A third-party review confirmed that hackers copied 4,300 internal repositories from GitHub, exposing customer data in the cloud. The stolen information included names, business contacts, and account details of affected enterprise customers. GitHub has acknowledged the breach and is working to mitigate further exposure in the cloud to protect customers.",
@@ -140,6 +232,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "chrome-dev-161-released-for-android-685182f6",
+    "title": "Chrome Dev 161 Released for Android",
+    "summary": "Chrome Dev 161 for Android has been released, adding new features and bug fixes. The update includes performance improvements, security patches, updates to the Chromium engine, and new debugging tools. Users can download the build from Google Play and report issues via the Chrome Release Team bug tracker for enterprise users.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-android-update_01544846799.html",
+    "publishedAt": "2026-12-11T12:28:32.162Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-dev-161-released-for-android",
+      "article-685182f6",
+      "685182f6",
+      "chrome-dev-161-released-for-android-2da02e"
+    ]
+  },
+  {
+    "slug": "sembi-launches-aspm-credential-scanner-d62fb821",
+    "title": "Sembi Launches ASPM Credential Scanner",
+    "summary": "Sembi announced ASPM, a platform that scans code and config files for exposed credentials. The tool extends Kiuwan's SAST and SCA by adding secrets scanning, enabling teams to detect hard-coded credentials that may be discovered only during audits. Developers can integrate ASPM into CI pipelines to prioritize remediation of exposed secrets and reduce credential leakage risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
+    "publishedAt": "2026-12-11T12:22:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "sembi-launches-aspm-credential-scanner",
+      "article-d62fb821",
+      "d62fb821",
+      "sembi-launches-aspm-credential-scanner-4d0701"
+    ]
+  },
+  {
     "slug": "tuxcare-pulse-flags-new-vulnerabilities-in-softwar-0f1157f5",
     "title": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
     "summary": "The CLI scans a project’s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs.",
@@ -229,6 +357,25 @@ export const news: NewsBrief[] = [
       "article-3f79474c",
       "3f79474c",
       "github-breach-of-4-300-internal-repositories-1c7287"
+    ]
+  },
+  {
+    "slug": "gitlab-embeds-hidden-instructions-for-ai-coding-ag-f2e4c294",
+    "title": "GitLab Embeds Hidden Instructions for AI Coding Agents",
+    "summary": "GitLab embedded hidden instructions for AI coding agents in issue and task pages beginning with its 19.2 release in July 2026. The instructions do not appear when a developer opens an issue in a browser, but an agent reading the underlying HTML can retrieve them. Original wording instructed agents to read the repository, according to the report.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/gitlab-ai-prompt-injection/",
+    "publishedAt": "2026-12-11T10:57:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-embeds-hidden-instructions-for-ai-coding-ag",
+      "article-f2e4c294",
+      "f2e4c294",
+      "gitlab-embeds-hidden-instructions-for-ai-coding-ag-79c716",
+      "gitlab-embeds-hidden-instructions-for-ai-coding-agents"
     ]
   },
   {
@@ -9550,170 +9697,6 @@ export const news: NewsBrief[] = [
       "article-7bc4d816",
       "7bc4d816",
       "red-hat-updates-gcc-toolset-16-for-security-2eeefa"
-    ]
-  },
-  {
-    "slug": "ubuntu-popt-vulnerabilities-cve-2026-18739-18743-1-d4dc42dc",
-    "title": "Ubuntu Popt Vulnerabilities CVE-2026-18739, 18743, 18839",
-    "summary": "Ubuntu Security Notice USN-9724-1 reports three popt library flaws (CVE-2026-18739, CVE-2026-18743, CVE-2026-18839) that let local attackers corrupt memory and possibly execute arbitrary code. The vulnerabilities stem from improper handling of nested arguments, configuration files, and help-text option tables. Apply the latest Ubuntu patch or upgrade to mitigate exploitation and verify installation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9724-1",
-    "publishedAt": "2026-12-09T06:05:45.000Z",
-    "cves": [
-      "CVE-2026-18739",
-      "CVE-2026-18743",
-      "CVE-2026-18839"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-popt-vulnerabilities-cve-2026-18739-18743-1",
-      "article-d4dc42dc",
-      "d4dc42dc",
-      "ubuntu-popt-vulnerabilities-cve-2026-18739-18743-1-7e261f",
-      "ubuntu-popt-vulnerabilities-cve-2026-18739-18743-18839"
-    ]
-  },
-  {
-    "slug": "boards-question-ai-agent-reach-in-2027-add267cb",
-    "title": "Boards Question AI Agent Reach in 2027",
-    "summary": "Employees built AI agents in 2026, prompting boards in 2027 to demand visibility into their reach and security posture. The advisory outlines questions around data access, control, and compliance that security teams must answer to satisfy auditors and mitigate potential misuse. Security teams should document agent capabilities, implement monitoring, and prepare governance frameworks to address board inquiries.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/",
-    "publishedAt": "2026-12-09T06:00:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "boards-question-ai-agent-reach-in-2027",
-      "article-add267cb",
-      "add267cb",
-      "boards-question-ai-agent-reach-in-2027-6a86df"
-    ]
-  },
-  {
-    "slug": "artex-threats-demand-new-security-strategies-97d6d6d8",
-    "title": "ARTEX Threats Demand New Security Strategies",
-    "summary": "The article discusses the growing prominence of the ARTEX campaign and its implications for security leadership. It outlines strategic measures organizations should adopt to counter the evolving threat landscape. Security teams are advised to enhance threat intelligence sharing, strengthen phishing defenses, prioritize incident response readiness, and implement continuous monitoring daily.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "CrowdStrike",
-    "sourceUrl": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artex-threats-demand-new-security-strategies",
-      "article-97d6d6d8",
-      "97d6d6d8",
-      "artex-threats-demand-new-security-strategies-4871e7"
-    ]
-  },
-  {
-    "slug": "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-o-667415df",
-    "title": "ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140137.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1228/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140137"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-o",
-      "article-667415df",
-      "667415df",
-      "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-o-77f429",
-      "zdi-26-1228-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
-    ]
-  },
-  {
-    "slug": "adobe-acrobat-reader-vulnerable-to-out-of-bounds-r-222d3a6b",
-    "title": "Adobe Acrobat Reader Vulnerable to Out-of-Bounds Read Flaw",
-    "summary": "Adobe Acrobat Reader DC is vulnerable to an out-of-bounds read issue during ACE color profile processing. Assigned CVE-2026-140141 with a CVSS rating of 3.3, the vulnerability enables remote attackers to access sensitive information if a target views a malicious file. Users and administrators should apply the latest vendor patches to mitigate potential information disclosure.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1230/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140141"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-acrobat-reader-vulnerable-to-out-of-bounds-r",
-      "article-222d3a6b",
-      "222d3a6b",
-      "adobe-acrobat-reader-vulnerable-to-out-of-bounds-r-77f42c",
-      "adobe-acrobat-reader-vulnerable-to-out-of-bounds-read-flaw"
-    ]
-  },
-  {
-    "slug": "zdi-26-1225-adobe-acrobat-reader-dc-font-parsing-u-abdc5997",
-    "title": "ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-138020.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1225/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-138020"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1225-adobe-acrobat-reader-dc-font-parsing-u",
-      "article-abdc5997",
-      "abdc5997",
-      "zdi-26-1225-adobe-acrobat-reader-dc-font-parsing-u-77f429",
-      "zdi-26-1225-adobe-acrobat-reader-dc-font-parsing-use-after-f"
-    ]
-  },
-  {
-    "slug": "zdi-26-1224-adobe-acrobat-reader-dc-font-parsing-o-8b2ae8b7",
-    "title": "ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-138018.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1224/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-138018"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1224-adobe-acrobat-reader-dc-font-parsing-o",
-      "article-8b2ae8b7",
-      "8b2ae8b7",
-      "zdi-26-1224-adobe-acrobat-reader-dc-font-parsing-o-77f428",
-      "zdi-26-1224-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
-    ]
-  },
-  {
-    "slug": "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-o-1bb128c5",
-    "title": "ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140151.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1234/",
-    "publishedAt": "2026-12-09T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140151"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-o",
-      "article-1bb128c5",
-      "1bb128c5",
-      "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-o-77f42c",
-      "zdi-26-1234-adobe-acrobat-reader-dc-font-parsing-out-of-boun"
     ]
   }
 ];
