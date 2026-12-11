@@ -8741,5 +8741,15 @@
   "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
   "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
   "https://access.redhat.com/errata/RHSA-2026:113232",
-  "https://access.redhat.com/errata/RHSA-2026:112741"
+  "https://access.redhat.com/errata/RHSA-2026:112741",
+  "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/",
+  "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/",
+  "https://ubuntu.com/security/notices/USN-9783-1",
+  "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+  "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+  "https://ubuntu.com/security/notices/USN-9756-2",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+  "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
 ]

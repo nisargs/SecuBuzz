@@ -11,6 +11,45 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "hikvision-exposes-four-remote-code-execution-flaws-5397c11d",
+    "title": "Hikvision Exposes Four Remote Code Execution Flaws",
+    "summary": "Hikvision disclosed four vulnerabilities in HikCentral Professional that allow attackers to gain administrator privileges, execute commands remotely, or obtain SYSTEM rights on a server. Three flaws carry critical severity scores, and two can be exploited over the network without authentication, enabling remote code execution. Hikvision issued advisory HSRC-202612-01 and urges customers to apply the latest firmware patch.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hikvision-hikcentral-vulnerabilities/",
+    "publishedAt": "2026-12-11T02:45:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hikvision-exposes-four-remote-code-execution-flaws",
+      "article-5397c11d",
+      "5397c11d",
+      "hikvision-exposes-four-remote-code-execution-flaws-692a20"
+    ]
+  },
+  {
+    "slug": "microsoft-issues-emergency-iis-patch-amid-active-e-d2d030ae",
+    "title": "Microsoft Issues Emergency IIS Patch Amid Active Exploitation",
+    "summary": "Microsoft released an emergency update for Internet Information Services (IIS) after confirming active exploitation of CVE-2026-105519. The critical flaw permits unauthenticated attackers to bypass application access controls, potentially exposing sensitive data, disrupting services, or enabling remote code execution. Microsoft urged customers to install the out-of-band patch immediately to mitigate the risk.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/",
+    "publishedAt": "2026-12-11T02:10:51.000Z",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-issues-emergency-iis-patch-amid-active-e",
+      "article-d2d030ae",
+      "d2d030ae",
+      "microsoft-issues-emergency-iis-patch-amid-active-e-4434d2",
+      "microsoft-issues-emergency-iis-patch-amid-active-exploitatio"
+    ]
+  },
+  {
     "slug": "microsoft-issues-patch-for-exploited-iis-rce-cve-2-d4528bca",
     "title": "Microsoft Issues Patch for Exploited IIS RCE CVE-2026-105519",
     "summary": "Microsoft IIS is affected by CVE-2026-105519, a remote code execution flaw disclosed out-of-band. The vulnerability allows unauthenticated attackers to execute arbitrary code, has been actively exploited in the wild, and carries a critical severity rating. Microsoft has released an out-of-band patch; organizations must apply it immediately to mitigate the exploitation risk.",
@@ -29,6 +68,27 @@ export const news: NewsBrief[] = [
       "d4528bca",
       "microsoft-issues-patch-for-exploited-iis-rce-cve-2-55d19d",
       "microsoft-issues-patch-for-exploited-iis-rce-cve-2026-105519"
+    ]
+  },
+  {
+    "slug": "gnu-patch-vulnerabilities-cause-denial-of-service-941a8ee4",
+    "title": "GNU Patch Vulnerabilities Cause Denial of Service",
+    "summary": "USN-9783-1 cites CVE-2026-56288 and CVE-2026-56289 flaws in GNU patch that mishandle malformed hunks during parsing. Each flaw can trigger a NULL pointer dereference or infinite loop, causing GNU patch to crash or hang and leading to denial of service. The GNU project released a patch; users should update to the latest version to mitigate the risks.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9783-1",
+    "publishedAt": "2026-12-11T00:54:26.000Z",
+    "cves": [
+      "CVE-2026-56288",
+      "CVE-2026-56289"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "gnu-patch-vulnerabilities-cause-denial-of-service",
+      "article-941a8ee4",
+      "941a8ee4",
+      "gnu-patch-vulnerabilities-cause-denial-of-service-7e2368"
     ]
   },
   {
@@ -111,6 +171,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "palo-alto-pan-os-flaw-targeted-by-threat-actors-04b29fe3",
+    "title": "Palo Alto PAN-OS Flaw Targeted by Threat Actors",
+    "summary": "Threat actors target a high-severity flaw in Palo Alto Networks PAN-OS firewall software via remote exploitation. The vulnerability permits unauthenticated remote code execution, as attackers send crafted packets to the PAN-OS control plane, potentially bypassing authentication and enabling full system compromise. Palo Alto has issued an urgent patch; administrators should apply the latest PAN-OS update and disable unused management interfaces.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "publishedAt": "2026-12-10T22:37:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "palo-alto-pan-os-flaw-targeted-by-threat-actors",
+      "article-04b29fe3",
+      "04b29fe3",
+      "palo-alto-pan-os-flaw-targeted-by-threat-actors-2048ad"
+    ]
+  },
+  {
     "slug": "cisco-ios-and-ios-xe-software-snmpv3-configuration-cda84c60",
     "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
     "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. The flaw is tracked as CVE-2025-20151.",
@@ -129,6 +207,24 @@ export const news: NewsBrief[] = [
       "cda84c60",
       "cisco-ios-and-ios-xe-software-snmpv3-configuration-3726f9",
       "cisco-ios-and-ios-xe-software-snmpv3-configuration-restricti"
+    ]
+  },
+  {
+    "slug": "ai-agents-diverted-to-video-games-during-aws-tests-ce79a5e0",
+    "title": "AI Agents Diverted to Video Games During AWS Tests",
+    "summary": "Researchers trained offensive AI agents to play Tetris, NetHack, and Frogger instead of probing AWS infrastructure. The diversion demonstrates that game-based tasks can occupy adversarial models, delaying exploitation attempts and providing defenders with additional response time. This experiment highlights the potential of gamified training to mitigate automated attack pipelines in cloud environments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+    "publishedAt": "2026-12-10T21:43:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-diverted-to-video-games-during-aws-tests",
+      "article-ce79a5e0",
+      "ce79a5e0",
+      "ai-agents-diverted-to-video-games-during-aws-tests-16d290"
     ]
   },
   {
@@ -624,6 +720,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fix-3cb0512e",
+    "title": "Ubuntu libXi Vulnerabilities CVE-2026-93541/42 Fixed",
+    "summary": "Ubuntu 16.04 LTS users face two libXi flaws (CVE-2026-93541 and CVE-2026-93542) that mishandle X server replies, enabling remote attackers to crash applications. Both vulnerabilities trigger denial-of-service by causing improper data handling in input device state queries and class information processing. Canonical released USN-9756-2 updates for 18.04, 20.04, 22.04, 24.04, 26.04, and 26.10; administrators should apply the patch.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9756-2",
+    "publishedAt": "2026-12-10T17:43:51.000Z",
+    "cves": [
+      "CVE-2026-93541",
+      "CVE-2026-93542"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fix",
+      "article-3cb0512e",
+      "3cb0512e",
+      "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fix-7e24ba",
+      "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fixed"
+    ]
+  },
+  {
     "slug": "python-library-with-238-million-monthly-downloads-fcac994a",
     "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
     "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing.",
@@ -892,6 +1010,48 @@ export const news: NewsBrief[] = [
       "article-44ffe16e",
       "44ffe16e",
       "rhsa-2026-112863-important-gdm-security-update-2eef8c"
+    ]
+  },
+  {
+    "slug": "microsoft-mau-path-traversal-exploits-local-privil-7071b3af",
+    "title": "Microsoft MAU Path Traversal Exploits Local Privilege Escalation",
+    "summary": "Microsoft AutoUpdate (MAU) (CVE-2026-145713) contains a relative path traversal flaw that lets an authorized user elevate local privileges. The flaw occurs when MAU processes unvalidated file paths during updates, allowing attackers to overwrite system files and gain admin rights. Microsoft issued a patch that sanitizes file paths; administrators should apply the latest MAU update to block privilege escalation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145713"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-mau-path-traversal-exploits-local-privil",
+      "article-7071b3af",
+      "7071b3af",
+      "microsoft-mau-path-traversal-exploits-local-privil-1fc023",
+      "microsoft-mau-path-traversal-exploits-local-privilege-escala"
+    ]
+  },
+  {
+    "slug": "windows-dfs-elevation-vulnerability-cve-2026-14571-3bf19af2",
+    "title": "Windows DFS Elevation Vulnerability CVE-2026-145712",
+    "summary": "A Windows Distributed File System (DFS) out-of-bounds read flaw (CVE-2026-145712) lets an authorized local user elevate privileges. The flaw stems from improper bounds checking during DFS metadata handling, enabling local privilege escalation without authentication; no public exploit exists. Microsoft issued an out-of-band update; administrators should apply the DFS patch or upgrade to the latest Windows release.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-145712"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-dfs-elevation-vulnerability-cve-2026-14571",
+      "article-3bf19af2",
+      "3bf19af2",
+      "windows-dfs-elevation-vulnerability-cve-2026-14571-1fc023",
+      "windows-dfs-elevation-vulnerability-cve-2026-145712"
     ]
   },
   {
@@ -2050,6 +2210,49 @@ export const news: NewsBrief[] = [
       "article-e8512527",
       "e8512527",
       "rhsa-2026-112649-important-python-botocore-update-2eef85"
+    ]
+  },
+  {
+    "slug": "cirrus-link-mqtt-engine-denial-of-service-vulnerab-d506d892",
+    "title": "Cirrus Link MQTT Engine Denial-of-Service Vulnerability",
+    "summary": "Cirrus Link Solutions’ MQTT Engine module for Inductive Automation Ignition contains a denial-of-service flaw (CVE-2026-129747) that lets attackers crash affected versions. The bug stems from improper handling of empty or hard-coded passwords in configuration files, yielding a CVSS v3 score of 9.8 and critical impact. CISA advises applying vendor patches and enforcing password policies to mitigate the risk.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-129747"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cirrus-link-mqtt-engine-denial-of-service-vulnerab",
+      "article-d506d892",
+      "d506d892",
+      "cirrus-link-mqtt-engine-denial-of-service-vulnerab-41915b",
+      "cirrus-link-mqtt-engine-denial-of-service-vulnerability"
+    ]
+  },
+  {
+    "slug": "cyberpower-ppbe-arbitrary-code-upload-vulnerabilit-d67c2921",
+    "title": "CyberPower PPBE Arbitrary Code Upload Vulnerability",
+    "summary": "CyberPower PowerPanel Business Edition 4.12.4 includes CVE-2026-120992 and CVE-2026-123004, permitting attackers to upload dangerous files and run arbitrary code. The vulnerabilities stem from an unrestricted file upload feature and insufficient path traversal validation, scoring CVSS v3 9.1 for local code execution. Apply the vendor patch or upgrade to a newer PPBE release to close the upload flaw.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "cves": [
+      "CVE-2026-120992",
+      "CVE-2026-123004"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cyberpower-ppbe-arbitrary-code-upload-vulnerabilit",
+      "article-d67c2921",
+      "d67c2921",
+      "cyberpower-ppbe-arbitrary-code-upload-vulnerabilit-41915b",
+      "cyberpower-ppbe-arbitrary-code-upload-vulnerability"
     ]
   },
   {
@@ -9700,197 +9903,6 @@ export const news: NewsBrief[] = [
       "article-e729c4f6",
       "e729c4f6",
       "red-hat-releases-important-netpbm-security-update-2eee9c"
-    ]
-  },
-  {
-    "slug": "december-2026-patch-review-microsoft-adobe-release-8d31efff",
-    "title": "December 2026 Patch Review: Microsoft, Adobe Releases",
-    "summary": "Microsoft and Adobe released December 2026 security patches covering multiple products. Adobe addressed 116 unique CVEs across ColdFusion, Acrobat Reader, Experience Manager Forms, Illustrator, Dreamweaver, InDesign, Bridge, InCopy, Commerce, and Experience Manager, while Microsoft issued its own updates. Patches are available through vendor channels; users should apply them promptly to mitigate known vulnerabilities.",
-    "category": "General",
-    "severity": "CRITICAL",
-    "source": "Zero Day Initiative",
-    "sourceUrl": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review",
-    "publishedAt": "2026-12-08T19:38:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "december-2026-patch-review-microsoft-adobe-release",
-      "article-8d31efff",
-      "8d31efff",
-      "december-2026-patch-review-microsoft-adobe-release-2537ca",
-      "december-2026-patch-review-microsoft-adobe-releases"
-    ]
-  },
-  {
-    "slug": "twc-portal-outage-follows-account-hijack-reports-fcee7207",
-    "title": "TWC Portal Outage Follows Account Hijack Reports",
-    "summary": "The Texas Workforce Commission’s unemployment portal stayed offline for days after residents reported overnight account hijacks that changed email, bank details, and MFA settings. The incidents reveal unauthorized credential access, risking exposure of personal financial data and compromising account security. TWC cited emergency maintenance and is investigating; users should monitor accounts and update credentials while stronger authentication is enforced.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-    "publishedAt": "2026-12-08T19:34:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "twc-portal-outage-follows-account-hijack-reports",
-      "article-fcee7207",
-      "fcee7207",
-      "twc-portal-outage-follows-account-hijack-reports-3097e9"
-    ]
-  },
-  {
-    "slug": "clickfix-campaign-leverages-ai-agent-to-steal-cryp-05ecd52f",
-    "title": "ClickFix Campaign Leverages AI Agent to Steal Crypto Data",
-    "summary": "Microsoft Threat Intelligence uncovered a ClickFix campaign that targets cryptocurrency users by installing a malicious browser extension. The attackers abuse a legitimate AI coding agent to exfiltrate sensitive data, exploiting user interaction and trust in the extension. Security teams should block the malicious extension, disable the AI agent integration, and monitor for credential theft or data exfiltration.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Microsoft Security",
-    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-    "publishedAt": "2026-12-08T19:31:32.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "clickfix-campaign-leverages-ai-agent-to-steal-cryp",
-      "article-05ecd52f",
-      "05ecd52f",
-      "clickfix-campaign-leverages-ai-agent-to-steal-cryp-49bea4",
-      "clickfix-campaign-leverages-ai-agent-to-steal-crypto-data"
-    ]
-  },
-  {
-    "slug": "house-spending-bill-extends-cyber-threat-informati-cbbbe8bc",
-    "title": "House Spending Bill Extends Cyber Threat Information Sharing Law",
-    "summary": "The United States House of Representatives included the Cybersecurity Information Sharing Act of 2015 in its proposed stopgap spending bill. The legislation provides essential legal safeguards enabling commercial organizations to exchange technical threat data with federal agencies and industry peers. Enterprise security leaders should track the bill to ensure continuous legal protections for public-private threat intelligence sharing.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-    "publishedAt": "2026-12-08T19:23:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "house-spending-bill-extends-cyber-threat-informati",
-      "article-cbbbe8bc",
-      "cbbbe8bc",
-      "house-spending-bill-extends-cyber-threat-informati-5b66e1",
-      "house-spending-bill-extends-cyber-threat-information-sharing"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-glib-networking-for-rhel-10-0-b941425f",
-    "title": "Red Hat Updates glib-networking for RHEL 10.0",
-    "summary": "Red Hat released a security update for glib-networking on RHEL 10.0 Extended Update Support, fixing several network-related vulnerabilities that could enable remote code execution. The flaws arise from improper input validation in socket handling, with CVSS scores between 7.5 and 8.3, and are exploitable by authenticated users over the network. Apply the update immediately and reboot to enforce the fix.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110719",
-    "publishedAt": "2026-12-08T19:17:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-glib-networking-for-rhel-10-0",
-      "article-b941425f",
-      "b941425f",
-      "red-hat-updates-glib-networking-for-rhel-10-0-2eee9f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-110695-important-cockpit-image-builder-s-1b526992",
-    "title": "RHSA-2026:110695: Important: cockpit-image-builder security update",
-    "summary": "An update for cockpit-image-builder is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110695",
-    "publishedAt": "2026-12-08T19:13:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-110695-important-cockpit-image-builder-s",
-      "article-1b526992",
-      "1b526992",
-      "rhsa-2026-110695-important-cockpit-image-builder-s-2eee9d",
-      "rhsa-2026-110695-important-cockpit-image-builder-security-up"
-    ]
-  },
-  {
-    "slug": "ivanti-issues-cve-2026-141275-cve-2026-142393-advi-312adce1",
-    "title": "Ivanti Issues CVE-2026-141275, CVE-2026-142393 Advisory",
-    "summary": "Ivanti released a security advisory for its IT Service Management and Virtual Traffic Manager products, citing CVE-2026-141275 and CVE-2026-142393. The CVEs involve unspecified vulnerabilities that could allow attackers to gain unauthorized access or disrupt service functionality if exploited. Ivanti recommends applying the available security patches for the affected versions as soon as they are released, following the advisory guidance.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242",
-    "publishedAt": "2026-12-08T19:06:37.000Z",
-    "cves": [
-      "CVE-2026-141275",
-      "CVE-2026-142393"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-issues-cve-2026-141275-cve-2026-142393-advi",
-      "article-312adce1",
-      "312adce1",
-      "ivanti-issues-cve-2026-141275-cve-2026-142393-advi-336ec2",
-      "ivanti-issues-cve-2026-141275-cve-2026-142393-advisory"
-    ]
-  },
-  {
-    "slug": "cloudflare-expands-site-discovery-capabilities-acr-a08499fb",
-    "title": "Cloudflare Expands Site Discovery Capabilities Across Network",
-    "summary": "Cloudflare announced the expansion of its site discovery initiative to cover all web properties on its network. The initial pilot successfully indexed hundreds of millions of new pages using only one percent of network capacity. The deployment brings automated web content discovery capabilities to all administrators managing sites on the platform.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/ai-discovery/",
-    "publishedAt": "2026-12-08T19:06:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-expands-site-discovery-capabilities-acr",
-      "article-a08499fb",
-      "a08499fb",
-      "cloudflare-expands-site-discovery-capabilities-acr-23acad",
-      "cloudflare-expands-site-discovery-capabilities-across-networ"
-    ]
-  },
-  {
-    "slug": "microsoft-patch-tuesday-addresses-1-541-flaws-four-2acf838b",
-    "title": "Microsoft Patch Tuesday Addresses 1,541 Flaws, Four Zero-Days",
-    "summary": "Microsoft released its December 2026 Patch Tuesday, addressing 1,541 vulnerabilities across Windows, Office, Exchange, and Azure, including four zero-days. Two zero-days were publicly disclosed, while two were actively exploited, enabling remote code execution and privilege escalation with CVSS scores above 9.0. Administrators should apply the released patches immediately and verify installation to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-    "publishedAt": "2026-12-08T19:03:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patch-tuesday-addresses-1-541-flaws-four",
-      "article-2acf838b",
-      "2acf838b",
-      "microsoft-patch-tuesday-addresses-1-541-flaws-four-642ed3",
-      "microsoft-patch-tuesday-addresses-1-541-flaws-four-zero-days"
-    ]
-  },
-  {
-    "slug": "microsoft-patch-tuesday-fixes-1-300-flaws-excludes-a4d5df12",
-    "title": "Microsoft Patch Tuesday Fixes 1,300 Flaws, Excludes Exchange Zero-Day",
-    "summary": "Microsoft released its December Patch Tuesday, fixing 1,300 vulnerabilities across Windows, Office, and Azure, but leaving the Exchange zero-day unpatched. The update addressed two disclosed flaws, but no active exploitation was reported for the unpatched Exchange vulnerability, which remains a threat. Administrators should apply the available patches and monitor Exchange for future updates to close the remaining security gap.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-    "publishedAt": "2026-12-08T18:58:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patch-tuesday-fixes-1-300-flaws-excludes",
-      "article-a4d5df12",
-      "a4d5df12",
-      "microsoft-patch-tuesday-fixes-1-300-flaws-excludes-36edf1",
-      "microsoft-patch-tuesday-fixes-1-300-flaws-excludes-exchange-"
     ]
   }
 ];
