@@ -210,6 +210,42 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "github-review-of-may-2026-incident-c15dd88b",
+    "title": "GitHub Review of May 2026 Incident",
+    "summary": "GitHub conducted a post-incident review of the May 2026 security event, identifying the root cause and assessing the impact on its services, including repository access and API usage. The review identified the root cause and assessed the impact on affected services. GitHub announced changes to its security controls and monitoring to prevent recurrence.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "GitHub Security Blog",
+    "sourceUrl": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "publishedAt": "2026-12-10T22:01:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "github-review-of-may-2026-incident",
+      "article-c15dd88b",
+      "c15dd88b",
+      "github-review-of-may-2026-incident-358bd3"
+    ]
+  },
+  {
+    "slug": "paragon-spyware-infects-thai-politician-s-phone-362e416e",
+    "title": "Paragon Spyware Infects Thai Politician’s Phone",
+    "summary": "Researchers discovered Paragon spyware, enabling persistent snooping, infected the phone of Thai opposition politician Natthaphong Ruengpanyawut. The malware establishes covert persistence by injecting malicious code into the device’s operating system, allowing continuous data exfiltration. Security teams should isolate affected devices, apply vendor security patches, and conduct forensic analysis to detect and remove the spyware.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+    "publishedAt": "2026-12-10T22:01:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "paragon-spyware-infects-thai-politician-s-phone",
+      "article-362e416e",
+      "362e416e",
+      "paragon-spyware-infects-thai-politician-s-phone-4d49c4"
+    ]
+  },
+  {
     "slug": "ai-agents-diverted-to-video-games-during-aws-tests-ce79a5e0",
     "title": "AI Agents Diverted to Video Games During AWS Tests",
     "summary": "Researchers trained offensive AI agents to play Tetris, NetHack, and Frogger instead of probing AWS infrastructure. The diversion demonstrates that game-based tasks can occupy adversarial models, delaying exploitation attempts and providing defenders with additional response time. This experiment highlights the potential of gamified training to mitigate automated attack pipelines in cloud environments.",
@@ -264,6 +300,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-will-transform-cybersecurity-economics-by-2027-dcd776ac",
+    "title": "AI Will Transform Cybersecurity Economics by 2027",
+    "summary": "The article predicts that by 2027 AI will alter cyber attack economics, enabling attackers to sustain operations over extended periods. Traditional defensive models that rely on making attacks costly will become ineffective as autonomous systems adapt and persist without fatigue. Security teams must adopt real-time monitoring, automated threat response, and continuous strategy adaptation to counter AI-driven adversaries.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog-ja/the-era-of-machine-speed-8-predictions-for-ai-and-cybersecurity-in-2027/",
+    "publishedAt": "2026-12-10T21:30:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-will-transform-cybersecurity-economics-by-2027",
+      "article-dcd776ac",
+      "dcd776ac",
+      "ai-will-transform-cybersecurity-economics-by-2027-1a2482"
+    ]
+  },
+  {
     "slug": "microsoft-advises-patch-for-windows-10-11-vulnerab-0ac7a639",
     "title": "Microsoft Advises Patch for Windows 10/11 Vulnerability",
     "summary": "Microsoft issued advisory AV26-1260 for a vulnerability affecting Windows 10, 11, and Server 2016/2019/2022/2025 across multiple builds. The flaw, present before specific build numbers, could enable attackers to exploit unspecified weaknesses in the operating system. Microsoft recommends applying the latest cumulative updates or the specific patches listed to mitigate the risk.",
@@ -280,6 +334,43 @@ export const news: NewsBrief[] = [
       "0ac7a639",
       "microsoft-advises-patch-for-windows-10-11-vulnerab-71afcd",
       "microsoft-advises-patch-for-windows-10-11-vulnerability"
+    ]
+  },
+  {
+    "slug": "dna-blocks-replace-drives-for-ai-data-growth-63b22f1a",
+    "title": "DNA Blocks Replace Drives for AI Data Growth",
+    "summary": "Researchers propose using DNA blocks to replace traditional hard drives and magnetic tapes, addressing the storage demands of AI-driven data growth. DNA’s high density and durability offer enhanced security, as data encoded in synthetic strands resists tampering and environmental degradation. Implementation requires specialized synthesis, sequencing equipment, and robust error-correction protocols, but could dramatically reduce physical storage footprints.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Dark Reading",
+    "sourceUrl": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+    "publishedAt": "2026-12-10T20:38:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dna-blocks-replace-drives-for-ai-data-growth",
+      "article-63b22f1a",
+      "63b22f1a",
+      "dna-blocks-replace-drives-for-ai-data-growth-6ca83d"
+    ]
+  },
+  {
+    "slug": "microsoft-outlines-perception-operationalization-i-bd3dde7b",
+    "title": "Microsoft Outlines Perception Operationalization in Five Steps",
+    "summary": "Microsoft published guidance on operationalizing Microsoft Perception from first alert to verified outcome for security operations centers. The guidance presents five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. Microsoft Security Blog describes this sequence as the method for deploying Perception and assessing operational results.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+    "publishedAt": "2026-12-10T20:37:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-outlines-perception-operationalization-i",
+      "article-bd3dde7b",
+      "bd3dde7b",
+      "microsoft-outlines-perception-operationalization-i-238ccb",
+      "microsoft-outlines-perception-operationalization-in-five-ste"
     ]
   },
   {
@@ -1013,6 +1104,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "adv260002-microsoft-guidance-on-email-spoofing-thr-90473de3",
+    "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+    "summary": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Microsoft has also taken action against the tenants used in this activity and continues to monitor for variations of the technique.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "adv260002-microsoft-guidance-on-email-spoofing-thr",
+      "article-90473de3",
+      "90473de3",
+      "adv260002-microsoft-guidance-on-email-spoofing-thr-4140b5",
+      "adv260002-microsoft-guidance-on-email-spoofing-through-excha"
+    ]
+  },
+  {
     "slug": "microsoft-mau-path-traversal-exploits-local-privil-7071b3af",
     "title": "Microsoft MAU Path Traversal Exploits Local Privilege Escalation",
     "summary": "Microsoft AutoUpdate (MAU) (CVE-2026-145713) contains a relative path traversal flaw that lets an authorized user elevate local privileges. The flaw occurs when MAU processes unvalidated file paths during updates, allowing attackers to overwrite system files and gain admin rights. Microsoft issued a patch that sanitizes file paths; administrators should apply the latest MAU update to block privilege escalation.",
@@ -1691,6 +1801,25 @@ export const news: NewsBrief[] = [
       "c711547f",
       "critical-asp-net-nemesiis-flaw-under-mass-exploita-36382d",
       "critical-asp-net-nemesiis-flaw-under-mass-exploitation-impac"
+    ]
+  },
+  {
+    "slug": "malwarebytes-wins-pcmag-honors-and-perfect-av-test-73367dc7",
+    "title": "Malwarebytes Wins PCMag Honors and Perfect AV-TEST Score",
+    "summary": "Malwarebytes earned PCMag Editors' Choice recognition and five Readers' Choice wins in the latest PCMag reviews and tests. PCMag readers selected Malwarebytes as their favorite PC security suite for the second consecutive year, according to the announcement. Malwarebytes also achieved a perfect AV-TEST score, with the company directing readers to additional details from the latest reviews and tests.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malwarebytes-wins-pcmag-honors-and-perfect-av-test",
+      "article-73367dc7",
+      "73367dc7",
+      "malwarebytes-wins-pcmag-honors-and-perfect-av-test-344f4a",
+      "malwarebytes-wins-pcmag-honors-and-perfect-av-test-score"
     ]
   },
   {
@@ -9763,146 +9892,6 @@ export const news: NewsBrief[] = [
       "article-cbb670a1",
       "cbb670a1",
       "usn-9740-1-gstreamer-bad-plugins-vulnerabilities-7e2545"
-    ]
-  },
-  {
-    "slug": "github-releases-gh-secure-repository-tool-93fb3202",
-    "title": "GitHub Releases gh Secure Repository Tool",
-    "summary": "GitHub has released gh secure, a free command-line extension that enables core security settings for public repositories with a single command. The tool automates configuration of vulnerability alerts, secret scanning, and dependency review, streamlining initial security hardening. Security teams should run gh secure on new repositories and review the resulting settings to maintain compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-    "publishedAt": "2026-12-08T20:06:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-releases-gh-secure-repository-tool",
-      "article-93fb3202",
-      "93fb3202",
-      "github-releases-gh-secure-repository-tool-2e44ef"
-    ]
-  },
-  {
-    "slug": "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-b0aea11e",
-    "title": "Ubuntu patches mod_auth_openidc redirect, XSS, DoS flaws",
-    "summary": "Ubuntu disclosed three mod_auth_openidc flaws in Apache on 16.04, 18.04, and 20.04 LTS, allowing remote attackers to redirect users, inject XSS, or crash the server. CVE-2019-14857, CVE-2019-1010247, and CVE-2021-32785 stem from validation, parameters, and unencrypted Redis cache keys, enabling phishing, XSS, and DoS.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9742-1",
-    "publishedAt": "2026-12-08T20:04:53.000Z",
-    "cves": [
-      "CVE-2019-14857",
-      "CVE-2019-1010247",
-      "CVE-2021-32785"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f",
-      "article-b0aea11e",
-      "b0aea11e",
-      "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-f-7e253e",
-      "ubuntu-patches-mod-auth-openidc-redirect-xss-dos-flaws"
-    ]
-  },
-  {
-    "slug": "usn-9747-1-salt-vulnerabilities-355ee6cc",
-    "title": "USN-9747-1: Salt vulnerabilities",
-    "summary": "This issue only affected Ubuntu 14.04 LTS. (CVE-2020-17490) It was discovered that Salt incorrectly handled crafted paths in the file client cache. On Ubuntu 18.04 LTS, this update also fixes a regression introduced by the previous fix for this issue in USN-6948-1, which prevented pillar files from being written into subdirectories. (CVE-2021-25282) It was discovered that Salt incorrectly handled template rendering.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9747-1",
-    "publishedAt": "2026-12-08T20:04:16.000Z",
-    "cves": [
-      "CVE-2020-17490",
-      "CVE-2021-25282",
-      "CVE-2021-21996",
-      "CVE-2021-25283",
-      "CVE-2021-25284",
-      "CVE-2021-31607"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9747-1-salt-vulnerabilities",
-      "article-355ee6cc",
-      "355ee6cc",
-      "usn-9747-1-salt-vulnerabilities-7e252b"
-    ]
-  },
-  {
-    "slug": "microsoft-releases-december-2026-vulnerability-rol-9ad2faab",
-    "title": "Microsoft Releases December 2026 Vulnerability Rollup",
-    "summary": "Microsoft disclosed a December 2026 vulnerability rollup affecting .NET, Azure services, Microsoft 365, and Office products across multiple platforms. The advisory lists multiple unspecified flaws that could enable unauthorized access or data disclosure if exploited. Microsoft urges users to apply the released patches for each affected component promptly, as soon as available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
-    "publishedAt": "2026-12-08T19:58:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-releases-december-2026-vulnerability-rol",
-      "article-9ad2faab",
-      "9ad2faab",
-      "microsoft-releases-december-2026-vulnerability-rol-713d33",
-      "microsoft-releases-december-2026-vulnerability-rollup"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-flatpak-security-update-ba8434ee",
-    "title": "Red Hat Releases Important flatpak Security Update",
-    "summary": "Red Hat issued security advisory RHSA-2026:110690 for flatpak on Red Hat Enterprise Linux 9. Red Hat Product Security rated the update as Important security impact, with CVSS base scores available for each vulnerability through CVE links in the References section. Administrators should apply the available flatpak update for Red Hat Enterprise Linux 9 to address the rated vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110690",
-    "publishedAt": "2026-12-08T19:56:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-flatpak-security-update",
-      "article-ba8434ee",
-      "ba8434ee",
-      "red-hat-releases-important-flatpak-security-update-2eee9c"
-    ]
-  },
-  {
-    "slug": "microsoft-issues-kb5134642-windows-10-security-upd-f10c8422",
-    "title": "Microsoft Issues KB5134642 Windows 10 Security Update",
-    "summary": "Microsoft released the Windows 10 KB5134642 extended security update, adding December 2026 Patch Tuesday fixes and bug and security changes. The update addresses multiple reported vulnerabilities and stability issues, though no specific CVE identifiers are cited in the release notes. Security teams should apply the KB5134642 package immediately to maintain system integrity and comply with the latest Microsoft security baseline.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-    "publishedAt": "2026-12-08T19:55:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-issues-kb5134642-windows-10-security-upd",
-      "article-f10c8422",
-      "f10c8422",
-      "microsoft-issues-kb5134642-windows-10-security-upd-14fa1c",
-      "microsoft-issues-kb5134642-windows-10-security-update"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-important-netpbm-security-update-e729c4f6",
-    "title": "Red Hat Releases Important netpbm Security Update",
-    "summary": "Red Hat issued security advisory RHSA-2026:110677 for netpbm on Red Hat Enterprise Linux 9. Red Hat Product Security rated the update as Important security impact, with CVSS base scores available for each vulnerability through CVE links in the References section. Administrators should apply the available netpbm update for Red Hat Enterprise Linux 9 to address the rated vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:110677",
-    "publishedAt": "2026-12-08T19:55:09.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-important-netpbm-security-update",
-      "article-e729c4f6",
-      "e729c4f6",
-      "red-hat-releases-important-netpbm-security-update-2eee9c"
     ]
   }
 ];
