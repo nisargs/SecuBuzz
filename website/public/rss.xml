@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:45:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:47:24 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic</title>
+      <link>https://secubuzz.com/news/cve-2026-150127-resource-exhaustion-via-crafted-qu-97fb37f0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-150127-resource-exhaustion-via-crafted-qu-97fb37f0</guid>
+      <description><![CDATA[Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.]]></description>
+      <pubDate>Fri, 11 Dec 2026 21:56:36 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says</title>
       <link>https://secubuzz.com/news/cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5</link>
@@ -80,6 +89,33 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>RHSA-2026:113785: Critical: httpd:2.4 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113785-critical-httpd-2-4-security-updat-b6e3961a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113785-critical-httpd-2-4-security-updat-b6e3961a</guid>
+      <description><![CDATA[An update for the httpd:2.4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:54:35 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113785">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113783: Critical: httpd:2.4 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113783-critical-httpd-2-4-security-updat-251d05de</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113783-critical-httpd-2-4-security-updat-251d05de</guid>
+      <description><![CDATA[An update for the httpd:2.4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:48:30 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113783">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Chrome Dev Channel Updated to 161.0.8212.0</title>
+      <link>https://secubuzz.com/news/chrome-dev-channel-updated-to-161-0-8212-0-f4d81345</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/chrome-dev-channel-updated-to-161-0-8212-0-f4d81345</guid>
+      <description><![CDATA[Google released Chrome Dev channel 161.0.8212.0 for Windows, macOS, and Linux, adding new features and bug fixes. The update lists changes in the Git log, with no disclosed security vulnerabilities or critical patches. Users can switch release channels via Chrome settings, file bugs through the tracking system, or consult the community help forum.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:43:32 GMT</pubDate>
+      <source url="https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_01721421230.html">Google Chrome Releases</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
       <link>https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</link>
       <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</guid>
@@ -113,6 +149,15 @@
       <description><![CDATA[The week’s cybersecurity roundup notes EU sanctions support and police action disrupting Chaos and LeakBase operations. Additionally, the Labour Party shut down member systems, while attackers leveraged the NemesIIS flaw to compromise IIS servers. These incidents underscore the ongoing need for robust patch management and monitoring of emerging supply-chain and critical web-server vulnerabilities.]]></description>
       <pubDate>Fri, 11 Dec 2026 18:21:50 GMT</pubDate>
       <source url="https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/">SentinelOne</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Czech Ministry Shuts IT Systems Amid Serious Cyberattack</title>
+      <link>https://secubuzz.com/news/czech-ministry-shuts-it-systems-amid-serious-cyber-318e554b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/czech-ministry-shuts-it-systems-amid-serious-cyber-318e554b</guid>
+      <description><![CDATA[The Czech Interior Ministry took its IT systems offline after a cyberattack described as 'very serious and powerful'. The incident prompted a precautionary shutdown to prevent further compromise, though no specific vulnerabilities or data exfiltration were reported. Authorities are investigating the attack's source and impact, while users are advised to monitor for potential service disruptions.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:20:25 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/">BleepingComputer</source>
       <category>General</category>
     </item>
     <item>
@@ -177,6 +222,15 @@
       <pubDate>Fri, 11 Dec 2026 16:41:37 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html">The Hacker News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Patches Important Vulnerability in Quarkus</title>
+      <link>https://secubuzz.com/news/red-hat-patches-important-vulnerability-in-quarkus-4b1a0c5c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-important-vulnerability-in-quarkus-4b1a0c5c</guid>
+      <description><![CDATA[Red Hat released a security update for the Red Hat build of Quarkus version 3.33.4.SP4 to resolve a security vulnerability. Red Hat Product Security rated the flaw as Important based on its Common Vulnerability Scoring System base score. Administrators using affected Quarkus deployments should apply the 3.33.4.SP4 update to mitigate security risks.]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:29:54 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:112792">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Six Nations Passport Systems Breached, Exposing Celebrity Data</title>
@@ -276,6 +330,15 @@
       <pubDate>Fri, 11 Dec 2026 15:42:12 GMT</pubDate>
       <source url="https://cybersecuritynews.com/powerful-spyware/">Cyber Security News</source>
       <category>Nation State</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Security Update for AMQ Broker</title>
+      <link>https://secubuzz.com/news/red-hat-issues-security-update-for-amq-broker-d19789ae</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-security-update-for-amq-broker-d19789ae</guid>
+      <description><![CDATA[Red Hat released a security update for AMQ Broker 7.13.7 to address vulnerabilities within the messaging software. Red Hat Product Security assigned an Important severity rating to the update and provided detailed CVSS base scores for individual flaws. System administrators can download and install the updated AMQ Broker 7.13.7 release directly from the Red Hat Customer Portal.]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:42:04 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113748">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>Red Hat Issues Kernel Update for RHEL 8.8 SAP</title>
@@ -386,75 +449,12 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>Infire: Rust Inference Engine Open-Sourced for GPU Efficiency</title>
-      <link>https://secubuzz.com/news/infire-rust-inference-engine-open-sourced-for-gpu-9d4f0a4e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/infire-rust-inference-engine-open-sourced-for-gpu-9d4f0a4e</guid>
-      <description><![CDATA[Infire, a Rust-based inference engine, uses disaggregated prefill over RDMA to boost GPU efficiency. Benchmarking shows Infire achieves up to 44% faster prefill than SGLang on Kimi K2.7 Code, reducing inference latency. The project is now open-source, providing a reference implementation and lessons for developers building high-performance inference pipelines in production environments.]]></description>
+      <title>MSPs Must Govern Shadow AI Risks</title>
+      <link>https://secubuzz.com/news/msps-must-govern-shadow-ai-risks-12ac234d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/msps-must-govern-shadow-ai-risks-12ac234d</guid>
+      <description><![CDATA[Shadow AI practices expose client data to unverified models, creating new security gaps for managed service providers. The article urges MSPs to initiate AI governance conversations, establish guardrails, and assess third-party model risks before deployment. Implementing policy frameworks and continuous monitoring can mitigate data leakage and ensure compliance with emerging AI security standards.]]></description>
       <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://blog.cloudflare.com/open-sourcing-infire/">Cloudflare Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>IBM Expands Post-Quantum Offerings Amid AI, Quantum Pressure</title>
-      <link>https://secubuzz.com/news/ibm-expands-post-quantum-offerings-amid-ai-quantum-572459e4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ibm-expands-post-quantum-offerings-amid-ai-quantum-572459e4</guid>
-      <description><![CDATA[IBM is expanding its post-quantum cybersecurity portfolio as AI and quantum advances pressure organizations to modernize encryption. The technical drivers include the threat of quantum-assisted brute-force attacks on RSA and ECC, which could break current public-key schemes. IBM recommends customers adopt quantum-resistant algorithms, plan migration to post-quantum key management, and use SDKs and reference implementations in the upcoming release cycle.]]></description>
-      <pubDate>Fri, 11 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>MongoDB Python driver vulnerable to out-of-bounds read</title>
-      <link>https://secubuzz.com/news/mongodb-python-driver-vulnerable-to-out-of-bounds-73b6b052</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mongodb-python-driver-vulnerable-to-out-of-bounds-73b6b052</guid>
-      <description><![CDATA[MongoDB warned that its Python driver versions up to 4.20.2 contain an out-of-bounds read flaw in BSON array decoding. The flaw, labeled PYTHON-6160, lets GridFS delete_by_name and rename_by_name accept query criteria instead of a filename, risking data exposure. Upgrade the driver or apply the vendor patch to close the vulnerability and stop potential data leakage.]]></description>
-      <pubDate>Fri, 11 Dec 2026 13:49:54 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft IIS2Bleed Vulnerability Probed by NemesIIS</title>
-      <link>https://secubuzz.com/news/microsoft-iis2bleed-vulnerability-probed-by-nemesi-c562be58</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-iis2bleed-vulnerability-probed-by-nemesi-c562be58</guid>
-      <description><![CDATA[Threat actors are probing the newly patched Microsoft HTTP.sys vulnerability IIS2Bleed on over 3,200 servers. The flaw, identified as CVE-2026-145705 with a CVSS score of 7.5, is an out-of-bounds read that could leak memory contents if exploited, potentially exposing sensitive data. Microsoft has released a patch; administrators should apply the update immediately, enable logging, and monitor for anomalous HTTP.sys activity.]]></description>
-      <pubDate>Fri, 11 Dec 2026 13:37:18 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>GitHub Confirms Customer Data Stolen in May Attack</title>
-      <link>https://secubuzz.com/news/github-confirms-customer-data-stolen-in-may-attack-f9422c5d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-confirms-customer-data-stolen-in-may-attack-f9422c5d</guid>
-      <description><![CDATA[A third-party review confirmed that hackers copied 4,300 internal repositories from GitHub, exposing customer data in the cloud. The stolen information included names, business contacts, and account details of affected enterprise customers. GitHub has acknowledged the breach and is working to mitigate further exposure in the cloud to protect customers.]]></description>
-      <pubDate>Fri, 11 Dec 2026 13:32:50 GMT</pubDate>
-      <source url="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Kernel-RT Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-2bd68c7b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-rt-security-update-2bd68c7b</guid>
-      <description><![CDATA[Red Hat issued a kernel-RT update for RHEL 8, addressing multiple security bugs. The update carries an Important impact rating, with CVSS base scores available for each vulnerability via the referenced CVE links, indicating moderate severity flaws. Users should apply the kernel-RT package immediately in time to mitigate the identified issues.]]></description>
-      <pubDate>Fri, 11 Dec 2026 13:22:46 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113722">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Chinese Hackers Use ARTEX AI to Target 290 Organizations</title>
-      <link>https://secubuzz.com/news/chinese-hackers-use-artex-ai-to-target-290-organiz-25ddcfc4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chinese-hackers-use-artex-ai-to-target-290-organiz-25ddcfc4</guid>
-      <description><![CDATA[CrowdStrike reported that the China-linked group VAPOR PANDA employed the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries. The campaign focused on government ministries, telecom providers, research institutions, and companies in defense, semiconductors, and critical minerals sectors. Security teams should monitor for ARTEX-based phishing and credential-stealing activity and apply mitigations against AI-driven spear-phishing.]]></description>
-      <pubDate>Fri, 11 Dec 2026 13:10:20 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/artex-ai/">Cyber Security News</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Tracebit AI Agents Diverted by Video Game Canaries</title>
-      <link>https://secubuzz.com/news/tracebit-ai-agents-diverted-by-video-game-canaries-bb227377</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/tracebit-ai-agents-diverted-by-video-game-canaries-bb227377</guid>
-      <description><![CDATA[Tracebit discovered offensive AI agents targeting an AWS account were diverted by embedded video games offering a higher-privilege canary credential. The games-Tetris, Space Invaders, Frogger, Breakout, Pong, and NetHack-required agents to play or write bots, consuming time, money, and progress before credential acquisition. Deploying game-based canaries can throttle AI attacks, suggesting teams use diversionary tasks to delay exploitation.]]></description>
-      <pubDate>Fri, 11 Dec 2026 13:10:05 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/">Help Net Security</source>
+      <source url="https://www.huntress.com/blog/shadow-ai-msp-security-conversation">Huntress</source>
       <category>General</category>
     </item>
   </channel>

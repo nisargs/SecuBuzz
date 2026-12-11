@@ -11,6 +11,27 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cve-2026-150127-resource-exhaustion-via-crafted-qu-97fb37f0",
+    "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+    "summary": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+    "publishedAt": "2026-12-11T21:56:36.000Z",
+    "cves": [
+      "CVE-2026-150127"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "cve-2026-150127-resource-exhaustion-via-crafted-qu",
+      "article-97fb37f0",
+      "97fb37f0",
+      "cve-2026-150127-resource-exhaustion-via-crafted-qu-1a74c3",
+      "cve-2026-150127-resource-exhaustion-via-crafted-quic-frames-"
+    ]
+  },
+  {
     "slug": "cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5",
     "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
     "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
@@ -163,6 +184,62 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-113785-critical-httpd-2-4-security-updat-b6e3961a",
+    "title": "RHSA-2026:113785: Critical: httpd:2.4 security update",
+    "summary": "An update for the httpd:2.4 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113785",
+    "publishedAt": "2026-12-11T18:54:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113785-critical-httpd-2-4-security-updat",
+      "article-b6e3961a",
+      "b6e3961a",
+      "rhsa-2026-113785-critical-httpd-2-4-security-updat-2eeffd",
+      "rhsa-2026-113785-critical-httpd-2-4-security-update"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113783-critical-httpd-2-4-security-updat-251d05de",
+    "title": "RHSA-2026:113783: Critical: httpd:2.4 security update",
+    "summary": "An update for the httpd:2.4 module is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113783",
+    "publishedAt": "2026-12-11T18:48:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113783-critical-httpd-2-4-security-updat",
+      "article-251d05de",
+      "251d05de",
+      "rhsa-2026-113783-critical-httpd-2-4-security-updat-2eeffd",
+      "rhsa-2026-113783-critical-httpd-2-4-security-update"
+    ]
+  },
+  {
+    "slug": "chrome-dev-channel-updated-to-161-0-8212-0-f4d81345",
+    "title": "Chrome Dev Channel Updated to 161.0.8212.0",
+    "summary": "Google released Chrome Dev channel 161.0.8212.0 for Windows, macOS, and Linux, adding new features and bug fixes. The update lists changes in the Git log, with no disclosed security vulnerabilities or critical patches. Users can switch release channels via Chrome settings, file bugs through the tracking system, or consult the community help forum.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Google Chrome Releases",
+    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-dev-for-desktop-update_01721421230.html",
+    "publishedAt": "2026-12-11T18:43:32.829Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "chrome-dev-channel-updated-to-161-0-8212-0",
+      "article-f4d81345",
+      "f4d81345",
+      "chrome-dev-channel-updated-to-161-0-8212-0-dd192d"
+    ]
+  },
+  {
     "slug": "nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3",
     "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
     "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.",
@@ -238,6 +315,25 @@ export const news: NewsBrief[] = [
       "d076b6f7",
       "week-50-cybersecurity-review-highlights-nemesiis-e-72050b",
       "week-50-cybersecurity-review-highlights-nemesiis-exploit"
+    ]
+  },
+  {
+    "slug": "czech-ministry-shuts-it-systems-amid-serious-cyber-318e554b",
+    "title": "Czech Ministry Shuts IT Systems Amid Serious Cyberattack",
+    "summary": "The Czech Interior Ministry took its IT systems offline after a cyberattack described as 'very serious and powerful'. The incident prompted a precautionary shutdown to prevent further compromise, though no specific vulnerabilities or data exfiltration were reported. Authorities are investigating the attack's source and impact, while users are advised to monitor for potential service disruptions.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "publishedAt": "2026-12-11T18:20:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "czech-ministry-shuts-it-systems-amid-serious-cyber",
+      "article-318e554b",
+      "318e554b",
+      "czech-ministry-shuts-it-systems-amid-serious-cyber-599b2d",
+      "czech-ministry-shuts-it-systems-amid-serious-cyberattack"
     ]
   },
   {
@@ -370,6 +466,24 @@ export const news: NewsBrief[] = [
       "article-926e6ed2",
       "926e6ed2",
       "vite-cve-2026-140097-enables-havoc-c2-deployment-5294cb"
+    ]
+  },
+  {
+    "slug": "red-hat-patches-important-vulnerability-in-quarkus-4b1a0c5c",
+    "title": "Red Hat Patches Important Vulnerability in Quarkus",
+    "summary": "Red Hat released a security update for the Red Hat build of Quarkus version 3.33.4.SP4 to resolve a security vulnerability. Red Hat Product Security rated the flaw as Important based on its Common Vulnerability Scoring System base score. Administrators using affected Quarkus deployments should apply the 3.33.4.SP4 update to mitigate security risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112792",
+    "publishedAt": "2026-12-11T16:29:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-patches-important-vulnerability-in-quarkus",
+      "article-4b1a0c5c",
+      "4b1a0c5c",
+      "red-hat-patches-important-vulnerability-in-quarkus-2eef89"
     ]
   },
   {
@@ -581,6 +695,24 @@ export const news: NewsBrief[] = [
       "ade5333a",
       "paragon-spyware-targets-thai-opposition-leader-s-i-1783e5",
       "paragon-spyware-targets-thai-opposition-leader-s-iphone"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-security-update-for-amq-broker-d19789ae",
+    "title": "Red Hat Issues Security Update for AMQ Broker",
+    "summary": "Red Hat released a security update for AMQ Broker 7.13.7 to address vulnerabilities within the messaging software. Red Hat Product Security assigned an Important severity rating to the update and provided detailed CVSS base scores for individual flaws. System administrators can download and install the updated AMQ Broker 7.13.7 release directly from the Red Hat Customer Portal.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113748",
+    "publishedAt": "2026-12-11T15:42:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-security-update-for-amq-broker",
+      "article-d19789ae",
+      "d19789ae",
+      "red-hat-issues-security-update-for-amq-broker-2eeffd"
     ]
   },
   {
@@ -803,6 +935,24 @@ export const news: NewsBrief[] = [
       "article-8f2430cd",
       "8f2430cd",
       "rhel8-kernel-update-fixes-important-security-bugs-2eeffd"
+    ]
+  },
+  {
+    "slug": "msps-must-govern-shadow-ai-risks-12ac234d",
+    "title": "MSPs Must Govern Shadow AI Risks",
+    "summary": "Shadow AI practices expose client data to unverified models, creating new security gaps for managed service providers. The article urges MSPs to initiate AI governance conversations, establish guardrails, and assess third-party model risks before deployment. Implementing policy frameworks and continuous monitoring can mitigate data leakage and ensure compliance with emerging AI security standards.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "msps-must-govern-shadow-ai-risks",
+      "article-12ac234d",
+      "12ac234d",
+      "msps-must-govern-shadow-ai-risks-666aa2"
     ]
   },
   {
@@ -9564,158 +9714,6 @@ export const news: NewsBrief[] = [
       "a4a27360",
       "nemesiis-vulnerability-exploited-hours-after-discl-34667b",
       "nemesiis-vulnerability-exploited-hours-after-disclosure"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111395-important-glib-networking-securit-cb776baa",
-    "title": "RHSA-2026:111395: Important: glib-networking security update",
-    "summary": "An update for glib-networking is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111395",
-    "publishedAt": "2026-12-09T11:41:02.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111395-important-glib-networking-securit",
-      "article-cb776baa",
-      "cb776baa",
-      "rhsa-2026-111395-important-glib-networking-securit-2eef06",
-      "rhsa-2026-111395-important-glib-networking-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111339-moderate-cups-security-update-eb13e90e",
-    "title": "RHSA-2026:111339: Moderate: cups security update",
-    "summary": "An update for cups is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111339",
-    "publishedAt": "2026-12-09T11:36:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111339-moderate-cups-security-update",
-      "article-eb13e90e",
-      "eb13e90e",
-      "rhsa-2026-111339-moderate-cups-security-update-2eef05"
-    ]
-  },
-  {
-    "slug": "fake-payment-docs-deliver-farfli-rat-to-windows-pc-721963ea",
-    "title": "Fake Payment Docs Deliver Farfli RAT to Windows PCs",
-    "summary": "Hackers used ZIP archives disguised as payment summaries to deliver Farfli RAT to Windows PCs via a messaging platform. The payload, masquerading as a financial document, runs on execution and loads a 64-bit remote access trojan into memory, granting attackers persistent control. Security teams should block ZIP attachments, enforce strict attachment policies, and use endpoint detection to remove the RAT.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fake-payment-documents-farfli-rat/",
-    "publishedAt": "2026-12-09T11:31:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fake-payment-docs-deliver-farfli-rat-to-windows-pc",
-      "article-721963ea",
-      "721963ea",
-      "fake-payment-docs-deliver-farfli-rat-to-windows-pc-270c3b",
-      "fake-payment-docs-deliver-farfli-rat-to-windows-pcs"
-    ]
-  },
-  {
-    "slug": "chrome-firefox-patch-387-vulnerabilities-ccfa7da9",
-    "title": "Chrome, Firefox Patch 387 Vulnerabilities",
-    "summary": "Chrome and Firefox update 387 patches nearly 170 critical and high-severity vulnerabilities that could enable remote code execution. The flaws arise from improper input validation and memory handling in rendering engines, yet no public exploits have surfaced. Users should install the update immediately and monitor browsers for anomalous activity to mitigate potential exploitation.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
-    "publishedAt": "2026-12-09T11:30:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-firefox-patch-387-vulnerabilities",
-      "article-ccfa7da9",
-      "ccfa7da9",
-      "chrome-firefox-patch-387-vulnerabilities-7a3411"
-    ]
-  },
-  {
-    "slug": "ai-penetration-testing-predictions-address-shorten-0bb52f3a",
-    "title": "AI Penetration Testing Predictions Address Shortening Exploitation Windows",
-    "summary": "Enterprise infrastructure security models face challenges as the timeframe between vulnerability discovery and threat exploitation narrows to three days or less. Annual penetration testing checkpoints fail to maintain accurate defensive coverage against rapid exploit developments in modern environments. Security teams must implement continuous validation capabilities and adopt AI-driven testing frameworks to maintain dynamic defensive readiness.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-    "publishedAt": "2026-12-09T11:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ai-penetration-testing-predictions-address-shorten",
-      "article-0bb52f3a",
-      "0bb52f3a",
-      "ai-penetration-testing-predictions-address-shorten-6b2e36",
-      "ai-penetration-testing-predictions-address-shortening-exploi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111361-important-gstreamer1-security-upd-da07c001",
-    "title": "RHSA-2026:111361: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111361",
-    "publishedAt": "2026-12-09T11:26:38.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111361-important-gstreamer1-security-upd",
-      "article-da07c001",
-      "da07c001",
-      "rhsa-2026-111361-important-gstreamer1-security-upd-2eef05",
-      "rhsa-2026-111361-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "cve-2026-142748-exploited-within-hours-of-disclosu-a377e4d4",
-    "title": "CVE-2026-142748 Exploited Within Hours of Disclosure",
-    "summary": "CVE-2026-142748, a critical unauthenticated RCE flaw in Microsoft IIS with classic ASP.NET, has been actively exploited within hours of its public disclosure. Scoring CVSS 9.8, the flaw lets attackers run arbitrary code via malformed HTTP requests without authentication, compromising exposed IIS instances. Microsoft released a patch; admins should apply it immediately and disable ASP.NET on non-ASP.NET sites.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-    "publishedAt": "2026-12-09T11:26:24.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-142748-exploited-within-hours-of-disclosu",
-      "article-a377e4d4",
-      "a377e4d4",
-      "cve-2026-142748-exploited-within-hours-of-disclosu-643a87",
-      "cve-2026-142748-exploited-within-hours-of-disclosure"
-    ]
-  },
-  {
-    "slug": "windows-lock-screen-bypass-flaw-fixed-in-latest-up-3b88ca4a",
-    "title": "Windows Lock Screen Bypass Flaw Fixed in Latest Update",
-    "summary": "Microsoft released a Windows update that patches a flaw allowing attackers to bypass the lock screen and gain unauthorized access without authentication. The vulnerability, which could be exploited remotely via crafted input to the lock screen service, undermines the OS's authentication chain. Administrators should apply the latest cumulative update immediately and verify that lock screen authentication is functioning correctly.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in",
-    "publishedAt": "2026-12-09T11:24:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "windows-lock-screen-bypass-flaw-fixed-in-latest-up",
-      "article-3b88ca4a",
-      "3b88ca4a",
-      "windows-lock-screen-bypass-flaw-fixed-in-latest-up-1bee4d",
-      "windows-lock-screen-bypass-flaw-fixed-in-latest-update"
     ]
   }
 ];
