@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "title": "AI Enables Mobile App Reverse-Engineering for Financial Fraud",
+    "headline": "AI Enables Mobile App Reverse-Engineering for Financial Fraud",
+    "summary": "Cybercriminals use AI to reverse-engineer mobile apps of financial institutions, extracting stored credentials and API endpoints. The method applies automated static analysis and machine-learning models to locate hard-coded secrets, enabling credential theft and transaction fraud across banking apps. Defenders should enforce self-protection, encrypt stored secrets, and monitor anomalous API usage, while vendors must adopt secure coding and deployment checks.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-12T14:10:19.000Z",
+    "ingestedAt": "2026-12-12T14:43:10.896Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
     "sourceUrl": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
     "title": "Ledger signing flaw threatens private keys in 8 apps",
@@ -8324,22 +8340,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:111450",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data",
-    "title": "Hisense TV Continues Sending Viewing Data Despite Ad Settings",
-    "headline": "Hisense TV Continues Sending Viewing Data Despite Ad Settings",
-    "summary": "A Hisense smart TV model keeps sending viewing activity to an ad partner even when personalized ads are disabled. The flaw lies in the telemetry module, which lacks an opt-out flag, allowing data transmission regardless of user settings. A firmware patch that disables telemetry or adds a clear opt-out option is required to protect user privacy.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "publishedAt": "2026-12-09T12:47:57.000Z",
-    "ingestedAt": "2026-12-09T19:43:34.717Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data",
     "additionalSources": []
   }
 ]

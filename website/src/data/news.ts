@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-enables-mobile-app-reverse-engineering-for-fina-09d4b795",
+    "title": "AI Enables Mobile App Reverse-Engineering for Financial Fraud",
+    "summary": "Cybercriminals use AI to reverse-engineer mobile apps of financial institutions, extracting stored credentials and API endpoints. The method applies automated static analysis and machine-learning models to locate hard-coded secrets, enabling credential theft and transaction fraud across banking apps. Defenders should enforce self-protection, encrypt stored secrets, and monitor anomalous API usage, while vendors must adopt secure coding and deployment checks.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "publishedAt": "2026-12-12T14:10:19.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-enables-mobile-app-reverse-engineering-for-fina",
+      "article-09d4b795",
+      "09d4b795",
+      "ai-enables-mobile-app-reverse-engineering-for-fina-4d5276",
+      "ai-enables-mobile-app-reverse-engineering-for-financial-frau"
+    ]
+  },
+  {
     "slug": "ledger-signing-flaw-threatens-private-keys-in-8-ap-d0f29023",
     "title": "Ledger signing flaw threatens private keys in 8 apps",
     "summary": "Ledger wallets have a signing flaw that lets attackers derive a private key after enough transaction signatures, affecting Taproot accounts on the Bitcoin app older than 2.6.0 and seven other apps. The flaw exploits key-derivation logic, enabling extraction after sufficient signatures. Ledger released firmware updates; users should install them and move funds.",
@@ -9707,25 +9726,6 @@ export const news: NewsBrief[] = [
       "db3cd5dd",
       "red-hat-issues-update-for-webkit2gtk3-vulnerabilit-2eef09",
       "red-hat-issues-update-for-webkit2gtk3-vulnerability"
-    ]
-  },
-  {
-    "slug": "hisense-tv-continues-sending-viewing-data-despite-45b340ed",
-    "title": "Hisense TV Continues Sending Viewing Data Despite Ad Settings",
-    "summary": "A Hisense smart TV model keeps sending viewing activity to an ad partner even when personalized ads are disabled. The flaw lies in the telemetry module, which lacks an opt-out flag, allowing data transmission regardless of user settings. A firmware patch that disables telemetry or adds a clear opt-out option is required to protect user privacy.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data",
-    "publishedAt": "2026-12-09T12:47:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hisense-tv-continues-sending-viewing-data-despite",
-      "article-45b340ed",
-      "45b340ed",
-      "hisense-tv-continues-sending-viewing-data-despite-880b91",
-      "hisense-tv-continues-sending-viewing-data-despite-ad-setting"
     ]
   }
 ];
