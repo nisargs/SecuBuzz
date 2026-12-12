@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:44:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:45:15 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Zotero MCP Server Compromise Distributes Non-Functional Malware</title>
@@ -159,6 +159,15 @@
       <pubDate>Fri, 11 Dec 2026 18:39:40 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113766">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:109372: Critical: AMQ Broker 7.14.2.OPR.1.GA Container Images release and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1-d3b7b14c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1-d3b7b14c</guid>
+      <description><![CDATA[This is the multiarch release of the AMQ Broker 7.14.2 aligned Operator and associated container images on Red Hat Enterprise Linux for the OpenShift Container Platform. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Fri, 11 Dec 2026 18:30:25 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:109372">Red Hat Security Advisories</source>
+      <category>General</category>
     </item>
     <item>
       <title>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
@@ -446,15 +455,6 @@
       <description><![CDATA[The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.]]></description>
       <pubDate>Fri, 11 Dec 2026 15:19:00 GMT</pubDate>
       <source url="https://therecord.media/key-cyber-nominees-clear-senate-panel">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Mobile Networks Remain Enterprise Security Blind Spot</title>
-      <link>https://secubuzz.com/news/mobile-networks-remain-enterprise-security-blind-s-2e04689c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/mobile-networks-remain-enterprise-security-blind-s-2e04689c</guid>
-      <description><![CDATA[Enterprise security programs focus on endpoints, cloud, and identity, leaving mobile network infrastructure as a critical blind spot. The lack of carrier-level visibility exposes organizations to routing hijacks, IMSI catchers, and network-based credential theft, undermining overall threat posture. Security teams should adopt carrier-grade monitoring, enforce network segmentation, and collaborate with telecom operators to implement secure transport and authentication controls.]]></description>
-      <pubDate>Fri, 11 Dec 2026 15:01:11 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/">BleepingComputer</source>
       <category>General</category>
     </item>
   </channel>

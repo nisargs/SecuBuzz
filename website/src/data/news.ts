@@ -333,6 +333,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1-d3b7b14c",
+    "title": "RHSA-2026:109372: Critical: AMQ Broker 7.14.2.OPR.1.GA Container Images release and security update",
+    "summary": "This is the multiarch release of the AMQ Broker 7.14.2 aligned Operator and associated container images on Red Hat Enterprise Linux for the OpenShift Container Platform. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:109372",
+    "publishedAt": "2026-12-11T18:30:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1",
+      "article-d3b7b14c",
+      "d3b7b14c",
+      "rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1-2ee491",
+      "rhsa-2026-109372-critical-amq-broker-7-14-2-opr-1-ga-contain"
+    ]
+  },
+  {
     "slug": "nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3",
     "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
     "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.",
@@ -9694,25 +9713,6 @@ export const news: NewsBrief[] = [
       "54e3ca13",
       "cisa-adds-six-known-exploited-vulnerabilities-to-c-6b42fa",
       "cisa-adds-six-known-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "microsoft-fixes-windows-update-bug-impacting-sql-s-f0777d50",
-    "title": "Microsoft Fixes Windows Update Bug Impacting SQL Server",
-    "summary": "Microsoft addressed a known performance and stability defect impacting SQL Server deployments following recent Windows operating system updates. The technical flaw stemmed from cumulative updates released since the October 2026 Patch Tuesday, causing severe server degradation and instability. Systems administrators should apply the latest out-of-band updates or patch revisions released by Microsoft to restore SQL Server operational stability.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-    "publishedAt": "2026-12-09T11:56:28.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-fixes-windows-update-bug-impacting-sql-s",
-      "article-f0777d50",
-      "f0777d50",
-      "microsoft-fixes-windows-update-bug-impacting-sql-s-4b33a4",
-      "microsoft-fixes-windows-update-bug-impacting-sql-server"
     ]
   }
 ];
