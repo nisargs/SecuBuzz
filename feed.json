@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+    "sourceUrl": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+    "title": "Deloitte Reports Payroll Data Breach",
+    "headline": "Deloitte Reports Payroll Data Breach",
+    "summary": "Deloitte confirmed that an unauthorized third party accessed internal data linked to US employee payroll records. The breach exposed personal information of some staff, though the firm did not disclose the number of employees or specific data types. Deloitte stated that no client systems were affected and urged affected employees to monitor for identity-theft indicators.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-12T03:42:18.000Z",
+    "ingestedAt": "2026-12-12T04:43:05.546Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:113828",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113828",
+    "title": "Red Hat Issues Kernel Update for RHEL 9.8 EUS",
+    "headline": "Red Hat Issues Kernel Update for RHEL 9.8 EUS",
+    "summary": "Red Hat released a kernel update for RHEL 9.8 EUS to address several security issues. The patch corrects multiple kernel bugs with CVSS scores listed in the CVE references; no active exploitation has been reported. Security teams should install the new kernel package immediately and verify kernel integrity to prevent potential privilege escalation.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-12T03:34:50.000Z",
+    "ingestedAt": "2026-12-12T04:43:05.546Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:113828",
+    "additionalSources": []
+  },
+  {
+    "id": "https://access.redhat.com/errata/RHSA-2026:113829",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113829",
+    "title": "Red Hat Issues Kernel Update for RHEL 9.4 SAP",
+    "headline": "Red Hat Issues Kernel Update for RHEL 9.4 SAP",
+    "summary": "Red Hat released a kernel update for RHEL 9.4 SAP to address several security issues. The patch corrects multiple kernel bugs with CVSS scores listed in the CVE references; no active exploitation has been reported. Security teams should install the new kernel package immediately and verify kernel integrity to prevent potential privilege escalation.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-12T03:32:33.000Z",
+    "ingestedAt": "2026-12-12T04:43:05.546Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:113829",
+    "additionalSources": []
+  },
+  {
     "id": "https://access.redhat.com/errata/RHSA-2026:113827",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113827",
     "title": "RHSA-2026:113827: Important: kernel security, bug fix, and enhancement update",
@@ -103,18 +151,23 @@
   {
     "id": "https://access.redhat.com/errata/RHSA-2026:113789",
     "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113789",
-    "title": "Red Hat Releases Kernel Security Update for RHEL9",
-    "headline": "Red Hat Releases Kernel Security Update for RHEL9",
-    "summary": "Red Hat released a kernel security update for Red Hat Enterprise Linux 9, addressing multiple vulnerabilities. The update fixes unspecified kernel bugs that could allow privilege escalation or denial of service, with CVSS scores available via referenced CVE links, but no active exploitation reported. Users should apply the RHSA-2026:113789 update immediately to mitigate potential risks.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
+    "title": "Red Hat Issues Kernel Update for RHEL 9.6 EUS to Fix Privilege Escalation Vulnerabilities",
+    "headline": "Red Hat Issues Kernel Update for RHEL 9.6 EUS to Fix Privilege Escalation Vulnerabilities",
+    "summary": "Red Hat released a kernel update for RHEL 9.6 EUS to address multiple privilege-escalation and denial-of-service vulnerabilities. The patch fixes several kernel bugs referenced by CVE identifiers, none of which have been actively exploited yet. Security teams should apply the RHSA-2026:113789 update immediately and verify kernel integrity to mitigate potential risks.",
+    "category": "CVE",
+    "severity": "HIGH",
     "source": "Red Hat Security Advisories",
     "publishedAt": "2026-12-11T21:10:59.000Z",
     "ingestedAt": "2026-12-11T23:43:12.801Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:113789",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Red Hat Security Advisories",
+        "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113830"
+      }
+    ]
   },
   {
     "id": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
@@ -8272,54 +8325,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:111239",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/",
-    "title": "Sophos Releases OEM Kernel-Level Monitoring for Linux Appliances",
-    "headline": "Sophos Releases OEM Kernel-Level Monitoring for Linux Appliances",
-    "summary": "Sophos announced that its Appliance Integrity Monitoring (AIM) is now available as an OEM solution for Linux-based appliance manufacturers. AIM provides kernel-level on-device compromise detection, enabling product security teams to identify malicious activity that blends into legitimate system operations. Manufacturers should integrate AIM into their firmware to raise security baselines for network and edge appliances.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-09T12:26:26.000Z",
-    "ingestedAt": "2026-12-09T12:43:12.978Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
-    "title": "Red Hat AI 3.6 Introduces Agent Sandboxing and Governance",
-    "headline": "Red Hat AI 3.6 Introduces Agent Sandboxing and Governance",
-    "summary": "Red Hat announced the release of Red Hat AI 3.6 to provide operational security controls for autonomous artificial intelligence agents. The update introduces OpenShell for isolated execution environments, alongside expanded gateway features designed to govern interactions with external models and enterprise business tools.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-09T12:17:15.000Z",
-    "ingestedAt": "2026-12-09T12:44:50.958Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-    "title": "AI Advances Enable Automated Cryptanalysis of Encryption Algorithms",
-    "headline": "AI Advances Enable Automated Cryptanalysis of Encryption Algorithms",
-    "summary": "AI systems have achieved fundamental breakthroughs in cryptanalysis by breaking mathematical cryptographic algorithms. The rapid advances in machine learning weaken the core mathematical foundations protecting digital communications, email, and online financial transactions. Cryptographers and security teams must evaluate emerging post-quantum and AI-resistant mathematical schemes to safeguard critical security infrastructure.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Schneier on Security",
-    "publishedAt": "2026-12-09T12:03:32.000Z",
-    "ingestedAt": "2026-12-09T12:43:40.505Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
     "additionalSources": []
   }
 ]
