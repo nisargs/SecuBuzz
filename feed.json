@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "title": "Fenris Breach Exposes EVE Online Player Identities",
+    "headline": "Fenris Breach Exposes EVE Online Player Identities",
+    "summary": "Fenris Creations, the Icelandic developer of EVE Online, disclosed a data breach that lets threat actors map in-game characters to real-world identities. The exposed account data enabled attackers to correlate usernames, emails, and in-game assets, raising risks of phishing and identity theft. Fenris Creations issued a security notice, is investigating, and urges affected players to change passwords and monitor activity.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-12T17:50:56.000Z",
+    "ingestedAt": "2026-12-12T18:43:08.407Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
     "title": "AI Agents Disrupted by Tetris and Breakout",
@@ -8325,21 +8341,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
-    "title": "GitHub Accounts Stockpiled to Distribute Mops Stealer",
-    "headline": "GitHub Accounts Stockpiled to Distribute Mops Stealer",
-    "summary": "Hackers stockpiled dormant GitHub accounts to distribute the Mops Stealer infostealer via fake game cheats and cracked software. Socket analysis identified over 3,500 malicious repositories across 350 accounts, grouped into 220 families, indicating a large-scale supply-chain attack. Security teams should audit GitHub repositories, enforce strict code-review policies, and monitor for suspicious activity to mitigate future supply-chain threats.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-09T12:50:53.000Z",
-    "ingestedAt": "2026-12-09T13:43:08.738Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
-    "additionalSources": []
   }
 ]

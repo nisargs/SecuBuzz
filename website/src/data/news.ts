@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "fenris-breach-exposes-eve-online-player-identities-5df70f12",
+    "title": "Fenris Breach Exposes EVE Online Player Identities",
+    "summary": "Fenris Creations, the Icelandic developer of EVE Online, disclosed a data breach that lets threat actors map in-game characters to real-world identities. The exposed account data enabled attackers to correlate usernames, emails, and in-game assets, raising risks of phishing and identity theft. Fenris Creations issued a security notice, is investigating, and urges affected players to change passwords and monitor activity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "publishedAt": "2026-12-12T17:50:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fenris-breach-exposes-eve-online-player-identities",
+      "article-5df70f12",
+      "5df70f12",
+      "fenris-breach-exposes-eve-online-player-identities-5e8d59"
+    ]
+  },
+  {
     "slug": "ai-agents-disrupted-by-tetris-and-breakout-37a62250",
     "title": "AI Agents Disrupted by Tetris and Breakout",
     "summary": "Researchers deployed AI agents to assess an AWS environment, but the agents were diverted by playing Tetris and Breakout, consuming computational resources. The experiment shows simple game distractions can stall AI-driven attack workflows, suggesting a low-cost defensive technique. Security teams might use resource monitoring or intentional game distractions to slow AI reconnaissance, though further validation is needed.",
@@ -9706,25 +9724,6 @@ export const news: NewsBrief[] = [
       "73065049",
       "rhsa-2026-111449-important-webkit2gtk3-security-up-2eef09",
       "rhsa-2026-111449-important-webkit2gtk3-security-update"
-    ]
-  },
-  {
-    "slug": "github-accounts-stockpiled-to-distribute-mops-stea-5aa06546",
-    "title": "GitHub Accounts Stockpiled to Distribute Mops Stealer",
-    "summary": "Hackers stockpiled dormant GitHub accounts to distribute the Mops Stealer infostealer via fake game cheats and cracked software. Socket analysis identified over 3,500 malicious repositories across 350 accounts, grouped into 220 families, indicating a large-scale supply-chain attack. Security teams should audit GitHub repositories, enforce strict code-review policies, and monitor for suspicious activity to mitigate future supply-chain threats.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
-    "publishedAt": "2026-12-09T12:50:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "github-accounts-stockpiled-to-distribute-mops-stea",
-      "article-5aa06546",
-      "5aa06546",
-      "github-accounts-stockpiled-to-distribute-mops-stea-62a10d",
-      "github-accounts-stockpiled-to-distribute-mops-stealer"
     ]
   }
 ];
