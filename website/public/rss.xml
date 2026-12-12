@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:43:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:44:02 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ledger signing flaw threatens private keys in 8 apps</title>
+      <link>https://secubuzz.com/news/ledger-signing-flaw-threatens-private-keys-in-8-ap-d0f29023</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ledger-signing-flaw-threatens-private-keys-in-8-ap-d0f29023</guid>
+      <description><![CDATA[Ledger wallets have a signing flaw that lets attackers derive a private key after enough transaction signatures, affecting Taproot accounts on the Bitcoin app older than 2.6.0 and seven other apps. The flaw exploits key-derivation logic, enabling extraction after sufficient signatures. Ledger released firmware updates; users should install them and move funds.]]></description>
+      <pubDate>Sat, 12 Dec 2026 11:48:35 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>AI Hunting Drives GitHub Bug Bounty Near $1M</title>
       <link>https://secubuzz.com/news/ai-hunting-drives-github-bug-bounty-near-1m-16fdc224</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[Microsoft announced a CVE-2026-125590 vulnerability affecting Azure CLI that could allow remote code execution. The advisory notes that the update table has been corrected and the change is informational, with no active exploitation reported. Users should apply the Azure CLI patch when available, following Microsoft’s guidance, to eliminate the potential RCE vector.]]></description>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
       <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590">Microsoft MSRC</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Publishes Azure CLI RCE CVE-2026-126522</title>
-      <link>https://secubuzz.com/news/microsoft-publishes-azure-cli-rce-cve-2026-126522-04afa252</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-publishes-azure-cli-rce-cve-2026-126522-04afa252</guid>
-      <description><![CDATA[Microsoft disclosed a CVE-2026-126522 vulnerability in Azure CLI that could enable remote code execution. The advisory indicates the security updates table has been corrected, and the change is informational with no active exploitation reported. Apply the Azure CLI patch when released, following Microsoft’s instructions, to remove the RCE risk promptly.]]></description>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522">Microsoft MSRC</source>
       <category>CVE</category>
     </item>
   </channel>

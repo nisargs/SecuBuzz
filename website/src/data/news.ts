@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ledger-signing-flaw-threatens-private-keys-in-8-ap-d0f29023",
+    "title": "Ledger signing flaw threatens private keys in 8 apps",
+    "summary": "Ledger wallets have a signing flaw that lets attackers derive a private key after enough transaction signatures, affecting Taproot accounts on the Bitcoin app older than 2.6.0 and seven other apps. The flaw exploits key-derivation logic, enabling extraction after sufficient signatures. Ledger released firmware updates; users should install them and move funds.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "publishedAt": "2026-12-12T11:48:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ledger-signing-flaw-threatens-private-keys-in-8-ap",
+      "article-d0f29023",
+      "d0f29023",
+      "ledger-signing-flaw-threatens-private-keys-in-8-ap-3d01cb",
+      "ledger-signing-flaw-threatens-private-keys-in-8-apps"
+    ]
+  },
+  {
     "slug": "ai-hunting-drives-github-bug-bounty-near-1m-16fdc224",
     "title": "AI Hunting Drives GitHub Bug Bounty Near $1M",
     "summary": "GitHub has paid over $967,000 in bug bounty rewards since the start of the year, driven by AI-assisted vulnerability hunting. The platform’s bounty program now approaches the $1 million threshold, reflecting increased efficiency in identifying security flaws. Security teams can leverage GitHub’s AI tools to accelerate vulnerability discovery, but must still validate findings before remediation.",
@@ -9707,25 +9726,6 @@ export const news: NewsBrief[] = [
       "45b340ed",
       "hisense-tv-continues-sending-viewing-data-despite-880b91",
       "hisense-tv-continues-sending-viewing-data-despite-ad-setting"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-addresses-important-security-ec62869b",
-    "title": "Red Hat Kernel Update Addresses Important Security Issues",
-    "summary": "Red Hat released a kernel update for RHEL 10.0 Extended Update Support, addressing multiple security bugs classified as Important. The advisory references several CVE identifiers, each with a CVSS base score indicating high severity, but no specific CVE IDs are listed in the description. Apply the kernel update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111445",
-    "publishedAt": "2026-12-09T12:45:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-update-addresses-important-security",
-      "article-ec62869b",
-      "ec62869b",
-      "red-hat-kernel-update-addresses-important-security-2eef09",
-      "red-hat-kernel-update-addresses-important-security-issues"
     ]
   }
 ];

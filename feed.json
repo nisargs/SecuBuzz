@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "title": "Ledger signing flaw threatens private keys in 8 apps",
+    "headline": "Ledger signing flaw threatens private keys in 8 apps",
+    "summary": "Ledger wallets have a signing flaw that lets attackers derive a private key after enough transaction signatures, affecting Taproot accounts on the Bitcoin app older than 2.6.0 and seven other apps. The flaw exploits key-derivation logic, enabling extraction after sufficient signatures. Ledger released firmware updates; users should install them and move funds.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-12T11:48:35.000Z",
+    "ingestedAt": "2026-12-12T13:43:12.933Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
     "sourceUrl": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
     "title": "AI Hunting Drives GitHub Bug Bounty Near $1M",
@@ -8324,22 +8340,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111445",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111445",
-    "title": "Red Hat Kernel Update Addresses Important Security Issues",
-    "headline": "Red Hat Kernel Update Addresses Important Security Issues",
-    "summary": "Red Hat released a kernel update for RHEL 10.0 Extended Update Support, addressing multiple security bugs classified as Important. The advisory references several CVE identifiers, each with a CVSS base score indicating high severity, but no specific CVE IDs are listed in the description. Apply the kernel update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T12:45:06.000Z",
-    "ingestedAt": "2026-12-09T14:43:07.634Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:111445",
     "additionalSources": []
   }
 ]
