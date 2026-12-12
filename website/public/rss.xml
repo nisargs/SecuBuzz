@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:49:16 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
+      <link>https://secubuzz.com/news/microsoft-details-shadowwraith-windows-backdoor-th-bd48a197</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-details-shadowwraith-windows-backdoor-th-bd48a197</guid>
+      <description><![CDATA[Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.]]></description>
+      <pubDate>Sat, 12 Dec 2026 09:44:28 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html">The Hacker News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Deloitte Reports Payroll Data Breach</title>
       <link>https://secubuzz.com/news/deloitte-reports-payroll-data-breach-7431df6d</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 15:59:41 GMT</pubDate>
       <source url="https://blog.cloudflare.com/pq-your-domain/">Cloudflare Security</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitHub Stole 4,300 Internal Repositories, No Customer Data Accessed</title>
-      <link>https://secubuzz.com/news/github-stole-4-300-internal-repositories-no-custom-612d8423</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-stole-4-300-internal-repositories-no-custom-612d8423</guid>
-      <description><![CDATA[GitHub confirmed that attackers copied about 4,300 private repositories in May 2026, some containing customer names and contact details. The breach did not involve direct access to customer enterprises or stored data, and GitHub found no evidence of further exploitation. GitHub urges affected customers to review repository permissions and implement stricter access controls to prevent future leaks.]]></description>
-      <pubDate>Fri, 11 Dec 2026 15:58:42 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/github-data-breach-customer/">Cyber Security News</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

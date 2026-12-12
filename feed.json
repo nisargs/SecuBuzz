@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "headline": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.",
+    "category": "NATION STATE",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "publishedAt": "2026-12-12T09:44:28.000Z",
+    "ingestedAt": "2026-12-12T10:44:29.858Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
     "sourceUrl": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
     "title": "Deloitte Reports Payroll Data Breach",
@@ -3896,10 +3913,10 @@
   {
     "id": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
     "sourceUrl": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-    "headline": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-    "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server.",
-    "category": "CVE",
+    "title": "Mass Exploitation of NemesIIS Vulnerability Threatens ASP.NET Servers",
+    "headline": "Mass Exploitation of NemesIIS Vulnerability Threatens ASP.NET Servers",
+    "summary": "Mass exploitation of the NemesIIS flaw (CVE-2026-142748) has compromised over 2,200 ASP.NET servers worldwide. The flaw permits remote code execution and credential theft, enabling attackers to maintain footholds even after official patches. Microsoft urges immediate patching, monitoring for suspicious activity, and verification of configuration settings to ensure all updates are applied.",
+    "category": "VULNERABILITY",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "publishedAt": "2026-12-10T14:00:57.000Z",
@@ -3909,7 +3926,12 @@
     "cves": [
       "CVE-2026-142748"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+      }
+    ],
     "isFallback": true
   },
   {
@@ -8313,22 +8335,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
-    "sourceUrl": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
-    "title": "Fortra Revokes Cobalt Strike Licenses After Security Incident",
-    "headline": "Fortra Revokes Cobalt Strike Licenses After Security Incident",
-    "summary": "Fortra suspended its email security and brand protection services after an AI-driven incident that led to revoking all Cobalt Strike licenses. The outage exposed customers to phishing and spoofing risks while the company investigated the cause. Fortra advises monitoring email traffic, applying recent patches, and evaluating alternate brand protection until services fully recover.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "publishedAt": "2026-12-09T12:41:11.000Z",
-    "ingestedAt": "2026-12-09T19:43:34.717Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
     "additionalSources": []
   }
 ]

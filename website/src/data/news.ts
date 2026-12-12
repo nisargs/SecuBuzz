@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-details-shadowwraith-windows-backdoor-th-bd48a197",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "publishedAt": "2026-12-12T09:44:28.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-details-shadowwraith-windows-backdoor-th",
+      "article-bd48a197",
+      "bd48a197",
+      "microsoft-details-shadowwraith-windows-backdoor-th-413a9d",
+      "microsoft-details-shadowwraith-windows-backdoor-that-compile"
+    ]
+  },
+  {
     "slug": "deloitte-reports-payroll-data-breach-7431df6d",
     "title": "Deloitte Reports Payroll Data Breach",
     "summary": "Deloitte confirmed that an unauthorized third party accessed internal data linked to US employee payroll records. The breach exposed personal information of some staff, though the firm did not disclose the number of employees or specific data types. Deloitte stated that no client systems were affected and urged affected employees to monitor for identity-theft indicators.",
@@ -4570,10 +4589,10 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "critical-asp-net-nemesiis-flaw-under-mass-exploita-c711547f",
-    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-    "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server.",
-    "category": "CVE",
+    "slug": "mass-exploitation-of-nemesiis-vulnerability-threat-a2d1543c",
+    "title": "Mass Exploitation of NemesIIS Vulnerability Threatens ASP.NET Servers",
+    "summary": "Mass exploitation of the NemesIIS flaw (CVE-2026-142748) has compromised over 2,200 ASP.NET servers worldwide. The flaw permits remote code execution and credential theft, enabling attackers to maintain footholds even after official patches. Microsoft urges immediate patching, monitoring for suspicious activity, and verification of configuration settings to ensure all updates are applied.",
+    "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
@@ -4581,13 +4600,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-142748"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+      }
+    ],
     "aliases": [
-      "critical-asp-net-nemesiis-flaw-under-mass-exploita",
-      "article-c711547f",
-      "c711547f",
-      "critical-asp-net-nemesiis-flaw-under-mass-exploita-36382d",
-      "critical-asp-net-nemesiis-flaw-under-mass-exploitation-impac"
+      "mass-exploitation-of-nemesiis-vulnerability-threat",
+      "article-a2d1543c",
+      "a2d1543c",
+      "mass-exploitation-of-nemesiis-vulnerability-threat-36382d",
+      "mass-exploitation-of-nemesiis-vulnerability-threatens-asp-ne"
     ]
   },
   {
@@ -9697,25 +9721,6 @@ export const news: NewsBrief[] = [
       "05e102c4",
       "pomeroy-launches-ai-driven-incident-response-platf-5ae0c8",
       "pomeroy-launches-ai-driven-incident-response-platform"
-    ]
-  },
-  {
-    "slug": "fortra-revokes-cobalt-strike-licenses-after-securi-988333dc",
-    "title": "Fortra Revokes Cobalt Strike Licenses After Security Incident",
-    "summary": "Fortra suspended its email security and brand protection services after an AI-driven incident that led to revoking all Cobalt Strike licenses. The outage exposed customers to phishing and spoofing risks while the company investigated the cause. Fortra advises monitoring email traffic, applying recent patches, and evaluating alternate brand protection until services fully recover.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
-    "publishedAt": "2026-12-09T12:41:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortra-revokes-cobalt-strike-licenses-after-securi",
-      "article-988333dc",
-      "988333dc",
-      "fortra-revokes-cobalt-strike-licenses-after-securi-299dd3",
-      "fortra-revokes-cobalt-strike-licenses-after-security-inciden"
     ]
   }
 ];
