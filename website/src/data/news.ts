@@ -65,6 +65,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ai-enabled-attacks-like-artex-threaten-businesses-13e6bdd0",
+    "title": "AI-Enabled Attacks like ARTEX Threaten Businesses",
+    "summary": "Attackers now employ AI-powered penetration testing frameworks such as ARTEX to accelerate cyberattacks, targeting both nation-state actors and cybercriminals. ARTEX, an open-source agentic offensive framework, uses AI agents to plan, adapt, and act with limited human intervention, increasing attack speed and sophistication. Security teams should monitor for AI-driven intrusion patterns, apply defensive controls, and stay updated on ARTEX threat intelligence.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "publishedAt": "2026-12-12T03:20:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-enabled-attacks-like-artex-threaten-businesses",
+      "article-13e6bdd0",
+      "13e6bdd0",
+      "ai-enabled-attacks-like-artex-threaten-businesses-7cdd91"
+    ]
+  },
+  {
     "slug": "rhsa-2026-113827-important-kernel-security-bug-fix-d33ec6da",
     "title": "RHSA-2026:113827: Important: kernel security, bug fix, and enhancement update",
     "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -205,6 +223,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "principal-blocks-millions-from-retirement-accounts-ded5a001",
+    "title": "Principal Blocks Millions from Retirement Accounts After Cyberattack",
+    "summary": "Principal, a major investment firm, suffered a cyberattack that forced its customer-facing systems offline on December 3, blocking millions of users from accessing retirement accounts. The attack’s vector remains undisclosed, but the outage halted account transactions and disrupted financial operations. Principal is restoring services, with no public patch announced; customers should monitor account activity for anomalies.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+    "publishedAt": "2026-12-11T21:02:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "principal-blocks-millions-from-retirement-accounts",
+      "article-ded5a001",
+      "ded5a001",
+      "principal-blocks-millions-from-retirement-accounts-5c7f89",
+      "principal-blocks-millions-from-retirement-accounts-after-cyb"
+    ]
+  },
+  {
     "slug": "pgadmin-4-vulnerabilities-prompt-update-advisory-b9187a4e",
     "title": "pgAdmin 4 Vulnerabilities Prompt Update Advisory",
     "summary": "Canadian Centre for Cyber Security disclosed vulnerabilities in pgAdmin 4 versions before 9.20, affecting PostgreSQL’s web administration interface. The bugs enable unauthenticated attackers to alter database settings and potentially run arbitrary code, though no public exploit is available. Users should review the advisory and install pgAdmin 4 v9.20 or later patches to close the security gap.",
@@ -223,22 +260,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "ryanair-payment-provider-breach-exposes-500k-passe-c7ec37b2",
-    "title": "Ryanair Payment Provider Breach Exposes 500k Passenger Data",
-    "summary": "Ryanair disclosed a breach at payment processor APEXX that exposed personal data of about 500,000 passengers. The leak contains names, contact details, and possibly payment credentials, but no financial loss or credential theft has been reported. Ryanair advises passengers to monitor accounts and change passwords while awaiting a full incident report from APEXX.",
+    "slug": "ryanair-confirms-500k-passenger-data-breach-at-pay-11557053",
+    "title": "Ryanair Confirms 500k Passenger Data Breach at Payment Provider APEXX",
+    "summary": "Ryanair confirmed a data breach at payment processor APEXX that exposed personal information of roughly 500,000 passengers, including names, contact details, and booking references. The compromise occurred within APEXX’s systems, not Ryanair’s infrastructure, and did not involve payment data or financial loss. Ryanair notified affected customers, advised monitoring accounts, and APEXX is investigating the incident while implementing additional security controls.",
     "category": "Breach",
-    "severity": "HIGH",
+    "severity": "MEDIUM",
     "source": "BleepingComputer",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
     "publishedAt": "2026-12-11T20:16:48.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/ryanair-confirms-data-breach/"
+      }
+    ],
     "aliases": [
-      "ryanair-payment-provider-breach-exposes-500k-passe",
-      "article-c7ec37b2",
-      "c7ec37b2",
-      "ryanair-payment-provider-breach-exposes-500k-passe-1e3e03",
-      "ryanair-payment-provider-breach-exposes-500k-passenger-data"
+      "ryanair-confirms-500k-passenger-data-breach-at-pay",
+      "article-11557053",
+      "11557053",
+      "ryanair-confirms-500k-passenger-data-breach-at-pay-1e3e03",
+      "ryanair-confirms-500k-passenger-data-breach-at-payment-provi"
     ]
   },
   {
@@ -829,6 +871,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-quic-spoofing-vulnerability-cve-2026-122-e7260482",
+    "title": "Microsoft QUIC Spoofing Vulnerability CVE-2026-122187",
+    "summary": "Microsoft disclosed a QUIC protocol spoofing flaw, CVE-2026-122187, affecting its network stack. The flaw permits forged QUIC packets, potentially enabling session hijacking or denial of service, though no public exploits are publicly known. Microsoft issued a patch in the latest update; users should apply it promptly to mitigate the risk.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
+    "publishedAt": "2026-12-11T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-122187"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-quic-spoofing-vulnerability-cve-2026-122",
+      "article-e7260482",
+      "e7260482",
+      "microsoft-quic-spoofing-vulnerability-cve-2026-122-1fddc5",
+      "microsoft-quic-spoofing-vulnerability-cve-2026-122187"
+    ]
+  },
+  {
     "slug": "microsoft-publishes-azure-cli-rce-cve-2026-125590-35f3548e",
     "title": "Microsoft Publishes Azure CLI RCE CVE-2026-125590",
     "summary": "Microsoft announced a CVE-2026-125590 vulnerability affecting Azure CLI that could allow remote code execution. The advisory notes that the update table has been corrected and the change is informational, with no active exploitation reported. Users should apply the Azure CLI patch when available, following Microsoft’s guidance, to eliminate the potential RCE vector.",
@@ -977,6 +1040,25 @@ export const news: NewsBrief[] = [
       "article-72e318cb",
       "72e318cb",
       "rhsa-2026-113740-important-kernel-security-update-2eeffd"
+    ]
+  },
+  {
+    "slug": "cyber-command-hack-celebrity-passports-chinese-car-2b12b65e",
+    "title": "Cyber Command Hack, Celebrity Passports, Chinese Car Ban",
+    "summary": "A Christian dating site hack exposed 3.8 million users, a Changi Airport intrusion impacted 1.7 million travelers, and a LawfulRAT Mac malware campaign was found. The dating site breach involved credential theft, the airport intrusion accessed passenger data, and the Mac malware used a legitimate installer for persistence.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+    "publishedAt": "2026-12-11T15:25:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cyber-command-hack-celebrity-passports-chinese-car",
+      "article-2b12b65e",
+      "2b12b65e",
+      "cyber-command-hack-celebrity-passports-chinese-car-20179d",
+      "cyber-command-hack-celebrity-passports-chinese-car-ban"
     ]
   },
   {
@@ -9634,81 +9716,6 @@ export const news: NewsBrief[] = [
       "988333dc",
       "fortra-revokes-cobalt-strike-licenses-after-securi-299dd3",
       "fortra-revokes-cobalt-strike-licenses-after-security-inciden"
-    ]
-  },
-  {
-    "slug": "gvisor-flaws-chain-to-escalate-host-root-af63e918",
-    "title": "gVisor Flaws Chain to Escalate Host Root",
-    "summary": "Researchers found four gVisor vulnerabilities that let malicious containers escape and run code as host root. The flaws operated in default gVisor settings; the latest patch was released last week, but the chain remains exploitable. Administrators should apply the newest update, disable default sandboxing, and monitor host logs for suspicious activity.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-    "publishedAt": "2026-12-09T12:40:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gvisor-flaws-chain-to-escalate-host-root",
-      "article-af63e918",
-      "af63e918",
-      "gvisor-flaws-chain-to-escalate-host-root-16b98f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111337-moderate-cups-security-bug-fix-an-0d3969ab",
-    "title": "RHSA-2026:111337: Moderate: cups security, bug fix, and enhancement update",
-    "summary": "An update for cups is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111337",
-    "publishedAt": "2026-12-09T12:35:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111337-moderate-cups-security-bug-fix-an",
-      "article-0d3969ab",
-      "0d3969ab",
-      "rhsa-2026-111337-moderate-cups-security-bug-fix-an-2eef05",
-      "rhsa-2026-111337-moderate-cups-security-bug-fix-and-enhancem"
-    ]
-  },
-  {
-    "slug": "zscaler-enables-ai-agent-action-tracing-post-incid-3fed14ff",
-    "title": "Zscaler Enables AI Agent Action Tracing Post-Incident",
-    "summary": "Zscaler introduced a feature that lets security teams trace AI agent actions after an incident. The tool aggregates logs, offers a unified activity view, and helps detect data exposure or policy violations during automated workflows. Teams should integrate the feature into monitoring pipelines, enforce strict access controls, and review AI agent permissions regularly.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/",
-    "publishedAt": "2026-12-09T12:35:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zscaler-enables-ai-agent-action-tracing-post-incid",
-      "article-3fed14ff",
-      "3fed14ff",
-      "zscaler-enables-ai-agent-action-tracing-post-incid-18493f",
-      "zscaler-enables-ai-agent-action-tracing-post-incident"
-    ]
-  },
-  {
-    "slug": "red-hat-kernel-update-fixes-important-security-fla-92bf0857",
-    "title": "Red Hat Kernel Update Fixes Important Security Flaws",
-    "summary": "Red Hat issued a kernel update for RHEL 9, addressing security issues rated as Important. The advisory cites multiple CVE references with high CVSS scores, though specific identifiers are not enumerated in the description and mitigate potential exploitation. Install the kernel update immediately to close the vulnerabilities and preserve system stability.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111239",
-    "publishedAt": "2026-12-09T12:28:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-kernel-update-fixes-important-security-fla",
-      "article-92bf0857",
-      "92bf0857",
-      "red-hat-kernel-update-fixes-important-security-fla-2eef01",
-      "red-hat-kernel-update-fixes-important-security-flaws"
     ]
   }
 ];
