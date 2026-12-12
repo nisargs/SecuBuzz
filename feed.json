@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:113827",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113827",
+    "title": "RHSA-2026:113827: Important: kernel security, bug fix, and enhancement update",
+    "headline": "RHSA-2026:113827: Important: kernel security, bug fix, and enhancement update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-12T02:40:21.000Z",
+    "ingestedAt": "2026-12-12T03:43:39.447Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "cves": [],
+    "additionalSources": [],
+    "isFallback": true
+  },
+  {
     "id": "https://socket.dev/blog/zotero-mcp-compromise",
     "sourceUrl": "https://socket.dev/blog/zotero-mcp-compromise",
     "title": "Zotero MCP Server Compromise Distributes Non-Functional Malware",
@@ -8304,29 +8321,5 @@
     "isFutureSkew": false,
     "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
     "additionalSources": []
-  },
-  {
-    "id": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-    "headline": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?",
-    "category": "VULNERABILITY",
-    "severity": "HIGH",
-    "source": "CISA",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "ingestedAt": "2026-12-09T22:43:41.469Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [
-      "CVE-2026-23871",
-      "CVE-2026-52910",
-      "CVE-2026-131530",
-      "CVE-2026-142748",
-      "CVE-2026-144435",
-      "CVE-2026-145717"
-    ],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

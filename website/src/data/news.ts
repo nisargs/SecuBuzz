@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-113827-important-kernel-security-bug-fix-d33ec6da",
+    "title": "RHSA-2026:113827: Important: kernel security, bug fix, and enhancement update",
+    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113827",
+    "publishedAt": "2026-12-12T02:40:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113827-important-kernel-security-bug-fix",
+      "article-d33ec6da",
+      "d33ec6da",
+      "rhsa-2026-113827-important-kernel-security-bug-fix-2ef000",
+      "rhsa-2026-113827-important-kernel-security-bug-fix-and-enhan"
+    ]
+  },
+  {
     "slug": "zotero-mcp-server-compromise-distributes-non-funct-42850be6",
     "title": "Zotero MCP Server Compromise Distributes Non-Functional Malware",
     "summary": "A compromised Zotero MCP server release on PyPI distributed Windows and macOS malware payloads, targeting users who install the package. Dynamic analysis shows the payloads failed to execute due to missing dependencies and incorrect execution paths, preventing the intended malicious activity. Security teams should avoid installing from the compromised PyPI source, verify package integrity, and monitor for anomalous process activity.",
@@ -9687,32 +9706,6 @@ export const news: NewsBrief[] = [
       "a685f744",
       "ai-advances-enable-automated-cryptanalysis-of-encr-305a25",
       "ai-advances-enable-automated-cryptanalysis-of-encryption-alg"
-    ]
-  },
-  {
-    "slug": "cisa-adds-six-known-exploited-vulnerabilities-to-c-54e3ca13",
-    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-23871, CVE-2026-52910, CVE-2026-131530.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-09T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-23871",
-      "CVE-2026-52910",
-      "CVE-2026-131530",
-      "CVE-2026-142748",
-      "CVE-2026-144435",
-      "CVE-2026-145717"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-six-known-exploited-vulnerabilities-to-c",
-      "article-54e3ca13",
-      "54e3ca13",
-      "cisa-adds-six-known-exploited-vulnerabilities-to-c-6b42fa",
-      "cisa-adds-six-known-exploited-vulnerabilities-to-catalog"
     ]
   }
 ];
