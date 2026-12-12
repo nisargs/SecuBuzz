@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "zotero-mcp-server-compromise-distributes-non-funct-42850be6",
+    "title": "Zotero MCP Server Compromise Distributes Non-Functional Malware",
+    "summary": "A compromised Zotero MCP server release on PyPI distributed Windows and macOS malware payloads, targeting users who install the package. Dynamic analysis shows the payloads failed to execute due to missing dependencies and incorrect execution paths, preventing the intended malicious activity. Security teams should avoid installing from the compromised PyPI source, verify package integrity, and monitor for anomalous process activity.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/zotero-mcp-compromise",
+    "publishedAt": "2026-12-11T22:14:47.608Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zotero-mcp-server-compromise-distributes-non-funct",
+      "article-42850be6",
+      "42850be6",
+      "zotero-mcp-server-compromise-distributes-non-funct-721237",
+      "zotero-mcp-server-compromise-distributes-non-functional-malw"
+    ]
+  },
+  {
     "slug": "cve-2026-150127-resource-exhaustion-via-crafted-qu-97fb37f0",
     "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
     "summary": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.",
@@ -2105,23 +2124,30 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-patches-actively-exploited-iis-rce-flaw-d57bd702",
-    "title": "Microsoft Patches Actively Exploited IIS RCE Flaw",
-    "summary": "Microsoft released an emergency patch for a critical IIS RCE flaw that has been actively exploited in the wild. The flaw, CVE-2026-105519 with CVSS 8.1, arises from improper path equivalence resolution in ASP.NET Forms, enabling unauthenticated attackers to execute arbitrary code. Microsoft issued an out-of-band update; administrators should apply the patch immediately and verify ASP.NET Forms settings to mitigate exploitation.",
+    "slug": "microsoft-issues-patch-for-actively-exploited-iis-9b15db99",
+    "title": "Microsoft Issues Patch for Actively Exploited IIS RCE Vulnerability CVE-2026-105519",
+    "summary": "Microsoft has identified and patched a critical IIS remote code execution flaw, CVE-2026-105519, that has been actively exploited in the wild. The vulnerability stems from improper path equivalence resolution in ASP.NET Forms, enabling unauthenticated attackers to execute arbitrary code on affected servers. Administrators should apply the emergency patch immediately, verify ASP.NET Forms settings, and monitor logs for signs of exploitation.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
     "publishedAt": "2026-12-11T05:03:54.000Z",
     "cves": [
+      "CVE-2026-142748",
       "CVE-2026-105519"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Microsoft Security",
+        "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+      }
+    ],
     "aliases": [
-      "microsoft-patches-actively-exploited-iis-rce-flaw",
-      "article-d57bd702",
-      "d57bd702",
-      "microsoft-patches-actively-exploited-iis-rce-flaw-b274cf"
+      "microsoft-issues-patch-for-actively-exploited-iis",
+      "article-9b15db99",
+      "9b15db99",
+      "microsoft-issues-patch-for-actively-exploited-iis-b274cf",
+      "microsoft-issues-patch-for-actively-exploited-iis-rce-vulner"
     ]
   },
   {
@@ -9687,26 +9713,6 @@ export const news: NewsBrief[] = [
       "f0777d50",
       "microsoft-fixes-windows-update-bug-impacting-sql-s-4b33a4",
       "microsoft-fixes-windows-update-bug-impacting-sql-server"
-    ]
-  },
-  {
-    "slug": "microsoft-patches-nemesiis-iis-rce-vulnerability-f3f2f5f2",
-    "title": "Microsoft Patches NemesIIS IIS RCE Vulnerability",
-    "summary": "Microsoft released a patch for the NemesIIS pre-authentication RCE flaw affecting IIS and classic ASP.NET servers. CVE-2026-142748 permits attackers to execute arbitrary code on internet-facing hosts without credentials, with a CVSS score of 9.8, and has been exploited in the wild.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
-    "publishedAt": "2026-12-09T11:55:49.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-patches-nemesiis-iis-rce-vulnerability",
-      "article-f3f2f5f2",
-      "f3f2f5f2",
-      "microsoft-patches-nemesiis-iis-rce-vulnerability-78d469"
     ]
   }
 ];

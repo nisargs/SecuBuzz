@@ -1,5 +1,293 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-qw8j-4xj7-6f28",
+    "cveID": "GHSA-qw8j-4xj7-6f28",
+    "slug": "ghsa-qw8j-4xj7-6f28",
+    "vendor": "npm",
+    "product": "convex",
+    "name": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 7.7,
+    "severity": "High",
+    "cwe": "CWE-346",
+    "ransomware": false,
+    "description": "Fix: update to convex@1.48.0 or later and restart npx convex dev. In convex 1.41.0 to 1.47.0, the local dashboard that npx convex dev serves in anonymous mode (including agent mode) was vulnerable to DNS rebinding. A malicious website could read the deployment's admin key from the dashboard server, then deploy code to the local deployment and run it on the developer's computer.",
+    "requiredAction": "Upgrade convex to version 1.48.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-p8mc-r577-q897",
+    "cveID": "GHSA-p8mc-r577-q897",
+    "slug": "ghsa-p8mc-r577-q897",
+    "vendor": "npm",
+    "product": "convex",
+    "name": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-522",
+    "ransomware": false,
+    "description": "Fix: update to convex@1.48.0 or later and restart npx convex dev. From convex 1.22.0 to 1.40.0, npx convex dev in anonymous mode (including agent mode) started a local HTTP server that returned the URL and admin key of every anonymous deployment, with Access-Control-Allow-Origin: *.",
+    "requiredAction": "Upgrade convex to version 1.41.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-p8mc-r577-q897"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-gmj2-gq3j-vqmj",
+    "cveID": "GHSA-gmj2-gq3j-vqmj",
+    "slug": "ghsa-gmj2-gq3j-vqmj",
+    "vendor": "Swift",
+    "product": "Sparkle · sparkle-project",
+    "name": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 6.3,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "The CVE-2026-47121 fix walks intermediate path components but deliberately excludes the final one, which is safe for every delta sink that removes the item first except the binary-diff command, where a symlink-following writability check suppresses the defensive removal and bspatch then truncates the target outside the destination tree.",
+    "requiredAction": "Upgrade Sparkle · sparkle-project to version 2.9.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-130175",
+    "cveID": "CVE-2026-130175",
+    "slug": "cve-2026-130175",
+    "vendor": "Composer",
+    "product": "snipe/snipe-it",
+    "name": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 8.5,
+    "severity": "High",
+    "cwe": "CWE-639",
+    "ransomware": false,
+    "description": "An authorization regression introduced in v8.7.0 allows any active user with no company membership (empty company_user pivot) to pass the canonical FMCS instance-authorization gate Company::isCurrentUserHasAccess() for targets belonging to any other company, while identically-permissioned company-scoped users are correctly denied.",
+    "requiredAction": "Upgrade snipe/snipe-it to version 8.8.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130175"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-wpxp-gqx6-4p5w",
+    "cveID": "GHSA-wpxp-gqx6-4p5w",
+    "slug": "ghsa-wpxp-gqx6-4p5w",
+    "vendor": "npm",
+    "product": "convex-helpers",
+    "name": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 5.9,
+    "severity": "Medium",
+    "cwe": "CWE-862",
+    "ransomware": false,
+    "description": "When row-level security (RLS) from convex-helpers/server/rowLevelSecurity was configured with { defaultPolicy: \"deny\" }, the default-deny policy was not applied to db.get(id) calls that omit the table name when the document belongs to a table with no entry in the rules object.",
+    "requiredAction": "Upgrade convex-helpers to version 0.1.132 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-hmvv-g278-4x95",
+    "cveID": "GHSA-hmvv-g278-4x95",
+    "slug": "ghsa-hmvv-g278-4x95",
+    "vendor": "npm",
+    "product": "@convex-dev/auth",
+    "name": "Convex-dev/auth: Account takeover via verification-code brute force",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 9.3,
+    "severity": "Critical",
+    "cwe": "CWE-287",
+    "ransomware": false,
+    "description": "We strongly recommend updating to @convex-dev/auth@0.0.98 or later. @convex-dev/auth from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as another user of the application by performing a brute-force attack.",
+    "requiredAction": "Upgrade @convex-dev/auth to version 0.0.98 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-g8h8-gjm6-rcx9",
+    "cveID": "GHSA-g8h8-gjm6-rcx9",
+    "slug": "ghsa-g8h8-gjm6-rcx9",
+    "vendor": ".NET (NuGet)",
+    "product": "Microsoft.NETCore.App.Runtime.win-arm64",
+    "name": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-416",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components. A vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC support on Windows.",
+    "requiredAction": "Upgrade Microsoft.NETCore.App.Runtime.win-arm64 to version 10.0.16 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-139922",
+    "cveID": "CVE-2026-139922",
+    "slug": "cve-2026-139922",
+    "vendor": ".NET (NuGet)",
+    "product": "microsoft.native.quic.msquic.schannel",
+    "name": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 8.1,
+    "severity": "High",
+    "cwe": "CWE-416",
+    "ransomware": false,
+    "description": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
+    "requiredAction": "Upgrade microsoft.native.quic.msquic.schannel to version 2.6.5 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-cq3q-3qc2-2cpx"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139922"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-118738",
+    "cveID": "CVE-2026-118738",
+    "slug": "cve-2026-118738",
+    "vendor": ".NET (NuGet)",
+    "product": "dotnet-debug",
+    "name": "Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 4.7,
+    "severity": "Medium",
+    "cwe": "CWE-73",
+    "ransomware": false,
+    "description": "Microsoft is releasing this security advisory to provide information about a vulnerability in the .NET diagnostics tools. This advisory also provides guidance on what developers can do to update their applications to remove this vulnerability. An affected diagnostic tool on Windows can make an outbound connection to an attacker-controlled server, which may disclose an NTLMv2 hash.",
+    "requiredAction": "Upgrade dotnet-debug to version 0.0.745403 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jfx5-jp5x-pm67"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118738"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-mf59-3w52-vvfv",
+    "cveID": "GHSA-mf59-3w52-vvfv",
+    "slug": "ghsa-mf59-3w52-vvfv",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+    "dateAdded": "2026-12-12",
+    "dueDate": "",
+    "cvss": 4.3,
+    "severity": "Medium",
+    "cwe": "CWE-22",
+    "ransomware": false,
+    "description": "The Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ value or an absolute path renders a .liquid file outside the templates root into the email body. The template value is controlled by any user who can configure a Flow \"Send Email\" operation.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-j4r8-p2w5-vqg7",
+    "cveID": "GHSA-j4r8-p2w5-vqg7",
+    "slug": "ghsa-j4r8-p2w5-vqg7",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-863",
+    "ransomware": false,
+    "description": "An authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and rows they have no read permission for. The key-resolution read runs without the caller's accountability, so the response reveals which items matched — a boolean oracle that recovers the exact values of hidden fields and the existence of hidden rows.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.2 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-xgcf-vwwf-555c",
+    "cveID": "GHSA-xgcf-vwwf-555c",
+    "slug": "ghsa-xgcf-vwwf-555c",
+    "vendor": "npm",
+    "product": "@wbce-d9/api",
+    "name": "d9: Directus GraphQL Field Duplication Denial of Service",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 6.5,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "A denial of service (DoS) attack by field duplication in GraphQL is a type of attack where an attacker exploits the flexibility of GraphQL to overwhelm a server by requesting the same field multiple times in a single query. This can cause the server to perform redundant computations and consume excessive resources, leading to a denial of service for legitimate users.",
+    "requiredAction": "Upgrade @wbce-d9/api to version 12.9.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-3422-566c-6jgv",
     "cveID": "GHSA-3422-566c-6jgv",
     "slug": "ghsa-3422-566c-6jgv",
@@ -989,330 +1277,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81513"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62981",
-    "cveID": "CVE-2026-62981",
-    "slug": "cve-2026-62981",
-    "vendor": "Pip",
-    "product": "bracex",
-    "name": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "bracex expands a brace pattern such as a{1,2}b into a list of strings (['a1b', 'a2b']). The library provides a limit option (default 1000) that controls expansion, including the documented ability to disable it with limit=0. An empty slot in a group (produced by ,,, a leading ,, or a trailing ,) is added to the output without incrementing the counter.",
-    "requiredAction": "Upgrade bracex to version 2.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62981"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62980",
-    "cveID": "CVE-2026-62980",
-    "slug": "cve-2026-62980",
-    "vendor": "Pip",
-    "product": "bracex",
-    "name": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-400",
-    "ransomware": false,
-    "description": "bracex expands a brace pattern such as a{1,2}b into a list of strings (['a1b', 'a2b']). The library provides a limit option (default 1000) that controls expansion, including the documented ability to disable it with limit=0. The library gathers a run of literal characters by wrapping the partial result in a new generator for each character.",
-    "requiredAction": "Upgrade bracex to version 2.7 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62980"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77402",
-    "cveID": "CVE-2026-77402",
-    "slug": "cve-2026-77402",
-    "vendor": "Composer",
-    "product": "spiral/framework",
-    "name": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 9.8,
-    "severity": "Critical",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "The HTTP session component takes the session id straight from the client-supplied sid cookie. The id validator Session::validID() was inert because it compared the result of preg_match() with !== false: preg_match() returns 1 on match, 0 on no match and false only on an engine error, so the allowlist accepted every string, including one containing path separators and .. segments.",
-    "requiredAction": "Upgrade spiral/framework to version 3.13.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77402"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-81191",
-    "cveID": "CVE-2026-81191",
-    "slug": "cve-2026-81191",
-    "vendor": "Java (Maven)",
-    "product": "io.micronaut.grpc:micronaut-protobuff-json-support",
-    "name": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-770",
-    "ransomware": false,
-    "description": "The JSON-to-gRPC proxy in protobuff-json-support can aggregate an unbounded server-streaming response in memory. A request to an exposed streaming method is collected into a List<Message>, then converted into a second list of JSON strings and one joined JSON array before the HTTP response is returned.",
-    "requiredAction": "Upgrade io.micronaut.grpc:micronaut-protobuff-json-support to version 4.13.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mq5m-fmj8-28hr"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81191"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77624",
-    "cveID": "CVE-2026-77624",
-    "slug": "cve-2026-77624",
-    "vendor": "Go",
-    "product": "kargo · akuity",
-    "name": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 9.3,
-    "severity": "Critical",
-    "cwe": "CWE-269",
-    "ransomware": false,
-    "description": "GHSA-wp4p-hr79-q4g8 fixed a privilege-escalation flaw in Kargo's project-scoped RBAC API by adding a per-request check that verifies a requester already holds every permission they confer. That check lives in Kargo's dedicated Role-management layer.",
-    "requiredAction": "Upgrade kargo · akuity to version 1.9.10 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77624"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77623",
-    "cveID": "CVE-2026-77623",
-    "slug": "cve-2026-77623",
-    "vendor": "Go",
-    "product": "kargo · akuity",
-    "name": "Kargo: Missing Authorization Vulnerability in Generic Resource Creation API Endpoints",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 5.3,
-    "severity": "Medium",
-    "cwe": "CWE-862",
-    "ransomware": false,
-    "description": "Kargo's authorization model includes a promote verb -- a non-standard Kubernetes \"dolphin verb\" -- that controls which Stages a user may promote Freight to.",
-    "requiredAction": "Upgrade kargo · akuity to version 1.9.10 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-f72x-6fm6-94rq"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77623"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62678",
-    "cveID": "CVE-2026-62678",
-    "slug": "cve-2026-62678",
-    "vendor": "npm",
-    "product": "kanban",
-    "name": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-306",
-    "ransomware": false,
-    "description": "The runCommand tRPC endpoint executes arbitrary shell commands with shell: true. The server does not validate the Host header, making it vulnerable to DNS rebinding. Using DNS rebinding, a remote attacker with zero access can reach this endpoint. Requires tricking the user into visiting a URL.",
-    "requiredAction": "Upgrade kanban to version 0.1.66 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62678"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62359",
-    "cveID": "CVE-2026-62359",
-    "slug": "cve-2026-62359",
-    "vendor": "Java (Maven)",
-    "product": "de.tk.opensource:secon-tool",
-    "name": "secon-tool: Sender Impersonation via Certificate Issuer Validation Gap",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6.5,
-    "severity": "Medium",
-    "cwe": "CWE-295",
-    "ransomware": false,
-    "description": "Certificate‑issuer validation gap leading to sender impersonation. A Sender Impersonation flaw enables an enrolled participant (i.e. a legitimate user whose certificate is stored in the recipient’s directory) to forge a SECON message that the receiver authenticates as coming from any other participant.",
-    "requiredAction": "Upgrade de.tk.opensource:secon-tool to version 1.2.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qfq7-8jgh-2272"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62359"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-62358",
-    "cveID": "CVE-2026-62358",
-    "slug": "cve-2026-62358",
-    "vendor": "Java (Maven)",
-    "product": "de.tk.opensource:secon-tool",
-    "name": "secon-tool: Signature Verification Bypass via Unsigned CMS Message",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.5,
-    "severity": "High",
-    "cwe": "CWE-347",
-    "ransomware": false,
-    "description": "A signature‑verification bypass accepts unsigned CMS messages as genuine. Who is impacted? – Any client that uses secon‑tool ≤ v1.2.1 to process inbound messages signed and encrypted using the GKV SECON security interface (Anlage 16) – Deployments that gate submission at the transport layer (enrolled-sender certificate) are less exposed; the library-level defect remains, but the...",
-    "requiredAction": "Upgrade de.tk.opensource:secon-tool to version 1.2.2 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2c7x-4vwq-c58v"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62358"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77562",
-    "cveID": "CVE-2026-77562",
-    "slug": "cve-2026-77562",
-    "vendor": "Go",
-    "product": "devguard · l3montree-dev",
-    "name": "DevGuard: Cross-tenant write to vulnerability events: missing object-level authorization on dependency-vuln event creation",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6,
-    "severity": "Medium",
-    "cwe": "CWE-285",
-    "ransomware": false,
-    "description": "The endpoint that creates vulnerability events (status changes and comments) does not verify that the targeted vulnerability belongs to the asset in the request path, and the route is missing the object-level role check that all comparable mutating routes enforce. Root causes: 1. The vulnerability is loaded by primary key only.",
-    "requiredAction": "Upgrade devguard · l3montree-dev to version 1.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-2r59-v6hw-47v8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77562"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63480",
-    "cveID": "CVE-2026-63480",
-    "slug": "cve-2026-63480",
-    "vendor": "Go",
-    "product": "devguard · l3montree-dev",
-    "name": "DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary files on the DevGuard server",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 8.8,
-    "severity": "High",
-    "cwe": "CWE-22",
-    "ransomware": false,
-    "description": "The in-toto supply-chain attestation endpoint accepts a free-form filename field that is stored verbatim and later used to write files to disk without sanitization, enabling any authenticated project member to write attacker-controlled bytes to an arbitrary path writable by the DevGuard process. Endpoint: `",
-    "requiredAction": "Upgrade devguard · l3montree-dev to version 1.8.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-55x7-cxhh-m8j3"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63480"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-77515",
-    "cveID": "CVE-2026-77515",
-    "slug": "cve-2026-77515",
-    "vendor": "Composer",
-    "product": "riari/laravel-forum",
-    "name": "Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 5.4,
-    "severity": "Medium",
-    "cwe": "CWE-79",
-    "ransomware": false,
-    "description": "Summary ------- Content submitted to a moderated category is stored without sanitization and later displayed without escaping in the moderator's Pending Approval review queue. Every other view in the package escapes post content via a Forum::render() helper - these two views don't.",
-    "requiredAction": "Upgrade riari/laravel-forum to version 7.0.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xwh8-95w6-jjqc"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77515"
       }
     ],
     "source": "GITHUB"

@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://socket.dev/blog/zotero-mcp-compromise",
+    "sourceUrl": "https://socket.dev/blog/zotero-mcp-compromise",
+    "title": "Zotero MCP Server Compromise Distributes Non-Functional Malware",
+    "headline": "Zotero MCP Server Compromise Distributes Non-Functional Malware",
+    "summary": "A compromised Zotero MCP server release on PyPI distributed Windows and macOS malware payloads, targeting users who install the package. Dynamic analysis shows the payloads failed to execute due to missing dependencies and incorrect execution paths, preventing the intended malicious activity. Security teams should avoid installing from the compromised PyPI source, verify package integrity, and monitor for anomalous process activity.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Socket.dev",
+    "publishedAt": "2026-12-11T22:14:47.608Z",
+    "ingestedAt": "2026-12-12T00:43:15.197Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://socket.dev/blog/zotero-mcp-compromise",
+    "additionalSources": []
+  },
+  {
     "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
     "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
     "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
@@ -1821,9 +1837,9 @@
   {
     "id": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
     "sourceUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "title": "Microsoft Patches Actively Exploited IIS RCE Flaw",
-    "headline": "Microsoft Patches Actively Exploited IIS RCE Flaw",
-    "summary": "Microsoft released an emergency patch for a critical IIS RCE flaw that has been actively exploited in the wild. The flaw, CVE-2026-105519 with CVSS 8.1, arises from improper path equivalence resolution in ASP.NET Forms, enabling unauthenticated attackers to execute arbitrary code. Microsoft issued an out-of-band update; administrators should apply the patch immediately and verify ASP.NET Forms settings to mitigate exploitation.",
+    "title": "Microsoft Issues Patch for Actively Exploited IIS RCE Vulnerability CVE-2026-105519",
+    "headline": "Microsoft Issues Patch for Actively Exploited IIS RCE Vulnerability CVE-2026-105519",
+    "summary": "Microsoft has identified and patched a critical IIS remote code execution flaw, CVE-2026-105519, that has been actively exploited in the wild. The vulnerability stems from improper path equivalence resolution in ASP.NET Forms, enabling unauthenticated attackers to execute arbitrary code on affected servers. Administrators should apply the emergency patch immediately, verify ASP.NET Forms settings, and monitor logs for signs of exploitation.",
     "category": "CVE",
     "severity": "HIGH",
     "source": "The Hacker News",
@@ -1832,7 +1848,16 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Microsoft Security",
+        "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-105519"
+    ]
   },
   {
     "id": "https://www.helpnetsecurity.com/2026/12/11/hoxhunt-recruitment-phishing-scams-report/",
@@ -8301,22 +8326,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
-    "title": "Microsoft Patches NemesIIS IIS RCE Vulnerability",
-    "headline": "Microsoft Patches NemesIIS IIS RCE Vulnerability",
-    "summary": "Microsoft released a patch for the NemesIIS pre-authentication RCE flaw affecting IIS and classic ASP.NET servers. CVE-2026-142748 permits attackers to execute arbitrary code on internet-facing hosts without credentials, with a CVSS score of 9.8, and has been exploited in the wild.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-09T11:55:49.000Z",
-    "ingestedAt": "2026-12-09T12:43:12.977Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
     "additionalSources": []
   }
 ]

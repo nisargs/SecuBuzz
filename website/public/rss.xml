@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:46:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:44:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zotero MCP Server Compromise Distributes Non-Functional Malware</title>
+      <link>https://secubuzz.com/news/zotero-mcp-server-compromise-distributes-non-funct-42850be6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zotero-mcp-server-compromise-distributes-non-funct-42850be6</guid>
+      <description><![CDATA[A compromised Zotero MCP server release on PyPI distributed Windows and macOS malware payloads, targeting users who install the package. Dynamic analysis shows the payloads failed to execute due to missing dependencies and incorrect execution paths, preventing the intended malicious activity. Security teams should avoid installing from the compromised PyPI source, verify package integrity, and monitor for anomalous process activity.]]></description>
+      <pubDate>Fri, 11 Dec 2026 22:14:47 GMT</pubDate>
+      <source url="https://socket.dev/blog/zotero-mcp-compromise">Socket.dev</source>
+      <category>General</category>
+    </item>
     <item>
       <title>CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic</title>
       <link>https://secubuzz.com/news/cve-2026-150127-resource-exhaustion-via-crafted-qu-97fb37f0</link>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 15:01:11 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/">BleepingComputer</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>Pentagon Networks Breached by Foreign Adversary</title>
-      <link>https://secubuzz.com/news/pentagon-networks-breached-by-foreign-adversary-b7a3d153</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pentagon-networks-breached-by-foreign-adversary-b7a3d153</guid>
-      <description><![CDATA[A foreign adversary breached two US Cyber Command networks, according to sources. Investigators suspect the attackers employed a modified AI tool, though no exploitation details or data exfiltration have been confirmed. Cyber Command has not issued a patch; security teams should monitor for anomalous activity and apply standard network hardening practices.]]></description>
-      <pubDate>Fri, 11 Dec 2026 14:30:18 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks">Malwarebytes Labs</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
