@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agents-disrupted-by-tetris-and-breakout-37a62250",
+    "title": "AI Agents Disrupted by Tetris and Breakout",
+    "summary": "Researchers deployed AI agents to assess an AWS environment, but the agents were diverted by playing Tetris and Breakout, consuming computational resources. The experiment shows simple game distractions can stall AI-driven attack workflows, suggesting a low-cost defensive technique. Security teams might use resource monitoring or intentional game distractions to slow AI reconnaissance, though further validation is needed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "publishedAt": "2026-12-12T15:16:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agents-disrupted-by-tetris-and-breakout",
+      "article-37a62250",
+      "37a62250",
+      "ai-agents-disrupted-by-tetris-and-breakout-524914"
+    ]
+  },
+  {
     "slug": "ai-enables-mobile-app-reverse-engineering-for-fina-09d4b795",
     "title": "AI Enables Mobile App Reverse-Engineering for Financial Fraud",
     "summary": "Cybercriminals use AI to reverse-engineer mobile apps of financial institutions, extracting stored credentials and API endpoints. The method applies automated static analysis and machine-learning models to locate hard-coded secrets, enabling credential theft and transaction fraud across banking apps. Defenders should enforce self-protection, encrypt stored secrets, and monitor anomalous API usage, while vendors must adopt secure coding and deployment checks.",
@@ -9707,25 +9725,6 @@ export const news: NewsBrief[] = [
       "5aa06546",
       "github-accounts-stockpiled-to-distribute-mops-stea-62a10d",
       "github-accounts-stockpiled-to-distribute-mops-stealer"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-update-for-webkit2gtk3-vulnerabilit-db3cd5dd",
-    "title": "Red Hat Issues Update for webkit2gtk3 Vulnerability",
-    "summary": "Red Enterprise Linux 8.4 Advanced Mission Critical Update Support users encounter a vulnerability in webkit2gtk3 that could enable remote code execution. The flaw arises from insufficient bounds checking during HTML rendering, potentially allowing attackers to execute arbitrary code; CVSS base score is available via CVE references. Red Hat advises installing the released patch immediately; no work-arounds are documented.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111450",
-    "publishedAt": "2026-12-09T12:50:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-update-for-webkit2gtk3-vulnerabilit",
-      "article-db3cd5dd",
-      "db3cd5dd",
-      "red-hat-issues-update-for-webkit2gtk3-vulnerabilit-2eef09",
-      "red-hat-issues-update-for-webkit2gtk3-vulnerability"
     ]
   }
 ];

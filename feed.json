@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "title": "AI Agents Disrupted by Tetris and Breakout",
+    "headline": "AI Agents Disrupted by Tetris and Breakout",
+    "summary": "Researchers deployed AI agents to assess an AWS environment, but the agents were diverted by playing Tetris and Breakout, consuming computational resources. The experiment shows simple game distractions can stall AI-driven attack workflows, suggesting a low-cost defensive technique. Security teams might use resource monitoring or intentional game distractions to slow AI reconnaissance, though further validation is needed.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "publishedAt": "2026-12-12T15:16:54.000Z",
+    "ingestedAt": "2026-12-12T15:43:05.404Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
     "title": "AI Enables Mobile App Reverse-Engineering for Financial Fraud",
@@ -8324,22 +8340,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111450",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111450",
-    "title": "Red Hat Issues Update for webkit2gtk3 Vulnerability",
-    "headline": "Red Hat Issues Update for webkit2gtk3 Vulnerability",
-    "summary": "Red Enterprise Linux 8.4 Advanced Mission Critical Update Support users encounter a vulnerability in webkit2gtk3 that could enable remote code execution. The flaw arises from insufficient bounds checking during HTML rendering, potentially allowing attackers to execute arbitrary code; CVSS base score is available via CVE references. Red Hat advises installing the released patch immediately; no work-arounds are documented.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T12:50:26.000Z",
-    "ingestedAt": "2026-12-09T17:43:19.266Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:111450",
     "additionalSources": []
   }
 ]
