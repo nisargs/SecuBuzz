@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "sourceUrl": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "title": "AI Hunting Drives GitHub Bug Bounty Near $1M",
+    "headline": "AI Hunting Drives GitHub Bug Bounty Near $1M",
+    "summary": "GitHub has paid over $967,000 in bug bounty rewards since the start of the year, driven by AI-assisted vulnerability hunting. The platform’s bounty program now approaches the $1 million threshold, reflecting increased efficiency in identifying security flaws. Security teams can leverage GitHub’s AI tools to accelerate vulnerability discovery, but must still validate findings before remediation.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-12T10:06:50.000Z",
+    "ingestedAt": "2026-12-12T11:43:08.821Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
     "sourceUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
@@ -4163,9 +4179,9 @@
   {
     "id": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
-    "title": "HashiCorp Suspends HCP Terraform After Breach",
-    "headline": "HashiCorp Suspends HCP Terraform After Breach",
-    "summary": "Unauthorized access within HCP Terraform prompted HashiCorp to suspend the cloud service following detected malicious build system activity. The intrusion compromised the Terraform SaaS platform used by enterprises for infrastructure-as-code management, triggering incident response containment measures. Customers must await forensic results, rotate potentially exposed credentials, and monitor HashiCorp security bulletins for service restoration updates.",
+    "title": "HashiCorp HCP Terraform Breach Disrupts Service, Exposes Customer Data",
+    "headline": "HashiCorp HCP Terraform Breach Disrupts Service, Exposes Customer Data",
+    "summary": "HashiCorp’s HCP Terraform SaaS platform suffered an unauthorized intrusion that exposed customer data and disrupted service availability. The attack leveraged a privileged access flaw, allowing attackers to tamper with build pipelines and potentially exfiltrate credentials. HashiCorp has suspended the service, issued incident alerts, and is conducting forensic analysis while urging customers to rotate credentials and monitor updates.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "Help Net Security",
@@ -4174,7 +4190,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      }
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/",
@@ -8319,22 +8340,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:111445",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
-    "title": "Pomeroy Launches AI-Driven Incident Response Platform",
-    "headline": "Pomeroy Launches AI-Driven Incident Response Platform",
-    "summary": "Pomeroy Technologies introduced SmartCyber, an AI-native managed security service that embeds agentic AI into enterprise security operations. The platform leverages BanzAI’s adaptive model to autonomously execute approved security tasks, reducing manual intervention and alert fatigue. Organizations can adopt SmartCyber to streamline threat response, but must maintain human oversight for policy compliance.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "publishedAt": "2026-12-09T12:43:36.000Z",
-    "ingestedAt": "2026-12-09T15:03:18.384Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
     "additionalSources": []
   }
 ]

@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-hunting-drives-github-bug-bounty-near-1m-16fdc224",
+    "title": "AI Hunting Drives GitHub Bug Bounty Near $1M",
+    "summary": "GitHub has paid over $967,000 in bug bounty rewards since the start of the year, driven by AI-assisted vulnerability hunting. The platform’s bounty program now approaches the $1 million threshold, reflecting increased efficiency in identifying security flaws. Security teams can leverage GitHub’s AI tools to accelerate vulnerability discovery, but must still validate findings before remediation.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "publishedAt": "2026-12-12T10:06:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-hunting-drives-github-bug-bounty-near-1m",
+      "article-16fdc224",
+      "16fdc224",
+      "ai-hunting-drives-github-bug-bounty-near-1m-7e8327"
+    ]
+  },
+  {
     "slug": "microsoft-details-shadowwraith-windows-backdoor-th-bd48a197",
     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
     "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.",
@@ -4891,21 +4909,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "hashicorp-suspends-hcp-terraform-after-breach-7b90676e",
-    "title": "HashiCorp Suspends HCP Terraform After Breach",
-    "summary": "Unauthorized access within HCP Terraform prompted HashiCorp to suspend the cloud service following detected malicious build system activity. The intrusion compromised the Terraform SaaS platform used by enterprises for infrastructure-as-code management, triggering incident response containment measures. Customers must await forensic results, rotate potentially exposed credentials, and monitor HashiCorp security bulletins for service restoration updates.",
+    "slug": "hashicorp-hcp-terraform-breach-disrupts-service-ex-af99a972",
+    "title": "HashiCorp HCP Terraform Breach Disrupts Service, Exposes Customer Data",
+    "summary": "HashiCorp’s HCP Terraform SaaS platform suffered an unauthorized intrusion that exposed customer data and disrupted service availability. The attack leveraged a privileged access flaw, allowing attackers to tamper with build pipelines and potentially exfiltrate credentials. HashiCorp has suspended the service, issued incident alerts, and is conducting forensic analysis while urging customers to rotate credentials and monitor updates.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Help Net Security",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
     "publishedAt": "2026-12-10T13:32:38.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      }
+    ],
     "aliases": [
-      "hashicorp-suspends-hcp-terraform-after-breach",
-      "article-7b90676e",
-      "7b90676e",
-      "hashicorp-suspends-hcp-terraform-after-breach-61444f"
+      "hashicorp-hcp-terraform-breach-disrupts-service-ex",
+      "article-af99a972",
+      "af99a972",
+      "hashicorp-hcp-terraform-breach-disrupts-service-ex-61444f",
+      "hashicorp-hcp-terraform-breach-disrupts-service-exposes-cust"
     ]
   },
   {
@@ -9702,25 +9726,6 @@ export const news: NewsBrief[] = [
       "ec62869b",
       "red-hat-kernel-update-addresses-important-security-2eef09",
       "red-hat-kernel-update-addresses-important-security-issues"
-    ]
-  },
-  {
-    "slug": "pomeroy-launches-ai-driven-incident-response-platf-05e102c4",
-    "title": "Pomeroy Launches AI-Driven Incident Response Platform",
-    "summary": "Pomeroy Technologies introduced SmartCyber, an AI-native managed security service that embeds agentic AI into enterprise security operations. The platform leverages BanzAI’s adaptive model to autonomously execute approved security tasks, reducing manual intervention and alert fatigue. Organizations can adopt SmartCyber to streamline threat response, but must maintain human oversight for policy compliance.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
-    "publishedAt": "2026-12-09T12:43:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "pomeroy-launches-ai-driven-incident-response-platf",
-      "article-05e102c4",
-      "05e102c4",
-      "pomeroy-launches-ai-driven-incident-response-platf-5ae0c8",
-      "pomeroy-launches-ai-driven-incident-response-platform"
     ]
   }
 ];
