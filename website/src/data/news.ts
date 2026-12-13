@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "china-linked-hackers-target-tibet-with-flood-phish-ef988076",
+    "title": "China-Linked Hackers Target Tibet with Flood Phishing Lures",
+    "summary": "A China-linked threat actor targeted Tibetan organizations with spear-phishing emails referencing the August 2026 Nepal-Tibet floods. The campaign delivers the Sliver credential-stealer and is linked to StormBamboo, tracked by Volexity, overlapping Bronze Highland clusters. Defenders should block phishing URLs, update filters, and monitor endpoints for Sliver activity to prevent credential theft.",
+    "category": "Nation State",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "publishedAt": "2026-12-13T06:14:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "china-linked-hackers-target-tibet-with-flood-phish",
+      "article-ef988076",
+      "ef988076",
+      "china-linked-hackers-target-tibet-with-flood-phish-5b169a",
+      "china-linked-hackers-target-tibet-with-flood-phishing-lures"
+    ]
+  },
+  {
+    "slug": "microsoft-365-desktop-sign-in-loop-outage-resolved-f4a1ba10",
+    "title": "Microsoft 365 Desktop Sign-In Loop Outage Resolved",
+    "summary": "Microsoft reported a December 12, 2026 outage that caused desktop app sign-in errors for some users. The incident, tracked as OP1589375, was resolved after Microsoft confirmed recovery through service monitoring and user checks, though the root cause was not disclosed. Users experiencing sign-in issues should retry login, clear local credentials, and contact support if problems persist.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/",
+    "publishedAt": "2026-12-13T05:41:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-365-desktop-sign-in-loop-outage-resolved",
+      "article-f4a1ba10",
+      "f4a1ba10",
+      "microsoft-365-desktop-sign-in-loop-outage-resolved-229219"
+    ]
+  },
+  {
     "slug": "fenris-breach-exposes-eve-online-player-identities-5df70f12",
     "title": "Fenris Breach Exposes EVE Online Player Identities",
     "summary": "Fenris Creations, the Icelandic developer of EVE Online, disclosed a data breach that lets threat actors map in-game characters to real-world identities. The exposed account data enabled attackers to correlate usernames, emails, and in-game assets, raising risks of phishing and identity theft. Fenris Creations issued a security notice, is investigating, and urges affected players to change passwords and monitor activity.",
@@ -9686,44 +9723,6 @@ export const news: NewsBrief[] = [
       "article-d22e34dd",
       "d22e34dd",
       "red-hat-issues-moderate-cups-update-for-rhel-10-2eef05"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-update-for-gstreamer1-plugins-base-39808019",
-    "title": "Red Hat Issues Update for gstreamer1-plugins-base Vulnerability",
-    "summary": "Red Enterprise Linux 10.0 Extended Update Support users face a vulnerability in gstreamer1-plugins-base that could allow remote code execution. The flaw stems from improper input validation during media processing, potentially enabling attackers to trigger arbitrary code execution; CVSS base score is provided via linked CVE references. Red Hat recommends applying the available update immediately; no work-arounds are published.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111448",
-    "publishedAt": "2026-12-09T12:54:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-update-for-gstreamer1-plugins-base",
-      "article-39808019",
-      "39808019",
-      "red-hat-issues-update-for-gstreamer1-plugins-base-2eef09",
-      "red-hat-issues-update-for-gstreamer1-plugins-base-vulnerabil"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111449-important-webkit2gtk3-security-up-73065049",
-    "title": "RHSA-2026:111449: Important: webkit2gtk3 security update",
-    "summary": "An update for webkit2gtk3 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111449",
-    "publishedAt": "2026-12-09T12:53:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111449-important-webkit2gtk3-security-up",
-      "article-73065049",
-      "73065049",
-      "rhsa-2026-111449-important-webkit2gtk3-security-up-2eef09",
-      "rhsa-2026-111449-important-webkit2gtk3-security-update"
     ]
   }
 ];
