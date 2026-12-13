@@ -2246,6 +2246,27 @@
     ]
   },
   {
+    "id": "https://isc.sans.edu/diary/rss/33606",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33606",
+    "title": "ISC Stormcast Podcast Released on December 10, 2026",
+    "headline": "ISC Stormcast Podcast Released on December 10, 2026",
+    "summary": "The SANS Internet Storm Center released the ISC Stormcast podcast on December 10, 2026, providing daily threat intelligence updates. The episode covers current cyber threat trends and incidents, offering analysts actionable insights into emerging risks. Listeners can download or stream the episode from the ISC website, licensed under Creative Commons Attribution-Noncommercial 3.0 United States License.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "publishedAt": "2026-12-11T02:00:03.000Z",
+    "ingestedAt": "2026-12-13T08:43:07.417Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://isc.sans.edu/diary/rss/33606",
+    "additionalSources": [
+      {
+        "source": "SANS Internet Storm Center",
+        "sourceUrl": "https://isc.sans.edu/diary/rss/33598"
+      }
+    ]
+  },
+  {
     "id": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
     "sourceUrl": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
     "title": "Microsoft Issues Patch for Exploited IIS RCE CVE-2026-105519",
@@ -8324,21 +8345,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111340",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111340",
-    "title": "Red Hat Issues Moderate Cups Update for RHEL 10",
-    "headline": "Red Hat Issues Moderate Cups Update for RHEL 10",
-    "summary": "Red Hat released a cups update for Red Enterprise Linux 10 addressing multiple security bugs. The update contains fixes for several CVE-linked vulnerabilities, each rated moderate by CVSS, but no active exploitation is reported. Security teams should apply the patch immediately to mitigate potential local privilege escalation or denial of service risks and update system packages accordingly.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T12:57:35.000Z",
-    "ingestedAt": "2026-12-09T15:43:22.997Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:111340",
-    "additionalSources": []
   }
 ]

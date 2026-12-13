@@ -2598,6 +2598,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "isc-stormcast-podcast-released-on-december-10-2026-b7ae059e",
+    "title": "ISC Stormcast Podcast Released on December 10, 2026",
+    "summary": "The SANS Internet Storm Center released the ISC Stormcast podcast on December 10, 2026, providing daily threat intelligence updates. The episode covers current cyber threat trends and incidents, offering analysts actionable insights into emerging risks. Listeners can download or stream the episode from the ISC website, licensed under Creative Commons Attribution-Noncommercial 3.0 United States License.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33606",
+    "publishedAt": "2026-12-11T02:00:03.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "SANS Internet Storm Center",
+        "sourceUrl": "https://isc.sans.edu/diary/rss/33598"
+      }
+    ],
+    "aliases": [
+      "isc-stormcast-podcast-released-on-december-10-2026",
+      "article-b7ae059e",
+      "b7ae059e",
+      "isc-stormcast-podcast-released-on-december-10-2026-57dd85"
+    ]
+  },
+  {
     "slug": "microsoft-issues-patch-for-exploited-iis-rce-cve-2-d4528bca",
     "title": "Microsoft Issues Patch for Exploited IIS RCE CVE-2026-105519",
     "summary": "Microsoft IIS is affected by CVE-2026-105519, a remote code execution flaw disclosed out-of-band. The vulnerability allows unauthenticated attackers to execute arbitrary code, has been actively exploited in the wild, and carries a critical severity rating. Microsoft has released an out-of-band patch; organizations must apply it immediately to mitigate the exploitation risk.",
@@ -9705,24 +9728,6 @@ export const news: NewsBrief[] = [
       "eb31c758",
       "chinese-open-weight-ai-model-matches-anthropic-s-m-171428",
       "chinese-open-weight-ai-model-matches-anthropic-s-mythos-at-h"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-moderate-cups-update-for-rhel-10-d22e34dd",
-    "title": "Red Hat Issues Moderate Cups Update for RHEL 10",
-    "summary": "Red Hat released a cups update for Red Enterprise Linux 10 addressing multiple security bugs. The update contains fixes for several CVE-linked vulnerabilities, each rated moderate by CVSS, but no active exploitation is reported. Security teams should apply the patch immediately to mitigate potential local privilege escalation or denial of service risks and update system packages accordingly.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111340",
-    "publishedAt": "2026-12-09T12:57:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-moderate-cups-update-for-rhel-10",
-      "article-d22e34dd",
-      "d22e34dd",
-      "red-hat-issues-moderate-cups-update-for-rhel-10-2eef05"
     ]
   }
 ];
