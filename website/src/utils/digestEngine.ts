@@ -671,10 +671,10 @@ export function formatDigestMarkdown(digest: WeeklyDigestData): string {
       const deadlineItem3 = item3.isOverdue
         ? `against the ${item3.dueDate} federal compliance deadline (now overdue)`
         : `before the ${item3.dueDate} deadline`;
+      const vulnPhrase = /^(?:a|an|the)\b/i.test(item3.vulnType) || /s$/i.test(item3.vulnType)
+        ? item3.vulnType
+        : `${/^[aeiou]/i.test(item3.vulnType) ? 'an' : 'a'} ${item3.vulnType}`;
       lines.push(
-        const vulnPhrase = /^(?:a|an|the)\b/i.test(item3.vulnType) || /s$/i.test(item3.vulnType)
-          ? item3.vulnType
-          : `${/^[aeiou]/i.test(item3.vulnType) ? 'an' : 'a'} ${item3.vulnType}`;
         `Admins managing enterprise infrastructure also need to prioritize [${item3.cve}](https://secubuzz.com/advisories/${item3.slug}) affecting **${item3.vendorProduct}** ${deadlineItem3} to address ${vulnPhrase}.${othersStr} Make sure to audit your external exposure and patch vulnerable appliances immediately.`
       );
     } else {
