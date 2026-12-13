@@ -774,6 +774,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "large-providers-patch-php2shell-direct-vendors-lag-7dbf9394",
+    "title": "Large Providers Patch PHP2Shell, Direct Vendors Lag",
+    "summary": "Panorays found a few large providers have patched PHP2Shell, while directly contracted vendors lag. The vulnerability exploits unvalidated PHP input and insecure file handling, allowing attackers to execute arbitrary code on affected servers. Apply vendor patches promptly, enforce strict input validation, and monitor logs for anomalies until all hosts update PHP.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
+    "publishedAt": "2026-12-11T18:11:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "large-providers-patch-php2shell-direct-vendors-lag",
+      "article-7dbf9394",
+      "7dbf9394",
+      "large-providers-patch-php2shell-direct-vendors-lag-7d483b"
+    ]
+  },
+  {
     "slug": "usn-9787-1-gcc-vulnerability-3cff0a81",
     "title": "USN-9787-1: GCC vulnerability",
     "summary": "It was discovered that GCC incorrectly handled certain memory operations in libstdc++. An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.",
@@ -9721,25 +9739,6 @@ export const news: NewsBrief[] = [
       "5cff8394",
       "rhsa-2026-111458-important-gstreamer-plugins-base-2eef09",
       "rhsa-2026-111458-important-gstreamer-plugins-base-security-u"
-    ]
-  },
-  {
-    "slug": "scmbanker-hijacks-banking-sessions-to-redirect-tra-dfb1e801",
-    "title": "SCMBANKER Hijacks Banking Sessions to Redirect Transfers",
-    "summary": "The SCMBANKER Windows malware toolkit hijacks active banking sessions to alter transfer destinations without detaching users from the legitimate website. It monitors copied payment details and substitutes them with attacker-controlled account numbers, enabling covert fund diversion during user approval. Security teams should enforce multi-factor authentication, monitor outbound transfer logs, and educate users to verify destination accounts before confirming transactions.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/scmbanker-malware/",
-    "publishedAt": "2026-12-09T13:06:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "scmbanker-hijacks-banking-sessions-to-redirect-tra",
-      "article-dfb1e801",
-      "dfb1e801",
-      "scmbanker-hijacks-banking-sessions-to-redirect-tra-d0cb70",
-      "scmbanker-hijacks-banking-sessions-to-redirect-transfers"
     ]
   }
 ];

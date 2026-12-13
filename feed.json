@@ -666,6 +666,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
+    "sourceUrl": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
+    "title": "Large Providers Patch PHP2Shell, Direct Vendors Lag",
+    "headline": "Large Providers Patch PHP2Shell, Direct Vendors Lag",
+    "summary": "Panorays found a few large providers have patched PHP2Shell, while directly contracted vendors lag. The vulnerability exploits unvalidated PHP input and insecure file handling, allowing attackers to execute arbitrary code on affected servers. Apply vendor patches promptly, enforce strict input validation, and monitor logs for anomalies until all hosts update PHP.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-11T18:11:57.000Z",
+    "ingestedAt": "2026-12-13T19:43:08.371Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
+    "additionalSources": []
+  },
+  {
     "id": "https://ubuntu.com/security/notices/USN-9787-1",
     "sourceUrl": "https://ubuntu.com/security/notices/USN-9787-1",
     "title": "USN-9787-1: GCC vulnerability",
@@ -8341,21 +8357,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://cybersecuritynews.com/scmbanker-malware/",
-    "sourceUrl": "https://cybersecuritynews.com/scmbanker-malware/",
-    "title": "SCMBANKER Hijacks Banking Sessions to Redirect Transfers",
-    "headline": "SCMBANKER Hijacks Banking Sessions to Redirect Transfers",
-    "summary": "The SCMBANKER Windows malware toolkit hijacks active banking sessions to alter transfer destinations without detaching users from the legitimate website. It monitors copied payment details and substitutes them with attacker-controlled account numbers, enabling covert fund diversion during user approval. Security teams should enforce multi-factor authentication, monitor outbound transfer logs, and educate users to verify destination accounts before confirming transactions.",
-    "category": "BREACH",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-09T13:06:04.000Z",
-    "ingestedAt": "2026-12-09T15:43:15.001Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/scmbanker-malware/",
-    "additionalSources": []
   }
 ]
