@@ -816,18 +816,26 @@
   {
     "id": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
     "sourceUrl": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
-    "title": "Wiz Blocks Active NemesIIS CVE-2026-142748 Exploitation",
-    "headline": "Wiz Blocks Active NemesIIS CVE-2026-142748 Exploitation",
-    "summary": "The NemesIIS vulnerability (CVE-2026-142748) allows attackers to execute arbitrary code on Microsoft IIS servers via malformed HTTP requests. Wiz Runtime Sensor detects and blocks exploitation attempts in real time, preventing service disruption while administrators apply patches. Security teams should enable the sensor, monitor alerts, and schedule timely IIS updates to eliminate the vulnerability.",
+    "title": "Microsoft IIS Vulnerability CVE-2026-142748 Exploited; Patch Issued",
+    "headline": "Microsoft IIS Vulnerability CVE-2026-142748 Exploited; Patch Issued",
+    "summary": "Microsoft IIS servers worldwide face a remote code execution flaw, CVE-2026-142748, that lets unauthenticated attackers run arbitrary code via malformed HTTP requests. The flaw can compromise entire web infrastructures, giving attackers full control without authentication. Microsoft released an out-of-band patch and urges admins to apply it immediately; security tools like Wiz Runtime Sensor can block exploitation in real time.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Wiz Research",
     "publishedAt": "2026-12-11T16:13:38.000Z",
     "ingestedAt": "2026-12-11T18:44:02.572Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-142748"
+    ]
   },
   {
     "id": "https://cybersecuritynews.com/phantompulse-rat/",

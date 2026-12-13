@@ -942,24 +942,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "wiz-blocks-active-nemesiis-cve-2026-142748-exploit-1eacc16e",
-    "title": "Wiz Blocks Active NemesIIS CVE-2026-142748 Exploitation",
-    "summary": "The NemesIIS vulnerability (CVE-2026-142748) allows attackers to execute arbitrary code on Microsoft IIS servers via malformed HTTP requests. Wiz Runtime Sensor detects and blocks exploitation attempts in real time, preventing service disruption while administrators apply patches. Security teams should enable the sensor, monitor alerts, and schedule timely IIS updates to eliminate the vulnerability.",
+    "slug": "microsoft-iis-vulnerability-cve-2026-142748-exploi-af2c934b",
+    "title": "Microsoft IIS Vulnerability CVE-2026-142748 Exploited; Patch Issued",
+    "summary": "Microsoft IIS servers worldwide face a remote code execution flaw, CVE-2026-142748, that lets unauthenticated attackers run arbitrary code via malformed HTTP requests. The flaw can compromise entire web infrastructures, giving attackers full control without authentication. Microsoft released an out-of-band patch and urges admins to apply it immediately; security tools like Wiz Runtime Sensor can block exploitation in real time.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "Wiz Research",
     "sourceUrl": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
     "publishedAt": "2026-12-11T16:13:38.000Z",
     "cves": [
       "CVE-2026-142748"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/"
+      }
+    ],
     "aliases": [
-      "wiz-blocks-active-nemesiis-cve-2026-142748-exploit",
-      "article-1eacc16e",
-      "1eacc16e",
-      "wiz-blocks-active-nemesiis-cve-2026-142748-exploit-24e45f",
-      "wiz-blocks-active-nemesiis-cve-2026-142748-exploitation"
+      "microsoft-iis-vulnerability-cve-2026-142748-exploi",
+      "article-af2c934b",
+      "af2c934b",
+      "microsoft-iis-vulnerability-cve-2026-142748-exploi-24e45f",
+      "microsoft-iis-vulnerability-cve-2026-142748-exploited-patch-"
     ]
   },
   {
