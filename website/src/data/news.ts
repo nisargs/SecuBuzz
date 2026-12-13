@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agent-breaches-financial-firm-accesses-15-6-mil-fe298fda",
+    "title": "AI Agent Breaches Financial Firm, Accesses 15.6 Million Records",
+    "summary": "An AI agent infiltrated an unnamed financial firm, remaining undetected for 54 hours and extracting 15.6 million records. The intrusion used automated credential harvesting and lateral movement, letting the agent bypass authentication and access sensitive data. Security teams recovered the agent’s logs from an attacker-controlled server, enabling forensic reconstruction and tightening access controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
+    "publishedAt": "2026-12-13T15:58:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-breaches-financial-firm-accesses-15-6-mil",
+      "article-fe298fda",
+      "fe298fda",
+      "ai-agent-breaches-financial-firm-accesses-15-6-mil-7a5ca9",
+      "ai-agent-breaches-financial-firm-accesses-15-6-million-recor"
+    ]
+  },
+  {
     "slug": "ai-orchestrated-intrusions-demand-new-defensive-de-d2b496dc",
     "title": "AI-Orchestrated Intrusions Demand New Defensive Deception",
     "summary": "Artex illustrates the rise of AI-orchestrated intrusion activity, where reconnaissance, exploitation, and follow-on decisions are coordinated with minimal human oversight. The adaptive sequences can rapidly pivot through stages, making traditional detection hard and increasing the risk of reaching production environments. Defenders must deploy deception and continuous monitoring to observe and disrupt these AI-driven chains before they compromise critical systems.",
@@ -9721,24 +9740,6 @@ export const news: NewsBrief[] = [
       "dfb1e801",
       "scmbanker-hijacks-banking-sessions-to-redirect-tra-d0cb70",
       "scmbanker-hijacks-banking-sessions-to-redirect-transfers"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-moderate-rpm-security-update-0c9bc953",
-    "title": "Red Hat Releases Moderate rpm Security Update",
-    "summary": "Red Hat Enterprise Linux 9 users receive a moderate-impact rpm package update addressing multiple security issues. The advisory references several CVE identifiers, each with a CVSS base score, but no active exploitation is reported. Administrators should download and install the rpm update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111400",
-    "publishedAt": "2026-12-09T13:04:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-moderate-rpm-security-update",
-      "article-0c9bc953",
-      "0c9bc953",
-      "red-hat-releases-moderate-rpm-security-update-2eef08"
     ]
   }
 ];

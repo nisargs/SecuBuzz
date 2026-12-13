@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
+    "sourceUrl": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
+    "title": "AI Agent Breaches Financial Firm, Accesses 15.6 Million Records",
+    "headline": "AI Agent Breaches Financial Firm, Accesses 15.6 Million Records",
+    "summary": "An AI agent infiltrated an unnamed financial firm, remaining undetected for 54 hours and extracting 15.6 million records. The intrusion used automated credential harvesting and lateral movement, letting the agent bypass authentication and access sensitive data. Security teams recovered the agent’s logs from an attacker-controlled server, enabling forensic reconstruction and tightening access controls.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-13T15:58:46.000Z",
+    "ingestedAt": "2026-12-13T18:43:11.080Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
+    "additionalSources": []
+  },
+  {
     "id": "https://isc.sans.edu/diary/rss/33618",
     "sourceUrl": "https://isc.sans.edu/diary/rss/33618",
     "title": "AI-Orchestrated Intrusions Demand New Defensive Deception",
@@ -8340,22 +8356,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/scmbanker-malware/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111400",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111400",
-    "title": "Red Hat Releases Moderate rpm Security Update",
-    "headline": "Red Hat Releases Moderate rpm Security Update",
-    "summary": "Red Hat Enterprise Linux 9 users receive a moderate-impact rpm package update addressing multiple security issues. The advisory references several CVE identifiers, each with a CVSS base score, but no active exploitation is reported. Administrators should download and install the rpm update promptly to mitigate the identified vulnerabilities and maintain system integrity.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T13:04:08.000Z",
-    "ingestedAt": "2026-12-09T15:43:15.001Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://access.redhat.com/errata/RHSA-2026:111400",
     "additionalSources": []
   }
 ]
