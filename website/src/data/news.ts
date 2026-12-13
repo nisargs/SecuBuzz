@@ -3523,6 +3523,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-releases-homeview-27-3-update-d865d281",
+    "title": "Apple Releases HomeView 27.3 Update",
+    "summary": "Apple released HomeView Software 27.3 (24V669) update, which is part of the company's routine security patch cycle. The update is available for download through official channels, and users can install it to keep their HomeView applications current today. No vulnerability or security issue is reported in the release notes now.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261210a/",
+    "publishedAt": "2026-12-10T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-releases-homeview-27-3-update",
+      "article-d865d281",
+      "d865d281",
+      "apple-releases-homeview-27-3-update-288a43"
+    ]
+  },
+  {
     "slug": "ubuntu-libxi-vulnerabilities-cve-2026-93541-42-fix-3cb0512e",
     "title": "Ubuntu libXi Vulnerabilities CVE-2026-93541/42 Fixed",
     "summary": "Ubuntu 16.04 LTS users face two libXi flaws (CVE-2026-93541 and CVE-2026-93542) that mishandle X server replies, enabling remote attackers to crash applications. Both vulnerabilities trigger denial-of-service by causing improper data handling in input device state queries and class information processing. Canonical released USN-9756-2 updates for 18.04, 20.04, 22.04, 24.04, 26.04, and 26.10; administrators should apply the patch.",
@@ -9720,25 +9738,6 @@ export const news: NewsBrief[] = [
       "aa110d34",
       "rhsa-2026-111457-important-libreswan-security-upda-2eef09",
       "rhsa-2026-111457-important-libreswan-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111458-important-gstreamer-plugins-base-5cff8394",
-    "title": "RHSA-2026:111458: Important: gstreamer-plugins-base security update",
-    "summary": "An update for gstreamer-plugins-base is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111458",
-    "publishedAt": "2026-12-09T13:23:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111458-important-gstreamer-plugins-base",
-      "article-5cff8394",
-      "5cff8394",
-      "rhsa-2026-111458-important-gstreamer-plugins-base-2eef09",
-      "rhsa-2026-111458-important-gstreamer-plugins-base-security-u"
     ]
   }
 ];
