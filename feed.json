@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://isc.sans.edu/diary/rss/33618",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33618",
+    "title": "AI-Orchestrated Intrusions Demand New Defensive Deception",
+    "headline": "AI-Orchestrated Intrusions Demand New Defensive Deception",
+    "summary": "Artex illustrates the rise of AI-orchestrated intrusion activity, where reconnaissance, exploitation, and follow-on decisions are coordinated with minimal human oversight. The adaptive sequences can rapidly pivot through stages, making traditional detection hard and increasing the risk of reaching production environments. Defenders must deploy deception and continuous monitoring to observe and disrupt these AI-driven chains before they compromise critical systems.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "publishedAt": "2026-12-13T15:02:32.000Z",
+    "ingestedAt": "2026-12-13T15:43:07.040Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://isc.sans.edu/diary/rss/33618",
+    "additionalSources": []
+  },
+  {
     "id": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
     "sourceUrl": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
     "title": "China-Linked Hackers Target Tibet with Flood Phishing Lures",
@@ -4208,18 +4224,23 @@
   {
     "id": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
     "sourceUrl": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
-    "title": "Cloudflare Ends 1.1.1.1 DNS Service in Belgium",
-    "headline": "Cloudflare Ends 1.1.1.1 DNS Service in Belgium",
-    "summary": "Cloudflare will cease serving its 1.1.1.1 public DNS resolver to Belgium-geolocated IP addresses on January 2, 2027. The discontinuation stems from regulatory compliance requirements and may disrupt website and application loading for dependent users and businesses. Affected organizations should migrate to alternative DNS resolvers or configure fallback mechanisms before the cutoff date to maintain connectivity.",
+    "title": "Cloudflare Withdraws 1.1.1.1 DNS Service from Belgium Amid Court Order",
+    "headline": "Cloudflare Withdraws 1.1.1.1 DNS Service from Belgium Amid Court Order",
+    "summary": "Cloudflare has withdrawn its 1.1.1.1 public DNS resolver from Belgium, ending service for all Belgium-geolocated IP addresses. The move follows a court order and regulatory compliance requirements that mandate blocking DNS queries for copyright-infringing domains. Affected users and businesses must migrate to alternative DNS resolvers or configure fallback mechanisms before the cutoff date to maintain connectivity.",
     "category": "GENERAL",
-    "severity": "LOW",
+    "severity": "MEDIUM",
     "source": "Cyber Security News",
     "publishedAt": "2026-12-10T13:36:29.000Z",
     "ingestedAt": "2026-12-11T01:46:49.950Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+      }
+    ]
   },
   {
     "id": "https://ubuntu.com/security/notices/USN-9776-1",
@@ -8336,22 +8357,5 @@
     "isFutureSkew": false,
     "url": "https://access.redhat.com/errata/RHSA-2026:111400",
     "additionalSources": []
-  },
-  {
-    "id": "https://therecord.media/china-anthropic-mythos-kimi",
-    "sourceUrl": "https://therecord.media/china-anthropic-mythos-kimi",
-    "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-    "headline": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-    "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "publishedAt": "2026-12-09T13:00:00.000Z",
-    "ingestedAt": "2026-12-09T13:43:47.448Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-orchestrated-intrusions-demand-new-defensive-de-d2b496dc",
+    "title": "AI-Orchestrated Intrusions Demand New Defensive Deception",
+    "summary": "Artex illustrates the rise of AI-orchestrated intrusion activity, where reconnaissance, exploitation, and follow-on decisions are coordinated with minimal human oversight. The adaptive sequences can rapidly pivot through stages, making traditional detection hard and increasing the risk of reaching production environments. Defenders must deploy deception and continuous monitoring to observe and disrupt these AI-driven chains before they compromise critical systems.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33618",
+    "publishedAt": "2026-12-13T15:02:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-orchestrated-intrusions-demand-new-defensive-de",
+      "article-d2b496dc",
+      "d2b496dc",
+      "ai-orchestrated-intrusions-demand-new-defensive-de-57dd85",
+      "ai-orchestrated-intrusions-demand-new-defensive-deception"
+    ]
+  },
+  {
     "slug": "china-linked-hackers-target-tibet-with-flood-phish-ef988076",
     "title": "China-Linked Hackers Target Tibet with Flood Phishing Lures",
     "summary": "A China-linked threat actor targeted Tibetan organizations with spear-phishing emails referencing the August 2026 Nepal-Tibet floods. The campaign delivers the Sliver credential-stealer and is linked to StormBamboo, tracked by Volexity, overlapping Bronze Highland clusters. Defenders should block phishing URLs, update filters, and monitor endpoints for Sliver activity to prevent credential theft.",
@@ -4922,21 +4941,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cloudflare-ends-1-1-1-1-dns-service-in-belgium-21e69f2b",
-    "title": "Cloudflare Ends 1.1.1.1 DNS Service in Belgium",
-    "summary": "Cloudflare will cease serving its 1.1.1.1 public DNS resolver to Belgium-geolocated IP addresses on January 2, 2027. The discontinuation stems from regulatory compliance requirements and may disrupt website and application loading for dependent users and businesses. Affected organizations should migrate to alternative DNS resolvers or configure fallback mechanisms before the cutoff date to maintain connectivity.",
+    "slug": "cloudflare-withdraws-1-1-1-1-dns-service-from-belg-2f2f7e62",
+    "title": "Cloudflare Withdraws 1.1.1.1 DNS Service from Belgium Amid Court Order",
+    "summary": "Cloudflare has withdrawn its 1.1.1.1 public DNS resolver from Belgium, ending service for all Belgium-geolocated IP addresses. The move follows a court order and regulatory compliance requirements that mandate blocking DNS queries for copyright-infringing domains. Affected users and businesses must migrate to alternative DNS resolvers or configure fallback mechanisms before the cutoff date to maintain connectivity.",
     "category": "General",
-    "severity": "LOW",
+    "severity": "MEDIUM",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
     "publishedAt": "2026-12-10T13:36:29.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+      }
+    ],
     "aliases": [
-      "cloudflare-ends-1-1-1-1-dns-service-in-belgium",
-      "article-21e69f2b",
-      "21e69f2b",
-      "cloudflare-ends-1-1-1-1-dns-service-in-belgium-1eef17"
+      "cloudflare-withdraws-1-1-1-1-dns-service-from-belg",
+      "article-2f2f7e62",
+      "2f2f7e62",
+      "cloudflare-withdraws-1-1-1-1-dns-service-from-belg-1eef17",
+      "cloudflare-withdraws-1-1-1-1-dns-service-from-belgium-amid-c"
     ]
   },
   {
@@ -9714,25 +9739,6 @@ export const news: NewsBrief[] = [
       "article-0c9bc953",
       "0c9bc953",
       "red-hat-releases-moderate-rpm-security-update-2eef08"
-    ]
-  },
-  {
-    "slug": "chinese-open-weight-ai-model-matches-anthropic-s-m-eb31c758",
-    "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-    "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/china-anthropic-mythos-kimi",
-    "publishedAt": "2026-12-09T13:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-open-weight-ai-model-matches-anthropic-s-m",
-      "article-eb31c758",
-      "eb31c758",
-      "chinese-open-weight-ai-model-matches-anthropic-s-m-171428",
-      "chinese-open-weight-ai-model-matches-anthropic-s-mythos-at-h"
     ]
   }
 ];
