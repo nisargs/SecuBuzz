@@ -158,7 +158,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
                 ) : (
                   <>before the {cveItems[2].dueDate} deadline</>
                 )}{' '}
-                to address {cveItems[2].vulnType}.
+                to address {/^(?:a|an|the)\b/i.test(cveItems[2].vulnType) || /s$/i.test(cveItems[2].vulnType) ? cveItems[2].vulnType : `${/^[aeiou]/i.test(cveItems[2].vulnType) ? 'an' : 'a'} ${cveItems[2].vulnType}`}.
                 {cveItems.length > 3 && (
                   <>
                     {' '}Other newly listed targets under active surveillance include{' '}
@@ -256,7 +256,7 @@ function WeeklyDigestBox({ digest }: WeeklyDigestBoxProps) {
               >
                 {newsItems[1].title}
               </Link>{' '}
-              [{newsItems[1].source}] reported that {newsItems[1].summary}.
+              [{newsItems[1].source}] reported that {newsItems[1].summary.replace(/^(A|An|The)\s+/, (m) => m.toLowerCase())}.
               {newsItems.length >= 3 && (
                 <>
                   {' '}Meanwhile, on the broader threat horizon,{' '}

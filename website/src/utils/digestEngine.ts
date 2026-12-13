@@ -672,7 +672,10 @@ export function formatDigestMarkdown(digest: WeeklyDigestData): string {
         ? `against the ${item3.dueDate} federal compliance deadline (now overdue)`
         : `before the ${item3.dueDate} deadline`;
       lines.push(
-        `Admins managing enterprise infrastructure also need to prioritize [${item3.cve}](https://secubuzz.com/advisories/${item3.slug}) affecting **${item3.vendorProduct}** ${deadlineItem3} to address ${item3.vulnType}.${othersStr} Make sure to audit your external exposure and patch vulnerable appliances immediately.`
+        const vulnPhrase = /^(?:a|an|the)\b/i.test(item3.vulnType) || /s$/i.test(item3.vulnType)
+          ? item3.vulnType
+          : `${/^[aeiou]/i.test(item3.vulnType) ? 'an' : 'a'} ${item3.vulnType}`;
+        `Admins managing enterprise infrastructure also need to prioritize [${item3.cve}](https://secubuzz.com/advisories/${item3.slug}) affecting **${item3.vendorProduct}** ${deadlineItem3} to address ${vulnPhrase}.${othersStr} Make sure to audit your external exposure and patch vulnerable appliances immediately.`
       );
     } else {
       lines.push(`*${narrative.cveAdvice}*`);
@@ -712,11 +715,11 @@ export function formatDigestMarkdown(digest: WeeklyDigestData): string {
     const n3 = newsItems[2];
     if (n3) {
       lines.push(
-        `In enterprise incident and vulnerability disclosures, [${n2.title}](https://secubuzz.com/news/${n2.slug}) [${n2.source}] reported that ${n2.summary}. Meanwhile, on the broader threat horizon, [${n3.title}](https://secubuzz.com/news/${n3.slug}) [${n3.source}] detailed ${n3.summary}.`
+        `In enterprise incident and vulnerability disclosures, [${n2.title}](https://secubuzz.com/news/${n2.slug}) [${n2.source}] reported that ${n2.summary.replace(/^(A|An|The)\s+/, (m) => m.toLowerCase())}. Meanwhile, on the broader threat horizon, [${n3.title}](https://secubuzz.com/news/${n3.slug}) [${n3.source}] detailed ${n3.summary}.`
       );
     } else {
       lines.push(
-        `In enterprise incident disclosures, [${n2.title}](https://secubuzz.com/news/${n2.slug}) [${n2.source}] reported that ${n2.summary}.`
+        `In enterprise incident disclosures, [${n2.title}](https://secubuzz.com/news/${n2.slug}) [${n2.source}] reported that ${n2.summary.replace(/^(A|An|The)\s+/, (m) => m.toLowerCase())}.`
       );
     }
 
