@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:45:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:48:05 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RHSA-2026:114077: Important: Apicurio Registry (container images) release and security update [ 3.2.4 GA ]</title>
+      <link>https://secubuzz.com/news/rhsa-2026-114077-important-apicurio-registry-conta-126a2785</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-114077-important-apicurio-registry-conta-126a2785</guid>
+      <description><![CDATA[An update to the images for Red Hat build of Apicurio Registry is now available from the Red Hat Container Catalog. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Mon, 14 Dec 2026 09:09:00 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:114077">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>AI Agent Uncovers HDMI Keys in 303 Monitor Models</title>
       <link>https://secubuzz.com/news/ai-agent-uncovers-hdmi-keys-in-303-monitor-models-7c761185</link>
@@ -131,6 +140,15 @@
       <description><![CDATA[Microsoft Azure experienced a multi-region outage that made storage resources unavailable and disrupted VMs. The root cause was identified around 17:30 UTC on December 13, 2026, but was not disclosed, causing widespread disruption. Microsoft restored Azure Storage and reported that about 80 % of affected VMs had recovered by 01:31 UTC on December 14, with remaining issues addressed.]]></description>
       <pubDate>Mon, 14 Dec 2026 02:48:43 GMT</pubDate>
       <source url="https://cybersecuritynews.com/microsoft-azure-services-outage/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit</title>
+      <link>https://secubuzz.com/news/uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-ffbbf089</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-ffbbf089</guid>
+      <description><![CDATA[Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://therecord.media/uk-blames-fsb-for-energy-cyberattack">The Record</source>
       <category>General</category>
     </item>
     <item>
@@ -438,24 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 18:30:25 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:109372">Red Hat Security Advisories</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
-      <link>https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3</guid>
-      <description><![CDATA[The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.]]></description>
-      <pubDate>Fri, 11 Dec 2026 18:26:41 GMT</pubDate>
-      <source url="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys">Dark Reading</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113779: Important: kernel-rt security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113779-important-kernel-rt-security-bug-083eda1f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113779-important-kernel-rt-security-bug-083eda1f</guid>
-      <description><![CDATA[An update for kernel-rt is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 11 Dec 2026 18:25:58 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113779">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>

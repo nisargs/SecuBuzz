@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rhsa-2026-114077-important-apicurio-registry-conta-126a2785",
+    "title": "RHSA-2026:114077: Important: Apicurio Registry (container images) release and security update [ 3.2.4 GA ]",
+    "summary": "An update to the images for Red Hat build of Apicurio Registry is now available from the Red Hat Container Catalog. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114077",
+    "publishedAt": "2026-12-14T09:09:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-114077-important-apicurio-registry-conta",
+      "article-126a2785",
+      "126a2785",
+      "rhsa-2026-114077-important-apicurio-registry-conta-2ef057",
+      "rhsa-2026-114077-important-apicurio-registry-container-image"
+    ]
+  },
+  {
     "slug": "ai-agent-uncovers-hdmi-keys-in-303-monitor-models-7c761185",
     "title": "AI Agent Uncovers HDMI Keys in 303 Monitor Models",
     "summary": "An AI agent uncovered private HDMI keys in firmware for 303 monitor models from 31 brands, exposing a decryption vector. The flaw stems from hard-coded keys in the HDMI encryption module, letting attackers decrypt video and capture Netflix in Safari. Manufacturers should remove embedded keys and issue firmware updates; users should avoid unverified firmware and monitor for anomalous video traffic.",
@@ -270,6 +289,25 @@ export const news: NewsBrief[] = [
       "8ed59681",
       "azure-outage-disrupts-vms-and-databases-across-reg-70c5f8",
       "azure-outage-disrupts-vms-and-databases-across-regions"
+    ]
+  },
+  {
+    "slug": "uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-ffbbf089",
+    "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+    "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-blames-russia-s-fsb-for-cyberattack-on-energy-s",
+      "article-ffbbf089",
+      "ffbbf089",
+      "uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-2b2fa2",
+      "uk-blames-russia-s-fsb-for-cyberattack-on-energy-sector-sanc"
     ]
   },
   {
@@ -9694,43 +9732,6 @@ export const news: NewsBrief[] = [
       "article-cefbe719",
       "cefbe719",
       "rhsa-2026-111479-moderate-gawk-security-update-2eef09"
-    ]
-  },
-  {
-    "slug": "researchers-trace-hasanbroker-to-bosnian-individua-416977ad",
-    "title": "Researchers Trace HasanBroker to Bosnian Individual via Telegram",
-    "summary": "Researchers linked HasanBroker, operator of stolen-data forum Breached.st, to a Bosnian individual in Bosnia and Herzegovina via a Telegram handle. The investigation traced the handle to TikTok, Instagram, and other platforms, establishing a private-sector attribution and providing context for the forum's operational footprint. No remediation is required; the findings do not affect system security or vendor patches.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hasanbrokers-hidden-identity/",
-    "publishedAt": "2026-12-09T14:28:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "researchers-trace-hasanbroker-to-bosnian-individua",
-      "article-416977ad",
-      "416977ad",
-      "researchers-trace-hasanbroker-to-bosnian-individua-7abed4",
-      "researchers-trace-hasanbroker-to-bosnian-individual-via-tele"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111482-moderate-gawk-security-update-1499d5dd",
-    "title": "RHSA-2026:111482: Moderate: gawk security update",
-    "summary": "An update for gawk is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111482",
-    "publishedAt": "2026-12-09T14:28:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111482-moderate-gawk-security-update",
-      "article-1499d5dd",
-      "1499d5dd",
-      "rhsa-2026-111482-moderate-gawk-security-update-2eef09"
     ]
   }
 ];
