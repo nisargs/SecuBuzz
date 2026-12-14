@@ -11,6 +11,106 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "rsa-id-plus-sovereign-enables-passwordless-air-gap-36f3a521",
+    "title": "RSA ID Plus Sovereign Enables Passwordless Air-Gapped Authentication",
+    "summary": "RSA ID Plus Sovereign will be generally available in January 2027, enabling organizations to run the full RSA ID Plus platform in private clouds, data centers, or air-gapped networks. The option follows NIST cryptography guidance, offering crypto-agility and local-law governance for passwordless authentication. Security teams should plan integration, validate air-gapped deployment, and verify regulatory compliance before rollout.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
+    "publishedAt": "2026-12-14T14:32:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rsa-id-plus-sovereign-enables-passwordless-air-gap",
+      "article-36f3a521",
+      "36f3a521",
+      "rsa-id-plus-sovereign-enables-passwordless-air-gap-3f689f",
+      "rsa-id-plus-sovereign-enables-passwordless-air-gapped-authen"
+    ]
+  },
+  {
+    "slug": "ssa-disconnects-state-unemployment-systems-to-cont-2ee7e9c5",
+    "title": "SSA Disconnects State Unemployment Systems to Contain Cyberattacks",
+    "summary": "In early 2024, the Social Security Administration severed connections to state unemployment systems to stop ongoing cyberattacks. The action isolated compromised networks exploited by attackers, reducing cross-domain risk and protecting claimant data. SSA will restore secure links after verifying integrity, coordinating with federal teams, and monitoring traffic for full recovery.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+    "publishedAt": "2026-12-14T14:24:00.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+      }
+    ],
+    "aliases": [
+      "ssa-disconnects-state-unemployment-systems-to-cont",
+      "article-2ee7e9c5",
+      "2ee7e9c5",
+      "ssa-disconnects-state-unemployment-systems-to-cont-2b1bfb",
+      "ssa-disconnects-state-unemployment-systems-to-contain-cybera"
+    ]
+  },
+  {
+    "slug": "radnet-reports-rise-in-ai-assisted-intrusion-attem-fb7d5666",
+    "title": "RadNet Reports Rise in AI-Assisted Intrusion Attempts",
+    "summary": "Medical imaging provider RadNet disclosed a surge in AI-assisted intrusion attempts targeting its systems, though no specific breach was confirmed. The incidents highlight the growing use of automated attack tools that scan for and exploit misconfigurations or weak credentials across healthcare networks. RadNet recommends strengthening access controls, monitoring for anomalous login activity, and applying timely patches to mitigate potential exploitation.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+    "publishedAt": "2026-12-14T14:20:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "radnet-reports-rise-in-ai-assisted-intrusion-attem",
+      "article-fb7d5666",
+      "fb7d5666",
+      "radnet-reports-rise-in-ai-assisted-intrusion-attem-7f6e91",
+      "radnet-reports-rise-in-ai-assisted-intrusion-attempts"
+    ]
+  },
+  {
+    "slug": "pre-security-s-forenseek-uses-ai-agents-to-reconst-8a750f89",
+    "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+    "summary": "PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization’s security data, then checks the results. Detecting and containing a breach is only the beginning.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+    "publishedAt": "2026-12-14T14:12:50.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "pre-security-s-forenseek-uses-ai-agents-to-reconst",
+      "article-8a750f89",
+      "8a750f89",
+      "pre-security-s-forenseek-uses-ai-agents-to-reconst-55a088",
+      "pre-security-s-forenseek-uses-ai-agents-to-reconstruct-data-"
+    ]
+  },
+  {
+    "slug": "cloudflare-launches-programmable-flow-protection-g-9289161f",
+    "title": "Cloudflare Launches Programmable Flow Protection GA",
+    "summary": "Cloudflare released Programmable Flow Protection for Magic Transit, allowing users to filter custom UDP traffic with C programs verified by pfp-verifier. Developers can test logic locally, replay PCAPs, and deploy rules for gaming, media, QUIC, and VPN traffic, mitigating packet-level threats. No infrastructure changes are required, but users should review API docs and validate rule performance before production use.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+    "publishedAt": "2026-12-14T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-launches-programmable-flow-protection-g",
+      "article-9289161f",
+      "9289161f",
+      "cloudflare-launches-programmable-flow-protection-g-77c776",
+      "cloudflare-launches-programmable-flow-protection-ga"
+    ]
+  },
+  {
     "slug": "red-hat-advises-fixes-for-openshift-vulnerabilitie-4f7da010",
     "title": "Red Hat Advises Fixes for OpenShift Vulnerabilities",
     "summary": "Red Hat issued advisory AV26-1264 for vulnerabilities affecting OpenShift Virtualization and Data Foundation 4 and 5. The flaws, identified as CVE-2026-123146 and CVE-2026-86329, allow unauthenticated remote code execution in containerized environments, potentially compromising cluster nodes. Administrators should review Red Hat’s security portal and apply the published patches or upgrade to supported OpenShift releases.",
@@ -67,6 +167,24 @@ export const news: NewsBrief[] = [
       "article-c379ab9d",
       "c379ab9d",
       "lot-polish-airlines-data-theft-via-supplier-breach-373ffa"
+    ]
+  },
+  {
+    "slug": "windows-server-2016-end-of-support-approaches-c411766f",
+    "title": "Windows Server 2016 End-of-Support Approaches",
+    "summary": "Microsoft announced that Windows Server 2016 will reach end of support next month, ceasing security updates. Administrators must plan migrations to supported Windows Server versions or alternative platforms to maintain security posture. Microsoft recommends upgrading to Windows Server 2022 or later, applying available patches, and reviewing comprehensive legacy system dependencies.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+    "publishedAt": "2026-12-14T12:53:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "windows-server-2016-end-of-support-approaches",
+      "article-c411766f",
+      "c411766f",
+      "windows-server-2016-end-of-support-approaches-7d3f25"
     ]
   },
   {
@@ -340,21 +458,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "india-mandates-sim-binding-for-messaging-apps-22adc8f1",
-    "title": "India Mandates SIM Binding for Messaging Apps",
-    "summary": "India orders WhatsApp, Telegram, and Signal to bind new and existing accounts to SIM cards effective January 1, 2027. The directive requires automated SIM binding for new accounts and retroactive binding for those existing as of December 31, 2026, ensuring mobile number verification.",
+    "slug": "india-mandates-sim-binding-for-messaging-apps-effe-cc89831c",
+    "title": "India Mandates SIM Binding for Messaging Apps Effective 2027",
+    "summary": "India's Ministry of Communications has mandated that WhatsApp, Telegram, and Signal bind user accounts to SIM cards, effective January 1, 2027. The directive requires SIM verification for new accounts and retroactive binding for existing ones, ensuring mobile number authenticity. App providers must implement the checks and notify users of required steps before the deadline, with non-compliance leading to temporary suspension.",
     "category": "General",
     "severity": "LOW",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
     "publishedAt": "2026-12-14T09:28:23.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/whatsapp-and-telegram-sim-binding/"
+      }
+    ],
     "aliases": [
-      "india-mandates-sim-binding-for-messaging-apps",
-      "article-22adc8f1",
-      "22adc8f1",
-      "india-mandates-sim-binding-for-messaging-apps-233fb8"
+      "india-mandates-sim-binding-for-messaging-apps-effe",
+      "article-cc89831c",
+      "cc89831c",
+      "india-mandates-sim-binding-for-messaging-apps-effe-233fb8",
+      "india-mandates-sim-binding-for-messaging-apps-effective-2027"
     ]
   },
   {
@@ -2499,21 +2623,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cryptomus-rebrands-as-enigmoss-adopts-botnet-model-d56b29f9",
-    "title": "Cryptomus Rebrands as Enigmoss, Adopts Botnet Model",
-    "summary": "The UK sanctioned exchange Cryptomus, which processed billions for Russian banks, has rebranded to Enigmoss and adopted a botnet-like infrastructure. The new architecture lets the platform swap storefronts and brand identities quickly when domains are seized, keeping operations alive. Security teams should monitor domain registrations and certificate logs for Enigmoss to detect and disrupt its evolving front-end infrastructure.",
+    "slug": "cryptomus-rebrands-as-enigmoss-adds-botnet-like-do-daae4cda",
+    "title": "Cryptomus Rebrands as Enigmoss, Adds Botnet-Like Domain-Switching Feature",
+    "summary": "Cryptomus rebranded as Enigmoss and added a botnet-like domain-switching feature that lets merchants auto-redirect payment traffic when domains are seized. The architecture enables rapid storefront swaps, potentially letting the platform evade UK sanctions imposed on Oct. 8, 2026. Security teams should monitor domain registrations, certificate logs, and traffic patterns, block unauthorized redirection, and verify sanctions compliance before adopting Enigmoss.",
     "category": "General",
-    "severity": "LOW",
+    "severity": "MEDIUM",
     "source": "Krebs on Security",
     "sourceUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
     "publishedAt": "2026-12-11T13:07:34.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/sanctioned-cryptomus/"
+      }
+    ],
     "aliases": [
-      "cryptomus-rebrands-as-enigmoss-adopts-botnet-model",
-      "article-d56b29f9",
-      "d56b29f9",
-      "cryptomus-rebrands-as-enigmoss-adopts-botnet-model-72eb64"
+      "cryptomus-rebrands-as-enigmoss-adds-botnet-like-do",
+      "article-daae4cda",
+      "daae4cda",
+      "cryptomus-rebrands-as-enigmoss-adds-botnet-like-do-72eb64",
+      "cryptomus-rebrands-as-enigmoss-adds-botnet-like-domain-switc"
     ]
   },
   {
@@ -9640,114 +9770,6 @@ export const news: NewsBrief[] = [
       "article-008497b5",
       "008497b5",
       "rhsa-2026-111508-important-gegl04-security-update-2eef0c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111499-important-gegl-security-update-71039f9f",
-    "title": "RHSA-2026:111499: Important: gegl security update",
-    "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111499",
-    "publishedAt": "2026-12-09T17:08:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111499-important-gegl-security-update",
-      "article-71039f9f",
-      "71039f9f",
-      "rhsa-2026-111499-important-gegl-security-update-2eef09"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111500-important-gegl-security-update-b3d13bb9",
-    "title": "RHSA-2026:111500: Important: gegl security update",
-    "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111500",
-    "publishedAt": "2026-12-09T17:03:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111500-important-gegl-security-update",
-      "article-b3d13bb9",
-      "b3d13bb9",
-      "rhsa-2026-111500-important-gegl-security-update-2eef0c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111502-important-iperf3-security-update-7120b2a3",
-    "title": "RHSA-2026:111502: Important: iperf3 security update",
-    "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111502",
-    "publishedAt": "2026-12-09T17:02:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111502-important-iperf3-security-update",
-      "article-7120b2a3",
-      "7120b2a3",
-      "rhsa-2026-111502-important-iperf3-security-update-2eef0c"
-    ]
-  },
-  {
-    "slug": "12-years-of-the-github-security-bug-bounty-program-55f5922c",
-    "title": "12 years of the GitHub Security Bug Bounty program",
-    "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-    "publishedAt": "2026-12-09T17:01:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "12-years-of-the-github-security-bug-bounty-program",
-      "article-55f5922c",
-      "55f5922c",
-      "12-years-of-the-github-security-bug-bounty-program-77d24f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111501-important-gegl-security-update-b138ddcf",
-    "title": "RHSA-2026:111501: Important: gegl security update",
-    "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111501",
-    "publishedAt": "2026-12-09T17:01:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111501-important-gegl-security-update",
-      "article-b138ddcf",
-      "b138ddcf",
-      "rhsa-2026-111501-important-gegl-security-update-2eef0c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111507-important-gegl04-security-update-bfef2403",
-    "title": "RHSA-2026:111507: Important: gegl04 security update",
-    "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111507",
-    "publishedAt": "2026-12-09T16:59:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111507-important-gegl04-security-update",
-      "article-bfef2403",
-      "bfef2403",
-      "rhsa-2026-111507-important-gegl04-security-update-2eef0c"
     ]
   }
 ];

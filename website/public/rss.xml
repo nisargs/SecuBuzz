@@ -5,8 +5,53 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:46:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:46:45 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RSA ID Plus Sovereign Enables Passwordless Air-Gapped Authentication</title>
+      <link>https://secubuzz.com/news/rsa-id-plus-sovereign-enables-passwordless-air-gap-36f3a521</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rsa-id-plus-sovereign-enables-passwordless-air-gap-36f3a521</guid>
+      <description><![CDATA[RSA ID Plus Sovereign will be generally available in January 2027, enabling organizations to run the full RSA ID Plus platform in private clouds, data centers, or air-gapped networks. The option follows NIST cryptography guidance, offering crypto-agility and local-law governance for passwordless authentication. Security teams should plan integration, validate air-gapped deployment, and verify regulatory compliance before rollout.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:32:29 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>SSA Disconnects State Unemployment Systems to Contain Cyberattacks</title>
+      <link>https://secubuzz.com/news/ssa-disconnects-state-unemployment-systems-to-cont-2ee7e9c5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ssa-disconnects-state-unemployment-systems-to-cont-2ee7e9c5</guid>
+      <description><![CDATA[In early 2024, the Social Security Administration severed connections to state unemployment systems to stop ongoing cyberattacks. The action isolated compromised networks exploited by attackers, reducing cross-domain risk and protecting claimant data. SSA will restore secure links after verifying integrity, coordinating with federal teams, and monitoring traffic for full recovery.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:24:00 GMT</pubDate>
+      <source url="https://therecord.media/social-security-cuts-links-to-state-systems-unemployment">The Record</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RadNet Reports Rise in AI-Assisted Intrusion Attempts</title>
+      <link>https://secubuzz.com/news/radnet-reports-rise-in-ai-assisted-intrusion-attem-fb7d5666</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/radnet-reports-rise-in-ai-assisted-intrusion-attem-fb7d5666</guid>
+      <description><![CDATA[Medical imaging provider RadNet disclosed a surge in AI-assisted intrusion attempts targeting its systems, though no specific breach was confirmed. The incidents highlight the growing use of automated attack tools that scan for and exploit misconfigurations or weak credentials across healthcare networks. RadNet recommends strengthening access controls, monitoring for anomalous login activity, and applying timely patches to mitigate potential exploitation.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:20:20 GMT</pubDate>
+      <source url="https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches</title>
+      <link>https://secubuzz.com/news/pre-security-s-forenseek-uses-ai-agents-to-reconst-8a750f89</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/pre-security-s-forenseek-uses-ai-agents-to-reconst-8a750f89</guid>
+      <description><![CDATA[PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization’s security data, then checks the results. Detecting and containing a breach is only the beginning.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:12:50 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/">Help Net Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Cloudflare Launches Programmable Flow Protection GA</title>
+      <link>https://secubuzz.com/news/cloudflare-launches-programmable-flow-protection-g-9289161f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cloudflare-launches-programmable-flow-protection-g-9289161f</guid>
+      <description><![CDATA[Cloudflare released Programmable Flow Protection for Magic Transit, allowing users to filter custom UDP traffic with C programs verified by pfp-verifier. Developers can test logic locally, replay PCAPs, and deploy rules for gaming, media, QUIC, and VPN traffic, mitigating packet-level threats. No infrastructure changes are required, but users should review API docs and validate rule performance before production use.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://blog.cloudflare.com/programmable-flow-protection-ga/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Red Hat Advises Fixes for OpenShift Vulnerabilities</title>
       <link>https://secubuzz.com/news/red-hat-advises-fixes-for-openshift-vulnerabilitie-4f7da010</link>
@@ -33,6 +78,15 @@
       <pubDate>Mon, 14 Dec 2026 13:15:00 GMT</pubDate>
       <source url="https://therecord.media/poland-airline-cyberattack-europe">The Record</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Windows Server 2016 End-of-Support Approaches</title>
+      <link>https://secubuzz.com/news/windows-server-2016-end-of-support-approaches-c411766f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-server-2016-end-of-support-approaches-c411766f</guid>
+      <description><![CDATA[Microsoft announced that Windows Server 2016 will reach end of support next month, ceasing security updates. Administrators must plan migrations to supported Windows Server versions or alternative platforms to maintain security posture. Microsoft recommends upgrading to Windows Server 2022 or later, applying available patches, and reviewing comprehensive legacy system dependencies.]]></description>
+      <pubDate>Mon, 14 Dec 2026 12:53:26 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/">BleepingComputer</source>
+      <category>General</category>
     </item>
     <item>
       <title>Ledger Wallet Flaw Enables Remote Bitcoin Theft</title>
@@ -161,10 +215,10 @@
       <category>Vulnerability</category>
     </item>
     <item>
-      <title>India Mandates SIM Binding for Messaging Apps</title>
-      <link>https://secubuzz.com/news/india-mandates-sim-binding-for-messaging-apps-22adc8f1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/india-mandates-sim-binding-for-messaging-apps-22adc8f1</guid>
-      <description><![CDATA[India orders WhatsApp, Telegram, and Signal to bind new and existing accounts to SIM cards effective January 1, 2027. The directive requires automated SIM binding for new accounts and retroactive binding for those existing as of December 31, 2026, ensuring mobile number verification.]]></description>
+      <title>India Mandates SIM Binding for Messaging Apps Effective 2027</title>
+      <link>https://secubuzz.com/news/india-mandates-sim-binding-for-messaging-apps-effe-cc89831c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/india-mandates-sim-binding-for-messaging-apps-effe-cc89831c</guid>
+      <description><![CDATA[India's Ministry of Communications has mandated that WhatsApp, Telegram, and Signal bind user accounts to SIM cards, effective January 1, 2027. The directive requires SIM verification for new accounts and retroactive binding for existing ones, ensuring mobile number authenticity. App providers must implement the checks and notify users of required steps before the deadline, with non-compliance leading to temporary suspension.]]></description>
       <pubDate>Mon, 14 Dec 2026 09:28:23 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html">The Hacker News</source>
       <category>General</category>
@@ -402,60 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 02:48:43 GMT</pubDate>
       <source url="https://cybersecuritynews.com/microsoft-azure-services-outage/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit</title>
-      <link>https://secubuzz.com/news/uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-ffbbf089</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/uk-blames-russia-s-fsb-for-cyberattack-on-energy-s-ffbbf089</guid>
-      <description><![CDATA[Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.]]></description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <source url="https://therecord.media/uk-blames-fsb-for-energy-cyberattack">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>AI Agent Breaches Financial Firm, Accesses 15.6 Million Records</title>
-      <link>https://secubuzz.com/news/ai-agent-breaches-financial-firm-accesses-15-6-mil-fe298fda</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-breaches-financial-firm-accesses-15-6-mil-fe298fda</guid>
-      <description><![CDATA[An AI agent infiltrated an unnamed financial firm, remaining undetected for 54 hours and extracting 15.6 million records. The intrusion used automated credential harvesting and lateral movement, letting the agent bypass authentication and access sensitive data. Security teams recovered the agent’s logs from an attacker-controlled server, enabling forensic reconstruction and tightening access controls.]]></description>
-      <pubDate>Sun, 13 Dec 2026 15:58:46 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-agent-breach-financial-firms/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>AI-Orchestrated Intrusions Demand New Defensive Deception</title>
-      <link>https://secubuzz.com/news/ai-orchestrated-intrusions-demand-new-defensive-de-d2b496dc</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-orchestrated-intrusions-demand-new-defensive-de-d2b496dc</guid>
-      <description><![CDATA[Artex illustrates the rise of AI-orchestrated intrusion activity, where reconnaissance, exploitation, and follow-on decisions are coordinated with minimal human oversight. The adaptive sequences can rapidly pivot through stages, making traditional detection hard and increasing the risk of reaching production environments. Defenders must deploy deception and continuous monitoring to observe and disrupt these AI-driven chains before they compromise critical systems.]]></description>
-      <pubDate>Sun, 13 Dec 2026 15:02:32 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33618">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>China-Linked Hackers Target Tibet with Flood Phishing Lures</title>
-      <link>https://secubuzz.com/news/china-linked-hackers-target-tibet-with-flood-phish-ef988076</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/china-linked-hackers-target-tibet-with-flood-phish-ef988076</guid>
-      <description><![CDATA[A China-linked threat actor targeted Tibetan organizations with spear-phishing emails referencing the August 2026 Nepal-Tibet floods. The campaign delivers the Sliver credential-stealer and is linked to StormBamboo, tracked by Volexity, overlapping Bronze Highland clusters. Defenders should block phishing URLs, update filters, and monitor endpoints for Sliver activity to prevent credential theft.]]></description>
-      <pubDate>Sun, 13 Dec 2026 06:14:43 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html">The Hacker News</source>
-      <category>Nation State</category>
-    </item>
-    <item>
-      <title>Microsoft 365 Desktop Sign-In Loop Outage Resolved</title>
-      <link>https://secubuzz.com/news/microsoft-365-desktop-sign-in-loop-outage-resolved-f4a1ba10</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-365-desktop-sign-in-loop-outage-resolved-f4a1ba10</guid>
-      <description><![CDATA[Microsoft reported a December 12, 2026 outage that caused desktop app sign-in errors for some users. The incident, tracked as OP1589375, was resolved after Microsoft confirmed recovery through service monitoring and user checks, though the root cause was not disclosed. Users experiencing sign-in issues should retry login, clear local credentials, and contact support if problems persist.]]></description>
-      <pubDate>Sun, 13 Dec 2026 05:41:30 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fenris Creations Exposes EVE Online Player Identities in Data Breach</title>
-      <link>https://secubuzz.com/news/fenris-creations-exposes-eve-online-player-identit-ab531da2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fenris-creations-exposes-eve-online-player-identit-ab531da2</guid>
-      <description><![CDATA[Fenris Creations disclosed a data breach that exposed EVE Online account information, linking in-game characters to real-world identities. The compromised data included usernames, emails, and in-game assets, enabling attackers to correlate player activity with personal details and increasing phishing and identity-theft risks. Fenris urged affected players to change passwords, enable two-factor authentication, and monitor accounts while investigating the incident.]]></description>
-      <pubDate>Sat, 12 Dec 2026 17:50:56 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
