@@ -2,6 +2,33 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-150447",
+    "cveID": "CVE-2026-150447",
+    "slug": "cve-2026-150447",
+    "vendor": "npm",
+    "product": "parse-nested-form-data",
+    "name": "parse-nested-form-data vulnerable to denial of service via large array indices",
+    "dateAdded": "2026-12-14",
+    "dueDate": "",
+    "cvss": 7.5,
+    "severity": "High",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "A single form field with a large array index in its name, such as a[100000000], blocks the JavaScript event loop while parseFormData runs. The time grows with the index: about 1.4 s for a[10000000], about 14 s for a[100000000], and minutes for a[4294967294]. The field name is about 15 bytes, and several such fields add up.",
+    "requiredAction": "Upgrade parse-nested-form-data to version 1.1.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150447"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-v5f6-vr9p-5pr6",
     "cveID": "GHSA-v5f6-vr9p-5pr6",
     "slug": "ghsa-v5f6-vr9p-5pr6",
@@ -1019,6 +1046,29 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
+    "cve": "GHSA-rxmq-gmrf-5fpx",
+    "cveID": "GHSA-rxmq-gmrf-5fpx",
+    "slug": "ghsa-rxmq-gmrf-5fpx",
+    "vendor": "npm",
+    "product": "parse-nested-form-data",
+    "name": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "This advisory has been withdrawn because it is a duplicate of GHSA-27g4-8gfp-mm2j. This link is maintained to preserve external references. parse-nested-form-data from 1.0.0 before 1.1.0 contains an inefficient algorithmic complexity vulnerability in parseFormData that allows unauthenticated remote attackers to block the Node.js event loop.",
+    "requiredAction": "Upgrade parse-nested-form-data to version 1.1.0 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-85710",
     "cveID": "CVE-2026-85710",
     "slug": "cve-2026-85710",
@@ -1230,60 +1280,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85276"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85273",
-    "cveID": "CVE-2026-85273",
-    "slug": "cve-2026-85273",
-    "vendor": "npm",
-    "product": "braintrust",
-    "name": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-532",
-    "ransomware": false,
-    "description": "An implementation bug in Braintrust-maintained Claude Agent SDK instrumentation caused API keys passed directly through query({ options: { apiKey } }) to be included in Braintrust span metadata. This was not the result of a supply chain attack or a compromise of the npm package, build, or publishing process.",
-    "requiredAction": "Upgrade braintrust to version 3.23.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85273"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-63631",
-    "cveID": "CVE-2026-63631",
-    "slug": "cve-2026-63631",
-    "vendor": "Go",
-    "product": "hub · kubeflow",
-    "name": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 9.9,
-    "severity": "Critical",
-    "cwe": "CWE-668",
-    "ransomware": false,
-    "description": "The Kubeflow Model Registry core REST server performs no authentication or authorization of its own. It never reads the caller identity; the only Authorization reference anywhere in the server is a CORS allowlist. Tenancy is meant to be enforced by deploying one Model Registry per profile namespace and by the Istio AuthorizationPolicy shipped in options/istio.",
-    "requiredAction": "Upgrade hub · kubeflow to version 0.3.11 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-r7g8-78wq-m666"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63631"
       }
     ],
     "source": "GITHUB"

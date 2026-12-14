@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
+    "title": "Progress ShareFile Storage Zones Controller Vulnerabilities Identified",
+    "headline": "Progress ShareFile Storage Zones Controller Vulnerabilities Identified",
+    "summary": "Progress has disclosed multiple vulnerabilities affecting ShareFile Storage Zones Controller versions up to v5.12.8 and v6.1.x. The flaws could allow unauthorized access or privilege escalation within the controller, though no CVE is listed and exploitation status is unknown. Administrators should review the advisory links and apply the November 2026 patch to mitigate the risks.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "publishedAt": "2026-12-14T18:21:14.000Z",
+    "ingestedAt": "2026-12-14T18:43:11.469Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
+    "additionalSources": []
+  },
+  {
+    "id": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+    "title": "CVE-2026-150272 Exposes Unauthenticated Chef Local Mode Server",
+    "headline": "CVE-2026-150272 Exposes Unauthenticated Chef Local Mode Server",
+    "summary": "CVE-2026-150272 shows that the AWS-ApplyChefRecipes document can start a Chef local mode server without authentication during a run. The unauthenticated server allows a local user on Linux or Windows instances to execute code as root, affecting Chef Client 11 and 12 pre-2026-11-03. Apply the latest Chef Client updates and review Systems Manager document settings to block unauthorized code execution.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "publishedAt": "2026-12-14T17:54:16.000Z",
+    "ingestedAt": "2026-12-14T18:43:11.469Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/",
+    "additionalSources": []
+  },
+  {
     "id": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
     "sourceUrl": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
     "title": "Cloudflare Updates Privacy Policy and Subscription Agreements",
@@ -13,6 +45,38 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://therecord.media/akira-ransomware-takedown",
+    "sourceUrl": "https://therecord.media/akira-ransomware-takedown",
+    "title": "Law Enforcement Disrupts Akira Ransomware Gang",
+    "headline": "Law Enforcement Disrupts Akira Ransomware Gang",
+    "summary": "International law enforcement operation disrupted Akira ransomware gang, a prominent cybercrime group active since 2023. The gang had leveraged compromised infrastructure and data exfiltration tactics, but the coordinated operation severed their command and control servers, halting extortion campaigns. Authorities seized servers and assets; law enforcement recommends monitoring for residual infrastructure and updating incident response playbooks.",
+    "category": "RANSOMWARE",
+    "severity": "HIGH",
+    "source": "The Record",
+    "publishedAt": "2026-12-14T17:09:00.000Z",
+    "ingestedAt": "2026-12-14T18:43:14.040Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://therecord.media/akira-ransomware-takedown",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/ai-cyberattack-warning/",
+    "sourceUrl": "https://cybersecuritynews.com/ai-cyberattack-warning/",
+    "title": "Hackers Use AI Tools to Steal Data Rapidly",
+    "headline": "Hackers Use AI Tools to Steal Data Rapidly",
+    "summary": "Hackers employed AI-powered security testing tools to exfiltrate large data volumes and rotate infrastructure within days, per a JPCERT/CC report. The attacks used automated reconnaissance and credential-guessing, shutting servers after two to three days, limiting forensic visibility. Teams should monitor anomalous outbound traffic, enforce strict access controls, and deploy AI-based detection to counter rapid infrastructure rotation.",
+    "category": "BREACH",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-14T17:07:11.000Z",
+    "ingestedAt": "2026-12-14T18:43:14.040Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/ai-cyberattack-warning/",
     "additionalSources": []
   },
   {
@@ -101,6 +165,22 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
+  },
+  {
+    "id": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+    "title": "Shai-Hulud Worm Variant Targets AI Coding Agent Configs",
+    "headline": "Shai-Hulud Worm Variant Targets AI Coding Agent Configs",
+    "summary": "A new Shai-Hulud variant has infected over 400 repositories across 50 GitHub accounts by targeting AI coding agent configuration files. The worm exploits misconfigured agent settings, enabling unauthorized code injection and persistence within development pipelines; no CVE is cited. Affected users should audit configuration files, apply vendor patches, and enforce strict repository access controls.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Dark Reading",
+    "publishedAt": "2026-12-14T15:33:19.000Z",
+    "ingestedAt": "2026-12-14T18:43:11.468Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+    "additionalSources": []
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
@@ -4322,18 +4402,26 @@
   {
     "id": "https://isc.sans.edu/diary/rss/33600",
     "sourceUrl": "https://isc.sans.edu/diary/rss/33600",
-    "title": "NemesIIS Vulnerability Exploited, Honeypots Detect Steady Scanning",
-    "headline": "NemesIIS Vulnerability Exploited, Honeypots Detect Steady Scanning",
-    "summary": "The NemesIIS vulnerability (CVE-2026-142748) is actively exploited, prompting SANS to raise its Infocon to yellow as honeypots record widespread scanning. About 400 scanning sources per hour trigger thousands of compromise reports, showing attackers use fresh infrastructure and long-compromised routers. Security teams should monitor for CVE-2026-142748 activity, apply vendor patches, and harden IIS configurations to block exploitation.",
+    "title": "AI Hackers Exploit Critical IIS Flaw to Breach US Agencies",
+    "headline": "AI Hackers Exploit Critical IIS Flaw to Breach US Agencies",
+    "summary": "AI-powered attackers exploited the CVE-2026-142748 flaw in Microsoft IIS to breach dozens of U.S. government servers, including NASA and DOE. The vulnerability allows unauthenticated remote code execution, granting attackers full control over affected web servers. Microsoft released a patch; administrators should apply it immediately and verify IIS settings to mitigate the risk.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "SANS Internet Storm Center",
     "publishedAt": "2026-12-10T18:27:32.000Z",
     "ingestedAt": "2026-12-10T18:43:17.141Z",
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://isc.sans.edu/diary/rss/33600",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-142748"
+    ]
   },
   {
     "id": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
@@ -8293,85 +8381,5 @@
     "cves": [],
     "additionalSources": [],
     "isFallback": true
-  },
-  {
-    "id": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_040269071.html",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_040269071.html",
-    "title": "Chrome Beta Updated to 160.0.8195.19",
-    "headline": "Chrome Beta Updated to 160.0.8195.19",
-    "summary": "Google Chrome’s Beta channel received an update to version 160.0.8195.19, affecting Windows, macOS, and Linux platforms. The release includes multiple bug fixes and performance improvements, with detailed changes listed in the Git log. Users are encouraged to report new issues via the bug-tracking system or community forum to aid further refinement.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "publishedAt": "2026-12-09T19:43:35.146Z",
-    "ingestedAt": "2026-12-10T04:43:26.274Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-desktop-update_040269071.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01846784104.html",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01846784104.html",
-    "title": "Chrome Beta 160 Released for iOS",
-    "headline": "Chrome Beta 160 Released for iOS",
-    "summary": "Google released Chrome Beta 160 (160.0.8195.35) for iOS, adding new features and bug fixes. The update contains no disclosed security vulnerabilities and follows standard beta release procedures. Users can install the beta through the App Store once available, and should report any issues via the Chrome Release Team bug channel.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "publishedAt": "2026-12-09T19:43:33.698Z",
-    "ingestedAt": "2026-12-10T04:43:30.099Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-ios-update_01846784104.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_0332227649.html",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_0332227649.html",
-    "title": "Chrome Beta 160 Released for Android",
-    "headline": "Chrome Beta 160 Released for Android",
-    "summary": "Google released Chrome Beta 160 (160.0.8195.35) for Android, now available on Google Play. The update includes new features and web platform improvements, with a partial change list available in the Git log. Users are encouraged to report bugs via the issue tracker and consult the Chromium blog for detailed release notes.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "publishedAt": "2026-12-09T19:43:32.255Z",
-    "ingestedAt": "2026-12-10T09:43:57.175Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://chromereleases.googleblog.com/2026/12/chrome-beta-for-android-update_0332227649.html",
-    "additionalSources": []
-  },
-  {
-    "id": "https://www.huntress.com/blog/cmmc-change-control",
-    "sourceUrl": "https://www.huntress.com/blog/cmmc-change-control",
-    "title": "Pre-Approved CMMC Changes Block Attacks Faster",
-    "headline": "Pre-Approved CMMC Changes Block Attacks Faster",
-    "summary": "Huntress details how the CMMC change control process requires formal approval for any system modifications, ensuring compliance. By pre-approving security-enhancing changes, organizations can reduce attack surface, limit exposure, and prevent exploitation before deployment. Implementing a formal change approval workflow, continuous monitoring, and compliance checks ensures timely mitigation of potential vulnerabilities.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Huntress",
-    "publishedAt": "2026-12-09T19:30:00.000Z",
-    "ingestedAt": "2026-12-10T04:43:30.099Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://www.huntress.com/blog/cmmc-change-control",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252",
-    "title": "Grafana Privilege Escalation via Pending Invitations",
-    "headline": "Grafana Privilege Escalation via Pending Invitations",
-    "summary": "Grafana Enterprise and OSS versions before 12.4.17, 13.0.15, 13.1.12, 13.2.8, 13.3.3, and 12.3.11 contain a privilege-escalation flaw via pending organization invitations during user signup. The flaw lets unauthenticated actors gain elevated rights, exposing dashboards and data, and no public exploit is known. Apply the vendor’s patch or disable pending invitations to mitigate the risk.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "publishedAt": "2026-12-09T19:29:58.000Z",
-    "ingestedAt": "2026-12-09T19:43:12.390Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252",
-    "additionalSources": []
   }
 ]

@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:42:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:47:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Progress ShareFile Storage Zones Controller Vulnerabilities Identified</title>
+      <link>https://secubuzz.com/news/progress-sharefile-storage-zones-controller-vulner-c735d124</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/progress-sharefile-storage-zones-controller-vulner-c735d124</guid>
+      <description><![CDATA[Progress has disclosed multiple vulnerabilities affecting ShareFile Storage Zones Controller versions up to v5.12.8 and v6.1.x. The flaws could allow unauthorized access or privilege escalation within the controller, though no CVE is listed and exploitation status is unknown. Administrators should review the advisory links and apply the November 2026 patch to mitigate the risks.]]></description>
+      <pubDate>Mon, 14 Dec 2026 18:21:14 GMT</pubDate>
+      <source url="https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>CVE-2026-150272 Exposes Unauthenticated Chef Local Mode Server</title>
+      <link>https://secubuzz.com/news/cve-2026-150272-exposes-unauthenticated-chef-local-3ea72f90</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-150272-exposes-unauthenticated-chef-local-3ea72f90</guid>
+      <description><![CDATA[CVE-2026-150272 shows that the AWS-ApplyChefRecipes document can start a Chef local mode server without authentication during a run. The unauthenticated server allows a local user on Linux or Windows instances to execute code as root, affecting Chef Client 11 and 12 pre-2026-11-03. Apply the latest Chef Client updates and review Systems Manager document settings to block unauthorized code execution.]]></description>
+      <pubDate>Mon, 14 Dec 2026 17:54:16 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-215-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Cloudflare Updates Privacy Policy and Subscription Agreements</title>
       <link>https://secubuzz.com/news/cloudflare-updates-privacy-policy-and-subscription-7af8321f</link>
@@ -15,6 +33,24 @@
       <pubDate>Mon, 14 Dec 2026 17:16:25 GMT</pubDate>
       <source url="https://blog.cloudflare.com/terms-and-privacy-policy-update/">Cloudflare Security</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Law Enforcement Disrupts Akira Ransomware Gang</title>
+      <link>https://secubuzz.com/news/law-enforcement-disrupts-akira-ransomware-gang-34f1fe1e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/law-enforcement-disrupts-akira-ransomware-gang-34f1fe1e</guid>
+      <description><![CDATA[International law enforcement operation disrupted Akira ransomware gang, a prominent cybercrime group active since 2023. The gang had leveraged compromised infrastructure and data exfiltration tactics, but the coordinated operation severed their command and control servers, halting extortion campaigns. Authorities seized servers and assets; law enforcement recommends monitoring for residual infrastructure and updating incident response playbooks.]]></description>
+      <pubDate>Mon, 14 Dec 2026 17:09:00 GMT</pubDate>
+      <source url="https://therecord.media/akira-ransomware-takedown">The Record</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Hackers Use AI Tools to Steal Data Rapidly</title>
+      <link>https://secubuzz.com/news/hackers-use-ai-tools-to-steal-data-rapidly-06ace9a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-use-ai-tools-to-steal-data-rapidly-06ace9a7</guid>
+      <description><![CDATA[Hackers employed AI-powered security testing tools to exfiltrate large data volumes and rotate infrastructure within days, per a JPCERT/CC report. The attacks used automated reconnaissance and credential-guessing, shutting servers after two to three days, limiting forensic visibility. Teams should monitor anomalous outbound traffic, enforce strict access controls, and deploy AI-based detection to counter rapid infrastructure rotation.]]></description>
+      <pubDate>Mon, 14 Dec 2026 17:07:11 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ai-cyberattack-warning/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Microsoft 365 flaw enables spoofing of 100+ brands</title>
@@ -59,6 +95,15 @@
       <description><![CDATA[An update for the postgresql:16 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Mon, 14 Dec 2026 15:48:32 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113964">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Shai-Hulud Worm Variant Targets AI Coding Agent Configs</title>
+      <link>https://secubuzz.com/news/shai-hulud-worm-variant-targets-ai-coding-agent-co-369ea6cb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/shai-hulud-worm-variant-targets-ai-coding-agent-co-369ea6cb</guid>
+      <description><![CDATA[A new Shai-Hulud variant has infected over 400 repositories across 50 GitHub accounts by targeting AI coding agent configuration files. The worm exploits misconfigured agent settings, enabling unauthorized code injection and persistence within development pipelines; no CVE is cited. Affected users should audit configuration files, apply vendor patches, and enforce strict repository access controls.]]></description>
+      <pubDate>Mon, 14 Dec 2026 15:33:19 GMT</pubDate>
+      <source url="https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents">Dark Reading</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 10:42:57 GMT</pubDate>
       <source url="https://cybersecuritynews.com/new-iphone-zero-day/">Cyber Security News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>UKAEA Shuts Microsoft Services After Cyber Incident</title>
-      <link>https://secubuzz.com/news/ukaea-shuts-microsoft-services-after-cyber-inciden-47b560d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ukaea-shuts-microsoft-services-after-cyber-inciden-47b560d4</guid>
-      <description><![CDATA[The UK Atomic Energy Authority disabled several Microsoft services following a cyber incident that prompted precautionary measures. The incident details remain undisclosed, but the agency confirmed the shutdown to mitigate potential compromise of its fusion research infrastructure. Security teams should monitor for related alerts and ensure Microsoft services are updated to the latest security patches.]]></description>
-      <pubDate>Mon, 14 Dec 2026 10:05:56 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Etherscan Servers Breached via ASP.NET and IIS CVEs</title>
-      <link>https://secubuzz.com/news/etherscan-servers-breached-via-asp-net-and-iis-cve-f47c5556</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/etherscan-servers-breached-via-asp-net-and-iis-cve-f47c5556</guid>
-      <description><![CDATA[Etherscan revealed that attackers compromised some servers by exploiting recently disclosed Microsoft ASP.NET and IIS vulnerabilities. The flaws, identified as CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed), allow remote code execution and have been actively used in the wild. Etherscan recommends applying vendor patches for ASP.NET and IIS immediately and monitoring for unauthorized activity.]]></description>
-      <pubDate>Mon, 14 Dec 2026 10:03:00 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html">The Hacker News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Certbot 5.11.0 Defaults to P-384 Keys After NSA Alert</title>
-      <link>https://secubuzz.com/news/certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al-1f0763af</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al-1f0763af</guid>
-      <description><![CDATA[Certbot 5.11.0 changes the default key for new ECDSA HTTPS certificates from P-256 to P-384. The update follows an NSA warning that P-256 may be vulnerable to future quantum attacks, but it does not replace existing certificates. Operators should install the new release and, if they reuse keys, manually rotate private keys to P-384 to maintain security.]]></description>
-      <pubDate>Mon, 14 Dec 2026 09:53:36 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/certbot-5-11-0-p-384/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>India Mandates SIM Binding for Messaging Apps Effective 2027</title>
-      <link>https://secubuzz.com/news/india-mandates-sim-binding-for-messaging-apps-effe-cc89831c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/india-mandates-sim-binding-for-messaging-apps-effe-cc89831c</guid>
-      <description><![CDATA[India's Ministry of Communications has mandated that WhatsApp, Telegram, and Signal bind user accounts to SIM cards, effective January 1, 2027. The directive requires SIM verification for new accounts and retroactive binding for existing ones, ensuring mobile number authenticity. App providers must implement the checks and notify users of required steps before the deadline, with non-compliance leading to temporary suspension.]]></description>
-      <pubDate>Mon, 14 Dec 2026 09:28:23 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html">The Hacker News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Russian FSB Hackers Target UK Energy Infrastructure in First State-Backed Cyberattack</title>
-      <link>https://secubuzz.com/news/russian-fsb-hackers-target-uk-energy-infrastructur-6892252a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/russian-fsb-hackers-target-uk-energy-infrastructur-6892252a</guid>
-      <description><![CDATA[The UK government says it is “almost certain” that hackers from Russia’s Federal Security Service (FSB) carried out a cyberattack on Britain’s energy sector in June 2026. Prime Minister Andy Burnham named FSB Center 16, a unit of Russia’s domestic intelligence service, as the suspected attacker.]]></description>
-      <pubDate>Mon, 14 Dec 2026 09:27:44 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/russian-fsb-cyberattack/">Cyber Security News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
