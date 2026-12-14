@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://access.redhat.com/errata/RHSA-2026:113932",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113932",
+    "title": "Red Hat Releases Moderate RPM Security Update",
+    "headline": "Red Hat Releases Moderate RPM Security Update",
+    "summary": "Red Hat issued a moderate-severity update for the rpm package manager on RHEL 7 Extended Lifecycle Support. The patch addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, as indicated by the CVSS scores linked in the advisory. Red Hat recommends applying the rpm update immediately to mitigate the risk.",
+    "category": "VULNERABILITY",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "publishedAt": "2026-12-14T03:49:34.000Z",
+    "ingestedAt": "2026-12-14T03:59:09.149Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://access.redhat.com/errata/RHSA-2026:113932",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
     "sourceUrl": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
     "title": "Azure Outage Disrupts VMs and Databases Across Regions",
@@ -8338,22 +8354,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/hackers-email-patients-links/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://ubuntu.com/security/notices/USN-9728-2",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9728-2",
-    "title": "Ubuntu D-Bus Denial-of-Service Vulnerabilities Fixed in USN-9728-2",
-    "headline": "Ubuntu D-Bus Denial-of-Service Vulnerabilities Fixed in USN-9728-2",
-    "summary": "Ubuntu D-Bus contains three denial-of-service flaws identified by CVE-2026-120749, CVE-2026-128886, and CVE-2026-128987, affecting privileged clients, nonce-tcp listeners, and socket transports. Each flaw allows a local or unauthenticated attacker to crash or exhaust dbus-daemon resources, disrupting system services without code execution. Install the USN-9728-2 update immediately to patch all affected components and mitigate denial-of-service risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "publishedAt": "2026-12-09T13:27:12.000Z",
-    "ingestedAt": "2026-12-09T14:43:07.634Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://ubuntu.com/security/notices/USN-9728-2",
     "additionalSources": []
   }
 ]

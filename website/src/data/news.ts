@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-releases-moderate-rpm-security-update-11d7ebbb",
+    "title": "Red Hat Releases Moderate RPM Security Update",
+    "summary": "Red Hat issued a moderate-severity update for the rpm package manager on RHEL 7 Extended Lifecycle Support. The patch addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, as indicated by the CVSS scores linked in the advisory. Red Hat recommends applying the rpm update immediately to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113932",
+    "publishedAt": "2026-12-14T03:49:34.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-rpm-security-update",
+      "article-11d7ebbb",
+      "11d7ebbb",
+      "red-hat-releases-moderate-rpm-security-update-2ef004"
+    ]
+  },
+  {
     "slug": "azure-outage-disrupts-vms-and-databases-across-reg-8ed59681",
     "title": "Azure Outage Disrupts VMs and Databases Across Regions",
     "summary": "Microsoft Azure experienced a multi-region outage that made storage resources unavailable and disrupted VMs. The root cause was identified around 17:30 UTC on December 13, 2026, but was not disclosed, causing widespread disruption. Microsoft restored Azure Storage and reported that about 80 % of affected VMs had recovered by 01:31 UTC on December 14, with remaining issues addressed.",
@@ -9715,29 +9733,6 @@ export const news: NewsBrief[] = [
       "article-0ba17a03",
       "0ba17a03",
       "redwire-sends-stolen-health-data-links-to-patients-59564c"
-    ]
-  },
-  {
-    "slug": "ubuntu-d-bus-denial-of-service-vulnerabilities-fix-783677ee",
-    "title": "Ubuntu D-Bus Denial-of-Service Vulnerabilities Fixed in USN-9728-2",
-    "summary": "Ubuntu D-Bus contains three denial-of-service flaws identified by CVE-2026-120749, CVE-2026-128886, and CVE-2026-128987, affecting privileged clients, nonce-tcp listeners, and socket transports. Each flaw allows a local or unauthenticated attacker to crash or exhaust dbus-daemon resources, disrupting system services without code execution. Install the USN-9728-2 update immediately to patch all affected components and mitigate denial-of-service risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9728-2",
-    "publishedAt": "2026-12-09T13:27:12.000Z",
-    "cves": [
-      "CVE-2026-120749",
-      "CVE-2026-128886",
-      "CVE-2026-128987"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-d-bus-denial-of-service-vulnerabilities-fix",
-      "article-783677ee",
-      "783677ee",
-      "ubuntu-d-bus-denial-of-service-vulnerabilities-fix-7e2610",
-      "ubuntu-d-bus-denial-of-service-vulnerabilities-fixed-in-usn-"
     ]
   }
 ];
