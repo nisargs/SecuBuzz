@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:45:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:44:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UK Releases National Cyber Action Plan</title>
@@ -26,6 +26,15 @@
       <category>Breach</category>
     </item>
     <item>
+      <title>Ubuntu OpenCV CVE-2026-135290,137083 Vulnerabilities</title>
+      <link>https://secubuzz.com/news/ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-93f71419</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-93f71419</guid>
+      <description><![CDATA[Ubuntu 18.04-26.04 LTS has CVE-2026-135290 and CVE-2026-137083 flaws that let attackers supply MJPEG frames, causing infinite loops or out-of-bounds reads. The defects trigger service and expose sensitive data, but no exploitation has been reported and CVSS scores are unknown. Affected Ubuntu releases remain vulnerable until patched, so users should monitor security advisories for updates.]]></description>
+      <pubDate>Mon, 14 Dec 2026 19:18:02 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9799-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</title>
       <link>https://secubuzz.com/news/matching-machine-speed-the-arctic-wolf-agentic-soc-9d1025fa</link>
       <guid isPermaLink="true">https://secubuzz.com/news/matching-machine-speed-the-arctic-wolf-agentic-soc-9d1025fa</guid>
@@ -35,6 +44,24 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>19 Malicious Firefox Add-ons Steal Banco do Brasil Credentials</title>
+      <link>https://secubuzz.com/news/19-malicious-firefox-add-ons-steal-banco-do-brasil-10d4b1a3</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/19-malicious-firefox-add-ons-steal-banco-do-brasil-10d4b1a3</guid>
+      <description><![CDATA[Nineteen malicious Firefox add-ons masquerading as bank support tools target Banco do Brasil corporate customers, harvesting passwords, session cookies, and one-time codes. The add-ons exploit user trust and lack of extension vetting, enabling credential theft without requiring additional user interaction beyond normal browsing. Security teams should revoke affected add-ons, enforce strict extension whitelisting, and educate users on verifying add-on authenticity.]]></description>
+      <pubDate>Mon, 14 Dec 2026 18:54:50 GMT</pubDate>
+      <source url="https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil">Socket.dev</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>AI-Driven Supply Chain Attack Compromises Hundreds of Credentials</title>
+      <link>https://secubuzz.com/news/ai-driven-supply-chain-attack-compromises-hundreds-eaca37a7</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-driven-supply-chain-attack-compromises-hundreds-eaca37a7</guid>
+      <description><![CDATA[Stealer, a credential stealer, was delivered through a trusted diagnostic software updater, compromising hundreds of accounts via an AI-agent framework. The attackers embedded malicious code using agentic naming patterns, harvesting credentials without user interaction, and no additional vulnerabilities were exploited. Microsoft Defender offers detection, containment, and recovery guidance; organizations should update software and monitor for anomalous credential activity.]]></description>
+      <pubDate>Mon, 14 Dec 2026 18:45:07 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">Microsoft Security</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Progress ShareFile Storage Zones Controller Vulnerabilities Identified</title>
       <link>https://secubuzz.com/news/progress-sharefile-storage-zones-controller-vulner-c735d124</link>
       <guid isPermaLink="true">https://secubuzz.com/news/progress-sharefile-storage-zones-controller-vulner-c735d124</guid>
@@ -42,6 +69,15 @@
       <pubDate>Mon, 14 Dec 2026 18:21:14 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265">Canadian Centre for Cyber Security</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>ZeroDay.Cloud Awards $810K for 12 Zero-Days</title>
+      <link>https://secubuzz.com/news/zeroday-cloud-awards-810k-for-12-zero-days-17c2b066</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/zeroday-cloud-awards-810k-for-12-zero-days-17c2b066</guid>
+      <description><![CDATA[Wiz Research hosted the ZeroDay.Cloud 2026 competition at Black Hat Europe, awarding $810,000 across twelve confirmed zero-day exploits. Participants targeted open-source components that support cloud and AI infrastructure, demonstrating the continued prevalence of critical vulnerabilities in widely used platforms. The event highlights the need for robust security practices and proactive vulnerability management in open-source ecosystems.]]></description>
+      <pubDate>Mon, 14 Dec 2026 18:17:37 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results">Wiz Research</source>
+      <category>General</category>
     </item>
     <item>
       <title>Apple Releases iOS and iPadOS 27.3 Update to Patch Security, Privacy, and Stability Issues</title>
@@ -150,6 +186,15 @@
       <pubDate>Mon, 14 Dec 2026 16:36:17 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/">BleepingComputer</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Microsoft Office Visio RCE Vulnerability CVE-2026-130134</title>
+      <link>https://secubuzz.com/news/microsoft-office-visio-rce-vulnerability-cve-2026-0d313265</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-office-visio-rce-vulnerability-cve-2026-0d313265</guid>
+      <description><![CDATA[Microsoft Office Visio contains a remote code execution flaw identified as CVE-2026-130134. The vulnerability allows attackers to execute code via Visio files, though no active exploitation has been reported and the CVSS score has been updated to reflect a lower risk. Microsoft has released a patch correcting the flaw; users should install the update immediately to mitigate potential exploitation.]]></description>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134">Microsoft MSRC</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Greek State IT Targeted, Online Tax Services Shut Down</title>
@@ -411,51 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 13:16:08 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html">The Hacker News</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>LOT Polish Airlines Data Theft via Supplier Breach</title>
-      <link>https://secubuzz.com/news/lot-polish-airlines-data-theft-via-supplier-breach-c379ab9d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/lot-polish-airlines-data-theft-via-supplier-breach-c379ab9d</guid>
-      <description><![CDATA[LOT Polish Airlines confirmed that hackers stole customer data after compromising a third-party supplier. The breach exposed personal information of passengers, potentially enabling identity theft or phishing campaigns against airline customers. The airline urged affected passengers to monitor accounts, change credentials, and report suspicious activity while investigating the supplier’s security controls.]]></description>
-      <pubDate>Mon, 14 Dec 2026 13:15:00 GMT</pubDate>
-      <source url="https://therecord.media/poland-airline-cyberattack-europe">The Record</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Windows Server 2016 End-of-Support Approaches</title>
-      <link>https://secubuzz.com/news/windows-server-2016-end-of-support-approaches-c411766f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/windows-server-2016-end-of-support-approaches-c411766f</guid>
-      <description><![CDATA[Microsoft announced that Windows Server 2016 will reach end of support next month, ceasing security updates. Administrators must plan migrations to supported Windows Server versions or alternative platforms to maintain security posture. Microsoft recommends upgrading to Windows Server 2022 or later, applying available patches, and reviewing comprehensive legacy system dependencies.]]></description>
-      <pubDate>Mon, 14 Dec 2026 12:53:26 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Ledger Wallet Flaw Enables Remote Bitcoin Theft</title>
-      <link>https://secubuzz.com/news/ledger-wallet-flaw-enables-remote-bitcoin-theft-190e41d9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ledger-wallet-flaw-enables-remote-bitcoin-theft-190e41d9</guid>
-      <description><![CDATA[Ledger reports a firmware flaw that could let attackers spend users' bitcoin remotely, affecting owners who haven't moved funds. The flaw permits unauthorized transaction signing without device access, exposing users to potential fund loss; no public exploit yet. Ledger urges users to transfer holdings to a new wallet and apply the latest firmware patch, while teams monitor for unauthorized signatures.]]></description>
-      <pubDate>Mon, 14 Dec 2026 12:28:52 GMT</pubDate>
-      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely">Malwarebytes Labs</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>MedCom Breach Compromises 500,000 Patient Records</title>
-      <link>https://secubuzz.com/news/medcom-breach-compromises-500-000-patient-records-be03a789</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/medcom-breach-compromises-500-000-patient-records-be03a789</guid>
-      <description><![CDATA[Hackers accessed MedCom Solutions’ servers, hosted by a third-party provider, and exfiltrated patient information affecting 500,000 individuals. The breach exposed personal health data, including identifiers and medical histories, but no evidence of financial data theft was reported. MedCom advised affected patients to monitor accounts, change passwords, and report suspicious activity while the company collaborates with authorities to investigate.]]></description>
-      <pubDate>Mon, 14 Dec 2026 12:19:01 GMT</pubDate>
-      <source url="https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Deloitte Alerts Employees to Payroll Data Breach</title>
-      <link>https://secubuzz.com/news/deloitte-alerts-employees-to-payroll-data-breach-8ee535a1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/deloitte-alerts-employees-to-payroll-data-breach-8ee535a1</guid>
-      <description><![CDATA[A threat actor accessed Deloitte’s payroll records in September, exposing employees’ personal and financial data. The breach involved unauthorized retrieval of payroll information, potentially enabling identity theft or financial fraud. Deloitte notified affected employees and advised monitoring accounts, but no technical remediation was required as the incident was data exfiltration.]]></description>
-      <pubDate>Mon, 14 Dec 2026 12:06:52 GMT</pubDate>
-      <source url="https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/">SecurityWeek</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

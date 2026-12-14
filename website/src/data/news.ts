@@ -48,6 +48,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-93f71419",
+    "title": "Ubuntu OpenCV CVE-2026-135290,137083 Vulnerabilities",
+    "summary": "Ubuntu 18.04-26.04 LTS has CVE-2026-135290 and CVE-2026-137083 flaws that let attackers supply MJPEG frames, causing infinite loops or out-of-bounds reads. The defects trigger service and expose sensitive data, but no exploitation has been reported and CVSS scores are unknown. Affected Ubuntu releases remain vulnerable until patched, so users should monitor security advisories for updates.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9799-1",
+    "publishedAt": "2026-12-14T19:18:02.000Z",
+    "cves": [
+      "CVE-2026-135290",
+      "CVE-2026-137083"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti",
+      "article-93f71419",
+      "93f71419",
+      "ubuntu-opencv-cve-2026-135290-137083-vulnerabiliti-7e22de",
+      "ubuntu-opencv-cve-2026-135290-137083-vulnerabilities"
+    ]
+  },
+  {
     "slug": "matching-machine-speed-the-arctic-wolf-agentic-soc-9d1025fa",
     "title": "Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS",
     "summary": "On Tuesday, December 8, 2026, attackers began mass-exploiting NemesIIS (CVE-2026-142748), a critical vulnerability in Microsoft IIS servers running classic ASP.NET. Within hours, servers around the world were being probed, compromised, and stripped of credentials. Our SOC began responding to early detections on December 9, and we’ve continued to monitor, respond to exploitation attempts, and update .",
@@ -69,6 +91,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "19-malicious-firefox-add-ons-steal-banco-do-brasil-10d4b1a3",
+    "title": "19 Malicious Firefox Add-ons Steal Banco do Brasil Credentials",
+    "summary": "Nineteen malicious Firefox add-ons masquerading as bank support tools target Banco do Brasil corporate customers, harvesting passwords, session cookies, and one-time codes. The add-ons exploit user trust and lack of extension vetting, enabling credential theft without requiring additional user interaction beyond normal browsing. Security teams should revoke affected add-ons, enforce strict extension whitelisting, and educate users on verifying add-on authenticity.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+    "publishedAt": "2026-12-14T18:54:50.924Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "19-malicious-firefox-add-ons-steal-banco-do-brasil",
+      "article-10d4b1a3",
+      "10d4b1a3",
+      "19-malicious-firefox-add-ons-steal-banco-do-brasil-5585cb",
+      "19-malicious-firefox-add-ons-steal-banco-do-brasil-credentia"
+    ]
+  },
+  {
+    "slug": "ai-driven-supply-chain-attack-compromises-hundreds-eaca37a7",
+    "title": "AI-Driven Supply Chain Attack Compromises Hundreds of Credentials",
+    "summary": "Stealer, a credential stealer, was delivered through a trusted diagnostic software updater, compromising hundreds of accounts via an AI-agent framework. The attackers embedded malicious code using agentic naming patterns, harvesting credentials without user interaction, and no additional vulnerabilities were exploited. Microsoft Defender offers detection, containment, and recovery guidance; organizations should update software and monitor for anomalous credential activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "publishedAt": "2026-12-14T18:45:07.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-driven-supply-chain-attack-compromises-hundreds",
+      "article-eaca37a7",
+      "eaca37a7",
+      "ai-driven-supply-chain-attack-compromises-hundreds-3954cd",
+      "ai-driven-supply-chain-attack-compromises-hundreds-of-creden"
+    ]
+  },
+  {
     "slug": "progress-sharefile-storage-zones-controller-vulner-c735d124",
     "title": "Progress ShareFile Storage Zones Controller Vulnerabilities Identified",
     "summary": "Progress has disclosed multiple vulnerabilities affecting ShareFile Storage Zones Controller versions up to v5.12.8 and v6.1.x. The flaws could allow unauthorized access or privilege escalation within the controller, though no CVE is listed and exploitation status is unknown. Administrators should review the advisory links and apply the November 2026 patch to mitigate the risks.",
@@ -85,6 +145,24 @@ export const news: NewsBrief[] = [
       "c735d124",
       "progress-sharefile-storage-zones-controller-vulner-1ddd47",
       "progress-sharefile-storage-zones-controller-vulnerabilities-"
+    ]
+  },
+  {
+    "slug": "zeroday-cloud-awards-810k-for-12-zero-days-17c2b066",
+    "title": "ZeroDay.Cloud Awards $810K for 12 Zero-Days",
+    "summary": "Wiz Research hosted the ZeroDay.Cloud 2026 competition at Black Hat Europe, awarding $810,000 across twelve confirmed zero-day exploits. Participants targeted open-source components that support cloud and AI infrastructure, demonstrating the continued prevalence of critical vulnerabilities in widely used platforms. The event highlights the need for robust security practices and proactive vulnerability management in open-source ecosystems.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+    "publishedAt": "2026-12-14T18:17:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "zeroday-cloud-awards-810k-for-12-zero-days",
+      "article-17c2b066",
+      "17c2b066",
+      "zeroday-cloud-awards-810k-for-12-zero-days-4ce544"
     ]
   },
   {
@@ -319,6 +397,27 @@ export const news: NewsBrief[] = [
       "59130591",
       "akira-ransomware-disrupted-in-global-takedown-of-3-520d9b",
       "akira-ransomware-disrupted-in-global-takedown-of-300-servers"
+    ]
+  },
+  {
+    "slug": "microsoft-office-visio-rce-vulnerability-cve-2026-0d313265",
+    "title": "Microsoft Office Visio RCE Vulnerability CVE-2026-130134",
+    "summary": "Microsoft Office Visio contains a remote code execution flaw identified as CVE-2026-130134. The vulnerability allows attackers to execute code via Visio files, though no active exploitation has been reported and the CVSS score has been updated to reflect a lower risk. Microsoft has released a patch correcting the flaw; users should install the update immediately to mitigate potential exploitation.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
+    "publishedAt": "2026-12-14T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-130134"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-office-visio-rce-vulnerability-cve-2026",
+      "article-0d313265",
+      "0d313265",
+      "microsoft-office-visio-rce-vulnerability-cve-2026-1fd097",
+      "microsoft-office-visio-rce-vulnerability-cve-2026-130134"
     ]
   },
   {
@@ -1146,21 +1245,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "mailbird-installers-compromised-with-malware-62854a45",
-    "title": "Mailbird Installers Compromised with Malware",
-    "summary": "Mailbird reported that Windows installers and in-app updates for 4.38.2 were tampered to include malware, potentially granting attackers a foothold on affected systems. The malicious code could allow remote execution and data exfiltration, but Mailbird has not confirmed any exploitation incidents. Users should verify installer integrity, avoid downloading from untrusted sources, and apply the latest Mailbird patch once released.",
-    "category": "Breach",
-    "severity": "MEDIUM",
+    "slug": "mailbird-installer-tampering-enables-malware-deliv-b2219304",
+    "title": "Mailbird Installer Tampering Enables Malware Delivery",
+    "summary": "Mailbird’s official Windows installer and update packages were tampered in a supply-chain attack, allowing attackers to deliver malware that granted system access. The malicious code bypassed integrity checks, exploiting the trust model of software distribution to execute arbitrary payloads on victim machines. Users should verify installer hashes, apply vendor patches, and employ application whitelisting to mitigate future supply-chain threats.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
     "publishedAt": "2026-12-14T10:59:08.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+      }
+    ],
     "aliases": [
-      "mailbird-installers-compromised-with-malware",
-      "article-62854a45",
-      "62854a45",
-      "mailbird-installers-compromised-with-malware-450ae7"
+      "mailbird-installer-tampering-enables-malware-deliv",
+      "article-b2219304",
+      "b2219304",
+      "mailbird-installer-tampering-enables-malware-deliv-450ae7",
+      "mailbird-installer-tampering-enables-malware-delivery"
     ]
   },
   {
@@ -9692,101 +9797,6 @@ export const news: NewsBrief[] = [
       "article-3750f09b",
       "3750f09b",
       "red-hat-releases-libreswan-update-for-rhel-9-2eef10"
-    ]
-  },
-  {
-    "slug": "fortra-confirms-cobalt-strike-disruption-was-a-cyb-503f169a",
-    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-    "summary": "Fortra confirmed that an undisclosed incident involving the revocation of all Cobalt Strike licenses and the shutdown of its download server was a cyberattack. The attack reportedly included an AI-assisted component, suggesting automated exploitation of the tool’s distribution mechanism. Fortra advises users to revoke compromised licenses, monitor for unauthorized activity, and apply any available security updates to mitigate future incidents.",
-    "category": "General",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-    "publishedAt": "2026-12-09T21:14:07.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortra-confirms-cobalt-strike-disruption-was-a-cyb",
-      "article-503f169a",
-      "503f169a",
-      "fortra-confirms-cobalt-strike-disruption-was-a-cyb-3f76a8",
-      "fortra-confirms-cobalt-strike-disruption-was-a-cyberattack"
-    ]
-  },
-  {
-    "slug": "chromeos-update-addresses-cachestorage-vulnerabili-9b062d9f",
-    "title": "ChromeOS Update Addresses CacheStorage Vulnerability",
-    "summary": "Google released ChromeOS OS 16868.39.0 and browser 158.0.8127.135, fixing a high-severity CacheStorage flaw identified as CVE-2026-148024. The vulnerability allows attackers to read or modify cached data without proper isolation, potentially exposing sensitive information or enabling code execution. Users should upgrade to the latest stable channel to apply the patch and mitigate the risk of data leakage or exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_01698210247.html",
-    "publishedAt": "2026-12-09T21:05:20.207Z",
-    "cves": [
-      "CVE-2026-148024"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "chromeos-update-addresses-cachestorage-vulnerabili",
-      "article-9b062d9f",
-      "9b062d9f",
-      "chromeos-update-addresses-cachestorage-vulnerabili-484469",
-      "chromeos-update-addresses-cachestorage-vulnerability"
-    ]
-  },
-  {
-    "slug": "latitude-sh-breach-enables-customer-server-hacks-8beab6d8",
-    "title": "Latitude.sh Breach Enables Customer Server Hacks",
-    "summary": "An attack on Latitude.sh’s bare-metal host disrupted its management platform and virtual machines, allowing attackers to compromise customer servers. The breach exploited an unspecified vulnerability in the host’s management interface, enabling unauthorized access and lateral movement. Latitude.sh has issued a patch and recommends customers update firmware and monitor logs promptly.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-    "publishedAt": "2026-12-09T20:57:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "latitude-sh-breach-enables-customer-server-hacks",
-      "article-8beab6d8",
-      "8beab6d8",
-      "latitude-sh-breach-enables-customer-server-hacks-5fafe9"
-    ]
-  },
-  {
-    "slug": "chrome-early-stable-update-160-0-8195-19-20-releas-f0e5262f",
-    "title": "Chrome Early Stable Update 160.0.8195.19/20 Released",
-    "summary": "Google Chrome released a stable update to version 160.0.8195.19/20 for Windows and macOS, targeting a small percentage of users. The update includes bug fixes and security improvements, with a full list of changes documented in the release log. Users are advised to install the update via the browser’s update mechanism or manually download the installer to maintain current security posture.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html",
-    "publishedAt": "2026-12-09T20:52:29.966Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-early-stable-update-160-0-8195-19-20-releas",
-      "article-f0e5262f",
-      "f0e5262f",
-      "chrome-early-stable-update-160-0-8195-19-20-releas-16d8dc",
-      "chrome-early-stable-update-160-0-8195-19-20-released"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-webkit2gtk3-for-rhel-8-6-26b673ad",
-    "title": "Red Hat Updates webkit2gtk3 for RHEL 8.6",
-    "summary": "Red Hat released an Important security update for webkit2gtk3 on RHEL 8.6, addressing multiple vulnerabilities in the component. The update mitigates risks that could enable attackers to execute arbitrary code, with a CVSS score indicating high severity. Administrators should apply the update through the standard RHEL update channels and verify that webkit2gtk3 is at the latest patched version.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111913",
-    "publishedAt": "2026-12-09T20:51:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-webkit2gtk3-for-rhel-8-6",
-      "article-26b673ad",
-      "26b673ad",
-      "red-hat-updates-webkit2gtk3-for-rhel-8-6-2eef1b"
     ]
   }
 ];
