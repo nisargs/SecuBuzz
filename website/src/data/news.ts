@@ -11,6 +11,67 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "cloudflare-updates-privacy-policy-and-subscription-7af8321f",
+    "title": "Cloudflare Updates Privacy Policy and Subscription Agreements",
+    "summary": "Cloudflare has revised its privacy policy and subscription agreements to clarify how real-time defenses are powered amid AI-driven attacks that move in minutes. The updates maintain customer privacy commitments while detailing the mechanisms behind Cloudflare’s automated threat mitigation. Security teams should review the new agreements and adjust compliance processes accordingly to align with the updated privacy framework.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cloudflare Security",
+    "sourceUrl": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "publishedAt": "2026-12-14T17:16:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cloudflare-updates-privacy-policy-and-subscription",
+      "article-7af8321f",
+      "7af8321f",
+      "cloudflare-updates-privacy-policy-and-subscription-798208",
+      "cloudflare-updates-privacy-policy-and-subscription-agreement"
+    ]
+  },
+  {
+    "slug": "microsoft-365-flaw-enables-spoofing-of-100-brands-ab45af69",
+    "title": "Microsoft 365 flaw enables spoofing of 100+ brands",
+    "summary": "Microsoft 365 users are at risk as a flaw allows attackers to spoof over 100 trusted brands, including GitHub and Cisco, by bypassing SPF, DKIM, and DMARC checks. The vulnerability lets forged sender addresses evade authentication, enabling mass phishing emails to reach users' inboxes. Microsoft has released a patch; organizations must apply it immediately and strengthen email authentication controls.",
+    "category": "Vulnerability",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "publishedAt": "2026-12-14T17:01:55.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+      }
+    ],
+    "aliases": [
+      "microsoft-365-flaw-enables-spoofing-of-100-brands",
+      "article-ab45af69",
+      "ab45af69",
+      "microsoft-365-flaw-enables-spoofing-of-100-brands-641f9c"
+    ]
+  },
+  {
+    "slug": "police-dismantle-akira-ransomware-infrastructure-s-b5cdc154",
+    "title": "Police dismantle Akira ransomware infrastructure, seize servers",
+    "summary": "Law enforcement seized over 300 servers and domains linked to the Akira ransomware group, disrupting its command-and-control infrastructure. The operation also recovered €3 million in ransom payments and led to the arrest of a Romanian individual operating a bullet-proof hosting provider. Security teams should monitor Akira’s infrastructure for residual activity and ensure their ransomware defenses remain current.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "publishedAt": "2026-12-14T16:52:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "police-dismantle-akira-ransomware-infrastructure-s",
+      "article-b5cdc154",
+      "b5cdc154",
+      "police-dismantle-akira-ransomware-infrastructure-s-1c5fa2",
+      "police-dismantle-akira-ransomware-infrastructure-seize-serve"
+    ]
+  },
+  {
     "slug": "akira-ransomware-disrupted-in-global-takedown-of-3-59130591",
     "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
     "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.",
@@ -27,6 +88,25 @@ export const news: NewsBrief[] = [
       "59130591",
       "akira-ransomware-disrupted-in-global-takedown-of-3-520d9b",
       "akira-ransomware-disrupted-in-global-takedown-of-300-servers"
+    ]
+  },
+  {
+    "slug": "greek-state-it-targeted-online-tax-services-shut-d-e91c3a92",
+    "title": "Greek State IT Targeted, Online Tax Services Shut Down",
+    "summary": "Attackers targeted Greek state IT infrastructure supporting online tax services and numerous government applications, disrupting public systems. The assault exploited undisclosed weaknesses in the network perimeter, causing denial of service that forced the government to suspend online services; no data exfiltration was reported. Security teams should review perimeter defenses, apply vendor patches, and monitor traffic for similar intrusion patterns.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Check Point Research",
+    "sourceUrl": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+    "publishedAt": "2026-12-14T15:52:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "greek-state-it-targeted-online-tax-services-shut-d",
+      "article-e91c3a92",
+      "e91c3a92",
+      "greek-state-it-targeted-online-tax-services-shut-d-481871",
+      "greek-state-it-targeted-online-tax-services-shut-down"
     ]
   },
   {
@@ -101,6 +181,28 @@ export const news: NewsBrief[] = [
       "f2360343",
       "europol-seizes-300-servers-supporting-akira-ransom-5f4c55",
       "europol-seizes-300-servers-supporting-akira-ransomware"
+    ]
+  },
+  {
+    "slug": "pango-suffers-two-cve-2026-14732x-buffer-overflows-502036a0",
+    "title": "Pango suffers two CVE-2026-14732x buffer overflows",
+    "summary": "The Pango text layout library contains two separate buffer overflow flaws, identified as CVE-2026-147322 and CVE-2026-147323. CVE-2026-147322 stems from mishandling attribute-based break tailoring, allowing out-of-bounds writes that can crash or corrupt memory; CVE-2026-147323 arises from miscollecting HarfBuzz features with letter-spacing attributes, causing a stack-based overflow. Ubuntu has released a patch in USN-9792-1; users should update Pango to mitigate the vulnerabilities.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9792-1",
+    "publishedAt": "2026-12-14T14:50:13.000Z",
+    "cves": [
+      "CVE-2026-14732",
+      "CVE-2026-147322",
+      "CVE-2026-147323"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "pango-suffers-two-cve-2026-14732x-buffer-overflows",
+      "article-502036a0",
+      "502036a0",
+      "pango-suffers-two-cve-2026-14732x-buffer-overflows-7e22f8"
     ]
   },
   {
@@ -485,6 +587,30 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "zotero-mcp-server-compromised-malicious-python-pac-cd9bb226",
+    "title": "Zotero MCP Server Compromised: Malicious Python Package Distributes Malware to Windows and macOS",
+    "summary": "Zotero’s MCP server release process was hijacked, allowing attackers to publish a malicious Python package that installs malware on Windows and macOS. The payload harvests browser data, captures screenshots, and alters cryptocurrency addresses to exfiltrate information and manipulate transactions. Users must uninstall the compromised package and install the latest verified release, while teams should audit dependencies.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "publishedAt": "2026-12-14T13:16:08.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/zotero-mcp-server/"
+      }
+    ],
+    "aliases": [
+      "zotero-mcp-server-compromised-malicious-python-pac",
+      "article-cd9bb226",
+      "cd9bb226",
+      "zotero-mcp-server-compromised-malicious-python-pac-38ef05",
+      "zotero-mcp-server-compromised-malicious-python-package-distr"
+    ]
+  },
+  {
     "slug": "lot-polish-airlines-data-theft-via-supplier-breach-c379ab9d",
     "title": "LOT Polish Airlines Data Theft via Supplier Breach",
     "summary": "LOT Polish Airlines confirmed that hackers stole customer data after compromising a third-party supplier. The breach exposed personal information of passengers, potentially enabling identity theft or phishing campaigns against airline customers. The airline urged affected passengers to monitor accounts, change credentials, and report suspicious activity while investigating the supplier’s security controls.",
@@ -590,6 +716,25 @@ export const news: NewsBrief[] = [
       "article-b6d89906",
       "b6d89906",
       "ai-deciphers-1915-military-cipher-2469c4"
+    ]
+  },
+  {
+    "slug": "g7-cybersecurity-working-group-statement-on-streng-47462da4",
+    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+    "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Visit CISA’s resources for small and medium businesses .",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "CISA",
+    "sourceUrl": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "g7-cybersecurity-working-group-statement-on-streng",
+      "article-47462da4",
+      "47462da4",
+      "g7-cybersecurity-working-group-statement-on-streng-71e1e3",
+      "g7-cybersecurity-working-group-statement-on-strengthening-sm"
     ]
   },
   {
@@ -3911,11 +4056,11 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "microsoft-issues-patch-for-actively-exploited-iis-9b15db99",
-    "title": "Microsoft Issues Patch for Actively Exploited IIS RCE Vulnerability CVE-2026-105519",
-    "summary": "Microsoft has identified and patched a critical IIS remote code execution flaw, CVE-2026-105519, that has been actively exploited in the wild. The vulnerability stems from improper path equivalence resolution in ASP.NET Forms, enabling unauthenticated attackers to execute arbitrary code on affected servers. Administrators should apply the emergency patch immediately, verify ASP.NET Forms settings, and monitor logs for signs of exploitation.",
+    "slug": "microsoft-iis-rce-vulnerability-cve-2026-105519-pa-63dcd8f0",
+    "title": "Microsoft IIS RCE Vulnerability CVE-2026-105519 Patches Active Exploitation",
+    "summary": "Microsoft's IIS servers were compromised by a critical remote code execution flaw, CVE-2026-105519, allowing unauthenticated attackers to run arbitrary code. The vulnerability stemmed from improper path equivalence resolution in ASP.NET Forms, enabling attackers to exploit servers without authentication. Microsoft released an emergency patch, urging administrators to apply it immediately, verify ASP.NET Forms settings, and monitor logs for exploitation signs.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
     "publishedAt": "2026-12-11T05:03:54.000Z",
@@ -3927,14 +4072,18 @@ export const news: NewsBrief[] = [
       {
         "source": "Microsoft Security",
         "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+      },
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
       }
     ],
     "aliases": [
-      "microsoft-issues-patch-for-actively-exploited-iis",
-      "article-9b15db99",
-      "9b15db99",
-      "microsoft-issues-patch-for-actively-exploited-iis-b274cf",
-      "microsoft-issues-patch-for-actively-exploited-iis-rce-vulner"
+      "microsoft-iis-rce-vulnerability-cve-2026-105519-pa",
+      "article-63dcd8f0",
+      "63dcd8f0",
+      "microsoft-iis-rce-vulnerability-cve-2026-105519-pa-b274cf",
+      "microsoft-iis-rce-vulnerability-cve-2026-105519-patches-acti"
     ]
   },
   {
@@ -9632,149 +9781,6 @@ export const news: NewsBrief[] = [
       "bc361995",
       "grafana-privilege-escalation-via-pending-invitatio-1ec5d8",
       "grafana-privilege-escalation-via-pending-invitations"
-    ]
-  },
-  {
-    "slug": "fortra-dcs-enables-macro-execution-during-attachme-28887575",
-    "title": "Fortra DCS Enables Macro Execution During Attachment Protection",
-    "summary": "Fortra DCS for Windows before 7.1 contains a flaw that allows Office macros to run during attachment password-protection processing. The flaw enables unauthenticated users to execute arbitrary code via crafted attachments, potentially compromising the host, and no public exploit is known. Apply the 7.1 update or disable macro execution in attachment handling to mitigate the risk.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251",
-    "publishedAt": "2026-12-09T19:24:36.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortra-dcs-enables-macro-execution-during-attachme",
-      "article-28887575",
-      "28887575",
-      "fortra-dcs-enables-macro-execution-during-attachme-1ee3be",
-      "fortra-dcs-enables-macro-execution-during-attachment-protect"
-    ]
-  },
-  {
-    "slug": "cisco-secure-email-gateway-vulnerability-cve-2026-8e623495",
-    "title": "Cisco Secure Email Gateway Vulnerability CVE-2026-131530 Exploited, Root Access Granted",
-    "summary": "Cisco Secure Email Gateway was compromised by CVE-2026-131530, a code injection flaw in its anti-spam engine. The vulnerability allows unauthenticated remote attackers to inject malicious code, achieving root-level execution and disrupting email filtering, policy enforcement, and internal traffic visibility. Cisco released patches; administrators must apply them immediately, verify anti-spam engine integrity, and monitor for anomalous activity to mitigate the breach.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250",
-    "publishedAt": "2026-12-09T19:15:58.000Z",
-    "cves": [
-      "CVE-2026-131530"
-    ],
-    "additionalSources": [
-      {
-        "source": "The Hacker News",
-        "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
-      }
-    ],
-    "aliases": [
-      "cisco-secure-email-gateway-vulnerability-cve-2026",
-      "article-8e623495",
-      "8e623495",
-      "cisco-secure-email-gateway-vulnerability-cve-2026-1b599e",
-      "cisco-secure-email-gateway-vulnerability-cve-2026-131530-exp"
-    ]
-  },
-  {
-    "slug": "f5-advises-exploited-cve-2026-144435-cve-2026-1457-7bff9759",
-    "title": "F5 Advises Exploited CVE-2026-144435, CVE-2026-145717",
-    "summary": "F5 disclosed that CVE-2026-144435 and CVE-2026-145717, affecting BIG-IP APM and AI Guardrails, were actively exploited in the wild. The vulnerabilities allow unauthenticated remote code execution via malformed configuration data, granting attackers full control over affected devices. F5 recommends applying the latest firmware updates for BIG-IP, BIG-IP APM, NGINX Gateway Fabric, and AI Guardrails immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
-    "publishedAt": "2026-12-09T19:06:39.000Z",
-    "cves": [
-      "CVE-2026-144435",
-      "CVE-2026-145717"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "f5-advises-exploited-cve-2026-144435-cve-2026-1457",
-      "article-7bff9759",
-      "7bff9759",
-      "f5-advises-exploited-cve-2026-144435-cve-2026-1457-3f3ddd",
-      "f5-advises-exploited-cve-2026-144435-cve-2026-145717"
-    ]
-  },
-  {
-    "slug": "adobe-issues-patches-for-multiple-product-vulnerab-6ec84712",
-    "title": "Adobe Issues Patches for Multiple Product Vulnerabilities",
-    "summary": "Adobe disclosed unspecified vulnerabilities in ColdFusion 2025/2023, Experience Manager Cloud Service, AEM 6.5, eMudhra trust issues, Illustrator 2027/2025, Commerce, Bridge, and Forms. The flaws could enable unauthorized code execution or data exposure, yet no public exploit or CVSS score is disclosed. Adobe advises installing the latest patches for each affected product or applying vendor-issued workarounds.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248",
-    "publishedAt": "2026-12-09T18:59:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "adobe-issues-patches-for-multiple-product-vulnerab",
-      "article-6ec84712",
-      "6ec84712",
-      "adobe-issues-patches-for-multiple-product-vulnerab-4e96f0",
-      "adobe-issues-patches-for-multiple-product-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "canadian-centre-issues-erlang-otp-security-advisor-776cc729",
-    "title": "Canadian Centre Issues Erlang OTP Security Advisory AV26-1247",
-    "summary": "The Canadian Centre for Cyber Security issued security advisory AV26-1247 on December 9, 2026, identifying vulnerabilities affecting Erlang OTP. Multiple versions of Erlang OTP are listed as affected, with the advisory referencing Security Advisories on GitHub for erlang/otp. The Cyber Centre encourages users and administrators to review the provided web link and apply necessary updates as they become available.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247",
-    "publishedAt": "2026-12-09T18:51:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "canadian-centre-issues-erlang-otp-security-advisor",
-      "article-776cc729",
-      "776cc729",
-      "canadian-centre-issues-erlang-otp-security-advisor-544801",
-      "canadian-centre-issues-erlang-otp-security-advisory-av26-124"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111663-important-kernel-rt-security-upda-70a72c01",
-    "title": "RHSA-2026:111663: Important: kernel-rt security update",
-    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111663",
-    "publishedAt": "2026-12-09T18:49:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111663-important-kernel-rt-security-upda",
-      "article-70a72c01",
-      "70a72c01",
-      "rhsa-2026-111663-important-kernel-rt-security-upda-2eef11",
-      "rhsa-2026-111663-important-kernel-rt-security-update"
-    ]
-  },
-  {
-    "slug": "google-advises-chrome-vulnerability-in-stable-chan-526bb6d2",
-    "title": "Google Advises Chrome Vulnerability in Stable Channel",
-    "summary": "Google warned that Chrome stable channel versions before 159.0.8154.58/59 on Windows/Mac and 159.0.8154.58 on Linux contain a flaw. The undisclosed vulnerability can trigger memory corruption, potentially enabling arbitrary code execution when rendering malicious content. Users should upgrade to the latest Chrome release or apply the vendor’s patch promptly and immediately.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246",
-    "publishedAt": "2026-12-09T18:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "google-advises-chrome-vulnerability-in-stable-chan",
-      "article-526bb6d2",
-      "526bb6d2",
-      "google-advises-chrome-vulnerability-in-stable-chan-170ca7",
-      "google-advises-chrome-vulnerability-in-stable-channel"
     ]
   }
 ];
