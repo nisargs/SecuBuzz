@@ -11,6 +11,84 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "etherscan-servers-breached-via-asp-net-and-iis-cve-f47c5556",
+    "title": "Etherscan Servers Breached via ASP.NET and IIS CVEs",
+    "summary": "Etherscan revealed that attackers compromised some servers by exploiting recently disclosed Microsoft ASP.NET and IIS vulnerabilities. The flaws, identified as CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed), allow remote code execution and have been actively used in the wild. Etherscan recommends applying vendor patches for ASP.NET and IIS immediately and monitoring for unauthorized activity.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "publishedAt": "2026-12-14T10:03:00.000Z",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "etherscan-servers-breached-via-asp-net-and-iis-cve",
+      "article-f47c5556",
+      "f47c5556",
+      "etherscan-servers-breached-via-asp-net-and-iis-cve-300b8a",
+      "etherscan-servers-breached-via-asp-net-and-iis-cves"
+    ]
+  },
+  {
+    "slug": "india-mandates-sim-binding-for-messaging-apps-22adc8f1",
+    "title": "India Mandates SIM Binding for Messaging Apps",
+    "summary": "India orders WhatsApp, Telegram, and Signal to bind new and existing accounts to SIM cards effective January 1, 2027. The directive requires automated SIM binding for new accounts and retroactive binding for those existing as of December 31, 2026, ensuring mobile number verification.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "publishedAt": "2026-12-14T09:28:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "india-mandates-sim-binding-for-messaging-apps",
+      "article-22adc8f1",
+      "22adc8f1",
+      "india-mandates-sim-binding-for-messaging-apps-233fb8"
+    ]
+  },
+  {
+    "slug": "russian-fsb-hackers-target-uk-energy-infrastructur-6892252a",
+    "title": "Russian FSB Hackers Target UK Energy Infrastructure in First State-Backed Cyberattack",
+    "summary": "The UK government says it is “almost certain” that hackers from Russia’s Federal Security Service (FSB) carried out a cyberattack on Britain’s energy sector in June 2026. Prime Minister Andy Burnham named FSB Center 16, a unit of Russia’s domestic intelligence service, as the suspected attacker.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/russian-fsb-cyberattack/",
+    "publishedAt": "2026-12-14T09:27:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "russian-fsb-hackers-target-uk-energy-infrastructur",
+      "article-6892252a",
+      "6892252a",
+      "russian-fsb-hackers-target-uk-energy-infrastructur-6a656f",
+      "russian-fsb-hackers-target-uk-energy-infrastructure-in-first"
+    ]
+  },
+  {
+    "slug": "trump-orders-federal-cybersecurity-review-amid-ai-709b8cd6",
+    "title": "Trump Orders Federal Cybersecurity Review Amid AI Attacks",
+    "summary": "President Trump issued a memo directing federal agencies to conduct a cybersecurity review amid AI-driven attacks on state entities. The memo calls for deploying advanced AI tools to enhance threat detection, analysis, and defensive posture. Implementation will involve coordination with DHS, CISA, and other agencies to assess capabilities and gaps.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+    "publishedAt": "2026-12-14T09:26:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trump-orders-federal-cybersecurity-review-amid-ai",
+      "article-709b8cd6",
+      "709b8cd6",
+      "trump-orders-federal-cybersecurity-review-amid-ai-682fa5",
+      "trump-orders-federal-cybersecurity-review-amid-ai-attacks"
+    ]
+  },
+  {
     "slug": "rhsa-2026-114077-important-apicurio-registry-conta-126a2785",
     "title": "RHSA-2026:114077: Important: Apicurio Registry (container images) release and security update [ 3.2.4 GA ]",
     "summary": "An update to the images for Red Hat build of Apicurio Registry is now available from the Red Hat Container Catalog. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -27,6 +105,79 @@ export const news: NewsBrief[] = [
       "126a2785",
       "rhsa-2026-114077-important-apicurio-registry-conta-2ef057",
       "rhsa-2026-114077-important-apicurio-registry-container-image"
+    ]
+  },
+  {
+    "slug": "microsoft-issues-emergency-patch-for-bluetooth-cal-86c6d5b9",
+    "title": "Microsoft Issues Emergency Patch for Bluetooth Calling Bug",
+    "summary": "Microsoft released an emergency update to fix a Bluetooth hands-free calling issue triggered by the Windows 11 KB5135566 security update. The flaw caused call disconnections and audio failures for users with Bluetooth headsets, but did not expose data or allow remote code execution. Microsoft recommends installing the latest cumulative update or applying the specific hotfix to restore stable Bluetooth functionality.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+    "publishedAt": "2026-12-14T08:44:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-issues-emergency-patch-for-bluetooth-cal",
+      "article-86c6d5b9",
+      "86c6d5b9",
+      "microsoft-issues-emergency-patch-for-bluetooth-cal-728817",
+      "microsoft-issues-emergency-patch-for-bluetooth-calling-bug"
+    ]
+  },
+  {
+    "slug": "litellm-secures-24-7m-series-a-funding-ccbdedc6",
+    "title": "LiteLLM Secures $24.7M Series A Funding",
+    "summary": "LiteLLM announced a $24.7 million Series A round led by Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen, and Shay Banon. The funding will support the company’s expansion of its enterprise AI platform, which simplifies model switching with a 100-line Python core. LiteLLM’s CEO Krrish Dholakia noted the capital will accelerate infrastructure growth and broaden AI ecosystem management capabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+    "publishedAt": "2026-12-14T08:10:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "litellm-secures-24-7m-series-a-funding",
+      "article-ccbdedc6",
+      "ccbdedc6",
+      "litellm-secures-24-7m-series-a-funding-6da150"
+    ]
+  },
+  {
+    "slug": "malwarebytes-weekly-security-overview-3426dbdb",
+    "title": "Malwarebytes Weekly Security Overview",
+    "summary": "Malwarebytes Labs released a weekly roundup covering various security topics from December 7 to 13, 2026. The article enumerated emerging threats, vulnerability disclosures, and defensive best practices observed during that period. No specific incident or vulnerability is detailed, so the content serves as a comprehensive general industry overview.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2",
+    "publishedAt": "2026-12-14T08:01:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "malwarebytes-weekly-security-overview",
+      "article-3426dbdb",
+      "3426dbdb",
+      "malwarebytes-weekly-security-overview-13b914"
+    ]
+  },
+  {
+    "slug": "top-ten-soar-tools-for-finance-2027-8b120e88",
+    "title": "Top Ten SOAR Tools for Finance 2027",
+    "summary": "Cyber Security News released a 2027 ranking of the leading SOAR solutions for financial institutions. The piece assesses each platform on scalability, regulatory compliance, and automated playbook execution to meet tight audit requirements. It serves as a comparative guide for SOC teams in the financial sector without referencing a particular vulnerability.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-soar-tools-for-financial-services-in-2027-power-rankings/",
+    "publishedAt": "2026-12-14T07:54:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-ten-soar-tools-for-finance-2027",
+      "article-8b120e88",
+      "8b120e88",
+      "top-ten-soar-tools-for-finance-2027-7139c9"
     ]
   },
   {
@@ -64,6 +215,42 @@ export const news: NewsBrief[] = [
       "55151c6a",
       "fake-indianoil-1-500-gift-card-app-lets-hackers-hi-541b55",
       "fake-indianoil-1-500-gift-card-app-lets-hackers-hijack-andro"
+    ]
+  },
+  {
+    "slug": "mitel-releases-updated-micollab-hardening-script-3261d2db",
+    "title": "Mitel Releases Updated MiCollab Hardening Script",
+    "summary": "Mitel released an updated hardening script for MiCollab and MiVoice Business Solution Virtual Instance after actively exploited flaws were disclosed. The flaws enable attackers to gain unauthorized access or execute code on exposed MiCollab services, and have been observed in the wild. Mitel advises applying the updated script immediately and installing forthcoming patches to mitigate the vulnerabilities.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "publishedAt": "2026-12-14T07:48:35.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mitel-releases-updated-micollab-hardening-script",
+      "article-3261d2db",
+      "3261d2db",
+      "mitel-releases-updated-micollab-hardening-script-7bfd96"
+    ]
+  },
+  {
+    "slug": "top-ten-soar-tools-for-healthcare-2027-35f44c26",
+    "title": "Top Ten SOAR Tools for Healthcare 2027",
+    "summary": "Cyber Security News published a ranking of the top ten SOAR platforms tailored for healthcare organizations in 2027. The article evaluates each tool on integration capabilities, automation efficiency, and compliance alignment for clinical environments. It offers a comparative overview for SOC teams seeking to enhance incident response without detailing a specific vulnerability.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-soar-tools-for-healthcare-in-2027-power-rankings/",
+    "publishedAt": "2026-12-14T07:48:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-ten-soar-tools-for-healthcare-2027",
+      "article-35f44c26",
+      "35f44c26",
+      "top-ten-soar-tools-for-healthcare-2027-3adde6"
     ]
   },
   {
@@ -497,21 +684,26 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "deloitte-reports-payroll-data-breach-7431df6d",
-    "title": "Deloitte Reports Payroll Data Breach",
-    "summary": "Deloitte confirmed that an unauthorized third party accessed internal data linked to US employee payroll records. The breach exposed personal information of some staff, though the firm did not disclose the number of employees or specific data types. Deloitte stated that no client systems were affected and urged affected employees to monitor for identity-theft indicators.",
+    "slug": "deloitte-reports-employee-payroll-data-breach-7faf11d2",
+    "title": "Deloitte Reports Employee Payroll Data Breach",
+    "summary": "Deloitte disclosed a payroll data breach that exposed employee compensation and personal information in September. The unauthorized access compromised sensitive payroll records, potentially enabling identity theft and financial fraud against staff. Deloitte notified affected employees, is investigating, and is implementing additional security controls while coordinating with law enforcement to prevent recurrence.",
     "category": "Breach",
     "severity": "HIGH",
     "source": "Cyber Security News",
     "sourceUrl": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
     "publishedAt": "2026-12-12T03:42:18.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "BleepingComputer",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+      }
+    ],
     "aliases": [
-      "deloitte-reports-payroll-data-breach",
-      "article-7431df6d",
-      "7431df6d",
-      "deloitte-reports-payroll-data-breach-50bb5e"
+      "deloitte-reports-employee-payroll-data-breach",
+      "article-7faf11d2",
+      "7faf11d2",
+      "deloitte-reports-employee-payroll-data-breach-50bb5e"
     ]
   },
   {
@@ -2151,24 +2343,28 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "cisa-adds-cve-2026-140097-to-exploited-vulnerabili-f8b38024",
-    "title": "CISA Adds CVE-2026-140097 to Exploited Vulnerabilities Catalog",
-    "summary": "CISA added CVE-2026-140097, an improper encoding or escaping flaw in Vite, to its Known Exploited Vulnerabilities catalog after confirming active exploitation. The vulnerability permits attackers to inject malicious output into web applications, potentially enabling remote code execution on publicly exposed assets. Federal agencies must prioritize patching or applying mitigations per BOD 26-04 to prevent total control takeover.",
+    "slug": "cisa-flags-exploited-vite-rce-cve-2026-140097-b28c45a9",
+    "title": "CISA Flags Exploited Vite RCE CVE-2026-140097",
+    "summary": "On Dec 11, CISA added CVE-2026-140097, a critical remote code execution flaw in Vite, to its Known Exploited Vulnerabilities catalog. The flaw allows unauthenticated attackers to inject malicious code via improper encoding, enabling full control over exposed web applications. Federal agencies must patch or mitigate by Dec 14 to prevent takeover.",
     "category": "CVE",
-    "severity": "HIGH",
+    "severity": "CRITICAL",
     "source": "CISA",
     "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
     "publishedAt": "2026-12-11T12:00:00.000Z",
     "cves": [
       "CVE-2026-140097"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/vite-improper-encoding-rce-vulnerability/"
+      }
+    ],
     "aliases": [
-      "cisa-adds-cve-2026-140097-to-exploited-vulnerabili",
-      "article-f8b38024",
-      "f8b38024",
-      "cisa-adds-cve-2026-140097-to-exploited-vulnerabili-4c8d33",
-      "cisa-adds-cve-2026-140097-to-exploited-vulnerabilities-catal"
+      "cisa-flags-exploited-vite-rce-cve-2026-140097",
+      "article-b28c45a9",
+      "b28c45a9",
+      "cisa-flags-exploited-vite-rce-cve-2026-140097-4c8d33"
     ]
   },
   {
@@ -9543,195 +9739,6 @@ export const news: NewsBrief[] = [
       "aa6e2dbe",
       "2026-social-engineering-reveals-identity-verificat-4985d8",
       "2026-social-engineering-reveals-identity-verification-weakne"
-    ]
-  },
-  {
-    "slug": "glibc-26-year-flaw-enables-local-privilege-escalat-e25433e3",
-    "title": "Glibc 26-Year Flaw Enables Local Privilege Escalation",
-    "summary": "A 26-year-old flaw in glibc allows local attackers to elevate privileges via setuid programs on Ubuntu and Debian. Tracked as CVE-2026-136270 with CVSS 7.8, the flaw affects glibc 2.2-2.39 and allows local privilege escalation via setuid binaries. Red Hat and other vendors have released patched glibc packages; users should update to the latest version to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "publishedAt": "2026-12-09T14:54:01.000Z",
-    "cves": [
-      "CVE-2026-136270"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "glibc-26-year-flaw-enables-local-privilege-escalat",
-      "article-e25433e3",
-      "e25433e3",
-      "glibc-26-year-flaw-enables-local-privilege-escalat-2262aa",
-      "glibc-26-year-flaw-enables-local-privilege-escalation"
-    ]
-  },
-  {
-    "slug": "fortinet-vulnerabilities-enable-remote-code-execut-3d484d29",
-    "title": "Fortinet Vulnerabilities Enable Remote Code Execution",
-    "summary": "Two critical Fortinet vulnerabilities allow remote attackers to execute code on FortiAnalyzer and FortiManager appliances without authentication. Censys identified publicly 3,065 exposed hosts, with roughly half exposing the vulnerable TCP ports, indicating widespread risk. Fortinet has released patches for the flaws; administrators should apply the updates immediately to prevent exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
-    "publishedAt": "2026-12-09T14:52:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-vulnerabilities-enable-remote-code-execut",
-      "article-3d484d29",
-      "3d484d29",
-      "fortinet-vulnerabilities-enable-remote-code-execut-1732c5",
-      "fortinet-vulnerabilities-enable-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "bedrock-data-launches-post-quantum-readiness-in-ar-125c9fa9",
-    "title": "Bedrock Data Launches Post-Quantum Readiness in ArgusAI",
-    "summary": "Bedrock Data introduced readiness features in its ArgusAI platform, targeting AI agents that rely on classical cryptography. The Agent DLP component enforces prevention, stopping AI agents from integrating services that use quantum-vulnerable encryption, thereby reducing data exposure risk. Security teams should adopt metadata lake to map data sensitivity and lineage, and apply DLP rules to secure AI workflows during migration.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/",
-    "publishedAt": "2026-12-09T14:46:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bedrock-data-launches-post-quantum-readiness-in-ar",
-      "article-125c9fa9",
-      "125c9fa9",
-      "bedrock-data-launches-post-quantum-readiness-in-ar-1109be",
-      "bedrock-data-launches-post-quantum-readiness-in-argusai"
-    ]
-  },
-  {
-    "slug": "wiz-launches-vulnerability-intel-exchange-with-ope-2d35a92d",
-    "title": "Wiz Launches Vulnerability Intel Exchange with OpenVEX",
-    "summary": "Wiz has introduced the Vulnerability Intel Exchange, a platform that aggregates vendor-reported vulnerability data using the OpenVEX format. The exchange automatically applies verified vulnerability information across all shared customers, ensuring accurate impact assessments for affected products. Customers can subscribe to receive real-time updates and integrate the data into their own security workflows.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Wiz Research",
-    "sourceUrl": "https://www.wiz.io/blog/wiz-openvex",
-    "publishedAt": "2026-12-09T14:42:29.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "wiz-launches-vulnerability-intel-exchange-with-ope",
-      "article-2d35a92d",
-      "2d35a92d",
-      "wiz-launches-vulnerability-intel-exchange-with-ope-e12e77",
-      "wiz-launches-vulnerability-intel-exchange-with-openvex"
-    ]
-  },
-  {
-    "slug": "woolworths-halts-shopping-after-second-data-breach-34f3c260",
-    "title": "Woolworths Halts Shopping After Second Data Breach",
-    "summary": "Woolworths shut down its loyalty program after a second cyberattack exposed a customer database containing roughly 14 million Australian records. The compromised data included names, addresses, emails, phone numbers, loyalty card numbers, credit card details, and bank information, posing identity-theft risk. Security teams should enforce multi-factor authentication, conduct a forensic investigation, and notify affected customers while applying patches to systems.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
-    "publishedAt": "2026-12-09T14:42:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "woolworths-halts-shopping-after-second-data-breach",
-      "article-34f3c260",
-      "34f3c260",
-      "woolworths-halts-shopping-after-second-data-breach-6bcf33"
-    ]
-  },
-  {
-    "slug": "emperador-ransomware-disables-30-vendors-security-986a3782",
-    "title": "Emperador Ransomware Disables 30 Vendors' Security Software",
-    "summary": "Emperador ransomware operators deploy a Windows utility named SystemKiller to terminate endpoint protection from 30 vendors before encrypting victim files. SystemKiller exploits a Microsoft-signed driver to bypass security controls, enabling the malware to operate undetected during encryption. Security teams should update endpoint protection signatures, disable the vulnerable driver, and monitor for SystemKiller activity to prevent compromise.",
-    "category": "Ransomware",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/emperador-ransomware-uses-systemkiller/",
-    "publishedAt": "2026-12-09T14:39:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "emperador-ransomware-disables-30-vendors-security",
-      "article-986a3782",
-      "986a3782",
-      "emperador-ransomware-disables-30-vendors-security-2ef049",
-      "emperador-ransomware-disables-30-vendors-security-software"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111478-important-dovecot-security-update-0ccad4e2",
-    "title": "RHSA-2026:111478: Important: dovecot security update",
-    "summary": "An update for dovecot is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111478",
-    "publishedAt": "2026-12-09T14:38:53.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111478-important-dovecot-security-update",
-      "article-0ccad4e2",
-      "0ccad4e2",
-      "rhsa-2026-111478-important-dovecot-security-update-2eef09"
-    ]
-  },
-  {
-    "slug": "zenity-adds-sandbox-for-ai-agent-skill-testing-c928ed31",
-    "title": "Zenity Adds Sandbox for AI Agent Skill Testing",
-    "summary": "Zenity expanded its AI agent security platform by adding a Detonation Chamber sandbox to evaluate AI skills before deployment. The sandbox detects malicious or vulnerable behaviors, preventing installation of unsafe AI packages and reducing supply-chain risk. Organizations can enable the sandbox and updated Software Package Protection to safely integrate AI agents into their environments.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Help Net Security",
-    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/",
-    "publishedAt": "2026-12-09T14:38:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "zenity-adds-sandbox-for-ai-agent-skill-testing",
-      "article-c928ed31",
-      "c928ed31",
-      "zenity-adds-sandbox-for-ai-agent-skill-testing-1db6dd"
-    ]
-  },
-  {
-    "slug": "nemesiis-cve-2026-142748-exploited-on-iis-servers-af9208e6",
-    "title": "NemesIIS CVE-2026-142748 Exploited on IIS Servers",
-    "summary": "Huntress reports active exploitation of NemesIIS (CVE-2026-142748) on IIS servers running ASP.NET, enabling remote code execution. The flaw allows unauthenticated attackers to run arbitrary code with a CVSS score of 9.8, and public PoC exploits exist. Microsoft released an out-of-band patch; administrators should apply it immediately or disable the vulnerable IIS modules to mitigate the risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-    "publishedAt": "2026-12-09T14:30:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "nemesiis-cve-2026-142748-exploited-on-iis-servers",
-      "article-af9208e6",
-      "af9208e6",
-      "nemesiis-cve-2026-142748-exploited-on-iis-servers-568147"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111479-moderate-gawk-security-update-cefbe719",
-    "title": "RHSA-2026:111479: Moderate: gawk security update",
-    "summary": "An update for gawk is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111479",
-    "publishedAt": "2026-12-09T14:29:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111479-moderate-gawk-security-update",
-      "article-cefbe719",
-      "cefbe719",
-      "rhsa-2026-111479-moderate-gawk-security-update-2eef09"
     ]
   }
 ];
