@@ -11,6 +11,81 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "us-gov-servers-compromised-via-nemesiis-exploit-093d9aee",
+    "title": "US Gov Servers Compromised via NemesIIS Exploit",
+    "summary": "A Chinese-speaking actor reportedly used the Artex framework to deploy webshells on U.S. government servers, exploiting the NemesIIS vulnerability. The flaw permits unauthenticated remote code execution on Microsoft IIS, enabling attackers to install ransomware and exfiltrate data without logging in. Security teams should apply the CVE-2026-142748 patch, disable unused IIS features, and monitor for webshell indicators.",
+    "category": "Breach",
+    "severity": "CRITICAL",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+    "publishedAt": "2026-12-14T11:03:06.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "us-gov-servers-compromised-via-nemesiis-exploit",
+      "article-093d9aee",
+      "093d9aee",
+      "us-gov-servers-compromised-via-nemesiis-exploit-3536cf"
+    ]
+  },
+  {
+    "slug": "mailbird-installers-compromised-with-malware-62854a45",
+    "title": "Mailbird Installers Compromised with Malware",
+    "summary": "Mailbird reported that Windows installers and in-app updates for 4.38.2 were tampered to include malware, potentially granting attackers a foothold on affected systems. The malicious code could allow remote execution and data exfiltration, but Mailbird has not confirmed any exploitation incidents. Users should verify installer integrity, avoid downloading from untrusted sources, and apply the latest Mailbird patch once released.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "publishedAt": "2026-12-14T10:59:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "mailbird-installers-compromised-with-malware",
+      "article-62854a45",
+      "62854a45",
+      "mailbird-installers-compromised-with-malware-450ae7"
+    ]
+  },
+  {
+    "slug": "iphone-zero-day-enables-app-data-theft-d707aa58",
+    "title": "iPhone Zero-Day Enables App Data Theft",
+    "summary": "Hotd0g, a newly disclosed iPhone zero-day, targets iOS 15.0-27.3 RC, letting malicious apps read and modify files normally isolated from other apps. The flaw bypasses app-sandboxing, enabling unauthorized data access without user interaction, and currently lacks an Apple patch or CVE. Teams should monitor app sources, enforce sandbox policies, and apply future iOS updates once Apple releases a patch.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/new-iphone-zero-day/",
+    "publishedAt": "2026-12-14T10:42:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "iphone-zero-day-enables-app-data-theft",
+      "article-d707aa58",
+      "d707aa58",
+      "iphone-zero-day-enables-app-data-theft-713951"
+    ]
+  },
+  {
+    "slug": "ukaea-shuts-microsoft-services-after-cyber-inciden-47b560d4",
+    "title": "UKAEA Shuts Microsoft Services After Cyber Incident",
+    "summary": "The UK Atomic Energy Authority disabled several Microsoft services following a cyber incident that prompted precautionary measures. The incident details remain undisclosed, but the agency confirmed the shutdown to mitigate potential compromise of its fusion research infrastructure. Security teams should monitor for related alerts and ensure Microsoft services are updated to the latest security patches.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
+    "publishedAt": "2026-12-14T10:05:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ukaea-shuts-microsoft-services-after-cyber-inciden",
+      "article-47b560d4",
+      "47b560d4",
+      "ukaea-shuts-microsoft-services-after-cyber-inciden-4fb131",
+      "ukaea-shuts-microsoft-services-after-cyber-incident"
+    ]
+  },
+  {
     "slug": "etherscan-servers-breached-via-asp-net-and-iis-cve-f47c5556",
     "title": "Etherscan Servers Breached via ASP.NET and IIS CVEs",
     "summary": "Etherscan revealed that attackers compromised some servers by exploiting recently disclosed Microsoft ASP.NET and IIS vulnerabilities. The flaws, identified as CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed), allow remote code execution and have been actively used in the wild. Etherscan recommends applying vendor patches for ASP.NET and IIS immediately and monitoring for unauthorized activity.",
@@ -30,6 +105,25 @@ export const news: NewsBrief[] = [
       "f47c5556",
       "etherscan-servers-breached-via-asp-net-and-iis-cve-300b8a",
       "etherscan-servers-breached-via-asp-net-and-iis-cves"
+    ]
+  },
+  {
+    "slug": "certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al-1f0763af",
+    "title": "Certbot 5.11.0 Defaults to P-384 Keys After NSA Alert",
+    "summary": "Certbot 5.11.0 changes the default key for new ECDSA HTTPS certificates from P-256 to P-384. The update follows an NSA warning that P-256 may be vulnerable to future quantum attacks, but it does not replace existing certificates. Operators should install the new release and, if they reuse keys, manually rotate private keys to P-384 to maintain security.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/certbot-5-11-0-p-384/",
+    "publishedAt": "2026-12-14T09:53:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al",
+      "article-1f0763af",
+      "1f0763af",
+      "certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al-660e07",
+      "certbot-5-11-0-defaults-to-p-384-keys-after-nsa-alert"
     ]
   },
   {
@@ -108,6 +202,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-3103b3d0",
+    "title": "Samba LDAP Crash Vulnerability Fixed in Ubuntu 20.04, 22.04",
+    "summary": "A Samba LDAP server flaw allows unauthenticated clients to send an extended response as the first message, potentially causing a crash. The vulnerability, which triggers a denial-of-service, is not exploited in the wild but can be leveraged by attackers to disrupt services. Ubuntu has released patches for 20.04 LTS and 22.04 LTS; administrators should apply the update to prevent crashes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9791-1",
+    "publishedAt": "2026-12-14T09:03:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20",
+      "article-3103b3d0",
+      "3103b3d0",
+      "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-7e22fc",
+      "samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-04-22-04"
+    ]
+  },
+  {
+    "slug": "apexx-global-breach-affects-575-000-airline-custom-3f507564",
+    "title": "APEXX Global Breach Affects 575,000 Airline Customers",
+    "summary": "A breach at payment provider APEXX Global exposed personal data of over 575,000 customers linked to three European airlines. The incident involved unauthorized access to payment records, potentially compromising credit card details and personal identifiers. Affected airlines should notify customers, reset credentials, and conduct forensic investigations to assess the breach scope.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+    "publishedAt": "2026-12-14T09:02:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apexx-global-breach-affects-575-000-airline-custom",
+      "article-3f507564",
+      "3f507564",
+      "apexx-global-breach-affects-575-000-airline-custom-48314a",
+      "apexx-global-breach-affects-575-000-airline-customers"
+    ]
+  },
+  {
     "slug": "microsoft-issues-emergency-patch-for-bluetooth-cal-86c6d5b9",
     "title": "Microsoft Issues Emergency Patch for Bluetooth Calling Bug",
     "summary": "Microsoft released an emergency update to fix a Bluetooth hands-free calling issue triggered by the Windows 11 KB5135566 security update. The flaw caused call disconnections and audio failures for users with Bluetooth headsets, but did not expose data or allow remote code execution. Microsoft recommends installing the latest cumulative update or applying the specific hotfix to restore stable Bluetooth functionality.",
@@ -160,6 +292,26 @@ export const news: NewsBrief[] = [
       "article-3426dbdb",
       "3426dbdb",
       "malwarebytes-weekly-security-overview-13b914"
+    ]
+  },
+  {
+    "slug": "exploit-cve-2026-140097-enables-vite-backdoor-d751f31d",
+    "title": "Exploit CVE-2026-140097 Enables Vite Backdoor",
+    "summary": "Threat actors are exploiting CVE-2026-140097, a critical improper escaping flaw in Vite, to deploy a backdoor that harvests credentials and tokens. The vulnerability, rated CVSS 9.1, allows remote code execution via crafted input, and has been observed in the wild. Vite maintainers have released a patch; users should update immediately and monitor for suspicious activity on AI tool integrations.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "publishedAt": "2026-12-14T07:57:25.000Z",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "exploit-cve-2026-140097-enables-vite-backdoor",
+      "article-d751f31d",
+      "d751f31d",
+      "exploit-cve-2026-140097-enables-vite-backdoor-2adc53"
     ]
   },
   {
@@ -1491,9 +1643,9 @@ export const news: NewsBrief[] = [
   },
   {
     "slug": "microsoft-iis-vulnerability-cve-2026-142748-exploi-af2c934b",
-    "title": "Microsoft IIS Vulnerability CVE-2026-142748 Exploited; Patch Issued",
-    "summary": "Microsoft IIS servers worldwide face a remote code execution flaw, CVE-2026-142748, that lets unauthenticated attackers run arbitrary code via malformed HTTP requests. The flaw can compromise entire web infrastructures, giving attackers full control without authentication. Microsoft released an out-of-band patch and urges admins to apply it immediately; security tools like Wiz Runtime Sensor can block exploitation in real time.",
-    "category": "CVE",
+    "title": "Microsoft IIS Vulnerability CVE-2026-142748 Exploited on Thousands of Servers; Emergency Patch Issued",
+    "summary": "Microsoft IIS servers worldwide were compromised by CVE-2026-142748, affecting 3,395 servers across 3,066 organizations. The flaw permits unauthenticated remote code execution via malformed HTTP requests, enabling attackers to deploy ransomware, exfiltrate data, and gain full control of web infrastructures. Microsoft released an emergency patch and urged administrators to apply it immediately, disable unused IIS features, and monitor for anomalous activity.",
+    "category": "Vulnerability",
     "severity": "CRITICAL",
     "source": "Wiz Research",
     "sourceUrl": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
@@ -1505,6 +1657,10 @@ export const news: NewsBrief[] = [
       {
         "source": "Help Net Security",
         "sourceUrl": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/"
+      },
+      {
+        "source": "Cyber Security News",
+        "sourceUrl": "https://cybersecuritynews.com/microsoft-iis-flaw/"
       }
     ],
     "aliases": [
@@ -1512,7 +1668,7 @@ export const news: NewsBrief[] = [
       "article-af2c934b",
       "af2c934b",
       "microsoft-iis-vulnerability-cve-2026-142748-exploi-24e45f",
-      "microsoft-iis-vulnerability-cve-2026-142748-exploited-patch-"
+      "microsoft-iis-vulnerability-cve-2026-142748-exploited-on-tho"
     ]
   },
   {
@@ -9581,164 +9737,6 @@ export const news: NewsBrief[] = [
       "b2380e47",
       "microsoft-iis-remote-code-execution-vulnerability-215508",
       "microsoft-iis-remote-code-execution-vulnerability-cve-2026-1"
-    ]
-  },
-  {
-    "slug": "cve-2026-122215-windows-cryptographic-services-rem-a9ffb79f",
-    "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
-    "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
-    "publishedAt": "2026-12-09T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-122215"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-122215-windows-cryptographic-services-rem",
-      "article-a9ffb79f",
-      "a9ffb79f",
-      "cve-2026-122215-windows-cryptographic-services-rem-1fddc2",
-      "cve-2026-122215-windows-cryptographic-services-remote-code-e"
-    ]
-  },
-  {
-    "slug": "microsoft-publishes-aks-elevation-of-privilege-cve-da77b9d8",
-    "title": "Microsoft Publishes AKS Elevation-of-Privilege CVE",
-    "summary": "Microsoft disclosed CVE-2026-136558, an elevation-of-privilege flaw in Azure Kubernetes Service. The vulnerability allows privileged users to gain higher potential access levels in the AKS cluster, but no public exploit or CVSS score is currently available. Microsoft recommends applying the latest AKS updates or following vendor-issued guidance to remediate the issue.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
-    "publishedAt": "2026-12-09T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-136558"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-publishes-aks-elevation-of-privilege-cve",
-      "article-da77b9d8",
-      "da77b9d8",
-      "microsoft-publishes-aks-elevation-of-privilege-cve-1fcdce"
-    ]
-  },
-  {
-    "slug": "microsoft-removes-cve-2026-142748-from-updates-5361d886",
-    "title": "Microsoft Removes CVE-2026-142748 from Updates",
-    "summary": "Microsoft removed incorrectly added rows referencing CVE-2026-142748, a .NET Framework remote code execution vulnerability, from its Security Updates table. The CVE was mistakenly listed; no active exploitation or patch was required, and the vulnerability was not present in the product. Users should verify that their systems are not affected and no further action is needed beyond standard update practices.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Microsoft MSRC",
-    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-    "publishedAt": "2026-12-09T16:00:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-removes-cve-2026-142748-from-updates",
-      "article-5361d886",
-      "5361d886",
-      "microsoft-removes-cve-2026-142748-from-updates-1fc180"
-    ]
-  },
-  {
-    "slug": "cisco-secure-email-gateway-allows-root-code-inject-ca154162",
-    "title": "Cisco Secure Email Gateway Allows Root Code Injection",
-    "summary": "A code injection flaw in Cisco AsyncOS’s Anti-Spam engine lets unauthenticated attackers embed malicious SMTP headers, executing arbitrary commands with root privileges. The issue stems from inadequate header parsing, allowing crafted emails to bypass validation and trigger the injection. Cisco released a patch; administrators should apply it immediately and consider disabling legacy header processing temporarily.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Cisco PSIRT",
-    "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1",
-    "publishedAt": "2026-12-09T16:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cisco-secure-email-gateway-allows-root-code-inject",
-      "article-ca154162",
-      "ca154162",
-      "cisco-secure-email-gateway-allows-root-code-inject-4cb62a",
-      "cisco-secure-email-gateway-allows-root-code-injection"
-    ]
-  },
-  {
-    "slug": "iis2bleed-exploits-asp-net-keys-enables-rce-36ff4e59",
-    "title": "IIS2Bleed Exploits ASP.NET Keys, Enables RCE",
-    "summary": "IIS2Bleed (CVE-2026-145705) lets unauthenticated attackers read server memory on Windows IIS, exposing ASP.NET cryptographic keys. In certain IIS/ASP.NET setups, the flaw can trigger remote code execution, granting attackers full control of the web server. Microsoft released a patch; administrators should apply it immediately and ensure ASP.NET keys are not exposed in memory dumps.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-    "publishedAt": "2026-12-09T15:52:58.000Z",
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "iis2bleed-exploits-asp-net-keys-enables-rce",
-      "article-36ff4e59",
-      "36ff4e59",
-      "iis2bleed-exploits-asp-net-keys-enables-rce-3b43ec"
-    ]
-  },
-  {
-    "slug": "linux-bug-enables-sandbox-escape-in-claude-cowork-6bd5154f",
-    "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-    "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-    "publishedAt": "2026-12-09T15:41:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "linux-bug-enables-sandbox-escape-in-claude-cowork",
-      "article-6bd5154f",
-      "6bd5154f",
-      "linux-bug-enables-sandbox-escape-in-claude-cowork-558e07"
-    ]
-  },
-  {
-    "slug": "microsoft-iis-vulnerability-cve-2026-142748-enable-1bebe4d8",
-    "title": "Microsoft IIS Vulnerability CVE-2026-142748 Enables Wormable RCE",
-    "summary": "A full remote code execution flaw in Microsoft IIS, identified as CVE-2026-142748, has been publicly disclosed and is actively exploitable. The vulnerability allows attackers to execute arbitrary code with system privileges, and its simplicity enables wormable propagation across unpatched servers. Microsoft has released an out-of-band patch; administrators should apply the update immediately and monitor for suspicious activity.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33592",
-    "publishedAt": "2026-12-09T15:34:03.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-iis-vulnerability-cve-2026-142748-enable",
-      "article-1bebe4d8",
-      "1bebe4d8",
-      "microsoft-iis-vulnerability-cve-2026-142748-enable-57dd82",
-      "microsoft-iis-vulnerability-cve-2026-142748-enables-wormable"
-    ]
-  },
-  {
-    "slug": "2026-social-engineering-reveals-identity-verificat-aa6e2dbe",
-    "title": "2026 Social Engineering Reveals Identity Verification Weaknesses",
-    "summary": "Social engineering incidents in 2026 exposed significant gaps in employee identity verification, including IT support impersonation and fraudulent recruitment. Specops Software analyzed these attacks, highlighting that weak onboarding procedures and inadequate account recovery controls enable credential misuse. Organizations should review and tighten onboarding workflows, enforce multi-factor authentication, and update recovery policies to mitigate future social engineering threats.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-    "publishedAt": "2026-12-09T15:01:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "2026-social-engineering-reveals-identity-verificat",
-      "article-aa6e2dbe",
-      "aa6e2dbe",
-      "2026-social-engineering-reveals-identity-verificat-4985d8",
-      "2026-social-engineering-reveals-identity-verification-weakne"
     ]
   }
 ];

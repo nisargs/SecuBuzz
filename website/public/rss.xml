@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:47:06 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>US Gov Servers Compromised via NemesIIS Exploit</title>
+      <link>https://secubuzz.com/news/us-gov-servers-compromised-via-nemesiis-exploit-093d9aee</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/us-gov-servers-compromised-via-nemesiis-exploit-093d9aee</guid>
+      <description><![CDATA[A Chinese-speaking actor reportedly used the Artex framework to deploy webshells on U.S. government servers, exploiting the NemesIIS vulnerability. The flaw permits unauthenticated remote code execution on Microsoft IIS, enabling attackers to install ransomware and exfiltrate data without logging in. Security teams should apply the CVE-2026-142748 patch, disable unused IIS features, and monitor for webshell indicators.]]></description>
+      <pubDate>Mon, 14 Dec 2026 11:03:06 GMT</pubDate>
+      <source url="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Mailbird Installers Compromised with Malware</title>
+      <link>https://secubuzz.com/news/mailbird-installers-compromised-with-malware-62854a45</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mailbird-installers-compromised-with-malware-62854a45</guid>
+      <description><![CDATA[Mailbird reported that Windows installers and in-app updates for 4.38.2 were tampered to include malware, potentially granting attackers a foothold on affected systems. The malicious code could allow remote execution and data exfiltration, but Mailbird has not confirmed any exploitation incidents. Users should verify installer integrity, avoid downloading from untrusted sources, and apply the latest Mailbird patch once released.]]></description>
+      <pubDate>Mon, 14 Dec 2026 10:59:08 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html">The Hacker News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>iPhone Zero-Day Enables App Data Theft</title>
+      <link>https://secubuzz.com/news/iphone-zero-day-enables-app-data-theft-d707aa58</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/iphone-zero-day-enables-app-data-theft-d707aa58</guid>
+      <description><![CDATA[Hotd0g, a newly disclosed iPhone zero-day, targets iOS 15.0-27.3 RC, letting malicious apps read and modify files normally isolated from other apps. The flaw bypasses app-sandboxing, enabling unauthorized data access without user interaction, and currently lacks an Apple patch or CVE. Teams should monitor app sources, enforce sandbox policies, and apply future iOS updates once Apple releases a patch.]]></description>
+      <pubDate>Mon, 14 Dec 2026 10:42:57 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/new-iphone-zero-day/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>UKAEA Shuts Microsoft Services After Cyber Incident</title>
+      <link>https://secubuzz.com/news/ukaea-shuts-microsoft-services-after-cyber-inciden-47b560d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ukaea-shuts-microsoft-services-after-cyber-inciden-47b560d4</guid>
+      <description><![CDATA[The UK Atomic Energy Authority disabled several Microsoft services following a cyber incident that prompted precautionary measures. The incident details remain undisclosed, but the agency confirmed the shutdown to mitigate potential compromise of its fusion research infrastructure. Security teams should monitor for related alerts and ensure Microsoft services are updated to the latest security patches.]]></description>
+      <pubDate>Mon, 14 Dec 2026 10:05:56 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/">Help Net Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Etherscan Servers Breached via ASP.NET and IIS CVEs</title>
       <link>https://secubuzz.com/news/etherscan-servers-breached-via-asp-net-and-iis-cve-f47c5556</link>
@@ -15,6 +51,15 @@
       <pubDate>Mon, 14 Dec 2026 10:03:00 GMT</pubDate>
       <source url="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html">The Hacker News</source>
       <category>CVE</category>
+    </item>
+    <item>
+      <title>Certbot 5.11.0 Defaults to P-384 Keys After NSA Alert</title>
+      <link>https://secubuzz.com/news/certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al-1f0763af</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/certbot-5-11-0-defaults-to-p-384-keys-after-nsa-al-1f0763af</guid>
+      <description><![CDATA[Certbot 5.11.0 changes the default key for new ECDSA HTTPS certificates from P-256 to P-384. The update follows an NSA warning that P-256 may be vulnerable to future quantum attacks, but it does not replace existing certificates. Operators should install the new release and, if they reuse keys, manually rotate private keys to P-384 to maintain security.]]></description>
+      <pubDate>Mon, 14 Dec 2026 09:53:36 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/certbot-5-11-0-p-384/">Cyber Security News</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>India Mandates SIM Binding for Messaging Apps</title>
@@ -53,6 +98,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Samba LDAP Crash Vulnerability Fixed in Ubuntu 20.04, 22.04</title>
+      <link>https://secubuzz.com/news/samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-3103b3d0</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/samba-ldap-crash-vulnerability-fixed-in-ubuntu-20-3103b3d0</guid>
+      <description><![CDATA[A Samba LDAP server flaw allows unauthenticated clients to send an extended response as the first message, potentially causing a crash. The vulnerability, which triggers a denial-of-service, is not exploited in the wild but can be leveraged by attackers to disrupt services. Ubuntu has released patches for 20.04 LTS and 22.04 LTS; administrators should apply the update to prevent crashes.]]></description>
+      <pubDate>Mon, 14 Dec 2026 09:03:49 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9791-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>APEXX Global Breach Affects 575,000 Airline Customers</title>
+      <link>https://secubuzz.com/news/apexx-global-breach-affects-575-000-airline-custom-3f507564</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apexx-global-breach-affects-575-000-airline-custom-3f507564</guid>
+      <description><![CDATA[A breach at payment provider APEXX Global exposed personal data of over 575,000 customers linked to three European airlines. The incident involved unauthorized access to payment records, potentially compromising credit card details and personal identifiers. Affected airlines should notify customers, reset credentials, and conduct forensic investigations to assess the breach scope.]]></description>
+      <pubDate>Mon, 14 Dec 2026 09:02:47 GMT</pubDate>
+      <source url="https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>Microsoft Issues Emergency Patch for Bluetooth Calling Bug</title>
       <link>https://secubuzz.com/news/microsoft-issues-emergency-patch-for-bluetooth-cal-86c6d5b9</link>
       <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-emergency-patch-for-bluetooth-cal-86c6d5b9</guid>
@@ -78,6 +141,15 @@
       <pubDate>Mon, 14 Dec 2026 08:01:00 GMT</pubDate>
       <source url="https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2">Malwarebytes Labs</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Exploit CVE-2026-140097 Enables Vite Backdoor</title>
+      <link>https://secubuzz.com/news/exploit-cve-2026-140097-enables-vite-backdoor-d751f31d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/exploit-cve-2026-140097-enables-vite-backdoor-d751f31d</guid>
+      <description><![CDATA[Threat actors are exploiting CVE-2026-140097, a critical improper escaping flaw in Vite, to deploy a backdoor that harvests credentials and tokens. The vulnerability, rated CVSS 9.1, allows remote code execution via crafted input, and has been observed in the wild. Vite maintainers have released a patch; users should update immediately and monitor for suspicious activity on AI tool integrations.]]></description>
+      <pubDate>Mon, 14 Dec 2026 07:57:25 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html">The Hacker News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Top Ten SOAR Tools for Finance 2027</title>
@@ -384,78 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 22:14:47 GMT</pubDate>
       <source url="https://socket.dev/blog/zotero-mcp-compromise">Socket.dev</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic</title>
-      <link>https://secubuzz.com/news/cve-2026-150127-resource-exhaustion-via-crafted-qu-97fb37f0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-150127-resource-exhaustion-via-crafted-qu-97fb37f0</guid>
-      <description><![CDATA[Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.]]></description>
-      <pubDate>Fri, 11 Dec 2026 21:56:36 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CVE-2026-149916 Causes DoS in s2n-quic FIPS Builds</title>
-      <link>https://secubuzz.com/news/cve-2026-149916-causes-dos-in-s2n-quic-fips-builds-7d63446d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-149916-causes-dos-in-s2n-quic-fips-builds-7d63446d</guid>
-      <description><![CDATA[CVE-2026-149916 lets an unauthenticated peer cause a denial-of-service in s2n-quic servers built with the FIPS TLS provider. The flaw drops all QUIC connections and halts new ones until a restart, while clients may also fail on retry packets; non-FIPS builds are safe. Apply the latest s2n-quic patch or disable the FIPS TLS provider to mitigate the service disruption.]]></description>
-      <pubDate>Fri, 11 Dec 2026 21:56:26 GMT</pubDate>
-      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/">AWS Security Bulletins</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says</title>
-      <link>https://secubuzz.com/news/cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/cisa-failed-to-test-cyber-tools-deployed-to-nearly-82123cd5</guid>
-      <description><![CDATA[The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.]]></description>
-      <pubDate>Fri, 11 Dec 2026 21:22:00 GMT</pubDate>
-      <source url="https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies">The Record</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Chaos Ransomware Group Takedown, Four Arrests</title>
-      <link>https://secubuzz.com/news/chaos-ransomware-group-takedown-four-arrests-fdbe1917</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/chaos-ransomware-group-takedown-four-arrests-fdbe1917</guid>
-      <description><![CDATA[International police forces dismantled the Chaos ransomware network, arresting four members in a coordinated operation. The takedown followed investigations that linked the group to multiple extortion campaigns targeting businesses, though no new attacks were reported during the operation. Law enforcement agencies released a statement urging organizations to remain vigilant against ransomware threats and report suspicious activity.]]></description>
-      <pubDate>Fri, 11 Dec 2026 21:13:30 GMT</pubDate>
-      <source url="https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4">Dark Reading</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 9.6 EUS to Fix Privilege Escalation Vulnerabilities</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-6-eus-to-f-c7df8ba6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-6-eus-to-f-c7df8ba6</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 9.6 EUS to address multiple privilege-escalation and denial-of-service vulnerabilities. The patch fixes several kernel bugs referenced by CVE identifiers, none of which have been actively exploited yet. Security teams should apply the RHSA-2026:113789 update immediately and verify kernel integrity to mitigate potential risks.]]></description>
-      <pubDate>Fri, 11 Dec 2026 21:10:59 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113789">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Principal Blocks Millions from Retirement Accounts After Cyberattack</title>
-      <link>https://secubuzz.com/news/principal-blocks-millions-from-retirement-accounts-ded5a001</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/principal-blocks-millions-from-retirement-accounts-ded5a001</guid>
-      <description><![CDATA[Principal, a major investment firm, suffered a cyberattack that forced its customer-facing systems offline on December 3, blocking millions of users from accessing retirement accounts. The attack’s vector remains undisclosed, but the outage halted account transactions and disrupted financial operations. Principal is restoring services, with no public patch announced; customers should monitor account activity for anomalies.]]></description>
-      <pubDate>Fri, 11 Dec 2026 21:02:00 GMT</pubDate>
-      <source url="https://therecord.media/principal-investments-cyberattack-disruption-for-customers">The Record</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>pgAdmin 4 Vulnerabilities Prompt Update Advisory</title>
-      <link>https://secubuzz.com/news/pgadmin-4-vulnerabilities-prompt-update-advisory-b9187a4e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pgadmin-4-vulnerabilities-prompt-update-advisory-b9187a4e</guid>
-      <description><![CDATA[Canadian Centre for Cyber Security disclosed vulnerabilities in pgAdmin 4 versions before 9.20, affecting PostgreSQL’s web administration interface. The bugs enable unauthenticated attackers to alter database settings and potentially run arbitrary code, though no public exploit is available. Users should review the advisory and install pgAdmin 4 v9.20 or later patches to close the security gap.]]></description>
-      <pubDate>Fri, 11 Dec 2026 20:19:21 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Ryanair Confirms 500k Passenger Data Breach at Payment Provider APEXX</title>
-      <link>https://secubuzz.com/news/ryanair-confirms-500k-passenger-data-breach-at-pay-11557053</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ryanair-confirms-500k-passenger-data-breach-at-pay-11557053</guid>
-      <description><![CDATA[Ryanair confirmed a data breach at payment processor APEXX that exposed personal information of roughly 500,000 passengers, including names, contact details, and booking references. The compromise occurred within APEXX’s systems, not Ryanair’s infrastructure, and did not involve payment data or financial loss. Ryanair notified affected customers, advised monitoring accounts, and APEXX is investigating the incident while implementing additional security controls.]]></description>
-      <pubDate>Fri, 11 Dec 2026 20:16:48 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/">BleepingComputer</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>
