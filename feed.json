@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+    "title": "AiSOC: Open-Source AI SOC Platform",
+    "headline": "AiSOC: Open-Source AI SOC Platform",
+    "summary": "AiSOC is an open-source platform that automates SOC operations using AI agents to triage and investigate alerts. It ingests data from existing security products, applies detection rules, groups alerts into incidents, and logs each step. Deploying AiSOC streamlines alert handling, but teams must integrate it with current tools and monitor AI decisions for accuracy.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-14T07:00:23.000Z",
+    "ingestedAt": "2026-12-14T07:43:08.134Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+    "additionalSources": []
+  },
+  {
     "id": "https://isc.sans.edu/diary/rss/33622",
     "sourceUrl": "https://isc.sans.edu/diary/rss/33622",
     "title": "Phishing Email Uses HTML Credential Stealer",
@@ -32,6 +48,22 @@
     "additionalSources": []
   },
   {
+    "id": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
+    "title": "Job Seekers Avoid Questions That Shield Them From Scams",
+    "headline": "Job Seekers Avoid Questions That Shield Them From Scams",
+    "summary": "LinkedIn reports that nearly one in three U.S. professionals have fallen victim to job scams. The FBI’s IC3 logged employment scam complaints in 2025, totaling hundreds of millions in losses. Security teams should educate candidates on red flags, enforce verification, and monitor postings for deceptive patterns to mitigate future losses.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "publishedAt": "2026-12-14T06:00:07.000Z",
+    "ingestedAt": "2026-12-14T07:43:08.135Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
     "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
     "title": "Trustd Mobile Offers iOS Device and Network Security",
@@ -45,6 +77,22 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://cybersecuritynews.com/meta-outage/",
+    "sourceUrl": "https://cybersecuritynews.com/meta-outage/",
+    "title": "Meta Outage Hits Instagram, Facebook, WhatsApp",
+    "headline": "Meta Outage Hits Instagram, Facebook, WhatsApp",
+    "summary": "On December 14, 2026, Meta experienced a widespread outage affecting WhatsApp, Instagram, and Facebook users worldwide. Users reported issues such as blocked photo and video uploads on WhatsApp, failed post publishing on Facebook, and feed loading errors on Instagram. Meta has not yet released a root cause, but teams are monitoring system logs and deploying fixes to restore full functionality.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-14T05:08:51.000Z",
+    "ingestedAt": "2026-12-14T07:43:08.135Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/meta-outage/",
     "additionalSources": []
   },
   {
@@ -8301,59 +8349,6 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://cybersecuritynews.com/ai-powered-malware-2/",
-    "sourceUrl": "https://cybersecuritynews.com/ai-powered-malware-2/",
-    "title": "Neural Override AI Malware Chooses Encryption and Security Disable",
-    "headline": "Neural Override AI Malware Chooses Encryption and Security Disable",
-    "summary": "Neural Override, a Windows Trojan, embeds an AI model that autonomously chooses to encrypt files or disable Windows security services. It receives Telegram commands but also runs an autopilot mode selecting built-in actions, allowing stealthy operation without operator input. Defenders should block Telegram bot traffic and apply the latest Windows security patches to reduce infection risk.",
-    "category": "RANSOMWARE",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "publishedAt": "2026-12-09T14:08:31.000Z",
-    "ingestedAt": "2026-12-09T15:00:36.212Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cybersecuritynews.com/ai-powered-malware-2/",
-    "additionalSources": []
-  },
-  {
-    "id": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
-    "sourceUrl": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
-    "title": "Russian-Linked Group Caspian Raven Targets Central Asian Energy and Defense Sectors",
-    "headline": "Russian-Linked Group Caspian Raven Targets Central Asian Energy and Defense Sectors",
-    "summary": "A Russian-linked state-sponsored threat actor dubbed Caspian Raven targeted defense and energy organizations across Kazakhstan and Uzbekistan. Attackers deployed PuTTY’s Plink utility to construct unauthorized SSH tunnels, facilitating data exfiltration and persistent network access. Security teams should monitor SSH traffic for anomalous Plink signatures, enforce strict network segmentation, and restrict SSH tunneling capabilities.",
-    "category": "NATION_STATE",
-    "severity": "HIGH",
-    "source": "Check Point Research",
-    "publishedAt": "2026-12-09T14:00:31.000Z",
-    "ingestedAt": "2026-12-09T19:43:21.667Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
-    "additionalSources": [
-      {
-        "source": "The Record",
-        "sourceUrl": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
-      }
-    ]
-  },
-  {
-    "id": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-    "sourceUrl": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-    "title": "Cloudflare Adds Consent-Aware RUM to Zaraz",
-    "headline": "Cloudflare Adds Consent-Aware RUM to Zaraz",
-    "summary": "Cloudflare now links its Real User Monitoring to the Zaraz tag manager, collecting performance data only after visitor consent. The feature automatically blocks data collection from the European Economic Area, UK, and Switzerland on free plans, meeting GDPR and ePrivacy rules. Admins can enable consent prompts and configure opt-in settings via the Cloudflare dashboard, preserving compliance while retaining RUM insights.",
-    "category": "GENERAL",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "publishedAt": "2026-12-09T14:00:00.000Z",
-    "ingestedAt": "2026-12-09T19:43:25.091Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
     "additionalSources": []
   }
 ]
