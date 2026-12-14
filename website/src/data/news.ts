@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "akira-ransomware-disrupted-in-global-takedown-of-3-59130591",
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "publishedAt": "2026-12-14T16:36:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "akira-ransomware-disrupted-in-global-takedown-of-3",
+      "article-59130591",
+      "59130591",
+      "akira-ransomware-disrupted-in-global-takedown-of-3-520d9b",
+      "akira-ransomware-disrupted-in-global-takedown-of-300-servers"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113964-important-postgresql-16-security-8e54c0f4",
+    "title": "RHSA-2026:113964: Important: postgresql:16 security update",
+    "summary": "An update for the postgresql:16 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113964",
+    "publishedAt": "2026-12-14T15:48:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113964-important-postgresql-16-security",
+      "article-8e54c0f4",
+      "8e54c0f4",
+      "rhsa-2026-113964-important-postgresql-16-security-2ef005",
+      "rhsa-2026-113964-important-postgresql-16-security-update"
+    ]
+  },
+  {
+    "slug": "backups-become-core-security-control-for-msps-62d0b5d8",
+    "title": "Backups Become Core Security Control for MSPs",
+    "summary": "Ransomware actors increasingly target backup infrastructure to eliminate recovery options before encrypting systems, exposing MSPs to higher risk. The attack vector exploits the assumption that backups are passive, allowing adversaries to delete or corrupt backup data, thereby preventing post-breach restoration. Kaseya recommends MSPs treat backups as a core security control, integrating prevention, detection, and recovery to maintain client resilience.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "publishedAt": "2026-12-14T15:01:11.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "backups-become-core-security-control-for-msps",
+      "article-62d0b5d8",
+      "62d0b5d8",
+      "backups-become-core-security-control-for-msps-566dce"
+    ]
+  },
+  {
+    "slug": "gift-card-outages-affect-european-families-92536f53",
+    "title": "Gift Card Outages Affect European Families",
+    "summary": "Three European gift card providers experienced security incidents that caused outages, shutting down Red Cross grocery cards for days. The incidents disrupted payment services for families relying on these cards, though no data breach was reported. Providers are investigating root causes and have not released patches; users should monitor for service restoration.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
+    "publishedAt": "2026-12-14T14:55:24.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gift-card-outages-affect-european-families",
+      "article-92536f53",
+      "92536f53",
+      "gift-card-outages-affect-european-families-51ba0f"
+    ]
+  },
+  {
     "slug": "europol-seizes-300-servers-supporting-akira-ransom-f2360343",
     "title": "Europol Seizes 300 Servers Supporting Akira Ransomware",
     "summary": "Europol disrupted over 300 servers and domains used by Akira ransomware, a group attacking businesses, schools, healthcare, and government. The operation targeted bulletproof hosting that kept criminal infrastructure online and resulted in a Romanian arrest of a suspect linked to the provider. Security teams should monitor hosting domains and coordinate with international partners to dismantle ransomware supply chains.",
@@ -174,6 +248,47 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "puppet-vulnerabilities-expose-credentials-and-enab-3f1a4697",
+    "title": "Puppet Vulnerabilities Expose Credentials and Enable RCE",
+    "summary": "Puppet software has two critical flaws that expose HTTP credentials and enable arbitrary code execution on the Puppet Server. CVE-2021-27023 forwards credentials during redirects to external hosts, while CVE-2026-115731 lets trusted agent certificates trigger code execution, affecting Ubuntu 18.04-22.04 LTS. Ubuntu patches are available; administrators should upgrade Puppet to the latest version and verify redirect handling to mitigate credential leakage.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9797-1",
+    "publishedAt": "2026-12-14T14:23:56.000Z",
+    "cves": [
+      "CVE-2021-27023",
+      "CVE-2026-115731"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "puppet-vulnerabilities-expose-credentials-and-enab",
+      "article-3f1a4697",
+      "3f1a4697",
+      "puppet-vulnerabilities-expose-credentials-and-enab-7e22e5",
+      "puppet-vulnerabilities-expose-credentials-and-enable-rce"
+    ]
+  },
+  {
+    "slug": "gnu-binutils-gprofng-creates-insecure-temp-directo-d31ef894",
+    "title": "GNU binutils gprofng creates insecure temp directories",
+    "summary": "The gprofng profiler in GNU binutils creates temporary directories insecurely, allowing local attackers to overwrite files owned by other users. The flaw allows privilege escalation by modifying files the profiler can alter, potentially compromising build environments. Patches are in newer binutils releases; update or apply the temporary directory fix to mitigate.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9794-1",
+    "publishedAt": "2026-12-14T14:23:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gnu-binutils-gprofng-creates-insecure-temp-directo",
+      "article-d31ef894",
+      "d31ef894",
+      "gnu-binutils-gprofng-creates-insecure-temp-directo-7e22f0",
+      "gnu-binutils-gprofng-creates-insecure-temp-directories"
+    ]
+  },
+  {
     "slug": "mbed-tls-exposes-dos-impersonation-revocation-flaw-93c357db",
     "title": "Mbed TLS Exposes DoS, Impersonation, Revocation Flaws",
     "summary": "Mbed TLS has three flaws enabling denial of service, impersonation, or revocation bypass. CVE-2026-50582 permits excessive CPU use parsing encrypted private keys; CVE-2026-90470 mismatches wildcard DNS names, enabling spoofing; CVE-2026-90475 drops revocation data on memory exhaustion, letting revoked certificates be accepted. Ubuntu released patches for all affected Mbed TLS versions; administrators should upgrade immediately to mitigate denial-of-service and impersonation risks.",
@@ -232,6 +347,25 @@ export const news: NewsBrief[] = [
       "8a750f89",
       "pre-security-s-forenseek-uses-ai-agents-to-reconst-55a088",
       "pre-security-s-forenseek-uses-ai-agents-to-reconstruct-data-"
+    ]
+  },
+  {
+    "slug": "deloitte-breach-reveals-payroll-data-bank-account-ded86dbc",
+    "title": "Deloitte breach reveals payroll data, bank account numbers",
+    "summary": "Deloitte disclosed that an unauthorized third party accessed internal payroll records, potentially exposing employees’ Social Security and bank account numbers. The breach involved sensitive compensation details and personal identifiers, raising concerns over identity theft and financial fraud. Deloitte notified affected personnel and filed a notification with the California Attorney General; remediation steps include monitoring accounts and updating security controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
+    "publishedAt": "2026-12-14T14:12:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "deloitte-breach-reveals-payroll-data-bank-account",
+      "article-ded86dbc",
+      "ded86dbc",
+      "deloitte-breach-reveals-payroll-data-bank-account-691b1c",
+      "deloitte-breach-reveals-payroll-data-bank-account-numbers"
     ]
   },
   {
@@ -558,6 +692,24 @@ export const news: NewsBrief[] = [
       "9ecbbb00",
       "us-government-iis-servers-compromised-by-nemesiis-3536cf",
       "us-government-iis-servers-compromised-by-nemesiis-vulnerabil"
+    ]
+  },
+  {
+    "slug": "uk-blames-russia-for-energy-sector-cyberattack-49019550",
+    "title": "UK Blames Russia for Energy Sector Cyberattack",
+    "summary": "The UK government attributed a June cyberattack on the energy sector to Russia, according to the British Leader. The attack reportedly had limited impact and did not threaten the national energy supply, though details were not disclosed. No patch or technical mitigation is required; the incident underscores the need for continued monitoring of critical infrastructure.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+    "publishedAt": "2026-12-14T11:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-blames-russia-for-energy-sector-cyberattack",
+      "article-49019550",
+      "49019550",
+      "uk-blames-russia-for-energy-sector-cyberattack-3dba90"
     ]
   },
   {
@@ -982,6 +1134,27 @@ export const news: NewsBrief[] = [
       "article-c82c7db5",
       "c82c7db5",
       "aisoc-open-source-ai-soc-platform-6dfd87"
+    ]
+  },
+  {
+    "slug": "sshole-password-authentication-bypass-cve-2026-123-3732b1ff",
+    "title": "SSHole password authentication bypass (CVE-2026-123158)",
+    "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). An example of a platform using musl libc without PAM is Alpine Linux.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Fortinet FortiGuard PSIRT",
+    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+    "publishedAt": "2026-12-14T07:00:00.000Z",
+    "cves": [
+      "CVE-2026-123158"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "sshole-password-authentication-bypass-cve-2026-123",
+      "article-3732b1ff",
+      "3732b1ff",
+      "sshole-password-authentication-bypass-cve-2026-123-3bcda5",
+      "sshole-password-authentication-bypass-cve-2026-123158"
     ]
   },
   {
@@ -9602,171 +9775,6 @@ export const news: NewsBrief[] = [
       "526bb6d2",
       "google-advises-chrome-vulnerability-in-stable-chan-170ca7",
       "google-advises-chrome-vulnerability-in-stable-channel"
-    ]
-  },
-  {
-    "slug": "mongodb-security-advisory-av26-1245-8c229224",
-    "title": "MongoDB security advisory (AV26-1245)",
-    "summary": "Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245",
-    "publishedAt": "2026-12-09T18:39:48.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "mongodb-security-advisory-av26-1245",
-      "article-8c229224",
-      "8c229224",
-      "mongodb-security-advisory-av26-1245-399fb6"
-    ]
-  },
-  {
-    "slug": "watchguard-security-advisory-av26-1244-497440c2",
-    "title": "WatchGuard security advisory (AV26-1244)",
-    "summary": "Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244",
-    "publishedAt": "2026-12-09T18:32:23.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "watchguard-security-advisory-av26-1244",
-      "article-497440c2",
-      "497440c2",
-      "watchguard-security-advisory-av26-1244-3353fc"
-    ]
-  },
-  {
-    "slug": "artist-explores-coding-from-algoraves-to-quantum-e7853ce7",
-    "title": "Artist Explores Coding from Algoraves to Quantum",
-    "summary": "GitHub Blog interviewed computational artist Char Stiles about continuous learning in creative coding. Stiles discussed projects spanning algoraves, generative art, and quantum computing, emphasizing interdisciplinary experimentation. The interview highlights how curiosity drives innovation across emerging technology domains, encouraging developers to explore beyond conventional boundaries in the rapidly evolving tech landscape.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "GitHub Security Blog",
-    "sourceUrl": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "publishedAt": "2026-12-09T18:29:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "artist-explores-coding-from-algoraves-to-quantum",
-      "article-e7853ce7",
-      "e7853ce7",
-      "artist-explores-coding-from-algoraves-to-quantum-4a71e7"
-    ]
-  },
-  {
-    "slug": "cloudflare-graphql-api-threat-hunting-guide-5f273400",
-    "title": "Cloudflare GraphQL API Threat Hunting Guide",
-    "summary": "Cloudflare’s GraphQL Analytics API exposes origin-direct traffic, revealing attacks that bypass a Web Application Firewall like NemesIIS. The guide advises closing any direct IP or port access gaps so the WAF forwards all traffic before querying the GraphQL dataset. Security teams should run the sample queries to detect anomalous patterns, validate WAF coverage, and apply firewall rule updates.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SANS Internet Storm Center",
-    "sourceUrl": "https://isc.sans.edu/diary/rss/33594",
-    "publishedAt": "2026-12-09T18:12:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-graphql-api-threat-hunting-guide",
-      "article-5f273400",
-      "5f273400",
-      "cloudflare-graphql-api-threat-hunting-guide-57dd82"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-resource-agents-security-update-3d189298",
-    "title": "Red Hat Releases Resource-Agents Security Update",
-    "summary": "Red Hat released an important security update for the resource-agents package on RHEL 8.8 for SAP and Telecommunications Update Services. The update addresses multiple vulnerabilities, each with a CVSS base score detailed in the referenced CVE links, but no active exploitation is reported. Users should apply the update immediately or install the latest resource-agents package to mitigate potential risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111580",
-    "publishedAt": "2026-12-09T18:11:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-resource-agents-security-update",
-      "article-3d189298",
-      "3d189298",
-      "red-hat-releases-resource-agents-security-update-2eef0d"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111509-important-kernel-security-bug-fix-795fd55a",
-    "title": "RHSA-2026:111509: Important: kernel security, bug fix, and enhancement update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111509",
-    "publishedAt": "2026-12-09T18:09:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111509-important-kernel-security-bug-fix",
-      "article-795fd55a",
-      "795fd55a",
-      "rhsa-2026-111509-important-kernel-security-bug-fix-2eef0c",
-      "rhsa-2026-111509-important-kernel-security-bug-fix-and-enhan"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111466-important-openssl-security-bug-fi-e5ce2293",
-    "title": "RHSA-2026:111466: Important: openssl security, bug fix, and enhancement update",
-    "summary": "An update for openssl is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111466",
-    "publishedAt": "2026-12-09T18:07:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111466-important-openssl-security-bug-fi",
-      "article-e5ce2293",
-      "e5ce2293",
-      "rhsa-2026-111466-important-openssl-security-bug-fi-2eef09",
-      "rhsa-2026-111466-important-openssl-security-bug-fix-and-enha"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111579-important-resource-agents-securit-0ab83cc6",
-    "title": "RHSA-2026:111579: Important: resource-agents security update",
-    "summary": "An update for resource-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111579",
-    "publishedAt": "2026-12-09T18:01:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111579-important-resource-agents-securit",
-      "article-0ab83cc6",
-      "0ab83cc6",
-      "rhsa-2026-111579-important-resource-agents-securit-2eef0d",
-      "rhsa-2026-111579-important-resource-agents-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111464-moderate-luksmeta-security-update-215f2817",
-    "title": "RHSA-2026:111464: Moderate: luksmeta security update",
-    "summary": "An update for luksmeta is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111464",
-    "publishedAt": "2026-12-09T18:01:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111464-moderate-luksmeta-security-update",
-      "article-215f2817",
-      "215f2817",
-      "rhsa-2026-111464-moderate-luksmeta-security-update-2eef09"
     ]
   }
 ];
