@@ -11,6 +11,24 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "new-booba-extortion-group-targets-healthcare-87636856",
+    "title": "New Booba Extortion Group Targets Healthcare",
+    "summary": "Unit 42 reports the Booba Project, a new extortion group targeting medical organizations through ransomware tactics. The group leverages credential theft and encrypted data exfiltration, causing operational downtime and patient data exposure, though no public exploit details are disclosed. Security teams should enforce multi-factor authentication, isolate critical systems, and maintain up-to-date backups to mitigate potential attacks.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Unit 42",
+    "sourceUrl": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+    "publishedAt": "2026-12-14T23:00:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "new-booba-extortion-group-targets-healthcare",
+      "article-87636856",
+      "87636856",
+      "new-booba-extortion-group-targets-healthcare-e556a0"
+    ]
+  },
+  {
     "slug": "issue-with-aws-defect-detection-application-edge-c-15c76a81",
     "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
     "summary": "Bulletin ID: 2026-216-AWS Publication Date: 12/14/2026 12:00 PM PST Description: We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32.",
@@ -2644,9 +2662,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "nemesiis-exploitation-surges-as-attackers-hunt-for-e28348c3",
-    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-    "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat. The vulnerability is tracked as CVE-2026-142748.",
+    "slug": "nemesiis-exploits-target-microsoft-iis-via-critica-206a562f",
+    "title": "NemesIIS Exploits Target Microsoft IIS via Critical CVE-2026-142748 Flaw",
+    "summary": "Threat actors are actively exploiting thousands of Microsoft Internet Information Services servers, including US government agencies, via AI-driven NemesIIS attacks. Tracked as CVE-2026-142748, the critical unauthenticated remote code execution vulnerability allows adversaries to hunt for ASP.NET keys across vulnerable systems. Administrators must immediately deploy Microsoft's out-of-band security update and inspect networks for anomalous traffic or compromised credentials.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "Dark Reading",
@@ -2655,13 +2673,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-142748"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "Dark Reading",
+        "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+      }
+    ],
     "aliases": [
-      "nemesiis-exploitation-surges-as-attackers-hunt-for",
-      "article-e28348c3",
-      "e28348c3",
-      "nemesiis-exploitation-surges-as-attackers-hunt-for-24b649",
-      "nemesiis-exploitation-surges-as-attackers-hunt-for-asp-net-k"
+      "nemesiis-exploits-target-microsoft-iis-via-critica",
+      "article-206a562f",
+      "206a562f",
+      "nemesiis-exploits-target-microsoft-iis-via-critica-24b649",
+      "nemesiis-exploits-target-microsoft-iis-via-critical-cve-2026"
     ]
   },
   {
@@ -9784,27 +9807,6 @@ export const news: NewsBrief[] = [
       "ee5e703c",
       "pan-os-vulnerability-cve-2026-0343-enables-authent-7ae305",
       "pan-os-vulnerability-cve-2026-0343-enables-authenticated-rce"
-    ]
-  },
-  {
-    "slug": "usn-9755-1-tar-vulnerabilities-2423ccab",
-    "title": "USN-9755-1: tar vulnerabilities",
-    "summary": "A local attacker with write access to a directory being backed up could possibly use this issue to influence the restore process and create, rename or overwrite files outside the intended extraction directory, resulting in unauthorized file modification or privilege escalation. (CVE-2026-18477) It was discovered that tar incorrectly handled hardlink targets when extracting an archive with the --one-top-level option.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9755-1",
-    "publishedAt": "2026-12-09T22:15:28.000Z",
-    "cves": [
-      "CVE-2026-18477",
-      "CVE-2026-18508"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9755-1-tar-vulnerabilities",
-      "article-2423ccab",
-      "2423ccab",
-      "usn-9755-1-tar-vulnerabilities-7e24be"
     ]
   }
 ];
