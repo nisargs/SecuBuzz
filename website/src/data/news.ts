@@ -11,6 +11,51 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "issue-with-aws-defect-detection-application-edge-c-15c76a81",
+    "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+    "summary": "Bulletin ID: 2026-216-AWS Publication Date: 12/14/2026 12:00 PM PST Description: We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "AWS Security Bulletins",
+    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
+    "publishedAt": "2026-12-14T22:00:47.000Z",
+    "cves": [
+      "CVE-2026-150126",
+      "CVE-2026-150290",
+      "CVE-2026-150291"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "issue-with-aws-defect-detection-application-edge-c",
+      "article-15c76a81",
+      "15c76a81",
+      "issue-with-aws-defect-detection-application-edge-c-170b12",
+      "issue-with-aws-defect-detection-application-edge-cv-portal-a"
+    ]
+  },
+  {
+    "slug": "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-a5c2ac98",
+    "title": "Ubuntu 24.04 LTS uutils Coreutils ID Flaw Risks ACL",
+    "summary": "A flaw in uutils coreutils’ id utility on Ubuntu 24.04 LTS misreported group and user IDs when real and effective IDs differed. CVE-2026-35370 and CVE-2026-35371 enable local attackers to alter access control decisions in scripts parsing id output, risking privilege escalation. Ubuntu has issued a patch; administrators should update uutils-coreutils to the latest version to mitigate the vulnerability.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9800-1",
+    "publishedAt": "2026-12-14T19:42:05.000Z",
+    "cves": [
+      "CVE-2026-35370",
+      "CVE-2026-35371"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac",
+      "article-a5c2ac98",
+      "a5c2ac98",
+      "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-7e18ff",
+      "ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-acl"
+    ]
+  },
+  {
     "slug": "uk-releases-national-cyber-action-plan-d73d6488",
     "title": "UK Releases National Cyber Action Plan",
     "summary": "The UK government released its National Cyber Action Plan on December 9, outlining a strategy for cyber resilience. Developed with intelligence agencies, law enforcement, and over 500 businesses, the plan assigns responsibility to every individual, organisation, and business in the U.K. Implementation will involve policy updates, workforce development, and enhanced threat intelligence sharing to strengthen the national cyber posture.",
@@ -26,6 +71,25 @@ export const news: NewsBrief[] = [
       "article-d73d6488",
       "d73d6488",
       "uk-releases-national-cyber-action-plan-124809"
+    ]
+  },
+  {
+    "slug": "python-fastcore-library-vulnerability-unpatched-af-c33b067f",
+    "title": "Python fastcore Library Vulnerability Unpatched After Disclosure",
+    "summary": "A critical flaw in the Python fastcore library remains unpatched five months after responsible disclosure. A released proof-of-concept exploit demonstrates that the vulnerability could allow arbitrary code execution or privilege escalation in affected Python environments. Maintainers have not yet issued a fix; users should monitor the project’s issue tracker and apply any available patches when released.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "publishedAt": "2026-12-14T19:32:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "python-fastcore-library-vulnerability-unpatched-af",
+      "article-c33b067f",
+      "c33b067f",
+      "python-fastcore-library-vulnerability-unpatched-af-1035c1",
+      "python-fastcore-library-vulnerability-unpatched-after-disclo"
     ]
   },
   {
@@ -9741,62 +9805,6 @@ export const news: NewsBrief[] = [
       "article-2423ccab",
       "2423ccab",
       "usn-9755-1-tar-vulnerabilities-7e24be"
-    ]
-  },
-  {
-    "slug": "ubuntu-libxi-denial-of-service-vulnerability-5e35cde9",
-    "title": "Ubuntu libXi Denial-of-Service Vulnerability",
-    "summary": "A remote denial-of-service flaw in libXi lets attackers crash applications by sending malformed X server replies. The bug, CVE-2026-93541, mismanages reply data, causing a crash without authentication or code execution. Ubuntu patched the issue in 18.04, 20.04, 22.04, 24.04, 26.04, and 26.10; users should update to mitigate the vulnerability across all affected releases.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9756-1",
-    "publishedAt": "2026-12-09T21:41:00.000Z",
-    "cves": [
-      "CVE-2026-93541"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "ubuntu-libxi-denial-of-service-vulnerability",
-      "article-5e35cde9",
-      "5e35cde9",
-      "ubuntu-libxi-denial-of-service-vulnerability-7e24ba"
-    ]
-  },
-  {
-    "slug": "supreme-court-extends-1988-act-to-online-video-13c21cf0",
-    "title": "Supreme Court Extends 1988 Act to Online Video",
-    "summary": "The Supreme Court ruled that the 1988 Video Privacy Protection Act applies to online video consumers. The decision extends the Act’s privacy protections to digital platforms, potentially affecting targeted advertising and data broker practices. Industry stakeholders should review compliance requirements and update privacy policies to align with the expanded legal scope.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-    "publishedAt": "2026-12-09T21:32:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "supreme-court-extends-1988-act-to-online-video",
-      "article-13c21cf0",
-      "13c21cf0",
-      "supreme-court-extends-1988-act-to-online-video-baa78e"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-libreswan-update-for-rhel-9-3750f09b",
-    "title": "Red Hat Releases Libreswan Update for RHEL 9",
-    "summary": "Red Hat released a moderate-impact update for libreswan on RHEL 9, fixing several security bugs and adding enhancements. The advisory notes that each vulnerability has a CVSS base score, with links to the corresponding CVE entries for detailed severity. Red Hat recommends applying the update promptly to preserve secure IPsec operations and prevent exploitation of the identified flaws.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111605",
-    "publishedAt": "2026-12-09T21:20:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-libreswan-update-for-rhel-9",
-      "article-3750f09b",
-      "3750f09b",
-      "red-hat-releases-libreswan-update-for-rhel-9-2eef10"
     ]
   }
 ];

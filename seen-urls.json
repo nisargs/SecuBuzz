@@ -9870,5 +9870,8 @@
   "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
   "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
   "https://ubuntu.com/security/notices/USN-9799-1",
-  "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil"
+  "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil",
+  "https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/",
+  "https://ubuntu.com/security/notices/USN-9800-1",
+  "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
 ]

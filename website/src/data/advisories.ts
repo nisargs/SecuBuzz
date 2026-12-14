@@ -2,6 +2,33 @@ import type { Advisory } from '../types/advisory';
 
 export const advisories: Advisory[] = [
   {
+    "cve": "CVE-2026-150442",
+    "cveID": "CVE-2026-150442",
+    "slug": "cve-2026-150442",
+    "vendor": "npm",
+    "product": "tedious",
+    "name": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+    "dateAdded": "2026-12-14",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-1284",
+    "ransomware": false,
+    "description": "The client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. OutgoingMessageStream._write() computes the payload length as packetSize - 8. With a packet size of 8 the length is 0, so slice(0, 0) and consume(0) never shrink the buffer and the while loop never ends; it runs synchronously, blocking the Node.js event loop while pushing packets and growing the heap.",
+    "requiredAction": "Upgrade tedious to version 20.4.1 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150442"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-150447",
     "cveID": "CVE-2026-150447",
     "slug": "cve-2026-150447",
@@ -1069,6 +1096,29 @@ export const advisories: Advisory[] = [
     "source": "GITHUB"
   },
   {
+    "cve": "GHSA-667v-p4hv-c6vx",
+    "cveID": "GHSA-667v-p4hv-c6vx",
+    "slug": "ghsa-667v-p4hv-c6vx",
+    "vendor": "npm",
+    "product": "tedious",
+    "name": "Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+    "dateAdded": "2026-12-11",
+    "dueDate": "",
+    "cvss": 8.2,
+    "severity": "High",
+    "cwe": "CWE-835",
+    "ransomware": false,
+    "description": "This advisory has been withdrawn because it is a duplicate of GHSA-2mw9-3rwf-qwcg. This link is maintained to preserve external references. tedious from 0.0.5 before 20.4.1 contains an infinite loop vulnerability that allows malicious servers to hang clients by sending an unvalidated ENVCHANGE PACKET_SIZE token.",
+    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-667v-p4hv-c6vx"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-85710",
     "cveID": "CVE-2026-85710",
     "slug": "cve-2026-85710",
@@ -1226,60 +1276,6 @@ export const advisories: Advisory[] = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85989"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85722",
-    "cveID": "CVE-2026-85722",
-    "slug": "cve-2026-85722",
-    "vendor": "npm",
-    "product": "@tinyhttp/send",
-    "name": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 5.9,
-    "severity": "Medium",
-    "cwe": "CWE-23",
-    "ransomware": false,
-    "description": "res.sendFile() and res.download() in @tinyhttp/send v2.2.5 fail to check for directory traversal sequences (../) when the root option is omitted. This allows an attacker to read any file on the server filesystem accessible to the Node.js process (including /etc/passwd).",
-    "requiredAction": "Upgrade @tinyhttp/send to version 2.2.6 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85722"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85276",
-    "cveID": "CVE-2026-85276",
-    "slug": "cve-2026-85276",
-    "vendor": "Pip",
-    "product": "braintrust",
-    "name": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.7,
-    "severity": "High",
-    "cwe": "CWE-532",
-    "ransomware": false,
-    "description": "An implementation bug in Braintrust-maintained LiteLLM instrumentation caused most keyword arguments passed directly to instrumented LiteLLM calls to be included in Braintrust span metadata.",
-    "requiredAction": "Upgrade braintrust to version 0.28.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85276"
       }
     ],
     "source": "GITHUB"

@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:44:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:45:31 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS</title>
+      <link>https://secubuzz.com/news/issue-with-aws-defect-detection-application-edge-c-15c76a81</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/issue-with-aws-defect-detection-application-edge-c-15c76a81</guid>
+      <description><![CDATA[Bulletin ID: 2026-216-AWS Publication Date: 12/14/2026 12:00 PM PST Description: We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32.]]></description>
+      <pubDate>Mon, 14 Dec 2026 22:00:47 GMT</pubDate>
+      <source url="https://aws.amazon.com/security/security-bulletins/rss/2026-216-aws/">AWS Security Bulletins</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Ubuntu 24.04 LTS uutils Coreutils ID Flaw Risks ACL</title>
+      <link>https://secubuzz.com/news/ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-a5c2ac98</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-24-04-lts-uutils-coreutils-id-flaw-risks-ac-a5c2ac98</guid>
+      <description><![CDATA[A flaw in uutils coreutils’ id utility on Ubuntu 24.04 LTS misreported group and user IDs when real and effective IDs differed. CVE-2026-35370 and CVE-2026-35371 enable local attackers to alter access control decisions in scripts parsing id output, risking privilege escalation. Ubuntu has issued a patch; administrators should update uutils-coreutils to the latest version to mitigate the vulnerability.]]></description>
+      <pubDate>Mon, 14 Dec 2026 19:42:05 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9800-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>UK Releases National Cyber Action Plan</title>
       <link>https://secubuzz.com/news/uk-releases-national-cyber-action-plan-d73d6488</link>
@@ -15,6 +33,15 @@
       <pubDate>Mon, 14 Dec 2026 19:37:56 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/blog-uk/what-the-national-cyber-action-plan-means-for-uk-organisations/">Arctic Wolf</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Python fastcore Library Vulnerability Unpatched After Disclosure</title>
+      <link>https://secubuzz.com/news/python-fastcore-library-vulnerability-unpatched-af-c33b067f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/python-fastcore-library-vulnerability-unpatched-af-c33b067f</guid>
+      <description><![CDATA[A critical flaw in the Python fastcore library remains unpatched five months after responsible disclosure. A released proof-of-concept exploit demonstrates that the vulnerability could allow arbitrary code execution or privilege escalation in affected Python environments. Maintainers have not yet issued a fix; users should monitor the project’s issue tracker and apply any available patches when released.]]></description>
+      <pubDate>Mon, 14 Dec 2026 19:32:22 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/">BleepingComputer</source>
+      <category>Vulnerability</category>
     </item>
     <item>
       <title>StormBamboo Compromises Nepal Email, Spreads Malware</title>
@@ -429,33 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 13:25:50 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264">Canadian Centre for Cyber Security</source>
       <category>CVE</category>
-    </item>
-    <item>
-      <title>Dell Advises Patch for Container Storage Module Vulnerabilities</title>
-      <link>https://secubuzz.com/news/dell-advises-patch-for-container-storage-module-vu-4bba0046</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/dell-advises-patch-for-container-storage-module-vu-4bba0046</guid>
-      <description><![CDATA[Dell released advisory AV26-1263 for vulnerabilities in Container Storage Modules versions prior to 1.18.0. The flaws, detailed in DSA-2026-448, enable unauthorized access to storage data and could lead to data tampering or loss. Users should apply the Dell Container Storage Modules update or upgrade to version 1.18.0 or later to mitigate the risk.]]></description>
-      <pubDate>Mon, 14 Dec 2026 13:18:46 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Kryptos Logic Supplied Zero-Days for Predator Spyware</title>
-      <link>https://secubuzz.com/news/kryptos-logic-supplied-zero-days-for-predator-spyw-ecf28d92</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/kryptos-logic-supplied-zero-days-for-predator-spyw-ecf28d92</guid>
-      <description><![CDATA[Kryptos Logic supplied zero-day exploits that Intellexa’s Predator spyware used to compromise mobile devices from 2021 to 2024. The flaw enabled remote code execution on Android phones, allowing attackers to exfiltrate data and install persistence, with no public PoC. Kryptos Logic stopped collaboration after U.S. Treasury sanctions on Intellexa; security teams should monitor indicators and apply OS patches.]]></description>
-      <pubDate>Mon, 14 Dec 2026 13:16:33 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Zotero MCP Server Compromised: Malicious Python Package Distributes Malware to Windows and macOS</title>
-      <link>https://secubuzz.com/news/zotero-mcp-server-compromised-malicious-python-pac-cd9bb226</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zotero-mcp-server-compromised-malicious-python-pac-cd9bb226</guid>
-      <description><![CDATA[Zotero’s MCP server release process was hijacked, allowing attackers to publish a malicious Python package that installs malware on Windows and macOS. The payload harvests browser data, captures screenshots, and alters cryptocurrency addresses to exfiltrate information and manipulate transactions. Users must uninstall the compromised package and install the latest verified release, while teams should audit dependencies.]]></description>
-      <pubDate>Mon, 14 Dec 2026 13:16:08 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html">The Hacker News</source>
-      <category>Vulnerability</category>
     </item>
   </channel>
 </rss>
