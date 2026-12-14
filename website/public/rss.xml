@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:43:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:46:22 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Phishing Email Uses HTML Credential Stealer</title>
+      <link>https://secubuzz.com/news/phishing-email-uses-html-credential-stealer-863e58dd</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/phishing-email-uses-html-credential-stealer-863e58dd</guid>
+      <description><![CDATA[A phishing email titled 'December Salaris Bonus' delivered an HTML attachment that contained a credential-stealing kit. The kit exploits user interaction by parsing the HTML to harvest login credentials, but contains no malware binaries, limiting payload to credential theft. Security teams should block similar attachments, enforce attachment scanning, and educate users to avoid opening unexpected bonus emails.]]></description>
+      <pubDate>Mon, 14 Dec 2026 06:30:32 GMT</pubDate>
+      <source url="https://isc.sans.edu/diary/rss/33622">SANS Internet Storm Center</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>EU Wallet Credentials Enable Automated Bribery Attacks</title>
+      <link>https://secubuzz.com/news/eu-wallet-credentials-enable-automated-bribery-att-c604819c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/eu-wallet-credentials-enable-automated-bribery-att-c604819c</guid>
+      <description><![CDATA[Researchers showed EU Digital Identity Wallet credentials can be used as proof to trigger bribery via smart contracts or sealed hardware. By pairing a signed record with a payment contract, attackers verify evidence and transfer funds, exposing wallet holders and data-collecting services. Security teams should enforce stricter credential revocation, monitor anomalous smart contract activity, and educate users about credential misuse.]]></description>
+      <pubDate>Mon, 14 Dec 2026 06:30:18 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
     <item>
       <title>Trustd Mobile Offers iOS Device and Network Security</title>
       <link>https://secubuzz.com/news/trustd-mobile-offers-ios-device-and-network-securi-39a2bc85</link>
@@ -24,6 +42,24 @@
       <pubDate>Mon, 14 Dec 2026 05:00:12 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/">Help Net Security</source>
       <category>Ransomware</category>
+    </item>
+    <item>
+      <title>Origin Energy Investigates Cyberattack After Unauthorized Access to Household Bill Management</title>
+      <link>https://secubuzz.com/news/origin-energy-investigates-cyberattack-after-unaut-d242bd5b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/origin-energy-investigates-cyberattack-after-unaut-d242bd5b</guid>
+      <description><![CDATA[Australian energy provider Origin Energy said on Monday, December 14, that it was investigating a cyberattack at 1Bill, its wholly owned household bill management and utility connection business. Origin identified unauthorized access to 1Bill’s customer systems during security testing and took the subsidiary’s app and systems offline as a precaution.]]></description>
+      <pubDate>Mon, 14 Dec 2026 05:00:05 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/origin-energy1bill-cyberattack/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>NemesIIS Exploit Enables Rapid U.S. Gov Server Breach</title>
+      <link>https://secubuzz.com/news/nemesiis-exploit-enables-rapid-u-s-gov-server-brea-35405f6f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploit-enables-rapid-u-s-gov-server-brea-35405f6f</guid>
+      <description><![CDATA[A Chinese-speaking threat actor exploited the NemesIIS flaw in Microsoft IIS servers to compromise 81 U.S. government sites within 13 hours. CVE-2026-142748 permits unauthenticated remote code execution via classic ASP.NET, allowing attackers to deploy web shells and maintain persistence. Microsoft issued an out-of-band patch; administrators must apply it immediately and monitor for unauthorized web shell activity.]]></description>
+      <pubDate>Mon, 14 Dec 2026 04:36:29 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nemesiis-exploit/">Cyber Security News</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>Red Hat Releases Moderate RPM Security Update</title>
@@ -420,42 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 17:54:02 GMT</pubDate>
       <source url="https://ubuntu.com/security/notices/USN-9787-1">Ubuntu Security Notices</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Unpatched critical orjson Python library flaws allow code execution</title>
-      <link>https://secubuzz.com/news/unpatched-critical-orjson-python-library-flaws-all-2bcd6331</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/unpatched-critical-orjson-python-library-flaws-all-2bcd6331</guid>
-      <description><![CDATA[Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.]]></description>
-      <pubDate>Fri, 11 Dec 2026 17:48:35 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>FL Studio Issues RCE Fix for All Versions</title>
-      <link>https://secubuzz.com/news/fl-studio-issues-rce-fix-for-all-versions-db126d81</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fl-studio-issues-rce-fix-for-all-versions-db126d81</guid>
-      <description><![CDATA[Image-Line discovered a code execution flaw in FL Studio 2.7-2026.1, where opening a crafted .flp file can run arbitrary code. The company issued an important security update, noting it had not seen malicious project files until late 2026, but the flaw remains exploitable. Users should apply the update immediately to prevent remote code execution via malicious project files.]]></description>
-      <pubDate>Fri, 11 Dec 2026 17:30:58 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Police Seize Chaos Ransomware Sites Linked to BlackSuit</title>
-      <link>https://secubuzz.com/news/police-seize-chaos-ransomware-sites-linked-to-blac-6b763016</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/police-seize-chaos-ransomware-sites-linked-to-blac-6b763016</guid>
-      <description><![CDATA[German authorities seized the Chaos ransomware infrastructure and confirmed its operational link to the BlackSuit gang following a July 2025 takedown. The seizure involved domain registrations, hosting accounts, and command-and-control servers, illustrating the gang’s distributed architecture. Law enforcement recommends organizations monitor for related domain activity and apply standard ransomware defenses to mitigate potential threats.]]></description>
-      <pubDate>Fri, 11 Dec 2026 17:09:20 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Secret Blizzard Deploys Custom .NET Espionage Frameworks</title>
-      <link>https://secubuzz.com/news/secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/secret-blizzard-deploys-custom-net-espionage-frame-fd2e9099</guid>
-      <description><![CDATA[Russian state actor Secret Blizzard has deployed custom .NET-based espionage frameworks, including ShadowWraith and FrostyMorph, to maintain long-term persistence on target systems. The modular architecture layers communications and employs custom obfuscation, complicating analysis and detection while enabling stealthy data exfiltration. Security teams should monitor for anomalous .NET process activity, apply updated detection rules, and consider hardening .NET runtime configurations.]]></description>
-      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/">Microsoft Security</source>
-      <category>Nation State</category>
     </item>
   </channel>
 </rss>

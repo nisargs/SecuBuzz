@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "phishing-email-uses-html-credential-stealer-863e58dd",
+    "title": "Phishing Email Uses HTML Credential Stealer",
+    "summary": "A phishing email titled 'December Salaris Bonus' delivered an HTML attachment that contained a credential-stealing kit. The kit exploits user interaction by parsing the HTML to harvest login credentials, but contains no malware binaries, limiting payload to credential theft. Security teams should block similar attachments, enforce attachment scanning, and educate users to avoid opening unexpected bonus emails.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33622",
+    "publishedAt": "2026-12-14T06:30:32.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishing-email-uses-html-credential-stealer",
+      "article-863e58dd",
+      "863e58dd",
+      "phishing-email-uses-html-credential-stealer-57dd85"
+    ]
+  },
+  {
+    "slug": "eu-wallet-credentials-enable-automated-bribery-att-c604819c",
+    "title": "EU Wallet Credentials Enable Automated Bribery Attacks",
+    "summary": "Researchers showed EU Digital Identity Wallet credentials can be used as proof to trigger bribery via smart contracts or sealed hardware. By pairing a signed record with a payment contract, attackers verify evidence and transfer funds, exposing wallet holders and data-collecting services. Security teams should enforce stricter credential revocation, monitor anomalous smart contract activity, and educate users about credential misuse.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
+    "publishedAt": "2026-12-14T06:30:18.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "eu-wallet-credentials-enable-automated-bribery-att",
+      "article-c604819c",
+      "c604819c",
+      "eu-wallet-credentials-enable-automated-bribery-att-651f6a",
+      "eu-wallet-credentials-enable-automated-bribery-attacks"
+    ]
+  },
+  {
     "slug": "trustd-mobile-offers-ios-device-and-network-securi-39a2bc85",
     "title": "Trustd Mobile Offers iOS Device and Network Security",
     "summary": "Trustd Mobile Security is an iOS app that performs device checks, Wi-Fi threat detection, and malicious website blocking. The app prompts users to connect to an organization via link or Microsoft sign-in, while personal use bypasses account creation. Security teams can view device posture, network traffic, and web threats on the dashboard, offering visibility into potential vulnerabilities.",
@@ -45,6 +82,46 @@ export const news: NewsBrief[] = [
       "article-eb9280ec",
       "eb9280ec",
       "healthcare-ransom-payments-reach-1-5m-median-3c41be"
+    ]
+  },
+  {
+    "slug": "origin-energy-investigates-cyberattack-after-unaut-d242bd5b",
+    "title": "Origin Energy Investigates Cyberattack After Unauthorized Access to Household Bill Management",
+    "summary": "Australian energy provider Origin Energy said on Monday, December 14, that it was investigating a cyberattack at 1Bill, its wholly owned household bill management and utility connection business. Origin identified unauthorized access to 1Bill’s customer systems during security testing and took the subsidiary’s app and systems offline as a precaution.",
+    "category": "General",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/origin-energy1bill-cyberattack/",
+    "publishedAt": "2026-12-14T05:00:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "origin-energy-investigates-cyberattack-after-unaut",
+      "article-d242bd5b",
+      "d242bd5b",
+      "origin-energy-investigates-cyberattack-after-unaut-2aeea1",
+      "origin-energy-investigates-cyberattack-after-unauthorized-ac"
+    ]
+  },
+  {
+    "slug": "nemesiis-exploit-enables-rapid-u-s-gov-server-brea-35405f6f",
+    "title": "NemesIIS Exploit Enables Rapid U.S. Gov Server Breach",
+    "summary": "A Chinese-speaking threat actor exploited the NemesIIS flaw in Microsoft IIS servers to compromise 81 U.S. government sites within 13 hours. CVE-2026-142748 permits unauthenticated remote code execution via classic ASP.NET, allowing attackers to deploy web shells and maintain persistence. Microsoft issued an out-of-band patch; administrators must apply it immediately and monitor for unauthorized web shell activity.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nemesiis-exploit/",
+    "publishedAt": "2026-12-14T04:36:29.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-exploit-enables-rapid-u-s-gov-server-brea",
+      "article-35405f6f",
+      "35405f6f",
+      "nemesiis-exploit-enables-rapid-u-s-gov-server-brea-6949c2",
+      "nemesiis-exploit-enables-rapid-u-s-gov-server-breach"
     ]
   },
   {
@@ -2565,6 +2642,25 @@ export const news: NewsBrief[] = [
       "dec6dc0d",
       "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-me-77f438",
       "zdi-26-1267-7-zip-cab-lzx-decoder-uninitialized-memory-remot"
+    ]
+  },
+  {
+    "slug": "libaec-vulnerability-can-trigger-dos-and-data-expo-f42f9035",
+    "title": "libaec Vulnerability Can Trigger DoS and Data Exposure",
+    "summary": "The libaec library fails to validate sequence lengths when decoding Second Extension blocks in CCSDS 121.0 compressed data, creating a vulnerability. An attacker could exploit this flaw to crash libaec, causing a denial of service, or expose sensitive data from the payload. A patch is available in the latest libaec release; users should update the library and monitor for crashes.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9764-1",
+    "publishedAt": "2026-12-11T05:47:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "libaec-vulnerability-can-trigger-dos-and-data-expo",
+      "article-f42f9035",
+      "f42f9035",
+      "libaec-vulnerability-can-trigger-dos-and-data-expo-7e244d",
+      "libaec-vulnerability-can-trigger-dos-and-data-exposure"
     ]
   },
   {
@@ -9641,98 +9737,6 @@ export const news: NewsBrief[] = [
       "article-645f63bb",
       "645f63bb",
       "cloudflare-adds-consent-aware-rum-to-zaraz-4569a7"
-    ]
-  },
-  {
-    "slug": "cloudflare-sponsors-freedom-house-report-ae963ccc",
-    "title": "Cloudflare Sponsors Freedom House Report",
-    "summary": "Cloudflare has announced it will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report starting in 2027. The partnership aims to counter declining global internet freedom and address funding gaps threatening independent monitoring. The sponsorship will support Freedom House’s research, data collection, and advocacy efforts to preserve net neutrality and user rights.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/freedom-on-the-net/",
-    "publishedAt": "2026-12-09T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-sponsors-freedom-house-report",
-      "article-ae963ccc",
-      "ae963ccc",
-      "cloudflare-sponsors-freedom-house-report-6c6d36"
-    ]
-  },
-  {
-    "slug": "drupal-webshell-enables-microsoft-365-phishing-pag-fb33f0f2",
-    "title": "Drupal Webshell Enables Microsoft 365 Phishing Page",
-    "summary": "An attacker used a Drupal admin login to deploy a malicious module that installed a webshell and hosted a Microsoft 365 phishing page on the site. The page mimics Microsoft 365 login screens, capturing credentials and potentially granting attackers corporate account access. Teams should remove the module, delete the webshell, and enforce strict admin controls to prevent similar attacks.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Huntress",
-    "sourceUrl": "https://www.huntress.com/blog/drupal-webshell-attack",
-    "publishedAt": "2026-12-09T14:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "drupal-webshell-enables-microsoft-365-phishing-pag",
-      "article-fb33f0f2",
-      "fb33f0f2",
-      "drupal-webshell-enables-microsoft-365-phishing-pag-76fbf7",
-      "drupal-webshell-enables-microsoft-365-phishing-page"
-    ]
-  },
-  {
-    "slug": "australia-post-breach-exposes-5-3-million-users-ff1d065c",
-    "title": "Australia Post Breach Exposes 5.3 Million Users",
-    "summary": "Australia Post suffered a data breach that exposed personal, contact, and employment details of 5.3 million individuals. No banking or credit card information was accessed, but the breach compromised sensitive personal data that could be used for identity theft. Affected customers should monitor accounts, change passwords, and consider credit monitoring services while Australia Post investigates the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-    "publishedAt": "2026-12-09T13:59:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australia-post-breach-exposes-5-3-million-users",
-      "article-ff1d065c",
-      "ff1d065c",
-      "australia-post-breach-exposes-5-3-million-users-1d9fe7"
-    ]
-  },
-  {
-    "slug": "hackers-abuse-docsend-to-spread-fake-ledger-and-tr-872a639e",
-    "title": "Hackers Abuse DocSend to Spread Fake Ledger and Trezor Apps That Can Steal Crypto Wallet Recovery Phrases",
-    "summary": "A phishing campaign is using a document hosted on Dropbox DocSend to lure Windows users into installing malware that deploys fake Ledger and Trezor apps. The lookalikes can send cryptocurrency wallet recovery phrases to Telegram, and the fake Ledger app can also collect passwords.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-abuse-docsend/",
-    "publishedAt": "2026-12-09T13:51:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "hackers-abuse-docsend-to-spread-fake-ledger-and-tr",
-      "article-872a639e",
-      "872a639e",
-      "hackers-abuse-docsend-to-spread-fake-ledger-and-tr-741212",
-      "hackers-abuse-docsend-to-spread-fake-ledger-and-trezor-apps-"
-    ]
-  },
-  {
-    "slug": "japanese-party-exposes-900-member-data-breach-d39e6ccc",
-    "title": "Japanese Party Exposes 900 Member Data Breach",
-    "summary": "Japan’s Democratic Party for the People suffered a data breach that exposed personal information of nearly 900 members and supporters. The attackers exploited a flaw in the party’s newly introduced membership management system, compromising user credentials and sensitive data. The party should conduct a full security audit, patch the system, and notify affected members to reset credentials.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/japan-cyberattack-political-party",
-    "publishedAt": "2026-12-09T13:45:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "japanese-party-exposes-900-member-data-breach",
-      "article-d39e6ccc",
-      "d39e6ccc",
-      "japanese-party-exposes-900-member-data-breach-3f25b4"
     ]
   }
 ];
