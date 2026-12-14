@@ -29,6 +29,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "stormbamboo-compromises-nepal-email-spreads-malwar-ed431a8f",
+    "title": "StormBamboo Compromises Nepal Email, Spreads Malware",
+    "summary": "StormBamboo hijacked a Nepal government email account and used it to send fake humanitarian appeals after recent floods. The spoofed messages contained links that downloaded malware, exploiting the trust of recipients; the attack leveraged compromised credentials to bypass authentication, but no data exfiltration was reported. Security teams should verify email authenticity, enforce multi-factor authentication, and monitor for similar phishing campaigns.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/nepal-government-email/",
+    "publishedAt": "2026-12-14T19:19:20.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "stormbamboo-compromises-nepal-email-spreads-malwar",
+      "article-ed431a8f",
+      "ed431a8f",
+      "stormbamboo-compromises-nepal-email-spreads-malwar-3cb546",
+      "stormbamboo-compromises-nepal-email-spreads-malware"
+    ]
+  },
+  {
     "slug": "matching-machine-speed-the-arctic-wolf-agentic-soc-9d1025fa",
     "title": "Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS",
     "summary": "On Tuesday, December 8, 2026, attackers began mass-exploiting NemesIIS (CVE-2026-142748), a critical vulnerability in Microsoft IIS servers running classic ASP.NET. Within hours, servers around the world were being probed, compromised, and stripped of credentials. Our SOC began responding to early detections on December 9, and we’ve continued to monitor, respond to exploitation attempts, and update .",
@@ -69,6 +88,49 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "apple-releases-ios-and-ipados-27-3-update-to-patch-6946352a",
+    "title": "Apple Releases iOS and iPadOS 27.3 Update to Patch Security, Privacy, and Stability Issues",
+    "summary": "Apple released iOS and iPadOS 27.3 (24C69) to fix security, privacy, and stability vulnerabilities on iPhone and iPad devices worldwide. The update patches multiple firmware bugs and performance regressions that could let attackers exploit device weaknesses or compromise user data. Users should install the patch via Settings or iTunes immediately to maintain security and prevent exploitation.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Apple Security Updates",
+    "sourceUrl": "https://developer.apple.com/news/releases/release-20261214g/",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "cves": [],
+    "additionalSources": [
+      {
+        "source": "Apple Security Updates",
+        "sourceUrl": "https://developer.apple.com/news/releases/release-20261214f/"
+      }
+    ],
+    "aliases": [
+      "apple-releases-ios-and-ipados-27-3-update-to-patch",
+      "article-6946352a",
+      "6946352a",
+      "apple-releases-ios-and-ipados-27-3-update-to-patch-288a34",
+      "apple-releases-ios-and-ipados-27-3-update-to-patch-security-"
+    ]
+  },
+  {
+    "slug": "fake-ukrainian-dating-app-steals-android-photos-hi-24f4260c",
+    "title": "Fake Ukrainian Dating App Steals Android Photos, Hijacks PCs",
+    "summary": "A counterfeit Ukrainian dating app, 'Ukrainian Queens', distributed a malicious Android app and a Windows executable. The Android payload, CamelSpy, exfiltrates photos, contacts, and call logs after user consent; the Windows backdoor allows remote command execution. Users should uninstall the app, delete the Windows file, run anti-malware scans, and security teams must block the domain.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-ukrainian-dating-app/",
+    "publishedAt": "2026-12-14T17:57:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-ukrainian-dating-app-steals-android-photos-hi",
+      "article-24f4260c",
+      "24f4260c",
+      "fake-ukrainian-dating-app-steals-android-photos-hi-2bf0ca",
+      "fake-ukrainian-dating-app-steals-android-photos-hijacks-pcs"
+    ]
+  },
+  {
     "slug": "cve-2026-150272-exposes-unauthenticated-chef-local-3ea72f90",
     "title": "CVE-2026-150272 Exposes Unauthenticated Chef Local Mode Server",
     "summary": "CVE-2026-150272 shows that the AWS-ApplyChefRecipes document can start a Chef local mode server without authentication during a run. The unauthenticated server allows a local user on Linux or Windows instances to execute code as root, affecting Chef Client 11 and 12 pre-2026-11-03. Apply the latest Chef Client updates and review Systems Manager document settings to block unauthorized code execution.",
@@ -106,6 +168,24 @@ export const news: NewsBrief[] = [
       "7af8321f",
       "cloudflare-updates-privacy-policy-and-subscription-798208",
       "cloudflare-updates-privacy-policy-and-subscription-agreement"
+    ]
+  },
+  {
+    "slug": "schneier-announces-upcoming-speaking-engagements-dd79d7c4",
+    "title": "Schneier Announces Upcoming Speaking Engagements",
+    "summary": "Bruce Schneier will speak at Capricon 47 in Chicago on January 29, 2027, addressing security professionals. The event is part of a broader conference series, featuring sessions that cover emerging threats, defensive strategies, and policy implications. Attendees can view the full schedule and session details on the official Capricon website, ensuring up-to-date information.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+    "publishedAt": "2026-12-14T17:09:37.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "schneier-announces-upcoming-speaking-engagements",
+      "article-dd79d7c4",
+      "dd79d7c4",
+      "schneier-announces-upcoming-speaking-engagements-14d93d"
     ]
   },
   {
@@ -1696,6 +1776,24 @@ export const news: NewsBrief[] = [
       "8ed59681",
       "azure-outage-disrupts-vms-and-databases-across-reg-70c5f8",
       "azure-outage-disrupts-vms-and-databases-across-regions"
+    ]
+  },
+  {
+    "slug": "isc-stormcast-released-december-14-2026-d00c45f7",
+    "title": "ISC Stormcast Released December 14, 2026",
+    "summary": "The SANS Internet Storm Center published the ISC Stormcast podcast for Monday, December 14, 2026, featuring a roundup of global threat activity. The episode compiles daily threat intelligence, trend analyses, and expert commentary on emerging cyber risks, such as ransomware and supply-chain attacks. Listeners can access the recording via the ISC website under the Creative Commons Attribution-Noncommercial license, ensuring attribution.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SANS Internet Storm Center",
+    "sourceUrl": "https://isc.sans.edu/diary/rss/33620",
+    "publishedAt": "2026-12-14T02:00:02.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "isc-stormcast-released-december-14-2026",
+      "article-d00c45f7",
+      "d00c45f7",
+      "isc-stormcast-released-december-14-2026-57dd85"
     ]
   },
   {
@@ -9689,97 +9787,6 @@ export const news: NewsBrief[] = [
       "article-26b673ad",
       "26b673ad",
       "red-hat-updates-webkit2gtk3-for-rhel-8-6-2eef1b"
-    ]
-  },
-  {
-    "slug": "red-hat-updates-dovecot-for-rhel-9-4-0651d34c",
-    "title": "Red Hat Updates dovecot for RHEL 9.4",
-    "summary": "Red Hat issued an Important security update for dovecot on RHEL 9.4, addressing multiple vulnerabilities in the mail server component. The patch mitigates risks that could allow attackers to execute arbitrary code, with a CVSS score indicating high severity. System administrators should apply the update via RHEL update tools and confirm dovecot is running the latest patched version.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111860",
-    "publishedAt": "2026-12-09T20:40:20.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-updates-dovecot-for-rhel-9-4",
-      "article-0651d34c",
-      "0651d34c",
-      "red-hat-updates-dovecot-for-rhel-9-4-2eef18"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111696-important-gstreamer1-plugins-base-f9c58b23",
-    "title": "RHSA-2026:111696: Important: gstreamer1-plugins-base security update",
-    "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111696",
-    "publishedAt": "2026-12-09T20:31:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111696-important-gstreamer1-plugins-base",
-      "article-f9c58b23",
-      "f9c58b23",
-      "rhsa-2026-111696-important-gstreamer1-plugins-base-2eef11",
-      "rhsa-2026-111696-important-gstreamer1-plugins-base-security-"
-    ]
-  },
-  {
-    "slug": "cloudflare-open-sources-new-security-audit-skill-41c5ecd2",
-    "title": "Cloudflare Open-Sources New Security-Audit Skill",
-    "summary": "Cloudflare Security released an open-source security-audit skill designed to detect bugs that other tools miss and improve coverage. The skill runs on modern frontier models and incorporates lessons learned from large-scale bug-finding efforts. Users can integrate the tool into their CI pipelines to improve coverage and uncover previously undetected vulnerabilities.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/new-security-audit-skill/",
-    "publishedAt": "2026-12-09T20:27:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-open-sources-new-security-audit-skill",
-      "article-41c5ecd2",
-      "41c5ecd2",
-      "cloudflare-open-sources-new-security-audit-skill-4844e9"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111858-important-dovecot-security-update-af2e761a",
-    "title": "RHSA-2026:111858: Important: dovecot security update",
-    "summary": "An update for dovecot is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111858",
-    "publishedAt": "2026-12-09T20:24:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111858-important-dovecot-security-update",
-      "article-af2e761a",
-      "af2e761a",
-      "rhsa-2026-111858-important-dovecot-security-update-2eef18"
-    ]
-  },
-  {
-    "slug": "clickfix-deploys-opencode-ai-agent-to-steal-data-e59cdf8b",
-    "title": "ClickFix Deploys OpenCode AI Agent to Steal Data",
-    "summary": "ClickFix, a malicious campaign targeting cryptocurrency users, abuses the legitimate OpenCode app to install scripts that instruct AI agents on compromised Windows systems. The scripts enable AI agents to exfiltrate wallet credentials and transaction data, bypassing typical antivirus detection. Security teams should block OpenCode from untrusted sources, monitor AI agent activity, and apply latest Windows updates to mitigate exploitation.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-    "publishedAt": "2026-12-09T20:11:08.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "clickfix-deploys-opencode-ai-agent-to-steal-data",
-      "article-e59cdf8b",
-      "e59cdf8b",
-      "clickfix-deploys-opencode-ai-agent-to-steal-data-5cb101"
     ]
   }
 ];

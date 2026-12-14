@@ -5,7 +5,7 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:49:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:45:29 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>UK Releases National Cyber Action Plan</title>
@@ -15,6 +15,15 @@
       <pubDate>Mon, 14 Dec 2026 19:37:56 GMT</pubDate>
       <source url="https://arcticwolf.com/resources/blog-uk/what-the-national-cyber-action-plan-means-for-uk-organisations/">Arctic Wolf</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>StormBamboo Compromises Nepal Email, Spreads Malware</title>
+      <link>https://secubuzz.com/news/stormbamboo-compromises-nepal-email-spreads-malwar-ed431a8f</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/stormbamboo-compromises-nepal-email-spreads-malwar-ed431a8f</guid>
+      <description><![CDATA[StormBamboo hijacked a Nepal government email account and used it to send fake humanitarian appeals after recent floods. The spoofed messages contained links that downloaded malware, exploiting the trust of recipients; the attack leveraged compromised credentials to bypass authentication, but no data exfiltration was reported. Security teams should verify email authenticity, enforce multi-factor authentication, and monitor for similar phishing campaigns.]]></description>
+      <pubDate>Mon, 14 Dec 2026 19:19:20 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/nepal-government-email/">Cyber Security News</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</title>
@@ -35,6 +44,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>Apple Releases iOS and iPadOS 27.3 Update to Patch Security, Privacy, and Stability Issues</title>
+      <link>https://secubuzz.com/news/apple-releases-ios-and-ipados-27-3-update-to-patch-6946352a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ios-and-ipados-27-3-update-to-patch-6946352a</guid>
+      <description><![CDATA[Apple released iOS and iPadOS 27.3 (24C69) to fix security, privacy, and stability vulnerabilities on iPhone and iPad devices worldwide. The update patches multiple firmware bugs and performance regressions that could let attackers exploit device weaknesses or compromise user data. Users should install the patch via Settings or iTunes immediately to maintain security and prevent exploitation.]]></description>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://developer.apple.com/news/releases/release-20261214g/">Apple Security Updates</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Fake Ukrainian Dating App Steals Android Photos, Hijacks PCs</title>
+      <link>https://secubuzz.com/news/fake-ukrainian-dating-app-steals-android-photos-hi-24f4260c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-ukrainian-dating-app-steals-android-photos-hi-24f4260c</guid>
+      <description><![CDATA[A counterfeit Ukrainian dating app, 'Ukrainian Queens', distributed a malicious Android app and a Windows executable. The Android payload, CamelSpy, exfiltrates photos, contacts, and call logs after user consent; the Windows backdoor allows remote command execution. Users should uninstall the app, delete the Windows file, run anti-malware scans, and security teams must block the domain.]]></description>
+      <pubDate>Mon, 14 Dec 2026 17:57:30 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-ukrainian-dating-app/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
       <title>CVE-2026-150272 Exposes Unauthenticated Chef Local Mode Server</title>
       <link>https://secubuzz.com/news/cve-2026-150272-exposes-unauthenticated-chef-local-3ea72f90</link>
       <guid isPermaLink="true">https://secubuzz.com/news/cve-2026-150272-exposes-unauthenticated-chef-local-3ea72f90</guid>
@@ -50,6 +77,15 @@
       <description><![CDATA[Cloudflare has revised its privacy policy and subscription agreements to clarify how real-time defenses are powered amid AI-driven attacks that move in minutes. The updates maintain customer privacy commitments while detailing the mechanisms behind Cloudflare’s automated threat mitigation. Security teams should review the new agreements and adjust compliance processes accordingly to align with the updated privacy framework.]]></description>
       <pubDate>Mon, 14 Dec 2026 17:16:25 GMT</pubDate>
       <source url="https://blog.cloudflare.com/terms-and-privacy-policy-update/">Cloudflare Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Schneier Announces Upcoming Speaking Engagements</title>
+      <link>https://secubuzz.com/news/schneier-announces-upcoming-speaking-engagements-dd79d7c4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/schneier-announces-upcoming-speaking-engagements-dd79d7c4</guid>
+      <description><![CDATA[Bruce Schneier will speak at Capricon 47 in Chicago on January 29, 2027, addressing security professionals. The event is part of a broader conference series, featuring sessions that cover emerging threats, defensive strategies, and policy implications. Attendees can view the full schedule and session details on the official Capricon website, ensuring up-to-date information.]]></description>
+      <pubDate>Mon, 14 Dec 2026 17:09:37 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html">Schneier on Security</source>
       <category>General</category>
     </item>
     <item>
@@ -420,42 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 12:06:52 GMT</pubDate>
       <source url="https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/">SecurityWeek</source>
       <category>Breach</category>
-    </item>
-    <item>
-      <title>AI Deciphers 1915 Military Cipher</title>
-      <link>https://secubuzz.com/news/ai-deciphers-1915-military-cipher-b6d89906</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-deciphers-1915-military-cipher-b6d89906</guid>
-      <description><![CDATA[An AI model solved the 1915 J. O. Mauborgone cipher, a 499-letter challenge sent from Manila to Fort Leavenworth. The cipher, circulated by the Army Signal School in December 1915, remained unsolved until the AI breakthrough. Louis Kruh recovered the original sheet in 1993, but the plaintext and method are still unknown, making the AI solution unique.]]></description>
-      <pubDate>Mon, 14 Dec 2026 12:04:40 GMT</pubDate>
-      <source url="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html">Schneier on Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities</title>
-      <link>https://secubuzz.com/news/g7-cybersecurity-working-group-statement-on-streng-47462da4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/g7-cybersecurity-working-group-statement-on-streng-47462da4</guid>
-      <description><![CDATA[This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Visit CISA’s resources for small and medium businesses .]]></description>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises">CISA</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Microsoft Update Install Failures Reported</title>
-      <link>https://secubuzz.com/news/microsoft-update-install-failures-reported-7a0365d1</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-update-install-failures-reported-7a0365d1</guid>
-      <description><![CDATA[Microsoft investigated December 2026 security update failures on PCs that had installed updates since October. The failures arise from an installation error that blocks critical patches, leaving systems exposed to known vulnerabilities; no exploitation reported. Microsoft advises users to verify update status, manually reinstall affected packages, and monitor for official fixes.]]></description>
-      <pubDate>Mon, 14 Dec 2026 11:46:23 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/">BleepingComputer</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>CI/CD Pipelines Must Govern Production Access</title>
-      <link>https://secubuzz.com/news/ci-cd-pipelines-must-govern-production-access-25ce5d32</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ci-cd-pipelines-must-govern-production-access-25ce5d32</guid>
-      <description><![CDATA[CI/CD pipelines granting production access expose organizations to privilege misuse if workflow control is weak. Lack of governance over pipeline modifications, credential access, or production deployments lets attackers steal credentials, inject malicious code, or disrupt services; third-party components can expand the risk. Teams should enforce role-based access, audit pipeline changes, and isolate deployment credentials to reduce privilege escalation risk.]]></description>
-      <pubDate>Mon, 14 Dec 2026 11:40:03 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html">The Hacker News</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
