@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "europol-seizes-300-servers-supporting-akira-ransom-f2360343",
+    "title": "Europol Seizes 300 Servers Supporting Akira Ransomware",
+    "summary": "Europol disrupted over 300 servers and domains used by Akira ransomware, a group attacking businesses, schools, healthcare, and government. The operation targeted bulletproof hosting that kept criminal infrastructure online and resulted in a Romanian arrest of a suspect linked to the provider. Security teams should monitor hosting domains and coordinate with international partners to dismantle ransomware supply chains.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+    "publishedAt": "2026-12-14T14:51:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "europol-seizes-300-servers-supporting-akira-ransom",
+      "article-f2360343",
+      "f2360343",
+      "europol-seizes-300-servers-supporting-akira-ransom-5f4c55",
+      "europol-seizes-300-servers-supporting-akira-ransomware"
+    ]
+  },
+  {
+    "slug": "hackers-deface-moscow-film-school-website-3b86777c",
+    "title": "Hackers Deface Moscow Film School Website",
+    "summary": "Hackers defaced the Moscow film school’s website, replacing the homepage with demands accusing an instructor of sexual harassment and coercing students to send intimate photos. The incident prompted the school to suspend the instructor, though no personal data or credentials were reported as compromised. Security teams should strengthen web controls, enforce strict access policies, and monitor for defacement indicators.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+    "publishedAt": "2026-12-14T14:45:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-deface-moscow-film-school-website",
+      "article-3b86777c",
+      "3b86777c",
+      "hackers-deface-moscow-film-school-website-6f37df"
+    ]
+  },
+  {
     "slug": "rsa-id-plus-sovereign-enables-passwordless-air-gap-36f3a521",
     "title": "RSA ID Plus Sovereign Enables Passwordless Air-Gapped Authentication",
     "summary": "RSA ID Plus Sovereign will be generally available in January 2027, enabling organizations to run the full RSA ID Plus platform in private clouds, data centers, or air-gapped networks. The option follows NIST cryptography guidance, offering crypto-agility and local-law governance for passwordless authentication. Security teams should plan integration, validate air-gapped deployment, and verify regulatory compliance before rollout.",
@@ -27,6 +64,89 @@ export const news: NewsBrief[] = [
       "36f3a521",
       "rsa-id-plus-sovereign-enables-passwordless-air-gap-3f689f",
       "rsa-id-plus-sovereign-enables-passwordless-air-gapped-authen"
+    ]
+  },
+  {
+    "slug": "eu-sanctions-iranian-cyber-unit-for-french-fridge-884ce0b1",
+    "title": "EU Sanctions Iranian Cyber Unit for French Fridge Sabotage",
+    "summary": "EU sanctions Iranian cyber unit for sabotage of refrigeration systems at about 700 French supermarkets. The unit targeted refrigeration control systems, causing widespread temperature failures and operational disruptions across the supply chain. EU imposed sanctions on the IRGC unit and officers, restricting financial transactions and travel, aiming to deter future sabotage.",
+    "category": "Nation State",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/iran-cyberattacks-france-eu",
+    "publishedAt": "2026-12-14T14:30:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "eu-sanctions-iranian-cyber-unit-for-french-fridge",
+      "article-884ce0b1",
+      "884ce0b1",
+      "eu-sanctions-iranian-cyber-unit-for-french-fridge-4a0f73",
+      "eu-sanctions-iranian-cyber-unit-for-french-fridge-sabotage"
+    ]
+  },
+  {
+    "slug": "moroccan-arrest-targets-kazu-ransomware-operator-26c0982d",
+    "title": "Moroccan Arrest Targets Kazu Ransomware Operator",
+    "summary": "Authorities arrested a suspected operator of the Kazu ransomware group in Morocco, a gang active since mid-2025 that has targeted at least 42 organizations across healthcare, government, and other sectors. The arrest follows coordinated international efforts to disrupt the group’s infrastructure and mitigate its ransomware campaigns.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+    "publishedAt": "2026-12-14T14:27:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "moroccan-arrest-targets-kazu-ransomware-operator",
+      "article-26c0982d",
+      "26c0982d",
+      "moroccan-arrest-targets-kazu-ransomware-operator-3fb2aa"
+    ]
+  },
+  {
+    "slug": "usn-9798-1-wavpack-vulnerabilities-ffc36e65",
+    "title": "USN-9798-1: WavPack vulnerabilities",
+    "summary": "If a user were tricked into encoding a specially crafted audio file, an attacker could possibly use this issue to crash WavPack, resulting in a denial of service. (CVE-2021-44269) It was discovered that WavPack incorrectly handled malformed files during decompression.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9798-1",
+    "publishedAt": "2026-12-14T14:24:43.000Z",
+    "cves": [
+      "CVE-2021-44269",
+      "CVE-2022-2476"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9798-1-wavpack-vulnerabilities",
+      "article-ffc36e65",
+      "ffc36e65",
+      "usn-9798-1-wavpack-vulnerabilities-7e22e1"
+    ]
+  },
+  {
+    "slug": "usn-9796-1-nginx-vulnerabilities-a934832c",
+    "title": "USN-9796-1: nginx vulnerabilities",
+    "summary": "This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-132779) Sagi Tzadik discovered that nginx could free a request while it was still in use when processing certain subrequests. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-141132) It was discovered that nginx incorrectly handled file paths built from variables in certain configurations.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9796-1",
+    "publishedAt": "2026-12-14T14:24:27.000Z",
+    "cves": [
+      "CVE-2026-132779",
+      "CVE-2026-141132",
+      "CVE-2026-137663",
+      "CVE-2026-141128",
+      "CVE-2026-141133",
+      "CVE-2026-141138"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9796-1-nginx-vulnerabilities",
+      "article-a934832c",
+      "a934832c",
+      "usn-9796-1-nginx-vulnerabilities-7e22e9"
     ]
   },
   {
@@ -51,6 +171,29 @@ export const news: NewsBrief[] = [
       "2ee7e9c5",
       "ssa-disconnects-state-unemployment-systems-to-cont-2b1bfb",
       "ssa-disconnects-state-unemployment-systems-to-contain-cybera"
+    ]
+  },
+  {
+    "slug": "mbed-tls-exposes-dos-impersonation-revocation-flaw-93c357db",
+    "title": "Mbed TLS Exposes DoS, Impersonation, Revocation Flaws",
+    "summary": "Mbed TLS has three flaws enabling denial of service, impersonation, or revocation bypass. CVE-2026-50582 permits excessive CPU use parsing encrypted private keys; CVE-2026-90470 mismatches wildcard DNS names, enabling spoofing; CVE-2026-90475 drops revocation data on memory exhaustion, letting revoked certificates be accepted. Ubuntu released patches for all affected Mbed TLS versions; administrators should upgrade immediately to mitigate denial-of-service and impersonation risks.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9795-1",
+    "publishedAt": "2026-12-14T14:22:53.000Z",
+    "cves": [
+      "CVE-2026-50582",
+      "CVE-2026-90470",
+      "CVE-2026-90475"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "mbed-tls-exposes-dos-impersonation-revocation-flaw",
+      "article-93c357db",
+      "93c357db",
+      "mbed-tls-exposes-dos-impersonation-revocation-flaw-7e22ed",
+      "mbed-tls-exposes-dos-impersonation-revocation-flaws"
     ]
   },
   {
@@ -89,6 +232,43 @@ export const news: NewsBrief[] = [
       "8a750f89",
       "pre-security-s-forenseek-uses-ai-agents-to-reconst-55a088",
       "pre-security-s-forenseek-uses-ai-agents-to-reconstruct-data-"
+    ]
+  },
+  {
+    "slug": "gcc-integer-overflow-vulnerability-in-libstdc-fa201161",
+    "title": "GCC Integer Overflow Vulnerability in libstdc++",
+    "summary": "A GCC integer overflow flaw in libstdc++'s aligned operator new implementation could allow attackers to crash the compiler. The overflow can trigger a denial of service or potentially enable arbitrary code execution during compilation. A patch is available; users should update GCC to the latest release or apply the vendor's advisory to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9793-1",
+    "publishedAt": "2026-12-14T14:03:06.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gcc-integer-overflow-vulnerability-in-libstdc",
+      "article-fa201161",
+      "fa201161",
+      "gcc-integer-overflow-vulnerability-in-libstdc-7e22f4"
+    ]
+  },
+  {
+    "slug": "hostile-harbor-phishing-kit-enables-rapid-account-3b36bc4e",
+    "title": "Hostile Harbor Phishing Kit Enables Rapid Account Takeover",
+    "summary": "Huntress tracks an AiTM phishing kit that relays MFA and enrolls its own authenticator within seconds. The kit exploits MFA enrollment flows, enabling attackers to bypass two-factor verification and gain rapid account takeover. Defenders should disable auto-enrollment, monitor MFA traffic, and apply multi-layer authentication controls to mitigate the threat immediately.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Huntress",
+    "sourceUrl": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+    "publishedAt": "2026-12-14T14:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hostile-harbor-phishing-kit-enables-rapid-account",
+      "article-3b36bc4e",
+      "3b36bc4e",
+      "hostile-harbor-phishing-kit-enables-rapid-account-2ec31b",
+      "hostile-harbor-phishing-kit-enables-rapid-account-takeover"
     ]
   },
   {
@@ -149,6 +329,25 @@ export const news: NewsBrief[] = [
       "4bba0046",
       "dell-advises-patch-for-container-storage-module-vu-699b88",
       "dell-advises-patch-for-container-storage-module-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "kryptos-logic-supplied-zero-days-for-predator-spyw-ecf28d92",
+    "title": "Kryptos Logic Supplied Zero-Days for Predator Spyware",
+    "summary": "Kryptos Logic supplied zero-day exploits that Intellexa’s Predator spyware used to compromise mobile devices from 2021 to 2024. The flaw enabled remote code execution on Android phones, allowing attackers to exfiltrate data and install persistence, with no public PoC. Kryptos Logic stopped collaboration after U.S. Treasury sanctions on Intellexa; security teams should monitor indicators and apply OS patches.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "publishedAt": "2026-12-14T13:16:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "kryptos-logic-supplied-zero-days-for-predator-spyw",
+      "article-ecf28d92",
+      "ecf28d92",
+      "kryptos-logic-supplied-zero-days-for-predator-spyw-34526a",
+      "kryptos-logic-supplied-zero-days-for-predator-spyware"
     ]
   },
   {
@@ -9568,208 +9767,6 @@ export const news: NewsBrief[] = [
       "article-215f2817",
       "215f2817",
       "rhsa-2026-111464-moderate-luksmeta-security-update-2eef09"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111487-important-gstreamer1-plugins-base-666e20ef",
-    "title": "RHSA-2026:111487: Important: gstreamer1-plugins-base security update",
-    "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111487",
-    "publishedAt": "2026-12-09T17:52:11.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111487-important-gstreamer1-plugins-base",
-      "article-666e20ef",
-      "666e20ef",
-      "rhsa-2026-111487-important-gstreamer1-plugins-base-2eef09",
-      "rhsa-2026-111487-important-gstreamer1-plugins-base-security-"
-    ]
-  },
-  {
-    "slug": "usn-9753-1-cups-vulnerabilities-a9bc05d7",
-    "title": "USN-9753-1: CUPS vulnerabilities",
-    "summary": "This update also prevents print filters from setting Foomatic PPD keywords. (CVE-2026-34980) Tomer Fichman discovered that CUPS incorrectly handled negative job- password-supported values. This update disables support for job ticket comments by default. (CVE-2026-107655) It was discovered that CUPS did not properly handle job submission timeouts while a Send-Document request was in progress.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9753-1",
-    "publishedAt": "2026-12-09T17:45:59.000Z",
-    "cves": [
-      "CVE-2026-34980",
-      "CVE-2026-107655",
-      "CVE-2026-27447",
-      "CVE-2026-34978",
-      "CVE-2026-34979",
-      "CVE-2026-39314",
-      "CVE-2026-39316",
-      "CVE-2026-41079",
-      "CVE-2026-55453",
-      "CVE-2026-55480",
-      "CVE-2026-61702",
-      "CVE-2026-87875",
-      "CVE-2026-105326",
-      "CVE-2026-107885",
-      "CVE-2026-107886",
-      "CVE-2026-107888",
-      "CVE-2026-107890",
-      "CVE-2026-118978"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9753-1-cups-vulnerabilities",
-      "article-a9bc05d7",
-      "a9bc05d7",
-      "usn-9753-1-cups-vulnerabilities-7e24c6"
-    ]
-  },
-  {
-    "slug": "agentic-ai-accelerates-healthcare-threats-5550fd31",
-    "title": "Agentic AI Accelerates Healthcare Threats",
-    "summary": "Adversaries now employ agentic AI to target healthcare systems at machine speed, enabling rapid exploitation of clinical AI workflows. The technique leverages automated prompt injection, increasing the likelihood of unauthorized access to patient records and disrupting care delivery. Security teams should harden AI models, enforce strict data-access controls, and monitor for anomalous inference patterns to close the defensive window.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Unit 42",
-    "sourceUrl": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
-    "publishedAt": "2026-12-09T17:40:58.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "agentic-ai-accelerates-healthcare-threats",
-      "article-5550fd31",
-      "5550fd31",
-      "agentic-ai-accelerates-healthcare-threats-1a0cd4"
-    ]
-  },
-  {
-    "slug": "npm-batch-approval-limits-threaten-large-monorepos-f8d6c6d8",
-    "title": "npm Batch Approval Limits Threaten Large Monorepos",
-    "summary": "npm introduced a batch approval workflow for staged packages, aiming to streamline publishing. Babel and thi.ng maintainers reported release problems, citing package limits and non-atomic publishing that could disrupt large monorepo workflows. Users should globally monitor npm's documentation in limits, consider incremental publishing, and verify package integrity before final release.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Socket.dev",
-    "sourceUrl": "https://socket.dev/blog/npm-batch-approval",
-    "publishedAt": "2026-12-09T17:40:49.993Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "npm-batch-approval-limits-threaten-large-monorepos",
-      "article-f8d6c6d8",
-      "f8d6c6d8",
-      "npm-batch-approval-limits-threaten-large-monorepos-2f9eed"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111506-important-gegl04-security-update-70e72869",
-    "title": "RHSA-2026:111506: Important: gegl04 security update",
-    "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111506",
-    "publishedAt": "2026-12-09T17:36:26.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111506-important-gegl04-security-update",
-      "article-70e72869",
-      "70e72869",
-      "rhsa-2026-111506-important-gegl04-security-update-2eef0c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111514-important-postgresql16-security-u-bc5ed435",
-    "title": "RHSA-2026:111514: Important: postgresql16 security update",
-    "summary": "An update for postgresql16 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111514",
-    "publishedAt": "2026-12-09T17:32:31.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111514-important-postgresql16-security-u",
-      "article-bc5ed435",
-      "bc5ed435",
-      "rhsa-2026-111514-important-postgresql16-security-u-2eef0c",
-      "rhsa-2026-111514-important-postgresql16-security-update"
-    ]
-  },
-  {
-    "slug": "bank-data-stolen-before-extortion-threat-7a9fa3be",
-    "title": "Bank Data Stolen Before Extortion Threat",
-    "summary": "Hackers stole Social Security numbers and account details from International Bank of Commerce customers during a November incident. The breach exposed sensitive personal data, potentially enabling identity theft and financial fraud, though no exploitation of a specific vulnerability was disclosed. The bank has not released a patch but has notified affected customers and is investigating the intrusion source.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/texas-bank-cyberattack-ransomware",
-    "publishedAt": "2026-12-09T17:30:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "bank-data-stolen-before-extortion-threat",
-      "article-7a9fa3be",
-      "7a9fa3be",
-      "bank-data-stolen-before-extortion-threat-5dfc2a"
-    ]
-  },
-  {
-    "slug": "russia-linked-caspian-raven-hackers-target-36-enti-476339b5",
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-    "publishedAt": "2026-12-09T17:28:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "russia-linked-caspian-raven-hackers-target-36-enti",
-      "article-476339b5",
-      "476339b5",
-      "russia-linked-caspian-raven-hackers-target-36-enti-4fbd48",
-      "russia-linked-caspian-raven-hackers-target-36-entities-in-cy"
-    ]
-  },
-  {
-    "slug": "rhel-9-4-updates-iperf3-security-vulnerability-58ad54a3",
-    "title": "RHEL 9.4 Updates iperf3 Security Vulnerability",
-    "summary": "Red Hat released an iperf3 security update for RHEL 9.4 Update Services for SAP Solutions, addressing a critical flaw. The vulnerability, detailed in the advisory, permits unauthenticated remote code execution via malformed network traffic, with a CVSS base score indicating high risk. Administrators should apply the latest iperf3 package immediately and verify the update through Red Hat’s package manager.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111503",
-    "publishedAt": "2026-12-09T17:17:03.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhel-9-4-updates-iperf3-security-vulnerability",
-      "article-58ad54a3",
-      "58ad54a3",
-      "rhel-9-4-updates-iperf3-security-vulnerability-2eef0c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111508-important-gegl04-security-update-008497b5",
-    "title": "RHSA-2026:111508: Important: gegl04 security update",
-    "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111508",
-    "publishedAt": "2026-12-09T17:16:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111508-important-gegl04-security-update",
-      "article-008497b5",
-      "008497b5",
-      "rhsa-2026-111508-important-gegl04-security-update-2eef0c"
     ]
   }
 ];

@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:46:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:44:57 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Europol Seizes 300 Servers Supporting Akira Ransomware</title>
+      <link>https://secubuzz.com/news/europol-seizes-300-servers-supporting-akira-ransom-f2360343</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/europol-seizes-300-servers-supporting-akira-ransom-f2360343</guid>
+      <description><![CDATA[Europol disrupted over 300 servers and domains used by Akira ransomware, a group attacking businesses, schools, healthcare, and government. The operation targeted bulletproof hosting that kept criminal infrastructure online and resulted in a Romanian arrest of a suspect linked to the provider. Security teams should monitor hosting domains and coordinate with international partners to dismantle ransomware supply chains.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:51:36 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Hackers Deface Moscow Film School Website</title>
+      <link>https://secubuzz.com/news/hackers-deface-moscow-film-school-website-3b86777c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hackers-deface-moscow-film-school-website-3b86777c</guid>
+      <description><![CDATA[Hackers defaced the Moscow film school’s website, replacing the homepage with demands accusing an instructor of sexual harassment and coercing students to send intimate photos. The incident prompted the school to suspend the instructor, though no personal data or credentials were reported as compromised. Security teams should strengthen web controls, enforce strict access policies, and monitor for defacement indicators.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:45:00 GMT</pubDate>
+      <source url="https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment">The Record</source>
+      <category>Breach</category>
+    </item>
     <item>
       <title>RSA ID Plus Sovereign Enables Passwordless Air-Gapped Authentication</title>
       <link>https://secubuzz.com/news/rsa-id-plus-sovereign-enables-passwordless-air-gap-36f3a521</link>
@@ -17,6 +35,42 @@
       <category>General</category>
     </item>
     <item>
+      <title>EU Sanctions Iranian Cyber Unit for French Fridge Sabotage</title>
+      <link>https://secubuzz.com/news/eu-sanctions-iranian-cyber-unit-for-french-fridge-884ce0b1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/eu-sanctions-iranian-cyber-unit-for-french-fridge-884ce0b1</guid>
+      <description><![CDATA[EU sanctions Iranian cyber unit for sabotage of refrigeration systems at about 700 French supermarkets. The unit targeted refrigeration control systems, causing widespread temperature failures and operational disruptions across the supply chain. EU imposed sanctions on the IRGC unit and officers, restricting financial transactions and travel, aiming to deter future sabotage.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://therecord.media/iran-cyberattacks-france-eu">The Record</source>
+      <category>Nation State</category>
+    </item>
+    <item>
+      <title>Moroccan Arrest Targets Kazu Ransomware Operator</title>
+      <link>https://secubuzz.com/news/moroccan-arrest-targets-kazu-ransomware-operator-26c0982d</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/moroccan-arrest-targets-kazu-ransomware-operator-26c0982d</guid>
+      <description><![CDATA[Authorities arrested a suspected operator of the Kazu ransomware group in Morocco, a gang active since mid-2025 that has targeted at least 42 organizations across healthcare, government, and other sectors. The arrest follows coordinated international efforts to disrupt the group’s infrastructure and mitigate its ransomware campaigns.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:27:10 GMT</pubDate>
+      <source url="https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>USN-9798-1: WavPack vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9798-1-wavpack-vulnerabilities-ffc36e65</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9798-1-wavpack-vulnerabilities-ffc36e65</guid>
+      <description><![CDATA[If a user were tricked into encoding a specially crafted audio file, an attacker could possibly use this issue to crash WavPack, resulting in a denial of service. (CVE-2021-44269) It was discovered that WavPack incorrectly handled malformed files during decompression.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:24:43 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9798-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>USN-9796-1: nginx vulnerabilities</title>
+      <link>https://secubuzz.com/news/usn-9796-1-nginx-vulnerabilities-a934832c</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/usn-9796-1-nginx-vulnerabilities-a934832c</guid>
+      <description><![CDATA[This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-132779) Sagi Tzadik discovered that nginx could free a request while it was still in use when processing certain subrequests. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-141132) It was discovered that nginx incorrectly handled file paths built from variables in certain configurations.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:24:27 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9796-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>SSA Disconnects State Unemployment Systems to Contain Cyberattacks</title>
       <link>https://secubuzz.com/news/ssa-disconnects-state-unemployment-systems-to-cont-2ee7e9c5</link>
       <guid isPermaLink="true">https://secubuzz.com/news/ssa-disconnects-state-unemployment-systems-to-cont-2ee7e9c5</guid>
@@ -24,6 +78,15 @@
       <pubDate>Mon, 14 Dec 2026 14:24:00 GMT</pubDate>
       <source url="https://therecord.media/social-security-cuts-links-to-state-systems-unemployment">The Record</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Mbed TLS Exposes DoS, Impersonation, Revocation Flaws</title>
+      <link>https://secubuzz.com/news/mbed-tls-exposes-dos-impersonation-revocation-flaw-93c357db</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/mbed-tls-exposes-dos-impersonation-revocation-flaw-93c357db</guid>
+      <description><![CDATA[Mbed TLS has three flaws enabling denial of service, impersonation, or revocation bypass. CVE-2026-50582 permits excessive CPU use parsing encrypted private keys; CVE-2026-90470 mismatches wildcard DNS names, enabling spoofing; CVE-2026-90475 drops revocation data on memory exhaustion, letting revoked certificates be accepted. Ubuntu released patches for all affected Mbed TLS versions; administrators should upgrade immediately to mitigate denial-of-service and impersonation risks.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:22:53 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9795-1">Ubuntu Security Notices</source>
+      <category>CVE</category>
     </item>
     <item>
       <title>RadNet Reports Rise in AI-Assisted Intrusion Attempts</title>
@@ -42,6 +105,24 @@
       <pubDate>Mon, 14 Dec 2026 14:12:50 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/">Help Net Security</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>GCC Integer Overflow Vulnerability in libstdc++</title>
+      <link>https://secubuzz.com/news/gcc-integer-overflow-vulnerability-in-libstdc-fa201161</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/gcc-integer-overflow-vulnerability-in-libstdc-fa201161</guid>
+      <description><![CDATA[A GCC integer overflow flaw in libstdc++'s aligned operator new implementation could allow attackers to crash the compiler. The overflow can trigger a denial of service or potentially enable arbitrary code execution during compilation. A patch is available; users should update GCC to the latest release or apply the vendor's advisory to mitigate the risk.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:03:06 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9793-1">Ubuntu Security Notices</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Hostile Harbor Phishing Kit Enables Rapid Account Takeover</title>
+      <link>https://secubuzz.com/news/hostile-harbor-phishing-kit-enables-rapid-account-3b36bc4e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/hostile-harbor-phishing-kit-enables-rapid-account-3b36bc4e</guid>
+      <description><![CDATA[Huntress tracks an AiTM phishing kit that relays MFA and enrolls its own authenticator within seconds. The kit exploits MFA enrollment flows, enabling attackers to bypass two-factor verification and gain rapid account takeover. Defenders should disable auto-enrollment, monitor MFA traffic, and apply multi-layer authentication controls to mitigate the threat immediately.]]></description>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.huntress.com/blog/hostile-harbor-phishing-kit">Huntress</source>
+      <category>General</category>
     </item>
     <item>
       <title>Cloudflare Launches Programmable Flow Protection GA</title>
@@ -68,6 +149,15 @@
       <description><![CDATA[Dell released advisory AV26-1263 for vulnerabilities in Container Storage Modules versions prior to 1.18.0. The flaws, detailed in DSA-2026-448, enable unauthorized access to storage data and could lead to data tampering or loss. Users should apply the Dell Container Storage Modules update or upgrade to version 1.18.0 or later to mitigate the risk.]]></description>
       <pubDate>Mon, 14 Dec 2026 13:18:46 GMT</pubDate>
       <source url="https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263">Canadian Centre for Cyber Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Kryptos Logic Supplied Zero-Days for Predator Spyware</title>
+      <link>https://secubuzz.com/news/kryptos-logic-supplied-zero-days-for-predator-spyw-ecf28d92</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/kryptos-logic-supplied-zero-days-for-predator-spyw-ecf28d92</guid>
+      <description><![CDATA[Kryptos Logic supplied zero-day exploits that Intellexa’s Predator spyware used to compromise mobile devices from 2021 to 2024. The flaw enabled remote code execution on Android phones, allowing attackers to exfiltrate data and install persistence, with no public PoC. Kryptos Logic stopped collaboration after U.S. Treasury sanctions on Intellexa; security teams should monitor indicators and apply OS patches.]]></description>
+      <pubDate>Mon, 14 Dec 2026 13:16:33 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html">The Hacker News</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -365,96 +455,6 @@
       <description><![CDATA[AiSOC is an open-source platform that automates SOC operations using AI agents to triage and investigate alerts. It ingests data from existing security products, applies detection rules, groups alerts into incidents, and logs each step. Deploying AiSOC streamlines alert handling, but teams must integrate it with current tools and monitor AI decisions for accuracy.]]></description>
       <pubDate>Mon, 14 Dec 2026 07:00:23 GMT</pubDate>
       <source url="https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Phishing Email Uses HTML Credential Stealer</title>
-      <link>https://secubuzz.com/news/phishing-email-uses-html-credential-stealer-863e58dd</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/phishing-email-uses-html-credential-stealer-863e58dd</guid>
-      <description><![CDATA[A phishing email titled 'December Salaris Bonus' delivered an HTML attachment that contained a credential-stealing kit. The kit exploits user interaction by parsing the HTML to harvest login credentials, but contains no malware binaries, limiting payload to credential theft. Security teams should block similar attachments, enforce attachment scanning, and educate users to avoid opening unexpected bonus emails.]]></description>
-      <pubDate>Mon, 14 Dec 2026 06:30:32 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33622">SANS Internet Storm Center</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>EU Wallet Credentials Enable Automated Bribery Attacks</title>
-      <link>https://secubuzz.com/news/eu-wallet-credentials-enable-automated-bribery-att-c604819c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/eu-wallet-credentials-enable-automated-bribery-att-c604819c</guid>
-      <description><![CDATA[Researchers showed EU Digital Identity Wallet credentials can be used as proof to trigger bribery via smart contracts or sealed hardware. By pairing a signed record with a payment contract, attackers verify evidence and transfer funds, exposing wallet holders and data-collecting services. Security teams should enforce stricter credential revocation, monitor anomalous smart contract activity, and educate users about credential misuse.]]></description>
-      <pubDate>Mon, 14 Dec 2026 06:30:18 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Job Seekers Avoid Questions That Shield Them From Scams</title>
-      <link>https://secubuzz.com/news/job-seekers-avoid-questions-that-shield-them-from-c842bc31</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/job-seekers-avoid-questions-that-shield-them-from-c842bc31</guid>
-      <description><![CDATA[LinkedIn reports that nearly one in three U.S. professionals have fallen victim to job scams. The FBI’s IC3 logged employment scam complaints in 2025, totaling hundreds of millions in losses. Security teams should educate candidates on red flags, enforce verification, and monitor postings for deceptive patterns to mitigate future losses.]]></description>
-      <pubDate>Mon, 14 Dec 2026 06:00:07 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Trustd Mobile Offers iOS Device and Network Security</title>
-      <link>https://secubuzz.com/news/trustd-mobile-offers-ios-device-and-network-securi-39a2bc85</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/trustd-mobile-offers-ios-device-and-network-securi-39a2bc85</guid>
-      <description><![CDATA[Trustd Mobile Security is an iOS app that performs device checks, Wi-Fi threat detection, and malicious website blocking. The app prompts users to connect to an organization via link or Microsoft sign-in, while personal use bypasses account creation. Security teams can view device posture, network traffic, and web threats on the dashboard, offering visibility into potential vulnerabilities.]]></description>
-      <pubDate>Mon, 14 Dec 2026 05:30:41 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Meta Outage Hits Instagram, Facebook, WhatsApp</title>
-      <link>https://secubuzz.com/news/meta-outage-hits-instagram-facebook-whatsapp-467fcc6f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/meta-outage-hits-instagram-facebook-whatsapp-467fcc6f</guid>
-      <description><![CDATA[On December 14, 2026, Meta experienced a widespread outage affecting WhatsApp, Instagram, and Facebook users worldwide. Users reported issues such as blocked photo and video uploads on WhatsApp, failed post publishing on Facebook, and feed loading errors on Instagram. Meta has not yet released a root cause, but teams are monitoring system logs and deploying fixes to restore full functionality.]]></description>
-      <pubDate>Mon, 14 Dec 2026 05:08:51 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/meta-outage/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Healthcare Ransom Payments Reach $1.5M Median</title>
-      <link>https://secubuzz.com/news/healthcare-ransom-payments-reach-1-5m-median-eb9280ec</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/healthcare-ransom-payments-reach-1-5m-median-eb9280ec</guid>
-      <description><![CDATA[Ransomware attacks on healthcare organizations averaged a $1.5 million payment, per Sophos’s 2026 State of Ransomware in Healthcare survey. Compromised credentials caused 32% of incidents, while identity-based vectors such as phishing and brute force initiated 77% of attacks. Security teams should enforce multi-factor authentication, monitor credential usage, and deploy email filtering to mitigate these vectors.]]></description>
-      <pubDate>Mon, 14 Dec 2026 05:00:12 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/">Help Net Security</source>
-      <category>Ransomware</category>
-    </item>
-    <item>
-      <title>Origin Energy Investigates Cyberattack After Unauthorized Access to Household Bill Management</title>
-      <link>https://secubuzz.com/news/origin-energy-investigates-cyberattack-after-unaut-d242bd5b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/origin-energy-investigates-cyberattack-after-unaut-d242bd5b</guid>
-      <description><![CDATA[Australian energy provider Origin Energy said on Monday, December 14, that it was investigating a cyberattack at 1Bill, its wholly owned household bill management and utility connection business. Origin identified unauthorized access to 1Bill’s customer systems during security testing and took the subsidiary’s app and systems offline as a precaution.]]></description>
-      <pubDate>Mon, 14 Dec 2026 05:00:05 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/origin-energy1bill-cyberattack/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>NemesIIS Exploit Enables Rapid U.S. Gov Server Breach</title>
-      <link>https://secubuzz.com/news/nemesiis-exploit-enables-rapid-u-s-gov-server-brea-35405f6f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploit-enables-rapid-u-s-gov-server-brea-35405f6f</guid>
-      <description><![CDATA[A Chinese-speaking threat actor exploited the NemesIIS flaw in Microsoft IIS servers to compromise 81 U.S. government sites within 13 hours. CVE-2026-142748 permits unauthenticated remote code execution via classic ASP.NET, allowing attackers to deploy web shells and maintain persistence. Microsoft issued an out-of-band patch; administrators must apply it immediately and monitor for unauthorized web shell activity.]]></description>
-      <pubDate>Mon, 14 Dec 2026 04:36:29 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/nemesiis-exploit/">Cyber Security News</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Red Hat Releases Moderate RPM Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-11d7ebbb</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-11d7ebbb</guid>
-      <description><![CDATA[Red Hat issued a moderate-severity update for the rpm package manager on RHEL 7 Extended Lifecycle Support. The patch addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, as indicated by the CVSS scores linked in the advisory. Red Hat recommends applying the rpm update immediately to mitigate the risk.]]></description>
-      <pubDate>Mon, 14 Dec 2026 03:49:34 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113932">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Azure Outage Disrupts VMs and Databases Across Regions</title>
-      <link>https://secubuzz.com/news/azure-outage-disrupts-vms-and-databases-across-reg-8ed59681</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/azure-outage-disrupts-vms-and-databases-across-reg-8ed59681</guid>
-      <description><![CDATA[Microsoft Azure experienced a multi-region outage that made storage resources unavailable and disrupted VMs. The root cause was identified around 17:30 UTC on December 13, 2026, but was not disclosed, causing widespread disruption. Microsoft restored Azure Storage and reported that about 80 % of affected VMs had recovered by 01:31 UTC on December 14, with remaining issues addressed.]]></description>
-      <pubDate>Mon, 14 Dec 2026 02:48:43 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-azure-services-outage/">Cyber Security News</source>
       <category>General</category>
     </item>
   </channel>
