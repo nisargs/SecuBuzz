@@ -11,6 +11,65 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "red-hat-advises-fixes-for-openshift-vulnerabilitie-4f7da010",
+    "title": "Red Hat Advises Fixes for OpenShift Vulnerabilities",
+    "summary": "Red Hat issued advisory AV26-1264 for vulnerabilities affecting OpenShift Virtualization and Data Foundation 4 and 5. The flaws, identified as CVE-2026-123146 and CVE-2026-86329, allow unauthenticated remote code execution in containerized environments, potentially compromising cluster nodes. Administrators should review Red Hat’s security portal and apply the published patches or upgrade to supported OpenShift releases.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264",
+    "publishedAt": "2026-12-14T13:25:50.000Z",
+    "cves": [
+      "CVE-2026-123146",
+      "CVE-2026-86329"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-advises-fixes-for-openshift-vulnerabilitie",
+      "article-4f7da010",
+      "4f7da010",
+      "red-hat-advises-fixes-for-openshift-vulnerabilitie-cc2dd0",
+      "red-hat-advises-fixes-for-openshift-vulnerabilities"
+    ]
+  },
+  {
+    "slug": "dell-advises-patch-for-container-storage-module-vu-4bba0046",
+    "title": "Dell Advises Patch for Container Storage Module Vulnerabilities",
+    "summary": "Dell released advisory AV26-1263 for vulnerabilities in Container Storage Modules versions prior to 1.18.0. The flaws, detailed in DSA-2026-448, enable unauthorized access to storage data and could lead to data tampering or loss. Users should apply the Dell Container Storage Modules update or upgrade to version 1.18.0 or later to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263",
+    "publishedAt": "2026-12-14T13:18:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "dell-advises-patch-for-container-storage-module-vu",
+      "article-4bba0046",
+      "4bba0046",
+      "dell-advises-patch-for-container-storage-module-vu-699b88",
+      "dell-advises-patch-for-container-storage-module-vulnerabilit"
+    ]
+  },
+  {
+    "slug": "lot-polish-airlines-data-theft-via-supplier-breach-c379ab9d",
+    "title": "LOT Polish Airlines Data Theft via Supplier Breach",
+    "summary": "LOT Polish Airlines confirmed that hackers stole customer data after compromising a third-party supplier. The breach exposed personal information of passengers, potentially enabling identity theft or phishing campaigns against airline customers. The airline urged affected passengers to monitor accounts, change credentials, and report suspicious activity while investigating the supplier’s security controls.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "The Record",
+    "sourceUrl": "https://therecord.media/poland-airline-cyberattack-europe",
+    "publishedAt": "2026-12-14T13:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "lot-polish-airlines-data-theft-via-supplier-breach",
+      "article-c379ab9d",
+      "c379ab9d",
+      "lot-polish-airlines-data-theft-via-supplier-breach-373ffa"
+    ]
+  },
+  {
     "slug": "ledger-wallet-flaw-enables-remote-bitcoin-theft-190e41d9",
     "title": "Ledger Wallet Flaw Enables Remote Bitcoin Theft",
     "summary": "Ledger reports a firmware flaw that could let attackers spend users' bitcoin remotely, affecting owners who haven't moved funds. The flaw permits unauthorized transaction signing without device access, exposing users to potential fund loss; no public exploit yet. Ledger urges users to transfer holdings to a new wallet and apply the latest firmware patch, while teams monitor for unauthorized signatures.",
@@ -80,6 +139,82 @@ export const news: NewsBrief[] = [
       "article-b6d89906",
       "b6d89906",
       "ai-deciphers-1915-military-cipher-2469c4"
+    ]
+  },
+  {
+    "slug": "microsoft-update-install-failures-reported-7a0365d1",
+    "title": "Microsoft Update Install Failures Reported",
+    "summary": "Microsoft investigated December 2026 security update failures on PCs that had installed updates since October. The failures arise from an installation error that blocks critical patches, leaving systems exposed to known vulnerabilities; no exploitation reported. Microsoft advises users to verify update status, manually reinstall affected packages, and monitor for official fixes.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+    "publishedAt": "2026-12-14T11:46:23.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-update-install-failures-reported",
+      "article-7a0365d1",
+      "7a0365d1",
+      "microsoft-update-install-failures-reported-22f63b"
+    ]
+  },
+  {
+    "slug": "ci-cd-pipelines-must-govern-production-access-25ce5d32",
+    "title": "CI/CD Pipelines Must Govern Production Access",
+    "summary": "CI/CD pipelines granting production access expose organizations to privilege misuse if workflow control is weak. Lack of governance over pipeline modifications, credential access, or production deployments lets attackers steal credentials, inject malicious code, or disrupt services; third-party components can expand the risk. Teams should enforce role-based access, audit pipeline changes, and isolate deployment credentials to reduce privilege escalation risk.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "publishedAt": "2026-12-14T11:40:03.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ci-cd-pipelines-must-govern-production-access",
+      "article-25ce5d32",
+      "25ce5d32",
+      "ci-cd-pipelines-must-govern-production-access-2b4a5e"
+    ]
+  },
+  {
+    "slug": "hackers-use-fake-microsoft-teams-call-to-access-11-1a13f459",
+    "title": "Hackers Use Fake Microsoft Teams Call to Access 11,300 Australian Justice Files and Victims’ Data",
+    "summary": "A caller posing as an IT staff member on Microsoft Teams gained access to 11,300 Queensland Department of Justice documents after an employee shared their screen and login details. The files included judgments from closed courts and children’s courts.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-microsoft-teams-call/",
+    "publishedAt": "2026-12-14T11:20:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-use-fake-microsoft-teams-call-to-access-11",
+      "article-1a13f459",
+      "1a13f459",
+      "hackers-use-fake-microsoft-teams-call-to-access-11-68559c",
+      "hackers-use-fake-microsoft-teams-call-to-access-11-300-austr"
+    ]
+  },
+  {
+    "slug": "etherscan-servers-breached-via-microsoft-iis-vulne-e06449f0",
+    "title": "Etherscan Servers Breached via Microsoft IIS Vulnerabilities",
+    "summary": "Etherscan disclosed attackers breached its servers by exploiting Microsoft IIS vulnerabilities, including CVE-2026-142748. CVE-2026-142748 permits unauthenticated remote code execution via crafted HTTP requests, giving attackers full server control and data exfiltration; the breach exposed credentials and security keys. Etherscan applied updates, replaced compromised keys, and is auditing; Microsoft released patches for affected IIS versions, and users should update immediately.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/etherscan-servers-breached-via-iis-flaw/",
+    "publishedAt": "2026-12-14T11:17:17.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "etherscan-servers-breached-via-microsoft-iis-vulne",
+      "article-e06449f0",
+      "e06449f0",
+      "etherscan-servers-breached-via-microsoft-iis-vulne-6e0409",
+      "etherscan-servers-breached-via-microsoft-iis-vulnerabilities"
     ]
   },
   {
@@ -373,9 +508,9 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "exploit-cve-2026-140097-enables-vite-backdoor-d751f31d",
-    "title": "Exploit CVE-2026-140097 Enables Vite Backdoor",
-    "summary": "Threat actors are exploiting CVE-2026-140097, a critical improper escaping flaw in Vite, to deploy a backdoor that harvests credentials and tokens. The vulnerability, rated CVSS 9.1, allows remote code execution via crafted input, and has been observed in the wild. Vite maintainers have released a patch; users should update immediately and monitor for suspicious activity on AI tool integrations.",
+    "slug": "cve-2026-140097-remote-code-execution-exploited-in-9201075e",
+    "title": "CVE-2026-140097: Remote Code Execution Exploited in Vite",
+    "summary": "CVE-2026-140097, a remote code execution flaw in Vite, was exploited by attackers before the CVE was publicly disclosed. The vulnerability permits unauthenticated code execution, enabling attackers to deploy backdoors that harvest credentials and tokens. Vite maintainers have released a patch; users must update immediately and monitor for suspicious activity to mitigate risk.",
     "category": "CVE",
     "severity": "CRITICAL",
     "source": "The Hacker News",
@@ -384,12 +519,18 @@ export const news: NewsBrief[] = [
     "cves": [
       "CVE-2026-140097"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+      }
+    ],
     "aliases": [
-      "exploit-cve-2026-140097-enables-vite-backdoor",
-      "article-d751f31d",
-      "d751f31d",
-      "exploit-cve-2026-140097-enables-vite-backdoor-2adc53"
+      "cve-2026-140097-remote-code-execution-exploited-in",
+      "article-9201075e",
+      "9201075e",
+      "cve-2026-140097-remote-code-execution-exploited-in-2adc53",
+      "cve-2026-140097-remote-code-execution-exploited-in-vite"
     ]
   },
   {
@@ -9607,137 +9748,6 @@ export const news: NewsBrief[] = [
       "article-bfef2403",
       "bfef2403",
       "rhsa-2026-111507-important-gegl04-security-update-2eef0c"
-    ]
-  },
-  {
-    "slug": "dolos-ai-attack-conceals-malicious-code-in-images-843c9d82",
-    "title": "Dolos AI Attack Conceals Malicious Code in Images",
-    "summary": "The Dolos threat uses steganography to embed malicious instructions within image files, targeting AI agents. This obfuscated prompt-injection vector can bypass conventional input validation, enabling attackers to alter AI behavior without detection. Defenders should implement image sanitization, monitor for anomalous model outputs, and enforce strict input-validation policies to mitigate the risk.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-    "publishedAt": "2026-12-09T16:58:35.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "dolos-ai-attack-conceals-malicious-code-in-images",
-      "article-843c9d82",
-      "843c9d82",
-      "dolos-ai-attack-conceals-malicious-code-in-images-35337a"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111504-important-iperf3-security-update-eabdbe4f",
-    "title": "RHSA-2026:111504: Important: iperf3 security update",
-    "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111504",
-    "publishedAt": "2026-12-09T16:52:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111504-important-iperf3-security-update",
-      "article-eabdbe4f",
-      "eabdbe4f",
-      "rhsa-2026-111504-important-iperf3-security-update-2eef0c"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111474-moderate-luksmeta-security-update-a2008c43",
-    "title": "RHSA-2026:111474: Moderate: luksmeta security update",
-    "summary": "An update for luksmeta is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111474",
-    "publishedAt": "2026-12-09T16:51:16.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111474-moderate-luksmeta-security-update",
-      "article-a2008c43",
-      "a2008c43",
-      "rhsa-2026-111474-moderate-luksmeta-security-update-2eef09"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111473-moderate-luksmeta-security-update-8291929f",
-    "title": "RHSA-2026:111473: Moderate: luksmeta security update",
-    "summary": "An update for luksmeta is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111473",
-    "publishedAt": "2026-12-09T16:49:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111473-moderate-luksmeta-security-update",
-      "article-8291929f",
-      "8291929f",
-      "rhsa-2026-111473-moderate-luksmeta-security-update-2eef09"
-    ]
-  },
-  {
-    "slug": "chrome-update-addresses-six-critical-vulnerabiliti-a117c0bc",
-    "title": "Chrome Update Addresses Six Critical Vulnerabilities",
-    "summary": "Google released a December 8 Chrome update that incorporates 273 security fixes, including six flaws rated as critical. The critical issues, though not publicly exploited at the time, could have enabled remote code execution or privilege escalation if left unpatched. Users are advised to install the latest Chrome version immediately to mitigate potential risks.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Malwarebytes Labs",
-    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
-    "publishedAt": "2026-12-09T16:33:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-update-addresses-six-critical-vulnerabiliti",
-      "article-a117c0bc",
-      "a117c0bc",
-      "chrome-update-addresses-six-critical-vulnerabiliti-7b137f",
-      "chrome-update-addresses-six-critical-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111468-important-openssl-security-bug-fi-f37fd5fb",
-    "title": "RHSA-2026:111468: Important: openssl security, bug fix, and enhancement update",
-    "summary": "An update for openssl is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111468",
-    "publishedAt": "2026-12-09T16:25:15.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111468-important-openssl-security-bug-fi",
-      "article-f37fd5fb",
-      "f37fd5fb",
-      "rhsa-2026-111468-important-openssl-security-bug-fi-2eef09",
-      "rhsa-2026-111468-important-openssl-security-bug-fix-and-enha"
-    ]
-  },
-  {
-    "slug": "old-glibc-flaws-enable-privilege-escalation-code-e-328acc80",
-    "title": "Old glibc Flaws Enable Privilege Escalation, Code Execution",
-    "summary": "Four long-standing glibc vulnerabilities, including CVE-2026-136270, allow local attackers to gain elevated privileges or execute code with application permissions on Linux systems. The flaws stem from improper handling of legacy glibc functions, enabling attackers to bypass security checks in affected applications. Linux distributions have released patches; administrators should update glibc to the latest version and audit systems for legacy usage.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
-    "publishedAt": "2026-12-09T16:19:47.000Z",
-    "cves": [
-      "CVE-2026-136270"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "old-glibc-flaws-enable-privilege-escalation-code-e",
-      "article-328acc80",
-      "328acc80",
-      "old-glibc-flaws-enable-privilege-escalation-code-e-d34200",
-      "old-glibc-flaws-enable-privilege-escalation-code-execution"
     ]
   }
 ];
