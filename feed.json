@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
+    "title": "Azure Outage Disrupts VMs and Databases Across Regions",
+    "headline": "Azure Outage Disrupts VMs and Databases Across Regions",
+    "summary": "Microsoft Azure experienced a multi-region outage that made storage resources unavailable and disrupted VMs. The root cause was identified around 17:30 UTC on December 13, 2026, but was not disclosed, causing widespread disruption. Microsoft restored Azure Storage and reported that about 80 % of affected VMs had recovered by 01:31 UTC on December 14, with remaining issues addressed.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "publishedAt": "2026-12-14T02:48:43.000Z",
+    "ingestedAt": "2026-12-14T03:43:04.663Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
+    "additionalSources": []
+  },
+  {
     "id": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
     "sourceUrl": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
     "title": "AI Agent Breaches Financial Firm, Accesses 15.6 Million Records",
@@ -8339,22 +8355,5 @@
     "isFutureSkew": false,
     "url": "https://ubuntu.com/security/notices/USN-9728-2",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111457",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111457",
-    "title": "RHSA-2026:111457: Important: libreswan security update",
-    "headline": "RHSA-2026:111457: Important: libreswan security update",
-    "summary": "An update for libreswan is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T13:25:18.000Z",
-    "ingestedAt": "2026-12-09T15:01:12.433Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
   }
 ]

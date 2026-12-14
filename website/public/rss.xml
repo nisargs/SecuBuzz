@@ -5,8 +5,17 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:43:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:43:12 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Azure Outage Disrupts VMs and Databases Across Regions</title>
+      <link>https://secubuzz.com/news/azure-outage-disrupts-vms-and-databases-across-reg-8ed59681</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/azure-outage-disrupts-vms-and-databases-across-reg-8ed59681</guid>
+      <description><![CDATA[Microsoft Azure experienced a multi-region outage that made storage resources unavailable and disrupted VMs. The root cause was identified around 17:30 UTC on December 13, 2026, but was not disclosed, causing widespread disruption. Microsoft restored Azure Storage and reported that about 80 % of affected VMs had recovered by 01:31 UTC on December 14, with remaining issues addressed.]]></description>
+      <pubDate>Mon, 14 Dec 2026 02:48:43 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/microsoft-azure-services-outage/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AI Agent Breaches Financial Firm, Accesses 15.6 Million Records</title>
       <link>https://secubuzz.com/news/ai-agent-breaches-financial-firm-accesses-15-6-mil-fe298fda</link>
@@ -446,15 +455,6 @@
       <description><![CDATA[A critical flaw was discovered in the Red Hat build of Quarkus 3.40.1.SP1, exposing the application framework to exploitation. The vulnerability, rated Important by Red Hat Product Security, lacks a CVE identifier but carries a CVSS base score indicating high risk. Red Hat has issued an update; administrators should apply the Quarkus 3.40.1.SP1 patch immediately to mitigate the flaw.]]></description>
       <pubDate>Fri, 11 Dec 2026 16:32:46 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:112897">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Patches Important Vulnerability in Quarkus</title>
-      <link>https://secubuzz.com/news/red-hat-patches-important-vulnerability-in-quarkus-4b1a0c5c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-patches-important-vulnerability-in-quarkus-4b1a0c5c</guid>
-      <description><![CDATA[Red Hat released a security update for the Red Hat build of Quarkus version 3.33.4.SP4 to resolve a security vulnerability. Red Hat Product Security rated the flaw as Important based on its Common Vulnerability Scoring System base score. Administrators using affected Quarkus deployments should apply the 3.33.4.SP4 update to mitigate security risks.]]></description>
-      <pubDate>Fri, 11 Dec 2026 16:29:54 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:112792">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
   </channel>

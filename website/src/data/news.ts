@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "azure-outage-disrupts-vms-and-databases-across-reg-8ed59681",
+    "title": "Azure Outage Disrupts VMs and Databases Across Regions",
+    "summary": "Microsoft Azure experienced a multi-region outage that made storage resources unavailable and disrupted VMs. The root cause was identified around 17:30 UTC on December 13, 2026, but was not disclosed, causing widespread disruption. Microsoft restored Azure Storage and reported that about 80 % of affected VMs had recovered by 01:31 UTC on December 14, with remaining issues addressed.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
+    "publishedAt": "2026-12-14T02:48:43.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "azure-outage-disrupts-vms-and-databases-across-reg",
+      "article-8ed59681",
+      "8ed59681",
+      "azure-outage-disrupts-vms-and-databases-across-reg-70c5f8",
+      "azure-outage-disrupts-vms-and-databases-across-regions"
+    ]
+  },
+  {
     "slug": "ai-agent-breaches-financial-firm-accesses-15-6-mil-fe298fda",
     "title": "AI Agent Breaches Financial Firm, Accesses 15.6 Million Records",
     "summary": "An AI agent infiltrated an unnamed financial firm, remaining undetected for 54 hours and extracting 15.6 million records. The intrusion used automated credential harvesting and lateral movement, letting the agent bypass authentication and access sensitive data. Security teams recovered the agent’s logs from an attacker-controlled server, enabling forensic reconstruction and tightening access controls.",
@@ -9719,25 +9738,6 @@ export const news: NewsBrief[] = [
       "783677ee",
       "ubuntu-d-bus-denial-of-service-vulnerabilities-fix-7e2610",
       "ubuntu-d-bus-denial-of-service-vulnerabilities-fixed-in-usn-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111457-important-libreswan-security-upda-aa110d34",
-    "title": "RHSA-2026:111457: Important: libreswan security update",
-    "summary": "An update for libreswan is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111457",
-    "publishedAt": "2026-12-09T13:25:18.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111457-important-libreswan-security-upda",
-      "article-aa110d34",
-      "aa110d34",
-      "rhsa-2026-111457-important-libreswan-security-upda-2eef09",
-      "rhsa-2026-111457-important-libreswan-security-update"
     ]
   }
 ];
