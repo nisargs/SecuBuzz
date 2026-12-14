@@ -11,6 +11,62 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "ai-agent-uncovers-hdmi-keys-in-303-monitor-models-7c761185",
+    "title": "AI Agent Uncovers HDMI Keys in 303 Monitor Models",
+    "summary": "An AI agent uncovered private HDMI keys in firmware for 303 monitor models from 31 brands, exposing a decryption vector. The flaw stems from hard-coded keys in the HDMI encryption module, letting attackers decrypt video and capture Netflix in Safari. Manufacturers should remove embedded keys and issue firmware updates; users should avoid unverified firmware and monitor for anomalous video traffic.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/hdmi-keys-secret-keys/",
+    "publishedAt": "2026-12-14T07:54:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-uncovers-hdmi-keys-in-303-monitor-models",
+      "article-7c761185",
+      "7c761185",
+      "ai-agent-uncovers-hdmi-keys-in-303-monitor-models-644eb1"
+    ]
+  },
+  {
+    "slug": "fake-indianoil-1-500-gift-card-app-lets-hackers-hi-55151c6a",
+    "title": "Fake IndianOil ₹1,500 Gift Card App Lets Hackers Hijack Android Phones and Steal Banking OTPs",
+    "summary": "A fake IndianOil fuel gift card app promises Android users in India a ₹1,500 welcome reward. Instead, it installs RatHat, a banking trojan that can steal one-time passwords (OTPs), capture login details and give criminals remote control of the phone.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/fake-indianoil/",
+    "publishedAt": "2026-12-14T07:49:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "fake-indianoil-1-500-gift-card-app-lets-hackers-hi",
+      "article-55151c6a",
+      "55151c6a",
+      "fake-indianoil-1-500-gift-card-app-lets-hackers-hi-541b55",
+      "fake-indianoil-1-500-gift-card-app-lets-hackers-hijack-andro"
+    ]
+  },
+  {
+    "slug": "top-10-best-secure-web-gateway-swg-solutions-in-20-5de4c8e6",
+    "title": "Top 10 Best Secure Web Gateway (SWG) Solutions in 2026",
+    "summary": "A secure web gateway inspects outbound web traffic blocking malicious sites, enforcing acceptable-use policy, decrypting TLS, and stopping malware before it reaches a browser. Zscaler leads on scale and maturity, Netskope leads when data protection drives the requirement, and Cloudflare offers the most accessible entry point of any credible platform.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/best-secure-web-gateway-solutions/",
+    "publishedAt": "2026-12-14T07:37:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "top-10-best-secure-web-gateway-swg-solutions-in-20",
+      "article-5de4c8e6",
+      "5de4c8e6",
+      "top-10-best-secure-web-gateway-swg-solutions-in-20-4d2038",
+      "top-10-best-secure-web-gateway-swg-solutions-in-2026"
+    ]
+  },
+  {
     "slug": "aisoc-open-source-ai-soc-platform-c82c7db5",
     "title": "AiSOC: Open-Source AI SOC Platform",
     "summary": "AiSOC is an open-source platform that automates SOC operations using AI agents to triage and investigate alerts. It ingests data from existing security products, applies detection rules, groups alerts into incidents, and logs each step. Deploying AiSOC streamlines alert handling, but teams must integrate it with current tools and monitor AI decisions for accuracy.",
@@ -9675,62 +9731,6 @@ export const news: NewsBrief[] = [
       "article-1499d5dd",
       "1499d5dd",
       "rhsa-2026-111482-moderate-gawk-security-update-2eef09"
-    ]
-  },
-  {
-    "slug": "turntag-malware-alters-safety-settings-on-internet-f240056e",
-    "title": "TURNTAG Malware Alters Safety Settings on Internet-Exposed PLCs",
-    "summary": "Dragos researchers identified TURNTAG, an industrial control systems malware that targets internet-exposed Rockwell Automation PLCs across water, wastewater, oil and gas manufacturing facilities. The malware modifies alarm and safety parameters, potentially disabling critical safety interlocks and enabling attackers to manipulate process operations. Operators should update PLC firmware, enforce network segmentation, and monitor for anomalous configuration changes to mitigate TURNTAG threats.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "publishedAt": "2026-12-09T14:27:04.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "turntag-malware-alters-safety-settings-on-internet",
-      "article-f240056e",
-      "f240056e",
-      "turntag-malware-alters-safety-settings-on-internet-f751f4",
-      "turntag-malware-alters-safety-settings-on-internet-exposed-p"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111481-moderate-gawk-security-update-ae170c19",
-    "title": "RHSA-2026:111481: Moderate: gawk security update",
-    "summary": "An update for gawk is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Moderate.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111481",
-    "publishedAt": "2026-12-09T14:24:37.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111481-moderate-gawk-security-update",
-      "article-ae170c19",
-      "ae170c19",
-      "rhsa-2026-111481-moderate-gawk-security-update-2eef09"
-    ]
-  },
-  {
-    "slug": "ivanti-itsm-exploit-attempt-captured-after-cvss-10-3e3555c9",
-    "title": "Ivanti ITSM Exploit Attempt Captured After CVSS 10 Flaw",
-    "summary": "A honeypot captured an exploit attempt against Ivanti ITSM a day after a CVSS 10 flaw was disclosed, though the specific bug remains unknown. The flaw likely enables remote code execution, but no public proof-of-concept or CVE ID is available, leaving the precise impact unclear. Administrators should disable exposed ITSM interfaces and monitor traffic until an official patch is issued.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-    "publishedAt": "2026-12-09T14:23:45.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "ivanti-itsm-exploit-attempt-captured-after-cvss-10",
-      "article-3e3555c9",
-      "3e3555c9",
-      "ivanti-itsm-exploit-attempt-captured-after-cvss-10-5547cd",
-      "ivanti-itsm-exploit-attempt-captured-after-cvss-10-flaw"
     ]
   }
 ];

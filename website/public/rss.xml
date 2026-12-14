@@ -5,8 +5,35 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:43:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:45:32 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Agent Uncovers HDMI Keys in 303 Monitor Models</title>
+      <link>https://secubuzz.com/news/ai-agent-uncovers-hdmi-keys-in-303-monitor-models-7c761185</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-agent-uncovers-hdmi-keys-in-303-monitor-models-7c761185</guid>
+      <description><![CDATA[An AI agent uncovered private HDMI keys in firmware for 303 monitor models from 31 brands, exposing a decryption vector. The flaw stems from hard-coded keys in the HDMI encryption module, letting attackers decrypt video and capture Netflix in Safari. Manufacturers should remove embedded keys and issue firmware updates; users should avoid unverified firmware and monitor for anomalous video traffic.]]></description>
+      <pubDate>Mon, 14 Dec 2026 07:54:21 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/hdmi-keys-secret-keys/">Cyber Security News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Fake IndianOil ₹1,500 Gift Card App Lets Hackers Hijack Android Phones and Steal Banking OTPs</title>
+      <link>https://secubuzz.com/news/fake-indianoil-1-500-gift-card-app-lets-hackers-hi-55151c6a</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fake-indianoil-1-500-gift-card-app-lets-hackers-hi-55151c6a</guid>
+      <description><![CDATA[A fake IndianOil fuel gift card app promises Android users in India a ₹1,500 welcome reward. Instead, it installs RatHat, a banking trojan that can steal one-time passwords (OTPs), capture login details and give criminals remote control of the phone.]]></description>
+      <pubDate>Mon, 14 Dec 2026 07:49:51 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/fake-indianoil/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Top 10 Best Secure Web Gateway (SWG) Solutions in 2026</title>
+      <link>https://secubuzz.com/news/top-10-best-secure-web-gateway-swg-solutions-in-20-5de4c8e6</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/top-10-best-secure-web-gateway-swg-solutions-in-20-5de4c8e6</guid>
+      <description><![CDATA[A secure web gateway inspects outbound web traffic blocking malicious sites, enforcing acceptable-use policy, decrypting TLS, and stopping malware before it reaches a browser. Zscaler leads on scale and maturity, Netskope leads when data protection drives the requirement, and Cloudflare offers the most accessible entry point of any credible platform.]]></description>
+      <pubDate>Mon, 14 Dec 2026 07:37:08 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/best-secure-web-gateway-solutions/">Cyber Security News</source>
+      <category>General</category>
+    </item>
     <item>
       <title>AiSOC: Open-Source AI SOC Platform</title>
       <link>https://secubuzz.com/news/aisoc-open-source-ai-soc-platform-c82c7db5</link>
@@ -429,33 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 18:25:58 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113779">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>GitHub Patches Public Workflow Security Flaw Amid Risks</title>
-      <link>https://secubuzz.com/news/github-patches-public-workflow-security-flaw-amid-6d27619b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/github-patches-public-workflow-security-flaw-amid-6d27619b</guid>
-      <description><![CDATA[GitHub implemented security modifications to mitigate an abused development workflow vulnerability affecting public software repositories. Security researchers warn that related workflow exposure risks persist across the platform despite this remediation. Development teams must review automated repository actions and implement defensive permission hardening across all continuous integration continuous deployment pipelines.]]></description>
-      <pubDate>Fri, 11 Dec 2026 18:24:17 GMT</pubDate>
-      <source url="https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist">Dark Reading</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Week 50 Cybersecurity Review Highlights NemesIIS Exploit</title>
-      <link>https://secubuzz.com/news/week-50-cybersecurity-review-highlights-nemesiis-e-d076b6f7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/week-50-cybersecurity-review-highlights-nemesiis-e-d076b6f7</guid>
-      <description><![CDATA[The week’s cybersecurity roundup notes EU sanctions support and police action disrupting Chaos and LeakBase operations. Additionally, the Labour Party shut down member systems, while attackers leveraged the NemesIIS flaw to compromise IIS servers. These incidents underscore the ongoing need for robust patch management and monitoring of emerging supply-chain and critical web-server vulnerabilities.]]></description>
-      <pubDate>Fri, 11 Dec 2026 18:21:50 GMT</pubDate>
-      <source url="https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/">SentinelOne</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Czech Ministry Shuts IT Systems Amid Serious Cyberattack</title>
-      <link>https://secubuzz.com/news/czech-ministry-shuts-it-systems-amid-serious-cyber-318e554b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/czech-ministry-shuts-it-systems-amid-serious-cyber-318e554b</guid>
-      <description><![CDATA[The Czech Interior Ministry took its IT systems offline after a cyberattack described as 'very serious and powerful'. The incident prompted a precautionary shutdown to prevent further compromise, though no specific vulnerabilities or data exfiltration were reported. Authorities are investigating the attack's source and impact, while users are advised to monitor for potential service disruptions.]]></description>
-      <pubDate>Fri, 11 Dec 2026 18:20:25 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/">BleepingComputer</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
