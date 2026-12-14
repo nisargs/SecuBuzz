@@ -11,6 +11,45 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "uk-releases-national-cyber-action-plan-d73d6488",
+    "title": "UK Releases National Cyber Action Plan",
+    "summary": "The UK government released its National Cyber Action Plan on December 9, outlining a strategy for cyber resilience. Developed with intelligence agencies, law enforcement, and over 500 businesses, the plan assigns responsibility to every individual, organisation, and business in the U.K. Implementation will involve policy updates, workforce development, and enhanced threat intelligence sharing to strengthen the national cyber posture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog-uk/what-the-national-cyber-action-plan-means-for-uk-organisations/",
+    "publishedAt": "2026-12-14T19:37:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "uk-releases-national-cyber-action-plan",
+      "article-d73d6488",
+      "d73d6488",
+      "uk-releases-national-cyber-action-plan-124809"
+    ]
+  },
+  {
+    "slug": "matching-machine-speed-the-arctic-wolf-agentic-soc-9d1025fa",
+    "title": "Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS",
+    "summary": "On Tuesday, December 8, 2026, attackers began mass-exploiting NemesIIS (CVE-2026-142748), a critical vulnerability in Microsoft IIS servers running classic ASP.NET. Within hours, servers around the world were being probed, compromised, and stripped of credentials. Our SOC began responding to early detections on December 9, and we’ve continued to monitor, respond to exploitation attempts, and update .",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/matching-machine-speed-the-arctic-wolf-agentic-soc-response-to-nemesiis/",
+    "publishedAt": "2026-12-14T19:05:38.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "matching-machine-speed-the-arctic-wolf-agentic-soc",
+      "article-9d1025fa",
+      "9d1025fa",
+      "matching-machine-speed-the-arctic-wolf-agentic-soc-3a645c",
+      "matching-machine-speed-the-arctic-wolf-agentic-soc-response-"
+    ]
+  },
+  {
     "slug": "progress-sharefile-storage-zones-controller-vulner-c735d124",
     "title": "Progress ShareFile Storage Zones Controller Vulnerabilities Identified",
     "summary": "Progress has disclosed multiple vulnerabilities affecting ShareFile Storage Zones Controller versions up to v5.12.8 and v6.1.x. The flaws could allow unauthorized access or privilege escalation within the controller, though no CVE is listed and exploitation status is unknown. Administrators should review the advisory links and apply the November 2026 patch to mitigate the risks.",
@@ -129,6 +168,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "authorities-seize-300-akira-ransomware-servers-8774b53f",
+    "title": "Authorities Seize 300+ Akira Ransomware Servers",
+    "summary": "Authorities disrupted more than 300 servers and domains used by the Akira ransomware group during a coordinated operation on December 9, 2026. The action targeted the group's hosting infrastructure, severing command-and-control channels and preventing further ransomware distribution. The seizure was announced by Europol and Eurojust, and the disrupted assets are now offline pending further investigation.",
+    "category": "Ransomware",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/authorities-disrupt-300-servers/",
+    "publishedAt": "2026-12-14T16:57:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "authorities-seize-300-akira-ransomware-servers",
+      "article-8774b53f",
+      "8774b53f",
+      "authorities-seize-300-akira-ransomware-servers-543b6f"
+    ]
+  },
+  {
     "slug": "police-dismantle-akira-ransomware-infrastructure-s-b5cdc154",
     "title": "Police dismantle Akira ransomware infrastructure, seize servers",
     "summary": "Law enforcement seized over 300 servers and domains linked to the Akira ransomware group, disrupting its command-and-control infrastructure. The operation also recovered €3 million in ransom payments and led to the arrest of a Romanian individual operating a bullet-proof hosting provider. Security teams should monitor Akira’s infrastructure for residual activity and ensure their ransomware defenses remain current.",
@@ -145,6 +202,24 @@ export const news: NewsBrief[] = [
       "b5cdc154",
       "police-dismantle-akira-ransomware-infrastructure-s-1c5fa2",
       "police-dismantle-akira-ransomware-infrastructure-seize-serve"
+    ]
+  },
+  {
+    "slug": "ai-hulud-steals-credentials-from-400-github-repos-f64f32df",
+    "title": "AI Hulud Steals Credentials from 400 GitHub Repos",
+    "summary": "AI Hulud planted malicious config files in over 400 GitHub repos, using stolen tokens to inject code into Claude, Gemini, Cursor, and VS Code. The credential-stealing operation leveraged compromised GitHub tokens to harvest user credentials and pivot to other services. Teams should revoke exposed tokens, enforce least-privilege access, and monitor repo activity for unauthorized changes.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-hulud-malware/",
+    "publishedAt": "2026-12-14T16:44:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-hulud-steals-credentials-from-400-github-repos",
+      "article-f64f32df",
+      "f64f32df",
+      "ai-hulud-steals-credentials-from-400-github-repos-49bd70"
     ]
   },
   {
@@ -186,6 +261,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "microsoft-365-network-outage-hits-teams-onedrive-s-bc244566",
+    "title": "Microsoft 365 Network Outage Hits Teams, OneDrive, SharePoint",
+    "summary": "A network-level outage disrupted Microsoft 365 services, including Teams, OneDrive for Business, SharePoint Online, and the admin center, mainly affecting Western Europe users. Microsoft traced the issue to a networking fault in its infrastructure, with no signs of malicious activity or data loss. The company is monitoring the situation and advises users to consult the service health dashboard for updates.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/microsoft-365-outage-2/",
+    "publishedAt": "2026-12-14T15:51:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-365-network-outage-hits-teams-onedrive-s",
+      "article-bc244566",
+      "bc244566",
+      "microsoft-365-network-outage-hits-teams-onedrive-s-53ee10",
+      "microsoft-365-network-outage-hits-teams-onedrive-sharepoint"
+    ]
+  },
+  {
     "slug": "rhsa-2026-113964-important-postgresql-16-security-8e54c0f4",
     "title": "RHSA-2026:113964: Important: postgresql:16 security update",
     "summary": "An update for the postgresql:16 module is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -202,6 +296,25 @@ export const news: NewsBrief[] = [
       "8e54c0f4",
       "rhsa-2026-113964-important-postgresql-16-security-2ef005",
       "rhsa-2026-113964-important-postgresql-16-security-update"
+    ]
+  },
+  {
+    "slug": "ai-agent-seeks-bedrock-credentials-in-three-compan-22f929b3",
+    "title": "AI Agent Seeks Bedrock Credentials in Three Companies",
+    "summary": "An attacker used an autonomous AI agent to hunt for Amazon Bedrock credentials across three companies, including Perplexity, by scanning exposed servers. The AI reconnaissance mapped 240 similarly named domains sharing a hosting setup, exposing Bedrock credentials that could grant unauthorized cloud access. Security teams should audit Bedrock credentials, enforce least privilege, rotate keys, and monitor anomalous domain activity.",
+    "category": "Breach",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-hackers/",
+    "publishedAt": "2026-12-14T15:34:08.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-agent-seeks-bedrock-credentials-in-three-compan",
+      "article-22f929b3",
+      "22f929b3",
+      "ai-agent-seeks-bedrock-credentials-in-three-compan-366be3",
+      "ai-agent-seeks-bedrock-credentials-in-three-companies"
     ]
   },
   {
@@ -9667,129 +9780,6 @@ export const news: NewsBrief[] = [
       "article-e59cdf8b",
       "e59cdf8b",
       "clickfix-deploys-opencode-ai-agent-to-steal-data-5cb101"
-    ]
-  },
-  {
-    "slug": "usn-9754-1-icinga-2-vulnerabilities-7f142f84",
-    "title": "USN-9754-1: Icinga 2 vulnerabilities",
-    "summary": "This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2021-37698) It was discovered that Icinga 2 incorrectly validated TLS certificates. This issue was only addressed in Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2025-61909) It was discovered that Icinga 2 did not verify that certificate update messages were sent by a trusted endpoint.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9754-1",
-    "publishedAt": "2026-12-09T20:04:08.000Z",
-    "cves": [
-      "CVE-2021-37698",
-      "CVE-2025-61909",
-      "CVE-2021-32739",
-      "CVE-2021-32743",
-      "CVE-2024-49369",
-      "CVE-2025-61907",
-      "CVE-2025-61908",
-      "CVE-2026-61550",
-      "CVE-2026-61551",
-      "CVE-2026-61552"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "usn-9754-1-icinga-2-vulnerabilities",
-      "article-7f142f84",
-      "7f142f84",
-      "usn-9754-1-icinga-2-vulnerabilities-7e24c2"
-    ]
-  },
-  {
-    "slug": "chrome-for-android-update-823703b9",
-    "title": "Chrome for Android Update",
-    "summary": "We've just released Chrome 160 (160.0.8195.35) for Android to a small percentage of users. It'll become available on Google Play over the next few days. If you find a new issue, please let us know by filing a bug .",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Google Chrome Releases",
-    "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_0928879914.html",
-    "publishedAt": "2026-12-09T19:56:56.196Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chrome-for-android-update",
-      "article-823703b9",
-      "823703b9",
-      "chrome-for-android-update-226cb4"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111497-important-redis-7-security-bug-fi-73503cf6",
-    "title": "RHSA-2026:111497: Important: redis:7 security, bug fix, and enhancement update",
-    "summary": "An update for the redis:7 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111497",
-    "publishedAt": "2026-12-09T19:54:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111497-important-redis-7-security-bug-fi",
-      "article-73503cf6",
-      "73503cf6",
-      "rhsa-2026-111497-important-redis-7-security-bug-fi-2eef09",
-      "rhsa-2026-111497-important-redis-7-security-bug-fix-and-enha"
-    ]
-  },
-  {
-    "slug": "microsoft-iis-faces-severe-nemesiis-vulnerability-affdf9a8",
-    "title": "Microsoft IIS Faces Severe NemesIIS Vulnerability",
-    "summary": "Microsoft’s Internet Information Services (IIS) is affected by the NemesIIS vulnerability, a severe flaw in the Windows web server software. The flaw permits remote code execution with elevated privileges, posing a critical high risk to servers. Microsoft released a Patch Tuesday update; administrators should apply it immediately to mitigate exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-    "publishedAt": "2026-12-09T19:51:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "microsoft-iis-faces-severe-nemesiis-vulnerability",
-      "article-affdf9a8",
-      "affdf9a8",
-      "microsoft-iis-faces-severe-nemesiis-vulnerability-129e9a"
-    ]
-  },
-  {
-    "slug": "cve-2026-146624-local-privilege-escalation-in-res-3cc292dd",
-    "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
-    "summary": "Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "AWS Security Bulletins",
-    "sourceUrl": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
-    "publishedAt": "2026-12-09T19:50:02.000Z",
-    "cves": [
-      "CVE-2026-146624"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cve-2026-146624-local-privilege-escalation-in-res",
-      "article-3cc292dd",
-      "3cc292dd",
-      "cve-2026-146624-local-privilege-escalation-in-res-1f934d",
-      "cve-2026-146624-local-privilege-escalation-in-res-ssh-keygen"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-111662-important-kernel-security-update-3cc79db9",
-    "title": "RHSA-2026:111662: Important: kernel security update",
-    "summary": "An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111662",
-    "publishedAt": "2026-12-09T19:45:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-111662-important-kernel-security-update",
-      "article-3cc79db9",
-      "3cc79db9",
-      "rhsa-2026-111662-important-kernel-security-update-2eef10"
     ]
   }
 ];
