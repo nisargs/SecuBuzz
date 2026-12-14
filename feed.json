@@ -1,11 +1,75 @@
 [
   {
+    "id": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
+    "title": "Ledger Wallet Flaw Enables Remote Bitcoin Theft",
+    "headline": "Ledger Wallet Flaw Enables Remote Bitcoin Theft",
+    "summary": "Ledger reports a firmware flaw that could let attackers spend users' bitcoin remotely, affecting owners who haven't moved funds. The flaw permits unauthorized transaction signing without device access, exposing users to potential fund loss; no public exploit yet. Ledger urges users to transfer holdings to a new wallet and apply the latest firmware patch, while teams monitor for unauthorized signatures.",
+    "category": "VULNERABILITY",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "publishedAt": "2026-12-14T12:28:52.000Z",
+    "ingestedAt": "2026-12-14T12:43:06.582Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+    "sourceUrl": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+    "title": "MedCom Breach Compromises 500,000 Patient Records",
+    "headline": "MedCom Breach Compromises 500,000 Patient Records",
+    "summary": "Hackers accessed MedCom Solutions’ servers, hosted by a third-party provider, and exfiltrated patient information affecting 500,000 individuals. The breach exposed personal health data, including identifiers and medical histories, but no evidence of financial data theft was reported. MedCom advised affected patients to monitor accounts, change passwords, and report suspicious activity while the company collaborates with authorities to investigate.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-14T12:19:01.000Z",
+    "ingestedAt": "2026-12-14T12:43:06.582Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+    "sourceUrl": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+    "title": "Deloitte Alerts Employees to Payroll Data Breach",
+    "headline": "Deloitte Alerts Employees to Payroll Data Breach",
+    "summary": "A threat actor accessed Deloitte’s payroll records in September, exposing employees’ personal and financial data. The breach involved unauthorized retrieval of payroll information, potentially enabling identity theft or financial fraud. Deloitte notified affected employees and advised monitoring accounts, but no technical remediation was required as the incident was data exfiltration.",
+    "category": "BREACH",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "publishedAt": "2026-12-14T12:06:52.000Z",
+    "ingestedAt": "2026-12-14T12:43:11.138Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+    "additionalSources": []
+  },
+  {
+    "id": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+    "title": "AI Deciphers 1915 Military Cipher",
+    "headline": "AI Deciphers 1915 Military Cipher",
+    "summary": "An AI model solved the 1915 J. O. Mauborgone cipher, a 499-letter challenge sent from Manila to Fort Leavenworth. The cipher, circulated by the Army Signal School in December 1915, remained unsolved until the AI breakthrough. Louis Kruh recovered the original sheet in 1993, but the plaintext and method are still unknown, making the AI solution unique.",
+    "category": "GENERAL",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "publishedAt": "2026-12-14T12:04:40.000Z",
+    "ingestedAt": "2026-12-14T12:43:11.139Z",
+    "isPublishedTimeUnknown": false,
+    "isFutureSkew": false,
+    "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+    "additionalSources": []
+  },
+  {
     "id": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
     "sourceUrl": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-    "title": "US Gov Servers Compromised via NemesIIS Exploit",
-    "headline": "US Gov Servers Compromised via NemesIIS Exploit",
-    "summary": "A Chinese-speaking actor reportedly used the Artex framework to deploy webshells on U.S. government servers, exploiting the NemesIIS vulnerability. The flaw permits unauthenticated remote code execution on Microsoft IIS, enabling attackers to install ransomware and exfiltrate data without logging in. Security teams should apply the CVE-2026-142748 patch, disable unused IIS features, and monitor for webshell indicators.",
-    "category": "BREACH",
+    "title": "US Government IIS Servers Compromised by NemesIIS Vulnerability, Enabling Ransomware Deployment",
+    "headline": "US Government IIS Servers Compromised by NemesIIS Vulnerability, Enabling Ransomware Deployment",
+    "summary": "US government IIS servers were compromised when attackers exploited the NemesIIS CVE-2026-142748 vulnerability, allowing remote code execution. The flaw, a buffer overflow in the IIS module, enabled attackers to deploy ransomware, encrypt files, and exfiltrate data via webshells. Microsoft urges immediate patching of the CVE, disabling unused IIS features, and monitoring for webshell indicators to mitigate the threat.",
+    "category": "RANSOMWARE",
     "severity": "CRITICAL",
     "source": "SecurityWeek",
     "publishedAt": "2026-12-14T11:03:06.000Z",
@@ -13,7 +77,15 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/"
+      }
+    ],
+    "cves": [
+      "CVE-2026-142748"
+    ]
   },
   {
     "id": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
@@ -616,9 +688,9 @@
   {
     "id": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
     "sourceUrl": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "title": "Fenris Breach Exposes EVE Online Player Identities",
-    "headline": "Fenris Breach Exposes EVE Online Player Identities",
-    "summary": "Fenris Creations, the Icelandic developer of EVE Online, disclosed a data breach that lets threat actors map in-game characters to real-world identities. The exposed account data enabled attackers to correlate usernames, emails, and in-game assets, raising risks of phishing and identity theft. Fenris Creations issued a security notice, is investigating, and urges affected players to change passwords and monitor activity.",
+    "title": "Fenris Creations Exposes EVE Online Player Identities in Data Breach",
+    "headline": "Fenris Creations Exposes EVE Online Player Identities in Data Breach",
+    "summary": "Fenris Creations disclosed a data breach that exposed EVE Online account information, linking in-game characters to real-world identities. The compromised data included usernames, emails, and in-game assets, enabling attackers to correlate player activity with personal details and increasing phishing and identity-theft risks. Fenris urged affected players to change passwords, enable two-factor authentication, and monitor accounts while investigating the incident.",
     "category": "BREACH",
     "severity": "HIGH",
     "source": "BleepingComputer",
@@ -627,7 +699,12 @@
     "isPublishedTimeUnknown": false,
     "isFutureSkew": false,
     "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "additionalSources": []
+    "additionalSources": [
+      {
+        "source": "Help Net Security",
+        "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/"
+      }
+    ]
   },
   {
     "id": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
@@ -8289,80 +8366,5 @@
     "isFutureSkew": false,
     "url": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
     "additionalSources": []
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111387",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111387",
-    "title": "RHSA-2026:111387: Important: gstreamer1-plugins-base security update",
-    "headline": "RHSA-2026:111387: Important: gstreamer1-plugins-base security update",
-    "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "VULNERABILITY",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T16:16:50.000Z",
-    "ingestedAt": "2026-12-09T23:45:01.340Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111322",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111322",
-    "title": "RHSA-2026:111322: Important: libimobiledevice security update",
-    "headline": "RHSA-2026:111322: Important: libimobiledevice security update",
-    "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T16:13:48.000Z",
-    "ingestedAt": "2026-12-09T23:45:01.340Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://access.redhat.com/errata/RHSA-2026:111321",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:111321",
-    "title": "RHSA-2026:111321: Important: libimobiledevice security update",
-    "headline": "RHSA-2026:111321: Important: libimobiledevice security update",
-    "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "GENERAL",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "publishedAt": "2026-12-09T16:10:00.000Z",
-    "ingestedAt": "2026-12-09T22:45:43.749Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "cves": [],
-    "additionalSources": [],
-    "isFallback": true
-  },
-  {
-    "id": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
-    "title": "Microsoft IIS Remote Code Execution Vulnerability (CVE-2026-142748) Exploited",
-    "headline": "Microsoft IIS Remote Code Execution Vulnerability (CVE-2026-142748) Exploited",
-    "summary": "Microsoft IIS and .NET Framework servers face a critical remote code execution flaw identified as CVE-2026-142748. Unauthenticated attackers can exploit memory handling errors via crafted request headers to run arbitrary code. Administrators must immediately apply the December 8 security updates and monitor IIS logs to prevent full server takeover and protect enterprise networks from active exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Canadian Centre for Cyber Security",
-    "publishedAt": "2026-12-09T16:00:36.000Z",
-    "ingestedAt": "2026-12-09T16:43:11.170Z",
-    "isPublishedTimeUnknown": false,
-    "isFutureSkew": false,
-    "url": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
-    "additionalSources": [
-      {
-        "source": "Cisco Talos",
-        "sourceUrl": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
-      }
-    ],
-    "cves": [
-      "CVE-2026-142748"
-    ]
   }
 ]

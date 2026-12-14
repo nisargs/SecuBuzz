@@ -5,16 +5,52 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:47:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:46:30 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>US Gov Servers Compromised via NemesIIS Exploit</title>
-      <link>https://secubuzz.com/news/us-gov-servers-compromised-via-nemesiis-exploit-093d9aee</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/us-gov-servers-compromised-via-nemesiis-exploit-093d9aee</guid>
-      <description><![CDATA[A Chinese-speaking actor reportedly used the Artex framework to deploy webshells on U.S. government servers, exploiting the NemesIIS vulnerability. The flaw permits unauthenticated remote code execution on Microsoft IIS, enabling attackers to install ransomware and exfiltrate data without logging in. Security teams should apply the CVE-2026-142748 patch, disable unused IIS features, and monitor for webshell indicators.]]></description>
+      <title>Ledger Wallet Flaw Enables Remote Bitcoin Theft</title>
+      <link>https://secubuzz.com/news/ledger-wallet-flaw-enables-remote-bitcoin-theft-190e41d9</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ledger-wallet-flaw-enables-remote-bitcoin-theft-190e41d9</guid>
+      <description><![CDATA[Ledger reports a firmware flaw that could let attackers spend users' bitcoin remotely, affecting owners who haven't moved funds. The flaw permits unauthorized transaction signing without device access, exposing users to potential fund loss; no public exploit yet. Ledger urges users to transfer holdings to a new wallet and apply the latest firmware patch, while teams monitor for unauthorized signatures.]]></description>
+      <pubDate>Mon, 14 Dec 2026 12:28:52 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>MedCom Breach Compromises 500,000 Patient Records</title>
+      <link>https://secubuzz.com/news/medcom-breach-compromises-500-000-patient-records-be03a789</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/medcom-breach-compromises-500-000-patient-records-be03a789</guid>
+      <description><![CDATA[Hackers accessed MedCom Solutions’ servers, hosted by a third-party provider, and exfiltrated patient information affecting 500,000 individuals. The breach exposed personal health data, including identifiers and medical histories, but no evidence of financial data theft was reported. MedCom advised affected patients to monitor accounts, change passwords, and report suspicious activity while the company collaborates with authorities to investigate.]]></description>
+      <pubDate>Mon, 14 Dec 2026 12:19:01 GMT</pubDate>
+      <source url="https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Deloitte Alerts Employees to Payroll Data Breach</title>
+      <link>https://secubuzz.com/news/deloitte-alerts-employees-to-payroll-data-breach-8ee535a1</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/deloitte-alerts-employees-to-payroll-data-breach-8ee535a1</guid>
+      <description><![CDATA[A threat actor accessed Deloitte’s payroll records in September, exposing employees’ personal and financial data. The breach involved unauthorized retrieval of payroll information, potentially enabling identity theft or financial fraud. Deloitte notified affected employees and advised monitoring accounts, but no technical remediation was required as the incident was data exfiltration.]]></description>
+      <pubDate>Mon, 14 Dec 2026 12:06:52 GMT</pubDate>
+      <source url="https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/">SecurityWeek</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>AI Deciphers 1915 Military Cipher</title>
+      <link>https://secubuzz.com/news/ai-deciphers-1915-military-cipher-b6d89906</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-deciphers-1915-military-cipher-b6d89906</guid>
+      <description><![CDATA[An AI model solved the 1915 J. O. Mauborgone cipher, a 499-letter challenge sent from Manila to Fort Leavenworth. The cipher, circulated by the Army Signal School in December 1915, remained unsolved until the AI breakthrough. Louis Kruh recovered the original sheet in 1993, but the plaintext and method are still unknown, making the AI solution unique.]]></description>
+      <pubDate>Mon, 14 Dec 2026 12:04:40 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>US Government IIS Servers Compromised by NemesIIS Vulnerability, Enabling Ransomware Deployment</title>
+      <link>https://secubuzz.com/news/us-government-iis-servers-compromised-by-nemesiis-9ecbbb00</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/us-government-iis-servers-compromised-by-nemesiis-9ecbbb00</guid>
+      <description><![CDATA[US government IIS servers were compromised when attackers exploited the NemesIIS CVE-2026-142748 vulnerability, allowing remote code execution. The flaw, a buffer overflow in the IIS module, enabled attackers to deploy ransomware, encrypt files, and exfiltrate data via webshells. Microsoft urges immediate patching of the CVE, disabling unused IIS features, and monitoring for webshell indicators to mitigate the threat.]]></description>
       <pubDate>Mon, 14 Dec 2026 11:03:06 GMT</pubDate>
       <source url="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/">SecurityWeek</source>
-      <category>Breach</category>
+      <category>Ransomware</category>
     </item>
     <item>
       <title>Mailbird Installers Compromised with Malware</title>
@@ -350,10 +386,10 @@
       <category>General</category>
     </item>
     <item>
-      <title>Fenris Breach Exposes EVE Online Player Identities</title>
-      <link>https://secubuzz.com/news/fenris-breach-exposes-eve-online-player-identities-5df70f12</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fenris-breach-exposes-eve-online-player-identities-5df70f12</guid>
-      <description><![CDATA[Fenris Creations, the Icelandic developer of EVE Online, disclosed a data breach that lets threat actors map in-game characters to real-world identities. The exposed account data enabled attackers to correlate usernames, emails, and in-game assets, raising risks of phishing and identity theft. Fenris Creations issued a security notice, is investigating, and urges affected players to change passwords and monitor activity.]]></description>
+      <title>Fenris Creations Exposes EVE Online Player Identities in Data Breach</title>
+      <link>https://secubuzz.com/news/fenris-creations-exposes-eve-online-player-identit-ab531da2</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/fenris-creations-exposes-eve-online-player-identit-ab531da2</guid>
+      <description><![CDATA[Fenris Creations disclosed a data breach that exposed EVE Online account information, linking in-game characters to real-world identities. The compromised data included usernames, emails, and in-game assets, enabling attackers to correlate player activity with personal details and increasing phishing and identity-theft risks. Fenris urged affected players to change passwords, enable two-factor authentication, and monitor accounts while investigating the incident.]]></description>
       <pubDate>Sat, 12 Dec 2026 17:50:56 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/">BleepingComputer</source>
       <category>Breach</category>
@@ -420,42 +456,6 @@
       <pubDate>Sat, 12 Dec 2026 03:34:50 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:113828">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Red Hat Issues Kernel Update for RHEL 9.4 SAP</title>
-      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-sap-6d90dd3d</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-9-4-sap-6d90dd3d</guid>
-      <description><![CDATA[Red Hat released a kernel update for RHEL 9.4 SAP to address several security issues. The patch corrects multiple kernel bugs with CVSS scores listed in the CVE references; no active exploitation has been reported. Security teams should install the new kernel package immediately and verify kernel integrity to prevent potential privilege escalation.]]></description>
-      <pubDate>Sat, 12 Dec 2026 03:32:33 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113829">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>AI-Enabled Attacks like ARTEX Threaten Businesses</title>
-      <link>https://secubuzz.com/news/ai-enabled-attacks-like-artex-threaten-businesses-13e6bdd0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/ai-enabled-attacks-like-artex-threaten-businesses-13e6bdd0</guid>
-      <description><![CDATA[Attackers now employ AI-powered penetration testing frameworks such as ARTEX to accelerate cyberattacks, targeting both nation-state actors and cybercriminals. ARTEX, an open-source agentic offensive framework, uses AI agents to plan, adapt, and act with limited human intervention, increasing attack speed and sophistication. Security teams should monitor for AI-driven intrusion patterns, apply defensive controls, and stay updated on ARTEX threat intelligence.]]></description>
-      <pubDate>Sat, 12 Dec 2026 03:20:24 GMT</pubDate>
-      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/">Microsoft Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113827: Important: kernel security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113827-important-kernel-security-bug-fix-d33ec6da</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113827-important-kernel-security-bug-fix-d33ec6da</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Sat, 12 Dec 2026 02:40:21 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113827">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Zotero MCP Server Compromise Distributes Non-Functional Malware</title>
-      <link>https://secubuzz.com/news/zotero-mcp-server-compromise-distributes-non-funct-42850be6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zotero-mcp-server-compromise-distributes-non-funct-42850be6</guid>
-      <description><![CDATA[A compromised Zotero MCP server release on PyPI distributed Windows and macOS malware payloads, targeting users who install the package. Dynamic analysis shows the payloads failed to execute due to missing dependencies and incorrect execution paths, preventing the intended malicious activity. Security teams should avoid installing from the compromised PyPI source, verify package integrity, and monitor for anomalous process activity.]]></description>
-      <pubDate>Fri, 11 Dec 2026 22:14:47 GMT</pubDate>
-      <source url="https://socket.dev/blog/zotero-mcp-compromise">Socket.dev</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>
