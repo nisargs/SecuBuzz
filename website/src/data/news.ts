@@ -11,6 +11,43 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "trustd-mobile-offers-ios-device-and-network-securi-39a2bc85",
+    "title": "Trustd Mobile Offers iOS Device and Network Security",
+    "summary": "Trustd Mobile Security is an iOS app that performs device checks, Wi-Fi threat detection, and malicious website blocking. The app prompts users to connect to an organization via link or Microsoft sign-in, while personal use bypasses account creation. Security teams can view device posture, network traffic, and web threats on the dashboard, offering visibility into potential vulnerabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
+    "publishedAt": "2026-12-14T05:30:41.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "trustd-mobile-offers-ios-device-and-network-securi",
+      "article-39a2bc85",
+      "39a2bc85",
+      "trustd-mobile-offers-ios-device-and-network-securi-7123ec",
+      "trustd-mobile-offers-ios-device-and-network-security"
+    ]
+  },
+  {
+    "slug": "healthcare-ransom-payments-reach-1-5m-median-eb9280ec",
+    "title": "Healthcare Ransom Payments Reach $1.5M Median",
+    "summary": "Ransomware attacks on healthcare organizations averaged a $1.5 million payment, per Sophos’s 2026 State of Ransomware in Healthcare survey. Compromised credentials caused 32% of incidents, while identity-based vectors such as phishing and brute force initiated 77% of attacks. Security teams should enforce multi-factor authentication, monitor credential usage, and deploy email filtering to mitigate these vectors.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+    "publishedAt": "2026-12-14T05:00:12.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "healthcare-ransom-payments-reach-1-5m-median",
+      "article-eb9280ec",
+      "eb9280ec",
+      "healthcare-ransom-payments-reach-1-5m-median-3c41be"
+    ]
+  },
+  {
     "slug": "red-hat-releases-moderate-rpm-security-update-11d7ebbb",
     "title": "Red Hat Releases Moderate RPM Security Update",
     "summary": "Red Hat issued a moderate-severity update for the rpm package manager on RHEL 7 Extended Lifecycle Support. The patch addresses multiple vulnerabilities that could allow local privilege escalation or denial of service, as indicated by the CVSS scores linked in the advisory. Red Hat recommends applying the rpm update immediately to mitigate the risk.",
@@ -9696,43 +9733,6 @@ export const news: NewsBrief[] = [
       "article-d39e6ccc",
       "d39e6ccc",
       "japanese-party-exposes-900-member-data-breach-3f25b4"
-    ]
-  },
-  {
-    "slug": "siemens-schneider-issue-year-end-patch-tuesday-adv-188f839e",
-    "title": "Siemens, Schneider Issue Year-End Patch Tuesday Advisories",
-    "summary": "Siemens and Schneider Electric released over a dozen advisories during December’s Patch Tuesday, addressing multiple industrial control system vulnerabilities. Some Siemens flaws remain unpatched, highlighting the need for timely updates to maintain operational security. Security teams should apply the latest firmware and software patches, monitor vendor advisories, and verify configuration hardening.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
-    "publishedAt": "2026-12-09T13:39:14.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "siemens-schneider-issue-year-end-patch-tuesday-adv",
-      "article-188f839e",
-      "188f839e",
-      "siemens-schneider-issue-year-end-patch-tuesday-adv-273489",
-      "siemens-schneider-issue-year-end-patch-tuesday-advisories"
-    ]
-  },
-  {
-    "slug": "redwire-sends-stolen-health-data-links-to-patients-0ba17a03",
-    "title": "Redwire Sends Stolen Health Data Links to Patients",
-    "summary": "Redwire, an extortion group, sent links to stolen patient data to LifeStance Health recipients after demanding payment. The breach originated from a third-party patient engagement vendor, and LifeStance confirmed no compromise of its electronic health records system. LifeStance warned patients to avoid clicking the links and advised them to monitor accounts for suspicious activity.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/hackers-email-patients-links/",
-    "publishedAt": "2026-12-09T13:29:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "redwire-sends-stolen-health-data-links-to-patients",
-      "article-0ba17a03",
-      "0ba17a03",
-      "redwire-sends-stolen-health-data-links-to-patients-59564c"
     ]
   }
 ];

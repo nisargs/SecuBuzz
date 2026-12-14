@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:43:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:43:34 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Trustd Mobile Offers iOS Device and Network Security</title>
+      <link>https://secubuzz.com/news/trustd-mobile-offers-ios-device-and-network-securi-39a2bc85</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/trustd-mobile-offers-ios-device-and-network-securi-39a2bc85</guid>
+      <description><![CDATA[Trustd Mobile Security is an iOS app that performs device checks, Wi-Fi threat detection, and malicious website blocking. The app prompts users to connect to an organization via link or Microsoft sign-in, while personal use bypasses account creation. Security teams can view device posture, network traffic, and web threats on the dashboard, offering visibility into potential vulnerabilities.]]></description>
+      <pubDate>Mon, 14 Dec 2026 05:30:41 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/">Help Net Security</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Healthcare Ransom Payments Reach $1.5M Median</title>
+      <link>https://secubuzz.com/news/healthcare-ransom-payments-reach-1-5m-median-eb9280ec</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/healthcare-ransom-payments-reach-1-5m-median-eb9280ec</guid>
+      <description><![CDATA[Ransomware attacks on healthcare organizations averaged a $1.5 million payment, per Sophos’s 2026 State of Ransomware in Healthcare survey. Compromised credentials caused 32% of incidents, while identity-based vectors such as phishing and brute force initiated 77% of attacks. Security teams should enforce multi-factor authentication, monitor credential usage, and deploy email filtering to mitigate these vectors.]]></description>
+      <pubDate>Mon, 14 Dec 2026 05:00:12 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/">Help Net Security</source>
+      <category>Ransomware</category>
+    </item>
     <item>
       <title>Red Hat Releases Moderate RPM Security Update</title>
       <link>https://secubuzz.com/news/red-hat-releases-moderate-rpm-security-update-11d7ebbb</link>
@@ -438,24 +456,6 @@
       <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
       <source url="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/">Microsoft Security</source>
       <category>Nation State</category>
-    </item>
-    <item>
-      <title>RHSA-2026:113742: Important: kernel security, bug fix, and enhancement update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-113742-important-kernel-security-bug-fix-ba6f89de</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113742-important-kernel-security-bug-fix-ba6f89de</guid>
-      <description><![CDATA[An update for kernel is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Fri, 11 Dec 2026 16:42:17 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:113742">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Vite CVE-2026-140097 Enables Havoc C2 Deployment</title>
-      <link>https://secubuzz.com/news/vite-cve-2026-140097-enables-havoc-c2-deployment-926e6ed2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/vite-cve-2026-140097-enables-havoc-c2-deployment-926e6ed2</guid>
-      <description><![CDATA[Attackers exploited CVE-2026-140097, an improper escaping flaw in Vite, to inject Rust shellcode that installs the Havoc C2 framework on compromised hosts. Rated CVSS 9.1, the flaw permits unauthenticated remote code execution via crafted build files, enabling arbitrary code without user interaction. Vite maintainers released an out-of-band patch; teams should apply it immediately and disable untrusted build scripts until remediation.]]></description>
-      <pubDate>Fri, 11 Dec 2026 16:41:37 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html">The Hacker News</source>
-      <category>CVE</category>
     </item>
   </channel>
 </rss>
