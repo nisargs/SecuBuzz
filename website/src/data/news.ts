@@ -11,6 +11,63 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "aurascape-secures-55m-series-b-funding-84d2202f",
+    "title": "Aurascape Secures $55M Series B Funding",
+    "summary": "Aurascape announced a $55 million Series B funding round to support growth. The capital will be used to expand sales, channel, and customer success teams and to enter new global markets. The announcement reflects continued investor confidence in Aurascape’s cybersecurity platform, positioning it for broader market penetration in the cybersecurity sector.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+    "publishedAt": "2026-12-15T16:32:56.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "aurascape-secures-55m-series-b-funding",
+      "article-84d2202f",
+      "84d2202f",
+      "aurascape-secures-55m-series-b-funding-2b68fe"
+    ]
+  },
+  {
+    "slug": "gitlab-security-advisory-av26-1267-fb35b5f2",
+    "title": "GitLab security advisory (AV26-1267)",
+    "summary": "Serial number: AV26-1267 Date: December 15, 2026 As of December 15, 2026, GitLab is affected by vulnerabilities in the following products: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.4 Prior to 19.5.11 Prior to 19.4.13 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Canadian Centre for Cyber Security",
+    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267",
+    "publishedAt": "2026-12-15T16:09:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "gitlab-security-advisory-av26-1267",
+      "article-fb35b5f2",
+      "fb35b5f2",
+      "gitlab-security-advisory-av26-1267-4ddfa5"
+    ]
+  },
+  {
+    "slug": "trend-micro-discloses-data-breach-after-nemesiis-a-d382b8c4",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. The vulnerability is tracked as CVE-2026-142748.",
+    "category": "CVE",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "publishedAt": "2026-12-15T16:00:30.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "trend-micro-discloses-data-breach-after-nemesiis-a",
+      "article-d382b8c4",
+      "d382b8c4",
+      "trend-micro-discloses-data-breach-after-nemesiis-a-2fa8d6",
+      "trend-micro-discloses-data-breach-after-nemesiis-attacks"
+    ]
+  },
+  {
     "slug": "microsoft-patches-nemesiis-vulnerability-cve-2026-c40d6276",
     "title": "Microsoft Patches NemesIIS Vulnerability (CVE-2026-142748)",
     "summary": "Microsoft released a patch for NemesIIS (CVE-2026-142748), a flaw that had recently become a high-profile CVE. The flaw could allow arbitrary code execution via crafted input, and was rated Important with a CVSS score of 8.8. Microsoft recommends applying the update immediately; no work-arounds exist, so administrators should install the patch to prevent exploitation.",
@@ -1157,6 +1214,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "usn-9803-1-lua-vulnerability-9ab1c208",
+    "title": "USN-9803-1: Lua vulnerability",
+    "summary": "It was discovered that the Lua parser incorrectly handled garbage collection when processing specially crafted Lua scripts. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9803-1",
+    "publishedAt": "2026-12-14T22:04:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "usn-9803-1-lua-vulnerability",
+      "article-9ab1c208",
+      "9ab1c208",
+      "usn-9803-1-lua-vulnerability-7e18f4"
+    ]
+  },
+  {
     "slug": "issue-with-aws-defect-detection-application-edge-c-15c76a81",
     "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
     "summary": "Bulletin ID: 2026-216-AWS Publication Date: 12/14/2026 12:00 PM PST Description: We are aware of CVE-2026-150126, an issue in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b. We are aware of CVE-2026-150290, an issue in the model compilation handler of the Edge CV Portal in AWS Defect Detection Application before commit 69b8cb32.",
@@ -1233,6 +1308,26 @@ export const news: NewsBrief[] = [
       "article-e97f18d3",
       "e97f18d3",
       "kazu-ransomware-operator-arrested-in-morocco-2e09d3"
+    ]
+  },
+  {
+    "slug": "axis-ssrf-vulnerabilities-fixed-in-ubuntu-updates-900a3b47",
+    "title": "Axis SSRF Vulnerabilities Fixed in Ubuntu Updates",
+    "summary": "Axis in Ubuntu 20.04, 22.04, 24.04, and 26.04 permits remote SSRF by following HTTP redirects when fetching XML, as described in CVE-2019-0227. The vulnerability also allows unauthenticated SSRF via the admin service and unsafe class loading from SOAP faults, potentially exposing internal resources.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9802-1",
+    "publishedAt": "2026-12-14T19:57:47.000Z",
+    "cves": [
+      "CVE-2019-0227"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "axis-ssrf-vulnerabilities-fixed-in-ubuntu-updates",
+      "article-900a3b47",
+      "900a3b47",
+      "axis-ssrf-vulnerabilities-fixed-in-ubuntu-updates-7e18f8"
     ]
   },
   {
@@ -1713,6 +1808,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-rpm-update-for-enterprise-linux-8-66515438",
+    "title": "Red Hat Releases rpm Update for Enterprise Linux 8",
+    "summary": "Red Hat released an rpm update for Enterprise Linux 8 to fix moderate-severity rpm package flaws. The vulnerabilities enable local privilege escalation via malformed package metadata, with CVSS scores up to 7.0, but no exploitation has been observed. Apply the update through Red Hat’s standard channels to remove the privilege escalation risk.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113969",
+    "publishedAt": "2026-12-14T17:27:48.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-rpm-update-for-enterprise-linux-8",
+      "article-66515438",
+      "66515438",
+      "red-hat-releases-rpm-update-for-enterprise-linux-8-2ef005"
+    ]
+  },
+  {
     "slug": "rhsa-2026-113908-important-kernel-security-bug-fix-0b6782ee",
     "title": "RHSA-2026:113908: Important: kernel security, bug fix, and enhancement update",
     "summary": "An update for kernel is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
@@ -1748,6 +1861,25 @@ export const news: NewsBrief[] = [
       "7af8321f",
       "cloudflare-updates-privacy-policy-and-subscription-798208",
       "cloudflare-updates-privacy-policy-and-subscription-agreement"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-gstreamer1-plugins-good-update-for-b92b9a01",
+    "title": "Red Hat Issues gstreamer1-plugins-good Update for Enterprise Linux 9",
+    "summary": "Red Hat released a gstreamer1-plugins-good update for Enterprise Linux 9 to remediate important-severity vulnerabilities in the multimedia framework. The flaws allow remote code execution via crafted media files, with CVSS scores up to 8.5, but no active exploitation has been reported. Apply the update through Red Hat’s standard channels to eliminate the remote code execution risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113912",
+    "publishedAt": "2026-12-14T17:12:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gstreamer1-plugins-good-update-for",
+      "article-b92b9a01",
+      "b92b9a01",
+      "red-hat-issues-gstreamer1-plugins-good-update-for-2ef004",
+      "red-hat-issues-gstreamer1-plugins-good-update-for-enterprise"
     ]
   },
   {
@@ -3302,6 +3434,42 @@ export const news: NewsBrief[] = [
       "c604819c",
       "eu-wallet-credentials-enable-automated-bribery-att-651f6a",
       "eu-wallet-credentials-enable-automated-bribery-attacks"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113918-important-dbus-security-update-e3b2dede",
+    "title": "RHSA-2026:113918: Important: dbus security update",
+    "summary": "An update for dbus is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113918",
+    "publishedAt": "2026-12-14T06:14:39.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113918-important-dbus-security-update",
+      "article-e3b2dede",
+      "e3b2dede",
+      "rhsa-2026-113918-important-dbus-security-update-2ef004"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113930-important-unbound-security-update-f9c0392d",
+    "title": "RHSA-2026:113930: Important: unbound security update",
+    "summary": "An update for unbound is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113930",
+    "publishedAt": "2026-12-14T06:14:04.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113930-important-unbound-security-update",
+      "article-f9c0392d",
+      "f9c0392d",
+      "rhsa-2026-113930-important-unbound-security-update-2ef004"
     ]
   },
   {
@@ -9535,177 +9703,6 @@ export const news: NewsBrief[] = [
       "article-d338428b",
       "d338428b",
       "red-hat-issues-openshift-4-15-72-security-update-2ee33f"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-openshift-4-13-74-security-update-ff38ae1f",
-    "title": "Red Hat Issues OpenShift 4.13.74 Security Update",
-    "summary": "Red Hat released OpenShift Container Platform 4.13.74, correcting bugs and adding enhancements, including a security update for version 4.13. The update mitigates multiple vulnerabilities, each with a CVSS base score available via CVE links, and is rated Important by Red Hat Product Security. Deploy the 4.13.74 packages and images to protect the platform from the identified flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106683",
-    "publishedAt": "2026-12-10T11:44:25.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-openshift-4-13-74-security-update",
-      "article-ff38ae1f",
-      "ff38ae1f",
-      "red-hat-issues-openshift-4-13-74-security-update-2ee33f"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112639-important-json-glib-security-upda-3b89e852",
-    "title": "RHSA-2026:112639: Important: json-glib security update",
-    "summary": "An update for json-glib is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112639",
-    "publishedAt": "2026-12-10T11:38:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112639-important-json-glib-security-upda",
-      "article-3b89e852",
-      "3b89e852",
-      "rhsa-2026-112639-important-json-glib-security-upda-2eef85",
-      "rhsa-2026-112639-important-json-glib-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112620-important-net-10-0-security-bug-f-44349f96",
-    "title": "RHSA-2026:112620: Important: .NET 10.0 security, bug fix, and enhancement update",
-    "summary": "An update for .NET 10.0 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112620",
-    "publishedAt": "2026-12-10T11:36:44.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112620-important-net-10-0-security-bug-f",
-      "article-44349f96",
-      "44349f96",
-      "rhsa-2026-112620-important-net-10-0-security-bug-f-2eef84",
-      "rhsa-2026-112620-important-net-10-0-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106666-critical-openshift-container-plat-6464826e",
-    "title": "RHSA-2026:106666: Critical: OpenShift Container Platform 4.15.72 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.15.72 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.15. Red Hat Product Security has rated this update as having a security impact of Critical.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106666",
-    "publishedAt": "2026-12-10T11:35:54.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106666-critical-openshift-container-plat",
-      "article-6464826e",
-      "6464826e",
-      "rhsa-2026-106666-critical-openshift-container-plat-2ee33f",
-      "rhsa-2026-106666-critical-openshift-container-platform-4-15-"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-106684-important-openshift-container-pla-eebf65b1",
-    "title": "RHSA-2026:106684: Important: OpenShift Container Platform 4.13.74 bug fix and security update",
-    "summary": "Red Hat OpenShift Container Platform release 4.13.74 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.13. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106684",
-    "publishedAt": "2026-12-10T11:35:51.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-106684-important-openshift-container-pla",
-      "article-eebf65b1",
-      "eebf65b1",
-      "rhsa-2026-106684-important-openshift-container-pla-2ee33f",
-      "rhsa-2026-106684-important-openshift-container-platform-4-13"
-    ]
-  },
-  {
-    "slug": "fortinet-issues-fortimanager-exploit-warning-8730c8d2",
-    "title": "Fortinet Issues FortiManager Exploit Warning",
-    "summary": "Fortinet warns that FortiManager suffers a critical improper authentication flaw, tracked as CVE-2026-147577, exploitable via crafted HTTP or HTTPS requests. The vulnerability allows attackers to bypass authentication controls, potentially granting unauthorized access to the management interface and sensitive configuration data. Fortinet recommends applying the latest FortiManager firmware update or patch to eliminate the flaw and enforce strict authentication measures.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-    "publishedAt": "2026-12-10T11:32:54.000Z",
-    "cves": [
-      "CVE-2026-147577"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-issues-fortimanager-exploit-warning",
-      "article-8730c8d2",
-      "8730c8d2",
-      "fortinet-issues-fortimanager-exploit-warning-186f30"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112651-important-gstreamer1-security-upd-9337f3d1",
-    "title": "RHSA-2026:112651: Important: gstreamer1 security update",
-    "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112651",
-    "publishedAt": "2026-12-10T11:32:19.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112651-important-gstreamer1-security-upd",
-      "article-9337f3d1",
-      "9337f3d1",
-      "rhsa-2026-112651-important-gstreamer1-security-upd-2eef85",
-      "rhsa-2026-112651-important-gstreamer1-security-update"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112618-important-net-11-0-security-bug-f-dbf2c8d3",
-    "title": "RHSA-2026:112618: Important: .NET 11.0 security, bug fix, and enhancement update",
-    "summary": "An update for .NET 11.0 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112618",
-    "publishedAt": "2026-12-10T11:30:59.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112618-important-net-11-0-security-bug-f",
-      "article-dbf2c8d3",
-      "dbf2c8d3",
-      "rhsa-2026-112618-important-net-11-0-security-bug-f-2eef84",
-      "rhsa-2026-112618-important-net-11-0-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "chinese-diabetes-monitors-vulnerable-to-fatal-over-56844245",
-    "title": "Chinese Diabetes Monitors Vulnerable to Fatal Overdoses",
-    "summary": "Certain Chinese IoT diabetes monitors lack timely patches, exposing patients to hacking that could trigger fatal insulin overdoses. The flaw permits remote manipulation of insulin delivery settings, potentially causing lethal overdoses, though no CVE has been assigned. Users should apply firmware updates when released, and vendors must expedite patches while security teams monitor for exploitation.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Dark Reading",
-    "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-    "publishedAt": "2026-12-10T11:20:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "chinese-diabetes-monitors-vulnerable-to-fatal-over",
-      "article-56844245",
-      "56844245",
-      "chinese-diabetes-monitors-vulnerable-to-fatal-over-319e39",
-      "chinese-diabetes-monitors-vulnerable-to-fatal-overdoses"
     ]
   }
 ];

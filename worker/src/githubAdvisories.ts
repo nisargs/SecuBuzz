@@ -1,5 +1,78 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-3jf7-33vc-hgf4",
+    "cveID": "GHSA-3jf7-33vc-hgf4",
+    "slug": "ghsa-3jf7-33vc-hgf4",
+    "vendor": "npm",
+    "product": "network-ai",
+    "name": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+    "dateAdded": "2026-12-15",
+    "dueDate": "",
+    "cvss": 8.6,
+    "severity": "High",
+    "cwe": "CWE-347",
+    "ransomware": false,
+    "description": "APSAdapter in network-ai initialises with a verificationMode of 'local' by default. When no custom verifySignature callback is provided, the built-in fallback verifier at adapters/aps-adapter.ts:267–269 treats any non-empty string as a valid cryptographic signature. An unauthenticated network attacker can submit a forged APS delegation payload carrying an arbitrary scope (e.g.",
+    "requiredAction": "Upgrade network-ai to version 5.13.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "GHSA-m4jg-6w3q-gm86",
+    "cveID": "GHSA-m4jg-6w3q-gm86",
+    "slug": "ghsa-m4jg-6w3q-gm86",
+    "vendor": "npm",
+    "product": "network-ai",
+    "name": "Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+    "dateAdded": "2026-12-15",
+    "dueDate": "",
+    "cvss": 6.9,
+    "severity": "Medium",
+    "cwe": "CWE-352",
+    "ransomware": false,
+    "description": "The new secret / checkAuth() in v5.12.2 is sound, but it is wired into only the two POST mutating routes (/approve, /deny).",
+    "requiredAction": "Upgrade network-ai to version 5.13.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-58226",
+    "cveID": "CVE-2026-58226",
+    "slug": "cve-2026-58226",
+    "vendor": "Erlang",
+    "product": "hpax",
+    "name": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+    "dateAdded": "2026-12-15",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-407",
+    "ransomware": false,
+    "description": "hpax, the Elixir HPACK (HTTP/2 header compression) decoder used by the Mint/Bandit ecosystem, decodes HPACK variable-length integers with no cap on the decoded value or the number of continuation octets.",
+    "requiredAction": "Upgrade hpax to version 1.0.4 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58226"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-150442",
     "cveID": "CVE-2026-150442",
     "slug": "cve-2026-150442",
@@ -1168,87 +1241,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85997"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-67532",
-    "cveID": "CVE-2026-67532",
-    "slug": "cve-2026-67532",
-    "vendor": "npm",
-    "product": "@frontmcp/auth",
-    "name": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 8.1,
-    "severity": "High",
-    "cwe": "CWE-287",
-    "ransomware": false,
-    "description": "verifyTransparentToken() in @frontmcp/auth v1.4.0 extracts the iss claim from the unverified JWT payload and appends it to the issuer allowlist passed to jose's jwtVerify. This makes the issuer check a tautology — a token's own claimed issuer is always accepted — allowing any token signed by a configured JWKS key to authenticate regardless of its actual issuer.",
-    "requiredAction": "Upgrade @frontmcp/auth to version 1.5.4 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85991",
-    "cveID": "CVE-2026-85991",
-    "slug": "cve-2026-85991",
-    "vendor": "Go",
-    "product": "deja-vu · vshulcz",
-    "name": "deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 6.7,
-    "severity": "Medium",
-    "cwe": "CWE-78",
-    "ransomware": false,
-    "description": "Two security weaknesses were found while reviewing deja-vu's trust boundaries around agent-config installation and session resume. Both are present in the current v0.12.0 release and in main at 0134378914a99f989f14ed8089fa88cc075e4663 (2026-07-18). 1. deja install creates long-lived .bak copies of agent configuration files with mode 0644, and creates new agent config files with mode 0644.",
-    "requiredAction": "Upgrade deja-vu · vshulcz to version 0.13.0 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-x885-hr98-9crg"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85991"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85989",
-    "cveID": "CVE-2026-85989",
-    "slug": "cve-2026-85989",
-    "vendor": "npm",
-    "product": "@tinyhttp/res",
-    "name": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 4.3,
-    "severity": "Medium",
-    "cwe": "CWE-20",
-    "ransomware": false,
-    "description": "_A vulnerability exists in the @tinyhttp/res package where the setLocationHeader function fails to properly encode or reject backslash (\\) characters in the authority portion of a URL.",
-    "requiredAction": "Upgrade @tinyhttp/res to version 2.2.13 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85989"
       }
     ],
     "source": "GITHUB"
