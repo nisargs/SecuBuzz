@@ -5,8 +5,26 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:47:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:48:19 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NemesIIS Exploitation Found on 6,000 IIS Servers</title>
+      <link>https://secubuzz.com/news/nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac</guid>
+      <description><![CDATA[Wiz Research discovered NemesIIS exploitation on more than 6,000 cloud-hosted Microsoft IIS servers via agentless scanning. The vulnerability allows attackers to execute arbitrary commands remotely, as evidenced by the exact shell commands captured, and can lead to full server compromise. Microsoft has released patches for the NemesIIS flaw; administrators should apply the latest updates and verify server integrity.]]></description>
+      <pubDate>Tue, 15 Dec 2026 20:19:30 GMT</pubDate>
+      <source url="https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation">Wiz Research</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Ubuntu Updates Certbot Default Key to P-384</title>
+      <link>https://secubuzz.com/news/ubuntu-updates-certbot-default-key-to-p-384-ec132148</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ubuntu-updates-certbot-default-key-to-p-384-ec132148</guid>
+      <description><![CDATA[Ubuntu issued USN-9809-1 updating Certbot, which previously generated P-256 keys by default for certificate issuance workflows. P-256 keys are no longer recommended and will be distrusted in the near future, creating compatibility and trust risks for deployments relying on the prior default. The update changes Certbot's default key generation from P-256 to P-384 for newly generated keys.]]></description>
+      <pubDate>Tue, 15 Dec 2026 19:40:36 GMT</pubDate>
+      <source url="https://ubuntu.com/security/notices/USN-9809-1">Ubuntu Security Notices</source>
+      <category>General</category>
+    </item>
     <item>
       <title>Chinese National Charged for Supporting Myanmar Scam Operations</title>
       <link>https://secubuzz.com/news/chinese-national-charged-for-supporting-myanmar-sc-5ede5e69</link>
@@ -24,6 +42,15 @@
       <pubDate>Tue, 15 Dec 2026 19:28:49 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115622">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Recognized as AI-SPM Leader by KuppingerCole</title>
+      <link>https://secubuzz.com/news/microsoft-recognized-as-ai-spm-leader-by-kuppinger-abc9ffc8</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-recognized-as-ai-spm-leader-by-kuppinger-abc9ffc8</guid>
+      <description><![CDATA[Microsoft was named an overall leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026, reflecting its role in guiding AI security risk management. The accolade highlights Microsoft’s integrated solutions for AI agents, identity protection, sensitive data safeguarding, and cloud environment security. Organizations can leverage Microsoft’s AI-SPM offerings to assess risk, enforce controls, and maintain compliance across AI deployments.]]></description>
+      <pubDate>Tue, 15 Dec 2026 19:15:00 GMT</pubDate>
+      <source url="https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/">Microsoft Security</source>
+      <category>General</category>
     </item>
     <item>
       <title>Red Hat Issues Freeradius Update for RHEL 9.4</title>
@@ -71,6 +98,24 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>122GB ARTEX Backup Exposes AI Hacking Campaign</title>
+      <link>https://secubuzz.com/news/122gb-artex-backup-exposes-ai-hacking-campaign-24d632b4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/122gb-artex-backup-exposes-ai-hacking-campaign-24d632b4</guid>
+      <description><![CDATA[Investigators found a 122GB backup of a customized ARTEX installation, exposing an AI hacking campaign that stole gift card codes and accessed paid AI models. The archive also contained task histories and a database mapping the operator’s objectives. Teams must secure exposed storage, investigate compromised credentials, and monitor for unauthorized AI model usage to prevent further exploitation.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:31:53 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/exposed-122gb-artex-backup/">Cyber Security News</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Use Threat-Informed Exposure Strategy to Anticipate Adversaries</title>
+      <link>https://secubuzz.com/news/use-threat-informed-exposure-strategy-to-anticipat-01f4396e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/use-threat-informed-exposure-strategy-to-anticipat-01f4396e</guid>
+      <description><![CDATA[The risk landscape, dubbed a vulnerability apocalypse, includes rogue AI and widespread misconfigurations that can trigger cascading disruptions. Attack surface tools surface thousands of findings, exposing hidden weaknesses attackers could exploit if unaddressed. Teams should adopt a threat-informed exposure strategy, using these tools to prioritize remediation and shrink the attack surface.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:29:05 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/">Arctic Wolf</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>MetLife Reports Employee Benefits Portal Data Breach</title>
       <link>https://secubuzz.com/news/metlife-reports-employee-benefits-portal-data-brea-4e669f00</link>
       <guid isPermaLink="true">https://secubuzz.com/news/metlife-reports-employee-benefits-portal-data-brea-4e669f00</guid>
@@ -86,6 +131,24 @@
       <description><![CDATA[New Red Hat Single Sign-On 7.6.15 packages are now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of none. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
       <pubDate>Tue, 15 Dec 2026 18:25:03 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:115637">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Single Sign-On 7.6.15 Update for RHEL 7</title>
+      <link>https://secubuzz.com/news/red-hat-single-sign-on-7-6-15-update-for-rhel-7-faffaee4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-single-sign-on-7-6-15-update-for-rhel-7-faffaee4</guid>
+      <description><![CDATA[Red Hat released Single Sign-On 7.6.15 packages for RHEL 7, addressing multiple vulnerabilities. The update carries no security impact per Product Security, and CVSS scores are provided via CVE links. Deploy the updated packages immediately to maintain compliance, though no immediate risk is reported and ensure system integrity in production.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:24:14 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115635">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Single Sign-On 7.6.15 Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-single-sign-on-7-6-15-update-for-rhel-8-ba35c9bc</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-single-sign-on-7-6-15-update-for-rhel-8-ba35c9bc</guid>
+      <description><![CDATA[Red Hat released Single Sign-On 7.6.15 packages for RHEL 8, addressing multiple vulnerabilities. The update carries no security impact per Product Security, and CVSS scores are provided via CVE links. Deploy the updated packages immediately to maintain compliance, though no immediate risk is reported and ensure system integrity in production.]]></description>
+      <pubDate>Tue, 15 Dec 2026 18:23:58 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115636">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
     </item>
     <item>
@@ -188,12 +251,30 @@
       <category>Vulnerability</category>
     </item>
     <item>
+      <title>RHSA-2026:113695: Critical: OpenShift Container Platform 4.21.46 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113695-critical-openshift-container-plat-5ba76d8e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113695-critical-openshift-container-plat-5ba76d8e</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 4.21.46 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.21. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:19:21 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113695">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
       <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
       <link>https://secubuzz.com/news/phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626</link>
       <guid isPermaLink="true">https://secubuzz.com/news/phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626</guid>
       <description><![CDATA[A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.]]></description>
       <pubDate>Tue, 15 Dec 2026 16:18:25 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/">BleepingComputer</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RHSA-2026:113675: Critical: OpenShift Container Platform 5.0.5 bug fix and security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-113675-critical-openshift-container-plat-e5a5bb72</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-113675-critical-openshift-container-plat-e5a5bb72</guid>
+      <description><![CDATA[Red Hat OpenShift Container Platform release 5.0.5 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 5.0. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:16:52 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:113675">Red Hat Security Advisories</source>
       <category>General</category>
     </item>
     <item>
@@ -296,6 +377,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Windows Workstation Service Security Feature Bypass CVE-2026-142720</title>
+      <link>https://secubuzz.com/news/windows-workstation-service-security-feature-bypas-81cbeb6e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/windows-workstation-service-security-feature-bypas-81cbeb6e</guid>
+      <description><![CDATA[CVE-2026-142720 exposes a security feature bypass in Windows Workstation Service, potentially allowing privilege escalation. Microsoft has issued an informational update acknowledging the flaw, with no active exploitation reported. Users should apply the latest Windows updates to mitigate the bypass, though no immediate patch is required; monitoring for anomalous privilege changes is advised.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720">Microsoft MSRC</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>Oracle Releases VirtualBox 7.2.24 With Security Fixes</title>
       <link>https://secubuzz.com/news/oracle-releases-virtualbox-7-2-24-with-security-fi-9c15fc8b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/oracle-releases-virtualbox-7-2-24-with-security-fi-9c15fc8b</guid>
@@ -366,96 +456,6 @@
       <pubDate>Tue, 15 Dec 2026 14:25:07 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ai-helps-detect-hackers/">Cyber Security News</source>
       <category>General</category>
-    </item>
-    <item>
-      <title>RADCOM Neura Automates Packet-Level Network Troubleshooting</title>
-      <link>https://secubuzz.com/news/radcom-neura-automates-packet-level-network-troubl-b9964827</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/radcom-neura-automates-packet-level-network-troubl-b9964827</guid>
-      <description><![CDATA[RADCOM’s Neura suite introduces automated root cause analysis, collapsing alarm floods into single investigations. AI agents layer through KPIs, network elements, subscriber events, and call detail records, delivering packet-level insights that previously required specialist expertise. Operators can deploy Neura to reduce troubleshooting time and improve network reliability, with the solution available as a cloud-based service.]]></description>
-      <pubDate>Tue, 15 Dec 2026 14:24:40 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>PKWARE Provides Free Quantum-Safe Data Exposure Map</title>
-      <link>https://secubuzz.com/news/pkware-provides-free-quantum-safe-data-exposure-ma-c00e09aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/pkware-provides-free-quantum-safe-data-exposure-ma-c00e09aa</guid>
-      <description><![CDATA[PKWARE announced a free data exposure map that identifies the most sensitive information and applies post-quantum algorithms to protect it across endpoints, file servers, SharePoint, and mainframes. The tool automates policy enforcement, moving encryption keys to secure locations while safeguarding the data itself wherever it travels. Organizations can adopt PKWARE’s solution to accelerate quantum-readiness without manual key management.]]></description>
-      <pubDate>Tue, 15 Dec 2026 14:10:50 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Aviatrix Enables Post-Quantum Encryption by Default</title>
-      <link>https://secubuzz.com/news/aviatrix-enables-post-quantum-encryption-by-defaul-1f6c1d8f</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/aviatrix-enables-post-quantum-encryption-by-defaul-1f6c1d8f</guid>
-      <description><![CDATA[Aviatrix released Cloud Native Security Fabric 10.2, which automatically applies hybrid post-quantum key exchange to all cloud, inter-cloud, and edge connections. The fabric enforces workload boundaries, encrypts every traffic path, and centralizes crypto agility, allowing customers to switch algorithms from a single console. Organizations should upgrade to 10.2 to ensure quantum-safe communications across their environments.]]></description>
-      <pubDate>Tue, 15 Dec 2026 14:03:46 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Act Security Finds Bidirectional Upload Flaw in S3 Storage</title>
-      <link>https://secubuzz.com/news/act-security-finds-bidirectional-upload-flaw-in-s3-743f3022</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/act-security-finds-bidirectional-upload-flaw-in-s3-743f3022</guid>
-      <description><![CDATA[Act Security identified the PickBucket vulnerability affecting over 30 S3-compatible storage systems. The flaw permits users to retrieve data through upload links, reversing intended one-way access and enabling unauthorized data exfiltration. Affected vendors should apply the published patches or restrict upload link permissions; security teams must audit critical access controls.]]></description>
-      <pubDate>Tue, 15 Dec 2026 14:00:18 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/">Help Net Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft Issues Emergency Patch for Boot Failure Hotpatch</title>
-      <link>https://secubuzz.com/news/microsoft-issues-emergency-patch-for-boot-failure-0fae5930</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-issues-emergency-patch-for-boot-failure-0fae5930</guid>
-      <description><![CDATA[Microsoft identified a boot failure triggered by its December 14, 2026 hotpatch, causing error 0xC0000428 on some enterprise PCs. The flaw prevented system startup but was limited to a few internal devices, with no external exploitation reports. Microsoft released an emergency hotpatch to restore boot functionality and advised all users to apply the update immediately.]]></description>
-      <pubDate>Tue, 15 Dec 2026 13:59:48 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/microsoft-warns-windows-updates/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Releases December 2026 OS Patch Update</title>
-      <link>https://secubuzz.com/news/apple-releases-december-2026-os-patch-update-fb4774d8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-december-2026-os-patch-update-fb4774d8</guid>
-      <description><![CDATA[Apple issued a December 2026 operating-system update addressing 331 vulnerabilities across its ecosystem. The patch does not contain any vulnerabilities reported as actively exploited, and no zero-day exploits were disclosed at release. Users should install the update immediately for all users to mitigate the identified weaknesses and maintain system security.]]></description>
-      <pubDate>Tue, 15 Dec 2026 13:33:19 GMT</pubDate>
-      <source url="https://isc.sans.edu/diary/rss/33626">SANS Internet Storm Center</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals</title>
-      <link>https://secubuzz.com/news/insurance-gaint-metlife-confirms-data-breach-expos-31b56cc6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/insurance-gaint-metlife-confirms-data-breach-expos-31b56cc6</guid>
-      <description><![CDATA[MetLife confirmed on Tuesday that a data breach exposed information in its U.S. Group Benefits portals. The New York-based insurer detected the incident on November 18, 2026, and took certain systems offline for less than a day.]]></description>
-      <pubDate>Tue, 15 Dec 2026 13:27:56 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/metlife-data-breach/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>Woolworths Breach Halts Online Shopping, Empty Shelves</title>
-      <link>https://secubuzz.com/news/woolworths-breach-halts-online-shopping-empty-shel-cbe24ef6</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/woolworths-breach-halts-online-shopping-empty-shel-cbe24ef6</guid>
-      <description><![CDATA[A cyberattack on Woolworths disrupted online shopping services and caused physical store shelves to be emptied across Australia. The breach exploited vulnerabilities in the retailer’s e-commerce platform, leading to denial of service and potential data compromise, though no customer data leaks were confirmed. Woolworths is investigating the incident, has restored services, and is tightening security controls on its online infrastructure.]]></description>
-      <pubDate>Tue, 15 Dec 2026 13:24:51 GMT</pubDate>
-      <source url="https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/">SecurityWeek</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>EU Sanctions Iranian Hackers for Refrigerator Attacks</title>
-      <link>https://secubuzz.com/news/eu-sanctions-iranian-hackers-for-refrigerator-atta-5b4fe790</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/eu-sanctions-iranian-hackers-for-refrigerator-atta-5b4fe790</guid>
-      <description><![CDATA[The EU sanctioned three individuals and an IRGC cyber unit for supermarket refrigerator attacks on EU territory. The attacks targeted refrigeration systems to disrupt supply chains, with no reported data exfiltration or system compromise. Sanctions aim to deter future state-sponsored supply-chain attacks; affected entities should monitor threat activity and enforce supply-chain security controls.]]></description>
-      <pubDate>Tue, 15 Dec 2026 13:19:29 GMT</pubDate>
-      <source url="https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Bex Supply Chain Attack Exfiltrates Credentials via GitHub Logs</title>
-      <link>https://secubuzz.com/news/bex-supply-chain-attack-exfiltrates-credentials-vi-44d6a975</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/bex-supply-chain-attack-exfiltrates-credentials-vi-44d6a975</guid>
-      <description><![CDATA[Malicious commits in Bex bypassed secret masking, letting attackers exfiltrate cloud and Kubernetes credentials through public GitHub Actions logs. The flaw exploits the platform’s lack of log sanitization, exposing tokens to any observer without authentication. Bex issued a patch enforcing secret masking in all GitHub Actions workflows; teams should audit logs and apply the update.]]></description>
-      <pubDate>Tue, 15 Dec 2026 13:10:28 GMT</pubDate>
-      <source url="https://socket.dev/blog/bex-compromise">Socket.dev</source>
-      <category>Breach</category>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,42 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nemesiis-exploitation-found-on-6-000-iis-servers-07ecf2ac",
+    "title": "NemesIIS Exploitation Found on 6,000 IIS Servers",
+    "summary": "Wiz Research discovered NemesIIS exploitation on more than 6,000 cloud-hosted Microsoft IIS servers via agentless scanning. The vulnerability allows attackers to execute arbitrary commands remotely, as evidenced by the exact shell commands captured, and can lead to full server compromise. Microsoft has released patches for the NemesIIS flaw; administrators should apply the latest updates and verify server integrity.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Wiz Research",
+    "sourceUrl": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
+    "publishedAt": "2026-12-15T20:19:30.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-exploitation-found-on-6-000-iis-servers",
+      "article-07ecf2ac",
+      "07ecf2ac",
+      "nemesiis-exploitation-found-on-6-000-iis-servers-4e82f6"
+    ]
+  },
+  {
+    "slug": "ubuntu-updates-certbot-default-key-to-p-384-ec132148",
+    "title": "Ubuntu Updates Certbot Default Key to P-384",
+    "summary": "Ubuntu issued USN-9809-1 updating Certbot, which previously generated P-256 keys by default for certificate issuance workflows. P-256 keys are no longer recommended and will be distrusted in the near future, creating compatibility and trust risks for deployments relying on the prior default. The update changes Certbot's default key generation from P-256 to P-384 for newly generated keys.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Ubuntu Security Notices",
+    "sourceUrl": "https://ubuntu.com/security/notices/USN-9809-1",
+    "publishedAt": "2026-12-15T19:40:36.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ubuntu-updates-certbot-default-key-to-p-384",
+      "article-ec132148",
+      "ec132148",
+      "ubuntu-updates-certbot-default-key-to-p-384-7e18dd"
+    ]
+  },
+  {
     "slug": "chinese-national-charged-for-supporting-myanmar-sc-5ede5e69",
     "title": "Chinese National Charged for Supporting Myanmar Scam Operations",
     "summary": "U.S. prosecutors charged Chinese national Wu Huagang for operating Laos Mobile, a firm that supplied internet access and proxy services to scam centers in Myanmar. The service enabled scam operators to conceal their traffic and facilitate fraudulent activities across the region. The indictment underscores U.S. enforcement efforts against cross-border cybercrime infrastructure.",
@@ -45,6 +81,25 @@ export const news: NewsBrief[] = [
       "article-95453c76",
       "95453c76",
       "red-hat-issues-kernel-update-for-rhel-10-2ef0e1"
+    ]
+  },
+  {
+    "slug": "microsoft-recognized-as-ai-spm-leader-by-kuppinger-abc9ffc8",
+    "title": "Microsoft Recognized as AI-SPM Leader by KuppingerCole",
+    "summary": "Microsoft was named an overall leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026, reflecting its role in guiding AI security risk management. The accolade highlights Microsoft’s integrated solutions for AI agents, identity protection, sensitive data safeguarding, and cloud environment security. Organizations can leverage Microsoft’s AI-SPM offerings to assess risk, enforce controls, and maintain compliance across AI deployments.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Microsoft Security",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+    "publishedAt": "2026-12-15T19:15:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-recognized-as-ai-spm-leader-by-kuppinger",
+      "article-abc9ffc8",
+      "abc9ffc8",
+      "microsoft-recognized-as-ai-spm-leader-by-kuppinger-6b80eb",
+      "microsoft-recognized-as-ai-spm-leader-by-kuppingercole"
     ]
   },
   {
@@ -139,6 +194,43 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "122gb-artex-backup-exposes-ai-hacking-campaign-24d632b4",
+    "title": "122GB ARTEX Backup Exposes AI Hacking Campaign",
+    "summary": "Investigators found a 122GB backup of a customized ARTEX installation, exposing an AI hacking campaign that stole gift card codes and accessed paid AI models. The archive also contained task histories and a database mapping the operator’s objectives. Teams must secure exposed storage, investigate compromised credentials, and monitor for unauthorized AI model usage to prevent further exploitation.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/exposed-122gb-artex-backup/",
+    "publishedAt": "2026-12-15T18:31:53.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "122gb-artex-backup-exposes-ai-hacking-campaign",
+      "article-24d632b4",
+      "24d632b4",
+      "122gb-artex-backup-exposes-ai-hacking-campaign-170ac6"
+    ]
+  },
+  {
+    "slug": "use-threat-informed-exposure-strategy-to-anticipat-01f4396e",
+    "title": "Use Threat-Informed Exposure Strategy to Anticipate Adversaries",
+    "summary": "The risk landscape, dubbed a vulnerability apocalypse, includes rogue AI and widespread misconfigurations that can trigger cascading disruptions. Attack surface tools surface thousands of findings, exposing hidden weaknesses attackers could exploit if unaddressed. Teams should adopt a threat-informed exposure strategy, using these tools to prioritize remediation and shrink the attack surface.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/",
+    "publishedAt": "2026-12-15T18:29:05.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "use-threat-informed-exposure-strategy-to-anticipat",
+      "article-01f4396e",
+      "01f4396e",
+      "use-threat-informed-exposure-strategy-to-anticipat-6d0f03",
+      "use-threat-informed-exposure-strategy-to-anticipate-adversar"
+    ]
+  },
+  {
     "slug": "metlife-reports-employee-benefits-portal-data-brea-4e669f00",
     "title": "MetLife Reports Employee Benefits Portal Data Breach",
     "summary": "MetLife disclosed a cyberattack that exposed data on its employee benefits portals, prompting a temporary shutdown of affected systems. The incident involved unauthorized access to portal credentials and personal information, though the company has not confirmed the extent of data compromised. MetLife has restored operations, applied security measures, and notified the SEC, but has not yet released an incident report.",
@@ -174,6 +266,42 @@ export const news: NewsBrief[] = [
       "75275018",
       "rhsa-2026-115637-critical-red-hat-single-sign-on-7-2ef0e2",
       "rhsa-2026-115637-critical-red-hat-single-sign-on-7-6-15-secu"
+    ]
+  },
+  {
+    "slug": "red-hat-single-sign-on-7-6-15-update-for-rhel-7-faffaee4",
+    "title": "Red Hat Single Sign-On 7.6.15 Update for RHEL 7",
+    "summary": "Red Hat released Single Sign-On 7.6.15 packages for RHEL 7, addressing multiple vulnerabilities. The update carries no security impact per Product Security, and CVSS scores are provided via CVE links. Deploy the updated packages immediately to maintain compliance, though no immediate risk is reported and ensure system integrity in production.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115635",
+    "publishedAt": "2026-12-15T18:24:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-single-sign-on-7-6-15-update-for-rhel-7",
+      "article-faffaee4",
+      "faffaee4",
+      "red-hat-single-sign-on-7-6-15-update-for-rhel-7-2ef0e2"
+    ]
+  },
+  {
+    "slug": "red-hat-single-sign-on-7-6-15-update-for-rhel-8-ba35c9bc",
+    "title": "Red Hat Single Sign-On 7.6.15 Update for RHEL 8",
+    "summary": "Red Hat released Single Sign-On 7.6.15 packages for RHEL 8, addressing multiple vulnerabilities. The update carries no security impact per Product Security, and CVSS scores are provided via CVE links. Deploy the updated packages immediately to maintain compliance, though no immediate risk is reported and ensure system integrity in production.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115636",
+    "publishedAt": "2026-12-15T18:23:58.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-single-sign-on-7-6-15-update-for-rhel-8",
+      "article-ba35c9bc",
+      "ba35c9bc",
+      "red-hat-single-sign-on-7-6-15-update-for-rhel-8-2ef0e2"
     ]
   },
   {
@@ -383,6 +511,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-113695-critical-openshift-container-plat-5ba76d8e",
+    "title": "RHSA-2026:113695: Critical: OpenShift Container Platform 4.21.46 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 4.21.46 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 4.21. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113695",
+    "publishedAt": "2026-12-15T16:19:21.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113695-critical-openshift-container-plat",
+      "article-5ba76d8e",
+      "5ba76d8e",
+      "rhsa-2026-113695-critical-openshift-container-plat-2eeffa",
+      "rhsa-2026-113695-critical-openshift-container-platform-4-21-"
+    ]
+  },
+  {
     "slug": "phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626",
     "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
     "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
@@ -399,6 +546,25 @@ export const news: NewsBrief[] = [
       "76464626",
       "phishing-kit-hijacks-2-800-microsoft-365-accounts-432632",
       "phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automat"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-113675-critical-openshift-container-plat-e5a5bb72",
+    "title": "RHSA-2026:113675: Critical: OpenShift Container Platform 5.0.5 bug fix and security update",
+    "summary": "Red Hat OpenShift Container Platform release 5.0.5 is now available with updates to packages and images that fix several bugs and add enhancements. This release includes a security update for Red Hat OpenShift Container Platform 5.0. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113675",
+    "publishedAt": "2026-12-15T16:16:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-113675-critical-openshift-container-plat",
+      "article-e5a5bb72",
+      "e5a5bb72",
+      "rhsa-2026-113675-critical-openshift-container-plat-2eeff9",
+      "rhsa-2026-113675-critical-openshift-container-platform-5-0-5"
     ]
   },
   {
@@ -604,6 +770,27 @@ export const news: NewsBrief[] = [
       "d382b8c4",
       "trend-micro-discloses-data-breach-after-nemesiis-a-2fa8d6",
       "trend-micro-discloses-data-breach-after-nemesiis-attacks"
+    ]
+  },
+  {
+    "slug": "windows-workstation-service-security-feature-bypas-81cbeb6e",
+    "title": "Windows Workstation Service Security Feature Bypass CVE-2026-142720",
+    "summary": "CVE-2026-142720 exposes a security feature bypass in Windows Workstation Service, potentially allowing privilege escalation. Microsoft has issued an informational update acknowledging the flaw, with no active exploitation reported. Users should apply the latest Windows updates to mitigate the bypass, though no immediate patch is required; monitoring for anomalous privilege changes is advised.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Microsoft MSRC",
+    "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "cves": [
+      "CVE-2026-142720"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "windows-workstation-service-security-feature-bypas",
+      "article-81cbeb6e",
+      "81cbeb6e",
+      "windows-workstation-service-security-feature-bypas-1fc180",
+      "windows-workstation-service-security-feature-bypass-cve-2026"
     ]
   },
   {
@@ -9464,202 +9651,6 @@ export const news: NewsBrief[] = [
       "article-fe3406a6",
       "fe3406a6",
       "ubuntu-kernel-vulnerabilities-fixed-in-usn-9779-1-7e23c6"
-    ]
-  },
-  {
-    "slug": "linux-kernel-patch-addresses-multiple-vulnerabilit-4c249787",
-    "title": "Linux Kernel Patch Addresses Multiple Vulnerabilities",
-    "summary": "Ubuntu Security Notices lists five kernel CVEs-CVE-2026-74469, CVE-2026-74580, CVE-2026-80844, CVE-2026-81000, CVE-2026-99288-affecting network drivers, Virtio Host, IPv4/IPv6, and SCTP subsystems. The vulnerabilities allow attackers to potentially gain elevated privileges or disrupt network services, though no active exploitation has been reported. Ubuntu recommends applying the kernel update immediately and verifying system integrity to prevent potential privilege escalation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "Ubuntu Security Notices",
-    "sourceUrl": "https://ubuntu.com/security/notices/USN-9778-1",
-    "publishedAt": "2026-12-10T14:43:29.000Z",
-    "cves": [
-      "CVE-2026-74469",
-      "CVE-2026-74580",
-      "CVE-2026-80844",
-      "CVE-2026-81000",
-      "CVE-2026-99288"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-patch-addresses-multiple-vulnerabilit",
-      "article-4c249787",
-      "4c249787",
-      "linux-kernel-patch-addresses-multiple-vulnerabilit-7e23ca",
-      "linux-kernel-patch-addresses-multiple-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-2471a5a8",
-    "title": "GitLab releases patch for multiple CE/EE vulnerabilities",
-    "summary": "The Canadian Centre for Cyber Security issued a security advisory for GitLab Community Edition and Enterprise Edition versions prior to 19.6.3, 19.5.10, and 19.4.12. The advisory notes that these versions contain undisclosed vulnerabilities that could allow attackers to compromise the application or gain unauthorized access. GitLab recommends upgrading to patch releases 19.6.3, 19.5.10, or 19.4.12 to remediate the vulnerabilities.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254",
-    "publishedAt": "2026-12-10T14:36:21.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "gitlab-releases-patch-for-multiple-ce-ee-vulnerabi",
-      "article-2471a5a8",
-      "2471a5a8",
-      "gitlab-releases-patch-for-multiple-ce-ee-vulnerabi-4ddfa5",
-      "gitlab-releases-patch-for-multiple-ce-ee-vulnerabilities"
-    ]
-  },
-  {
-    "slug": "linux-kernel-race-condition-enables-root-code-exec-f150c898",
-    "title": "Linux Kernel Race Condition Enables Root Code Execution",
-    "summary": "A race condition flaw in the Linux kernel, identified as CVE-2026-52910, permits arbitrary code execution with root privileges. The vulnerability exploits a timing error in kernel memory handling, enabling attackers to elevate privileges without authentication. CISA has added the flaw to its KEV list; vendors should apply the latest kernel patch or update to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-    "publishedAt": "2026-12-10T14:28:05.000Z",
-    "cves": [
-      "CVE-2026-52910"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "linux-kernel-race-condition-enables-root-code-exec",
-      "article-f150c898",
-      "f150c898",
-      "linux-kernel-race-condition-enables-root-code-exec-16cfd7",
-      "linux-kernel-race-condition-enables-root-code-execution"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112741-moderate-luksmeta-security-update-ca10f33f",
-    "title": "RHSA-2026:112741: Moderate: luksmeta security update",
-    "summary": "An update for luksmeta is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112741",
-    "publishedAt": "2026-12-10T14:24:33.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112741-moderate-luksmeta-security-update",
-      "article-ca10f33f",
-      "ca10f33f",
-      "rhsa-2026-112741-moderate-luksmeta-security-update-2eef88"
-    ]
-  },
-  {
-    "slug": "palo-alto-pan-os-vulnerabilities-exploited-in-wild-6c4ce499",
-    "title": "Palo Alto PAN-OS Vulnerabilities Exploited in Wild",
-    "summary": "Palo Alto Networks disclosed that PAN-OS and Prisma Access versions contain multiple vulnerabilities, including CVE-2026-0342, which is actively exploited in the wild. CVE-2026-0342 allows improper signature validation, while CVE-2026-0343 enables authenticated remote code execution through malformed packet handling. Administrators should apply the latest PAN-OS and Prisma Access patches or upgrade to supported releases to mitigate the vulnerabilities.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "Canadian Centre for Cyber Security",
-    "sourceUrl": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
-    "publishedAt": "2026-12-10T14:21:45.000Z",
-    "cves": [
-      "CVE-2026-0342",
-      "CVE-2026-0343"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "palo-alto-pan-os-vulnerabilities-exploited-in-wild",
-      "article-6c4ce499",
-      "6c4ce499",
-      "palo-alto-pan-os-vulnerabilities-exploited-in-wild-6d3852"
-    ]
-  },
-  {
-    "slug": "nestl-confirms-data-breach-after-two-groups-claim-6774c9f7",
-    "title": "Nestlé Confirms Data Breach After Two Groups Claim",
-    "summary": "Nestlé confirmed a data breach after two cybercrime groups publicly claimed responsibility. The groups alleged they accessed employee, consumer, and partner data, though Nestlé provided no further details, and the breach remains unquantified. The company has not disclosed the breach scope or remedial actions, leaving the extent of exposure uncertain.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-    "publishedAt": "2026-12-10T14:21:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestl-confirms-data-breach-after-two-groups-claim",
-      "article-6774c9f7",
-      "6774c9f7",
-      "nestl-confirms-data-breach-after-two-groups-claim-46e8e2"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-important-redis-security-update-c5644ba6",
-    "title": "Red Hat Issues Important Redis Security Update",
-    "summary": "Red Hat released an Important update for Redis on RHEL 9, fixing flaws that could allow unauthorized access or denial of service. The advisory cites CVSS base scores but no CVE IDs, indicating multiple undisclosed vulnerabilities. Red Hat recommends applying the update immediately and verifying deployment to ensure all affected components are patched.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112713",
-    "publishedAt": "2026-12-10T14:11:56.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-important-redis-security-update",
-      "article-c5644ba6",
-      "c5644ba6",
-      "red-hat-issues-important-redis-security-update-2eef88"
-    ]
-  },
-  {
-    "slug": "australian-grocery-chain-shuts-down-online-platfor-9051e20e",
-    "title": "Australian Grocery Chain Shuts Down Online Platforms",
-    "summary": "A major Australian grocery chain disabled its online platforms after a cyber incident that disrupted service availability. The incident’s scope remains unclear, but the CEO announced no timeframe for restoring systems, indicating a significant operational impact. Security teams should conduct a rapid forensic assessment, isolate affected services, and verify the integrity of critical infrastructure before re-launching.",
-    "category": "Breach",
-    "severity": "MEDIUM",
-    "source": "The Record",
-    "sourceUrl": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
-    "publishedAt": "2026-12-10T14:10:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "australian-grocery-chain-shuts-down-online-platfor",
-      "article-9051e20e",
-      "9051e20e",
-      "australian-grocery-chain-shuts-down-online-platfor-e721de",
-      "australian-grocery-chain-shuts-down-online-platforms"
-    ]
-  },
-  {
-    "slug": "nestl-breach-exposes-employee-consumer-partner-dat-b591e1d5",
-    "title": "Nestlé Breach Exposes Employee, Consumer, Partner Data",
-    "summary": "Nestlé confirmed that attackers breached its systems and accessed employee, consumer, and partner data, exposing sensitive personal information. The breach involved unauthorized access to internal databases, but the company has not disclosed the exact data categories or breach duration. Nestlé urged affected parties to monitor accounts, change credentials, and implemented additional security controls while investigating the incident.",
-    "category": "Breach",
-    "severity": "HIGH",
-    "source": "BleepingComputer",
-    "sourceUrl": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-    "publishedAt": "2026-12-10T14:04:41.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "nestl-breach-exposes-employee-consumer-partner-dat",
-      "article-b591e1d5",
-      "b591e1d5",
-      "nestl-breach-exposes-employee-consumer-partner-dat-416f32",
-      "nestl-breach-exposes-employee-consumer-partner-data"
-    ]
-  },
-  {
-    "slug": "cloudflare-artifacts-ga-supports-40-million-repos-194fc24c",
-    "title": "Cloudflare Artifacts GA Supports 40 Million Repos",
-    "summary": "Cloudflare released Artifacts as generally available, now supporting over 40 million repositories after a rapid three-month scaling effort. The service uses a distributed storage layer and a new indexing engine to keep latency low while handling the expanded dataset. Users can access the free tier; Cloudflare advises monitoring usage and applying rate limits to avoid degradation.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-    "publishedAt": "2026-12-10T14:02:57.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-artifacts-ga-supports-40-million-repos",
-      "article-194fc24c",
-      "194fc24c",
-      "cloudflare-artifacts-ga-supports-40-million-repos-61d4f7"
     ]
   }
 ];

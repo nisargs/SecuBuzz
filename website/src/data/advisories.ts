@@ -52,6 +52,60 @@ export const advisories: Advisory[] = [
     "source": "CISA KEV"
   },
   {
+    "cve": "CVE-2026-137201",
+    "cveID": "CVE-2026-137201",
+    "slug": "cve-2026-137201",
+    "vendor": "npm",
+    "product": "semver",
+    "name": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+    "dateAdded": "2026-12-15",
+    "dueDate": "",
+    "cvss": 6.2,
+    "severity": "Medium",
+    "cwe": "CWE-400",
+    "ransomware": false,
+    "description": "Parsing a crafted version range containing a long sequence of v or = characters can cause excessive CPU use in semver. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process.",
+    "requiredAction": "Upgrade semver to version 5.7.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137201"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
+    "cve": "CVE-2026-69154",
+    "cveID": "CVE-2026-69154",
+    "slug": "cve-2026-69154",
+    "vendor": "npm",
+    "product": "coder.coder-remote",
+    "name": "Coder VS Code extension allowed workspace settings to trigger command execution",
+    "dateAdded": "2026-12-15",
+    "dueDate": "",
+    "cvss": 7.8,
+    "severity": "High",
+    "cwe": "CWE-15",
+    "ransomware": false,
+    "description": "The Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a .vscode/settings.json file that changed settings such as coder.headerCommand or coder.tlsCertRefreshCommand, which the extension later executed as shell commands.",
+    "requiredAction": "Upgrade coder.coder-remote to version 1.14.6 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg"
+      },
+      {
+        "label": "NVD CVE entry",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69154"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "CVE-2026-56810",
     "cveID": "CVE-2026-56810",
     "slug": "cve-2026-56810",
@@ -1264,56 +1318,6 @@ export const advisories: Advisory[] = [
       {
         "label": "GitHub Advisory",
         "url": "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "GHSA-667v-p4hv-c6vx",
-    "cveID": "GHSA-667v-p4hv-c6vx",
-    "slug": "ghsa-667v-p4hv-c6vx",
-    "vendor": "npm",
-    "product": "tedious",
-    "name": "Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-835",
-    "ransomware": false,
-    "description": "This advisory has been withdrawn because it is a duplicate of GHSA-2mw9-3rwf-qwcg. This link is maintained to preserve external references. tedious from 0.0.5 before 20.4.1 contains an infinite loop vulnerability that allows malicious servers to hang clients by sending an unvalidated ENVCHANGE PACKET_SIZE token.",
-    "requiredAction": "No patched release available yet. Check advisory mitigations and workarounds.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-667v-p4hv-c6vx"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85710",
-    "cveID": "CVE-2026-85710",
-    "slug": "cve-2026-85710",
-    "vendor": "npm",
-    "product": "middleware-if-unless",
-    "name": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 7.4,
-    "severity": "High",
-    "cwe": "CWE-288",
-    "ransomware": false,
-    "description": "The fastHashEndpoints() function in middleware-if-unless v1.6.0 (index.js:20–34) computes router cache keys using only the endpoint array's length, first element, and last element. Two arrays that share the same length, first, and last endpoints but differ in any middle element produce an identical cache key.",
-    "requiredAction": "Upgrade middleware-if-unless to version 1.6.1 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85710"
       }
     ],
     "source": "GITHUB"
