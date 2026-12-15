@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:46:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:48:37 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft 365 Authenticates Phishing for 100 Brands</title>
+      <link>https://secubuzz.com/news/microsoft-365-authenticates-phishing-for-100-brand-4508abef</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-365-authenticates-phishing-for-100-brand-4508abef</guid>
+      <description><![CDATA[Attackers used Microsoft 365 authentication to send phishing emails spoofing over 100 brands, bypassing SPF, DKIM, and DMARC. The SoftSeal technique exploited properly configured brand mailboxes, enabling attackers to deliver convincing messages that likely increased credential-stealing success. Security teams should enforce stricter domain authentication, monitor anomalous outbound mail, and apply Microsoft’s hardening guidelines to mitigate SoftSeal.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:31:29 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/">Help Net Security</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apple Fixes 347 Vulnerabilities, Including Chrome Exploit</title>
+      <link>https://secubuzz.com/news/apple-fixes-347-vulnerabilities-including-chrome-e-7af6a581</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-fixes-347-vulnerabilities-including-chrome-e-7af6a581</guid>
+      <description><![CDATA[Apple patched 347 macOS vulnerabilities, including a flaw exploited in Chrome that could allow remote code execution, root privilege escalation, and Gatekeeper bypass. The flaw stems from improper input validation in the browser engine, enabling attackers to execute arbitrary code and elevate privileges. Apple released the update via macOS 14.5; users should install it immediately to mitigate the exploitation vector.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:28:46 GMT</pubDate>
+      <source url="https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/">SecurityWeek</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Apple Fixes Password-Capture Flaw in iPhone Update</title>
+      <link>https://secubuzz.com/news/apple-fixes-password-capture-flaw-in-iphone-update-9b10c998</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/apple-fixes-password-capture-flaw-in-iphone-update-9b10c998</guid>
+      <description><![CDATA[Apple’s latest iPhone update addresses more than 100 flaws, including a vulnerability that could allow an application to capture passwords typed into other apps. The flaw arises from insufficient isolation between input fields, enabling malicious apps to intercept keystrokes and exfiltrate credentials. Users should install the iOS 17.5 update immediately to eliminate the credential-capture risk.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:21:42 GMT</pubDate>
+      <source url="https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type">Malwarebytes Labs</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>AI Recovers Typing from Audio</title>
+      <link>https://secubuzz.com/news/ai-recovers-typing-from-audio-7005e1e5</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ai-recovers-typing-from-audio-7005e1e5</guid>
+      <description><![CDATA[Researchers showed GPT Astra 6.3 can reconstruct keystrokes from a video, proving typing patterns are recoverable from audio cues. The method exploits subtle acoustic signatures of key presses, allowing passive eavesdroppers to capture sensitive input without device access. No vendor patch is available; organizations should enforce secure audio handling, restrict recording permissions, and monitor for anomalous audio capture.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:03:49 GMT</pubDate>
+      <source url="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html">Schneier on Security</source>
+      <category>General</category>
+    </item>
     <item>
       <title>OpenAI Launches Voice-Controlled Desktop Interface</title>
       <link>https://secubuzz.com/news/openai-launches-voice-controlled-desktop-interface-bf314cce</link>
@@ -17,6 +53,15 @@
       <category>General</category>
     </item>
     <item>
+      <title>Akira Ransomware Disrupted, Suspect Arrested</title>
+      <link>https://secubuzz.com/news/akira-ransomware-disrupted-suspect-arrested-41794d42</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/akira-ransomware-disrupted-suspect-arrested-41794d42</guid>
+      <description><![CDATA[Investigators disrupted Akira ransomware operations, arresting a suspect in Romania and seizing over 300 servers and domains. The disruption halted the botnet’s command-and-control infrastructure, preventing further distribution of the Akira ransomware payload and recovering more than $3.2 million in ransom proceeds.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:29:22 GMT</pubDate>
+      <source url="https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/">SecurityWeek</source>
+      <category>Ransomware</category>
+    </item>
+    <item>
       <title>Woolworths Suffers $180M Sales Loss from Cyberattack</title>
       <link>https://secubuzz.com/news/woolworths-suffers-180m-sales-loss-from-cyberattac-6b77ca33</link>
       <guid isPermaLink="true">https://secubuzz.com/news/woolworths-suffers-180m-sales-loss-from-cyberattac-6b77ca33</guid>
@@ -24,6 +69,33 @@
       <pubDate>Tue, 15 Dec 2026 11:14:19 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/">BleepingComputer</source>
       <category>Breach</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Moderate gawk Security Update</title>
+      <link>https://secubuzz.com/news/red-hat-releases-moderate-gawk-security-update-2adbddce</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-moderate-gawk-security-update-2adbddce</guid>
+      <description><![CDATA[Red Hat issued a gawk update for Enterprise Linux 9.2 SAP solutions, addressing a moderate-severity vulnerability that could affect script parsing and execution. The flaw stems from improper handling of user-supplied input, potentially allowing attackers to execute arbitrary code within privileged contexts. Customers should apply the RHSA-2026:114430 update immediately to mitigate the risk of privilege escalation.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:09:57 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:114430">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>RHSA-2026:114424: Critical: kpatch-patch-4_18_0-477_107_1, kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-0ce19d9b</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-0ce19d9b</guid>
+      <description><![CDATA[An update for kpatch-patch-4_18_0-477_107_1, kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:06:52 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:114424">Red Hat Security Advisories</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Citizen Developers Need Credential Guardrails</title>
+      <link>https://secubuzz.com/news/citizen-developers-need-credential-guardrails-8ff0e0eb</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citizen-developers-need-credential-guardrails-8ff0e0eb</guid>
+      <description><![CDATA[Citizen developers using AI assistants copy keys into code, logs, and transcripts, raising credential exposure during rapid app builds. Lack of guardrails makes credential rotation slow and risky, while capturing credentials as typed can prevent costly cleanup after leaks. Teams should enforce real-time credential capture, strict access controls, and automated rotation to mitigate citizen-developer risks.]]></description>
+      <pubDate>Tue, 15 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/citizen-developer-security-why-every.html">The Hacker News</source>
+      <category>General</category>
     </item>
     <item>
       <title>Apple 27.3 Updates Expand Siri AI Personal Data Access</title>
@@ -384,78 +456,6 @@
       <pubDate>Mon, 14 Dec 2026 18:24:22 GMT</pubDate>
       <source url="https://access.redhat.com/errata/RHSA-2026:114362">Red Hat Security Advisories</source>
       <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Progress ShareFile Storage Zones Controller Vulnerabilities Identified</title>
-      <link>https://secubuzz.com/news/progress-sharefile-storage-zones-controller-vulner-c735d124</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/progress-sharefile-storage-zones-controller-vulner-c735d124</guid>
-      <description><![CDATA[Progress has disclosed multiple vulnerabilities affecting ShareFile Storage Zones Controller versions up to v5.12.8 and v6.1.x. The flaws could allow unauthorized access or privilege escalation within the controller, though no CVE is listed and exploitation status is unknown. Administrators should review the advisory links and apply the November 2026 patch to mitigate the risks.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:21:14 GMT</pubDate>
-      <source url="https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265">Canadian Centre for Cyber Security</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>ZeroDay.Cloud Awards $810K for 12 Zero-Days</title>
-      <link>https://secubuzz.com/news/zeroday-cloud-awards-810k-for-12-zero-days-17c2b066</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/zeroday-cloud-awards-810k-for-12-zero-days-17c2b066</guid>
-      <description><![CDATA[Wiz Research hosted the ZeroDay.Cloud 2026 competition at Black Hat Europe, awarding $810,000 across twelve confirmed zero-day exploits. Participants targeted open-source components that support cloud and AI infrastructure, demonstrating the continued prevalence of critical vulnerabilities in widely used platforms. The event highlights the need for robust security practices and proactive vulnerability management in open-source ecosystems.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:17:37 GMT</pubDate>
-      <source url="https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results">Wiz Research</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Red Hat Issues PostgreSQL 15 Security Update</title>
-      <link>https://secubuzz.com/news/red-hat-issues-postgresql-15-security-update-fe86e0d4</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-postgresql-15-security-update-fe86e0d4</guid>
-      <description><![CDATA[Red Hat released an important-impact security update for the PostgreSQL 15 module on Enterprise Linux 9.2 for SAP Solutions, addressing critical vulnerabilities. The update fixes authentication bypass and denial-of-service flaws that could allow attackers to gain unauthorized database access. Systems administrators should apply the patch promptly and enforce strict role-based access controls to mitigate exploitation risks.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:04:44 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:114367">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Releases macOS 27.3 Security Update</title>
-      <link>https://secubuzz.com/news/apple-releases-macos-27-3-security-update-84878df3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-macos-27-3-security-update-84878df3</guid>
-      <description><![CDATA[Apple released macOS 27.3 (26C62) to address multiple security issues affecting the operating system. The update patches several memory-corruption and privilege-escalation bugs, including a kernel-level buffer overflow that could allow local attackers to gain root privileges. Users should download and install the macOS 27.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261214e/">Apple Security Updates</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Releases iPadOS 26.7.4 Security Update</title>
-      <link>https://secubuzz.com/news/apple-releases-ipados-26-7-4-security-update-0585916c</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ipados-26-7-4-security-update-0585916c</guid>
-      <description><![CDATA[Apple issued iPadOS 26.7.4 (23H226) to fix several security vulnerabilities in the mobile operating system. The patch fixes a privilege-escalation flaw in the media framework and a memory-corruption bug in networking that could allow local attackers to execute code. iPad users should update via Settings or iTunes and enable App Sandbox and Gatekeeper.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261214a/">Apple Security Updates</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Apple Releases App Store Connect Update</title>
-      <link>https://secubuzz.com/news/apple-releases-app-store-connect-update-b479e9b3</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-app-store-connect-update-b479e9b3</guid>
-      <description><![CDATA[Apple released an update to App Store Connect, the web-based portal for managing iOS app distribution. The update includes unspecified changes to the interface and backend services, as indicated by the release notes, potentially affecting app submission and metadata management. Users should review the release notes for details and ensure compatibility with existing workflows.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261214i/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Unveils Xcode 27.3 Build 27C47</title>
-      <link>https://secubuzz.com/news/apple-unveils-xcode-27-3-build-27c47-c469f588</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-unveils-xcode-27-3-build-27c47-c469f588</guid>
-      <description><![CDATA[Apple released Xcode 27.3 (build 27C47), the integrated development environment for macOS and iOS development. The release notes indicate updates to the compiler, debugger, and simulator, along with bug fixes, performance improvements, and support for new Swift language features. Developers should download the new version and verify compatibility with existing projects and toolchains.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261214h/">Apple Security Updates</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Issues watchOS 27.3 Security Update</title>
-      <link>https://secubuzz.com/news/apple-issues-watchos-27-3-security-update-41702ac2</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-issues-watchos-27-3-security-update-41702ac2</guid>
-      <description><![CDATA[Apple released watchOS 27.3 (24S310) update, which is part of the company's regular security patch cycle. The update is available through the Apple Watch app and includes a set of unspecified fixes aimed at enhancing device stability and security posture. Users are advised to install the update promptly to maintain optimal device performance.]]></description>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
-      <source url="https://developer.apple.com/news/releases/release-20261214b/">Apple Security Updates</source>
-      <category>General</category>
     </item>
   </channel>
 </rss>

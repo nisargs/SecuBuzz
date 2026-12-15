@@ -11,6 +11,80 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "microsoft-365-authenticates-phishing-for-100-brand-4508abef",
+    "title": "Microsoft 365 Authenticates Phishing for 100 Brands",
+    "summary": "Attackers used Microsoft 365 authentication to send phishing emails spoofing over 100 brands, bypassing SPF, DKIM, and DMARC. The SoftSeal technique exploited properly configured brand mailboxes, enabling attackers to deliver convincing messages that likely increased credential-stealing success. Security teams should enforce stricter domain authentication, monitor anomalous outbound mail, and apply Microsoft’s hardening guidelines to mitigate SoftSeal.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
+    "publishedAt": "2026-12-15T12:31:29.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-365-authenticates-phishing-for-100-brand",
+      "article-4508abef",
+      "4508abef",
+      "microsoft-365-authenticates-phishing-for-100-brand-7188a4",
+      "microsoft-365-authenticates-phishing-for-100-brands"
+    ]
+  },
+  {
+    "slug": "apple-fixes-347-vulnerabilities-including-chrome-e-7af6a581",
+    "title": "Apple Fixes 347 Vulnerabilities, Including Chrome Exploit",
+    "summary": "Apple patched 347 macOS vulnerabilities, including a flaw exploited in Chrome that could allow remote code execution, root privilege escalation, and Gatekeeper bypass. The flaw stems from improper input validation in the browser engine, enabling attackers to execute arbitrary code and elevate privileges. Apple released the update via macOS 14.5; users should install it immediately to mitigate the exploitation vector.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+    "publishedAt": "2026-12-15T12:28:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-fixes-347-vulnerabilities-including-chrome-e",
+      "article-7af6a581",
+      "7af6a581",
+      "apple-fixes-347-vulnerabilities-including-chrome-e-2e569b",
+      "apple-fixes-347-vulnerabilities-including-chrome-exploit"
+    ]
+  },
+  {
+    "slug": "apple-fixes-password-capture-flaw-in-iphone-update-9b10c998",
+    "title": "Apple Fixes Password-Capture Flaw in iPhone Update",
+    "summary": "Apple’s latest iPhone update addresses more than 100 flaws, including a vulnerability that could allow an application to capture passwords typed into other apps. The flaw arises from insufficient isolation between input fields, enabling malicious apps to intercept keystrokes and exfiltrate credentials. Users should install the iOS 17.5 update immediately to eliminate the credential-capture risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type",
+    "publishedAt": "2026-12-15T12:21:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-fixes-password-capture-flaw-in-iphone-update",
+      "article-9b10c998",
+      "9b10c998",
+      "apple-fixes-password-capture-flaw-in-iphone-update-7584fa"
+    ]
+  },
+  {
+    "slug": "ai-recovers-typing-from-audio-7005e1e5",
+    "title": "AI Recovers Typing from Audio",
+    "summary": "Researchers showed GPT Astra 6.3 can reconstruct keystrokes from a video, proving typing patterns are recoverable from audio cues. The method exploits subtle acoustic signatures of key presses, allowing passive eavesdroppers to capture sensitive input without device access. No vendor patch is available; organizations should enforce secure audio handling, restrict recording permissions, and monitor for anomalous audio capture.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Schneier on Security",
+    "sourceUrl": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+    "publishedAt": "2026-12-15T12:03:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ai-recovers-typing-from-audio",
+      "article-7005e1e5",
+      "7005e1e5",
+      "ai-recovers-typing-from-audio-647c54"
+    ]
+  },
+  {
     "slug": "openai-launches-voice-controlled-desktop-interface-bf314cce",
     "title": "OpenAI Launches Voice-Controlled Desktop Interface",
     "summary": "OpenAI launches Skydive, a voice-driven interface that converts spoken or typed commands into real-time desktop actions. The feature uses ChatGPT’s API to parse input and execute system calls, enabling hands-free control without extra hardware. Users activate Skydive via a desktop icon, Dock shortcut, or keyboard trigger, and can disable it by closing the app or revoking permissions.",
@@ -26,6 +100,24 @@ export const news: NewsBrief[] = [
       "article-bf314cce",
       "bf314cce",
       "openai-launches-voice-controlled-desktop-interface-7318fe"
+    ]
+  },
+  {
+    "slug": "akira-ransomware-disrupted-suspect-arrested-41794d42",
+    "title": "Akira Ransomware Disrupted, Suspect Arrested",
+    "summary": "Investigators disrupted Akira ransomware operations, arresting a suspect in Romania and seizing over 300 servers and domains. The disruption halted the botnet’s command-and-control infrastructure, preventing further distribution of the Akira ransomware payload and recovering more than $3.2 million in ransom proceeds.",
+    "category": "Ransomware",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+    "publishedAt": "2026-12-15T11:29:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "akira-ransomware-disrupted-suspect-arrested",
+      "article-41794d42",
+      "41794d42",
+      "akira-ransomware-disrupted-suspect-arrested-661b6f"
     ]
   },
   {
@@ -45,6 +137,61 @@ export const news: NewsBrief[] = [
       "6b77ca33",
       "woolworths-suffers-180m-sales-loss-from-cyberattac-1d847a",
       "woolworths-suffers-180m-sales-loss-from-cyberattack"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-moderate-gawk-security-update-2adbddce",
+    "title": "Red Hat Releases Moderate gawk Security Update",
+    "summary": "Red Hat issued a gawk update for Enterprise Linux 9.2 SAP solutions, addressing a moderate-severity vulnerability that could affect script parsing and execution. The flaw stems from improper handling of user-supplied input, potentially allowing attackers to execute arbitrary code within privileged contexts. Customers should apply the RHSA-2026:114430 update immediately to mitigate the risk of privilege escalation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114430",
+    "publishedAt": "2026-12-15T11:09:57.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-moderate-gawk-security-update",
+      "article-2adbddce",
+      "2adbddce",
+      "red-hat-releases-moderate-gawk-security-update-2ef066"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-0ce19d9b",
+    "title": "RHSA-2026:114424: Critical: kpatch-patch-4_18_0-477_107_1, kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 security update",
+    "summary": "An update for kpatch-patch-4_18_0-477_107_1, kpatch-patch-4_18_0-477_120_1, kpatch-patch-4_18_0-477_130_1, kpatch-patch-4_18_0-477_143_1, kpatch-patch-4_18_0-477_161_1, and kpatch-patch-4_18_0-477_181_1 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114424",
+    "publishedAt": "2026-12-15T11:06:52.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-114424-critical-kpatch-patch-4-18-0-477",
+      "article-0ce19d9b",
+      "0ce19d9b",
+      "rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-2ef066",
+      "rhsa-2026-114424-critical-kpatch-patch-4-18-0-477-107-1-kpat"
+    ]
+  },
+  {
+    "slug": "citizen-developers-need-credential-guardrails-8ff0e0eb",
+    "title": "Citizen Developers Need Credential Guardrails",
+    "summary": "Citizen developers using AI assistants copy keys into code, logs, and transcripts, raising credential exposure during rapid app builds. Lack of guardrails makes credential rotation slow and risky, while capturing credentials as typed can prevent costly cleanup after leaks. Teams should enforce real-time credential capture, strict access controls, and automated rotation to mitigate citizen-developer risks.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+    "publishedAt": "2026-12-15T11:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "citizen-developers-need-credential-guardrails",
+      "article-8ff0e0eb",
+      "8ff0e0eb",
+      "citizen-developers-need-credential-guardrails-56ad45"
     ]
   },
   {
@@ -1839,22 +1986,27 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "kryptos-logic-supplied-zero-days-for-predator-spyw-ecf28d92",
-    "title": "Kryptos Logic Supplied Zero-Days for Predator Spyware",
-    "summary": "Kryptos Logic supplied zero-day exploits that Intellexa’s Predator spyware used to compromise mobile devices from 2021 to 2024. The flaw enabled remote code execution on Android phones, allowing attackers to exfiltrate data and install persistence, with no public PoC. Kryptos Logic stopped collaboration after U.S. Treasury sanctions on Intellexa; security teams should monitor indicators and apply OS patches.",
+    "slug": "kryptos-logic-supplied-zero-day-exploits-to-intell-526c9e05",
+    "title": "Kryptos Logic Supplied Zero-Day Exploits to Intellexa’s Predator Spyware",
+    "summary": "Kryptos Logic allegedly supplied zero-day exploits to Intellexa, enabling its Predator spyware to target Android devices worldwide. The undisclosed vulnerabilities allowed remote code execution, data exfiltration, and persistence on affected phones, with no public proof of concept. U.S. Treasury sanctions halted the partnership, regulators opened investigations, and security teams are urged to monitor indicators and apply OS patches.",
     "category": "Vulnerability",
     "severity": "HIGH",
     "source": "The Hacker News",
     "sourceUrl": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
     "publishedAt": "2026-12-14T13:16:33.000Z",
     "cves": [],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "SecurityWeek",
+        "sourceUrl": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
+      }
+    ],
     "aliases": [
-      "kryptos-logic-supplied-zero-days-for-predator-spyw",
-      "article-ecf28d92",
-      "ecf28d92",
-      "kryptos-logic-supplied-zero-days-for-predator-spyw-34526a",
-      "kryptos-logic-supplied-zero-days-for-predator-spyware"
+      "kryptos-logic-supplied-zero-day-exploits-to-intell",
+      "article-526c9e05",
+      "526c9e05",
+      "kryptos-logic-supplied-zero-day-exploits-to-intell-34526a",
+      "kryptos-logic-supplied-zero-day-exploits-to-intellexa-s-pred"
     ]
   },
   {
@@ -2660,6 +2812,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-releases-xorg-x11-server-update-for-rhel-9-af910aac",
+    "title": "Red Hat Releases xorg-x11-server Update for RHEL 9.4",
+    "summary": "Red Hat released a security update for the xorg-x11-server package on RHEL 9.4 SAP Solutions, addressing an important vulnerability. The CVSS base score for the flaw is provided via CVE references, indicating a high-severity risk that could enable local privilege escalation. Users should promptly apply the update, installing the latest xorg-x11-server package to close the vulnerability.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113941",
+    "publishedAt": "2026-12-14T05:34:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-xorg-x11-server-update-for-rhel-9",
+      "article-af910aac",
+      "af910aac",
+      "red-hat-releases-xorg-x11-server-update-for-rhel-9-2ef004",
+      "red-hat-releases-xorg-x11-server-update-for-rhel-9-4"
+    ]
+  },
+  {
     "slug": "trustd-mobile-offers-ios-device-and-network-securi-39a2bc85",
     "title": "Trustd Mobile Offers iOS Device and Network Security",
     "summary": "Trustd Mobile Security is an iOS app that performs device checks, Wi-Fi threat detection, and malicious website blocking. The app prompts users to connect to an organization via link or Microsoft sign-in, while personal use bypasses account creation. Security teams can view device posture, network traffic, and web threats on the dashboard, offering visibility into potential vulnerabilities.",
@@ -2676,6 +2847,24 @@ export const news: NewsBrief[] = [
       "39a2bc85",
       "trustd-mobile-offers-ios-device-and-network-securi-7123ec",
       "trustd-mobile-offers-ios-device-and-network-security"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-xorg-x11-server-security-update-9e924a60",
+    "title": "Red Hat Releases xorg-x11-server Security Update",
+    "summary": "Red Hat issued a security update for the xorg-x11-server package on RHEL 9.2 SAP Solutions, addressing an important vulnerability. The vulnerability’s CVSS base score is listed in the CVE references, indicating a high-severity flaw that could allow local privilege escalation. Customers should apply the update immediately, ensuring the latest xorg-x11-server package is installed to mitigate the risk.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113939",
+    "publishedAt": "2026-12-14T05:30:14.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-xorg-x11-server-security-update",
+      "article-9e924a60",
+      "9e924a60",
+      "red-hat-releases-xorg-x11-server-security-update-2ef004"
     ]
   },
   {
@@ -9543,196 +9732,6 @@ export const news: NewsBrief[] = [
       "ab5bf63b",
       "microsoft-asp-net-nemesiis-vulnerability-widely-ex-34c751",
       "microsoft-asp-net-nemesiis-vulnerability-widely-exploited"
-    ]
-  },
-  {
-    "slug": "apache-http-2-flaw-fixed-in-2-4-72-c7200915",
-    "title": "Apache HTTP/2 Flaw Fixed in 2.4.72",
-    "summary": "Apache HTTP Server's HTTP/2 module has a critical flaw that corrupts memory on servers with reverse DNS lookups. The flaw can crash child processes and, if exploited, may lead to remote code execution. Apache released 2.4.72 to patch the issue; upgrade immediately and disable reverse DNS lookups as a workaround.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-    "publishedAt": "2026-12-10T07:27:01.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "apache-http-2-flaw-fixed-in-2-4-72",
-      "article-c7200915",
-      "c7200915",
-      "apache-http-2-flaw-fixed-in-2-4-72-1c5f2f"
-    ]
-  },
-  {
-    "slug": "f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-9bc3b1a9",
-    "title": "F5 Confirms Exploitation of BIG-IP APM RCE Vulnerability",
-    "summary": "F5 confirmed attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager when APM and VDI profiles are enabled. The vulnerability, CVE-2026-145717, permits unauthenticated code execution without login, threatening the integrity of virtual desktop infrastructures. F5 released a patch on December 9; administrators should apply the update immediately and disable VDI profiles until the fix is deployed.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/",
-    "publishedAt": "2026-12-10T07:15:37.000Z",
-    "cves": [
-      "CVE-2026-145717"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "f5-confirms-exploitation-of-big-ip-apm-rce-vulnera",
-      "article-9bc3b1a9",
-      "9bc3b1a9",
-      "f5-confirms-exploitation-of-big-ip-apm-rce-vulnera-735f49",
-      "f5-confirms-exploitation-of-big-ip-apm-rce-vulnerability"
-    ]
-  },
-  {
-    "slug": "fortinet-out-of-bounds-write-vulnerability-bc26a7e0",
-    "title": "Fortinet Out-of-Bounds Write Vulnerability",
-    "summary": "Fortinet disclosed an out-of-bounds write flaw in FortiMail, FortiVoice, FortiRecorder, and FortiNDR that can be triggered via crafted HTTP requests. The vulnerability, scored CVSSv3 7.7, permits unauthenticated attackers to execute arbitrary code or commands, posing a high-severity remote code execution risk. Fortinet has released patches for all affected products; administrators should apply updates immediately to mitigate the exploitation vector.",
-    "category": "Vulnerability",
-    "severity": "CRITICAL",
-    "source": "Fortinet FortiGuard PSIRT",
-    "sourceUrl": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
-    "publishedAt": "2026-12-10T07:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-out-of-bounds-write-vulnerability",
-      "article-bc26a7e0",
-      "bc26a7e0",
-      "fortinet-out-of-bounds-write-vulnerability-3bcda5"
-    ]
-  },
-  {
-    "slug": "top-10-ibm-qradar-alternatives-for-2027-28c71e7b",
-    "title": "Top 10 IBM QRadar Alternatives for 2027",
-    "summary": "The article lists ten SIEMs as top alternatives to IBM QRadar for 2027, emphasizing cloud-native delivery and integration. It explains that large SOCs seek cloud-native architecture, better data economics, tighter ecosystem integration, stronger UEBA, or other operational benefits over QRadar. The post directs readers to the full list for feature, pricing, and deployment comparisons to aid SIEM selection.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/ibm-qradar-alternatives/",
-    "publishedAt": "2026-12-10T06:56:06.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-10-ibm-qradar-alternatives-for-2027",
-      "article-28c71e7b",
-      "28c71e7b",
-      "top-10-ibm-qradar-alternatives-for-2027-139cf3"
-    ]
-  },
-  {
-    "slug": "leading-open-source-siem-tools-enhance-operational-20642eab",
-    "title": "Leading Open Source SIEM Tools Enhance Operational Security Control",
-    "summary": "Security engineering teams adopt open-source SIEM platforms to ensure full software transparency and infrastructure control over their monitoring operations. Genuinely open platforms eliminate per-seat licensing while allowing organizations to inspect source code, modify detection logic, and self-host deployments. Managed service providers, academic institutions, and public-sector organizations actively deploy these flexible tools across scalable security programs.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-open-source-siem-tools-for-2027/",
-    "publishedAt": "2026-12-10T06:53:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "leading-open-source-siem-tools-enhance-operational",
-      "article-20642eab",
-      "20642eab",
-      "leading-open-source-siem-tools-enhance-operational-50af53",
-      "leading-open-source-siem-tools-enhance-operational-security-"
-    ]
-  },
-  {
-    "slug": "overview-of-top-free-siem-tools-for-organizations-45397af9",
-    "title": "Overview of Top Free SIEM Tools for Organizations",
-    "summary": "Managed service providers and educational institutions are increasingly adopting open-source Security Information and Event Management software for security operations. Free SIEM platforms enable centralized log collection, event correlation, customized alerting, and regulatory compliance reporting without recurring per-gigabyte licensing fees. Security teams must allocate dedicated engineering expertise to effectively deploy, maintain, and operate these open-source log management frameworks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-free-siem-tools-to-use-in-2027/",
-    "publishedAt": "2026-12-10T06:50:47.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "overview-of-top-free-siem-tools-for-organizations",
-      "article-45397af9",
-      "45397af9",
-      "overview-of-top-free-siem-tools-for-organizations-2afa9e"
-    ]
-  },
-  {
-    "slug": "top-ten-financial-services-siem-tools-2027-f2128102",
-    "title": "Top Ten Financial Services SIEM Tools 2027",
-    "summary": "Cyber Security News published a list of 10 leading security information and event management tools for financial services in 2027. Financial institutions generate security-relevant data from core banking systems, trading platforms, identity providers, and fraud engines that regulators expect them to collect, correlate, retain, and act on. The article positions SIEM centrally for banks, insurers, and fintechs in 2027.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-siem-tools-for-financial-services-in-2027/",
-    "publishedAt": "2026-12-10T06:47:39.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-ten-financial-services-siem-tools-2027",
-      "article-f2128102",
-      "f2128102",
-      "top-ten-financial-services-siem-tools-2027-43f31e"
-    ]
-  },
-  {
-    "slug": "top-ten-healthcare-siem-tools-for-2027-50f10242",
-    "title": "Top Ten Healthcare SIEM Tools for 2027",
-    "summary": "Cyber Security News published a list of 10 leading security information and event management tools for healthcare organizations in 2027. Healthcare environments include electronic health records, clinical systems, connected medical devices, and administrative networks governed by HIPAA and under constant attack. The article positions SIEM platforms as central for collecting logs and making sense of complex healthcare security data.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/10-leading-siem-tools-for-healthcare-in-2027/",
-    "publishedAt": "2026-12-10T06:41:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "top-ten-healthcare-siem-tools-for-2027",
-      "article-50f10242",
-      "50f10242",
-      "top-ten-healthcare-siem-tools-for-2027-263bca"
-    ]
-  },
-  {
-    "slug": "attackers-target-ivanti-itsm-just-one-day-after-pa-d7f6632c",
-    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-    "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The vulnerability is tracked as CVE-2026-145693.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "The Hacker News",
-    "sourceUrl": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-    "publishedAt": "2026-12-10T06:41:22.000Z",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "attackers-target-ivanti-itsm-just-one-day-after-pa",
-      "article-d7f6632c",
-      "d7f6632c",
-      "attackers-target-ivanti-itsm-just-one-day-after-pa-6fc0c0",
-      "attackers-target-ivanti-itsm-just-one-day-after-patch-releas"
-    ]
-  },
-  {
-    "slug": "fortinet-exploits-cve-2026-147577-in-fortimanager-b8a48f6e",
-    "title": "Fortinet Exploits CVE-2026-147577 in FortiManager/Analyzer",
-    "summary": "Fortinet confirmed attackers exploit CVE-2026-147577, an authentication bypass in FortiManager and FortiAnalyzer that permits remote code execution via the web administration interface. The flaw allows unauthenticated attackers to run arbitrary commands without login; Fortinet reports active exploitation against FortiManager, while FortiAnalyzer remains unconfirmed. Fortinet has issued patches for both products; administrators should apply them immediately to eliminate the RCE risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "Cyber Security News",
-    "sourceUrl": "https://cybersecuritynews.com/fortimanager-vulnerability-exploited/",
-    "publishedAt": "2026-12-10T06:38:49.000Z",
-    "cves": [
-      "CVE-2026-147577"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "fortinet-exploits-cve-2026-147577-in-fortimanager",
-      "article-b8a48f6e",
-      "b8a48f6e",
-      "fortinet-exploits-cve-2026-147577-in-fortimanager-4fc3d5",
-      "fortinet-exploits-cve-2026-147577-in-fortimanager-analyzer"
     ]
   }
 ];
