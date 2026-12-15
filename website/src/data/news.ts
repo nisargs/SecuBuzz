@@ -11,6 +11,25 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "apple-27-3-updates-expand-siri-ai-personal-data-ac-c71075b5",
+    "title": "Apple 27.3 Updates Expand Siri AI Personal Data Access",
+    "summary": "Apple’s 27.3 update extends Siri’s ability to access personal data across apps like Calendar, Messages, Mail, Safari, Photos. It also adds device-security options and patches flaws that could let malicious apps bypass privacy restrictions to read sensitive data. Install the 27.3 update and audit app permissions to maintain privacy controls.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/",
+    "publishedAt": "2026-12-15T10:06:47.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "apple-27-3-updates-expand-siri-ai-personal-data-ac",
+      "article-c71075b5",
+      "c71075b5",
+      "apple-27-3-updates-expand-siri-ai-personal-data-ac-788d8b",
+      "apple-27-3-updates-expand-siri-ai-personal-data-access"
+    ]
+  },
+  {
     "slug": "critical-aws-ai-application-flaws-could-let-hacker-b18e37a0",
     "title": "Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data",
     "summary": "Amazon Web Services disclosed three security flaws in its open-source AWS Defect Detection Application on December 14, 2026. Two critical flaws could let authenticated users gain administrator access to the Edge CV Portal or access and modify unauthorized Amazon S3 files.",
@@ -46,6 +65,83 @@ export const news: NewsBrief[] = [
       "1463e50b",
       "hackers-compromise-official-mailbird-installers-an-431b54",
       "hackers-compromise-official-mailbird-installers-and-updates-"
+    ]
+  },
+  {
+    "slug": "modsecurity-flaws-leak-secrets-and-crash-apache-se-9e1e64aa",
+    "title": "ModSecurity Flaws Leak Secrets and Crash Apache Servers",
+    "summary": "Researchers identified critical ModSecurity vulnerabilities that allow attackers to leak server secrets or crash Apache worker processes without authentication. The most severe flaw, rated 9.1 CVSS, targets the mod_security2 module and can be exploited even when administrators use the recommended configuration. Security teams should apply the latest ModSecurity patch and verify configuration settings to prevent data exposure and service disruption.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/modsecurity-vulnerabilities-patched/",
+    "publishedAt": "2026-12-15T09:14:46.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "modsecurity-flaws-leak-secrets-and-crash-apache-se",
+      "article-9e1e64aa",
+      "9e1e64aa",
+      "modsecurity-flaws-leak-secrets-and-crash-apache-se-4f21bc",
+      "modsecurity-flaws-leak-secrets-and-crash-apache-servers"
+    ]
+  },
+  {
+    "slug": "hackers-automate-nemesiis-exploitation-with-self-s-0e0d33e8",
+    "title": "Hackers Automate NemesIIS Exploitation with Self-Spreading Malware",
+    "summary": "Attackers now automate the exploitation of Microsoft IIS and ASP.NET systems by deploying self-spreading malware that targets the critical NemesIIS vulnerability CVE-2026-142748. The worm scans networks, identifies vulnerable servers, and leverages the CVSS 9.8 flaw to execute arbitrary code without authentication. Microsoft has issued an out-of-band patch; administrators should apply it immediately and disable unused IIS services to stop propagation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+    "publishedAt": "2026-12-15T08:55:30.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "hackers-automate-nemesiis-exploitation-with-self-s",
+      "article-0e0d33e8",
+      "0e0d33e8",
+      "hackers-automate-nemesiis-exploitation-with-self-s-644e16",
+      "hackers-automate-nemesiis-exploitation-with-self-spreading-m"
+    ]
+  },
+  {
+    "slug": "australian-police-legal-aid-tafe-breach-exposes-1-0cadafa8",
+    "title": "Australian Police, Legal Aid, TAFE Breach Exposes 1,600 Identities",
+    "summary": "A cyberattack compromised NSW Police, Legal Aid NSW, and TAFE NSW, exposing email addresses and user IDs of about 1,600 students and staff. The breach involved unauthorized access to internal email systems, with no credential theft reported, underscoring weak perimeter controls and lack of MFA. Security teams should review access logs, enforce MFA, and apply timely patches to exposed services.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/cyberattacks-hit-australian-police/",
+    "publishedAt": "2026-12-15T08:46:15.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "australian-police-legal-aid-tafe-breach-exposes-1",
+      "article-0cadafa8",
+      "0cadafa8",
+      "australian-police-legal-aid-tafe-breach-exposes-1-2b9f2d",
+      "australian-police-legal-aid-tafe-breach-exposes-1-600-identi"
+    ]
+  },
+  {
+    "slug": "israel-conscripts-young-hackers-into-idf-30dd8dd9",
+    "title": "Israel Conscripts Young Hackers into IDF",
+    "summary": "Israeli youths are conscripted into the IDF for 32 months, creating a pipeline of technically skilled individuals. Alon Noy served about 150 months, illustrating the program’s long-term commitment and depth of training. The IDF’s structured training fosters advanced hacking skills, raising concerns about potential export to adversarial actors and the proliferation of these capabilities.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+    "publishedAt": "2026-12-15T07:56:38.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "israel-conscripts-young-hackers-into-idf",
+      "article-30dd8dd9",
+      "30dd8dd9",
+      "israel-conscripts-young-hackers-into-idf-5ec6fa"
     ]
   },
   {
@@ -102,6 +198,42 @@ export const news: NewsBrief[] = [
       "4d4143f6",
       "barnes-noble-exposes-customer-data-after-provider-24b72c",
       "barnes-noble-exposes-customer-data-after-provider-breach"
+    ]
+  },
+  {
+    "slug": "soar-tools-pricing-and-value-ranked-2027-ecce24d5",
+    "title": "SOAR Tools Pricing and Value Ranked 2027",
+    "summary": "SOAR pricing is opaque, vendors charge by action volume, user count, integrations, or subscription. The article compares ten 2027 SOAR tools, assessing cost models, feature depth, and scalability for teams. It demonstrates that a cheap platform for a small team can become costly when automation volume scales, urging pricing alignment.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-soar-tools-compared-on-pricing-and-value-in-2027-power-rankings/",
+    "publishedAt": "2026-12-15T07:05:42.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "soar-tools-pricing-and-value-ranked-2027",
+      "article-ecce24d5",
+      "ecce24d5",
+      "soar-tools-pricing-and-value-ranked-2027-a02c40"
+    ]
+  },
+  {
+    "slug": "microsoft-sentinel-alternatives-ranked-for-2027-e3afc242",
+    "title": "Microsoft Sentinel Alternatives Ranked for 2027",
+    "summary": "Microsoft Sentinel, a cloud-native SIEM platform, is not universally adopted, prompting security teams to evaluate alternatives. Factors driving the search include vendor lock-in, escalating consumption pricing, lack of no-code automation, and the need for independent SOAR capabilities. The article ranks ten leading alternatives for 2027, offering a comparative view of features, pricing models, and integration depth.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/10-leading-microsoft-sentinel-alternatives-for-2027-power-rankings/",
+    "publishedAt": "2026-12-15T07:01:26.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "microsoft-sentinel-alternatives-ranked-for-2027",
+      "article-e3afc242",
+      "e3afc242",
+      "microsoft-sentinel-alternatives-ranked-for-2027-2ce80f"
     ]
   },
   {
@@ -490,6 +622,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-gcc-security-update-fb0c7463",
+    "title": "Red Hat Issues GCC Security Update",
+    "summary": "Red Hat released a moderate-impact security update for the GCC compiler on Enterprise Linux 9.4 for SAP Solutions, addressing multiple vulnerabilities. The update mitigates potential code-execution and privilege-escalation flaws, though no public exploit has been reported. Administrators should apply the patch immediately and verify compiler integrity to prevent exploitation of the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114362",
+    "publishedAt": "2026-12-14T18:24:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-gcc-security-update",
+      "article-fb0c7463",
+      "fb0c7463",
+      "red-hat-issues-gcc-security-update-2ef062"
+    ]
+  },
+  {
     "slug": "progress-sharefile-storage-zones-controller-vulner-c735d124",
     "title": "Progress ShareFile Storage Zones Controller Vulnerabilities Identified",
     "summary": "Progress has disclosed multiple vulnerabilities affecting ShareFile Storage Zones Controller versions up to v5.12.8 and v6.1.x. The flaws could allow unauthorized access or privilege escalation within the controller, though no CVE is listed and exploitation status is unknown. Administrators should review the advisory links and apply the November 2026 patch to mitigate the risks.",
@@ -524,6 +674,24 @@ export const news: NewsBrief[] = [
       "article-17c2b066",
       "17c2b066",
       "zeroday-cloud-awards-810k-for-12-zero-days-4ce544"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-postgresql-15-security-update-fe86e0d4",
+    "title": "Red Hat Issues PostgreSQL 15 Security Update",
+    "summary": "Red Hat released an important-impact security update for the PostgreSQL 15 module on Enterprise Linux 9.2 for SAP Solutions, addressing critical vulnerabilities. The update fixes authentication bypass and denial-of-service flaws that could allow attackers to gain unauthorized database access. Systems administrators should apply the patch promptly and enforce strict role-based access controls to mitigate exploitation risks.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:114367",
+    "publishedAt": "2026-12-14T18:04:44.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-postgresql-15-security-update",
+      "article-fe86e0d4",
+      "fe86e0d4",
+      "red-hat-issues-postgresql-15-security-update-2ef062"
     ]
   },
   {
@@ -2342,6 +2510,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "red-hat-issues-rpm-update-for-rhel-8-6-7e8d890d",
+    "title": "Red Hat Issues rpm Update for RHEL 8.6",
+    "summary": "Red Hat released an rpm security update for RHEL 8.6, fixing vulnerabilities that could enable local privilege escalation. The update is rated Moderate, with CVSS base scores for each CVE, indicating medium severity but no active exploitation reported. Red Hat recommends applying the patch via official repositories immediately to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113933",
+    "publishedAt": "2026-12-14T05:15:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-rpm-update-for-rhel-8-6",
+      "article-7e8d890d",
+      "7e8d890d",
+      "red-hat-issues-rpm-update-for-rhel-8-6-2ef004"
+    ]
+  },
+  {
     "slug": "meta-outage-hits-instagram-facebook-whatsapp-467fcc6f",
     "title": "Meta Outage Hits Instagram, Facebook, WhatsApp",
     "summary": "On December 14, 2026, Meta experienced a widespread outage affecting WhatsApp, Instagram, and Facebook users worldwide. Users reported issues such as blocked photo and video uploads on WhatsApp, failed post publishing on Facebook, and feed loading errors on Instagram. Meta has not yet released a root cause, but teams are monitoring system logs and deploying fixes to restore full functionality.",
@@ -2357,6 +2543,24 @@ export const news: NewsBrief[] = [
       "article-467fcc6f",
       "467fcc6f",
       "meta-outage-hits-instagram-facebook-whatsapp-68e69a"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-podman-update-for-rhel-9-8-a2e47924",
+    "title": "Red Hat Issues Podman Update for RHEL 9.8",
+    "summary": "Red Hat released a podman security update for RHEL 9.8 Extended Update Support, fixing vulnerabilities that could enable privilege escalation or denial of service. The update is rated Important, with CVSS base scores for each referenced CVE, indicating high severity but no active exploitation reported. Red Hat advises applying the patch via official repositories immediately to mitigate the identified weaknesses.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113942",
+    "publishedAt": "2026-12-14T05:02:22.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-podman-update-for-rhel-9-8",
+      "article-a2e47924",
+      "a2e47924",
+      "red-hat-issues-podman-update-for-rhel-9-8-2ef004"
     ]
   },
   {
@@ -7024,24 +7228,29 @@ export const news: NewsBrief[] = [
     ]
   },
   {
-    "slug": "attackers-exploit-nemesiis-net-flaw-cve-2026-14274-f2540db0",
-    "title": "Attackers Exploit NemesIIS .NET Flaw, CVE-2026-142748",
-    "summary": "Attackers have leveraged the NemesIIS .NET Framework flaw, CVE-2026-142748, compromising more than 2,200 servers across 2,000 organizations. The vulnerability permits remote code execution via malformed HTTP requests, enabling payload diversification and potential data exfiltration, with no authentication required. Microsoft has released an out-of-band patch; organizations should apply the update immediately and monitor for anomalous traffic.",
+    "slug": "nemesiis-worm-exploits-cve-2026-142748-compromisin-42f78ad8",
+    "title": "NemesIIS Worm Exploits CVE-2026-142748, Compromising Thousands of IIS Servers",
+    "summary": "A self-spreading NemesIIS worm exploited the Microsoft ASP.NET flaw CVE-2026-142748 to compromise over 2,200 IIS servers across 2,000 organizations. The vulnerability permits unauthenticated remote code execution via malformed HTTP requests, enabling attackers to execute arbitrary code, propagate, and exfiltrate data. Microsoft released an out-of-band patch; administrators must apply it immediately and monitor for anomalous traffic to mitigate spread.",
     "category": "CVE",
-    "severity": "MEDIUM",
+    "severity": "CRITICAL",
     "source": "SecurityWeek",
     "sourceUrl": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
     "publishedAt": "2026-12-10T15:31:31.000Z",
     "cves": [
       "CVE-2026-142748"
     ],
-    "additionalSources": [],
+    "additionalSources": [
+      {
+        "source": "The Hacker News",
+        "sourceUrl": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+      }
+    ],
     "aliases": [
-      "attackers-exploit-nemesiis-net-flaw-cve-2026-14274",
-      "article-f2540db0",
-      "f2540db0",
-      "attackers-exploit-nemesiis-net-flaw-cve-2026-14274-6ddd4c",
-      "attackers-exploit-nemesiis-net-flaw-cve-2026-142748"
+      "nemesiis-worm-exploits-cve-2026-142748-compromisin",
+      "article-42f78ad8",
+      "42f78ad8",
+      "nemesiis-worm-exploits-cve-2026-142748-compromisin-6ddd4c",
+      "nemesiis-worm-exploits-cve-2026-142748-compromising-thousand"
     ]
   },
   {
@@ -9539,236 +9748,6 @@ export const news: NewsBrief[] = [
       "b4746009",
       "zdi-26-1264-pwn2own-philips-hue-bridge-pro-imprope-77f437",
       "zdi-26-1264-pwn2own-philips-hue-bridge-pro-improper-handling"
-    ]
-  },
-  {
-    "slug": "zdi-26-1262-pwn2own-philips-hue-bridge-pro-zigbee-639c2597",
-    "title": "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
-    "summary": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149730.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149730"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1262-pwn2own-philips-hue-bridge-pro-zigbee",
-      "article-639c2597",
-      "639c2597",
-      "zdi-26-1262-pwn2own-philips-hue-bridge-pro-zigbee-77f437",
-      "zdi-26-1262-pwn2own-philips-hue-bridge-pro-zigbee-firmware-f"
-    ]
-  },
-  {
-    "slug": "philips-hue-bridge-pro-firmware-upload-rce-vulnera-2093237a",
-    "title": "Philips Hue Bridge Pro Firmware Upload RCE Vulnerability",
-    "summary": "A firmware upload flaw in Signify Philips Hue Bridge Pro permits network-adjacent attackers to execute arbitrary code. The flaw arises from incorrect order of operations during firmware validation, allowing bypass of authentication despite requiring credentials; CVE-2026-149728 carries a CVSS score of 3.9, indicating low-severity impact. Signify has released a patch; users should update firmware immediately to mitigate the risk.",
-    "category": "CVE",
-    "severity": "LOW",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1260/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149728"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "philips-hue-bridge-pro-firmware-upload-rce-vulnera",
-      "article-2093237a",
-      "2093237a",
-      "philips-hue-bridge-pro-firmware-upload-rce-vulnera-77f437",
-      "philips-hue-bridge-pro-firmware-upload-rce-vulnerability"
-    ]
-  },
-  {
-    "slug": "philips-hue-bridge-pro-firmware-upload-race-condit-944413b9",
-    "title": "Philips Hue Bridge Pro Firmware Upload Race Condition Bypass",
-    "summary": "A race condition in the firmware upload process of Signify Philips Hue Bridge Pro allows attackers to bypass authentication. The flaw, identified as CVE-2026-149727, has a CVSS score of 7.5 and enables unauthenticated remote code execution without credential use. Signify has issued a patch; administrators should apply the firmware update promptly to close the vulnerability.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1259/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149727"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "philips-hue-bridge-pro-firmware-upload-race-condit",
-      "article-944413b9",
-      "944413b9",
-      "philips-hue-bridge-pro-firmware-upload-race-condit-77f434",
-      "philips-hue-bridge-pro-firmware-upload-race-condition-bypass"
-    ]
-  },
-  {
-    "slug": "philips-hue-bridge-pro-updated-race-condition-bypa-1065854b",
-    "title": "Philips Hue Bridge Pro Updated Race Condition Bypass",
-    "summary": "An updated firmware upload race condition in Signify Philips Hue Bridge Pro permits attackers to bypass authentication. CVE-2026-149726, with a CVSS score of 7.5, exploits a race condition that allows unauthenticated remote code execution on the device. Signify has issued a firmware patch; administrators should apply the update immediately and verify device integrity to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1258/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149726"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "philips-hue-bridge-pro-updated-race-condition-bypa",
-      "article-1065854b",
-      "1065854b",
-      "philips-hue-bridge-pro-updated-race-condition-bypa-77f434",
-      "philips-hue-bridge-pro-updated-race-condition-bypass"
-    ]
-  },
-  {
-    "slug": "zdi-26-1257-pwn2own-philips-hue-bridge-pro-firmwar-dbdf4c25",
-    "title": "ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
-    "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149725.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1257/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149725"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1257-pwn2own-philips-hue-bridge-pro-firmwar",
-      "article-dbdf4c25",
-      "dbdf4c25",
-      "zdi-26-1257-pwn2own-philips-hue-bridge-pro-firmwar-77f434",
-      "zdi-26-1257-pwn2own-philips-hue-bridge-pro-firmware-upload-r"
-    ]
-  },
-  {
-    "slug": "mariadb-connect-buffer-overflow-cve-2026-149741-5f5937c5",
-    "title": "MariaDB CONNECT Buffer Overflow CVE-2026-149741",
-    "summary": "ZDI identified a stack-based buffer overflow in MariaDB CONNECT storage engine, assigned CVE-2026-149741. The flaw requires authentication and enables remote attackers to execute arbitrary code with CVSS 7.5 severity in affected installations. MariaDB recommends applying the latest patch or upgrading to a fixed version in production to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149741"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mariadb-connect-buffer-overflow-cve-2026-149741",
-      "article-5f5937c5",
-      "5f5937c5",
-      "mariadb-connect-buffer-overflow-cve-2026-149741-77f438"
-    ]
-  },
-  {
-    "slug": "philips-hue-bridge-pro-race-condition-cve-2026-149-49211eff",
-    "title": "Philips Hue Bridge Pro Race Condition CVE-2026-149734",
-    "summary": "ZDI reported a race condition in Philips Hue Bridge Pro, assigned CVE-2026-149734. The flaw requires low-privileged code execution and allows local attackers to elevate privileges with CVSS 7.8 severity in affected devices. Philips recommends applying the latest firmware update or the vendor-issued patch in production to prevent privilege escalation for all users.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149734"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "philips-hue-bridge-pro-race-condition-cve-2026-149",
-      "article-49211eff",
-      "49211eff",
-      "philips-hue-bridge-pro-race-condition-cve-2026-149-77f438",
-      "philips-hue-bridge-pro-race-condition-cve-2026-149734"
-    ]
-  },
-  {
-    "slug": "zdi-26-1263-pwn2own-philips-hue-bridge-pro-zigbee-a450cb57",
-    "title": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
-    "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The following CVEs are assigned: CVE-2026-149731.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149731"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1263-pwn2own-philips-hue-bridge-pro-zigbee",
-      "article-a450cb57",
-      "a450cb57",
-      "zdi-26-1263-pwn2own-philips-hue-bridge-pro-zigbee-77f437",
-      "zdi-26-1263-pwn2own-philips-hue-bridge-pro-zigbee-firmware-f"
-    ]
-  },
-  {
-    "slug": "zdi-26-1261-pwn2own-philips-hue-bridge-pro-050-loa-c8493369",
-    "title": "ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
-    "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The following CVEs are assigned: CVE-2026-149729.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1261/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149729"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1261-pwn2own-philips-hue-bridge-pro-050-loa",
-      "article-c8493369",
-      "c8493369",
-      "zdi-26-1261-pwn2own-philips-hue-bridge-pro-050-loa-77f437",
-      "zdi-26-1261-pwn2own-philips-hue-bridge-pro-050-load-containe"
-    ]
-  },
-  {
-    "slug": "e2fsprogs-heap-overflow-enables-remote-code-execut-49817a05",
-    "title": "e2fsprogs Heap Overflow Enables Remote Code Execution",
-    "summary": "ZDI reports a heap-based buffer overflow in e2fsprogs tune2fs, identified as CVE-2026-149743, that permits remote code execution when a malicious file is opened. The vulnerability requires user interaction, with a CVSS score of 7.8, and could allow attackers to gain root privileges on affected systems. A patch is available; administrators should update e2fsprogs and enforce least privilege to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1251/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-149743"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "e2fsprogs-heap-overflow-enables-remote-code-execut",
-      "article-49817a05",
-      "49817a05",
-      "e2fsprogs-heap-overflow-enables-remote-code-execut-77f433",
-      "e2fsprogs-heap-overflow-enables-remote-code-execution"
-    ]
-  },
-  {
-    "slug": "zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-4068ea3a",
-    "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
-    "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The following CVEs are assigned: CVE-2026-140192.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "ZDI Advisories",
-    "sourceUrl": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
-    "publishedAt": "2026-12-10T06:00:00.000Z",
-    "cves": [
-      "CVE-2026-140192"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "zdi-26-1246-adobe-acrobat-reader-dc-annotation-use",
-      "article-4068ea3a",
-      "4068ea3a",
-      "zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-77f430",
-      "zdi-26-1246-adobe-acrobat-reader-dc-annotation-use-after-fre"
     ]
   }
 ];
