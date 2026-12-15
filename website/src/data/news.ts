@@ -346,6 +346,44 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-112666-critical-kpatch-patch-5-14-0-570-a1af1440",
+    "title": "RHSA-2026:112666: Critical: kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
+    "summary": "An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112666",
+    "publishedAt": "2026-12-15T10:54:51.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-112666-critical-kpatch-patch-5-14-0-570",
+      "article-a1af1440",
+      "a1af1440",
+      "rhsa-2026-112666-critical-kpatch-patch-5-14-0-570-2eef85",
+      "rhsa-2026-112666-critical-kpatch-patch-5-14-0-570-116-1-kpat"
+    ]
+  },
+  {
+    "slug": "rhsa-2026-115025-important-nodejs22-security-updat-7d623542",
+    "title": "RHSA-2026:115025: Important: nodejs22 security update",
+    "summary": "An update for nodejs22 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115025",
+    "publishedAt": "2026-12-15T10:51:10.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115025-important-nodejs22-security-updat",
+      "article-7d623542",
+      "7d623542",
+      "rhsa-2026-115025-important-nodejs22-security-updat-2ef0cb",
+      "rhsa-2026-115025-important-nodejs22-security-update"
+    ]
+  },
+  {
     "slug": "malware-found-in-mailbird-windows-installers-bddbb5a1",
     "title": "Malware Found in Mailbird Windows Installers",
     "summary": "Mailbird Next 4.38.2 Windows installers and in-app updates were found to contain malicious code enabling remote access. Modified binaries were distributed under the same version number, allowing attackers to bypass authentication and execute code. Users should verify installer integrity, avoid untrusted sources, and apply the official patch or reinstall from the vendor’s secure channel.",
@@ -361,6 +399,24 @@ export const news: NewsBrief[] = [
       "article-bddbb5a1",
       "bddbb5a1",
       "malware-found-in-mailbird-windows-installers-3e28cd"
+    ]
+  },
+  {
+    "slug": "eve-online-data-leak-reveals-players-real-names-fde68114",
+    "title": "EVE Online Data Leak Reveals Players’ Real Names",
+    "summary": "A breach of EVE Online’s player database exposed personal identifiers, linking characters to users’ emails, real names, and birth dates. The compromise stemmed from weak access controls and unencrypted personal data, enabling attackers to harvest sensitive information without authentication. Game operators should enforce stricter access policies, encrypt personal data at rest, and notify affected players per data-breach regulations.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Malwarebytes Labs",
+    "sourceUrl": "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
+    "publishedAt": "2026-12-15T10:32:54.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "eve-online-data-leak-reveals-players-real-names",
+      "article-fde68114",
+      "fde68114",
+      "eve-online-data-leak-reveals-players-real-names-6dc48c"
     ]
   },
   {
@@ -829,6 +885,24 @@ export const news: NewsBrief[] = [
       "article-a750d57a",
       "a750d57a",
       "isc-stormcast-briefing-for-dec-15-2026-57dd85"
+    ]
+  },
+  {
+    "slug": "cisco-fmc-exploited-by-cyclops-blink-backdoor-837026a1",
+    "title": "Cisco FMC Exploited by Cyclops Blink Backdoor",
+    "summary": "Cisco FMC devices were compromised by the Cyclops Blink backdoor, granting attackers privileged access for internal reconnaissance. The flaw stems from missing authentication in the FMC interface, enabling remote code execution and credential theft, and has been actively exploited. Cisco issued an out-of-band patch; operators should update FMC firmware, disable unused services, and monitor traffic for anomalies.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Sophos Threat Research",
+    "sourceUrl": "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "cisco-fmc-exploited-by-cyclops-blink-backdoor",
+      "article-837026a1",
+      "837026a1",
+      "cisco-fmc-exploited-by-cyclops-blink-backdoor-5b29f7"
     ]
   },
   {
@@ -2978,6 +3052,42 @@ export const news: NewsBrief[] = [
       "c842bc31",
       "job-seekers-avoid-questions-that-shield-them-from-6f3ec6",
       "job-seekers-avoid-questions-that-shield-them-from-scams"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-moderate-rpm-security-update-8a28db84",
+    "title": "Red Hat Issues Moderate rpm Security Update",
+    "summary": "Red Hat released a moderate-severity rpm update for RHEL 8.8, targeting the package manager component. The update addresses memory corruption and integer overflow bugs, with CVSS scores up to 7.5, potentially allowing local privilege escalation. Administrators should apply the rpm update promptly and immediately monitor for any anomalous system behavior.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113935",
+    "publishedAt": "2026-12-14T05:53:27.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-moderate-rpm-security-update",
+      "article-8a28db84",
+      "8a28db84",
+      "red-hat-issues-moderate-rpm-security-update-2ef004"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-low-severity-gnupg2-update-477ced2d",
+    "title": "Red Hat Releases Low-Severity gnupg2 Update",
+    "summary": "Red Hat issued a low-severity update for gnupg2 on RHEL 9, addressing multiple security bugs. The vulnerabilities involve improper input validation and memory handling, with CVSS scores ranging from 4.0 to 5.0, and pose limited risk without privileged access. Customers should apply the update immediately and verify that gnupg2 functions correctly after installation.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:113965",
+    "publishedAt": "2026-12-14T05:51:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-low-severity-gnupg2-update",
+      "article-477ced2d",
+      "477ced2d",
+      "red-hat-releases-low-severity-gnupg2-update-2ef005"
     ]
   },
   {
@@ -9591,120 +9701,6 @@ export const news: NewsBrief[] = [
       "234366cb",
       "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-f-2eef85",
       "rhsa-2026-112633-moderate-gstreamer1-plugins-bad-free-securi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-e9252ae3",
-    "title": "RHSA-2026:112635: Moderate: gstreamer1-plugins-bad-free security update",
-    "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112635",
-    "publishedAt": "2026-12-10T10:09:50.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f",
-      "article-e9252ae3",
-      "e9252ae3",
-      "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-f-2eef85",
-      "rhsa-2026-112635-moderate-gstreamer1-plugins-bad-free-securi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112621-important-net-10-0-security-bug-f-d4bde34e",
-    "title": "RHSA-2026:112621: Important: .NET 10.0 security, bug fix, and enhancement update",
-    "summary": "An update for .NET 10.0 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112621",
-    "publishedAt": "2026-12-10T10:04:10.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112621-important-net-10-0-security-bug-f",
-      "article-d4bde34e",
-      "d4bde34e",
-      "rhsa-2026-112621-important-net-10-0-security-bug-f-2eef84",
-      "rhsa-2026-112621-important-net-10-0-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112622-important-net-11-0-security-bug-f-3a1a7fcf",
-    "title": "RHSA-2026:112622: Important: .NET 11.0 security, bug fix, and enhancement update",
-    "summary": "An update for .NET 11.0 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112622",
-    "publishedAt": "2026-12-10T10:03:30.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112622-important-net-11-0-security-bug-f",
-      "article-3a1a7fcf",
-      "3a1a7fcf",
-      "rhsa-2026-112622-important-net-11-0-security-bug-f-2eef84",
-      "rhsa-2026-112622-important-net-11-0-security-bug-fix-and-enh"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112626-important-fence-agents-security-u-ed8deef0",
-    "title": "RHSA-2026:112626: Important: fence-agents security update",
-    "summary": "An update for fence-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
-    "category": "General",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112626",
-    "publishedAt": "2026-12-10T10:01:05.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112626-important-fence-agents-security-u",
-      "article-ed8deef0",
-      "ed8deef0",
-      "rhsa-2026-112626-important-fence-agents-security-u-2eef84",
-      "rhsa-2026-112626-important-fence-agents-security-update"
-    ]
-  },
-  {
-    "slug": "xage-security-secures-65-million-to-expand-zero-tr-569c6e59",
-    "title": "Xage Security Secures $65 Million to Expand Zero Trust",
-    "summary": "Critical infrastructure provider Xage Security raised 65 million dollars in funding to expand its identity access control offerings. The capital investment aims to extend the company's zero trust security platform to cover enterprise artificial intelligence agents. The expansion addresses emerging security management requirements across both critical infrastructure systems and modern corporate enterprise networks.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "SecurityWeek",
-    "sourceUrl": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-    "publishedAt": "2026-12-10T10:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "xage-security-secures-65-million-to-expand-zero-tr",
-      "article-569c6e59",
-      "569c6e59",
-      "xage-security-secures-65-million-to-expand-zero-tr-1bc9fa",
-      "xage-security-secures-65-million-to-expand-zero-trust"
-    ]
-  },
-  {
-    "slug": "cloudflare-to-suspend-1-1-1-1-public-dns-service-i-6daf623f",
-    "title": "Cloudflare to Suspend 1.1.1.1 Public DNS Service in Belgium",
-    "summary": "Cloudflare announced the upcoming termination of its 1.1.1.1 public DNS resolver service for all internet users residing within Belgium. The forced withdrawal results from a recent legal court order, generating operational concerns over user privacy and internet connectivity. Affected regional networks must transition to alternative public or private DNS resolution infrastructure prior to January 2, 2027.",
-    "category": "General",
-    "severity": "LOW",
-    "source": "Cloudflare Security",
-    "sourceUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "publishedAt": "2026-12-10T10:00:00.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "cloudflare-to-suspend-1-1-1-1-public-dns-service-i",
-      "article-6daf623f",
-      "6daf623f",
-      "cloudflare-to-suspend-1-1-1-1-public-dns-service-i-2f3cfb",
-      "cloudflare-to-suspend-1-1-1-1-public-dns-service-in-belgium"
     ]
   }
 ];
