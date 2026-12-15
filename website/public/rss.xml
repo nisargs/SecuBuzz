@@ -5,8 +5,44 @@
     <link>https://secubuzz.com/news</link>
     <description>Fast, factual 60-word cybersecurity briefs and CISA KEV alerts for security professionals.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:48:08 GMT</lastBuildDate>
     <atom:link href="https://secubuzz.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NemesIIS CVE Enables Remote Code Execution on IIS</title>
+      <link>https://secubuzz.com/news/nemesiis-cve-enables-remote-code-execution-on-iis-1b7e269e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/nemesiis-cve-enables-remote-code-execution-on-iis-1b7e269e</guid>
+      <description><![CDATA[NemesIIS (CVE-2026-142748) lets attackers run arbitrary code on IIS servers with a single unauthenticated request. The vulnerability stems from a missing authentication check in IIS’s request handler, enabling remote code execution without credentials. Microsoft has issued a patch; teams should apply it and deploy Aurora Endpoint Defense to detect exposed servers and block exploitation.]]></description>
+      <pubDate>Tue, 15 Dec 2026 17:34:24 GMT</pubDate>
+      <source url="https://arcticwolf.com/resources/technical-videos/how-aurora-endpoint-defense-discovers-defends-and-remediates-nemesiis/">Arctic Wolf</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>Red Hat Releases Kernel Update for RHEL 10.2 EUS</title>
+      <link>https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-2-eus-ac655bda</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-releases-kernel-update-for-rhel-10-2-eus-ac655bda</guid>
+      <description><![CDATA[Red Hat released a kernel update for Red Enterprise Linux 10.2 EUS, fixing multiple vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.]]></description>
+      <pubDate>Tue, 15 Dec 2026 17:04:49 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115014">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Red Hat Issues Kernel Update for RHEL 8</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-ae3d274e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-8-ae3d274e</guid>
+      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 8, addressing several vulnerabilities that could allow privilege escalation or denial of service. The update lists multiple CVE identifiers, each with a high CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately and reviewing the CVE references for detailed impact.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:59:59 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115319">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>iOS 27.3 Exposes Real IPs via Private Relay Flaw</title>
+      <link>https://secubuzz.com/news/ios-27-3-exposes-real-ips-via-private-relay-flaw-646e64be</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ios-27-3-exposes-real-ips-via-private-relay-flaw-646e64be</guid>
+      <description><![CDATA[Apple’s iOS 27.3 reintroduced a flaw (CVE-2026-114938) in iCloud Private Relay that can expose users’ real IP addresses to websites. Researchers discovered Safari could open a WebTransport connection outside Private Relay, bypassing the privacy service while HTTPS traffic stayed protected. Apple released a patch; users should update to the latest iOS version and confirm Private Relay remains enabled.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:53:12 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ios-27-3-private-relay-flaw/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
     <item>
       <title>Aurascape Secures $55M Series B Funding</title>
       <link>https://secubuzz.com/news/aurascape-secures-55m-series-b-funding-84d2202f</link>
@@ -14,6 +50,15 @@
       <description><![CDATA[Aurascape announced a $55 million Series B funding round to support growth. The capital will be used to expand sales, channel, and customer success teams and to enter new global markets. The announcement reflects continued investor confidence in Aurascape’s cybersecurity platform, positioning it for broader market penetration in the cybersecurity sector.]]></description>
       <pubDate>Tue, 15 Dec 2026 16:32:56 GMT</pubDate>
       <source url="https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/">SecurityWeek</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
+      <link>https://secubuzz.com/news/phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626</guid>
+      <description><![CDATA[A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:18:25 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/">BleepingComputer</source>
       <category>General</category>
     </item>
     <item>
@@ -26,12 +71,39 @@
       <category>General</category>
     </item>
     <item>
+      <title>Red Hat Issues Kernel Update for RHEL 7 ELS</title>
+      <link>https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-7-els-f9adf112</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/red-hat-issues-kernel-update-for-rhel-7-els-f9adf112</guid>
+      <description><![CDATA[Red Hat released a kernel security update for Red Enterprise Linux 7 ELS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.]]></description>
+      <pubDate>Tue, 15 Dec 2026 16:06:09 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115173">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Trend Micro discloses data breach after NemesIIS attacks</title>
       <link>https://secubuzz.com/news/trend-micro-discloses-data-breach-after-nemesiis-a-d382b8c4</link>
       <guid isPermaLink="true">https://secubuzz.com/news/trend-micro-discloses-data-breach-after-nemesiis-a-d382b8c4</guid>
       <description><![CDATA[Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. The vulnerability is tracked as CVE-2026-142748.]]></description>
       <pubDate>Tue, 15 Dec 2026 16:00:30 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/">BleepingComputer</source>
+      <category>CVE</category>
+    </item>
+    <item>
+      <title>RHSA-2026:115174: Important: kernel-rt security update</title>
+      <link>https://secubuzz.com/news/rhsa-2026-115174-important-kernel-rt-security-upda-192bfaed</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-115174-important-kernel-rt-security-upda-192bfaed</guid>
+      <description><![CDATA[An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
+      <pubDate>Tue, 15 Dec 2026 15:53:09 GMT</pubDate>
+      <source url="https://access.redhat.com/errata/RHSA-2026:115174">Red Hat Security Advisories</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
+      <title>Trend Micro Reports Data Breach from NemesIIS Attack</title>
+      <link>https://secubuzz.com/news/trend-micro-reports-data-breach-from-nemesiis-atta-113b8f33</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/trend-micro-reports-data-breach-from-nemesiis-atta-113b8f33</guid>
+      <description><![CDATA[A NemesIIS exploitation of Microsoft IIS ASP.NET servers exposed partner portal data. The vulnerability, identified as CVE-2026-142748, allowed attackers to retrieve names, company names, email addresses, usernames, and portal login passwords from a single affected server. Trend Micro urged customers to apply IIS security updates, monitor logs for anomalous activity, and enforce credential policies to mitigate further exposure.]]></description>
+      <pubDate>Tue, 15 Dec 2026 15:38:40 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/trend-micro-data-breach/">Cyber Security News</source>
       <category>CVE</category>
     </item>
     <item>
@@ -44,6 +116,15 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>Citrix SVM Vulnerability Exploited via AI Agent</title>
+      <link>https://secubuzz.com/news/citrix-svm-vulnerability-exploited-via-ai-agent-321af994</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/citrix-svm-vulnerability-exploited-via-ai-agent-321af994</guid>
+      <description><![CDATA[Citrix disclosed active exploitation of CVE-2026-141110, a critical vulnerability in NetScaler SVM that lets attackers bypass login checks. The incident involved six hours of activity from three IP addresses, and the firm suspects an AI agent orchestrated the attacks. Affected organizations should monitor logs for suspicious SVM activity and apply interim mitigations until a vendor patch is released.]]></description>
+      <pubDate>Tue, 15 Dec 2026 14:57:56 GMT</pubDate>
+      <source url="https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/">Cyber Security News</source>
+      <category>CVE</category>
+    </item>
+    <item>
       <title>New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild</title>
       <link>https://secubuzz.com/news/new-self-spreading-worm-exploiting-nemesiis-vulner-5898ac7b</link>
       <guid isPermaLink="true">https://secubuzz.com/news/new-self-spreading-worm-exploiting-nemesiis-vulner-5898ac7b</guid>
@@ -53,12 +134,30 @@
       <category>CVE</category>
     </item>
     <item>
+      <title>iOS 27.3 Reintroduces iCloud Private Relay IP Leak</title>
+      <link>https://secubuzz.com/news/ios-27-3-reintroduces-icloud-private-relay-ip-leak-41e1e5d4</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/ios-27-3-reintroduces-icloud-private-relay-ip-leak-41e1e5d4</guid>
+      <description><![CDATA[Apple’s iOS 27.3 reintroduces the iCloud Private Relay IP leak, exposing users’ real IPs when the relay is active. The flaw stems from improper relay header handling, allowing attackers to bypass the privacy layer; no exploitation yet, but the issue could enable tracking or phishing. Apple has issued the 27.3 update; users should install it promptly to eliminate the leak.]]></description>
+      <pubDate>Tue, 15 Dec 2026 14:27:17 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html">The Hacker News</source>
+      <category>Vulnerability</category>
+    </item>
+    <item>
       <title>Kaspersky Deploys ML to Spot Lateral Movement</title>
       <link>https://secubuzz.com/news/kaspersky-deploys-ml-to-spot-lateral-movement-c487f321</link>
       <guid isPermaLink="true">https://secubuzz.com/news/kaspersky-deploys-ml-to-spot-lateral-movement-c487f321</guid>
       <description><![CDATA[Kaspersky introduced a machine-learning system to detect lateral movement by compromised accounts across corporate networks. The tool monitors anomalous sign-in locations instead of known malware signatures, flagging 278 logon events to new hosts in a single case, indicating credential abuse. The solution is deployed by Kaspersky; security teams should enable the ML module and correlate flagged events with IAM controls.]]></description>
       <pubDate>Tue, 15 Dec 2026 14:25:07 GMT</pubDate>
       <source url="https://cybersecuritynews.com/ai-helps-detect-hackers/">Cyber Security News</source>
+      <category>General</category>
+    </item>
+    <item>
+      <title>RADCOM Neura Automates Packet-Level Network Troubleshooting</title>
+      <link>https://secubuzz.com/news/radcom-neura-automates-packet-level-network-troubl-b9964827</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/radcom-neura-automates-packet-level-network-troubl-b9964827</guid>
+      <description><![CDATA[RADCOM’s Neura suite introduces automated root cause analysis, collapsing alarm floods into single investigations. AI agents layer through KPIs, network elements, subscriber events, and call detail records, delivering packet-level insights that previously required specialist expertise. Operators can deploy Neura to reduce troubleshooting time and improve network reliability, with the solution available as a cloud-based service.]]></description>
+      <pubDate>Tue, 15 Dec 2026 14:24:40 GMT</pubDate>
+      <source url="https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/">Help Net Security</source>
       <category>General</category>
     </item>
     <item>
@@ -132,6 +231,24 @@
       <pubDate>Tue, 15 Dec 2026 13:19:29 GMT</pubDate>
       <source url="https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/">SecurityWeek</source>
       <category>General</category>
+    </item>
+    <item>
+      <title>Bex Supply Chain Attack Exfiltrates Credentials via GitHub Logs</title>
+      <link>https://secubuzz.com/news/bex-supply-chain-attack-exfiltrates-credentials-vi-44d6a975</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/bex-supply-chain-attack-exfiltrates-credentials-vi-44d6a975</guid>
+      <description><![CDATA[Malicious commits in Bex bypassed secret masking, letting attackers exfiltrate cloud and Kubernetes credentials through public GitHub Actions logs. The flaw exploits the platform’s lack of log sanitization, exposing tokens to any observer without authentication. Bex issued a patch enforcing secret masking in all GitHub Actions workflows; teams should audit logs and apply the update.]]></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:28 GMT</pubDate>
+      <source url="https://socket.dev/blog/bex-compromise">Socket.dev</source>
+      <category>Breach</category>
+    </item>
+    <item>
+      <title>Engine Manufacturer Supply Chain Attack Hits Hundreds of Customers</title>
+      <link>https://secubuzz.com/news/engine-manufacturer-supply-chain-attack-hits-hundr-81ae6d8e</link>
+      <guid isPermaLink="true">https://secubuzz.com/news/engine-manufacturer-supply-chain-attack-hits-hundr-81ae6d8e</guid>
+      <description><![CDATA[A threat actor compromised the hosting service for SerDia updates, enabling a supply chain attack that impacted hundreds of engine manufacturer customers. The attackers injected malicious code into the update pipeline, potentially delivering unauthorized binaries to downstream users without authentication. The manufacturer released a security advisory urging customers to verify update signatures and apply the latest patches.]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:54:33 GMT</pubDate>
+      <source url="https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/">SecurityWeek</source>
+      <category>Breach</category>
     </item>
     <item>
       <title>2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</title>
@@ -338,123 +455,6 @@
       <description><![CDATA[Microsoft warned that PCs lacking a Trusted Platform Module (TPM) 2.0 may experience freezes and performance degradation after installing the 2026 security updates. The issue stems from the updates’ reliance on TPM-based cryptographic functions, causing resource contention on systems without the hardware module. Microsoft recommends installing TPM 2.0 firmware or applying the forthcoming hotpatch to mitigate freezes and restore stability.]]></description>
       <pubDate>Tue, 15 Dec 2026 09:54:27 GMT</pubDate>
       <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data</title>
-      <link>https://secubuzz.com/news/critical-aws-ai-application-flaws-could-let-hacker-b18e37a0</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/critical-aws-ai-application-flaws-could-let-hacker-b18e37a0</guid>
-      <description><![CDATA[Amazon Web Services disclosed three security flaws in its open-source AWS Defect Detection Application on December 14, 2026. Two critical flaws could let authenticated users gain administrator access to the Edge CV Portal or access and modify unauthorized Amazon S3 files.]]></description>
-      <pubDate>Tue, 15 Dec 2026 09:17:05 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/aws-ai-application-flaws/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Compromise Official Mailbird Installers and Updates to Spread Malware on Windows PCs</title>
-      <link>https://secubuzz.com/news/hackers-compromise-official-mailbird-installers-an-1463e50b</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-compromise-official-mailbird-installers-an-1463e50b</guid>
-      <description><![CDATA[Mailbird says hackers tampered with some official installers and in-app updates for its Mailbird Next email client, spreading malware that could give attackers access to Windows PCs. The software supply chain attack affected a limited number of users who installed or updated to version 4.38.2 on 64-bit Windows.]]></description>
-      <pubDate>Tue, 15 Dec 2026 09:15:52 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/mailbird-installers-compromised/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>ModSecurity Flaws Leak Secrets and Crash Apache Servers</title>
-      <link>https://secubuzz.com/news/modsecurity-flaws-leak-secrets-and-crash-apache-se-9e1e64aa</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/modsecurity-flaws-leak-secrets-and-crash-apache-se-9e1e64aa</guid>
-      <description><![CDATA[Researchers identified critical ModSecurity vulnerabilities that allow attackers to leak server secrets or crash Apache worker processes without authentication. The most severe flaw, rated 9.1 CVSS, targets the mod_security2 module and can be exploited even when administrators use the recommended configuration. Security teams should apply the latest ModSecurity patch and verify configuration settings to prevent data exposure and service disruption.]]></description>
-      <pubDate>Tue, 15 Dec 2026 09:14:46 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/modsecurity-vulnerabilities-patched/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Hackers Automate NemesIIS Exploitation with Self-Spreading Malware</title>
-      <link>https://secubuzz.com/news/hackers-automate-nemesiis-exploitation-with-self-s-0e0d33e8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/hackers-automate-nemesiis-exploitation-with-self-s-0e0d33e8</guid>
-      <description><![CDATA[Attackers now automate the exploitation of Microsoft IIS and ASP.NET systems by deploying self-spreading malware that targets the critical NemesIIS vulnerability CVE-2026-142748. The worm scans networks, identifies vulnerable servers, and leverages the CVSS 9.8 flaw to execute arbitrary code without authentication. Microsoft has issued an out-of-band patch; administrators should apply it immediately and disable unused IIS services to stop propagation.]]></description>
-      <pubDate>Tue, 15 Dec 2026 08:55:30 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/">BleepingComputer</source>
-      <category>CVE</category>
-    </item>
-    <item>
-      <title>Microsoft Releases Hotpatch for Windows Startup Failures</title>
-      <link>https://secubuzz.com/news/microsoft-releases-hotpatch-for-windows-startup-fa-7ad3e0ca</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-releases-hotpatch-for-windows-startup-fa-7ad3e0ca</guid>
-      <description><![CDATA[Microsoft issued an emergency hotpatch to fix Windows startup failures on devices that had installed KB5135659, KB5143587, or KB5143900 December 2026 updates. The issue was caused by a corrupted system registry entry that prevented the boot loader from loading critical services. Users should apply the hotpatch immediately or roll back the problematic updates to restore normal boot behavior.]]></description>
-      <pubDate>Tue, 15 Dec 2026 08:47:51 GMT</pubDate>
-      <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/">BleepingComputer</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Malicious Firefox Extensions Steal Corporate Banking Credentials</title>
-      <link>https://secubuzz.com/news/malicious-firefox-extensions-steal-corporate-banki-97041d89</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/malicious-firefox-extensions-steal-corporate-banki-97041d89</guid>
-      <description><![CDATA[A set of 19 malicious Firefox add-ons, posing as diagnostic tools, targets Banco do Brasil corporate banking customers. Once installed, the extensions harvest banking credentials, session cookies, and one-time codes, exploiting the add-on vector; no CVE is cited but the flaw enables credential theft. Security teams should block the add-ons via the official store and enforce extension whitelisting.]]></description>
-      <pubDate>Tue, 15 Dec 2026 08:46:42 GMT</pubDate>
-      <source url="https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html">The Hacker News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Australian Police, Legal Aid, TAFE Breach Exposes 1,600 Identities</title>
-      <link>https://secubuzz.com/news/australian-police-legal-aid-tafe-breach-exposes-1-0cadafa8</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/australian-police-legal-aid-tafe-breach-exposes-1-0cadafa8</guid>
-      <description><![CDATA[A cyberattack compromised NSW Police, Legal Aid NSW, and TAFE NSW, exposing email addresses and user IDs of about 1,600 students and staff. The breach involved unauthorized access to internal email systems, with no credential theft reported, underscoring weak perimeter controls and lack of MFA. Security teams should review access logs, enforce MFA, and apply timely patches to exposed services.]]></description>
-      <pubDate>Tue, 15 Dec 2026 08:46:15 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/cyberattacks-hit-australian-police/">Cyber Security News</source>
-      <category>Breach</category>
-    </item>
-    <item>
-      <title>DEUTZ SerDia Update Channel Hijacked for Password Theft</title>
-      <link>https://secubuzz.com/news/deutz-serdia-update-channel-hijacked-for-password-20cad198</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/deutz-serdia-update-channel-hijacked-for-password-20cad198</guid>
-      <description><![CDATA[Attackers hijacked the software update channel for DEUTZ SerDia, an engine diagnostic tool, to deliver password-stealing malware to over 1,000 Windows devices. The flaw replaced legitimate update binaries with malicious payloads, enabling credential theft without user interaction and silently propagating across enterprises. Security teams should verify update signatures, enforce integrity checks, and block the compromised server to stop further infections.]]></description>
-      <pubDate>Tue, 15 Dec 2026 08:21:50 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/ai-hackers-hijack-software-updates/">Cyber Security News</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Israel Conscripts Young Hackers into IDF</title>
-      <link>https://secubuzz.com/news/israel-conscripts-young-hackers-into-idf-30dd8dd9</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/israel-conscripts-young-hackers-into-idf-30dd8dd9</guid>
-      <description><![CDATA[Israeli youths are conscripted into the IDF for 32 months, creating a pipeline of technically skilled individuals. Alon Noy served about 150 months, illustrating the program’s long-term commitment and depth of training. The IDF’s structured training fosters advanced hacking skills, raising concerns about potential export to adversarial actors and the proliferation of these capabilities.]]></description>
-      <pubDate>Tue, 15 Dec 2026 07:56:38 GMT</pubDate>
-      <source url="https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/">SecurityWeek</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Apple Releases iOS 27.3 Patch for 100+ Security Flaws</title>
-      <link>https://secubuzz.com/news/apple-releases-ios-27-3-patch-for-100-security-fla-dd8d52c7</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/apple-releases-ios-27-3-patch-for-100-security-fla-dd8d52c7</guid>
-      <description><![CDATA[Apple released iOS 27.3 and iPadOS 27.3, fixing more than 100 security flaws that could allow apps to read sensitive data, record keystrokes, or gain root access. The update also addresses vulnerabilities that could crash apps or expose data, mitigating multiple potential exploitation paths. Users should install the latest OS version to ensure protection against these vulnerabilities.]]></description>
-      <pubDate>Tue, 15 Dec 2026 07:48:26 GMT</pubDate>
-      <source url="https://cybersecuritynews.com/apple-ios-27-3-fixes-100-security-flaws/">Cyber Security News</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>Fig Promotes SecOps-as-Code Standard</title>
-      <link>https://secubuzz.com/news/fig-promotes-secops-as-code-standard-591eac35</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/fig-promotes-secops-as-code-standard-591eac35</guid>
-      <description><![CDATA[Fig proposes treating security operations as code, arguing infrastructure reliability is the key metric for investment returns. The company outlines a framework that integrates detection platforms, data pipelines, and toolchains into version-controlled repositories, enabling automated testing and continuous validation. Security teams should adopt 'SecOps-as-Code' to reduce misconfigurations, accelerate incident response, and align operational practices with engineering best practices.]]></description>
-      <pubDate>Tue, 15 Dec 2026 07:42:35 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code/">Help Net Security</source>
-      <category>General</category>
-    </item>
-    <item>
-      <title>RHSA-2026:114365: Important: expat security update</title>
-      <link>https://secubuzz.com/news/rhsa-2026-114365-important-expat-security-update-84be576e</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/rhsa-2026-114365-important-expat-security-update-84be576e</guid>
-      <description><![CDATA[An update for expat is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.]]></description>
-      <pubDate>Tue, 15 Dec 2026 07:39:34 GMT</pubDate>
-      <source url="https://access.redhat.com/errata/RHSA-2026:114365">Red Hat Security Advisories</source>
-      <category>Vulnerability</category>
-    </item>
-    <item>
-      <title>Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming</title>
-      <link>https://secubuzz.com/news/microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-4472b03a</link>
-      <guid isPermaLink="true">https://secubuzz.com/news/microsoft-s-msrc-vp-admits-he-didn-t-see-this-year-4472b03a</guid>
-      <description><![CDATA[In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday.]]></description>
-      <pubDate>Tue, 15 Dec 2026 07:30:30 GMT</pubDate>
-      <source url="https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/">Help Net Security</source>
       <category>Vulnerability</category>
     </item>
   </channel>

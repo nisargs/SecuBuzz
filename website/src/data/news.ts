@@ -11,6 +11,82 @@ export const newsCategories: NewsCategory[] = [
 
 export const news: NewsBrief[] = [
   {
+    "slug": "nemesiis-cve-enables-remote-code-execution-on-iis-1b7e269e",
+    "title": "NemesIIS CVE Enables Remote Code Execution on IIS",
+    "summary": "NemesIIS (CVE-2026-142748) lets attackers run arbitrary code on IIS servers with a single unauthenticated request. The vulnerability stems from a missing authentication check in IIS’s request handler, enabling remote code execution without credentials. Microsoft has issued a patch; teams should apply it and deploy Aurora Endpoint Defense to detect exposed servers and block exploitation.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Arctic Wolf",
+    "sourceUrl": "https://arcticwolf.com/resources/technical-videos/how-aurora-endpoint-defense-discovers-defends-and-remediates-nemesiis/",
+    "publishedAt": "2026-12-15T17:34:24.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "nemesiis-cve-enables-remote-code-execution-on-iis",
+      "article-1b7e269e",
+      "1b7e269e",
+      "nemesiis-cve-enables-remote-code-execution-on-iis-7a17b5"
+    ]
+  },
+  {
+    "slug": "red-hat-releases-kernel-update-for-rhel-10-2-eus-ac655bda",
+    "title": "Red Hat Releases Kernel Update for RHEL 10.2 EUS",
+    "summary": "Red Hat released a kernel update for Red Enterprise Linux 10.2 EUS, fixing multiple vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115014",
+    "publishedAt": "2026-12-15T17:04:49.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-releases-kernel-update-for-rhel-10-2-eus",
+      "article-ac655bda",
+      "ac655bda",
+      "red-hat-releases-kernel-update-for-rhel-10-2-eus-2ef0cb"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-8-ae3d274e",
+    "title": "Red Hat Issues Kernel Update for RHEL 8",
+    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 8, addressing several vulnerabilities that could allow privilege escalation or denial of service. The update lists multiple CVE identifiers, each with a high CVSS base score, though no active exploitation has been reported. Red Hat recommends applying the patch immediately and reviewing the CVE references for detailed impact.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115319",
+    "publishedAt": "2026-12-15T16:59:59.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-8",
+      "article-ae3d274e",
+      "ae3d274e",
+      "red-hat-issues-kernel-update-for-rhel-8-2ef0d6"
+    ]
+  },
+  {
+    "slug": "ios-27-3-exposes-real-ips-via-private-relay-flaw-646e64be",
+    "title": "iOS 27.3 Exposes Real IPs via Private Relay Flaw",
+    "summary": "Apple’s iOS 27.3 reintroduced a flaw (CVE-2026-114938) in iCloud Private Relay that can expose users’ real IP addresses to websites. Researchers discovered Safari could open a WebTransport connection outside Private Relay, bypassing the privacy service while HTTPS traffic stayed protected. Apple released a patch; users should update to the latest iOS version and confirm Private Relay remains enabled.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ios-27-3-private-relay-flaw/",
+    "publishedAt": "2026-12-15T16:53:12.000Z",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "ios-27-3-exposes-real-ips-via-private-relay-flaw",
+      "article-646e64be",
+      "646e64be",
+      "ios-27-3-exposes-real-ips-via-private-relay-flaw-710ea7"
+    ]
+  },
+  {
     "slug": "aurascape-secures-55m-series-b-funding-84d2202f",
     "title": "Aurascape Secures $55M Series B Funding",
     "summary": "Aurascape announced a $55 million Series B funding round to support growth. The capital will be used to expand sales, channel, and customer success teams and to enter new global markets. The announcement reflects continued investor confidence in Aurascape’s cybersecurity platform, positioning it for broader market penetration in the cybersecurity sector.",
@@ -29,6 +105,25 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "phishing-kit-hijacks-2-800-microsoft-365-accounts-76464626",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
+    "category": "General",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "publishedAt": "2026-12-15T16:18:25.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "phishing-kit-hijacks-2-800-microsoft-365-accounts",
+      "article-76464626",
+      "76464626",
+      "phishing-kit-hijacks-2-800-microsoft-365-accounts-432632",
+      "phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automat"
+    ]
+  },
+  {
     "slug": "gitlab-security-advisory-av26-1267-fb35b5f2",
     "title": "GitLab security advisory (AV26-1267)",
     "summary": "Serial number: AV26-1267 Date: December 15, 2026 As of December 15, 2026, GitLab is affected by vulnerabilities in the following products: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.4 Prior to 19.5.11 Prior to 19.4.13 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available.",
@@ -44,6 +139,24 @@ export const news: NewsBrief[] = [
       "article-fb35b5f2",
       "fb35b5f2",
       "gitlab-security-advisory-av26-1267-4ddfa5"
+    ]
+  },
+  {
+    "slug": "red-hat-issues-kernel-update-for-rhel-7-els-f9adf112",
+    "title": "Red Hat Issues Kernel Update for RHEL 7 ELS",
+    "summary": "Red Hat released a kernel security update for Red Enterprise Linux 7 ELS, fixing vulnerabilities that could enable privilege escalation or denial of service. The patch references several CVE identifiers, each with a high CVSS base score, but no active exploitation has been observed. Red Hat advises applying the update immediately and reviewing the CVE list for detailed impact.",
+    "category": "Vulnerability",
+    "severity": "HIGH",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115173",
+    "publishedAt": "2026-12-15T16:06:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "red-hat-issues-kernel-update-for-rhel-7-els",
+      "article-f9adf112",
+      "f9adf112",
+      "red-hat-issues-kernel-update-for-rhel-7-els-2ef0cf"
     ]
   },
   {
@@ -68,6 +181,46 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "rhsa-2026-115174-important-kernel-rt-security-upda-192bfaed",
+    "title": "RHSA-2026:115174: Important: kernel-rt security update",
+    "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "Red Hat Security Advisories",
+    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:115174",
+    "publishedAt": "2026-12-15T15:53:09.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "rhsa-2026-115174-important-kernel-rt-security-upda",
+      "article-192bfaed",
+      "192bfaed",
+      "rhsa-2026-115174-important-kernel-rt-security-upda-2ef0cf",
+      "rhsa-2026-115174-important-kernel-rt-security-update"
+    ]
+  },
+  {
+    "slug": "trend-micro-reports-data-breach-from-nemesiis-atta-113b8f33",
+    "title": "Trend Micro Reports Data Breach from NemesIIS Attack",
+    "summary": "A NemesIIS exploitation of Microsoft IIS ASP.NET servers exposed partner portal data. The vulnerability, identified as CVE-2026-142748, allowed attackers to retrieve names, company names, email addresses, usernames, and portal login passwords from a single affected server. Trend Micro urged customers to apply IIS security updates, monitor logs for anomalous activity, and enforce credential policies to mitigate further exposure.",
+    "category": "CVE",
+    "severity": "MEDIUM",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/trend-micro-data-breach/",
+    "publishedAt": "2026-12-15T15:38:40.000Z",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "trend-micro-reports-data-breach-from-nemesiis-atta",
+      "article-113b8f33",
+      "113b8f33",
+      "trend-micro-reports-data-breach-from-nemesiis-atta-7bc79d",
+      "trend-micro-reports-data-breach-from-nemesiis-attack"
+    ]
+  },
+  {
     "slug": "microsoft-patches-nemesiis-vulnerability-cve-2026-c40d6276",
     "title": "Microsoft Patches NemesIIS Vulnerability (CVE-2026-142748)",
     "summary": "Microsoft released a patch for NemesIIS (CVE-2026-142748), a flaw that had recently become a high-profile CVE. The flaw could allow arbitrary code execution via crafted input, and was rated Important with a CVSS score of 8.8. Microsoft recommends applying the update immediately; no work-arounds exist, so administrators should install the patch to prevent exploitation.",
@@ -86,6 +239,26 @@ export const news: NewsBrief[] = [
       "c40d6276",
       "microsoft-patches-nemesiis-vulnerability-cve-2026-770114",
       "microsoft-patches-nemesiis-vulnerability-cve-2026-142748"
+    ]
+  },
+  {
+    "slug": "citrix-svm-vulnerability-exploited-via-ai-agent-321af994",
+    "title": "Citrix SVM Vulnerability Exploited via AI Agent",
+    "summary": "Citrix disclosed active exploitation of CVE-2026-141110, a critical vulnerability in NetScaler SVM that lets attackers bypass login checks. The incident involved six hours of activity from three IP addresses, and the firm suspects an AI agent orchestrated the attacks. Affected organizations should monitor logs for suspicious SVM activity and apply interim mitigations until a vendor patch is released.",
+    "category": "CVE",
+    "severity": "CRITICAL",
+    "source": "Cyber Security News",
+    "sourceUrl": "https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/",
+    "publishedAt": "2026-12-15T14:57:56.000Z",
+    "cves": [
+      "CVE-2026-141110"
+    ],
+    "additionalSources": [],
+    "aliases": [
+      "citrix-svm-vulnerability-exploited-via-ai-agent",
+      "article-321af994",
+      "321af994",
+      "citrix-svm-vulnerability-exploited-via-ai-agent-4e95ee"
     ]
   },
   {
@@ -110,6 +283,24 @@ export const news: NewsBrief[] = [
     ]
   },
   {
+    "slug": "ios-27-3-reintroduces-icloud-private-relay-ip-leak-41e1e5d4",
+    "title": "iOS 27.3 Reintroduces iCloud Private Relay IP Leak",
+    "summary": "Apple’s iOS 27.3 reintroduces the iCloud Private Relay IP leak, exposing users’ real IPs when the relay is active. The flaw stems from improper relay header handling, allowing attackers to bypass the privacy layer; no exploitation yet, but the issue could enable tracking or phishing. Apple has issued the 27.3 update; users should install it promptly to eliminate the leak.",
+    "category": "Vulnerability",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "sourceUrl": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "publishedAt": "2026-12-15T14:27:17.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "ios-27-3-reintroduces-icloud-private-relay-ip-leak",
+      "article-41e1e5d4",
+      "41e1e5d4",
+      "ios-27-3-reintroduces-icloud-private-relay-ip-leak-723521"
+    ]
+  },
+  {
     "slug": "kaspersky-deploys-ml-to-spot-lateral-movement-c487f321",
     "title": "Kaspersky Deploys ML to Spot Lateral Movement",
     "summary": "Kaspersky introduced a machine-learning system to detect lateral movement by compromised accounts across corporate networks. The tool monitors anomalous sign-in locations instead of known malware signatures, flagging 278 logon events to new hosts in a single case, indicating credential abuse. The solution is deployed by Kaspersky; security teams should enable the ML module and correlate flagged events with IAM controls.",
@@ -125,6 +316,25 @@ export const news: NewsBrief[] = [
       "article-c487f321",
       "c487f321",
       "kaspersky-deploys-ml-to-spot-lateral-movement-58252d"
+    ]
+  },
+  {
+    "slug": "radcom-neura-automates-packet-level-network-troubl-b9964827",
+    "title": "RADCOM Neura Automates Packet-Level Network Troubleshooting",
+    "summary": "RADCOM’s Neura suite introduces automated root cause analysis, collapsing alarm floods into single investigations. AI agents layer through KPIs, network elements, subscriber events, and call detail records, delivering packet-level insights that previously required specialist expertise. Operators can deploy Neura to reduce troubleshooting time and improve network reliability, with the solution available as a cloud-based service.",
+    "category": "General",
+    "severity": "LOW",
+    "source": "Help Net Security",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
+    "publishedAt": "2026-12-15T14:24:40.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "radcom-neura-automates-packet-level-network-troubl",
+      "article-b9964827",
+      "b9964827",
+      "radcom-neura-automates-packet-level-network-troubl-42e00b",
+      "radcom-neura-automates-packet-level-network-troubleshooting"
     ]
   },
   {
@@ -276,6 +486,44 @@ export const news: NewsBrief[] = [
       "5b4fe790",
       "eu-sanctions-iranian-hackers-for-refrigerator-atta-2f6871",
       "eu-sanctions-iranian-hackers-for-refrigerator-attacks"
+    ]
+  },
+  {
+    "slug": "bex-supply-chain-attack-exfiltrates-credentials-vi-44d6a975",
+    "title": "Bex Supply Chain Attack Exfiltrates Credentials via GitHub Logs",
+    "summary": "Malicious commits in Bex bypassed secret masking, letting attackers exfiltrate cloud and Kubernetes credentials through public GitHub Actions logs. The flaw exploits the platform’s lack of log sanitization, exposing tokens to any observer without authentication. Bex issued a patch enforcing secret masking in all GitHub Actions workflows; teams should audit logs and apply the update.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "Socket.dev",
+    "sourceUrl": "https://socket.dev/blog/bex-compromise",
+    "publishedAt": "2026-12-15T13:10:28.506Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "bex-supply-chain-attack-exfiltrates-credentials-vi",
+      "article-44d6a975",
+      "44d6a975",
+      "bex-supply-chain-attack-exfiltrates-credentials-vi-540245",
+      "bex-supply-chain-attack-exfiltrates-credentials-via-github-l"
+    ]
+  },
+  {
+    "slug": "engine-manufacturer-supply-chain-attack-hits-hundr-81ae6d8e",
+    "title": "Engine Manufacturer Supply Chain Attack Hits Hundreds of Customers",
+    "summary": "A threat actor compromised the hosting service for SerDia updates, enabling a supply chain attack that impacted hundreds of engine manufacturer customers. The attackers injected malicious code into the update pipeline, potentially delivering unauthorized binaries to downstream users without authentication. The manufacturer released a security advisory urging customers to verify update signatures and apply the latest patches.",
+    "category": "Breach",
+    "severity": "HIGH",
+    "source": "SecurityWeek",
+    "sourceUrl": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+    "publishedAt": "2026-12-15T12:54:33.000Z",
+    "cves": [],
+    "additionalSources": [],
+    "aliases": [
+      "engine-manufacturer-supply-chain-attack-hits-hundr",
+      "article-81ae6d8e",
+      "81ae6d8e",
+      "engine-manufacturer-supply-chain-attack-hits-hundr-67b254",
+      "engine-manufacturer-supply-chain-attack-hits-hundreds-of-cus"
     ]
   },
   {
@@ -9430,279 +9678,6 @@ export const news: NewsBrief[] = [
       "eadc64cb",
       "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-f-2eef85",
       "rhsa-2026-112631-moderate-gstreamer1-plugins-bad-free-securi"
-    ]
-  },
-  {
-    "slug": "rhsa-2026-112649-important-python-botocore-update-e8512527",
-    "title": "RHSA-2026:112649: Important: python-botocore update",
-    "summary": "An update for python-botocore is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
-    "category": "Vulnerability",
-    "severity": "MEDIUM",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112649",
-    "publishedAt": "2026-12-10T12:02:24.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "rhsa-2026-112649-important-python-botocore-update",
-      "article-e8512527",
-      "e8512527",
-      "rhsa-2026-112649-important-python-botocore-update-2eef85"
-    ]
-  },
-  {
-    "slug": "critical-impacting-asp-net-and-net-framework-requi-4d0dab45",
-    "title": "Critical . Impacting ASP.NET and .NET Framework Require Immediate Patching",
-    "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. The vulnerability, CVE-2026-142748, is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-105519",
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "critical-impacting-asp-net-and-net-framework-requi",
-      "article-4d0dab45",
-      "4d0dab45",
-      "critical-impacting-asp-net-and-net-framework-requi-22e3f9",
-      "critical-impacting-asp-net-and-net-framework-require-immedia"
-    ]
-  },
-  {
-    "slug": "cirrus-link-mqtt-engine-denial-of-service-vulnerab-d506d892",
-    "title": "Cirrus Link MQTT Engine Denial-of-Service Vulnerability",
-    "summary": "Cirrus Link Solutions’ MQTT Engine module for Inductive Automation Ignition contains a denial-of-service flaw (CVE-2026-129747) that lets attackers crash affected versions. The bug stems from improper handling of empty or hard-coded passwords in configuration files, yielding a CVSS v3 score of 9.8 and critical impact. CISA advises applying vendor patches and enforcing password policies to mitigate the risk.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-129747"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cirrus-link-mqtt-engine-denial-of-service-vulnerab",
-      "article-d506d892",
-      "d506d892",
-      "cirrus-link-mqtt-engine-denial-of-service-vulnerab-41915b",
-      "cirrus-link-mqtt-engine-denial-of-service-vulnerability"
-    ]
-  },
-  {
-    "slug": "cyberpower-ppbe-arbitrary-code-upload-vulnerabilit-d67c2921",
-    "title": "CyberPower PPBE Arbitrary Code Upload Vulnerability",
-    "summary": "CyberPower PowerPanel Business Edition 4.12.4 includes CVE-2026-120992 and CVE-2026-123004, permitting attackers to upload dangerous files and run arbitrary code. The vulnerabilities stem from an unrestricted file upload feature and insufficient path traversal validation, scoring CVSS v3 9.1 for local code execution. Apply the vendor patch or upgrade to a newer PPBE release to close the upload flaw.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-120992",
-      "CVE-2026-123004"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cyberpower-ppbe-arbitrary-code-upload-vulnerabilit",
-      "article-d67c2921",
-      "d67c2921",
-      "cyberpower-ppbe-arbitrary-code-upload-vulnerabilit-41915b",
-      "cyberpower-ppbe-arbitrary-code-upload-vulnerability"
-    ]
-  },
-  {
-    "slug": "cisa-adds-four-known-exploited-vulnerabilities-to-dec51ff9",
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "summary": "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. Aware of an exploited vulnerability not currently listed in the KEV Catalog?. The vulnerabilities are tracked as CVE-2026-0342, CVE-2026-105519, CVE-2026-136858.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-0342",
-      "CVE-2026-105519",
-      "CVE-2026-136858",
-      "CVE-2026-147577"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "cisa-adds-four-known-exploited-vulnerabilities-to",
-      "article-dec51ff9",
-      "dec51ff9",
-      "cisa-adds-four-known-exploited-vulnerabilities-to-4d0efe",
-      "cisa-adds-four-known-exploited-vulnerabilities-to-catalog"
-    ]
-  },
-  {
-    "slug": "s2opc-discovery-server-vulnerability-allows-unauth-36748770",
-    "title": "S2OPC Discovery Server Vulnerability Allows Unauthenticated Entry Forgery",
-    "summary": "Systerel S2OPC versions 1.0.0 and above expose a flaw that lets unauthenticated clients forge discovery entries when the server runs as a Discovery Server. CVE-2026-142466 permits RegisterServer2 calls on SecurityPolicy None channels, bypassing ServerUri validation and enabling attackers to inject unauthorized entries. Systerel recommends updating to S2OPC 1.7.4; administrators should apply the vendor patch to prevent unauthorized discovery manipulation.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-142466"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "s2opc-discovery-server-vulnerability-allows-unauth",
-      "article-36748770",
-      "36748770",
-      "s2opc-discovery-server-vulnerability-allows-unauth-41915b",
-      "s2opc-discovery-server-vulnerability-allows-unauthenticated-"
-    ]
-  },
-  {
-    "slug": "skyview-hdx-efis-vulnerability-enables-unauthentic-7b21d7cb",
-    "title": "SkyView HDX EFIS Vulnerability Enables Unauthenticated Root Commands",
-    "summary": "Dynon SkyView HDX EFIS SV-HDX1100 and SV-HDX800 have a flaw that lets unauthenticated local callers run arbitrary root commands. CVE-2026-126927 exposes a privileged command service without authentication, enabling local attackers to compromise confidentiality, integrity, and availability. Dynon recommends updating to the latest firmware; operators should apply the vendor patch to eliminate the unauthenticated command execution risk.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-126927"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "skyview-hdx-efis-vulnerability-enables-unauthentic",
-      "article-7b21d7cb",
-      "7b21d7cb",
-      "skyview-hdx-efis-vulnerability-enables-unauthentic-41915b",
-      "skyview-hdx-efis-vulnerability-enables-unauthenticated-root-"
-    ]
-  },
-  {
-    "slug": "mindray-te5-te7-te7-max-ultrasound-machines-51858a9f",
-    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. Expand All + CVE-2026-130825 The Mindray TE5, TE7, and TE7 Max includes a legacy insecure update mechanism.",
-    "category": "CVE",
-    "severity": "MEDIUM",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-130825",
-      "CVE-2026-130826",
-      "CVE-2026-130827"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "mindray-te5-te7-te7-max-ultrasound-machines",
-      "article-51858a9f",
-      "51858a9f",
-      "mindray-te5-te7-te7-max-ultrasound-machines-4b3b02"
-    ]
-  },
-  {
-    "slug": "sungrow-logger1000a-4d0478f6",
-    "title": "Sungrow Logger1000A",
-    "summary": "The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 . Expand All + CVE-2026-125935 In Sungrow Logger1000A, an attacker with access to affected management interfaces may be able to authenticate using publicly known credentials and gain unauthorized access to the device.",
-    "category": "CVE",
-    "severity": "HIGH",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-125935",
-      "CVE-2026-125936",
-      "CVE-2026-125937",
-      "CVE-2026-125938"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sungrow-logger1000a",
-      "article-4d0478f6",
-      "4d0478f6",
-      "sungrow-logger1000a-41915b"
-    ]
-  },
-  {
-    "slug": "sunhillo-sureline-vulnerabilities-enable-unauthent-c7256cdf",
-    "title": "Sunhillo Sureline Vulnerabilities Enable Unauthenticated RCE",
-    "summary": "Sunhillo Sureline devices are affected by CVE-2026-105819, enabling unauthenticated access and arbitrary command execution. The flaw uses hard-coded credentials, path traversal, OS command injection, cookie bypass, and command injection, with a CVSS 9.8 score, allowing data exfiltration and compromise of critical transportation systems. CISA urges immediate patching of affected firmware and disabling default credentials to mitigate exploitation.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-105819"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "sunhillo-sureline-vulnerabilities-enable-unauthent",
-      "article-c7256cdf",
-      "c7256cdf",
-      "sunhillo-sureline-vulnerabilities-enable-unauthent-41915b",
-      "sunhillo-sureline-vulnerabilities-enable-unauthenticated-rce"
-    ]
-  },
-  {
-    "slug": "asp-net-code-injection-vulnerability-enables-unaut-3de5abc9",
-    "title": "ASP.NET Code Injection Vulnerability Enables Unauthenticated RCE",
-    "summary": "Microsoft ASP.NET on IIS is vulnerable to CVE-2026-142748, a code-injection flaw enabling unauthenticated remote code execution via crafted HTTP requests. The flaw, dubbed ‘NemesIIS’, allows attackers to steal data, disrupt services, and compromise .NET Framework 3.5-4.8.1 without credentials. Microsoft has issued patches; organizations should update .NET Framework immediately and verify affected installations per CISA guidance.",
-    "category": "CVE",
-    "severity": "CRITICAL",
-    "source": "CISA",
-    "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "additionalSources": [],
-    "aliases": [
-      "asp-net-code-injection-vulnerability-enables-unaut",
-      "article-3de5abc9",
-      "3de5abc9",
-      "asp-net-code-injection-vulnerability-enables-unaut-322ad0",
-      "asp-net-code-injection-vulnerability-enables-unauthenticated"
-    ]
-  },
-  {
-    "slug": "red-hat-releases-kernel-security-update-for-rhel-8-e83c48b3",
-    "title": "Red Hat releases kernel security update for RHEL 8.4",
-    "summary": "Red Hat issued a kernel security update for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Extended Update Support Long-Life Add-On. The update addresses multiple kernel vulnerabilities, each assigned a CVSS base score, and is rated as Important by Red Hat Product Security. Customers should apply the kernel update promptly to mitigate the identified security risks.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:112703",
-    "publishedAt": "2026-12-10T11:59:43.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-releases-kernel-security-update-for-rhel-8",
-      "article-e83c48b3",
-      "e83c48b3",
-      "red-hat-releases-kernel-security-update-for-rhel-8-2eef88",
-      "red-hat-releases-kernel-security-update-for-rhel-8-4"
-    ]
-  },
-  {
-    "slug": "red-hat-issues-openshift-4-15-72-security-update-d338428b",
-    "title": "Red Hat Issues OpenShift 4.15.72 Security Update",
-    "summary": "Red Hat released OpenShift Container Platform 4.15.72, fixing bugs and adding enhancements, including a security update for version 4.15. The update addresses multiple vulnerabilities, each with a CVSS base score listed via CVE links, and is rated Important by Red Hat Product Security. Apply the 4.15.72 packages and images to secure the platform against the identified flaws.",
-    "category": "Vulnerability",
-    "severity": "HIGH",
-    "source": "Red Hat Security Advisories",
-    "sourceUrl": "https://access.redhat.com/errata/RHSA-2026:106665",
-    "publishedAt": "2026-12-10T11:44:55.000Z",
-    "cves": [],
-    "additionalSources": [],
-    "aliases": [
-      "red-hat-issues-openshift-4-15-72-security-update",
-      "article-d338428b",
-      "d338428b",
-      "red-hat-issues-openshift-4-15-72-security-update-2ee33f"
     ]
   }
 ];

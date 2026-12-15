@@ -1,5 +1,28 @@
 export const GITHUB_ADVISORIES = [
   {
+    "cve": "GHSA-vp5h-xh25-44wf",
+    "cveID": "GHSA-vp5h-xh25-44wf",
+    "slug": "ghsa-vp5h-xh25-44wf",
+    "vendor": "Erlang",
+    "product": "mpp",
+    "name": "MPP EVM payment proofs can be replayed across challenges",
+    "dateAdded": "2026-12-15",
+    "dueDate": "",
+    "cvss": 8.7,
+    "severity": "High",
+    "cwe": "CWE-294",
+    "ransomware": false,
+    "description": "MPP.Methods.EVM.verify/2 (up to and including v0.6.2) verified an already-broadcast on-chain payment by fetching the transaction receipt and matching a transfer purely on token/to/amount (ERC-20) or to/value (native). It performed no single-use binding of the transaction-hash proof to a challenge or to prior use.",
+    "requiredAction": "Upgrade mpp to version 0.6.3 or later.",
+    "references": [
+      {
+        "label": "GitHub Advisory",
+        "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf"
+      }
+    ],
+    "source": "GITHUB"
+  },
+  {
     "cve": "GHSA-3jf7-33vc-hgf4",
     "cveID": "GHSA-3jf7-33vc-hgf4",
     "slug": "ghsa-3jf7-33vc-hgf4",
@@ -1214,33 +1237,6 @@ export const GITHUB_ADVISORIES = [
       {
         "label": "NVD CVE entry",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85998"
-      }
-    ],
-    "source": "GITHUB"
-  },
-  {
-    "cve": "CVE-2026-85997",
-    "cveID": "CVE-2026-85997",
-    "slug": "cve-2026-85997",
-    "vendor": "Go",
-    "product": "sdns · semihalev",
-    "name": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
-    "dateAdded": "2026-12-11",
-    "dueDate": "",
-    "cvss": 8.2,
-    "severity": "High",
-    "cwe": "CWE-672",
-    "ransomware": false,
-    "description": "There appears to be a ghost-domain behavior in SDNS when cache prefetch is enabled. In a local Docker lab, after the parent zone had already withdrawn the delegation for loop.ghostzone. and was returning NXDOMAIN for descendants, SDNS still refreshed the former child-side NS RRset from the old child authoritative server and continued returning positive answers below the withdrawn child.",
-    "requiredAction": "Upgrade sdns · semihalev to version 1.7.3 or later.",
-    "references": [
-      {
-        "label": "GitHub Advisory",
-        "url": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8"
-      },
-      {
-        "label": "NVD CVE entry",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85997"
       }
     ],
     "source": "GITHUB"
